@@ -1,0 +1,188 @@
+{
+  "kind": "listening",
+  "id": "ls-t08-p3",
+  "test": 8,
+  "part": 3,
+  "title": "Planning a survey on student eating habits",
+  "blurb": "Three health sciences students share out the jobs for a group survey on what first-year students eat, then thrash out how the questionnaire should work.",
+  "topic": "health",
+  "scenario": "You will hear three health sciences students, Isla, Ravi and Owen, planning a group survey on the eating habits of first-year students.",
+  "speakers": [
+    { "id": "A", "name": "Isla Mackenzie", "role": "Health sciences student", "gender": "female", "accent": "british" },
+    { "id": "B", "name": "Ravi Pillai", "role": "Health sciences student", "gender": "male", "accent": "australian" },
+    { "id": "C", "name": "Owen Fletcher", "role": "Health sciences student", "gender": "male", "accent": "british" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "OK, let's get started. Dr Haddad's approved our topic: how first-year students' eating habits change once they move into self-catered halls. So today it's who's doing what, and then the questionnaire." },
+    { "speaker": "C", "text": "Sure. Well, the obvious first job is the questionnaire." },
+    { "speaker": "A", "text": "I thought we could each write the questions for one section, and then put them all together." },
+    { "speaker": "C", "text": "Hmm, we tried that last year. It read like three completely different surveys. It's better if one person writes a first draft and the other two pull it apart. And I don't mind being that person. I've got time this month." },
+    { "speaker": "B", "text": "Fine by me. Then there's the ethics application. I reckon I could take that on." },
+    { "speaker": "A", "text": "Aren't you on placement next week, Ravi?" },
+    { "speaker": "B", "text": "Oh, yeah, at the health centre. Full days, all week. I'd forgotten." },
+    { "speaker": "C", "text": "Can't Dr Haddad deal with it? She's our tutor." },
+    { "speaker": "A", "text": "No, she only signs it at the end. Filling it in and sending it off is up to us. Look, I'll do it. I wrote one for my first-year project, so I know what the committee wants." },
+    { "speaker": "B", "text": "Thanks, Isla. Then there's trying the questionnaire out before it goes live. Leave that one with me. I'm a resident mentor in Fenwick Hall, so I've got a whole corridor of first-years. I'll get five or six of them to go through it and tell me what doesn't make sense." },
+    { "speaker": "C", "text": "Or my housemates would do it, if I bribe them with pizza." },
+    { "speaker": "A", "text": "But they're all final-years. They've been cooking for themselves for ages. Ravi's first-years are much more like the people we're surveying." },
+    { "speaker": "C", "text": "Fair enough, Fenwick it is. Then there's the survey link. How do we get it to people?" },
+    { "speaker": "B", "text": "I could stick it in the Fenwick group chat." },
+    { "speaker": "A", "text": "That's one hall out of four, and people mute those chats. Actually, I've already contacted the accommodation office. Their Friday newsletter goes to everyone in self-catered halls, and they've agreed to put our link in it. It'll come from them, which looks more official." },
+    { "speaker": "C", "text": "Brilliant, that beats a group chat. Last job, the presentation at the end of term. Isla, you're easily our best speaker. Why don't you present, and Ravi and I will do the slides?" },
+    { "speaker": "A", "text": "I'd happily do it, but Dr Haddad was really clear that everyone in the group has to speak. It's marked individually." },
+    { "speaker": "B", "text": "So we split it three ways, then. Fair enough." },
+    { "speaker": "C", "text": "Right. Before I start drafting, I need some decisions. The big one is how we find out what people actually eat. My first idea was a food diary, kept for a week." },
+    { "speaker": "B", "text": "Honestly, nobody's going to keep that up past day two. We'd lose half of them." },
+    { "speaker": "A", "text": "Couldn't we just ask how many portions of fruit and vegetables they eat on a typical day?" },
+    { "speaker": "C", "text": "Yes, but people always overestimate that. They tell you what they think they ought to be eating." },
+    { "speaker": "B", "text": "What if we only asked about yesterday? Everything they ate and drank, from getting up to going to bed. It's fresh in their memory, and it's quick." },
+    { "speaker": "A", "text": "I like that. They're not guessing what's typical, just remembering one day." },
+    { "speaker": "C", "text": "OK, yesterday it is. Next, cooking skills, the heart of the project. I thought students could rate themselves from one to ten. It'd be really easy to analyse." },
+    { "speaker": "B", "text": "I'm not keen. Whenever you ask people to rate themselves, nearly everyone goes for a six or a seven, so you can't tell anyone apart." },
+    { "speaker": "A", "text": "Really? I'd have thought the bigger problem was people being embarrassed to give themselves a low score." },
+    { "speaker": "B", "text": "Not if it's anonymous, surely. Look, why not give them a list of dishes, say, scrambled eggs, a curry, a roast dinner, and ask which ones they could make without a recipe?" },
+    { "speaker": "A", "text": "Much more concrete. Let's do that." },
+    { "speaker": "C", "text": "Now, one I'm less sure about. I wanted a question on whether their weight has changed since they started university." },
+    { "speaker": "A", "text": "I'm not comfortable with that. Some students have a difficult relationship with food, and a question like that could really upset them." },
+    { "speaker": "B", "text": "Couldn't we just make it optional?" },
+    { "speaker": "A", "text": "Even if it's optional, it's still there on the screen in front of them." },
+    { "speaker": "C", "text": "What if I put it right at the end? Then if anyone gives up there, we've still got their other answers." },
+    { "speaker": "A", "text": "But it isn't about losing data, Owen. It's about how it might make someone feel." },
+    { "speaker": "C", "text": "No, you're right. And to be honest, we're looking at what they eat, not what they weigh. I'll take it out altogether." },
+    { "speaker": "B", "text": "Good call. Should we offer people something for doing it? A prize draw for a supermarket voucher?" },
+    { "speaker": "A", "text": "Then we'd need everyone's email address, and the survey's meant to be anonymous. That's a whole extra section on the ethics form." },
+    { "speaker": "B", "text": "What about something useful instead? Heaps of first-years can't cook. On the last page, we could have a link to a collection of cheap, simple recipes, the kind a complete beginner could manage." },
+    { "speaker": "C", "text": "Nice. And I could ask the campus café to give everyone a free coffee as well." },
+    { "speaker": "A", "text": "And who'd pay for that? We haven't got a budget. The recipes cost nothing, and they fit the topic perfectly." },
+    { "speaker": "C", "text": "True. Just the recipes, then." },
+    { "speaker": "A", "text": "One last thing. What if hardly anyone fills it in? We need at least a hundred for the results to mean anything." },
+    { "speaker": "C", "text": "Then we go and find people ourselves. A table in each hall's common room at dinner time, with a QR code people can scan there and then." },
+    { "speaker": "B", "text": "That's a lot of evenings. Why don't we just ask the accommodation office to send a reminder?" },
+    { "speaker": "A", "text": "I've already asked them that. They'll only put each item in the newsletter once." },
+    { "speaker": "C", "text": "Or we could open it up to second-years as well." },
+    { "speaker": "B", "text": "But they've been cooking for over a year. That'd muddy the results. OK, the tables it is. People find it much harder to say no to your face." },
+    { "speaker": "A", "text": "Agreed. Owen, can you have a draft ready by Thursday?" },
+    { "speaker": "C", "text": "No problem." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching",
+      "instructions": "Who will be responsible for each of the following tasks? Choose the correct letter, A-F, for each task. You may choose any letter more than once.",
+      "optionsTitle": "People responsible",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Isla" },
+        { "key": "B", "text": "Ravi" },
+        { "key": "C", "text": "Owen" },
+        { "key": "D", "text": "all three students" },
+        { "key": "E", "text": "the students' tutor" },
+        { "key": "F", "text": "the accommodation office" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Writing the first draft of the questionnaire",
+          "answer": ["C"],
+          "explanation": "Owen argues that 'one person' should write 'a first draft' and offers to be 'that person' because he has time this month; Ravi agrees, and later Owen talks about when he will 'start drafting'. D is tempting because Isla first suggests that they 'each write the questions for one section', but Owen rejects this because it made last year's survey read like 'three completely different surveys'.",
+          "evidence": "It's better if one person writes a first draft and the other two pull it apart. And I don't mind being that person."
+        },
+        {
+          "n": 2,
+          "prompt": "Completing the ethics application",
+          "answer": ["A"],
+          "explanation": "Isla takes this job ('Look, I'll do it') because she has written an ethics form before. Ravi offers first, which makes B tempting, but he is on placement all next week. E is also a trap: Owen suggests the tutor, Dr Haddad, but Isla explains that the tutor 'only signs it', while 'filling it in and sending it off' is the students' job.",
+          "evidence": "Look, I'll do it. I wrote one for my first-year project"
+        },
+        {
+          "n": 3,
+          "prompt": "Trying out the questionnaire on a small group",
+          "answer": ["B"],
+          "explanation": "Ravi raises the idea of 'trying the questionnaire out before it goes live' and at once says 'leave that one with me' because, as a resident mentor, he can ask five or six first-years to go through it. Owen then offers his housemates, which might make C seem right, but Isla rejects them because they are final-year students and not like the people being surveyed, and Owen accepts: 'Fenwick it is'.",
+          "evidence": "Leave that one with me. I'm a resident mentor in Fenwick Hall, so I've got a whole corridor of first-years."
+        },
+        {
+          "n": 4,
+          "prompt": "Sending out the link to the survey",
+          "answer": ["F"],
+          "explanation": "The accommodation office has 'agreed to put our link' in its Friday newsletter, and Isla stresses that 'It'll come from them'. Ravi offers to post it in his hall's group chat, but Isla points out that this reaches only one hall and that people mute those chats, and Owen agrees the newsletter 'beats a group chat'. Isla contacted the office, but she is not the one sending the link, so A is wrong.",
+          "evidence": "they've agreed to put our link in it. It'll come from them, which looks more official"
+        },
+        {
+          "n": 5,
+          "prompt": "Giving the final presentation",
+          "answer": ["D"],
+          "explanation": "Owen suggests that Isla should present alone because she is the best speaker, which makes A tempting. However, Isla says the tutor insists that 'everyone in the group has to speak', and Ravi confirms 'we split it three ways', so all three students will present. The tutor (E) sets the rule but does not present.",
+          "evidence": "Dr Haddad was really clear that everyone in the group has to speak"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "How will the questionnaire find out what students eat?",
+          "choices": [
+            "by asking them to keep a food diary for a week",
+            "by asking about their usual daily portions of fruit and vegetables",
+            "by asking them to list everything they ate on the previous day"
+          ],
+          "answer": ["C"],
+          "explanation": "Ravi suggests asking 'about yesterday', meaning everything they ate and drank, and Owen agrees: 'yesterday it is'. 'Yesterday' is paraphrased as 'the previous day'. A was Owen's 'first idea', but Ravi says nobody would keep a diary going past the second day. B is Isla's suggestion, rejected because people 'always overestimate' their portions.",
+          "evidence": "What if we only asked about yesterday? Everything they ate and drank, from getting up to going to bed."
+        },
+        {
+          "n": 7,
+          "prompt": "Why does Ravi object to students rating their own cooking skills?",
+          "choices": [
+            "Most people would give themselves a similar score.",
+            "Some students would feel embarrassed by their answer.",
+            "The results would be difficult to analyse."
+          ],
+          "answer": ["A"],
+          "explanation": "Ravi objects straight away: 'nearly everyone goes for a six or a seven', so the scores would all be similar and 'you can't tell anyone apart'. B is Isla's worry, not Ravi's, and he dismisses it ('Not if it's anonymous, surely'). C is the opposite of what is said: Owen thinks a rating scale would be 'really easy to analyse'.",
+          "evidence": "nearly everyone goes for a six or a seven, so you can't tell anyone apart"
+        },
+        {
+          "n": 8,
+          "prompt": "What do the students decide to do about the question on weight?",
+          "choices": [
+            "make answering it optional",
+            "remove it from the questionnaire",
+            "move it to the end of the questionnaire"
+          ],
+          "answer": ["B"],
+          "explanation": "After Isla's objections, Owen agrees and says 'I'll take it out altogether', so the question will be removed. A is Ravi's idea, but Isla says an optional question is 'still there on the screen'. C is Owen's suggestion, rejected because the problem is 'how it might make someone feel', not losing data.",
+          "evidence": "we're looking at what they eat, not what they weigh. I'll take it out altogether."
+        },
+        {
+          "n": 9,
+          "prompt": "What will students be offered for completing the survey?",
+          "choices": [
+            "a link to some easy recipes",
+            "entry into a prize draw",
+            "a free drink at the campus café"
+          ],
+          "answer": ["A"],
+          "explanation": "Ravi suggests a link on the last page to 'cheap, simple recipes' for beginners, and Owen settles on 'Just the recipes, then'. 'Simple' is paraphrased as 'easy'. The prize draw (B) is rejected because it would need email addresses and the survey is meant to be anonymous, and the free coffee (C), which Owen suggests as an extra, is dropped because they have no budget.",
+          "evidence": "we could have a link to a collection of cheap, simple recipes, the kind a complete beginner could manage"
+        },
+        {
+          "n": 10,
+          "prompt": "What do the students plan to do if they receive too few responses?",
+          "choices": [
+            "include second-year students in the survey",
+            "ask the accommodation office to send a reminder",
+            "approach students in person in the halls"
+          ],
+          "answer": ["C"],
+          "explanation": "Owen's first idea is to 'go and find people ourselves' with a table in each hall's common room, and once the other ideas fail Ravi settles on it ('the tables it is'), because people find it hard to 'say no to your face'. B will not work because the office puts each item in the newsletter only once, and A is rejected because second-years have been cooking for over a year, which would 'muddy the results'.",
+          "evidence": "Then we go and find people ourselves. A table in each hall's common room at dinner time"
+        }
+      ]
+    }
+  ]
+}

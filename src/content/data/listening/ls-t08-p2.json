@@ -1,0 +1,198 @@
+{
+  "kind": "listening",
+  "id": "ls-t08-p2",
+  "test": 8,
+  "part": 2,
+  "title": "An induction at the Westbrook Library makerspace",
+  "blurb": "A librarian welcomes new users to the makerspace in a public library, explains how to get started and then walks them round the machines, giving the main rule for each one.",
+  "topic": "technology",
+  "scenario": "You will hear a librarian giving an induction talk to a group of people who want to start using the makerspace in a public library.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Renata Castellanos",
+      "role": "Makerspace librarian at Westbrook Public Library",
+      "gender": "female",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone, and welcome to the makerspace here at Westbrook Public Library. My name's Renata Castellanos, and I'm the librarian who looks after this room. You've all signed up to start using the equipment, and this induction is the first step. It'll take about forty minutes. I'll begin with some general information about how things work, and then we'll walk around the room and I'll explain the rules for each of the main machines."
+    },
+    {
+      "speaker": "A",
+      "text": "So, a little background first. The makerspace opened eighteen months ago, and people often assume we created it to get more teenagers through the door. They do love it, and that's great, but it was never really the plan. What we kept hearing from library members was that they had projects in mind but couldn't justify buying a laser cutter or a 3D printer for something they'd only use a handful of times."
+    },
+    {
+      "speaker": "A",
+      "text": "So the main aim was to give everyone access to tools that are simply too expensive to own. We also get a few small local businesses in here making samples of new products, which is nice to see, although we don't run any courses aimed at them specifically."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, so what happens after today? Well, first of all, there's no charge: the makerspace is free for anyone with a library card. Some of you may have heard that you also need to pass an online test. That used to be the case, but we found that today's tour teaches the rules far better, so we dropped the test last spring. The one thing you do have to do before you touch any machine is sign the safety agreement at the front desk downstairs."
+    },
+    {
+      "speaker": "A",
+      "text": "It only takes a couple of minutes, and once it's done, the staff will activate your library card for this room. Moving on to materials. For your very first project, we'll give you what you need at no cost, so a spool of printer filament, say, or a sheet of plywood. After that, you can either buy materials from us at the price we paid for them, or bring your own."
+    },
+    {
+      "speaker": "A",
+      "text": "If you do bring your own, a member of staff has to check them first, because certain plastics give off harmful fumes when they're cut. And before anyone asks, there's no discount for students, I'm afraid; everyone pays the same."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, booking. You can reserve a machine up to seven days ahead. A lot of people expect to do that on the library app, and the app will show you which machines are free, but it can't actually take bookings yet. We're hoping that'll change next year. We did try taking bookings over the phone for a while, but too many people reserved slots and then didn't turn up. So for now, bookings are made in person, at the little desk just inside the door of this room."
+    },
+    {
+      "speaker": "A",
+      "text": "As for when to come, the makerspace is open whenever the library is, but our two technicians aren't here all the time. Weekday evenings are when they're both on duty, but that's also when the room is packed with people coming straight from work. Saturdays are just as busy, and there's no technician at all on Sundays. So if you're new to all this, weekday mornings are your best bet: it's quiet, and there's always someone around with time to help."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, let's move on to the equipment itself. Follow me over to the far wall. These are our 3D printers, and they're by far the most popular machines we have. That's why there's a limit: each person can book a printer once a week, and no more than that. The good news is that you don't have to stand and watch them. A print can take five or six hours, so feel free to go and do something else and come back later."
+    },
+    {
+      "speaker": "A",
+      "text": "Next to them is the laser cutter, which cuts and engraves wood, card and acrylic. You won't need any extra training for this one; what you learn today is enough. But there's one rule we're very strict about. Unlike the printers, you must never leave the laser cutter while it's running, not even for a minute to grab a coffee. The material can catch fire, and if that happens, you need to be right there to switch the machine off."
+    },
+    {
+      "speaker": "A",
+      "text": "Over here by the window are the sewing machines. There are four of them, and they're the only machines in this room that you're allowed to take home. They're light, so if you'd rather work in your own living room, you can borrow one for up to a week, exactly as you would a book. And you don't need to book them in advance; if there's one on the shelf, it's yours."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, now the electronics bench, where you'll find the soldering irons. These get extremely hot, well over three hundred degrees, and tiny drops of solder can spit up without warning. So safety glasses are compulsory here, every single time, even if you're only fixing one loose wire. People often ask whether a technician needs to be in the room while they're soldering. They don't, as long as you've done this induction."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, in the glass room at the back, we have the CNC router. That's a computer-controlled machine that cuts shapes out of large sheets of wood, and it's the most powerful thing in here. Today's session doesn't cover it, I'm afraid. Anyone who wants to use it has to come back for a separate two-hour class, which runs on the first Monday of every month. Once you've done that, you can book it just like everything else."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that's the end of the tour. If you've got any questions, now's a good time to ask, and then I'll take you all downstairs to sign those safety agreements."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "According to the speaker, why was the makerspace created?",
+          "choices": [
+            "to attract more teenagers to the library",
+            "to let people use costly equipment without having to buy it",
+            "to provide training for local businesses"
+          ],
+          "answer": ["B"],
+          "explanation": "Renata says 'the main aim was to give everyone access to tools that are simply too expensive to own', which B paraphrases as using costly equipment without having to buy it; members 'couldn't justify buying' such machines themselves. A is the trap: teenagers do enjoy the space, but she says that 'was never really the plan'. C is wrong because, although some businesses use the room, 'we don't run any courses aimed at them'.",
+          "evidence": "the main aim was to give everyone access to tools that are simply too expensive to own"
+        },
+        {
+          "n": 2,
+          "prompt": "What must new users do after the induction before they use any machine?",
+          "choices": [
+            "pass a short test online",
+            "pay a membership fee",
+            "agree in writing to follow safety rules"
+          ],
+          "answer": ["C"],
+          "explanation": "The phrase 'The one thing you do have to do' signals the answer: users must 'sign the safety agreement', which C expresses as agreeing in writing to follow safety rules. The online test (A) 'used to be the case', but it was dropped last spring. B is wrong because 'there's no charge' for anyone with a library card.",
+          "evidence": "The one thing you do have to do before you touch any machine is sign the safety agreement at the front desk downstairs."
+        },
+        {
+          "n": 3,
+          "prompt": "What does the speaker say about materials?",
+          "choices": [
+            "Users receive them free for their first project.",
+            "Users are not allowed to bring their own.",
+            "Students can buy them at a reduced price."
+          ],
+          "answer": ["A"],
+          "explanation": "For 'your very first project' the library provides materials 'at no cost', so A is correct ('at no cost' means free). B contradicts the script: you may 'bring your own', as long as staff check them first. C is also wrong, because 'there's no discount for students'; everyone pays the same.",
+          "evidence": "For your very first project, we'll give you what you need at no cost"
+        },
+        {
+          "n": 4,
+          "prompt": "How can members book a machine?",
+          "choices": [
+            "by telephoning the library",
+            "in person in the makerspace",
+            "through the library's app"
+          ],
+          "answer": ["B"],
+          "explanation": "Renata rejects two methods before giving the real one: 'bookings are made in person, at the little desk just inside the door of this room', and 'this room' is the makerspace itself, so the answer is B. The app (C) only shows which machines are free; it 'can't actually take bookings yet'. Phone bookings (A) were tried 'for a while' but stopped because people did not turn up.",
+          "evidence": "So for now, bookings are made in person, at the little desk just inside the door of this room."
+        },
+        {
+          "n": 5,
+          "prompt": "When does the speaker advise beginners to visit the makerspace?",
+          "choices": [
+            "at the weekend",
+            "after work on weekdays",
+            "before lunch from Monday to Friday"
+          ],
+          "answer": ["C"],
+          "explanation": "Her advice for people who are 'new to all this' is that 'weekday mornings are your best bet', and C paraphrases weekday mornings as 'before lunch from Monday to Friday'. B is tempting because both technicians work on weekday evenings, but the room is 'packed' then with people coming from work. A is wrong: Saturdays are 'just as busy' and there is no technician on Sundays.",
+          "evidence": "So if you're new to all this, weekday mornings are your best bet"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "Which rule applies to each of the following pieces of equipment? Choose FIVE answers from the box and write the correct letter, A-G, next to each piece of equipment.",
+      "optionsTitle": "Rules",
+      "options": [
+        { "key": "A", "text": "Users must not leave it unattended while it is working." },
+        { "key": "B", "text": "Users must complete an additional course first." },
+        { "key": "C", "text": "It may be used outside the library." },
+        { "key": "D", "text": "It must be reserved at least a day in advance." },
+        { "key": "E", "text": "Users must protect their eyes." },
+        { "key": "F", "text": "A technician must be present when it is used." },
+        { "key": "G", "text": "There is a limit on how often each person can use it." }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "3D printers",
+          "answer": ["G"],
+          "explanation": "Because the printers are so popular, 'each person can book a printer once a week, and no more than that': a limit on how often each person can use them (G). A is the trap. Prints take five or six hours, but Renata says 'you don't have to stand and watch them', so you can leave them unattended.",
+          "evidence": "each person can book a printer once a week, and no more than that"
+        },
+        {
+          "n": 7,
+          "prompt": "Laser cutter",
+          "answer": ["A"],
+          "explanation": "The strict rule is that 'you must never leave the laser cutter while it's running', because the material can catch fire; leaving a machine while it runs is leaving it unattended, so the answer is A. Do not choose B: she says 'You won't need any extra training for this one'.",
+          "evidence": "you must never leave the laser cutter while it's running"
+        },
+        {
+          "n": 8,
+          "prompt": "Sewing machines",
+          "answer": ["C"],
+          "explanation": "The sewing machines are 'the only machines in this room that you're allowed to take home', and you can borrow one for a week to use in your own living room, which matches C. G is a trap: the loan lasts 'up to a week', but that limits how long you keep one, not how often you can use it. D is wrong because 'you don't need to book them in advance'.",
+          "evidence": "they're the only machines in this room that you're allowed to take home"
+        },
+        {
+          "n": 9,
+          "prompt": "Soldering irons",
+          "answer": ["E"],
+          "explanation": "At the electronics bench 'safety glasses are compulsory', because drops of solder can spit up; wearing safety glasses protects your eyes, so the answer is E. F is the distractor here: people ask whether a technician must be in the room, and Renata says 'They don't'.",
+          "evidence": "So safety glasses are compulsory here, every single time"
+        },
+        {
+          "n": 10,
+          "prompt": "CNC router",
+          "answer": ["B"],
+          "explanation": "Today's induction 'doesn't cover' the router, so users 'have to come back for a separate two-hour class', which B calls an additional course. Once they have done the class, they can book it 'just like everything else', so there is no special booking rule (D).",
+          "evidence": "Anyone who wants to use it has to come back for a separate two-hour class"
+        }
+      ]
+    }
+  ]
+}

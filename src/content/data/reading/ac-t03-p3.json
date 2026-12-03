@@ -1,0 +1,204 @@
+{
+  "kind": "reading",
+  "id": "ac-t03-p3",
+  "module": "academic",
+  "test": 3,
+  "part": 3,
+  "title": "Who Owns the Past?",
+  "blurb": "Should museums send disputed treasures back to the places they came from? A critical look at the arguments on both sides.",
+  "topic": "culture",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Who Owns the Past?",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In 1897, a British military expedition seized several thousand objects, including brass plaques and carved ivory, from the royal palace of Benin City, in what is now Nigeria. Many were sold to museums in Europe and North America, where requests for their return were for decades politely declined. Then, in 2022, Germany agreed to transfer ownership of more than a thousand of them to Nigeria, and a debate that had often seemed confined to specialist journals became front-page news. It is usually presented as a contest between those who want everything taken in the colonial era sent back and those who insist that everything should stay. Both camps seem to me mistaken, and for the same reason: each assumes that a single rule can settle cases that differ enormously in their history."
+        },
+        {
+          "label": "B",
+          "text": "The case for keeping such objects rests chiefly on the idea of the 'universal museum'. Professor Henrik Lindqvist, a museum director in northern Europe, argues that when the art of many civilisations is gathered under one roof, visitors can compare cultures in a way that no national collection permits, and that the greatest works belong to humanity, not to any one state. There is something in this. Yet the 'universal' public consists largely of people who can afford to travel to a few wealthy capitals. Nor is everything on view: large museums often exhibit less than a tenth of what they hold, while the rest lies in storerooms that few people ever enter. An object kept in a basement serves humanity no better on one continent than on another."
+        },
+        {
+          "label": "C",
+          "text": "A second defence appeals to the law. Professor Kenji Watanabe, a legal scholar, points out that the main international agreement, a UNESCO convention adopted in 1970, does not apply to anything removed before it came into force. Most colonial-era acquisitions are therefore beyond the reach of the courts, and Watanabe concludes that claimants have far more to gain from patient negotiation than from litigation. As a description of the legal position this is accurate, but as a defence of the present situation it carries little moral weight, since the rules of the period were made by the very powers that did the taking. The Parthenon sculptures removed from Athens between 1801 and 1812 were taken under a permit said to have come from the city's Ottoman rulers; whatever that document allowed, and its terms are still disputed, it hardly expressed the wishes of the Athenians."
+        },
+        {
+          "label": "D",
+          "text": "The most serious argument for return starts from what the objects are. Dr Adaeze Okonkwo, an art historian at a West African university, observes that many were never intended as 'art' in the gallery sense. The Benin plaques, for instance, recorded the history of a royal court. To remove them, she says, was to carry off a people's archive, so that young West Africans must now travel abroad to study their own past. By one widely quoted estimate, some 90 per cent of sub-Saharan Africa's material heritage is held outside the continent. The figure is impossible to verify, but even if it were halved the imbalance would be startling. Okonkwo's reasoning is persuasive because it replaces the language of property with that of relationship: the issue is less who holds title to an object than who has been cut off from it."
+        },
+        {
+          "label": "E",
+          "text": "Opponents often reply that countries of origin cannot look after what they are asking for. Dr Mariana Quispe, a Peruvian archaeologist who studies returned collections, regards this objection as circular: governments are unlikely to pay for galleries that have nothing to put in them, whereas the prospect of a major return tends to attract funding. The museum that opened at the foot of the Acropolis in 2009 was built partly to answer this very criticism. Yet Quispe also warns that handing an object to a national museum in a distant capital is not the same as restoring it to the community that made it: a transfer between governments may leave the makers' descendants no closer to it than before. This is a complication that campaigners have been slow to acknowledge."
+        },
+        {
+          "label": "F",
+          "text": "Between outright return and outright refusal lie various compromises. Lindqvist favours long-term loans, under which objects would travel home while remaining the lender's property. Okonkwo will have none of this: to accept a loan, she argues, is to recognise the lender as the rightful owner, which is the very point in dispute. Others recommend high-quality replicas, though it is revealing that the institutions proposing them rarely offer to keep the copies and send the originals home. As for the fear that a single return will lead to emptied galleries, it is, I think, exaggerated. Watanabe observes that the claims actually submitted concern a tiny proportion of museum holdings, and experience so far bears him out."
+        },
+        {
+          "label": "G",
+          "text": "None of this yields a simple formula. What matters most, I would suggest, is how an object came to leave its place of origin: something seized in war, or taken from people with no power to refuse, stands on quite different ground from something bought in an open market or received as a gift. Where the circumstances are unknown, it seems reasonable that the institution holding the object, which has the records and resources to investigate, should be the one required to show that it was fairly obtained, not the claimant to show that it was not. The question 'Who owns the past?' might then give way to a better one: how can objects move, in more than one direction, between the descendants of their makers and everyone else who wishes to learn from them?"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "In paragraph A, the writer criticises both sides in the debate for",
+          "choices": [
+            "building their arguments on one well-known collection.",
+            "supposing that one principle will fit very dissimilar situations.",
+            "carrying on their discussion mainly in specialist publications.",
+            "paying too little attention to what has happened since 2022."
+          ],
+          "answer": ["B"],
+          "explanation": "The answer is in the last sentence of paragraph A, where the writer says both camps are mistaken 'for the same reason'. 'A single rule' becomes 'one principle', and 'cases that differ enormously in their history' becomes 'very dissimilar situations'. Option C is tempting because specialist journals are mentioned, but the writer refers to them only to describe how the debate used to look, not as a fault of either camp.",
+          "evidence": "each assumes that a single rule can settle cases that differ enormously in their history"
+        },
+        {
+          "n": 2,
+          "prompt": "The writer mentions museum storerooms in order to",
+          "choices": [
+            "suggest that large museums cannot take proper care of everything they own.",
+            "explain why most visitors find it difficult to compare different cultures.",
+            "propose that objects which are never exhibited should be returned first.",
+            "show that many objects are not in fact seen by the public said to benefit."
+          ],
+          "answer": ["D"],
+          "explanation": "In paragraph B, after reporting Lindqvist's claim that the greatest works 'belong to humanity', the writer adds that not everything is 'on view' and that most holdings lie in storerooms 'that few people ever enter'. The point is that an unseen object benefits nobody, wherever it is kept, so D is correct. Option C goes further than the text: the writer never proposes that stored objects should be the first to go back.",
+          "evidence": "An object kept in a basement serves humanity no better on one continent than on another."
+        },
+        {
+          "n": 3,
+          "prompt": "What is the writer's view of Watanabe's account of the legal position?",
+          "choices": [
+            "It is correct as far as it goes but leaves the ethical question unanswered.",
+            "It underestimates how much claimants could achieve through the courts.",
+            "It is weakened by the continuing disagreement over a particular document.",
+            "It has been made out of date by changes in the law since 1970."
+          ],
+          "answer": ["A"],
+          "explanation": "In paragraph C the writer calls Watanabe's summary 'accurate' as 'a description of the legal position', which matches 'correct as far as it goes', and then says it 'carries little moral weight', so the ethical question stays open. Option B cannot be right, because the writer accepts the legal account as 'accurate' rather than questioning it. Option C is tempting because a disputed permit is mentioned, but the writer says the point holds 'whatever that document allowed'.",
+          "evidence": "As a description of the legal position this is accurate, but as a defence of the present situation it carries little moral weight"
+        },
+        {
+          "n": 4,
+          "prompt": "What does the writer recommend when it is unclear how an object was acquired?",
+          "choices": [
+            "The object should be treated like something that was bought or given freely.",
+            "The claimant should be allowed to examine the records kept by the museum.",
+            "The museum holding the object should have to prove it was acquired properly.",
+            "The object should be sent back until more is known about its early history."
+          ],
+          "answer": ["C"],
+          "explanation": "Paragraph G deals with cases where 'the circumstances are unknown'. The writer thinks 'the institution holding the object' should be 'required to show that it was fairly obtained', which option C paraphrases as having to prove it was 'acquired properly'. Option B is tempting because the museum's 'records' are mentioned, but they are given as the reason the museum should do the investigating, not as something to be opened to claimants.",
+          "evidence": "should be the one required to show that it was fairly obtained, not the claimant to show that it was not"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the views of the writer in the passage? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "The argument in favour of the universal museum is entirely without merit.",
+          "answer": ["NO"],
+          "explanation": "Straight after summarising the case for the universal museum in paragraph B, the writer concedes 'There is something in this', meaning that the argument has some value. The criticisms that follow limit the argument but do not withdraw this concession. 'Entirely without merit' therefore contradicts the writer's view.",
+          "evidence": "There is something in this."
+        },
+        {
+          "n": 6,
+          "prompt": "The share of African heritage held abroad would be striking even if the commonly cited figure were far too high.",
+          "answer": ["YES"],
+          "explanation": "In paragraph D the writer admits that the 90 per cent estimate 'is impossible to verify' but adds that 'even if it were halved the imbalance would be startling'. 'Halved' corresponds to the figure being 'far too high', and 'startling' is paraphrased as 'striking'. The statement matches the writer's opinion.",
+          "evidence": "The figure is impossible to verify, but even if it were halved the imbalance would be startling."
+        },
+        {
+          "n": 7,
+          "prompt": "Objects that have been sent back are seen by more people than when they were held abroad.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph B discusses who is able to visit the great museums, and paragraph E says Quispe 'studies returned collections', so the topic feels familiar. However, the writer never compares the number of people who see an object before and after its return. Quispe's warning that descendants may be 'no closer' to a returned object is about who gains access, not about visitor numbers, so it does not make the answer NO either."
+        },
+        {
+          "n": 8,
+          "prompt": "Those campaigning for return have given proper attention to the question of who inside a country should receive an object.",
+          "answer": ["NO"],
+          "explanation": "At the end of paragraph E, after Quispe's warning that a transfer between governments may not help the makers' descendants, the writer comments that campaigners 'have been slow to acknowledge' this complication. Being slow even to recognise a problem is the opposite of giving it proper attention, so the statement contradicts the writer.",
+          "evidence": "This is a complication that campaigners have been slow to acknowledge."
+        },
+        {
+          "n": 9,
+          "prompt": "Worries that returning objects will leave museums empty are out of proportion to the real risk.",
+          "answer": ["YES"],
+          "explanation": "In paragraph F the writer says the fear of 'emptied galleries' is, 'I think, exaggerated', and backs this up with Watanabe's observation that claims concern only 'a tiny proportion of museum holdings'. 'Exaggerated' is paraphrased as 'out of proportion to the real risk'. The words 'I think' show that this is the writer's own opinion, not just a reported one.",
+          "evidence": "As for the fear that a single return will lead to emptied galleries, it is, I think, exaggerated."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of commentators below. Match each statement with the correct commentator, A, B, C or D. You may use any letter more than once.",
+      "optionsTitle": "List of Commentators",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Henrik Lindqvist" },
+        { "key": "B", "text": "Kenji Watanabe" },
+        { "key": "C", "text": "Adaeze Okonkwo" },
+        { "key": "D", "text": "Mariana Quispe" }
+      ],
+      "items": [
+        {
+          "n": 10,
+          "prompt": "People who want objects returned will achieve more through discussion than by going to court.",
+          "answer": ["B"],
+          "explanation": "Paragraph C gives Watanabe's conclusion that 'claimants have far more to gain from patient negotiation than from litigation'. 'Claimants' are the people who want objects returned, 'negotiation' is discussion and 'litigation' means taking legal action. Lindqvist's loans are also a kind of agreement, but he never compares talking with going to court.",
+          "evidence": "claimants have far more to gain from patient negotiation than from litigation"
+        },
+        {
+          "n": 11,
+          "prompt": "Many of the objects under discussion were not originally made to be displayed and admired.",
+          "answer": ["C"],
+          "explanation": "In paragraph D, Okonkwo observes that many objects 'were never intended' as art 'in the gallery sense'. Art in that sense is something made to be displayed and admired, and the Benin plaques, which recorded a court's history, are her example. Lindqvist is the tempting wrong answer because he talks about 'the art of many civilisations', but he simply assumes the objects are art.",
+          "evidence": "many were never intended as 'art' in the gallery sense"
+        },
+        {
+          "n": 12,
+          "prompt": "Money for suitable buildings is more likely to be found once a significant return is expected.",
+          "answer": ["D"],
+          "explanation": "Quispe, in paragraph E, answers the claim that countries of origin cannot care for objects by noting that 'the prospect of a major return tends to attract funding'. 'Prospect' matches 'is expected', 'major' matches 'significant' and 'funding' is money. No other commentator says anything about how museums are paid for.",
+          "evidence": "the prospect of a major return tends to attract funding"
+        },
+        {
+          "n": 13,
+          "prompt": "Bringing the work of many societies together in one place offers an insight that separate collections cannot.",
+          "answer": ["A"],
+          "explanation": "In paragraph B, Lindqvist argues that when art from many civilisations is 'gathered under one roof', visitors can 'compare cultures in a way that no national collection permits'. 'Under one roof' is 'together in one place', and the comparison that national collections do not allow is the 'insight that separate collections cannot' offer. This is the heart of his case for the universal museum.",
+          "evidence": "visitors can compare cultures in a way that no national collection permits"
+        },
+        {
+          "n": 14,
+          "prompt": "One suggested compromise should be refused because of what agreeing to it would imply.",
+          "answer": ["C"],
+          "explanation": "The compromise is the long-term loan described in paragraph F. Okonkwo 'will have none of this' (she refuses it) because accepting a loan means recognising 'the lender as the rightful owner', which is what agreeing to it 'would imply'. Do not choose Lindqvist: he is the person who proposes loans, not the one who rejects them. The letter C is used twice in this set, which the instructions allow.",
+          "evidence": "to accept a loan, she argues, is to recognise the lender as the rightful owner"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "plaque", "meaning": "a flat piece of metal or stone decorated with figures or writing" },
+    { "term": "Ottoman", "meaning": "belonging to the empire, based in what is now Turkey, that once ruled much of south-eastern Europe and the Middle East" },
+    { "term": "title", "meaning": "(in law) the right to own something" }
+  ]
+}

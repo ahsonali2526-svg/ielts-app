@@ -1,0 +1,701 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-table-01",
+  "items": [
+    {
+      "id": "t1-table-1",
+      "visualType": "table",
+      "topic": "technology",
+      "title": "Enrolment and completion on six online courses",
+      "prompt": "The table below shows the number of people who enrolled on six online courses offered by an adult education college in 2025, the percentage of learners who completed each course and the average rating that learners gave it.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "Online courses at an adult education college, 2025",
+          "columns": [
+            "Course",
+            "Learners enrolled",
+            "Completion rate (%)",
+            "Average rating (out of 5)"
+          ],
+          "rows": [
+            [
+              "Spanish for beginners",
+              3950,
+              18,
+              3.9
+            ],
+            [
+              "Web design",
+              2760,
+              42,
+              4.6
+            ],
+            [
+              "Digital photography",
+              2480,
+              31,
+              4.2
+            ],
+            [
+              "First aid",
+              1540,
+              88,
+              4.8
+            ],
+            [
+              "Bookkeeping",
+              1120,
+              64,
+              4.5
+            ],
+            [
+              "Creative writing",
+              860,
+              57,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Popularity and completion pull in opposite directions: the three biggest courses all have completion rates below 50%, the three smallest all above 50%. Spanish is the most popular but least completed; first aid is the most completed and best rated.",
+        "keyFeatures": [
+          "Spanish for beginners: 3,950 learners, the highest total, but only 18% completion and the lowest rating (3.9).",
+          "Web design (2,760) and digital photography (2,480) are the next largest, with completion rates of 42% and 31%; web design has the second-highest rating (4.6).",
+          "First aid: 1,540 learners, 88% completion and the top rating of 4.8.",
+          "Bookkeeping (1,120, 64%) and creative writing (860, 57%) are small courses with completion rates well above those of the large ones.",
+          "Ratings cover a narrow range, from 3.9 to 4.8, so they are worth only a brief mention."
+        ],
+        "grouping": "Split the six courses by size. Put the three large courses (Spanish, web design, photography) with their low completion rates in the first detail paragraph, and the three small courses with their high completion rates in the second, adding ratings where they stand out."
+      },
+      "modelAnswer": "The table compares six online courses offered by an adult education college in 2025 in terms of how many people enrolled, what proportion went on to finish and how highly learners rated each one.\n\nOverall, the courses that attracted the most learners were the least likely to be completed. Spanish for beginners was the most popular but had by far the lowest completion rate, whereas first aid was finished by the greatest share of its learners and was also the best rated.\n\nSpanish for beginners drew 3,950 enrolments, well ahead of web design (2,760) and digital photography (2,480). However, fewer than one in five Spanish learners (18%) completed the course, and only 31% of photography students did so. Web design fared somewhat better, with 42% finishing, and it earned the second-highest rating, 4.6 out of 5.\n\nThe three smaller courses, by contrast, all had completion rates above 50%. First aid, with 1,540 learners, was completed by 88% of them and scored 4.8. Bookkeeping (1,120 learners) and creative writing (860) followed at 64% and 57% respectively. Ratings varied relatively little overall, the lowest being 3.9 for Spanish.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "in terms of how many people enrolled, what proportion went on to finish and how highly learners rated each one",
+          "why": "The introduction turns the three column headings into 'wh-' clauses instead of copying the rubric word for word."
+        },
+        {
+          "phrase": "the courses that attracted the most learners were the least likely to be completed",
+          "why": "A strong table overview: it states how two columns relate to each other without quoting a single figure."
+        },
+        {
+          "phrase": "well ahead of web design (2,760) and digital photography (2,480)",
+          "why": "Putting the supporting figures in brackets keeps the sentence readable while still giving exact data."
+        },
+        {
+          "phrase": "fewer than one in five Spanish learners (18%)",
+          "why": "A fraction paraphrase makes the percentage feel concrete, and the bracketed figure keeps it accurate."
+        },
+        {
+          "phrase": "Web design fared somewhat better",
+          "why": "'Fare' is a precise verb for comparing results, and 'somewhat' signals a moderate rather than a dramatic difference."
+        },
+        {
+          "phrase": "The three smaller courses, by contrast, all had completion rates above 50%",
+          "why": "The topic sentence groups three rows under one shared feature, which is the key to organising a table report."
+        },
+        {
+          "phrase": "followed at 64% and 57% respectively",
+          "why": "'Respectively' matches the two figures to the two courses just named, in the same order."
+        },
+        {
+          "phrase": "Ratings varied relatively little overall, the lowest being 3.9 for Spanish",
+          "why": "A participle clause ('the lowest being ...') adds a supporting detail without starting a new sentence."
+        }
+      ],
+      "tips": [
+        "Before writing, find the highest and lowest value in every column. Here that quickly shows Spanish (most learners, lowest completion and rating) and first aid (highest completion and rating).",
+        "Look for a relationship between columns. The most reportable point in this table is that the large courses have low completion rates and the small courses have high ones.",
+        "Not every column deserves equal space. The ratings fall within a narrow band, so a sentence or two is enough; spend most of your words on enrolment and completion.",
+        "The data describe a single year that has finished, so use the past simple throughout ('drew', 'was completed', 'scored') and avoid trend verbs such as 'increased', since nothing changes over time here."
+      ]
+    },
+    {
+      "id": "t1-table-2",
+      "visualType": "table",
+      "topic": "work",
+      "title": "How employed men and women spend a working day",
+      "prompt": "The table below shows the average number of hours that employed men and women in one country spent on seven activities on a typical working day in 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "Average time spent on activities on a working day by employed men and women, 2022 (hours)",
+          "columns": [
+            "Activity",
+            "Men",
+            "Women"
+          ],
+          "rows": [
+            [
+              "Paid work",
+              7.8,
+              6.9
+            ],
+            [
+              "Commuting",
+              0.9,
+              0.5
+            ],
+            [
+              "Housework and cooking",
+              1.4,
+              2.6
+            ],
+            [
+              "Caring for family members",
+              0.6,
+              1.1
+            ],
+            [
+              "Leisure",
+              3.9,
+              3.1
+            ],
+            [
+              "Eating and personal care",
+              2.0,
+              2.2
+            ],
+            [
+              "Sleep",
+              7.4,
+              7.6
+            ]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Paid work and sleep fill well over half of the day for both sexes. Men spend longer on their jobs, on commuting and on leisure, while women do much more unpaid work at home.",
+        "keyFeatures": [
+          "Paid work: men 7.8 hours, women 6.9. Commuting: 0.9 against 0.5, so almost twice as long for men.",
+          "Leisure: men 3.9 hours, women 3.1.",
+          "Housework and cooking: women 2.6 hours, nearly double the 1.4 for men. Caring for family members: 1.1 against 0.6.",
+          "Sleep (7.4 and 7.6) and eating and personal care (2.0 and 2.2) are almost the same for both groups."
+        ],
+        "grouping": "Group the activities by who spends longer on them, not in table order. First detail paragraph: the three where men lead (paid work, commuting, leisure). Second: the two where women lead (housework, caring), ending with the two categories that are nearly equal."
+      },
+      "modelAnswer": "The table sets out how employed men and women in one country divided a typical working day in 2022 among seven activities, with the figures shown as average hours.\n\nWhat stands out is that paid work and sleep together filled well over half of the day for both sexes. Beyond this, men devoted more time to their jobs, to commuting and to leisure, whereas women did considerably more unpaid work in the home.\n\nMen spent an average of 7.8 hours in paid employment, compared with 6.9 hours for women, and their journeys to and from work took almost twice as long (0.9 hours as against 0.5). They also had more free time, with 3.9 hours of leisure to women's 3.1.\n\nThe reverse was true of domestic responsibilities. Women spent 2.6 hours on housework and cooking, nearly double the 1.4 hours recorded for men, and 1.1 hours caring for family members, a task to which men gave only 0.6 hours. In the two remaining categories the sexes were almost level: women slept for 7.6 hours and men for 7.4, while eating and personal care took 2.2 hours for women and 2.0 for men.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "divided a typical working day in 2022 among seven activities",
+          "why": "Paraphrases 'time spent on activities' with a fresh verb ('divided ... among') and counts the categories, which shows the whole table has been read."
+        },
+        {
+          "phrase": "paid work and sleep together filled well over half of the day for both sexes",
+          "why": "Combining the two largest rows produces an overview point that is true of both columns, and it needs no exact figure."
+        },
+        {
+          "phrase": "took almost twice as long (0.9 hours as against 0.5)",
+          "why": "The comparison comes first and the evidence follows in brackets. 'As against' is a useful alternative to 'compared with'."
+        },
+        {
+          "phrase": "with 3.9 hours of leisure to women's 3.1",
+          "why": "The pattern 'X to someone's Y' sets two figures side by side very economically."
+        },
+        {
+          "phrase": "The reverse was true of domestic responsibilities",
+          "why": "A topic sentence that signals the contrast and gathers two rows (housework and caring) under one label, so the reader knows why a new paragraph has begun."
+        },
+        {
+          "phrase": "nearly double the 1.4 hours recorded for men",
+          "why": "'Nearly double' is accurate for 2.6 against 1.4, and 'recorded for' avoids repeating 'spent'."
+        },
+        {
+          "phrase": "the sexes were almost level",
+          "why": "Similarities are features too. One short clause covers both rows where the difference is negligible."
+        }
+      ],
+      "tips": [
+        "There is only one year here, so there are no trends to describe. Every sentence should compare men with women in the past simple; verbs such as 'rose' and 'fell' would be wrong.",
+        "Do not work through the table from top to bottom. Sort the seven rows into 'men spent longer', 'women spent longer' and 'about the same', and those groups become your paragraphs.",
+        "Give small differences fewer words than large ones. Sleep and personal care differ by only 0.2 hours each, so a single sentence is enough for both.",
+        "Vary the language of comparison: 'compared with', 'as against', 'nearly double', 'the reverse was true', 'almost level'. Using 'more than' in every sentence holds back your Lexical Resource score."
+      ]
+    },
+    {
+      "id": "t1-table-3",
+      "visualType": "table",
+      "topic": "food",
+      "title": "Coffee and tea consumption in five countries",
+      "prompt": "The tables below show the average amount of coffee and tea consumed per person in five countries in 2000, 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "Coffee consumption per person (kg per year)",
+          "columns": [
+            "Country",
+            "2000",
+            "2010",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Country A",
+              9.2,
+              9.6,
+              9.8
+            ],
+            [
+              "Country B",
+              5.4,
+              6.1,
+              6.9
+            ],
+            [
+              "Country C",
+              1.6,
+              2.4,
+              3.5
+            ],
+            [
+              "Country D",
+              0.4,
+              0.9,
+              1.8
+            ],
+            [
+              "Country E",
+              4.8,
+              4.5,
+              4.1
+            ]
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Tea consumption per person (kg per year)",
+          "columns": [
+            "Country",
+            "2000",
+            "2010",
+            "2020"
+          ],
+          "rows": [
+            [
+              "Country A",
+              0.3,
+              0.3,
+              0.4
+            ],
+            [
+              "Country B",
+              0.8,
+              0.7,
+              0.6
+            ],
+            [
+              "Country C",
+              2.9,
+              2.6,
+              2.2
+            ],
+            [
+              "Country D",
+              1.9,
+              2.0,
+              2.1
+            ],
+            [
+              "Country E",
+              0.5,
+              0.9,
+              1.4
+            ]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Coffee consumption rose in every country except E, while tea shows no single pattern. By 2020 coffee is the more heavily consumed drink everywhere except Country D.",
+        "keyFeatures": [
+          "Country A is the biggest coffee consumer throughout (9.2 to 9.8 kg); Country B is second (5.4 to 6.9 kg).",
+          "Coffee grew fastest where it started lowest: Country C more than doubles (1.6 to 3.5 kg) and Country D rises more than fourfold (0.4 to 1.8 kg).",
+          "Country E is the exception: coffee falls (4.8 to 4.1 kg) while tea almost trebles (0.5 to 1.4 kg).",
+          "Country C drinks the most tea, but the figure falls from 2.9 to 2.2 kg, so coffee overtakes tea there between 2010 and 2020.",
+          "Country D is the only place where tea still leads in 2020 (2.1 kg against 1.8 kg); tea in Countries A and B never exceeds 0.8 kg."
+        ],
+        "grouping": "One detail paragraph for each table. Coffee first: the two big consumers, then the two fast growers, then the fall in Country E. Tea second: the decline in Country C and the crossover with coffee, then Countries D and E, with A and B covered in one short sentence."
+      },
+      "modelAnswer": "The tables show how much coffee and tea, in kilograms, the average person in five countries (A to E) consumed per year in 2000, 2010 and 2020.\n\nIt is evident that coffee consumption rose in every country except E, whereas tea followed no single pattern. By 2020, coffee was the more heavily consumed of the two drinks everywhere except Country D.\n\nCountry A was the leading coffee consumer throughout, its figure edging up from 9.2 to 9.8 kg, while Country B's climbed from 5.4 to 6.9 kg. The fastest growth, however, came where coffee had been least popular: consumption more than doubled in Country C, from 1.6 to 3.5 kg, and rose more than fourfold in Country D, from 0.4 to 1.8 kg. Only in Country E did it fall, from 4.8 to 4.1 kg.\n\nTea was most popular in Country C, but it declined steadily there, from 2.9 to 2.2 kg, so that by 2020 coffee had overtaken it. In Country D, tea intake rose slightly to 2.1 kg and was still narrowly ahead of coffee, while in Country E the figure almost trebled, from 0.5 to 1.4 kg. Elsewhere, tea consumption never exceeded 0.8 kg.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "tea followed no single pattern",
+          "why": "When one set of figures has no clear direction, say so in the overview. It is more accurate than forcing a trend that is not there."
+        },
+        {
+          "phrase": "everywhere except Country D",
+          "why": "Naming the one exception lets a single sentence summarise all five countries truthfully."
+        },
+        {
+          "phrase": "its figure edging up from 9.2 to 9.8 kg",
+          "why": "'Edge up' is the right verb for a very small rise, and the participle clause adds the data without starting a new sentence."
+        },
+        {
+          "phrase": "came where coffee had been least popular",
+          "why": "Links the rate of growth to the starting level, which is analysis and not just description. The past perfect places 'least popular' before the growth."
+        },
+        {
+          "phrase": "rose more than fourfold",
+          "why": "'Fourfold' expresses a multiple in one word and shows that a rise of only 1.4 kg was in fact the fastest in the table."
+        },
+        {
+          "phrase": "Only in Country E did it fall",
+          "why": "Inversion after 'only' is an advanced structure, and here it does real work by spotlighting the exception."
+        },
+        {
+          "phrase": "so that by 2020 coffee had overtaken it",
+          "why": "'By' with the past perfect is the standard way to report a crossover that was complete at the final date."
+        },
+        {
+          "phrase": "the figure almost trebled, from 0.5 to 1.4 kg",
+          "why": "'Treble' is a common British alternative to 'triple', and 'almost' is accurate for a change from 0.5 to 1.4. 'The figure' also avoids a third 'tea consumption' in the same paragraph."
+        }
+      ],
+      "tips": [
+        "Thirty figures will not fit into a report of this length. For each country give the first and last year, and bring in 2010 only when it adds something, such as a change of direction (there is none in this data) or the timing of a crossover: coffee in Country C was still behind tea in 2010.",
+        "With two tables, look for a link between them. The best point here is Country C, where coffee starts below tea and finishes above it, and you can only see that by comparing the tables.",
+        "Measure the speed of change, not just its size. Coffee in Country D gains only 1.4 kg, but that is more than a fourfold increase, the fastest growth in either table.",
+        "There are three points in time, so trend language ('climbed', 'declined steadily', 'almost trebled') is appropriate here, unlike in a table for a single year."
+      ]
+    },
+    {
+      "id": "t1-table-4",
+      "visualType": "table",
+      "topic": "travel",
+      "title": "Tourist arrivals and tourism income at five destinations",
+      "prompt": "The table below shows the number of international tourists who visited five holiday destinations and the income each destination earned from tourism in 2012 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "International tourist arrivals and tourism income, 2012 and 2022",
+          "columns": [
+            "Destination",
+            "Arrivals 2012 (millions)",
+            "Arrivals 2022 (millions)",
+            "Income 2012 (US$ billions)",
+            "Income 2022 (US$ billions)"
+          ],
+          "rows": [
+            [
+              "Altaverde",
+              5.2,
+              10.4,
+              3.1,
+              5.7
+            ],
+            [
+              "Kalu Bay",
+              3.6,
+              2.7,
+              2.2,
+              1.5
+            ],
+            [
+              "Marenza",
+              8.4,
+              9.1,
+              6.3,
+              7.0
+            ],
+            [
+              "Sundari Islands",
+              1.1,
+              1.6,
+              2.9,
+              6.4
+            ],
+            [
+              "Thornhaven",
+              2.3,
+              4.0,
+              1.2,
+              2.4
+            ]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Four of the five destinations had more visitors and a higher income in 2022 than in 2012; Kalu Bay declined on both. Visitor numbers and income do not always match.",
+        "keyFeatures": [
+          "Marenza led on both measures in 2012 (8.4 million, $6.3 billion) and still earned the most in 2022 ($7.0 billion), but its 9.1 million arrivals were no longer the highest.",
+          "Arrivals in Altaverde doubled from 5.2 to 10.4 million, making it the most visited destination in 2022.",
+          "Thornhaven: arrivals up from 2.3 to 4.0 million, and income doubled from $1.2 billion to $2.4 billion.",
+          "Sundari Islands: the fewest visitors in both years (1.1 and 1.6 million), but income more than doubled from $2.9 billion to $6.4 billion, passing Altaverde's $5.7 billion.",
+          "Kalu Bay is the exception: arrivals fell by a quarter (3.6 to 2.7 million) and income from $2.2 billion to $1.5 billion."
+        ],
+        "grouping": "First detail paragraph: the destinations that grew in the expected way (Marenza, Altaverde, Thornhaven), built around the change of leader for arrivals. Second: the two unusual cases, the Sundari Islands (few visitors, high income) and Kalu Bay (decline)."
+      },
+      "modelAnswer": "The table records how many international visitors five holiday destinations received in 2012 and 2022, along with the income that tourism generated for each.\n\nTaken as a whole, the figures point to growth: four of the five destinations attracted more tourists and earned more from them in 2022 than a decade earlier, Kalu Bay being the sole exception. Visitor numbers and income did not always go hand in hand, however.\n\nIn 2012 Marenza led on both measures, with 8.4 million arrivals and earnings of $6.3 billion. Ten years later its income, at $7.0 billion, was still the highest, but with 9.1 million visitors it had been overtaken by Altaverde, whose arrivals doubled from 5.2 to 10.4 million. Thornhaven also grew rapidly, its visitors rising from 2.3 to 4.0 million and its revenue from $1.2 billion to $2.4 billion.\n\nThe Sundari Islands were a special case. Although they welcomed the fewest tourists in both years (1.1 and then 1.6 million), their income more than doubled, from $2.9 billion to $6.4 billion, overtaking Altaverde's $5.7 billion. Kalu Bay, meanwhile, lost a quarter of its visitors (down from 3.6 to 2.7 million), and its earnings dropped from $2.2 billion to $1.5 billion.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "along with the income that tourism generated for each",
+          "why": "Rewords 'the income each destination earned from tourism' by changing the subject of the clause, a simple and reliable paraphrasing technique."
+        },
+        {
+          "phrase": "the figures point to growth",
+          "why": "States the dominant trend in five words before any detail is given, which is exactly what an overview is for."
+        },
+        {
+          "phrase": "Kalu Bay being the sole exception",
+          "why": "A participle clause tucks the exception into the same sentence as the general trend, so the overview covers all five rows."
+        },
+        {
+          "phrase": "did not always go hand in hand",
+          "why": "Tells the reader that the two halves of the table are related but not perfectly, which prepares the ground for the Sundari Islands."
+        },
+        {
+          "phrase": "led on both measures",
+          "why": "'Measures' is a neat cover term for 'arrivals and income' and avoids repeating both nouns."
+        },
+        {
+          "phrase": "it had been overtaken by Altaverde, whose arrivals doubled from 5.2 to 10.4 million",
+          "why": "Reports the change of leader with a passive past perfect and adds the cause in a relative clause: two ideas, one well-controlled sentence."
+        },
+        {
+          "phrase": "Although they welcomed the fewest tourists in both years",
+          "why": "A concession clause sets up the surprising contrast between low visitor numbers and high income."
+        },
+        {
+          "phrase": "lost a quarter of its visitors",
+          "why": "A fraction (3.6 down to 2.7 million is exactly 25%) tells the reader more than the raw figures alone."
+        }
+      ],
+      "tips": [
+        "Keep the two units apart: arrivals are in millions of people and income is in billions of dollars. Writing '6.3 million dollars' or '8.4 billion visitors' is a factual error that costs marks.",
+        "Before you write, compare 2012 with 2022 for each destination and note which figures doubled, which barely moved and which fell. 'Doubled' and 'a quarter' say more than a list of raw numbers.",
+        "Check whether the ranking changes. Marenza is first for arrivals in 2012 but second in 2022, and a change of leader is always worth a sentence.",
+        "Do not explain why the Sundari Islands earn so much from so few visitors. The table gives no reasons, so report the contrast and move on."
+      ]
+    },
+    {
+      "id": "t1-table-5",
+      "visualType": "table",
+      "topic": "education",
+      "title": "Literacy and secondary enrolment by region, 2000 and 2020",
+      "prompt": "The table below shows the adult literacy rate and the percentage of children of secondary-school age who were enrolled in school in five regions of one country in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "Adult literacy and secondary-school enrolment by region, 2000 and 2020 (%)",
+          "columns": [
+            "Region",
+            "Literacy 2000",
+            "Literacy 2020",
+            "Enrolment 2000",
+            "Enrolment 2020"
+          ],
+          "rows": [
+            [
+              "Capital",
+              91,
+              97,
+              78,
+              94
+            ],
+            [
+              "Coastal",
+              82,
+              93,
+              64,
+              88
+            ],
+            [
+              "Central",
+              70,
+              88,
+              49,
+              81
+            ],
+            [
+              "Northern",
+              54,
+              79,
+              31,
+              72
+            ],
+            [
+              "Highland",
+              48,
+              62,
+              27,
+              41
+            ]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Every region improved on both measures, and the regions that started low tended to gain most. The Highland region is the exception: it improved slowly and by 2020 was well behind every other region.",
+        "keyFeatures": [
+          "The Capital is highest in both years: literacy 91% to 97%, enrolment 78% to 94%. The Coastal region is close behind, reaching 93% and 88%.",
+          "Central region: enrolment up from 49% to 81%.",
+          "Northern region: the biggest gains. Enrolment more than doubled (31% to 72%) and literacy rose by 25 percentage points (54% to 79%).",
+          "Highland region: close to the Northern region in 2000 (48% and 27%) but only 62% and 41% in 2020, the one region with under half of its children enrolled."
+        ],
+        "grouping": "Work down the table from strongest to weakest. First detail paragraph: the Capital and the Coastal region (high figures, modest gains), then the Central and Northern regions (large gains). Second: the Highland region on its own, measured against where the Northern region started."
+      },
+      "modelAnswer": "Two measures of educational progress in five regions of one country are given in the table for 2000 and 2020: the proportion of adults who could read and write, and the share of secondary-age children enrolled in school.\n\nIn general, the picture is one of progress: every region improved on both measures, and the gains tended to be greatest where the starting point had been low. The exception was the Highland region, which advanced slowly and was left well behind the rest.\n\nThe Capital led in both years, with literacy rising from 91% to 97% and enrolment from 78% to 94%. The Coastal region followed a similar path, reaching 93% and 88% respectively. The largest gains came further down the table: in the Central region enrolment jumped from 49% to 81%, while in the Northern region it more than doubled, from 31% to 72%, and literacy climbed by 25 percentage points to 79%.\n\nIn 2000 the Highland region trailed the Northern one only slightly, at 48% for literacy and 27% for enrolment. By 2020, however, its literacy rate stood at just 62%, and at 41% it was the only region where fewer than half of secondary-age children were in school.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "the proportion of adults who could read and write",
+          "why": "Defines 'literacy rate' in plain words. Explaining a technical term is one of the most convincing ways to paraphrase the question."
+        },
+        {
+          "phrase": "the gains tended to be greatest where the starting point had been low",
+          "why": "An overview that describes the shape of the change (weaker regions catching up), which is more insightful than 'all figures increased'. 'Tended to' leaves room for the exception that follows."
+        },
+        {
+          "phrase": "was left well behind the rest",
+          "why": "Sums up the exception in the overview without figures; the detail is saved for the final paragraph."
+        },
+        {
+          "phrase": "followed a similar path, reaching 93% and 88% respectively",
+          "why": "A region with no surprises is summarised by its end points only, which saves words for the regions that matter more."
+        },
+        {
+          "phrase": "it more than doubled, from 31% to 72%",
+          "why": "The multiple gives the scale of the change and the figures in apposition prove it."
+        },
+        {
+          "phrase": "climbed by 25 percentage points to 79%",
+          "why": "'Percentage points' is the correct term for the difference between two percentages (54% and 79%). Writing '25 per cent' here would be a factual mistake."
+        },
+        {
+          "phrase": "trailed the Northern one only slightly",
+          "why": "'Trail' is a precise verb for being behind in a ranking. Showing how close the two regions were in 2000 makes the gap in 2020 more striking, and 'one' replaces 'region' to avoid repetition."
+        },
+        {
+          "phrase": "it was the only region where fewer than half of secondary-age children were in school",
+          "why": "Interprets 41% for the reader ('fewer than half') and ranks it ('the only region') in a single clause."
+        }
+      ],
+      "tips": [
+        "When a percentage changes, describe the difference in 'percentage points'. Literacy in the Northern region went from 54% to 79%: that is 25 percentage points, not 25 per cent.",
+        "Look at the gaps between regions as well as the figures themselves. Most regions were catching up with the Capital, which is why the slow progress of the Highland region is the feature to single out.",
+        "Twenty figures is too many to report. Give both years for the highest region, the biggest riser and the weakest region, and keep the others brief: the Coastal region needs only its 2020 figures.",
+        "Keep the two indicators distinct. Literacy describes adults and enrolment describes children, so do not write that 'literacy and enrolment of children' rose."
+      ]
+    },
+    {
+      "id": "t1-table-6",
+      "visualType": "table",
+      "topic": "cities",
+      "title": "Residents' satisfaction with six city services",
+      "prompt": "The table below shows the results of a survey carried out in one city in 2024, in which residents were asked how satisfied they were with six local services.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "Residents' satisfaction with city services, 2024 (% of respondents)",
+          "columns": [
+            "Service",
+            "Very satisfied",
+            "Fairly satisfied",
+            "Dissatisfied",
+            "No opinion"
+          ],
+          "rows": [
+            [
+              "Parks and green spaces",
+              46,
+              38,
+              9,
+              7
+            ],
+            [
+              "Public libraries",
+              41,
+              30,
+              6,
+              23
+            ],
+            [
+              "Waste collection",
+              34,
+              44,
+              19,
+              3
+            ],
+            [
+              "Street lighting",
+              20,
+              52,
+              22,
+              6
+            ],
+            [
+              "Public transport",
+              15,
+              33,
+              45,
+              7
+            ],
+            [
+              "Road maintenance",
+              6,
+              22,
+              64,
+              8
+            ]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Four services (parks, libraries, waste collection and street lighting) satisfy a clear majority. Public transport splits opinion, and road maintenance is the only service that most residents are unhappy with.",
+        "keyFeatures": [
+          "Parks and green spaces are the best rated: 46% very satisfied plus 38% fairly satisfied, and only 9% dissatisfied.",
+          "For waste collection and street lighting, 'fairly satisfied' (44% and 52%) is more common than 'very satisfied' (34% and 20%).",
+          "Libraries have the lowest dissatisfaction (6%) but 23% with no opinion, far above every other service (3% to 8%).",
+          "Road maintenance: 64% dissatisfied and just 6% very satisfied.",
+          "Public transport: 45% dissatisfied against 48% satisfied in total (15% plus 33%)."
+        ],
+        "grouping": "Divide the services by verdict. First detail paragraph: the four that most people are happy with, from parks to libraries with its unusual 'no opinion' figure. Second: the two problem services, road maintenance and public transport."
+      },
+      "modelAnswer": "The table presents the findings of a 2024 survey in which the residents of one city rated six local services, choosing one of four responses for each.\n\nThe most striking feature is the gulf between the services people approved of and those they did not. Parks, libraries, waste collection and street lighting each satisfied a clear majority, whereas public transport divided opinion and road maintenance was widely criticised.\n\nParks and green spaces were the most highly regarded: 46% of residents were very satisfied and a further 38% fairly satisfied, while only 9% were dissatisfied. Waste collection also scored well, although 'fairly satisfied' (44%) was a more common answer than 'very satisfied' (34%), and this was even more true of street lighting (52% against 20%). Libraries attracted the least criticism, at 6%, but almost a quarter of those surveyed (23%) had no opinion of them, far more than for any other service.\n\nAt the other extreme, 64% of respondents were dissatisfied with road maintenance and a mere 6% very satisfied. Views on public transport were more evenly balanced, with 45% dissatisfied and a combined 48% satisfied to some degree.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "the gulf between the services people approved of and those they did not",
+          "why": "The overview sorts six services into two camps before any numbers appear. 'Gulf' is a precise word for a very wide gap."
+        },
+        {
+          "phrase": "divided opinion",
+          "why": "A natural collocation for a result that is close to half and half, and much shorter than explaining the split."
+        },
+        {
+          "phrase": "a further 38% fairly satisfied",
+          "why": "'A further' adds the second share to the first, and the verb 'were' is left out because it is already understood, so the sentence stays tight while reporting three cells of the table."
+        },
+        {
+          "phrase": "was a more common answer than",
+          "why": "Compares two columns within the same row, a kind of comparison many candidates forget to make."
+        },
+        {
+          "phrase": "attracted the least criticism",
+          "why": "Avoids repeating 'dissatisfied' and turns the lowest figure in the column into a superlative."
+        },
+        {
+          "phrase": "almost a quarter of those surveyed (23%)",
+          "why": "Gives the fraction and the exact figure together, and 'those surveyed' varies 'residents' and 'respondents'."
+        },
+        {
+          "phrase": "At the other extreme",
+          "why": "A linking phrase that moves the reader from the best-rated services to the worst and justifies the new paragraph."
+        },
+        {
+          "phrase": "a combined 48% satisfied to some degree",
+          "why": "Signals openly that two columns (15% and 33%) have been added together, so the examiner can see where the figure comes from."
+        }
+      ],
+      "tips": [
+        "Each row adds up to 100%, so read this table across. The story of each service is how its 100% is shared among the four answers.",
+        "Adding 'very satisfied' and 'fairly satisfied' together is allowed and often useful, but say that you have done it ('a combined 48%') and check your arithmetic.",
+        "Do not skip the 'No opinion' column. It is usually unremarkable, but one unusual figure in it (23% for libraries) counts as a main feature.",
+        "Report what respondents said, not your own verdict. Write that most residents were dissatisfied with road maintenance, never that the roads are in poor condition."
+      ]
+    }
+  ]
+}

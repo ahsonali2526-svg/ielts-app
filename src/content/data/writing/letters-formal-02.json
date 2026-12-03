@@ -1,0 +1,476 @@
+{
+  "kind": "writing-letter",
+  "id": "letters-formal-02",
+  "items": [
+    {
+      "id": "lt-formal-2-1",
+      "tone": "formal",
+      "purpose": "complaint",
+      "topic": "travel",
+      "title": "Poor service during a hotel stay",
+      "situation": "You recently stayed at a hotel for a few nights while you were on a work trip. You were very unhappy with the service you received from the staff.",
+      "task": "Write a letter to the manager of the hotel. In your letter:",
+      "bullets": [
+        "give details of your stay at the hotel",
+        "describe the problems you had with the service",
+        "say what you would like the manager to do"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: purpose and details of the stay",
+          "notes": "Combine the purpose with the first bullet: name the hotel, give the dates, a booking reference and the reason for the trip, so the manager can find your record."
+        },
+        {
+          "label": "Bullet 2: what went wrong",
+          "notes": "Three incidents in the order they happened: a long wait at check-in, a wake-up call that was never made (and the receptionist's reaction), a room left uncleaned. Report facts and times; do not insult the staff."
+        },
+        {
+          "label": "Bullet 3: what you want",
+          "notes": "Mention the nightly rate, then ask for something proportionate (one night refunded) and for the failings to be investigated."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "One line that sets a polite time limit for a reply, then 'Yours faithfully,' and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing to express my dissatisfaction with the service I received at the Kestrel Court Hotel, where I stayed for three nights from 9 to 12 October (booking reference KC-40718) while attending a trade fair.\n\nAlthough I arrived at four o'clock, an hour after the advertised check-in time, my room was not ready and I was left waiting in the lobby for fifty minutes without any explanation. The following morning, the wake-up call I had requested for 6.30 was never made, and as a result I was late for my first appointment. When I mentioned this at reception, the member of staff on duty offered no apology and merely remarked that such mistakes 'sometimes happen'. Nor was my room cleaned on the second day, despite two telephone requests.\n\nAs I was paying £135 per night, I feel that a refund of one night's charge would be fair compensation. I would also ask you to investigate these failings so that other guests are not treated in the same way.\n\nI look forward to receiving your reply within fourteen days.\n\nYours faithfully,\n\nIngrid Solberg",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I am writing to express my dissatisfaction with the service I received",
+          "why": "The purpose is clear from the first line. 'Express my dissatisfaction with' is the formal equivalent of 'complain about' and sounds controlled, not angry."
+        },
+        {
+          "phrase": "an hour after the advertised check-in time",
+          "why": "This small detail shows that the delay was the hotel's fault and answers the excuse the manager might otherwise make (that the guest arrived early)."
+        },
+        {
+          "phrase": "the wake-up call I had requested for 6.30 was never made",
+          "why": "The past perfect ('had requested') puts the events in order, and the passive ('was never made') keeps the focus on the failure itself and not on blaming one person."
+        },
+        {
+          "phrase": "merely remarked that such mistakes 'sometimes happen'",
+          "why": "Quoting what was said lets the reader judge the attitude for themselves. The single word 'merely' carries the criticism, so no rude adjective about the receptionist is needed."
+        },
+        {
+          "phrase": "Nor was my room cleaned on the second day",
+          "why": "'Nor' adds a second negative point to a negative statement ('offered no apology'), and the verb comes before the subject ('Nor was my room cleaned', not 'Nor my room was cleaned'). This inversion adds the final complaint with emphasis and is typical of formal writing."
+        },
+        {
+          "phrase": "I feel that a refund of one night's charge would be fair compensation",
+          "why": "The request is exact and proportionate. 'I feel that ... would be' softens it just enough to stay courteous while leaving no doubt about what is wanted."
+        },
+        {
+          "phrase": "I would also ask you to investigate these failings",
+          "why": "A polite formal request to someone in authority. 'Failings' is a strong word, but it is aimed at the service and not at individuals."
+        },
+        {
+          "phrase": "I look forward to receiving your reply within fourteen days.",
+          "why": "The usual formal closing line, made firmer by a time limit. It tells the manager that the writer expects an answer."
+        }
+      ],
+      "tips": [
+        "A complaint about service is a complaint about people, so take extra care with tone. Describe what the staff did or failed to do (kept you waiting fifty minutes, ignored two requests) and leave out judgements such as 'rude', 'lazy' or 'useless'.",
+        "Choose two or three incidents and tell them in the order they happened, using time phrases such as 'The following morning' and 'on the second day'. A long list of every small annoyance is harder to follow and leaves no room to develop anything.",
+        "Ask for compensation that matches the problem. A refund for one night out of three sounds reasonable and is likely to be taken seriously; demanding all your money back for a room you slept in does not.",
+        "The first bullet ('give details of your stay') can be covered inside your opening sentence. You do not need a separate paragraph for every bullet as long as each one is clearly dealt with."
+      ]
+    },
+    {
+      "id": "lt-formal-2-2",
+      "tone": "formal",
+      "purpose": "request",
+      "topic": "housing",
+      "title": "Faults in a block of flats",
+      "situation": "You live in a block of flats which is looked after by a building management company. For some time the lift and the door-entry system at the main entrance have not been working.",
+      "task": "Write a letter to the management company. In your letter:",
+      "bullets": [
+        "explain what has gone wrong with the lift and the door-entry system",
+        "describe the difficulties this is causing for residents",
+        "suggest what the company could do until the repairs are completed"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: who you are and why you are writing",
+          "notes": "A management company looks after many buildings, so give your flat and the block's name, say you are writing for several residents, and state that you want two faults put right."
+        },
+        {
+          "label": "Bullet 1: what has gone wrong",
+          "notes": "One or two sentences for each fault, with dates: the lift out of service since a given day despite an engineer's visit; the entry panel no longer letting callers ring flats."
+        },
+        {
+          "label": "Bullet 2: the difficulties for residents",
+          "notes": "Choose concrete effects on different people: a neighbour with a walking frame, parents with pushchairs, visitors and parcels that cannot get in."
+        },
+        {
+          "label": "Bullet 3: what the company could do meanwhile",
+          "notes": "Make two practical, reasonable suggestions for the waiting period (help with shopping; a notice with a phone number), phrased as polite requests."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "Ask for a completion date, then 'Yours faithfully,' and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI live at Flat 31, Harbour View, Calder Road, a block which your company manages, and I am writing on behalf of several residents to ask for two faults in the building to be put right.\n\nFirstly, the lift has been out of service since 3 March. An engineer inspected it a fortnight ago, but nothing further appears to have been done. Secondly, the door-entry panel at the main entrance stopped working last week, so callers can no longer ring individual flats.\n\nThese faults are causing real hardship. Residents on the upper floors, including a neighbour of mine who uses a walking frame, are now largely confined to their homes, and parents are having to carry pushchairs up eight flights of stairs. Meanwhile, visitors and delivery drivers are left waiting outside, and several parcels have been sent back.\n\nUntil the repairs are complete, could you arrange for someone to help less mobile residents with their shopping? A notice by the entrance giving a telephone number for callers would also help.\n\nI would be grateful if you could let us know when the work is expected to be finished.\n\nYours faithfully,\n\nLeila Haddad",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "a block which your company manages",
+          "why": "A short relative clause reminds the reader of its responsibility for the building without sounding accusatory."
+        },
+        {
+          "phrase": "I am writing on behalf of several residents",
+          "why": "'On behalf of' shows the writer speaks for a group, which gives the request more weight while keeping it polite."
+        },
+        {
+          "phrase": "the lift has been out of service since 3 March",
+          "why": "The present perfect with 'since' and an exact date shows how long the problem has lasted far more convincingly than 'for a long time'."
+        },
+        {
+          "phrase": "but nothing further appears to have been done",
+          "why": "'Appears to' softens the criticism: the writer points out the delay without claiming to know every detail."
+        },
+        {
+          "phrase": "These faults are causing real hardship.",
+          "why": "A short topic sentence that moves the letter from describing the faults to their effects, covering the second bullet clearly."
+        },
+        {
+          "phrase": "are now largely confined to their homes",
+          "why": "'Confined to' is precise, formal vocabulary, and 'largely' keeps the claim accurate rather than exaggerated."
+        },
+        {
+          "phrase": "Until the repairs are complete, could you arrange for someone to help less mobile residents with their shopping?",
+          "why": "Opening with 'Until the repairs are complete' signals the third bullet at once, and 'could you arrange for someone to' is a polite but direct request."
+        },
+        {
+          "phrase": "I would be grateful if you could let us know when the work is expected to be finished.",
+          "why": "A standard formal close that tells the company exactly what reply is wanted. The passive 'is expected to be finished' avoids blaming anyone."
+        }
+      ],
+      "tips": [
+        "When a letter covers two problems, deal with them in turn and signpost them ('Firstly', 'Secondly') so the examiner can see that the first bullet is fully covered.",
+        "For a bullet about difficulties, describe effects on real people rather than repeating that the situation is 'very bad'. Two or three different examples (a neighbour with a walking frame, families, deliveries) develop the point well.",
+        "A bullet that asks you to suggest something wants practical, realistic ideas. Asking the company to rebuild the lift tomorrow is not a suggestion for the meantime; a notice by the door or help with shopping is.",
+        "Writing for a group of residents makes the request firmer, but keep the tone cooperative: say what has happened and what would help, and leave out words such as 'disgraceful' in a first letter."
+      ]
+    },
+    {
+      "id": "lt-formal-2-3",
+      "tone": "formal",
+      "purpose": "explanation",
+      "topic": "education",
+      "title": "Explaining why you must miss an exam",
+      "situation": "You are studying part-time at a college. One of your exams is coming up soon, but you have just found out that you will not be able to attend it.",
+      "task": "Write a letter to the course director, Dr Banerjee. In your letter:",
+      "bullets": [
+        "say which exam you are going to miss",
+        "explain why you cannot be there",
+        "suggest a way of dealing with the situation"
+      ],
+      "salutation": "Dear Dr Banerjee,",
+      "plan": [
+        {
+          "label": "Opening: the exam (bullet 1)",
+          "notes": "Give the bad news politely and at once, naming the paper, the course and the date so there is no confusion."
+        },
+        {
+          "label": "Bullet 2: the reason",
+          "notes": "A hospital operation: what it is, why the date cannot be moved (a cancellation; five more months of waiting otherwise) and why it rules out the exam (no writing or typing for four weeks)."
+        },
+        {
+          "label": "Apology and commitment",
+          "notes": "One brief apology, then evidence that you take the course seriously: full attendance and assignments handed in on time."
+        },
+        {
+          "label": "Bullet 3: a solution",
+          "notes": "Ask to sit the paper at the August resit session without penalty, invite the director's advice if that is impossible, and offer written proof from the hospital."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "A short thank-you. The letter opens with a name, so it ends 'Yours sincerely,' followed by your full name."
+        }
+      ],
+      "modelAnswer": "Dear Dr Banerjee,\n\nI regret to inform you that I will be unable to sit the Business Law examination for the Diploma in Management on Thursday 12 June.\n\nThe reason is a medical one. I have been waiting since January for an operation on my right wrist, and last week the hospital offered me a date of 10 June following a cancellation. Were I to decline it, I would face a further delay of around five months. The surgeon has warned me that I will not be able to hold a pen or use a keyboard for at least four weeks afterwards.\n\nI am sorry for any inconvenience this may cause. Having attended every seminar this term and submitted both assignments on time, I am anxious not to lose the progress I have made.\n\nI understand that a resit session is held at the end of August. Would it be possible for me to take the paper then, without it being recorded as a second attempt? Should that not be permitted, I would welcome your advice on any alternative. I can, of course, supply a hospital letter confirming the dates.\n\nThank you for your understanding.\n\nYours sincerely,\n\nCamila Rojas",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I regret to inform you that I will be unable to sit",
+          "why": "The standard formal way to give unwelcome news. 'Sit' is the natural verb for taking an examination in British English, and 'be unable to' is more formal than 'cannot'."
+        },
+        {
+          "phrase": "The reason is a medical one.",
+          "why": "A six-word sentence that signals the move to the second bullet and tells the reader what kind of explanation is coming."
+        },
+        {
+          "phrase": "following a cancellation",
+          "why": "Three words explain why the writer is giving such short notice, which is the first thing a course director would wonder."
+        },
+        {
+          "phrase": "Were I to decline it, I would face a further delay of around five months.",
+          "why": "An inverted conditional (a formal alternative to 'If I declined it'). It also shows that missing the exam is unavoidable and not simply a matter of preference."
+        },
+        {
+          "phrase": "I am sorry for any inconvenience this may cause.",
+          "why": "One sincere apology is enough in a formal letter. 'May cause' is the usual fixed form, and the sentence acknowledges the extra work for the college without becoming emotional."
+        },
+        {
+          "phrase": "Would it be possible for me to take the paper then",
+          "why": "A tentative question is the right choice when you are asking a favour that the reader is free to refuse."
+        },
+        {
+          "phrase": "Should that not be permitted, I would welcome your advice on any alternative.",
+          "why": "Formal inversion with 'should' (meaning 'if that is not permitted'). It shows flexibility and respect for the director's authority."
+        },
+        {
+          "phrase": "Yours sincerely,",
+          "why": "The letter begins with the reader's name ('Dear Dr Banerjee,'), so it closes with 'Yours sincerely,' and not 'Yours faithfully,'."
+        }
+      ],
+      "tips": [
+        "In a letter of explanation the reader is silently asking, 'Is this a good enough reason?' Do not only say what the reason is: show why it cannot be avoided or moved, as the writer does by mentioning the hospital's short-notice offer and the five-month wait she would face if she refused it.",
+        "Apologise once, briefly. Repeating 'I am so sorry' or 'I feel terrible' several times sounds informal and uses up words you need for the bullets.",
+        "Arrive with a solution, not just a problem. Suggest something realistic, accept that the decision belongs to the reader, and offer evidence (a hospital letter, a ticket, an employer's note) to support what you say.",
+        "With a title and surname ('Dear Dr Banerjee,', 'Dear Ms Lopez,') the correct ending is 'Yours sincerely,'. Never put a title in front of a first name alone, as in 'Dear Dr Anil,'."
+      ]
+    },
+    {
+      "id": "lt-formal-2-4",
+      "tone": "formal",
+      "purpose": "application",
+      "topic": "culture",
+      "title": "Volunteering at a community festival",
+      "situation": "Every summer, a festival of local food, music and crafts is held in the town where you live. You have seen a notice asking for volunteers to help at this year's event.",
+      "task": "Write a letter to the volunteer coordinator, Ms Diallo. In your letter:",
+      "bullets": [
+        "explain why you would like to volunteer",
+        "describe the kind of help you could offer",
+        "ask for some details about what volunteers have to do"
+      ],
+      "salutation": "Dear Ms Diallo,",
+      "plan": [
+        {
+          "label": "Opening: purpose",
+          "notes": "Say where you saw the notice, name the festival and offer yourself as a volunteer in one sentence."
+        },
+        {
+          "label": "Bullet 1: why you want to volunteer",
+          "notes": "A personal reason linked to this particular festival: it made your family feel welcome when you were new to the town, and now you want to contribute."
+        },
+        {
+          "label": "Bullet 2: the help you could offer",
+          "notes": "Match a real skill to a real festival job (an electrician helping with stage lighting and stallholders' equipment), then show you are also willing to do ordinary tasks."
+        },
+        {
+          "label": "Bullet 3: your questions",
+          "notes": "Two or three genuine questions in indirect form: daily hours, a briefing session, whether a sixteen-year-old may help."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "A brief, friendly but formal closing line, then 'Yours sincerely,' (the letter opens with a name) and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Ms Diallo,\n\nI saw your notice in the library asking for volunteers for this year's Riverside Community Festival, and I would very much like to put my name forward.\n\nWhen my family moved to Wexley three years ago, the festival was the first occasion on which we felt part of the town: we arrived knowing nobody and went home having met half our street. I have enjoyed it as a visitor every summer since, and I feel it is time I gave something back.\n\nI am a qualified electrician with over twenty years' experience, so I would be well placed to help the technical team set up the stage lighting and check that stallholders' equipment is safely connected. However, I would be just as willing to put up marquees or direct visitors to the car park.\n\nSo that I can plan my time, could you tell me how many hours volunteers are expected to work each day, and whether a briefing session is held beforehand? I would also be grateful to know whether my sixteen-year-old daughter, who is keen to help, would be eligible.\n\nI hope to hear from you soon.\n\nYours sincerely,\n\nYusuf Demir",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "I would very much like to put my name forward",
+          "why": "A natural way to offer yourself for a voluntary role. It states the purpose clearly but is lighter than 'I wish to apply for the position of', which suits a paid job better."
+        },
+        {
+          "phrase": "the festival was the first occasion on which we felt part of the town",
+          "why": "The formal relative structure 'on which' introduces a specific, personal reason, which is far more convincing than a general wish to help."
+        },
+        {
+          "phrase": "I feel it is time I gave something back",
+          "why": "After 'it is time' English uses a past form ('gave') to talk about the present. The phrase also presents the writer as someone who wants to contribute."
+        },
+        {
+          "phrase": "I would be well placed to help the technical team set up the stage lighting",
+          "why": "'Well placed to' is confident without boasting, and the skill is tied to a real task the organisers need done."
+        },
+        {
+          "phrase": "would be just as willing to put up marquees or direct visitors to the car park",
+          "why": "Shows flexibility: the writer has a specialist skill but is not too proud for ordinary jobs, which is what a volunteer coordinator hopes to read."
+        },
+        {
+          "phrase": "could you tell me how many hours volunteers are expected to work each day",
+          "why": "A polite request containing an indirect question, with statement word order ('volunteers are expected', not 'are volunteers expected')."
+        },
+        {
+          "phrase": "I would also be grateful to know whether",
+          "why": "A second way of asking, so that the paragraph does not repeat 'could you tell me'. 'Whether' introduces a yes/no question indirectly."
+        },
+        {
+          "phrase": "I hope to hear from you soon.",
+          "why": "A warm but still formal closing line that fits a letter offering help."
+        }
+      ],
+      "tips": [
+        "A volunteer application is still an application: the reader wants to know what you could actually do on the day. Name tasks (setting up lighting, putting up marquees, directing visitors) and avoid describing yourself only with adjectives such as 'hard-working' and 'friendly'.",
+        "Give a reason that belongs to you and to this event. 'I like helping people' could be written by anyone; one sentence about what the festival has meant to you and your family is far more persuasive.",
+        "When a bullet tells you to ask for details, ask two or three different, sensible questions and vary the structures (could you tell me ..., I would also be grateful to know whether ...). A single vague question such as 'Please send me more information' does not develop the bullet.",
+        "Formal does not have to mean cold. You are offering your free time, so a little warmth ('I would very much like to', 'I hope to hear from you soon') is appropriate, provided that you avoid contractions and slang."
+      ]
+    },
+    {
+      "id": "lt-formal-2-5",
+      "tone": "formal",
+      "purpose": "arrangement",
+      "topic": "housing",
+      "title": "An insurance claim after a burst pipe",
+      "situation": "While you were away from home, a water pipe burst and several rooms were damaged. You have home insurance and you want to make a claim.",
+      "task": "Write a letter to your insurance company. In your letter:",
+      "bullets": [
+        "explain what happened",
+        "describe the damage that was caused",
+        "say when someone from the company could visit to inspect the damage"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: purpose and reference",
+          "notes": "State both purposes (to make a claim and to arrange an inspection) and give the policy number and the address of the property."
+        },
+        {
+          "label": "Bullet 1: what happened",
+          "notes": "A short, dated account in time order: the pipe burst while you were away, a neighbour raised the alarm, you turned off the water and a plumber repaired the pipe the same day."
+        },
+        {
+          "label": "Bullet 2: the damage",
+          "notes": "Work down through the house: landing ceiling, stair and hall carpets, living-room floor, then ruined belongings. End with the evidence you have kept."
+        },
+        {
+          "label": "Bullet 3: arranging the visit",
+          "notes": "Say exactly when you are at home (two full days plus late afternoons) and why an early appointment is needed. This paragraph also closes the letter."
+        },
+        {
+          "label": "Sign-off",
+          "notes": "'Yours faithfully,' and your full name, because the letter begins 'Dear Sir or Madam,'."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI wish to make a claim under my home insurance policy (number HM-2290417) for water damage at 16 Fennel Close, and to arrange for the property to be inspected.\n\nOn the night of 18 January, while my wife and I were staying with relatives, a pipe in the loft froze and burst. The next morning a neighbour noticed water running down the inside of our front window and telephoned us. We returned at once and turned the water off at the mains, and a plumber repaired the pipe that afternoon.\n\nBy the time we got home, however, water had been escaping for several hours. Part of the landing ceiling has collapsed, the stair and hall carpets are saturated, and the wooden living-room floor has lifted. A bookcase and a television were also ruined. I have photographed everything and kept the plumber's invoice.\n\nI understand that the damage must be inspected before repairs can begin. I am at home all day on Tuesdays and Thursdays, and after 4 pm on other weekdays. As water has got into the upstairs light fittings, I would appreciate an appointment within the next week if at all possible.\n\nYours faithfully,\n\nMarek Novak",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I wish to make a claim under my home insurance policy (number HM-2290417)",
+          "why": "States the purpose formally and gives the reference the company will search for first. Note the preposition: you claim 'under' a policy."
+        },
+        {
+          "phrase": "and to arrange for the property to be inspected",
+          "why": "The second purpose of the letter, announced in the opening sentence. 'Arrange for something to be done' is a useful formal pattern for this kind of task."
+        },
+        {
+          "phrase": "while my wife and I were staying with relatives",
+          "why": "The past continuous gives the background to the event and explains why nobody noticed the leak during the night."
+        },
+        {
+          "phrase": "turned the water off at the mains",
+          "why": "The natural British collocation for stopping the whole water supply to a house. It also shows that the writer acted quickly to limit the damage, something an insurer will want to know."
+        },
+        {
+          "phrase": "By the time we got home, however, water had been escaping for several hours.",
+          "why": "'By the time' plus the past perfect continuous looks back from the moment the writer arrived, and the sentence links the account of events to the description of the damage."
+        },
+        {
+          "phrase": "Part of the landing ceiling has collapsed",
+          "why": "The switch to the present perfect shows damage that can still be seen now. The list that follows moves through the house in a logical order."
+        },
+        {
+          "phrase": "I have photographed everything and kept the plumber's invoice.",
+          "why": "Mentioning evidence makes the claim credible and saves the company from having to ask for it."
+        },
+        {
+          "phrase": "I would appreciate an appointment within the next week if at all possible",
+          "why": "A polite way to ask for something quickly: 'I would appreciate' makes the request, and 'if at all possible' softens the time limit."
+        }
+      ],
+      "tips": [
+        "Let the tenses tell the story. Use the past simple for the events (a pipe burst, a neighbour telephoned), the past perfect for what had already happened by the time you arrived, and the present perfect for the state of the house now (the ceiling has collapsed).",
+        "Keep the tone neutral and factual. The insurance company has done nothing wrong, so this is a report and a request, not a complaint, and words such as 'disaster' or 'nightmare' are out of place.",
+        "When the task involves arranging a visit, give definite days and times so that the reader can reply with a single date. Add a reason if you need the appointment soon.",
+        "Organise a description of damage so that it is easy to picture: here it runs from the top of the house to the bottom, with damaged belongings last. A random list is much harder to follow."
+      ]
+    },
+    {
+      "id": "lt-formal-2-6",
+      "tone": "formal",
+      "purpose": "suggestion",
+      "topic": "transport",
+      "title": "Traffic problems outside a school",
+      "situation": "There is a school in the street where you live. The traffic outside it at the beginning and end of the school day has become a serious problem, and you have decided to write to your local newspaper about it.",
+      "task": "Write a letter to the editor of the newspaper. In your letter:",
+      "bullets": [
+        "describe the traffic problem",
+        "explain why it worries you",
+        "suggest what could be done about it"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: who you are and why you are writing",
+          "notes": "Say where you live in relation to the school (which makes you a reliable witness) and that you hope the newspaper will publicise the problem."
+        },
+        {
+          "label": "Bullet 1: the problem",
+          "notes": "When it happens and what it looks like: the lane at a standstill, cars on the pavement and across driveways, the bus held up."
+        },
+        {
+          "label": "Bullet 2: why it worries you",
+          "notes": "Focus on one main concern, the safety of young children, and support it with one incident you saw yourself."
+        },
+        {
+          "label": "Bullet 3: suggestions",
+          "notes": "Two realistic ideas aimed at those who could act: a timed road closure by the council, and parking at a nearby supermarket so that children walk the last part."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "Invite other readers to respond, then 'Yours faithfully,' and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI live on Tannery Lane, directly opposite Elmhurst Primary School, and I am writing in the hope that your newspaper will draw attention to the traffic outside its gates.\n\nBetween 8.30 and 9.00 every weekday morning, and again from 3.15, the lane comes to a standstill. Cars are parked on the pavement and across residents' driveways, often with their engines running, and the number 14 bus is regularly held up for several minutes.\n\nMy chief concern is safety. Children as young as five have to weave between parked vehicles to reach the gate, and last month I watched a boy on a scooter come within inches of a reversing van. It is surely only a matter of time before someone is seriously hurt.\n\nTwo practical steps would help. The council could close the lane to through traffic for half an hour at each end of the school day. In addition, the supermarket on Mill Road, a five-minute walk away, might agree to let parents use its car park so that children could complete the journey on foot.\n\nI would be interested to know whether other readers share these concerns.\n\nYours faithfully,\n\nGrace Mwangi",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "directly opposite Elmhurst Primary School",
+          "why": "Saying exactly where she lives shows that the writer sees the problem every day, which gives her letter authority."
+        },
+        {
+          "phrase": "I am writing in the hope that your newspaper will draw attention to",
+          "why": "A purpose statement that fits this reader. An editor cannot change the traffic, but a newspaper can make the problem public."
+        },
+        {
+          "phrase": "the lane comes to a standstill",
+          "why": "A natural collocation for traffic that stops completely. It is more precise and more formal than 'there is a big traffic jam'."
+        },
+        {
+          "phrase": "My chief concern is safety.",
+          "why": "A five-word topic sentence that introduces the second bullet. 'Chief concern' is a formal way of saying 'what worries me most'."
+        },
+        {
+          "phrase": "come within inches of a reversing van",
+          "why": "One incident the writer saw herself is stronger evidence than any number of adjectives, and it is described without exaggeration."
+        },
+        {
+          "phrase": "It is surely only a matter of time before someone is seriously hurt.",
+          "why": "A measured warning. 'Surely' invites readers to agree, which suits a letter intended for publication."
+        },
+        {
+          "phrase": "The council could close the lane to through traffic",
+          "why": "'Could' makes a tentative suggestion about what someone else might do. The writer is proposing an idea, not giving an order."
+        },
+        {
+          "phrase": "I would be interested to know whether other readers share these concerns.",
+          "why": "A closing line written for a newspaper: it speaks to the readership and invites a public response."
+        }
+      ],
+      "tips": [
+        "Think about who will read the letter. The editor cannot solve the problem, so the aim is publicity: describe the situation for readers who have not seen it, and name those who could act (the council, the supermarket, parents).",
+        "Suggestions about what other people should do sound best with tentative modal verbs: 'The council could ...', 'The supermarket might agree to ...', 'Two practical steps would help'. 'The council must ...' sounds like a demand.",
+        "Support your concern with one clear example of something you saw. A single near-accident, told plainly, convinces readers more than repeating that the road is 'extremely dangerous'.",
+        "A letter to a newspaper may be a little more vivid than a letter to a company, but in the test it is still a formal letter: no slang, no contractions, no exclamation marks, and a formal opening and closing ('Dear Sir or Madam,' or 'Dear Editor,' with 'Yours faithfully,')."
+      ]
+    }
+  ]
+}

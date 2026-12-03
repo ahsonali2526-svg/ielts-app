@@ -1,0 +1,659 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-process-01",
+  "items": [
+    {
+      "id": "t1-process-1",
+      "visualType": "process",
+      "topic": "food",
+      "title": "How dried rice noodles are made",
+      "prompt": "The diagram below shows the stages in the production of dried rice noodles.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "process",
+          "title": "Producing dried rice noodles",
+          "layout": "linear",
+          "steps": [
+            {
+              "label": "Washing",
+              "detail": "Long-grain rice is washed to remove dust and loose starch",
+              "icon": "water"
+            },
+            {
+              "label": "Soaking",
+              "detail": "Rice is soaked in cold water for 4-6 hours until soft",
+              "icon": "tank"
+            },
+            {
+              "label": "Wet milling",
+              "detail": "Soaked rice is ground with water into a smooth white batter",
+              "icon": "grind"
+            },
+            {
+              "label": "Pressing",
+              "detail": "Batter is pressed in cloth bags to remove excess water, leaving a firm dough",
+              "icon": "press"
+            },
+            {
+              "label": "First steaming",
+              "detail": "Dough is steamed at 100°C for about 10 minutes until partly cooked",
+              "icon": "heat"
+            },
+            {
+              "label": "Extruding",
+              "detail": "Warm dough is forced through a plate with small holes to form long strands",
+              "icon": "gear"
+            },
+            {
+              "label": "Second steaming",
+              "detail": "Strands are steamed for 15 minutes to set their shape",
+              "icon": "cloud"
+            },
+            {
+              "label": "Rinsing",
+              "detail": "Noodles are rinsed in cold water so that they do not stick together",
+              "icon": "cool"
+            },
+            {
+              "label": "Drying",
+              "detail": "Noodles are hung on racks and dried with warm air at 40°C for 8 hours",
+              "icon": "dry"
+            },
+            {
+              "label": "Packing",
+              "detail": "Dried noodles are cut to length, weighed and sealed in bags",
+              "icon": "pack"
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Ten stages in two phases: in stages 1-4 the rice is washed, soaked, milled and pressed into a dough using only water; in stages 5-10 heat is applied and the dough is shaped, steamed again, rinsed, dried and packed.",
+        "keyFeatures": [
+          "Long-grain rice is washed, then soaked in cold water for 4-6 hours until soft.",
+          "The soaked rice is ground with water into a smooth white batter, which is pressed in cloth bags into a firm dough.",
+          "The dough is steamed at 100°C for about 10 minutes, forced through a plate with small holes into strands, and steamed again for 15 minutes.",
+          "The noodles are rinsed in cold water, dried on racks with warm air at 40°C for 8 hours, then cut to length, weighed and sealed in bags."
+        ],
+        "grouping": "Split at the point where heat is first used: paragraph 3 covers stages 1-4 (from raw rice to dough); paragraph 4 covers stages 5-10 (from the first steaming to packing)."
+      },
+      "modelAnswer": "The diagram illustrates how dried rice noodles are produced, from the raw grain to the packed product.\n\nOverall, the ten-stage process can be divided into two phases. In the first four stages, the rice is turned into a firm dough using nothing but water, while in the remaining six it is cooked, shaped into noodles, dried and packed. It is worth noting that the product is steamed twice before it is dried.\n\nFirst, long-grain rice is washed to remove dust and loose starch, after which it is soaked in cold water for 4-6 hours until it softens. The soaked grains are then ground with water into a smooth batter, which is pressed in cloth bags to squeeze out excess water, leaving a firm dough.\n\nThis dough is then partly cooked by steaming at 100°C for about 10 minutes, and while still warm it is forced through a plate with small holes to form long strands. These are steamed for a further 15 minutes to set their shape and then rinsed in cold water so that they do not stick together. Finally, the noodles are hung on racks, dried with warm air at 40°C for 8 hours, cut to length, weighed and sealed in bags.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "the ten-stage process can be divided into two phases",
+          "why": "A compound adjective ('ten-stage', singular and hyphenated) plus a clear division gives the reader a map of the whole report."
+        },
+        {
+          "phrase": "using nothing but water",
+          "why": "A concise way of saying that no heat or other ingredient is involved in the first phase, which is the basis of the two-phase split."
+        },
+        {
+          "phrase": "the product is steamed twice before it is dried",
+          "why": "Picks out a feature that repeats across the diagram, which is exactly the kind of observation an overview needs."
+        },
+        {
+          "phrase": "after which it is soaked in cold water for 4-6 hours until it softens",
+          "why": "'After which' joins two cards in one sentence, and the figure is copied exactly with its unit."
+        },
+        {
+          "phrase": "pressed in cloth bags to squeeze out excess water",
+          "why": "'Squeeze out' paraphrases 'remove' with a more precise verb that suits pressing."
+        },
+        {
+          "phrase": "while still warm it is forced through a plate with small holes",
+          "why": "A reduced clause ('while still warm') carries the detail from the card without a separate sentence."
+        },
+        {
+          "phrase": "These are steamed for a further 15 minutes",
+          "why": "'A further' refers back to the first steaming and avoids repeating the card label 'Second steaming'."
+        },
+        {
+          "phrase": "cut to length, weighed and sealed in bags",
+          "why": "Three past participles share one auxiliary, so the last card is covered quickly without repeating 'are'."
+        }
+      ],
+      "tips": [
+        "Turn the noun labels into verbs in the present simple passive: 'Wet milling' becomes 'the soaked grains are ground with water' and 'Packing' becomes 'the noodles are sealed in bags'. Who does each step does not matter in a factory process.",
+        "Copy every figure with its unit: 4-6 hours, 100°C, about 10 minutes, 15 minutes, 40°C, 8 hours. Keep 'about' where the card uses it; dropping it turns an approximate figure into an exact one.",
+        "Look for something that happens more than once. Here the noodles are steamed twice, which is worth a sentence in the overview; in the details, refer to the second steaming with 'a further' or 'once more' instead of repeating the label.",
+        "Do not give each card its own sentence. Join short stages with 'after which', a relative clause or a list of participles so that the report reads as a connected description rather than ten separate notes."
+      ]
+    },
+    {
+      "id": "t1-process-2",
+      "visualType": "process",
+      "topic": "nature",
+      "title": "Life cycle of a reef-building coral",
+      "prompt": "The diagram below shows the life cycle of a reef-building coral.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "process",
+          "title": "The life cycle of a reef-building coral",
+          "layout": "cycle",
+          "steps": [
+            {
+              "label": "Spawning",
+              "detail": "On a few nights each year, after a full moon, adult polyps release bundles of eggs and sperm",
+              "icon": "egg"
+            },
+            {
+              "label": "Fertilisation",
+              "detail": "Bundles float to the surface and break apart; eggs are fertilised in the open water",
+              "icon": "water"
+            },
+            {
+              "label": "Larvae",
+              "detail": "Fertilised eggs develop into tiny swimming larvae within 1-2 days",
+              "icon": "seed"
+            },
+            {
+              "label": "Drifting",
+              "detail": "Larvae drift with ocean currents for 3-30 days; most are eaten by fish",
+              "icon": "fish"
+            },
+            {
+              "label": "Settlement",
+              "detail": "Survivors sink and attach to a hard surface such as rock",
+              "icon": "sprout"
+            },
+            {
+              "label": "Single polyp",
+              "detail": "Each larva becomes one polyp and builds a limestone skeleton around itself",
+              "icon": "flower"
+            },
+            {
+              "label": "Colony",
+              "detail": "The polyp divides repeatedly, forming a colony that can spawn after 4-8 years",
+              "icon": "tree"
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Seven stages in two halves: a free-floating phase, in which eggs and then larvae are carried by the water, and a fixed phase, in which a settled polyp grows into a colony that is eventually old enough to spawn.",
+        "keyFeatures": [
+          "On a few nights each year, after a full moon, adult polyps release bundles of eggs and sperm, which float to the surface, break apart and are fertilised.",
+          "Fertilised eggs become swimming larvae within 1-2 days and drift with ocean currents for 3-30 days; most are eaten by fish.",
+          "Survivors sink and attach to a hard surface such as rock, and each becomes a polyp that builds a limestone skeleton.",
+          "The polyp divides repeatedly to form a colony, which can spawn after 4-8 years."
+        ],
+        "grouping": "Divide by whether the coral moves: paragraph 3 covers stages 1-4 (spawning to drifting larvae); paragraph 4 covers stages 5-7 (settlement to a mature colony) and closes the loop."
+      },
+      "modelAnswer": "The diagram illustrates the seven stages in the life cycle of a reef-building coral.\n\nOverall, the cycle has two distinct halves. During the first, the young coral is carried freely through the water as an egg and then a larva, whereas in the second it is fixed permanently to one spot, where it grows from a single polyp into a large colony.\n\nThe cycle begins on a few nights each year, after a full moon, when adult polyps release bundles of eggs and sperm. These float up to the surface and break apart, allowing the eggs to be fertilised in the open water. Within 1-2 days, the fertilised eggs develop into tiny swimming larvae, which then drift with ocean currents for anywhere between 3 and 30 days. Most of them are eaten by fish during this time.\n\nThe larvae that survive sink and attach themselves to a hard surface such as rock. Each one becomes a single polyp and builds a limestone skeleton around itself. This polyp then divides repeatedly to form a colony, and after 4-8 years the colony is mature enough to spawn, so the cycle starts again.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "the cycle has two distinct halves",
+          "why": "A short, confident overview sentence that tells the reader how the whole diagram is organised before any detail."
+        },
+        {
+          "phrase": "carried freely through the water as an egg and then a larva",
+          "why": "Groups four cards under one idea (movement) instead of listing them, which is what makes an overview."
+        },
+        {
+          "phrase": "it is fixed permanently to one spot",
+          "why": "The contrast with 'carried freely' is the key comparison in the diagram, and 'whereas' makes it explicit."
+        },
+        {
+          "phrase": "allowing the eggs to be fertilised in the open water",
+          "why": "A participle clause shows the result of the bundles breaking apart, linking two events in one sentence."
+        },
+        {
+          "phrase": "for anywhere between 3 and 30 days",
+          "why": "Rewords the range '3-30 days' naturally and stresses how much it varies, without changing the figures."
+        },
+        {
+          "phrase": "The larvae that survive",
+          "why": "A defining relative clause paraphrases the card's 'Survivors' and links back to the fact that most larvae are eaten."
+        },
+        {
+          "phrase": "so the cycle starts again",
+          "why": "Connects the last stage to the first, which is essential when describing a cycle."
+        }
+      ],
+      "tips": [
+        "A natural cycle has no machines or workers, so most verbs can be active: the bundles float, the larvae drift, the polyp divides. Keep the passive for things done to the coral ('the eggs are fertilised', 'most are eaten by fish').",
+        "Look for one big contrast to build the overview around. Here the coral first moves freely and then stays fixed in one place; saying this is far more useful than listing the seven stages.",
+        "Notice the different kinds of time on the cards: a frequency ('a few nights each year') and durations (1-2 days, 3-30 days, 4-8 years). Report each in the form given and do not add the durations together into a total the diagram does not show.",
+        "End by linking the last stage back to the first ('the colony is mature enough to spawn, so the cycle starts again'). That link shows the examiner you have understood the shape of the diagram."
+      ]
+    },
+    {
+      "id": "t1-process-3",
+      "visualType": "process",
+      "topic": "environment",
+      "title": "Growing mushrooms on used coffee grounds",
+      "prompt": "The diagram below shows how used coffee grounds from city cafés are recycled to grow mushrooms.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "process",
+          "title": "Recycling used coffee grounds into mushrooms",
+          "layout": "cycle",
+          "steps": [
+            {
+              "label": "Cafés",
+              "detail": "Used coffee grounds are tipped into sealed buckets after each shift",
+              "icon": "bin"
+            },
+            {
+              "label": "Collection",
+              "detail": "An electric van collects the buckets every morning and takes them to the farm",
+              "icon": "truck"
+            },
+            {
+              "label": "Mixing",
+              "detail": "Grounds are mixed with straw in a ratio of 4:1, and mushroom spawn is added",
+              "icon": "mix"
+            },
+            {
+              "label": "Bagging",
+              "detail": "The mixture is packed into plastic bags with small air holes",
+              "icon": "pack"
+            },
+            {
+              "label": "Incubation",
+              "detail": "Bags are kept in a dark room at 24°C for 3 weeks while the fungus spreads",
+              "icon": "store"
+            },
+            {
+              "label": "Fruiting",
+              "detail": "Bags are moved to a cool, humid room with light; mushrooms appear within 7-10 days",
+              "icon": "water"
+            },
+            {
+              "label": "Harvesting",
+              "detail": "Mushrooms are cut by hand; each bag gives 2-3 crops before the spent mixture is composted",
+              "icon": "cut"
+            },
+            {
+              "label": "Packing",
+              "detail": "Mushrooms are weighed and boxed within an hour of picking",
+              "icon": "box"
+            },
+            {
+              "label": "Delivery",
+              "detail": "The same van takes the mushrooms back to the cafés, which serve them to customers",
+              "icon": "shop"
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "A nine-stage loop that begins and ends at the cafés; six of the stages take place at the farm, and incubation (3 weeks) is the longest timed stage.",
+        "keyFeatures": [
+          "Used grounds are tipped into sealed buckets after each shift and collected every morning by an electric van.",
+          "At the farm the grounds are mixed with straw (4:1) and mushroom spawn, then packed into plastic bags with small air holes.",
+          "The bags are kept in a dark room at 24°C for 3 weeks, then moved to a cool, humid room with light, where mushrooms appear within 7-10 days.",
+          "Mushrooms are cut by hand (2-3 crops per bag, after which the spent mixture is composted), boxed within an hour and delivered back to the cafés by the same van."
+        ],
+        "grouping": "Paragraph 3 follows the grounds from the cafés to the dark room (stages 1-5); paragraph 4 covers fruiting, harvesting, packing and delivery (stages 6-9) and closes the loop."
+      },
+      "modelAnswer": "The diagram shows how used coffee grounds from city cafés are recycled to grow mushrooms, which are then supplied to the same cafés.\n\nOverall, this is a closed loop of nine stages that starts and ends at the cafés. Six of the nine stages take place at the farm, and the longest of them, incubation, lasts 3 weeks.\n\nFirstly, after each shift, the used grounds are tipped into sealed buckets, which an electric van collects every morning and takes to the farm. There, the grounds are combined with straw in a ratio of 4:1, mushroom spawn is added, and the mixture is packed into plastic bags with small air holes. These are stored in a dark room at 24°C for 3 weeks while the fungus spreads.\n\nThe bags are subsequently transferred to a cool, humid room with light, where mushrooms appear within 7-10 days. They are cut by hand, and each bag yields 2-3 crops before the spent mixture is composted. The mushrooms are weighed and boxed within an hour of picking, and finally the same van delivers them back to the cafés to be served to customers, completing the cycle.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "this is a closed loop of nine stages that starts and ends at the cafés",
+          "why": "Names the shape of the diagram and its start and end point in one clause, which is the core of a cycle overview."
+        },
+        {
+          "phrase": "Six of the nine stages take place at the farm",
+          "why": "Counting and grouping stages by location is a comparison across the whole diagram, not a detail from one card."
+        },
+        {
+          "phrase": "which an electric van collects every morning",
+          "why": "A relative clause joins the first two cards and keeps the frequency 'every morning' exactly as given."
+        },
+        {
+          "phrase": "in a ratio of 4:1",
+          "why": "The ratio is copied exactly and in the right order (grounds to straw), so the accuracy of the report is not in doubt."
+        },
+        {
+          "phrase": "while the fungus spreads",
+          "why": "A time clause explains what is happening during the 3 weeks, which is more informative than the duration alone."
+        },
+        {
+          "phrase": "each bag yields 2-3 crops before the spent mixture is composted",
+          "why": "'Yields' is a precise verb for harvests, and 'before' covers the composting detail in the same clause."
+        },
+        {
+          "phrase": "completing the cycle",
+          "why": "A participle phrase at the end links the delivery back to the cafés where the process began."
+        }
+      ],
+      "tips": [
+        "In the overview, say that the diagram is a cycle, where it starts and ends, and where most of the stages happen. The reader should know the shape of the process before reading any figures.",
+        "Read ratios and ranges carefully: 4:1 means four parts grounds to one part straw, not the reverse, and 2-3 crops is the number per bag. Misreading what a figure refers to is a common way to lose marks for accuracy.",
+        "Use relative clauses and 'where' to join cards that share a subject or a place ('a cool, humid room with light, where mushrooms appear'). This keeps the report connected and avoids a list of short sentences.",
+        "Vary the verbs for moving things from one place to another: collect, take, transfer, deliver. Using 'moved' for every stage makes the report repetitive."
+      ]
+    },
+    {
+      "id": "t1-process-4",
+      "visualType": "process",
+      "topic": "food",
+      "title": "How soy sauce is brewed",
+      "prompt": "The diagram below shows how soy sauce is produced by traditional brewing.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "process",
+          "title": "Brewing soy sauce",
+          "layout": "linear",
+          "steps": [
+            {
+              "label": "Soaking",
+              "detail": "Soybeans are soaked in water for 12 hours",
+              "icon": "water"
+            },
+            {
+              "label": "Steaming",
+              "detail": "Soaked beans are steamed until soft",
+              "icon": "cloud"
+            },
+            {
+              "label": "Roasting",
+              "detail": "Wheat grains are roasted and then crushed",
+              "icon": "heat"
+            },
+            {
+              "label": "Mixing",
+              "detail": "Beans and crushed wheat are combined in equal amounts, and a mould culture is added",
+              "icon": "mix"
+            },
+            {
+              "label": "Culturing",
+              "detail": "The mixture is spread on trays and kept at 30°C for 3 days, forming a mass called koji",
+              "icon": "store"
+            },
+            {
+              "label": "Adding brine",
+              "detail": "Koji is placed in tanks of salt water to make a thick mash",
+              "icon": "tank"
+            },
+            {
+              "label": "Fermenting",
+              "detail": "The mash ferments for 6-12 months and is stirred regularly",
+              "icon": "gear"
+            },
+            {
+              "label": "Pressing",
+              "detail": "Mash is wrapped in cloth and pressed; the liquid is kept and the solids are sold as animal feed",
+              "icon": "press"
+            },
+            {
+              "label": "Heating",
+              "detail": "The raw sauce is heated to 80°C to stop fermentation and deepen the colour",
+              "icon": "fire"
+            },
+            {
+              "label": "Bottling",
+              "detail": "The sauce is filtered, bottled and labelled",
+              "icon": "bottle"
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Ten stages: soybeans and wheat are prepared separately (stages 1-3), combined and cultured into koji (4-5), fermented in brine (6-7), and the sauce is then pressed out, heated and bottled (8-10). Fermentation, at 6-12 months, is far longer than any other timed stage.",
+        "keyFeatures": [
+          "Soybeans are soaked for 12 hours and steamed until soft; wheat grains are roasted and crushed.",
+          "The two are mixed in equal amounts with a mould culture and kept on trays at 30°C for 3 days, forming koji.",
+          "The koji is added to tanks of salt water to make a mash, which ferments for 6-12 months and is stirred regularly.",
+          "The mash is pressed in cloth (the solids become animal feed), and the liquid is heated to 80°C, filtered, bottled and labelled."
+        ],
+        "grouping": "Divide at the brine stage: paragraph 3 covers stages 1-5 (preparing the ingredients and making koji); paragraph 4 covers stages 6-10 (fermenting, pressing, heating and bottling)."
+      },
+      "modelAnswer": "The diagram shows the traditional method of brewing soy sauce, a ten-stage process that begins with two raw ingredients, soybeans and wheat.\n\nOverall, the beans and the wheat are prepared separately before being combined and fermented, after which the sauce is extracted and treated. What stands out is the length of the fermentation, which lasts for months, whereas every other timed stage takes hours or days.\n\nAt the outset, the soybeans are soaked in water for 12 hours and steamed until soft, while the wheat grains are roasted and crushed. The two are then mixed in equal amounts, and a mould culture is added. This mixture is spread on trays and kept at 30°C for 3 days, during which it develops into a mass known as koji.\n\nIn the next phase, the koji is placed in tanks of salt water to form a thick mash, which is left to ferment for 6-12 months and stirred regularly. Afterwards, the mash is wrapped in cloth and pressed: the liquid is kept, while the solids are sold as animal feed. The raw sauce is heated to 80°C to halt fermentation and deepen its colour, before finally being filtered, bottled and labelled.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "a ten-stage process that begins with two raw ingredients",
+          "why": "The introduction adds useful framing (the number of stages and the inputs) without copying the rubric."
+        },
+        {
+          "phrase": "the beans and the wheat are prepared separately before being combined and fermented",
+          "why": "Summarises the shape of the whole process in one clause; 'before being' plus past participles is a compact passive structure."
+        },
+        {
+          "phrase": "What stands out is the length of the fermentation",
+          "why": "A cleft sentence puts the most striking feature at the front, signalling a key overview point."
+        },
+        {
+          "phrase": "whereas every other timed stage takes hours or days",
+          "why": "Compares one stage with all the others, which shows the examiner you have looked at the diagram as a whole."
+        },
+        {
+          "phrase": "during which it develops into a mass known as koji",
+          "why": "'Known as' introduces the technical term naturally, and 'during which' ties it to the 3-day period."
+        },
+        {
+          "phrase": "the liquid is kept, while the solids are sold as animal feed",
+          "why": "Reports both outputs of the pressing stage and contrasts them with 'while'; a by-product is easy to overlook."
+        },
+        {
+          "phrase": "before finally being filtered, bottled and labelled",
+          "why": "Folds the last stage into the previous sentence and signals the end of the process with 'finally'."
+        }
+      ],
+      "tips": [
+        "Stages 1-3 prepare two different ingredients. Make this clear ('the soybeans are ... while the wheat grains are ...') so that the reader does not think the wheat is added to the beans at that point.",
+        "Compare the timings, not just report them. Fermentation (6-12 months) is far longer than anything else on the diagram (12 hours, 3 days), and that contrast belongs in the overview.",
+        "Introduce a technical word such as 'koji' with 'known as' or 'called', and then use it freely. You cannot paraphrase a name, but you can show that you understand it.",
+        "Check each card for a second output. The pressing stage produces both the liquid and the solids, and mentioning what happens to the solids (animal feed) shows careful reading."
+      ]
+    },
+    {
+      "id": "t1-process-5",
+      "visualType": "process",
+      "topic": "energy",
+      "title": "Electricity from a hydroelectric dam",
+      "prompt": "The diagram below shows how a hydroelectric dam generates electricity.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "process",
+          "title": "Generating electricity at a hydroelectric dam",
+          "layout": "linear",
+          "steps": [
+            {
+              "label": "Inflow",
+              "detail": "Rain and melting snow feed the river upstream",
+              "icon": "rain"
+            },
+            {
+              "label": "Storage",
+              "detail": "Water collects in a reservoir behind a concrete dam 180 metres high",
+              "icon": "water"
+            },
+            {
+              "label": "Intake",
+              "detail": "Gates open and water enters through a screen that traps debris",
+              "icon": "filter"
+            },
+            {
+              "label": "Penstock",
+              "detail": "Water drops through a steep pipe, gathering speed",
+              "icon": "pipe"
+            },
+            {
+              "label": "Turbine",
+              "detail": "The water spins the turbine, then flows into the river below the dam",
+              "icon": "gear"
+            },
+            {
+              "label": "Generator",
+              "detail": "A shaft from the turbine turns the generator, producing electricity",
+              "icon": "power"
+            },
+            {
+              "label": "Transformer",
+              "detail": "Voltage is raised to 400,000 volts for long-distance transmission",
+              "icon": "box"
+            },
+            {
+              "label": "Distribution",
+              "detail": "Power lines carry the electricity to homes and businesses",
+              "icon": "home"
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Eight stages: the first five follow the water through the dam and the last three follow the electricity from the generator to consumers. The water is returned to the river rather than used up.",
+        "keyFeatures": [
+          "Rain and melting snow feed the river; the water collects in a reservoir behind a concrete dam 180 metres high.",
+          "The gates open, a screen at the intake traps debris, and the water drops through a steep pipe (the penstock), gathering speed.",
+          "The water spins the turbine and then flows into the river below the dam.",
+          "A shaft from the turbine turns the generator; a transformer raises the voltage to 400,000 volts; power lines carry the electricity to homes and businesses."
+        ],
+        "grouping": "Follow the two things that move: paragraph 3 traces the water (stages 1-5) and paragraph 4 traces the electricity (stages 6-8)."
+      },
+      "modelAnswer": "This diagram depicts the way in which a hydroelectric dam uses the water of a river to generate electricity, which is then supplied to consumers.\n\nIn general, the process consists of eight stages, the first five of which trace the path of the water, while the last three concern the production and delivery of electricity. Notably, the water is not used up but is returned to the river.\n\nFirst, rain and melting snow feed the river upstream, and the water collects in a reservoir behind a 180-metre-high concrete dam. When the gates are opened, it flows into the intake, where a screen traps any debris, and then drops through a steep pipe, the penstock, gathering speed as it falls. This fast-moving water spins a turbine and then flows out into the river below the dam.\n\nThe rotating turbine is connected by a shaft to a generator, which produces electricity. A transformer then raises the voltage to 400,000 volts so that the power can be transmitted over long distances. Finally, power lines carry the electricity to homes and businesses.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "the first five of which trace the path of the water, while the last three concern the production and delivery of electricity",
+          "why": "'The first five of which' groups the stages inside one overview sentence, and 'while' sets the two halves of the process against each other."
+        },
+        {
+          "phrase": "the water is not used up but is returned to the river",
+          "why": "Picks out a feature that is easy to miss (the water leaves the dam at stage 5) and reports it with a clear 'not ... but' contrast."
+        },
+        {
+          "phrase": "where a screen traps any debris",
+          "why": "A 'where' relative clause attaches the detail to the place it happens, so the intake and its screen fit in one sentence."
+        },
+        {
+          "phrase": "a steep pipe, the penstock, gathering speed as it falls",
+          "why": "Describes the pipe first and gives its technical name in apposition, so the term is explained rather than simply copied."
+        },
+        {
+          "phrase": "This fast-moving water",
+          "why": "Refers back to the speed gained in the penstock, which links two stages and avoids repeating 'the water' yet again."
+        },
+        {
+          "phrase": "is connected by a shaft to a generator",
+          "why": "Paraphrases 'A shaft from the turbine turns the generator' with a passive structure, showing flexibility with the card's wording."
+        },
+        {
+          "phrase": "so that the power can be transmitted over long distances",
+          "why": "A purpose clause reports the reason given on the card itself, which is the only kind of explanation a Task 1 report should include."
+        }
+      ],
+      "tips": [
+        "This diagram tracks two different things, first water and then electricity. Use that switch for your paragraph break and say so in the overview.",
+        "Not every step needs the passive. Natural forces and machines can be the subjects of active verbs: 'this fast-moving water spins a turbine', 'power lines carry the electricity'.",
+        "Explain a technical label briefly using the information on its card ('a steep pipe, the penstock'), but do not add science the diagram does not give, such as how a generator works.",
+        "Check the form of each figure. A measurement placed before a noun is hyphenated and singular ('a 180-metre-high dam'), but after the noun it is plural with no hyphens ('a dam 180 metres high'). Write large numbers with a comma ('400,000 volts') so that they are easy to read."
+      ]
+    },
+    {
+      "id": "t1-process-6",
+      "visualType": "process",
+      "topic": "environment",
+      "title": "Making recycled paper",
+      "prompt": "The diagram below shows the stages in the production of recycled paper.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "process",
+          "title": "Producing recycled paper",
+          "layout": "linear",
+          "steps": [
+            {
+              "label": "Collection",
+              "detail": "Used paper and cardboard are collected from homes and offices",
+              "icon": "truck"
+            },
+            {
+              "label": "Sorting",
+              "detail": "Waste is separated into grades: newspaper, office paper and cardboard",
+              "icon": "sort"
+            },
+            {
+              "label": "Pulping",
+              "detail": "Paper is soaked and churned with water to form a pulp",
+              "icon": "mix"
+            },
+            {
+              "label": "Screening",
+              "detail": "Screens remove staples, plastic and glue from the pulp",
+              "icon": "filter"
+            },
+            {
+              "label": "De-inking",
+              "detail": "Air bubbles carry the ink to the surface, where it is skimmed off as foam",
+              "icon": "water"
+            },
+            {
+              "label": "Bleaching",
+              "detail": "Pulp is whitened with hydrogen peroxide (white paper only)",
+              "icon": "tank"
+            },
+            {
+              "label": "Forming and pressing",
+              "detail": "Pulp (99% water) is spread on a moving mesh; rollers squeeze out water",
+              "icon": "press"
+            },
+            {
+              "label": "Drying",
+              "detail": "The sheet passes over steam-heated cylinders",
+              "icon": "dry"
+            },
+            {
+              "label": "Finishing",
+              "detail": "Paper is wound onto large reels or cut into sheets",
+              "icon": "cut"
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Nine steps in three phases: collecting and sorting the waste, breaking it down and cleaning it, then forming new paper. Bleaching is the only optional step, as it is used only for white paper.",
+        "keyFeatures": [
+          "Used paper and cardboard are collected from homes and offices and sorted into grades (newspaper, office paper, cardboard).",
+          "The waste is soaked and churned into pulp; screens remove staples, plastic and glue; air bubbles carry the ink to the surface, where it is skimmed off as foam.",
+          "The exception: only pulp for white paper is whitened with hydrogen peroxide.",
+          "The pulp, still 99% water, is spread on a moving mesh and pressed by rollers, dried over steam-heated cylinders, and then wound onto reels or cut into sheets."
+        ],
+        "grouping": "Paragraph 3 covers the first two phases (steps 1-6: collecting, sorting and cleaning, including the optional bleaching); paragraph 4 covers the papermaking itself (steps 7-9)."
+      },
+      "modelAnswer": "How used paper is turned into new paper is shown in the diagram, which sets out the nine steps from collection to the finished product.\n\nTaken as a whole, these steps can be seen to fall into three broad phases: the waste is gathered and sorted, it is broken down and cleaned, and it is finally made into fresh paper. Only one step, bleaching, is optional, since it is required solely for white paper.\n\nInitially, used paper and cardboard are collected from homes and offices and separated into grades such as newspaper and office paper. Next, the waste is soaked and churned with water to form a pulp, which passes through screens that remove staples, plastic and glue. Air bubbles are then used to carry the ink to the surface, where it is skimmed off as foam, and any pulp intended for white paper is whitened with hydrogen peroxide.\n\nIn the last phase, the pulp, which is still 99% water at this point, is spread onto a moving mesh, and rollers squeeze much of this water out. The newly formed sheet then travels over steam-heated cylinders to dry before being wound onto large reels or cut into individual sheets.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "these steps can be seen to fall into three broad phases",
+          "why": "Grouping nine steps into three phases gives the overview a clear shape; 'can be seen to' is a formal way of presenting the writer's reading of the diagram, and 'Taken as a whole' signals that this is the big picture."
+        },
+        {
+          "phrase": "Only one step, bleaching, is optional, since it is required solely for white paper",
+          "why": "Picks out the one exception in the process, which is exactly the kind of main feature an overview should include."
+        },
+        {
+          "phrase": "separated into grades such as newspaper and office paper",
+          "why": "'Such as' gives examples from the card without copying the whole list, which keeps the sentence light."
+        },
+        {
+          "phrase": "which passes through screens that remove staples, plastic and glue",
+          "why": "Two relative clauses in a row ('which ...', 'that ...') move from the pulp to the screens to what they remove, all in one sentence."
+        },
+        {
+          "phrase": "any pulp intended for white paper",
+          "why": "'Intended for' restates the card's '(white paper only)' accurately and shows that the step does not apply to all the pulp."
+        },
+        {
+          "phrase": "which is still 99% water at this point",
+          "why": "The word 'still' gives the figure meaning: even after all the cleaning stages, the pulp is almost entirely water when the papermaking begins."
+        },
+        {
+          "phrase": "The newly formed sheet",
+          "why": "Renames the pulp at the point where it becomes paper, avoiding repetition and tracking the change of form."
+        }
+      ],
+      "tips": [
+        "With nine steps, group them into a few phases rather than walking through the cards with 'then ... then ... then'. Naming the phases in your overview gives the whole report a clear shape.",
+        "Spot the exception: bleaching happens only when white paper is being made. An exception like this is exactly the kind of main feature examiners hope you will select.",
+        "Avoid repeating 'pulp' in every sentence. Use 'the waste', 'this water', 'the newly formed sheet' or 'it', making sure the reader can always tell what each word refers to.",
+        "Do not write 'Step 1', 'Step 2' in your report. Sequencing words (Initially, Next, In the last phase) and linking clauses do that job more naturally."
+      ]
+    }
+  ]
+}

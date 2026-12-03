@@ -1,0 +1,373 @@
+{
+  "kind": "grammar-lesson",
+  "id": "sentence-basics",
+  "title": "Sentence basics: fragments, run-ons and joining ideas",
+  "category": "sentence-structure",
+  "level": "foundation",
+  "summary": "Build every sentence on a subject and a finite verb, join two complete ideas with a conjunction such as and, but or so, and avoid fragments, run-ons and comma splices.",
+  "whyItMatters": "Grammatical Range and Accuracy looks at two things: the variety of sentence structures you use and how well you control them, including punctuation. Fragments, run-ons and comma splices are very common in Band 5 and 6 writing, and because they break a whole sentence they are more noticeable than a single wrong word. Controlling simple and compound sentences accurately is the foundation for the mix of simple and complex sentence forms that the Band 6 descriptor mentions, and for the frequent error-free sentences that Band 7 needs.",
+  "sections": [
+    {
+      "heading": "Subject + verb: the core of every sentence",
+      "body": "A **sentence** needs at least one **clause**: a **subject** (who or what) and a **finite verb** (a verb that shows tense, such as *is, works, has risen, will open*).\n\n| Subject | Verb | The rest |\n| --- | --- | --- |\n| The museum | opens | at ten. |\n| Prices | have risen | sharply. |\n| My younger brother and I | share | a room. |\n| It | is | difficult to find a job. |\n| There | are | several reasons for this. |\n\nThree rules that learners often break:\n\n1. **Never drop the subject.** Some languages allow *Is raining* or *Is important to study*. English does not, so use **it** or **there** as an 'empty' subject: *It is important to study. There are many ways to save energy.*\n2. **Never drop the verb *be*.** *My city very crowded* has no verb. Write *My city is very crowded.*\n3. **An -ing form or *to* + verb on its own is not a finite verb.** *Students working part-time* is only a noun phrase. Add a finite verb: *Students working part-time **often have** less time to study.*\n\nCommands are the one exception: in *Turn left at the lights*, the subject *you* is understood.",
+      "examples": [
+        {
+          "en": "There are two main reasons why people move abroad.",
+          "note": "'There' + be introduces something new."
+        },
+        {
+          "en": "It is often difficult for graduates to find work in their own field.",
+          "note": "'It' fills the subject position; the real topic comes later."
+        },
+        {
+          "en": "Many people living in the suburbs commute for over an hour a day.",
+          "note": "A long subject ('Many people living in the suburbs') still needs a finite verb: 'commute'."
+        },
+        {
+          "en": "My hometown is small, but it is very lively in summer.",
+          "note": "Each clause has its own subject and its own form of 'be'."
+        }
+      ]
+    },
+    {
+      "heading": "Simple and compound sentences",
+      "body": "A **simple sentence** has one clause. It can still be long, with two subjects or two verbs that share one subject.\n\n- *Tourism creates jobs.*\n- *Tourism and farming are the main industries in the region.* (two subjects, one verb)\n- *Many students work part-time and study at the weekend.* (one subject, two verbs, no comma)\n\nA **compound sentence** joins two independent clauses, each of which could stand alone as a sentence, with a **coordinating conjunction**. Remember the seven conjunctions as **FANBOYS**:\n\n| Conjunction | Meaning | Example |\n| --- | --- | --- |\n| **for** | reason (formal, rare) | The plan failed, for nobody supported it. |\n| **and** | adds an idea | Rents are high, and wages have not risen. |\n| **nor** | adds a negative idea | The plan is not cheap, nor is it popular. |\n| **but** | contrast | The flat is small, but it is close to work. |\n| **or** | alternative | You can apply online, or you can visit the office. |\n| **yet** | surprising contrast | The job was well paid, yet she left after a month. |\n| **so** | result | The trains were cancelled, so we took a coach. |\n\n**Punctuation.** Put a comma **before** the conjunction when it joins two clauses. With two very short clauses the comma can be left out (*I called but nobody answered*). Do **not** add a comma when the second part has no subject: *She studied hard and passed* is one clause with two verbs.\n\nAfter **nor**, the auxiliary verb comes before the subject, as in a question: *nor **is it** popular, nor **did they** reply*.\n\nIn formal writing, avoid starting a sentence with *And* or *So*. Join the two ideas into one sentence, or use a linking word such as *Moreover* or *Therefore*.",
+      "examples": [
+        {
+          "en": "Public transport in my city is cheap, but it is often overcrowded.",
+          "note": "'But' joins two clauses that contrast."
+        },
+        {
+          "en": "The factory closed in 2015, so hundreds of local people lost their jobs.",
+          "note": "'So' introduces the result of the first clause."
+        },
+        {
+          "en": "Some parents cannot afford private lessons, nor do they have time to help with homework.",
+          "note": "'Nor' + auxiliary + subject: 'nor do they have'."
+        },
+        {
+          "en": "I could study medicine, or I could follow my mother into engineering.",
+          "note": "'Or' offers two alternatives, each a complete clause."
+        }
+      ]
+    },
+    {
+      "heading": "Run-on sentences and comma splices",
+      "body": "When two independent clauses are pushed together without a proper join, the result is a **run-on sentence**.\n\n- **Fused sentence** (no punctuation): *Prices have risen many families are struggling.*\n- **Comma splice** (only a comma): *Prices have risen, many families are struggling.*\n\nA comma on its own is not strong enough to join two sentences. Choose one of four fixes:\n\n| Fix | Example |\n| --- | --- |\n| Full stop | Prices have risen. Many families are struggling. |\n| Comma + FANBOYS conjunction | Prices have risen, and many families are struggling. |\n| Semicolon (for closely linked ideas) | Prices have risen; many families are struggling. |\n| Make one clause depend on the other | Because prices have risen, many families are struggling. |\n\n**The *however* trap.** *However, therefore, moreover, as a result, for example* and *in addition* are **linking adverbs** (or adverb phrases), not conjunctions, so they cannot join two clauses with a comma. Put a full stop or a semicolon before them:\n\n- Wrong: *The course is expensive, however, it is excellent.*\n- Right: *The course is expensive. However, it is excellent.*\n- Right: *The course is expensive; however, it is excellent.*\n\n**Check the words after each comma.** Comma splices often appear before *this, it, they* and *there*: *Many people work from home, this saves time.* Ask yourself: could the words after the comma stand alone as a sentence? If they could, a comma is not enough.",
+      "examples": [
+        {
+          "en": "The museum is free to enter; however, the special exhibitions cost £12.",
+          "note": "Semicolon before 'however', comma after it."
+        },
+        {
+          "en": "Air travel has become much cheaper. As a result, short city breaks are now far more common.",
+          "note": "A full stop before a linking adverb is always safe."
+        },
+        {
+          "en": "Many people now work from home, and this has reduced traffic at peak times.",
+          "note": "Without 'and', this would be a comma splice."
+        },
+        {
+          "en": "My first job was in a call centre. It was stressful, but I learnt a lot.",
+          "note": "A full stop between the first two clauses, then a conjunction for the contrast."
+        }
+      ]
+    },
+    {
+      "heading": "Fragments: sentences with a missing piece",
+      "body": "A **fragment** is a group of words that is punctuated as a sentence but is missing a subject, a finite verb or a main clause. Fragments often appear when a writer puts a full stop too early.\n\n| Type of fragment | Wrong | Fix |\n| --- | --- | --- |\n| no subject | *Is a serious problem.* | *It is a serious problem.* |\n| no finite verb | *The number of cars on the roads.* | *The number of cars on the roads has doubled.* |\n| -ing phrase alone | *Leading to higher rents.* | *More people are moving to the city, leading to higher rents.* |\n| dependent clause alone | *Because the buses are cheap.* | *Many people do not drive because the buses are cheap.* |\n| example alone | *For example, sport and music.* | *For example, schools could offer more sport and music.* |\n\nWords such as **because, although, when, while, if** and **which** make a clause **dependent**: it cannot stand alone and needs a main clause in the same sentence. You can also attach a list of examples with **such as**: *Schools could offer more practical subjects, such as cooking.*\n\n**A note on speaking.** In conversation, short answers such as *Mostly at weekends.* or *Not really.* are perfectly natural. Just follow them with full sentences that develop your answer. In Writing, every sentence must be complete.",
+      "examples": [
+        {
+          "en": "Many young people are moving to the city, which is pushing up rents.",
+          "note": "The 'which' clause is attached to a main clause, not left on its own."
+        },
+        {
+          "en": "Although the course was expensive, I think it was worth it.",
+          "note": "A dependent 'although' clause followed by a main clause."
+        },
+        {
+          "en": "Schools could offer more practical subjects, such as cooking and basic first aid.",
+          "note": "'Such as' attaches the examples to the main clause."
+        },
+        {
+          "en": "Not really. I used to watch a lot of TV, but these days I mostly listen to podcasts.",
+          "note": "A natural short answer in Speaking, then full sentences to develop it."
+        }
+      ]
+    },
+    {
+      "heading": "Building variety: choosing and combining",
+      "body": "Accuracy is only half the story; the other half is **range**. A paragraph of nothing but short simple sentences sounds choppy, and a chain of *and ... and ... and* sounds breathless. Aim for a mix.\n\n**Choppy:** *My town has a river. The river is polluted. Factories dump waste in it. The council has done nothing.*\n\n**Better:** *My town has a beautiful river, but it is badly polluted. Factories still dump waste in it, and the council has done nothing to stop them.*\n\nFour guidelines:\n\n- **One joining word per join.** *Although ... but* and *Because ... so* use two joining words for one link. Choose one: *Although the flat is small, it is comfortable.* / *The flat is small, but it is comfortable.*\n- **Choose the conjunction for its meaning.** *So* introduces a result and *because* a reason, so they point in opposite directions: *It rained, so we stayed in.* / *We stayed in because it rained.*\n- **Keep compound sentences to two or three clauses.** Longer chains are hard to follow; start a new sentence instead.\n- **Use a short simple sentence for impact.** After a longer sentence, a short one gives a point emphasis: *Some argue that university fees should be abolished altogether. This is unrealistic.*",
+      "examples": [
+        {
+          "en": "Although the flat is small, it is comfortable and close to my office.",
+          "note": "One joining word ('although') for one link."
+        },
+        {
+          "en": "Fewer people buy newspapers today, yet many still trust printed news more than social media.",
+          "note": "'Yet' signals a contrast the reader may not expect."
+        },
+        {
+          "en": "The first proposal was too expensive. The second was cheaper, but it would have taken ten years to complete.",
+          "note": "A simple sentence followed by a compound one."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Is very important to learn a second language.",
+      "right": "It is very important to learn a second language.",
+      "why": "Every English sentence needs a subject, even when it carries no real meaning. Use 'it' (or 'there') to fill the subject position."
+    },
+    {
+      "wrong": "My hometown very quiet, but it has a beautiful old market.",
+      "right": "My hometown is very quiet, but it has a beautiful old market.",
+      "why": "The first clause has no verb. 'Be' cannot be left out in English, so each clause needs its own 'is', 'are', 'was' and so on."
+    },
+    {
+      "wrong": "Many people work from home now, this saves them time and money.",
+      "right": "Many people work from home now, and this saves them time and money.",
+      "why": "Both parts could stand alone as sentences, so a comma is not enough: this is a comma splice. Add a conjunction such as 'and', or use a full stop or a semicolon."
+    },
+    {
+      "wrong": "Online shopping is convenient, however, it is bad for local shops.",
+      "right": "Online shopping is convenient; however, it is bad for local shops.",
+      "why": "'However' is a linking adverb, not a conjunction, so it cannot join two clauses after a comma. Use a semicolon or a full stop before it."
+    },
+    {
+      "wrong": "Because public transport is cheap and reliable. Many residents do not own a car.",
+      "right": "Because public transport is cheap and reliable, many residents do not own a car.",
+      "why": "A 'because' clause is dependent and cannot stand alone as a sentence. Join it to the main clause with a comma."
+    },
+    {
+      "wrong": "Some governments have taken action. For example, the introduction of a tax on sugary drinks.",
+      "right": "Some governments have taken action. For example, several have introduced a tax on sugary drinks.",
+      "why": "The second part has no subject or finite verb, so it is a fragment. Give it a subject and a verb, or attach the example to the first sentence with 'such as'."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-2",
+      "tip": "When you check your essay, look at every comma between two parts that could each stand alone as a sentence, and make sure a conjunction such as 'and', 'but' or 'so' follows it. Mix short simple sentences for your main claims with compound sentences for balance and contrast.",
+      "example": "Public libraries are changing. Many have reduced their book collections, but they now offer free internet access, and some run coding clubs for children."
+    },
+    {
+      "where": "writing-task-1",
+      "tip": "Compound sentences are a quick way to compare: 'but' joins two contrasting trends and 'and' joins two similar ones. Keep each sentence to two clauses so the figures stay clear.",
+      "example": "Sales of laptops rose steadily over the decade, but sales of desktop computers fell by almost half."
+    },
+    {
+      "where": "letter",
+      "tip": "In an informal letter, a closing fragment such as 'Looking forward to hearing from you' is fine. In a formal letter, write it as a full sentence with a subject and verb.",
+      "example": "I would be grateful if you could reply by Friday, as I need to book my train ticket. I look forward to hearing from you."
+    },
+    {
+      "where": "speaking",
+      "tip": "Short answers and fragments are natural in conversation, but extend them with 'and', 'but' and 'so' to show range. Avoid long chains held together only by 'and'.",
+      "example": "Not really. I used to play football a lot, but I hurt my knee a couple of years ago, so these days I mostly swim."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "Which of these is a complete sentence?",
+      "options": [
+        "Because the library was closed all weekend.",
+        "My brother and his two best friends from school.",
+        "Waiting outside the library for over an hour.",
+        "The library was closed all weekend."
+      ],
+      "answer": 3,
+      "explanation": "A complete sentence needs a subject and a finite verb in a main clause: 'The library' + 'was closed'. The first option is a dependent 'because' clause, the second has no verb, and the third has only an -ing form and no subject."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-02",
+      "prompt": "____ is important to get enough sleep the night before the test.",
+      "hint": "add a subject",
+      "answers": [
+        "It"
+      ],
+      "explanation": "English sentences always need a subject. When the real topic (to get enough sleep) comes later, 'it' fills the subject position: It is important to ..."
+    },
+    {
+      "kind": "match",
+      "id": "ex-03",
+      "prompt": "Match each conjunction with what it does.",
+      "pairs": [
+        [
+          "and",
+          "adds a similar or extra idea"
+        ],
+        [
+          "but",
+          "introduces a contrast"
+        ],
+        [
+          "so",
+          "introduces a result"
+        ],
+        [
+          "or",
+          "introduces an alternative"
+        ],
+        [
+          "for",
+          "gives a reason (formal and rare)"
+        ]
+      ],
+      "explanation": "These are coordinating conjunctions: they join two complete clauses. 'And' adds, 'but' contrasts, 'so' gives a result, 'or' gives a choice, and 'for' gives a reason in formal writing (The plan failed, for nobody supported it)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-04",
+      "prompt": "Rents in the city centre are very high, ____ many young workers choose to live in the suburbs instead.",
+      "hint": "but / so / or",
+      "answers": [
+        "so"
+      ],
+      "explanation": "Living in the suburbs is the result of high rents, and 'so' introduces a result. 'But' would need a contrast, and 'or' would need an alternative."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-05",
+      "segments": [
+        "My hometown very quiet,",
+        "but there are",
+        "some lovely parks",
+        "along the river."
+      ],
+      "errorIndex": 0,
+      "correction": "My hometown is very quiet,",
+      "explanation": "The first clause has a subject (My hometown) but no verb. The verb 'be' cannot be left out in English: My hometown is very quiet. The second clause is correct because 'there are' gives it a subject and a verb."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-06",
+      "prompt": "The hotel room was quite small, ____ it was spotless and the staff were very friendly.",
+      "options": [
+        "so",
+        "or",
+        "but",
+        "for"
+      ],
+      "answer": 2,
+      "explanation": "The second clause contrasts with the first (small, yet spotless and friendly), so 'but' is needed. 'So' would wrongly present the second clause as a result, 'or' offers an alternative, and 'for' gives a reason."
+    },
+    {
+      "kind": "order",
+      "id": "ex-07",
+      "prompt": "Put the words in order to make one compound sentence.",
+      "tokens": [
+        "The course",
+        "was expensive,",
+        "but",
+        "it",
+        "was worth",
+        "every penny."
+      ],
+      "explanation": "A compound sentence has two complete clauses joined by a conjunction, with a comma before it: 'The course was expensive' + ', but' + 'it was worth every penny'. The second clause needs its own subject, 'it'."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-08",
+      "prompt": "Which sentence is a comma splice (two sentences joined with only a comma)?",
+      "options": [
+        "I missed the bus, so I was late for my interview.",
+        "I missed the bus, I was late for my interview.",
+        "Because I missed the bus, I was late for my interview.",
+        "I missed the bus and was late for my interview."
+      ],
+      "answer": 1,
+      "explanation": "'I missed the bus' and 'I was late for my interview' are both complete sentences, and only a comma joins them. The other options are correct: one adds 'so', one makes the first clause dependent with 'because', and one has a single subject with two verbs."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-09",
+      "segments": [
+        "Many residents",
+        "of the town",
+        "do not own",
+        "a car. Because",
+        "the buses are",
+        "cheap and reliable."
+      ],
+      "errorIndex": 3,
+      "correction": "a car because",
+      "explanation": "'Because the buses are cheap and reliable' is a dependent clause, so it cannot stand alone as a sentence. Remove the full stop and join it to the main clause: Many residents of the town do not own a car because the buses are cheap and reliable."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-10",
+      "segments": [
+        "Most of my classmates",
+        "live on campus,",
+        "but",
+        "I share a flat",
+        "with my cousin",
+        "in the city centre."
+      ],
+      "errorIndex": -1,
+      "explanation": "There is no error. This is a correct compound sentence: two complete clauses, each with its own subject (Most of my classmates / I) and verb (live / share), joined by a comma and 'but'."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-11",
+      "prompt": "Which sentence is punctuated correctly?",
+      "options": [
+        "Online shopping saves time; however, it has hurt many small shops.",
+        "Online shopping saves time, however, it has hurt many small shops.",
+        "Online shopping saves time, however it has hurt many small shops.",
+        "Online shopping saves time however, it has hurt many small shops."
+      ],
+      "answer": 0,
+      "explanation": "'However' is a linking adverb, not a conjunction, so it cannot join two clauses with a comma. Put a semicolon (or a full stop) before it and a comma after it. The other three options are all comma splices or run-ons."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-12",
+      "segments": [
+        "A growing number",
+        "of employees",
+        "now work from home, this",
+        "saves them",
+        "a long and",
+        "tiring commute."
+      ],
+      "errorIndex": 2,
+      "correction": "now work from home, and this",
+      "explanation": "'This saves them a long and tiring commute' could stand alone as a sentence, so a comma is not enough to join it: this is a comma splice. Add a conjunction ('and this'), or use a full stop or a semicolon before 'this'."
+    },
+    {
+      "kind": "order",
+      "id": "ex-13",
+      "prompt": "Put the words in order to make one sentence.",
+      "tokens": [
+        "The hotel",
+        "did not",
+        "reply to",
+        "my email,",
+        "nor",
+        "did",
+        "it",
+        "refund my deposit."
+      ],
+      "explanation": "'Nor' joins two negative ideas, and after it the auxiliary comes before the subject, as in a question: 'nor did it refund my deposit', not 'nor it did refund' or 'nor it refunded'. A comma goes before 'nor' because it joins two clauses."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-14",
+      "prompt": "Which version has no fragments, run-ons or comma splices?",
+      "options": [
+        "Working from home saves time, employees no longer need to commute. It can be lonely, though.",
+        "Working from home saves time. Because employees no longer need to commute. It can be lonely, though.",
+        "Working from home saves time because employees no longer need to commute, but it can be lonely.",
+        "Although working from home saves time, but it can be lonely because employees rarely see colleagues."
+      ],
+      "answer": 2,
+      "explanation": "The third version joins a main clause to a 'because' clause and adds a contrast with ', but'. The first has a comma splice, the second leaves a 'because' clause on its own as a fragment, and the fourth uses two joining words ('Although ... but') for one link."
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+/**
+ * VoiceRecorder on fake getUserMedia / MediaRecorder / AudioContext / SpeechRecognition: the whole state machine,
+ * every way the microphone can fail, practice without recording, and clean-up of streams and object URLs.
+ */
+import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import {
+  FakeRecognition,
+  installMedia,
+  installRecognition,
+  mediaError,
+  uninstallMedia,
+  uninstallRecognition,
+  type FakeMedia,
+} from '@/lib/speech/testing';
+import { VoiceRecorder } from '../VoiceRecorder';
+
+vi.mock('@/lib/sound', () => ({ play: vi.fn(), haptic: vi.fn() }));
+
+let media: FakeMedia;
+const flush = (ms = 0) => act(() => vi.advanceTimersByTimeAsync(ms));
+const click = (name: string | RegExp) => fireEvent.click(screen.getByRole('button', { name }));
+
+beforeEach(() => {
+  vi.useFakeTimers();
+  document.documentElement.dataset.motion = 'reduce';
+  media = installMedia();
+});
+
+afterEach(() => {
+  cleanup();
+  vi.useRealTimers();
+  uninstallMedia();
+  uninstallRecognition();
+  delete document.documentElement.dataset.motion;
+});
+
+describe('VoiceRecorder', () => {
+  it('records, plays back and hands over the take only when the learner keeps it', async () => {
+    const onRecorded = vi.fn();
+    render(<VoiceRecorder maxSeconds={60} onRecorded={onRecorded} prompt="Describe a teacher." />);
+    expect(screen.getByText('Describe a teacher.')).toBeTruthy();
+
+    click('Start recording');
+    expect(screen.getByRole('button', { name: 'Waiting for the microphone' })).toBeTruthy();
+    await flush();
+    expect(screen.getByRole('button', { name: 'Stop recording' })).toBeTruthy();
+    expect(screen.getByText('Recording. Tap the square to stop.')).toBeTruthy();
+
+    await flush(3200);
+    expect(screen.getByText('0:03')).toBeTruthy();
+    click('Stop recording');
+    await flush(50);
+    expect(screen.getByText('Your take')).toBeTruthy();
+    const audio = document.querySelector('audio');
+    expect(audio?.getAttribute('src')).toBe('blob:take-1');
+    expect(onRecorded).not.toHaveBeenCalled();
+    expect(media.streams[0]?.tracks[0]?.stopped).toBe(true); // the browser's recording light goes out
+
+    click('Keep this take');
+    expect(screen.getByText('Saved')).toBeTruthy();
+    expect(onRecorded).toHaveBeenCalledTimes(1);
+    expect(onRecorded.mock.calls[0]?.[0]).toMatchObject({ url: 'blob:take-1', seconds: 3.2 });
+  });
+
+  it('stops by itself at the time limit', async () => {
+    render(<VoiceRecorder maxSeconds={2} onRecorded={() => {}} />);
+    click('Start recording');
+    await flush();
+    await flush(2500);
+    expect(screen.getByText('Your take')).toBeTruthy();
+    expect(screen.getByLabelText('Length 0:02')).toBeTruthy();
+  });
+
+  it('frees a discarded take at once and the kept one on unmount', async () => {
+    const view = render(<VoiceRecorder maxSeconds={60} onRecorded={() => {}} />);
+    click('Start recording');
+    await flush();
+    await flush(1000);
+    click('Stop recording');
+    await flush(50);
+    click('Record again'); // take 1 was never kept
+    await flush();
+    expect(media.revoked).toContain('blob:take-1');
+    await flush(1000);
+    click('Stop recording');
+    await flush(50);
+    click('Keep this take');
+    expect(media.revoked).not.toContain('blob:take-2');
+    view.unmount();
+    expect(media.revoked).toContain('blob:take-2');
+  });
+
+  it('explains a refused microphone and recovers on "Try again"', async () => {
+    media.failures.push(mediaError('NotAllowedError'));
+    render(<VoiceRecorder maxSeconds={60} onRecorded={() => {}} />);
+    click('Start recording');
+    await flush();
+    expect(screen.getByRole('alert').textContent).toMatch(/Microphone access is off/);
+    expect(screen.getByText(/address bar/)).toBeTruthy();
+    click('Try again');
+    await flush();
+    expect(screen.getByRole('button', { name: 'Stop recording' })).toBeTruthy();
+  });
+
+  it('says when there is no microphone at all', async () => {
+    media.failures.push(mediaError('NotFoundError'), mediaError('NotFoundError'));
+    render(<VoiceRecorder maxSeconds={60} onRecorded={() => {}} />);
+    click('Start recording');
+    await flush();
+    expect(screen.getByText('No microphone found')).toBeTruthy();
+  });
+
+  it('cancels a pending permission prompt and releases the microphone when it opens', async () => {
+    let resolve: ((stream: unknown) => void) | null = null;
+    Object.defineProperty(navigator, 'mediaDevices', {
+      configurable: true,
+      value: { getUserMedia: () => new Promise((r) => (resolve = r)) },
+    });
+    const track = { stopped: false, onended: null, stop() { this.stopped = true; } };
+    render(<VoiceRecorder maxSeconds={60} onRecorded={() => {}} />);
+    click('Start recording');
+    await flush();
+    click('Cancel');
+    expect(screen.getByRole('button', { name: 'Start recording' })).toBeTruthy();
+    act(() => resolve?.({ getTracks: () => [track] }));
+    await flush();
+    expect(track.stopped).toBe(true);
+    expect(screen.getByRole('button', { name: 'Start recording' })).toBeTruthy();
+  });
+
+  it('ignores a cancelled prompt that answers after the learner has started again', async () => {
+    const real = navigator.mediaDevices.getUserMedia;
+    let answerFirst: (() => void) | null = null;
+    let calls = 0;
+    Object.defineProperty(navigator, 'mediaDevices', {
+      configurable: true,
+      value: {
+        getUserMedia: (constraints: MediaStreamConstraints) => {
+          calls += 1;
+          if (calls === 1) return new Promise((resolve) => (answerFirst = () => resolve(real(constraints))));
+          return real(constraints);
+        },
+      },
+    });
+    render(<VoiceRecorder maxSeconds={60} onRecorded={() => {}} />);
+    click('Start recording');
+    await flush();
+    click('Cancel');
+    click('Start recording');
+    await flush();
+    expect(screen.getByRole('button', { name: 'Stop recording' })).toBeTruthy();
+
+    // The first prompt is finally answered: its microphone is released and the live take carries on.
+    act(() => answerFirst?.());
+    await flush();
+    expect(screen.getByRole('button', { name: 'Stop recording' })).toBeTruthy();
+    expect(media.streams).toHaveLength(2);
+    expect(media.streams[1]?.tracks[0]?.stopped).toBe(true);
+    expect(media.streams[0]?.tracks[0]?.stopped).toBe(false);
+  });
+
+  it('keeps focus on the record button while it waits for the microphone', async () => {
+    render(<VoiceRecorder maxSeconds={60} onRecorded={() => {}} />);
+    const button = screen.getByRole('button', { name: 'Start recording' });
+    button.focus();
+    click('Start recording');
+    const waiting = screen.getByRole('button', { name: 'Waiting for the microphone' });
+    expect(waiting.getAttribute('aria-disabled')).toBe('true');
+    expect(document.activeElement).toBe(waiting);
+    fireEvent.click(waiting); // a second press while waiting asks for nothing new
+    await flush();
+    expect(screen.getByRole('button', { name: 'Stop recording' })).toBeTruthy();
+  });
+
+  it('falls back to practising without recording where recording is impossible', async () => {
+    uninstallMedia();
+    const onRecorded = vi.fn();
+    render(<VoiceRecorder maxSeconds={90} minSeconds={30} onRecorded={onRecorded} />);
+    expect(screen.getByText('Recording is not available here')).toBeTruthy();
+    expect(screen.queryByRole('button', { name: 'Try again' })).toBeNull();
+    click('Practise without recording');
+    expect(screen.queryByRole('button', { name: 'Record instead' })).toBeNull();
+    click('Start speaking');
+    await flush(5100);
+    click('I have finished');
+    expect(onRecorded).toHaveBeenCalledWith({ seconds: 5 });
+    expect(screen.getByText(/You spoke for 0:05/)).toBeTruthy();
+  });
+
+  it('ends practice at the hard stop, like the examiner would', async () => {
+    const onRecorded = vi.fn();
+    render(<VoiceRecorder maxSeconds={4} onRecorded={onRecorded} />);
+    click('Practise without recording');
+    click('Start speaking');
+    await flush(5000);
+    expect(onRecorded).toHaveBeenCalledWith({ seconds: 4 });
+  });
+
+  it('shows a live transcript where it can and keeps the final words with the take', async () => {
+    installRecognition();
+    const onRecorded = vi.fn();
+    render(<VoiceRecorder maxSeconds={60} autoTranscribe onRecorded={onRecorded} />);
+    click('Start recording');
+    await flush();
+    const recogniser = FakeRecognition.last;
+    expect(recogniser?.started).toBe(true);
+    act(() => recogniser?.results([['I would like to talk about', true], ['my teacher', false]]));
+    expect(screen.getByText(/I would like to talk about/)).toBeTruthy();
+    expect(screen.getByText(/my teacher/)).toBeTruthy();
+
+    await flush(2000);
+    click('Stop recording');
+    act(() => {
+      recogniser?.results([['I would like to talk about my teacher', true]]);
+      recogniser?.end();
+    });
+    await flush(100);
+    expect(screen.getByText('What we heard')).toBeTruthy();
+    click('Keep this take');
+    expect(onRecorded.mock.calls[0]?.[0]).toMatchObject({ transcript: 'I would like to talk about my teacher' });
+  });
+
+  it('tells the learner when no live transcript is possible', () => {
+    render(<VoiceRecorder maxSeconds={60} autoTranscribe onRecorded={() => {}} />);
+    expect(screen.getByText(/Live transcripts need Chrome or Edge/)).toBeTruthy();
+  });
+});

@@ -1,0 +1,233 @@
+{
+  "kind": "reading",
+  "id": "ac-t06-p1",
+  "module": "academic",
+  "test": 6,
+  "part": 1,
+  "title": "Messages Under the Streets: The Pneumatic Post",
+  "blurb": "How nineteenth-century cities sent urgent messages through tubes of moving air beneath their streets, and why the networks slowly fell silent.",
+  "topic": "history",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Messages Under the Streets: The Pneumatic Post",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In the middle of the nineteenth century, the electric telegraph could carry a message between two cities in minutes, yet the final stage of its journey was often painfully slow. Once a telegram reached a central office, it still had to be written out by hand and carried through crowded streets to a branch office or to the person it was addressed to. In large cities, where roads were blocked by carts, horses and pedestrians, a messenger boy on foot could take longer to cross a few districts than the electric signal had taken to cross the country. Engineers therefore began to look for a way of moving small pieces of paper across a city at something closer to the speed of the wire."
+        },
+        {
+          "label": "B",
+          "text": "The answer they found was air. In 1853 the engineer Josiah Latimer Clark laid a tube a little over 200 metres long between the London Stock Exchange and a nearby telegraph office. Messages were rolled up inside a small cylinder, known as a carrier, which was then sucked along the pipe by a pump that removed the air in front of it. The principle was simple: air moves from an area of high pressure towards one of lower pressure, and an object that fits closely inside a pipe is carried along with it. Later systems combined suction with compressed air blown in from behind, which allowed carriers to travel further and in both directions."
+        },
+        {
+          "label": "C",
+          "text": "Over the following decades the idea spread across Europe. Berlin opened a network in 1865 and Paris followed a year later, while Vienna, Prague and a number of other cities eventually built systems of their own. At first the tubes served only the telegraph service, but several cities later opened them to the general public. Customers could buy a special letter card at a post office counter, write their message on it and hand it back, knowing that it would be delivered on the other side of the city within an hour or two. In Paris these cards were printed on thin blue paper, and the expression 'petit bleu' ('little blue') became an everyday name for an urgent note."
+        },
+        {
+          "label": "D",
+          "text": "Building such a network was demanding work. The tubes, made of iron and later of steel, had to be laid beneath busy streets, often alongside sewers and water mains, and their joints had to be almost perfectly smooth, because even a tiny step inside a pipe could trap a carrier. Sharp bends caused similar trouble, so routes were planned with gentle curves wherever possible. At each station, steam engines drove the pumps and compressors, although electric motors later replaced them. Staff sorted the incoming carriers by hand and sent them on towards the next station, so a message crossing a large city might pass through several stations before it reached the one nearest its destination."
+        },
+        {
+          "label": "E",
+          "text": "Across the Atlantic, the United States Post Office used pneumatic tubes mainly for ordinary mail rather than for telegrams. Philadelphia opened a short line in 1893, and four years later New York began a network that eventually linked 23 post offices through roughly 43 kilometres of tubes. The New York carriers were much larger than most European ones, each holding several hundred letters, and they moved mail between the main sorting office and its branches in a fraction of the time taken by horse-drawn vans. Newspapers enjoyed reporting unusual cargo, and on the opening day one carrier is said to have contained a live cat, which arrived shaken but unharmed."
+        },
+        {
+          "label": "F",
+          "text": "None of these systems was trouble-free. Carriers occasionally became stuck, and because operators could judge only roughly where a blockage lay, freeing one sometimes meant digging up the street. Repairs were expensive, and the tubes could not easily be extended to new suburbs as cities grew outwards. In New York, the service was suspended for several years around the end of the First World War, and critics argued that motor vans, which were becoming faster and cheaper, could do the same job with far greater flexibility."
+        },
+        {
+          "label": "G",
+          "text": "The decline, when it came, was gradual. The spread of the telephone meant that urgent messages could be sent without any paper at all, and road vehicles took over most short-distance mail. New York ended its pneumatic service in 1953. In Paris, the network, which had grown to several hundred kilometres, survived until 1984, by which time fax machines were starting to appear in offices. Prague kept its system working longer than any other city, until floods in 2002 badly damaged the machinery."
+        },
+        {
+          "label": "H",
+          "text": "The technology itself, however, never disappeared. Many hospitals today rely on pneumatic tubes to carry blood samples and medicines between wards and laboratories, and some supermarkets and banks use them to move cash safely away from the tills. Engineers designing new forms of high-speed transport have also returned to the old idea of sending a capsule through a tube, although on a far larger scale. For historians, the city networks are a reminder that the desire for rapid communication is much older than the internet: a Parisian who posted a 'little blue' card in 1900 could reasonably expect a reply the same afternoon."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Before pneumatic tubes were introduced, a telegram could take longer to cross a city than to travel between cities.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph A says a messenger boy 'could take longer to cross a few districts than the electric signal had taken to cross the country'. 'Cross a city' paraphrases 'cross a few districts', and 'travel between cities' matches the signal crossing the country, so the statement agrees with the passage.",
+          "evidence": "a messenger boy on foot could take longer to cross a few districts than the electric signal had taken to cross the country"
+        },
+        {
+          "n": 2,
+          "prompt": "In Clark's first tube, carriers were pushed along by compressed air blown in behind them.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B says the carrier 'was then sucked along the pipe by a pump that removed the air in front of it'. Compressed air from behind is mentioned, but only for 'Later systems', so the statement contradicts what the passage says about Clark's tube.",
+          "evidence": "which was then sucked along the pipe by a pump that removed the air in front of it"
+        },
+        {
+          "n": 3,
+          "prompt": "Clark's tube was built because the London Stock Exchange asked for it.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B tells us where Clark's tube ran, between the London Stock Exchange and a telegraph office, but not who asked for it or why it was built in that place. Do not assume a reason that the passage does not state: the answer is NOT GIVEN."
+        },
+        {
+          "n": 4,
+          "prompt": "In some cities, ordinary people were allowed to send their own messages through the tubes.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C says that 'several cities later opened them to the general public', and goes on to describe customers buying letter cards. 'Ordinary people' paraphrases 'the general public'. The earlier sentence about the tubes serving 'only the telegraph service' describes the first years, not the later situation.",
+          "evidence": "At first the tubes served only the telegraph service, but several cities later opened them to the general public."
+        },
+        {
+          "n": 5,
+          "prompt": "Steam engines powered the pumps at pneumatic post stations for as long as the networks operated.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D says steam engines drove the pumps and compressors, 'although electric motors later replaced them'. Because steam power was replaced, the statement that it lasted for the whole life of the networks contradicts the passage.",
+          "evidence": "At each station, steam engines drove the pumps and compressors, although electric motors later replaced them."
+        },
+        {
+          "n": 6,
+          "prompt": "The carriers used in New York travelled faster than those used in Europe.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E compares New York's carriers with European ones only in size: they were 'much larger' and held 'several hundred letters'. It says they were quicker than horse-drawn vans, but it never compares their speed with European carriers, so the answer is NOT GIVEN."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "A member of the public wishing to send a message by tube first had to buy a ____ at a post office.",
+          "answer": [
+            "letter card",
+            "letter-card"
+          ],
+          "explanation": "Paragraph C says 'Customers could buy a special letter card at a post office counter'. 'Member of the public' paraphrases 'Customers'. The nickname 'petit bleu' is wrong here: it was the everyday name used in Paris, not the item you bought, and the question asks what had to be bought.",
+          "evidence": "Customers could buy a special letter card at a post office counter"
+        },
+        {
+          "n": 8,
+          "prompt": "Since a carrier could easily become trapped, the ____ in the tubes needed to be almost perfectly smooth.",
+          "answer": [
+            "joints"
+          ],
+          "explanation": "Paragraph D says the tubes' 'joints had to be almost perfectly smooth, because even a tiny step inside a pipe could trap a carrier'. 'Needed to be' paraphrases 'had to be'. 'Bends' also caused trouble, but the passage says they were avoided with gentle curves, not made smooth.",
+          "evidence": "their joints had to be almost perfectly smooth, because even a tiny step inside a pipe could trap a carrier"
+        },
+        {
+          "n": 9,
+          "prompt": "Because nobody knew exactly where a stuck carrier was, workers sometimes had to dig up the ____ to release it.",
+          "answer": [
+            "street"
+          ],
+          "explanation": "Paragraph F says that because operators 'could judge only roughly where a blockage lay, freeing one sometimes meant digging up the street'. 'Release it' paraphrases 'freeing one'. 'Suburbs' appears in the next sentence, but it is about extending the network, not about stuck carriers.",
+          "evidence": "because operators could judge only roughly where a blockage lay, freeing one sometimes meant digging up the street"
+        },
+        {
+          "n": 10,
+          "prompt": "In many modern hospitals, tubes are used to send blood samples and ____ to different parts of the building.",
+          "answer": [
+            "medicines"
+          ],
+          "explanation": "Paragraph H says hospitals use pneumatic tubes 'to carry blood samples and medicines between wards and laboratories'. 'Different parts of the building' paraphrases 'between wards and laboratories'. 'Cash' is also carried by tube, but in supermarkets and banks, not hospitals.",
+          "evidence": "Many hospitals today rely on pneumatic tubes to carry blood samples and medicines between wards and laboratories"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "table",
+        "title": "The end of the city pneumatic post",
+        "headers": [
+          "Place or cause",
+          "Details"
+        ],
+        "rows": [
+          [
+            "Competition",
+            "The [[11]] allowed urgent messages to be sent with no paper involved, and road vehicles carried most short-distance mail"
+          ],
+          [
+            "New York",
+            "Pneumatic service ended in 1953"
+          ],
+          [
+            "Paris",
+            "A network of several hundred kilometres closed in 1984, as [[12]] machines were beginning to be used in offices"
+          ],
+          [
+            "Prague",
+            "The last system still working, until its machinery was badly damaged by [[13]] in 2002"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": [
+            "telephone"
+          ],
+          "explanation": "Paragraph G says 'The spread of the telephone meant that urgent messages could be sent without any paper at all'. The table's 'with no paper involved' paraphrases 'without any paper at all'. 'Vehicles' is wrong because road vehicles took over the mail, which is already given in the table.",
+          "evidence": "The spread of the telephone meant that urgent messages could be sent without any paper at all"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "fax"
+          ],
+          "explanation": "Paragraph G says the Paris network survived until 1984, 'by which time fax machines were starting to appear in offices'. 'Beginning to be used' paraphrases 'starting to appear'. Only one word is allowed, and 'machines' is already printed in the table, so the answer is 'fax'.",
+          "evidence": "survived until 1984, by which time fax machines were starting to appear in offices"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "floods"
+          ],
+          "explanation": "Paragraph G says Prague kept its system working 'until floods in 2002 badly damaged the machinery'. 'The last system still working' paraphrases 'longer than any other city'. Write 'floods' as it appears in the passage; 'water mains' in paragraph D has nothing to do with Prague.",
+          "evidence": "until floods in 2002 badly damaged the machinery"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "telegraph",
+      "meaning": "an old system for sending messages over long distances as electrical signals along a wire"
+    },
+    {
+      "term": "telegram",
+      "meaning": "a message sent by telegraph and then delivered on paper"
+    },
+    {
+      "term": "compressed air",
+      "meaning": "air that has been pushed into a smaller space so that it is at high pressure"
+    },
+    {
+      "term": "water main",
+      "meaning": "a large underground pipe that carries a public water supply"
+    }
+  ]
+}

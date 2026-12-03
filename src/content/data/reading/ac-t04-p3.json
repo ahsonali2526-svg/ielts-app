@@ -1,0 +1,212 @@
+{
+  "kind": "reading",
+  "id": "ac-t04-p3",
+  "module": "academic",
+  "test": 4,
+  "part": 3,
+  "title": "The Placebo Problem",
+  "blurb": "Dummy treatments can ease suffering, but must doctors lie for them to work? A sceptical look at what placebos can and cannot do.",
+  "topic": "health",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "The Placebo Problem",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "'Placebo' is Latin for 'I shall please', and by the early nineteenth century the word was used for medicines given more to satisfy patients than to cure them. Its modern reputation dates from 1955, when the American anaesthetist Henry Beecher published a paper entitled 'The Powerful Placebo'. Pooling 15 studies involving 1,082 patients, he calculated that about 35 per cent had been satisfactorily relieved by dummy treatment alone. The figure entered the textbooks, and with it an appealing idea: that belief alone can heal. If so, an awkward question follows: may doctors deceive patients for their own good? I shall argue that the placebo effect is real but much narrower than its reputation suggests, and that the lie traditionally thought essential to it is both indefensible and, very probably, unnecessary."
+        },
+        {
+          "label": "B",
+          "text": "Beecher's evidence had a serious weakness: none of the studies he relied on included patients who were left untreated. People tend to consult a doctor when their symptoms are at their worst, and most complaints rise and fall of their own accord, so a good many of his patients would presumably have improved anyway. To isolate what a dummy pill itself contributes, it must be compared with no treatment at all. In 2001, two Danish researchers analysed 114 trials that had done exactly this. For objectively measured outcomes such as blood pressure, they found no good evidence that placebos made any difference. Only for outcomes reported by patients themselves, pain above all, did a benefit appear, and even that was modest."
+        },
+        {
+          "label": "C",
+          "text": "Modest, however, does not mean imaginary. In 1978, Californian researchers studied patients recovering from the removal of wisdom teeth. Those whose pain eased after a dummy injection lost that relief when given naloxone, a drug that blocks opioids. This strongly suggests that the mere expectation of relief had prompted the brain to release painkilling chemicals of its own. A placebo response is thus no proof that the pain was invented or the patient gullible, as is often assumed. Later Italian experiments approached it from the other side: painkillers delivered by a concealed, computer-controlled pump proved markedly less effective than the same doses given openly by a doctor. Part of the power of a genuine drug, it appears, lies in knowing that one is receiving it."
+        },
+        {
+          "label": "D",
+          "text": "The limits of the effect are just as instructive. In a 2011 American trial, asthma patients received, on different visits, a real inhaler, a dummy inhaler, sham acupuncture or nothing at all. Asked how they felt, they reported almost as much improvement after the dummy inhaler (45 per cent) as after the real one (50 per cent), against 21 per cent when untreated. Yet their lung function, measured by instrument, rose by 20 per cent with the drug and only about 7 per cent under each of the other three conditions, no treatment included. Placebos had changed how the patients felt; they had done nothing for their airways. For chronic pain or nausea, feeling better may be precisely what is wanted. In asthma or cancer, it could be dangerous: a patient who feels better while the disease advances has less reason to seek effective help."
+        },
+        {
+          "label": "E",
+          "text": "That brings us to deception. The traditional defence is that a placebo works only if the patient takes it for real medicine, so a harmless untruth is the price of relief. The practice is seldom admitted but far from rare. In a 2013 survey of British family doctors, 12 per cent said they had at some point given a 'pure' placebo such as a sugar pill, while 97 per cent had used an 'impure' one: a genuine treatment that could not be expected to work for the complaint in question, such as an antibiotic for a viral infection. The second kind seems to me the harder to excuse, because it exposes patients to side effects and, with antibiotics, encourages resistance that endangers everyone. More fundamentally, consent means little when the patient has been misled, and a discovered lie damages trust, the very thing on which placebos depend."
+        },
+        {
+          "label": "F",
+          "text": "Is the untruth even necessary? In 2010, researchers in Boston gave 80 patients with irritable bowel syndrome either no treatment or pills from a bottle plainly labelled 'placebo'. The second group were told, truthfully, that the pills contained no medicine but that such pills had brought relief in earlier studies. After three weeks they reported significantly greater improvement than the untreated group. Similar results have since emerged for chronic back pain and hay fever. Caution is in order: these trials have been small and brief, they rely on patients' own reports, and people who volunteer for such studies may be unusually open to suggestion. It would be premature to conclude that honesty costs nothing. But the assumption that placebos cannot work without deception can no longer be taken for granted."
+        },
+        {
+          "label": "G",
+          "text": "The deeper lesson, I would suggest, is that the pill was never the active ingredient. What these experiments manipulate is the setting of care. In a 2008 study of 262 patients with the same bowel condition, one group received sham acupuncture from a warm, attentive and confident practitioner, a second from one instructed to say as little as possible, and a third simply waited. Adequate relief was reported by 62 per cent of the first group, 44 per cent of the second and 28 per cent of the third. Warmth and attention of this kind require no sugar pill, still less a lie; they require time, which is exactly what overstretched health services find hardest to supply. The more useful question is not whether doctors may deceive but why attention, explanation and reassurance, the ordinary ingredients of good care, should ever need to be disguised as medicine."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What view of the placebo effect does the writer put forward in the first paragraph?",
+          "choices": [
+            "It helps roughly one in three of the patients who are given a dummy treatment.",
+            "It is produced by deception and cannot occur in the absence of it.",
+            "It is genuine, but more limited than is generally believed.",
+            "It is an attractive notion that has no basis in fact."
+          ],
+          "answer": ["C"],
+          "explanation": "The last sentence of paragraph A gives the writer's own position: the effect 'is real but much narrower than its reputation suggests'. 'Real' becomes 'genuine', and 'narrower than its reputation' becomes 'more limited than is generally believed'. Option A is tempting because the figure of about 35 per cent appears, but that was Beecher's calculation, not the writer's view. D goes too far, since the writer accepts that the effect exists.",
+          "evidence": "I shall argue that the placebo effect is real but much narrower than its reputation suggests"
+        },
+        {
+          "n": 2,
+          "prompt": "According to the writer, what was the main weakness of the evidence Beecher used?",
+          "choices": [
+            "It could not show how patients would have fared without any treatment.",
+            "It was based on patients whose symptoms were unusually mild.",
+            "It depended on what patients themselves said about their pain.",
+            "It brought together too few studies to support a firm conclusion."
+          ],
+          "answer": ["A"],
+          "explanation": "Paragraph B opens with the 'serious weakness': none of Beecher's studies 'included patients who were left untreated', so nobody could tell how many people would have got better anyway. That is what 'could not show how patients would have fared without any treatment' means. Option C is the trap: patients' own reports matter in the Danish review later in the paragraph, but the writer never says this was the problem with Beecher's evidence.",
+          "evidence": "none of the studies he relied on included patients who were left untreated"
+        },
+        {
+          "n": 3,
+          "prompt": "The writer describes the 1978 study of dental patients in order to show that",
+          "choices": [
+            "people who respond to placebos tend to overstate their pain.",
+            "placebos given by injection work better than those given as pills.",
+            "drugs that block opioids can themselves be used to relieve pain.",
+            "the relief a placebo brings has a real chemical basis in the body."
+          ],
+          "answer": ["D"],
+          "explanation": "Paragraph C begins 'Modest, however, does not mean imaginary', and the 1978 study is the proof the writer offers. Because naloxone, which blocks opioids, cancelled the relief, the brain must have released 'painkilling chemicals of its own': a real chemical process. Option A says the opposite of the following sentence, where a placebo response is 'no proof that the pain was invented'. Option C misreads the experiment, in which naloxone took the relief away.",
+          "evidence": "This strongly suggests that the mere expectation of relief had prompted the brain to release painkilling chemicals of its own"
+        },
+        {
+          "n": 4,
+          "prompt": "What does the writer conclude from the asthma trial?",
+          "choices": [
+            "The genuine drug did little more for patients' lungs than the dummy inhaler.",
+            "Dummy treatments altered patients' experience of their illness, not the illness itself.",
+            "Asthma generally gets worse when patients are given no treatment at all.",
+            "Patients' own accounts of their symptoms are of no use in medical research."
+          ],
+          "answer": ["B"],
+          "explanation": "The writer sums up the trial in one sentence of paragraph D: placebos 'had changed how the patients felt' but 'had done nothing for their airways'. 'How the patients felt' is their 'experience of their illness', and the airways are 'the illness itself'. Option A confuses the two kinds of result: patients felt almost as much better after the dummy inhaler, but measured lung function rose by 20 per cent with the drug and only about 7 per cent without it.",
+          "evidence": "Placebos had changed how the patients felt; they had done nothing for their airways."
+        },
+        {
+          "n": 5,
+          "prompt": "What is the writer's overall assessment of the trials of openly labelled placebos?",
+          "choices": [
+            "They challenge a long-held belief, although they do not settle the matter.",
+            "They prove that being honest with patients does not weaken a placebo's effect.",
+            "They are too small and too brief to have any bearing on the debate.",
+            "They succeed only because the participants were given false information."
+          ],
+          "answer": ["A"],
+          "explanation": "Paragraph F ends with a balanced verdict. 'It would be premature to conclude that honesty costs nothing' tells us the trials do not settle the matter, which rules out option B. The final sentence then says the old assumption that placebos need deception 'can no longer be taken for granted', so a long-held belief has been challenged. Option C borrows true details ('small and brief') but draws a conclusion the writer does not accept.",
+          "evidence": "But the assumption that placebos cannot work without deception can no longer be taken for granted."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-sentence-endings",
+      "instructions": "Complete each sentence with the correct ending, A-G, below.",
+      "options": [
+        { "key": "A", "text": "showed that a practitioner's manner influences how much relief patients obtain." },
+        { "key": "B", "text": "demonstrated that placebos can change physical measurements such as blood pressure." },
+        { "key": "C", "text": "found only a slight benefit, and only in what patients said about themselves." },
+        { "key": "D", "text": "revealed that one type of placebo is far more widely used than the other." },
+        { "key": "E", "text": "proved that dummy pills can work for people who know what they are taking." },
+        { "key": "F", "text": "indicated that a drug works better when patients are aware of receiving it." },
+        { "key": "G", "text": "suggested that most doctors are unwilling to mislead their patients." }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "The 2001 review of trials that had included untreated patients",
+          "answer": ["C"],
+          "explanation": "Paragraph B reports what the two Danish researchers found: 'Only for outcomes reported by patients themselves' was there a benefit, 'and even that was modest'. 'Modest' is paraphrased as 'slight', and 'outcomes reported by patients themselves' as 'what patients said about themselves'. Ending B is the opposite of the finding, because for objective measures such as blood pressure the review found no good evidence of any difference.",
+          "evidence": "Only for outcomes reported by patients themselves, pain above all, did a benefit appear, and even that was modest."
+        },
+        {
+          "n": 7,
+          "prompt": "The Italian experiments in which painkillers were given by a hidden pump",
+          "answer": ["F"],
+          "explanation": "In paragraph C, the same doses were 'markedly less effective' when delivered by a concealed pump than when given openly, and the writer draws the lesson that part of a drug's power 'lies in knowing that one is receiving it'. 'Knowing' becomes 'are aware'. Ending A may tempt you because a doctor is mentioned, but these experiments compared hidden with open treatment, not one style of practitioner with another.",
+          "evidence": "Part of the power of a genuine drug, it appears, lies in knowing that one is receiving it."
+        },
+        {
+          "n": 8,
+          "prompt": "The 2013 survey of British family doctors",
+          "answer": ["D"],
+          "explanation": "Paragraph E gives two very different figures: 12 per cent of the doctors had given a 'pure' placebo, while 97 per cent had used an 'impure' one. So one type is used far more widely than the other. Ending G is wrong because the survey points the other way: the writer says the practice is 'far from rare', and almost every doctor questioned had used a placebo of some kind.",
+          "evidence": "12 per cent said they had at some point given a 'pure' placebo such as a sugar pill, while 97 per cent had used an 'impure' one"
+        },
+        {
+          "n": 9,
+          "prompt": "The 2008 study involving sham acupuncture",
+          "answer": ["A"],
+          "explanation": "In paragraph G every patient who was treated received the same sham acupuncture, yet 62 per cent reported adequate relief with a 'warm, attentive and confident' practitioner against 44 per cent with one told 'to say as little as possible'. The only thing that changed was how the practitioner behaved, which is their 'manner'. Ending E echoes a different piece of research, the 2010 trial of labelled pills in paragraph F, and even there 'proved' is too strong, since the writer treats those results with caution.",
+          "evidence": "one group received sham acupuncture from a warm, attentive and confident practitioner, a second from one instructed to say as little as possible, and a third simply waited. Adequate relief was reported by 62 per cent of the first group, 44 per cent of the second and 28 per cent of the third."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 10,
+          "prompt": "With some medical problems, an improvement in how the patient feels can be exactly the right outcome.",
+          "answer": ["YES"],
+          "explanation": "Near the end of paragraph D the writer says that 'for chronic pain or nausea, feeling better may be precisely what is wanted'. 'Chronic pain or nausea' are the 'medical problems', 'feeling better' is 'an improvement in how the patient feels', and 'precisely what is wanted' matches 'exactly the right outcome'. The warning that follows applies to other conditions (asthma and cancer), so it does not cancel this point.",
+          "evidence": "For chronic pain or nausea, feeling better may be precisely what is wanted."
+        },
+        {
+          "n": 11,
+          "prompt": "The doctors who took part in the 2013 survey believed that the placebos they prescribed had helped their patients.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph E tells us how many of the British family doctors had used 'pure' and 'impure' placebos, and nothing more about them. We are not told why they prescribed placebos or whether they thought their patients had benefited. The 'traditional defence' mentioned earlier in the paragraph is a general argument, not something the surveyed doctors are reported to have said, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 12,
+          "prompt": "It is harder to justify giving a patient a sugar pill than an unnecessary genuine medicine.",
+          "answer": ["NO"],
+          "explanation": "In paragraph E the writer says 'The second kind seems to me the harder to excuse'. The second kind is the 'impure' placebo, that is, a genuine treatment that cannot help, such as an antibiotic for a viral infection. So the writer finds the unnecessary real medicine harder to justify than the sugar pill, which is the reverse of the statement. You need to work out what 'the second kind' refers to.",
+          "evidence": "The second kind seems to me the harder to excuse"
+        },
+        {
+          "n": 13,
+          "prompt": "The participants in trials of openly labelled placebos may not be representative of patients as a whole.",
+          "answer": ["YES"],
+          "explanation": "Among the reasons for caution in paragraph F, the writer notes that 'people who volunteer for such studies may be unusually open to suggestion'. If volunteers are 'unusually' ready to respond, they differ from ordinary patients, so they 'may not be representative'. Notice that the writer's 'may be' is matched by the statement's 'may not be': both are cautious, not certain.",
+          "evidence": "people who volunteer for such studies may be unusually open to suggestion"
+        },
+        {
+          "n": 14,
+          "prompt": "Present-day health services are well placed to give practitioners the time that attentive care demands.",
+          "answer": ["NO"],
+          "explanation": "In paragraph G the writer says that warmth and attention 'require time, which is exactly what overstretched health services find hardest to supply'. If time is the hardest thing for them to provide, they are not 'well placed' to give it. The word 'overstretched' points the same way, so the statement contradicts the writer's claim.",
+          "evidence": "they require time, which is exactly what overstretched health services find hardest to supply"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "anaesthetist", "meaning": "a doctor who gives patients drugs so that they feel no pain during an operation" },
+    { "term": "opioids", "meaning": "strong pain-relieving substances such as morphine; the brain also produces similar chemicals of its own" },
+    { "term": "sham", "meaning": "made to look like a real treatment but with no active effect" },
+    { "term": "irritable bowel syndrome", "meaning": "a common long-term condition of the digestive system that causes stomach pain and discomfort" }
+  ]
+}

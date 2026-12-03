@@ -1,0 +1,232 @@
+{
+  "kind": "reading",
+  "id": "ac-t04-p1",
+  "module": "academic",
+  "test": 4,
+  "part": 1,
+  "title": "The Origins of Paper Money",
+  "blurb": "How heavy coins, a shortage of copper and a late delivery of soldiers' pay persuaded people on three continents to put their trust in printed paper.",
+  "topic": "economy",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "The Origins of Paper Money",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of recorded history, money was something that could be weighed in the hand. Coins of gold, silver or copper were valued for the metal they contained, which made them easy to trust but awkward to use: a large payment meant a heavy load, and carrying wealth over long distances was risky. The idea that printed paper could do the same job arose first in China. Paper had been manufactured there since at least the second century AD, and by the eighth century craftsmen were printing texts from carved wooden blocks, long before either skill was known in Europe."
+        },
+        {
+          "label": "B",
+          "text": "The first step was taken in the early ninth century, under the Tang dynasty. Merchants from the provinces, many of them dealers in tea, sold their goods in the capital but were reluctant to carry their earnings home, since strings of copper coins were bulky and attracted robbers. Instead, they could hand their coins to an office in the capital and receive a paper certificate. Back in their own province, they presented it to the local authorities and were paid in full. Because these documents let money travel almost without weight, they were nicknamed 'flying cash'. They were not yet true money, however: a certificate was simply a receipt for one deposit and was not designed for everyday purchases."
+        },
+        {
+          "label": "C",
+          "text": "Paper money in the full sense appeared about two centuries later in the south-western province of Sichuan, during the Song dynasty. Copper was scarce there, so the local coins were made of iron. This metal was worth far less, and even a modest purchase could require several kilograms of coins. Merchants in the city of Chengdu therefore began leaving their coins with deposit houses in return for printed receipts. People soon found it simpler to pay one another with the receipts than to collect the iron. The notes became known as jiaozi, and early in the eleventh century the authorities restricted the right to issue them to 16 merchant houses. The arrangement did not last: several houses issued more notes than they could repay, and customers who came for their coins left with nothing."
+        },
+        {
+          "label": "D",
+          "text": "In 1023 the government closed the private issuers and opened its own office in Chengdu to print jiaozi, creating the world's first paper currency issued by a state. Its precautions sound remarkably modern. Notes carried complicated designs in more than one colour of ink, together with official seals, so that forgery would be difficult. Each note stayed valid for only three years, after which it had to be handed in and replaced with a new one. The number of notes in each issue was fixed, and coins were kept in reserve to support them. For half a century the system worked well. Later rulers, however, faced with the expense of war, printed far more notes than their reserves could justify, and the value of the paper fell."
+        },
+        {
+          "label": "E",
+          "text": "The Mongol rulers of the Yuan dynasty went further. In 1260 Kublai Khan introduced a national paper currency, and for long periods it was the only legal form of money in his empire. The Venetian traveller Marco Polo described with astonishment how sheets made from the bark of mulberry trees were stamped with the ruler's seal and accepted everywhere as if they were precious metal. To European readers, who used only coins, the idea seemed scarcely believable. The Ming dynasty, which took power in 1368, was less careful: it printed notes in ever greater quantities and, unlike the Song, set no date for old ones to be withdrawn. By the 1420s a note bought only a tiny fraction of its printed value, and by about 1450 the government had largely abandoned the experiment. For most of the next four hundred years, China relied on silver and copper instead."
+        },
+        {
+          "label": "F",
+          "text": "Europe produced no banknotes of its own until 1661, and the cause was again the weight of metal. Sweden possessed the continent's largest copper mine and minted much of its money from that metal. Because copper was worth far less than silver, the coins had to be enormous: the biggest were rectangular plates weighing almost 20 kilograms. In Stockholm, a private bank founded by Johan Palmstruch offered customers printed notes instead, and they were an immediate success. Palmstruch, however, repeated the mistake of the Chinese rulers: his bank issued more notes than it had coin to cover, and in 1663 it could not pay customers who demanded their metal. The bank was closed, and in 1668 the Swedish parliament set up a new institution under its own control, which survives today as the world's oldest central bank."
+        },
+        {
+          "label": "G",
+          "text": "Across the Atlantic, paper money was born of necessity. In 1685 a shipment of coins from France, intended to pay soldiers in the colony of New France in present-day Canada, was delayed. The official in charge collected playing cards, wrote a value on each one, signed them and paid the troops with these until the coins arrived. Five years later, the colony of Massachusetts printed notes to pay soldiers returning from an unsuccessful expedition. In England, meanwhile, London goldsmiths had for some decades given receipts for coins and valuables stored in their safes, and people had begun to pass these on as payment. When the Bank of England opened in 1694, its notes followed the same model: each was written out by hand for the exact sum deposited. The lesson first learned in Chengdu still applies: paper is worth something only while people trust the promise behind it."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "table",
+        "title": "The first paper money in China",
+        "headers": [
+          "Date",
+          "Form of paper money",
+          "Details"
+        ],
+        "rows": [
+          [
+            "Early 9th century (Tang dynasty)",
+            "'Flying cash': certificates received in return for coins",
+            "Used by merchants, many of whom traded in [[1]]; turned back into coins in the merchant's home province"
+          ],
+          [
+            "About 200 years later (Song dynasty, Sichuan)",
+            "Jiaozi: printed receipts from deposit houses in Chengdu",
+            "Developed because the region's coins were produced from [[2]], a metal of little value, and were heavy to carry"
+          ],
+          [
+            "Early 11th century",
+            "Jiaozi from approved private firms",
+            "Permission to produce notes was limited to [[3]] firms; some of these were unable to repay their customers"
+          ],
+          [
+            "From 1023",
+            "Jiaozi printed by a government office",
+            "Detailed multi-coloured designs were intended to discourage [[4]]; a note could be used for just [[5]] years before it was exchanged for a new one"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "tea"
+          ],
+          "explanation": "Paragraph B describes the people who used 'flying cash' as 'Merchants from the provinces, many of them dealers in tea'. The table turns 'dealers in' into 'traded in', so the missing word is 'tea'. 'Coins' appear in the same paragraph, but they are what the merchants handed over at the office, not what they sold.",
+          "evidence": "Merchants from the provinces, many of them dealers in tea, sold their goods in the capital"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "iron"
+          ],
+          "explanation": "Paragraph C says 'Copper was scarce there, so the local coins were made of iron', and adds that 'This metal was worth far less'. The table rewrites this as coins 'produced from' a metal 'of little value'. 'Copper' is the trap: it is the metal Sichuan was short of, so it cannot be what the local coins were made from.",
+          "evidence": "Copper was scarce there, so the local coins were made of iron."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "16",
+            "sixteen"
+          ],
+          "explanation": "The passage says the authorities 'restricted the right to issue them to 16 merchant houses'. In the table, 'restricted the right' becomes 'permission ... was limited', 'issue' becomes 'produce' and 'merchant houses' becomes 'firms'. Do not be distracted by 1023 at the start of the next paragraph: that is the year the government took over, not a number of businesses.",
+          "evidence": "the authorities restricted the right to issue them to 16 merchant houses"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "forgery"
+          ],
+          "explanation": "Paragraph D says notes carried 'complicated designs in more than one colour of ink ... so that forgery would be difficult'. The table expresses the same purpose with 'intended to discourage', while 'detailed multi-coloured designs' sums up 'complicated designs in more than one colour'. 'Seals' is tempting because it sits in the same sentence, but seals were another form of protection, not the thing being prevented.",
+          "evidence": "Notes carried complicated designs in more than one colour of ink, together with official seals, so that forgery would be difficult."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "three",
+            "3"
+          ],
+          "explanation": "The passage states that 'Each note stayed valid for only three years, after which it had to be handed in and replaced with a new one'. In the table, 'could be used for just' paraphrases 'stayed valid for only', and 'exchanged for a new one' paraphrases 'handed in and replaced'. 'Half a century' later in the paragraph is how long the whole system worked well, not the life of a single note.",
+          "evidence": "Each note stayed valid for only three years, after which it had to be handed in and replaced with a new one"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "There were times when paper notes were the only money that could lawfully be used in Kublai Khan's empire.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E says that Kublai Khan's paper currency 'for long periods ... was the only legal form of money in his empire'. 'There were times when' matches 'for long periods', and 'could lawfully be used' matches 'legal'. The statement says the same thing in different words, so it is TRUE.",
+          "evidence": "for long periods it was the only legal form of money in his empire"
+        },
+        {
+          "n": 7,
+          "prompt": "Marco Polo brought examples of Chinese paper money back to Europe.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E tells us that Marco Polo 'described' the notes and that European readers found the idea hard to believe. It never says whether he carried any notes home with him. The remark that Europeans 'used only coins' describes their own money, not whether any Chinese notes reached Europe, so it does not contradict the statement either. The passage mentions only his description, so there is no information either way."
+        },
+        {
+          "n": 8,
+          "prompt": "The Ming dynasty continued the Song practice of taking old notes out of use after a set time.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The passage says the Ming dynasty, 'unlike the Song, set no date for old ones to be withdrawn'. The key word is 'unlike': the Song replaced each note after a fixed period (paragraph D), but the Ming did not copy this. 'Taking old notes out of use' paraphrases 'withdrawn', and the statement claims the opposite of what the text says.",
+          "evidence": "unlike the Song, set no date for old ones to be withdrawn"
+        },
+        {
+          "n": 9,
+          "prompt": "Many Swedish coins were very large as a result of the low value of the metal used to make them.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph F explains that Sweden 'minted much of its money' from copper and that 'Because copper was worth far less than silver, the coins had to be enormous'. 'The low value of the metal' paraphrases 'copper was worth far less', and 'very large' paraphrases 'enormous'. The word 'Because' confirms that the low value was the reason for the size, which is exactly what 'as a result of' says in the statement.",
+          "evidence": "Because copper was worth far less than silver, the coins had to be enormous"
+        },
+        {
+          "n": 10,
+          "prompt": "It took several years for the notes issued by Palmstruch's bank to become popular.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The passage says that the notes offered by Palmstruch's bank 'were an immediate success'. 'Immediate' means straight away, which contradicts 'took several years'. The dates 1661 and 1663 might suggest a slow process, but 1663 is when the bank ran into trouble, not when the notes finally caught on.",
+          "evidence": "they were an immediate success"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "The organisation that the Swedish parliament created in 1668 still exists and is the oldest ____ in the world.",
+          "answer": [
+            "central bank"
+          ],
+          "explanation": "The last sentence of paragraph F says the new institution 'survives today as the world's oldest central bank'. 'Still exists' paraphrases 'survives today', 'organisation' stands for 'institution', and 'the oldest ... in the world' reorders 'the world's oldest'. You need both words: 'bank' alone would mean any kind of bank, whereas the passage makes this claim only about central banks.",
+          "evidence": "which survives today as the world's oldest central bank"
+        },
+        {
+          "n": 12,
+          "prompt": "In New France, an official made temporary money out of ____ when coins from France were late.",
+          "answer": [
+            "playing cards",
+            "cards"
+          ],
+          "explanation": "Paragraph G says that when the shipment was delayed, 'The official in charge collected playing cards, wrote a value on each one, signed them and paid the troops with these'. 'Late' paraphrases 'delayed', and 'temporary money' sums up the fact that the cards were used only 'until the coins arrived'. 'Coins' cannot be the answer, because coins were exactly what was missing.",
+          "evidence": "The official in charge collected playing cards, wrote a value on each one, signed them and paid the troops with these"
+        },
+        {
+          "n": 13,
+          "prompt": "Before the Bank of England was founded, people in England were already making payments with receipts issued by ____.",
+          "answer": [
+            "goldsmiths",
+            "London goldsmiths"
+          ],
+          "explanation": "Paragraph G says that 'London goldsmiths had for some decades given receipts for coins and valuables stored in their safes, and people had begun to pass these on as payment'. 'Receipts issued by' paraphrases 'given receipts', and 'making payments with' paraphrases 'pass these on as payment'. 'Had for some decades' shows this was happening before the Bank of England opened in 1694, and its notes simply 'followed the same model'.",
+          "evidence": "London goldsmiths had for some decades given receipts for coins and valuables stored in their safes, and people had begun to pass these on as payment"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "dynasty",
+      "meaning": "a series of rulers from the same family, or the period during which they are in power"
+    },
+    {
+      "term": "seal",
+      "meaning": "an official mark stamped on a document to show that it is genuine"
+    },
+    {
+      "term": "mulberry",
+      "meaning": "a tree whose bark was used in East Asia to make strong paper"
+    }
+  ]
+}

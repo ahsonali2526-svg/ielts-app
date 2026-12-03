@@ -1,0 +1,151 @@
+{
+  "kind": "listening",
+  "id": "ls-t04-p1",
+  "test": 4,
+  "part": 1,
+  "title": "Joining a gym",
+  "blurb": "A woman who has just moved to a new town phones a fitness centre to compare its memberships and book an induction session.",
+  "topic": "sport",
+  "scenario": "You will hear a telephone conversation between a woman who wants to join a gym and a receptionist at a fitness centre.",
+  "speakers": [
+    { "id": "A", "name": "Lachlan", "role": "Receptionist at the fitness centre", "gender": "male", "accent": "australian" },
+    { "id": "B", "name": "Yasmin", "role": "Customer asking about membership", "gender": "female", "accent": "british" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Good afternoon, Tidewell Fitness Centre, Lachlan speaking. How can I help?" },
+    { "speaker": "B", "text": "Oh, hello. I've just moved to the area and I'm thinking of joining a gym. Could you tell me a bit about your memberships, please?" },
+    { "speaker": "A", "text": "Sure, no worries. We've got three types for adults: Off-peak, Standard and Premium. Shall I run through them one at a time?" },
+    { "speaker": "B", "text": "Yes, please. Actually, I think I saw a poster for the Off-peak one at the bus stop. It's £19 a month, isn't it?" },
+    { "speaker": "A", "text": "Ah, that's the price for students, and you'd need a college card to get it. For everybody else, Off-peak is £28 a month." },
+    { "speaker": "B", "text": "Oh, I see. Well, that still seems quite reasonable. And off-peak means daytimes, I suppose?" },
+    { "speaker": "A", "text": "That's right, and it's weekdays only, so no weekends, I'm afraid. You can come in from nine in the morning, and you need to be finished by four. Actually, no, sorry, that changed at the start of this month. It's 3:30 now, because the children's swimming lessons begin earlier than they used to." },
+    { "speaker": "B", "text": "Right. And what would I get for my money?" },
+    { "speaker": "A", "text": "The gym and the pool. Classes aren't part of it, so you'd pay for those separately, at £6 each." },
+    { "speaker": "B", "text": "Hmm. I work from home on Mondays and Fridays, so I could get there in the daytime. But I do love a yoga class, and that would soon add up. What about Standard?" },
+    { "speaker": "A", "text": "Standard is £42 a month. You can come whenever we're open, which is six in the morning till ten at night, seven days a week, and all the classes are included." },
+    { "speaker": "B", "text": "That sounds more like it. Do you have squash courts, by the way? My brother's always trying to get me to play." },
+    { "speaker": "A", "text": "We do, but those cost extra for everyone: £5 a game. What you do get free with Standard is the badminton courts, as long as one of the clubs hasn't booked them." },
+    { "speaker": "B", "text": "Oh, nice. I haven't played that since university. And what about Premium? A colleague of mine said you've got a jacuzzi." },
+    { "speaker": "A", "text": "We did have one, but it kept breaking down, so it was taken out last year. Premium is £55 a month. What Premium members get, on top of everything in Standard, is the sauna. It's right beside the pool, and it's great after a hard workout." },
+    { "speaker": "B", "text": "Ooh, that's tempting. I might just treat myself. Can I cancel if I need to, though?" },
+    { "speaker": "A", "text": "With Off-peak and Standard, yes. You just give us one month's notice. Premium's a bit different, though. You have to sign up for at least twelve months." },
+    { "speaker": "B", "text": "Twelve months? Oh dear. My job here only lasts nine months, so that rules Premium out. What a shame. And Off-peak's no good, because I'd miss the evening classes. So it'll have to be Standard." },
+    { "speaker": "A", "text": "Good choice. It's our most popular one. Now, before anyone joins, we ask them to do an induction. That's a one-hour session where a trainer shows you how to use the equipment safely. Can I take a few details and book you in?" },
+    { "speaker": "B", "text": "Yes, of course." },
+    { "speaker": "A", "text": "Great. What's your name?" },
+    { "speaker": "B", "text": "Yasmin Allardyce. That's A-L-L-A-R-D-Y-C-E." },
+    { "speaker": "A", "text": "A-L-L-A-R-D-I-C-E?" },
+    { "speaker": "B", "text": "Nearly. It's a Y, not an I. So the ending is D-Y-C-E." },
+    { "speaker": "A", "text": "Ah, with a Y. Got it. And could I have a mobile number?" },
+    { "speaker": "B", "text": "Yes, it's oh seven seven double oh, nine double oh, three eight one." },
+    { "speaker": "A", "text": "Three eight one. Thanks. Now, is there anything the trainer should know about? Any injuries, or health problems?" },
+    { "speaker": "B", "text": "Well, I hurt my knee skiing a couple of years ago, but that's completely healed. The thing that still bothers me is my shoulder. I can't really lift anything heavy above my head." },
+    { "speaker": "A", "text": "OK, I'll make a note of that, so the trainer can plan around it. Right, the induction. The next one I've got is on Tuesday the 17th of June, at 6:15 in the evening." },
+    { "speaker": "B", "text": "Tuesday the 17th. Yes, that should be fine. Oh, no, hang on. I'm in London for a meeting that day, and I won't be back in time. Is there anything later in the week?" },
+    { "speaker": "A", "text": "Let me have a look. Yes, there's one on Thursday the 19th, at the same time." },
+    { "speaker": "B", "text": "Thursday's much better. Put me down for that one, please." },
+    { "speaker": "A", "text": "Done. That's 6:15 on Thursday the 19th, and you'll be with a trainer called Mei." },
+    { "speaker": "B", "text": "Lovely. And do I need to bring anything? A photo for my membership card, maybe?" },
+    { "speaker": "A", "text": "No, we take your picture here at the desk. Just wear something comfortable. Oh, and you'll need your own padlock for the lockers in the changing rooms. They don't come with keys any more." },
+    { "speaker": "B", "text": "A padlock. I'll have to buy one. And when do I pay?" },
+    { "speaker": "A", "text": "On the day. There's a joining fee of £20, plus your first month. We take cards, but not cash, I'm afraid." },
+    { "speaker": "B", "text": "That's fine. One last thing: is there somewhere to park?" },
+    { "speaker": "A", "text": "There is, and it's free for members. Just be careful, because our front door is on Harbour Street, but there's no way in for cars on that side. The entrance to the car park is round the back, in Bridge Street." },
+    { "speaker": "B", "text": "Bridge Street. I'll remember that. Well, thanks, Lachlan, you've been really helpful." },
+    { "speaker": "A", "text": "My pleasure, Yasmin. We'll see you on the 19th." },
+    { "speaker": "B", "text": "See you then. Bye." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "table",
+        "title": "Tidewell Fitness Centre: adult memberships",
+        "headers": ["Membership", "Monthly fee", "When you can come", "What is included", "Other details"],
+        "rows": [
+          ["Off-peak", "£[[1]]", "weekdays only, 9:00 am to [[2]] pm", "gym and pool", "classes cost £6 each"],
+          ["Standard", "£42", "any time", "gym, pool and classes", "free use of the [[3]] courts"],
+          ["Premium", "£55", "any time", "everything in Standard, plus the [[4]]", "minimum contract of [[5]] months"]
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["28", "twenty-eight", "28 pounds"],
+          "explanation": "Yasmin remembers a poster offering Off-peak for £19, but Lachlan explains that this is the student price and that a college card is needed to get it. 'For everybody else' the fee is £28 a month, and the table is about adult memberships. When a customer suggests a price and the reply begins 'Ah, that's ...', expect a correction.",
+          "evidence": "For everybody else, Off-peak is £28 a month."
+        },
+        {
+          "n": 2,
+          "answer": ["3.30", "3:30", "3.30 pm"],
+          "explanation": "Lachlan first says Off-peak members 'need to be finished by four', then corrects himself with 'Actually, no, sorry', because the rule changed at the start of the month. The finishing time is now 3:30, as the children's swimming lessons begin earlier. Wait until a speaker has finished the whole turn before you settle on a time.",
+          "evidence": "It's 3:30 now"
+        },
+        {
+          "n": 3,
+          "answer": ["badminton"],
+          "explanation": "Yasmin asks about squash courts, but Lachlan says those 'cost extra for everyone' at £5 a game, so squash cannot be the answer. The courts that Standard members can use without paying are the badminton courts. 'What you do get free' in the recording matches 'free use of' in the table.",
+          "evidence": "What you do get free with Standard is the badminton courts"
+        },
+        {
+          "n": 4,
+          "answer": ["sauna"],
+          "explanation": "The jacuzzi that Yasmin's colleague mentioned 'was taken out last year', so the centre no longer has one. Lachlan then says what Premium members get 'on top of everything in Standard', which the table words as 'everything in Standard, plus': the sauna beside the pool.",
+          "evidence": "What Premium members get, on top of everything in Standard, is the sauna."
+        },
+        {
+          "n": 5,
+          "answer": ["12", "twelve"],
+          "explanation": "Three lengths of time are mentioned here. 'One month's notice' is the rule for cancelling Off-peak and Standard, and nine months is how long Yasmin's job lasts. For Premium you 'have to sign up for at least twelve months', which the table expresses as a 'minimum contract'.",
+          "evidence": "You have to sign up for at least twelve months."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "New member: booking notes",
+        "text": "# Customer\nName: Yasmin [[6]]\nMobile: 07700 900381\nMembership chosen: Standard\nHealth: still has trouble with her [[7]]\n# Induction session\nDate: [[8]] June\nTime: 6:15 pm\nTrainer: Mei\nNeeds to bring her own [[9]]\nJoining fee (pay by card on the day): £20\n# Getting there\nCar park: the entrance is in [[10]] Street"
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": ["Allardyce"],
+          "explanation": "Yasmin spells her surname, and Lachlan reads it back with an I near the end. She corrects him: 'It's a Y, not an I', so the name finishes D-Y-C-E. Notice the two Ls after the first A as well. When a spelling is read back wrongly, listen for the one letter that changes.",
+          "evidence": "That's A-L-L-A-R-D-Y-C-E."
+        },
+        {
+          "n": 7,
+          "answer": ["shoulder"],
+          "explanation": "Yasmin mentions two parts of her body. She hurt her knee skiing, but it is 'completely healed', so it is no longer a problem. 'The thing that still bothers me is my shoulder' matches 'still has trouble with' in the notes.",
+          "evidence": "The thing that still bothers me is my shoulder."
+        },
+        {
+          "n": 8,
+          "answer": ["19", "19th", "nineteenth", "Thursday 19", "Thursday 19th"],
+          "explanation": "Lachlan first offers Tuesday the 17th of June, and Yasmin starts to accept before she remembers a meeting in London: 'Oh, no, hang on'. She takes the later session instead, and Lachlan confirms it as '6:15 on Thursday the 19th'. A date that is accepted and then rejected is a classic Part 1 trap.",
+          "evidence": "That's 6:15 on Thursday the 19th"
+        },
+        {
+          "n": 9,
+          "answer": ["padlock"],
+          "explanation": "Yasmin wonders whether she needs a photo for her membership card, but Lachlan says the staff 'take your picture here at the desk'. The one thing she has to supply herself is a padlock, because the lockers 'don't come with keys any more'. 'Your own' in the recording becomes 'her own' in the notes.",
+          "evidence": "you'll need your own padlock for the lockers"
+        },
+        {
+          "n": 10,
+          "answer": ["Bridge"],
+          "explanation": "Two streets are named. Harbour Street is where the front door is, but 'there's no way in for cars on that side', so it is not where you drive in. The car park entrance is 'round the back, in Bridge Street', and Yasmin repeats the name to check it.",
+          "evidence": "The entrance to the car park is round the back, in Bridge Street."
+        }
+      ]
+    }
+  ]
+}

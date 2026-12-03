@@ -1,0 +1,331 @@
+/*
+ * Cloud Nine design tokens + base styles (Tailwind 4, CSS-first).
+ *
+ * Use the semantic utilities, not raw palette colours, so light and dark themes both work with no `dark:` variants:
+ *   surfaces  bg-bg  bg-bg-2  bg-surface  bg-surface-2  bg-surface-3
+ *   text      text-ink  text-muted  text-faint
+ *   lines     border-line  border-line-strong
+ *   brand     bg-brand  bg-brand-strong  bg-brand-soft  text-brand  text-brand-ink  text-on-brand
+ *   states    good / bad / warn / info, each with -soft and -ink   (bg-good-soft text-good-ink)
+ *   rewards   text-gold  text-flame
+ *   skills    inside a `.skill-<name>` scope:  bg-skill  bg-skill-soft  text-skill  text-skill-ink
+ *             bg-linear-to-br from-skill-from to-skill-to   (gradient)
+ * Fonts:  font-sans (UI)  font-display (headings, numbers)  font-serif (reading passages)
+ * Shadows: shadow-card  shadow-raised  shadow-pop  shadow-glow
+ */
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", ui-serif, Georgia, "Times New Roman", serif;
+
+  --animate-float: float 5s ease-in-out infinite;
+  --animate-pop: pop 0.35s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  --animate-rise: rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-wiggle: wiggle 0.5s ease-in-out;
+  --animate-pulse-ring: pulse-ring 1.6s cubic-bezier(0.2, 0.6, 0.4, 1) infinite;
+  --animate-drift: drift 60s linear infinite;
+
+  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  @keyframes pop { 0% { transform: scale(0.85); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+  @keyframes rise { 0% { transform: translateY(12px); opacity: 0; } 100% { transform: translateY(0); opacity: 1; } }
+  @keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+  @keyframes wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+  @keyframes pulse-ring { 0% { transform: scale(0.9); opacity: 0.7; } 100% { transform: scale(1.8); opacity: 0; } }
+  @keyframes drift { 0% { transform: translateX(-10%); } 100% { transform: translateX(110%); } }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-ink: var(--brand-ink);
+  --color-on-brand: var(--on-brand);
+
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-good-ink: var(--good-ink);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-bad-ink: var(--bad-ink);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-warn-ink: var(--warn-ink);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-info-ink: var(--info-ink);
+  --color-gold: var(--gold);
+  --color-flame: var(--flame);
+
+  --color-skill: var(--skill);
+  --color-skill-strong: var(--skill-strong);
+  --color-skill-soft: var(--skill-soft);
+  --color-skill-ink: var(--skill-ink);
+  --color-skill-from: var(--skill-from);
+  --color-skill-to: var(--skill-to);
+
+  --shadow-card: var(--sh-card);
+  --shadow-raised: var(--sh-raised);
+  --shadow-pop: var(--sh-pop);
+  --shadow-glow: var(--sh-glow);
+}
+
+/* ------------------------------------------------------------------ theme values */
+
+:root {
+  color-scheme: light;
+  --bg: #f4f6ff;
+  --bg-2: #e9edff;
+  --surface: #ffffff;
+  --surface-2: #f4f6fd;
+  --surface-3: #e8ecfa;
+  --ink: #171a2e;
+  --muted: #565c78;
+  --faint: #8a90aa;
+  --line: #e1e5f4;
+  --line-strong: #c9d0ea;
+
+  --brand: #6d5ef5;
+  --brand-strong: #5746e0;
+  --brand-soft: #edeaff;
+  --brand-ink: #4636c9;
+  --on-brand: #ffffff;
+
+  --good: #12a670;
+  --good-soft: #def7ec;
+  --good-ink: #0a7350;
+  --bad: #e5484d;
+  --bad-soft: #fde8e9;
+  --bad-ink: #b0222a;
+  --warn: #f59e0b;
+  --warn-soft: #fef2d3;
+  --warn-ink: #8f5a00;
+  --info: #0ea5e9;
+  --info-soft: #e0f4fe;
+  --info-ink: #075985;
+  --gold: #f5a800;
+  --flame: #ff7a1a;
+
+  --sh-card: 0 1px 2px rgb(23 26 46 / 0.04), 0 10px 28px -14px rgb(40 44 100 / 0.16);
+  --sh-raised: 0 2px 4px rgb(23 26 46 / 0.05), 0 18px 40px -18px rgb(40 44 100 / 0.26);
+  --sh-pop: 0 24px 60px -20px rgb(60 50 170 / 0.4);
+  --sh-glow: 0 0 0 1px rgb(109 94 245 / 0.14), 0 14px 36px -12px rgb(109 94 245 / 0.45);
+
+  /* default skill scope = brand */
+  --skill: var(--brand);
+  --skill-strong: var(--brand-strong);
+  --skill-from: #7a6bf7;
+  --skill-to: #4a3bd1;
+  --skill-soft: color-mix(in oklab, var(--skill) 13%, var(--surface));
+  --skill-ink: color-mix(in oklab, var(--skill) 72%, var(--ink));
+
+  /* page background art */
+  --sky-top: #dfe6ff;
+  --sky-mid: #f1eaff;
+  --sky-bottom: #f4f6ff;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --bg-2: #0f1630;
+  --surface: #141b36;
+  --surface-2: #1a2243;
+  --surface-3: #232c55;
+  --ink: #eef0ff;
+  --muted: #aab0d2;
+  --faint: #7c83ab;
+  --line: #262f58;
+  --line-strong: #38427c;
+
+  --brand: #8b7dff;
+  --brand-strong: #a197ff;
+  --brand-soft: #262060;
+  --brand-ink: #c8c1ff;
+  --on-brand: #ffffff;
+
+  --good: #34d399;
+  --good-soft: #0e3a2d;
+  --good-ink: #86ebc4;
+  --bad: #ff6b70;
+  --bad-soft: #46171b;
+  --bad-ink: #ffb4b7;
+  --warn: #fbbf24;
+  --warn-soft: #3c2c09;
+  --warn-ink: #fcd980;
+  --info: #38bdf8;
+  --info-soft: #0c3048;
+  --info-ink: #a5defb;
+  --gold: #ffc531;
+  --flame: #ff8a3d;
+
+  --sh-card: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 30px -16px rgb(0 0 0 / 0.6);
+  --sh-raised: 0 2px 4px rgb(0 0 0 / 0.35), 0 20px 44px -18px rgb(0 0 0 / 0.7);
+  --sh-pop: 0 26px 64px -20px rgb(0 0 0 / 0.8);
+  --sh-glow: 0 0 0 1px rgb(139 125 255 / 0.25), 0 14px 40px -12px rgb(139 125 255 / 0.5);
+
+  --skill-soft: color-mix(in oklab, var(--skill) 20%, var(--surface));
+  --skill-ink: color-mix(in oklab, var(--skill) 62%, var(--ink));
+
+  --sky-top: #131a3d;
+  --sky-mid: #1a1440;
+  --sky-bottom: #0b1020;
+}
+
+/* ------------------------------------------------------------------ skill colour scopes
+   Wrap any subtree in one of these classes; the *-skill utilities then take that skill's colour. */
+
+/* Gradient stops are deep enough for white labels (>= 3.4:1 at the light end); solids are >= 3:1 on light surfaces. */
+.skill-listening { --skill: #8b5cf6; --skill-strong: #6d28d9; --skill-from: #8b5cf6; --skill-to: #6d28d9; }
+.skill-reading { --skill: #059669; --skill-strong: #047857; --skill-from: #0b9a6c; --skill-to: #0f766e; }
+.skill-writing { --skill: #d97706; --skill-strong: #b45309; --skill-from: #d4700a; --skill-to: #c2410c; }
+.skill-speaking { --skill: #e11d48; --skill-strong: #be123c; --skill-from: #ef3f5f; --skill-to: #be123c; }
+.skill-vocabulary { --skill: #0284c7; --skill-strong: #0369a1; --skill-from: #0b8bd0; --skill-to: #1d4ed8; }
+.skill-grammar { --skill: #6366f1; --skill-strong: #4f46e5; --skill-from: #6366f1; --skill-to: #4338ca; }
+.skill-mock { --skill: #475569; --skill-strong: #334155; --skill-from: #64748b; --skill-to: #1e293b; }
+.skill-games { --skill: #c026d3; --skill-strong: #a21caf; --skill-from: #c026d3; --skill-to: #86198f; }
+.skill-guide { --skill: #0d9488; --skill-strong: #0f766e; --skill-from: #0d9488; --skill-to: #155e75; }
+.skill-brand { --skill: var(--brand); --skill-strong: var(--brand-strong); --skill-from: #7a6bf7; --skill-to: #4a3bd1; }
+
+/* Dark theme: brighter solids so icons, rings and bars glow on the night sky; gradients keep their white-label contrast. */
+[data-theme="dark"] .skill-listening { --skill: #a78bfa; --skill-strong: #c4b5fd; }
+[data-theme="dark"] .skill-reading { --skill: #34d399; --skill-strong: #6ee7b7; }
+[data-theme="dark"] .skill-writing { --skill: #fbbf24; --skill-strong: #fcd34d; }
+[data-theme="dark"] .skill-speaking { --skill: #fb7185; --skill-strong: #fda4af; }
+[data-theme="dark"] .skill-vocabulary { --skill: #38bdf8; --skill-strong: #7dd3fc; }
+[data-theme="dark"] .skill-grammar { --skill: #818cf8; --skill-strong: #a5b4fc; }
+[data-theme="dark"] .skill-mock { --skill: #94a3b8; --skill-strong: #cbd5e1; --skill-from: #64748b; --skill-to: #334155; }
+[data-theme="dark"] .skill-games { --skill: #e879f9; --skill-strong: #f0abfc; }
+[data-theme="dark"] .skill-guide { --skill: #2dd4bf; --skill-strong: #5eead4; }
+
+.skill-listening, .skill-reading, .skill-writing, .skill-speaking, .skill-vocabulary, .skill-grammar, .skill-mock, .skill-games, .skill-guide, .skill-brand {
+  --skill-soft: color-mix(in oklab, var(--skill) 13%, var(--surface));
+  --skill-ink: color-mix(in oklab, var(--skill) 72%, var(--ink));
+}
+[data-theme="dark"] :is(.skill-listening, .skill-reading, .skill-writing, .skill-speaking, .skill-vocabulary, .skill-grammar, .skill-mock, .skill-games, .skill-guide, .skill-brand) {
+  --skill-soft: color-mix(in oklab, var(--skill) 20%, var(--surface));
+  --skill-ink: color-mix(in oklab, var(--skill) 62%, var(--ink));
+}
+
+/* ------------------------------------------------------------------ base */
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: calc(16px * var(--font-scale, 1));
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--bg);
+    color: var(--ink);
+    font-feature-settings: "cv11", "ss01";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.015em; }
+  ::selection { background: color-mix(in oklab, var(--brand) 30%, transparent); }
+  :focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 6px; }
+  button, [role="button"], a, summary, label[for], select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  * { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+  .tabular { font-variant-numeric: tabular-nums; }
+}
+
+/* Motion preferences: system setting, or the in-app switch (html[data-motion="reduce"]). */
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-motion="full"]) *, html:not([data-motion="full"]) *::before, html:not([data-motion="full"]) *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-motion="reduce"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* ------------------------------------------------------------------ shared component classes */
+
+@layer components {
+  /* Page backdrop: soft dawn sky. Put on the app root. */
+  .sky {
+    background:
+      radial-gradient(1200px 520px at 85% -10%, color-mix(in oklab, var(--brand) 16%, transparent), transparent 70%),
+      radial-gradient(900px 480px at -5% 0%, color-mix(in oklab, #38bdf8 14%, transparent), transparent 70%),
+      linear-gradient(180deg, var(--sky-top) 0, var(--sky-mid) 280px, var(--sky-bottom) 640px);
+    background-attachment: fixed;
+  }
+
+  /* Skeleton shimmer for loading states. */
+  .skeleton {
+    border-radius: 0.75rem;
+    background: linear-gradient(90deg, var(--surface-2) 25%, var(--surface-3) 37%, var(--surface-2) 63%);
+    background-size: 200% 100%;
+    animation: shimmer 1.6s linear infinite;
+  }
+
+  /* Reading passage typography (exam-like serif). */
+  .passage {
+    font-family: var(--font-serif);
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    color: var(--ink);
+  }
+  .passage p + p { margin-top: 1em; }
+
+  /* Rendered markdown (guide articles, grammar explanations). */
+  .prose-c9 { color: var(--ink); line-height: 1.7; font-size: 1rem; }
+  .prose-c9 > * + * { margin-top: 0.9em; }
+  .prose-c9 h2 { font-size: 1.35rem; font-weight: 800; margin-top: 1.8em; line-height: 1.25; }
+  .prose-c9 h3 { font-size: 1.1rem; font-weight: 700; margin-top: 1.5em; }
+  .prose-c9 h4 { font-size: 1rem; font-weight: 700; margin-top: 1.2em; }
+  .prose-c9 a { color: var(--brand-ink); text-decoration: underline; text-underline-offset: 3px; }
+  .prose-c9 strong { font-weight: 700; }
+  .prose-c9 ul { list-style: disc; padding-left: 1.3em; }
+  .prose-c9 ol { list-style: decimal; padding-left: 1.4em; }
+  .prose-c9 li + li { margin-top: 0.35em; }
+  .prose-c9 li::marker { color: var(--skill); }
+  .prose-c9 blockquote {
+    border-left: 4px solid var(--skill);
+    background: var(--skill-soft);
+    padding: 0.75em 1em;
+    border-radius: 0 0.9rem 0.9rem 0;
+    color: var(--ink);
+  }
+  .prose-c9 code { background: var(--surface-3); padding: 0.1em 0.4em; border-radius: 0.4em; font-size: 0.92em; }
+  .prose-c9 hr { border: 0; border-top: 1px solid var(--line); margin: 1.6em 0; }
+  .prose-c9 table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.94rem; display: block; overflow-x: auto; }
+  .prose-c9 th { text-align: left; font-weight: 700; background: var(--surface-2); padding: 0.6em 0.8em; border-bottom: 1px solid var(--line-strong); white-space: nowrap; }
+  .prose-c9 td { padding: 0.6em 0.8em; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .prose-c9 th:first-child { border-top-left-radius: 0.75rem; }
+  .prose-c9 th:last-child { border-top-right-radius: 0.75rem; }
+
+  /* Hide scrollbar on horizontally scrolling chip rows. */
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+
+  /* Safe-area helpers for the mobile bottom navigation. */
+  .pb-safe { padding-bottom: max(0.5rem, env(safe-area-inset-bottom)); }
+}

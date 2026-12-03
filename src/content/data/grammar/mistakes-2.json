@@ -1,0 +1,707 @@
+{
+  "kind": "mistakes",
+  "id": "mistakes-2",
+  "title": "Common mistakes: set 2",
+  "items": [
+    {
+      "id": "which-for-people",
+      "category": "clauses",
+      "wrong": "The doctor which treated my grandfather after his accident was extremely patient.",
+      "right": "The doctor who treated my grandfather after his accident was extremely patient.",
+      "why": "Use who (or that) for people in a relative clause; which is only for things and animals."
+    },
+    {
+      "id": "who-they-repeated-subject",
+      "category": "clauses",
+      "wrong": "Students who they live far from the campus often miss early lectures.",
+      "right": "Students who live far from the campus often miss early lectures.",
+      "why": "The relative pronoun who is already the subject of the clause, so do not add a second subject pronoun such as they."
+    },
+    {
+      "id": "which-without-preposition",
+      "category": "clauses",
+      "wrong": "The village which I grew up has changed completely in the last decade.",
+      "right": "The village where I grew up has changed completely in the last decade.",
+      "why": "Grow up needs a preposition (grow up in a place), so use where, in which or which ... in, never which on its own."
+    },
+    {
+      "id": "most-of-whom",
+      "category": "clauses",
+      "wrong": "Over 500 employees took part in the survey, most of them said they wanted more flexible hours.",
+      "right": "Over 500 employees took part in the survey, most of whom said they wanted more flexible hours.",
+      "why": "To attach a quantity phrase to the previous clause after a comma, use of whom (people) or of which (things), because most of them starts a new main clause and creates a comma splice."
+    },
+    {
+      "id": "preposition-before-that",
+      "category": "clauses",
+      "wrong": "Climate change is the topic about that I wrote my final dissertation.",
+      "right": "Climate change is the topic about which I wrote my final dissertation.",
+      "why": "That can never follow a preposition, so use which for things or whom for people (or move the preposition to the end of the clause)."
+    },
+    {
+      "id": "where-with-direct-object",
+      "category": "clauses",
+      "wrong": "The museum where we visited last weekend was full of school groups.",
+      "right": "The museum that we visited last weekend was full of school groups.",
+      "why": "Use where only when the clause needs a place adverbial (the hotel where we stayed); visit takes a direct object, so use that or which."
+    },
+    {
+      "id": "whatever-not-what",
+      "category": "clauses",
+      "wrong": "What happens in the exam, try to stay calm and keep writing.",
+      "right": "Whatever happens in the exam, try to stay calm and keep writing.",
+      "why": "To mean it does not matter what, begin the clause with whatever (or no matter what), not what."
+    },
+    {
+      "id": "dangling-participle",
+      "category": "clauses",
+      "wrong": "Having lived in Seoul for five years, the language is no longer a problem for me.",
+      "right": "Having lived in Seoul for five years, I no longer find the language a problem.",
+      "why": "A participle clause at the start of a sentence must share the subject of the main clause, and here it was I who lived in Seoul, not the language."
+    },
+    {
+      "id": "participle-clause-passive",
+      "category": "clauses",
+      "wrong": "Building in the 1920s, the railway bridge is now too narrow for modern traffic.",
+      "right": "Built in the 1920s, the railway bridge is now too narrow for modern traffic.",
+      "why": "When the subject receives the action (the bridge was built), the participle clause needs a past participle, not an -ing form."
+    },
+    {
+      "id": "there-are-people-who",
+      "category": "clauses",
+      "wrong": "There are many people want to retrain for a new career in their forties or fifties.",
+      "right": "There are many people who want to retrain for a new career in their forties or fifties.",
+      "why": "After there is or there are + noun, a second verb needs a relative pronoun (who want) to link it, as one clause cannot contain two main verbs."
+    },
+    {
+      "id": "that-for-whole-clause",
+      "category": "clauses",
+      "wrong": "Many shops on the high street have closed, that has made the town centre feel empty.",
+      "right": "Many shops on the high street have closed, which has made the town centre feel empty.",
+      "why": "To comment on the whole of a previous clause, use which after a comma, because that cannot introduce a non-defining relative clause."
+    },
+    {
+      "id": "day-when",
+      "category": "clauses",
+      "wrong": "I will never forget the day which I received my exam results.",
+      "right": "I will never forget the day when I received my exam results.",
+      "why": "After a time noun such as day or year, use when (or on which for a day, in which for a year), because the clause needs a time adverbial, not an object."
+    },
+    {
+      "id": "whether-after-preposition",
+      "category": "clauses",
+      "wrong": "The final decision depends on if the council can find enough funding.",
+      "right": "The final decision depends on whether the council can find enough funding.",
+      "why": "After a preposition such as on or about, a yes/no noun clause must begin with whether, not if."
+    },
+    {
+      "id": "what-cleft-extra-it",
+      "category": "clauses",
+      "wrong": "What worries many parents about social media it is the pressure it puts on teenagers.",
+      "right": "What worries many parents about social media is the pressure it puts on teenagers.",
+      "why": "In a what-cleft sentence the whole what clause is the subject, so do not add an extra subject such as it before the verb."
+    },
+    {
+      "id": "the-fact-that",
+      "category": "clauses",
+      "wrong": "The fact which most people now carry a smartphone has changed the way we shop.",
+      "right": "The fact that most people now carry a smartphone has changed the way we shop.",
+      "why": "Use that, not which, after nouns such as fact, idea or belief when the clause states what the fact or idea is."
+    },
+    {
+      "id": "who-plus-ing",
+      "category": "clauses",
+      "wrong": "Employees who working from home can save a lot of money on travel.",
+      "right": "Employees who work from home can save a lot of money on travel.",
+      "why": "Use either a full relative clause with a finite verb (who work) or a reduced clause without the pronoun (working), but not a mixture of the two."
+    },
+    {
+      "id": "whom-as-subject",
+      "category": "clauses",
+      "wrong": "I was lucky to have a maths teacher whom inspired me to study engineering.",
+      "right": "I was lucky to have a maths teacher who inspired me to study engineering.",
+      "why": "Whom is an object pronoun, so when the relative pronoun is the subject of its clause (the teacher inspired me), use who."
+    },
+    {
+      "id": "provided-that-will",
+      "category": "modals-conditionals",
+      "wrong": "Provided that the weather will be good, the open-air concert will go ahead in the park.",
+      "right": "Provided that the weather is good, the open-air concert will go ahead in the park.",
+      "why": "After conditional linkers such as provided that, as long as and unless, use a present tense to talk about the future, not will."
+    },
+    {
+      "id": "wish-could",
+      "category": "modals-conditionals",
+      "wrong": "I wish I can speak Mandarin, as many of my clients are from China.",
+      "right": "I wish I could speak Mandarin, as many of my clients are from China.",
+      "why": "A wish about the present uses wish + a past form, so can becomes could."
+    },
+    {
+      "id": "wish-past-perfect",
+      "category": "modals-conditionals",
+      "wrong": "I wish I would have studied abroad when I was at university.",
+      "right": "I wish I had studied abroad when I was at university.",
+      "why": "To express regret about the past, use wish + past perfect (had studied), not would have."
+    },
+    {
+      "id": "mixed-conditional-past-perfect",
+      "category": "modals-conditionals",
+      "wrong": "If I studied harder when I was at school, I would have a better job now.",
+      "right": "If I had studied harder when I was at school, I would have a better job now.",
+      "why": "In a mixed conditional the if clause refers to the past, so it needs the past perfect even though the result clause is about the present."
+    },
+    {
+      "id": "high-time-past",
+      "category": "modals-conditionals",
+      "wrong": "It's high time our city builds a proper network of cycle lanes.",
+      "right": "It's high time our city built a proper network of cycle lanes.",
+      "why": "After it's (high) time + subject, use a past form (built) even though the meaning is present: the action is already overdue."
+    },
+    {
+      "id": "would-rather-bare-infinitive",
+      "category": "modals-conditionals",
+      "wrong": "Many office workers would rather to work from home than commute every day.",
+      "right": "Many office workers would rather work from home than commute every day.",
+      "why": "Would rather is followed by the bare infinitive, without to, and the verb after than takes the same form."
+    },
+    {
+      "id": "had-better-not",
+      "category": "modals-conditionals",
+      "wrong": "You'd better not to leave your luggage unattended at the station.",
+      "right": "You'd better not leave your luggage unattended at the station.",
+      "why": "The negative of had better is had better not + bare infinitive, with no to."
+    },
+    {
+      "id": "ought-to",
+      "category": "modals-conditionals",
+      "wrong": "Everyone ought recycle plastic bottles instead of throwing them away.",
+      "right": "Everyone ought to recycle plastic bottles instead of throwing them away.",
+      "why": "Unlike most modal verbs, ought is always followed by to + infinitive."
+    },
+    {
+      "id": "neednt-bare-infinitive",
+      "category": "modals-conditionals",
+      "wrong": "You needn't to bring your own equipment because the gym provides everything.",
+      "right": "You needn't bring your own equipment because the gym provides everything.",
+      "why": "When need is a modal verb (needn't), it takes the bare infinitive; the other correct form is don't need to + infinitive."
+    },
+    {
+      "id": "can-be-able-to",
+      "category": "modals-conditionals",
+      "wrong": "With a university degree, young people can be able to earn a much higher salary.",
+      "right": "With a university degree, young people can earn a much higher salary.",
+      "why": "Can and be able to express the same meaning, so use one or the other, never both together."
+    },
+    {
+      "id": "would-for-past-states",
+      "category": "modals-conditionals",
+      "wrong": "When I was a child, my family would live in a small flat near the harbour.",
+      "right": "When I was a child, my family used to live in a small flat near the harbour.",
+      "why": "Would can describe repeated past actions but not past states such as live, have or own, so use used to or the past simple for states."
+    },
+    {
+      "id": "zero-conditional-facts",
+      "category": "modals-conditionals",
+      "wrong": "If iron is left outside in wet weather, it would rust quickly.",
+      "right": "If iron is left outside in wet weather, it rusts quickly.",
+      "why": "For scientific facts and general truths, use the zero conditional, with a present tense in both clauses."
+    },
+    {
+      "id": "inverted-third-conditional",
+      "category": "modals-conditionals",
+      "wrong": "Had I knew how expensive the course was, I would have chosen a different one.",
+      "right": "Had I known how expensive the course was, I would have chosen a different one.",
+      "why": "In an inverted third conditional, had is followed by the past participle (known), exactly as in if + past perfect."
+    },
+    {
+      "id": "only-if-inversion",
+      "category": "modals-conditionals",
+      "wrong": "Only if the government invests in public transport, traffic congestion will improve.",
+      "right": "Only if the government invests in public transport will traffic congestion improve.",
+      "why": "When a sentence begins with only if, the main clause takes question word order (will traffic congestion improve) and no comma separates the two clauses."
+    },
+    {
+      "id": "second-conditional-no-would",
+      "category": "modals-conditionals",
+      "wrong": "If my home town would have a proper cinema, young people would not need to travel to the city at weekends.",
+      "right": "If my home town had a proper cinema, young people would not need to travel to the city at weekends.",
+      "why": "In a second conditional, the if clause takes a past form (had), and would belongs only in the result clause."
+    },
+    {
+      "id": "if-i-were-you-would",
+      "category": "modals-conditionals",
+      "wrong": "If I were you, I will ask the landlord to repair the heating before winter.",
+      "right": "If I were you, I would ask the landlord to repair the heating before winter.",
+      "why": "Advice with If I were you is a second conditional, so the result clause needs would, not will."
+    },
+    {
+      "id": "should-have-not-had",
+      "category": "modals-conditionals",
+      "wrong": "The council should had repaired the road before the heavy rains started.",
+      "right": "The council should have repaired the road before the heavy rains started.",
+      "why": "After a modal verb, the perfect form is always have + past participle, never had."
+    },
+    {
+      "id": "remain-not-passive",
+      "category": "passive-reporting",
+      "wrong": "The price of a litre of milk was remained almost unchanged between 2005 and 2010.",
+      "right": "The price of a litre of milk remained almost unchanged between 2005 and 2010.",
+      "why": "Remain is intransitive (it takes no object), so it cannot be made passive; use the active form remained."
+    },
+    {
+      "id": "being-told-passive-gerund",
+      "category": "passive-reporting",
+      "wrong": "Most teenagers hate telling what to do by their parents.",
+      "right": "Most teenagers hate being told what to do by their parents.",
+      "why": "When the subject receives the action after verbs such as hate, avoid or enjoy, use the passive -ing form being + past participle."
+    },
+    {
+      "id": "present-perfect-passive",
+      "category": "passive-reporting",
+      "wrong": "Several new laws have introduced in recent years to reduce plastic waste.",
+      "right": "Several new laws have been introduced in recent years to reduce plastic waste.",
+      "why": "The present perfect passive is have/has been + past participle, and without been the sentence says that the laws did the introducing."
+    },
+    {
+      "id": "continuous-passive",
+      "category": "passive-reporting",
+      "wrong": "A new metro line is building in the city centre at the moment.",
+      "right": "A new metro line is being built in the city centre at the moment.",
+      "why": "The present continuous passive is am/is/are being + past participle."
+    },
+    {
+      "id": "modal-perfect-passive",
+      "category": "passive-reporting",
+      "wrong": "The accident could have avoided if the driver had slowed down.",
+      "right": "The accident could have been avoided if the driver had slowed down.",
+      "why": "A passive after a modal perfect needs have been + past participle (could have been avoided)."
+    },
+    {
+      "id": "process-passive-participle",
+      "category": "passive-reporting",
+      "wrong": "After that, the bottles are wash and sorted by colour.",
+      "right": "After that, the bottles are washed and sorted by colour.",
+      "why": "A passive verb is be + past participle, so wash must become washed, just like sorted."
+    },
+    {
+      "id": "is-said-to-have",
+      "category": "passive-reporting",
+      "wrong": "The city is said that it has the best street food in the region.",
+      "right": "The city is said to have the best street food in the region.",
+      "why": "Use either It is said that + clause or subject + is said + to-infinitive, and do not mix the two patterns."
+    },
+    {
+      "id": "believed-to-have-been",
+      "category": "passive-reporting",
+      "wrong": "The temple is believed to be built more than a thousand years ago.",
+      "right": "The temple is believed to have been built more than a thousand years ago.",
+      "why": "After be believed, be said or be thought, a past event needs the perfect infinitive, which here is passive (to have been built)."
+    },
+    {
+      "id": "people-believe-active",
+      "category": "passive-reporting",
+      "wrong": "Many people are believed that university education should be free for everyone.",
+      "right": "Many people believe that university education should be free for everyone.",
+      "why": "When the people who hold an opinion are the subject, the verb is active (many people believe that), while the passive pattern needs it as its subject (it is widely believed that)."
+    },
+    {
+      "id": "agree-to-infinitive",
+      "category": "passive-reporting",
+      "wrong": "After weeks of negotiation, the landlord finally agreed reducing the rent.",
+      "right": "After weeks of negotiation, the landlord finally agreed to reduce the rent.",
+      "why": "When agree means say yes to doing something, it is followed by a to-infinitive, not an -ing form."
+    },
+    {
+      "id": "deny-ing",
+      "category": "passive-reporting",
+      "wrong": "The company denied to know about the safety problems at the factory.",
+      "right": "The company denied knowing about the safety problems at the factory.",
+      "why": "Deny is followed by an -ing form or a that clause, never a to-infinitive."
+    },
+    {
+      "id": "reported-question-no-that",
+      "category": "passive-reporting",
+      "wrong": "The customs officer asked me that if I had anything to declare.",
+      "right": "The customs officer asked me if I had anything to declare.",
+      "why": "A reported yes/no question is introduced by if or whether alone, not by that."
+    },
+    {
+      "id": "ask-object-to-infinitive",
+      "category": "passive-reporting",
+      "wrong": "The tour guide asked us wait by the entrance until everyone had arrived.",
+      "right": "The tour guide asked us to wait by the entrance until everyone had arrived.",
+      "why": "To report a request, use ask + object + to-infinitive."
+    },
+    {
+      "id": "made-to-passive",
+      "category": "passive-reporting",
+      "wrong": "In the past, many children were made work long hours in factories.",
+      "right": "In the past, many children were made to work long hours in factories.",
+      "why": "Active make takes a bare infinitive (made them work), but the passive needs to (were made to work)."
+    },
+    {
+      "id": "let-no-passive",
+      "category": "passive-reporting",
+      "wrong": "As children, we were let to stay up late only at weekends.",
+      "right": "As children, we were allowed to stay up late only at weekends.",
+      "why": "Let is not normally used in the passive, so use be allowed to instead."
+    },
+    {
+      "id": "causative-word-order",
+      "category": "passive-reporting",
+      "wrong": "Last week I got repaired my laptop at a shop near the station.",
+      "right": "Last week I got my laptop repaired at a shop near the station.",
+      "why": "In the causative, the object comes before the past participle: have or get + object + past participle."
+    },
+    {
+      "id": "consist-not-passive",
+      "category": "passive-reporting",
+      "wrong": "The course is consisted of six modules and a final project.",
+      "right": "The course consists of six modules and a final project.",
+      "why": "Consist of is never used in the passive (unlike be made up of or be composed of), so use the active consists of."
+    },
+    {
+      "id": "on-the-other-hand-for-addition",
+      "category": "cohesion",
+      "wrong": "Studying online is flexible. On the other hand, it is usually cheaper than attending classes.",
+      "right": "Studying online is flexible. In addition, it is usually cheaper than attending classes.",
+      "why": "On the other hand introduces a contrasting point, so to add a similar point use in addition, moreover or also."
+    },
+    {
+      "id": "on-the-contrary-for-comparison",
+      "category": "cohesion",
+      "wrong": "Tea consumption fell steadily over the period. On the contrary, coffee consumption almost doubled.",
+      "right": "Tea consumption fell steadily over the period. In contrast, coffee consumption almost doubled.",
+      "why": "On the contrary rejects a statement that has just been made, so to compare two different things use in contrast or by contrast."
+    },
+    {
+      "id": "besides-not-beside",
+      "category": "cohesion",
+      "wrong": "The city has excellent public transport. Beside, there are plenty of green spaces.",
+      "right": "The city has excellent public transport. Besides, there are plenty of green spaces.",
+      "why": "Besides (with s) is a linker meaning in addition, whereas beside is a preposition meaning next to."
+    },
+    {
+      "id": "in-addition-to-clause",
+      "category": "cohesion",
+      "wrong": "In addition to the rent is high, the flat is a long way from the university.",
+      "right": "In addition to the high rent, the flat is a long way from the university.",
+      "why": "In addition to works like a preposition, so it is followed by a noun phrase or an -ing form, not a full clause."
+    },
+    {
+      "id": "even-though-not-even-if",
+      "category": "cohesion",
+      "wrong": "Even if I have lived here for ten years, I still get lost in the old town.",
+      "right": "Even though I have lived here for ten years, I still get lost in the old town.",
+      "why": "Even though introduces a fact that is true, while even if introduces a possible or imaginary condition."
+    },
+    {
+      "id": "firstly-not-at-first",
+      "category": "cohesion",
+      "wrong": "There are two main benefits of public transport. At first, it reduces air pollution in city centres.",
+      "right": "There are two main benefits of public transport. Firstly, it reduces air pollution in city centres.",
+      "why": "At first describes how a situation began before it changed, so to introduce the first point of an argument use first or firstly."
+    },
+    {
+      "id": "finally-not-at-last",
+      "category": "cohesion",
+      "wrong": "At last, governments should offer tax breaks to companies that use renewable energy.",
+      "right": "Finally, governments should offer tax breaks to companies that use renewable energy.",
+      "why": "At last expresses relief that something has happened after a long wait, so to introduce your final point use finally or lastly."
+    },
+    {
+      "id": "for-example-not-such-as",
+      "category": "cohesion",
+      "wrong": "Many cities are trying to reduce traffic. Such as, my city has introduced a congestion charge.",
+      "right": "Many cities are trying to reduce traffic. For example, my city has introduced a congestion charge.",
+      "why": "Such as introduces a noun inside a sentence (cities such as ...), so to begin a sentence with an example use for example or for instance."
+    },
+    {
+      "id": "as-a-result-alone",
+      "category": "cohesion",
+      "wrong": "The bus company cut its late-night services. As a result of, many shift workers now take taxis home.",
+      "right": "The bus company cut its late-night services. As a result, many shift workers now take taxis home.",
+      "why": "As a result is a complete linker on its own, whereas as a result of must be followed by a noun phrase."
+    },
+    {
+      "id": "in-spite-of",
+      "category": "cohesion",
+      "wrong": "In spite the high cost of living, the capital continues to attract young graduates.",
+      "right": "In spite of the high cost of living, the capital continues to attract young graduates.",
+      "why": "The linker is in spite of + noun (or despite + noun, without of), and in spite cannot be used alone."
+    },
+    {
+      "id": "as-far-as-is-concerned",
+      "category": "cohesion",
+      "wrong": "As far as cost, renting a flat in the city centre is out of reach for most students.",
+      "right": "As far as cost is concerned, renting a flat in the city centre is out of reach for most students.",
+      "why": "The phrase as far as X is concerned needs is concerned to be complete; the shorter alternative is as for X."
+    },
+    {
+      "id": "as-well-as-ing",
+      "category": "cohesion",
+      "wrong": "As well as provide jobs, tourism helps to preserve traditional crafts.",
+      "right": "As well as providing jobs, tourism helps to preserve traditional crafts.",
+      "why": "When as well as is followed by a verb at the start of a sentence, the verb takes the -ing form."
+    },
+    {
+      "id": "both-and",
+      "category": "cohesion",
+      "wrong": "Both children as well as adults can enjoy the science museum's interactive displays.",
+      "right": "Both children and adults can enjoy the science museum's interactive displays.",
+      "why": "Both always pairs with and; as well as cannot replace and in this structure."
+    },
+    {
+      "id": "neither-nor",
+      "category": "cohesion",
+      "wrong": "Neither the bus or the train is a practical option for people in rural areas.",
+      "right": "Neither the bus nor the train is a practical option for people in rural areas.",
+      "why": "Neither pairs with nor, just as either pairs with or."
+    },
+    {
+      "id": "therefore-not-for-reasons",
+      "category": "cohesion",
+      "wrong": "Fewer people visit bookshops nowadays. Therefore, it is much cheaper to buy books online.",
+      "right": "Fewer people visit bookshops nowadays. This is because it is much cheaper to buy books online.",
+      "why": "Therefore introduces a result, so to give the reason for a situation you have just described, use this is because or the main reason is that."
+    },
+    {
+      "id": "instead-of",
+      "category": "cohesion",
+      "wrong": "Many students now take notes on their laptops instead writing them by hand.",
+      "right": "Many students now take notes on their laptops instead of writing them by hand.",
+      "why": "Instead on its own is an adverb, so before a noun or an -ing form you need instead of."
+    },
+    {
+      "id": "in-the-end",
+      "category": "cohesion",
+      "wrong": "I couldn't decide between law and medicine, but at the end I chose medicine.",
+      "right": "I couldn't decide between law and medicine, but in the end I chose medicine.",
+      "why": "In the end means finally, after a period of time or thought, while at the end needs of + noun (at the end of the course)."
+    },
+    {
+      "id": "comma-splice",
+      "category": "punctuation",
+      "wrong": "Housing in the capital is extremely expensive, many young couples cannot afford to buy a flat.",
+      "right": "Housing in the capital is extremely expensive; many young couples cannot afford to buy a flat.",
+      "why": "Two independent clauses cannot be joined by a comma alone, so use a semicolon, a full stop or a conjunction such as so."
+    },
+    {
+      "id": "comma-subject-verb",
+      "category": "punctuation",
+      "wrong": "The main reason for this change, is the rising cost of fuel.",
+      "right": "The main reason for this change is the rising cost of fuel.",
+      "why": "Do not put a comma between a subject and its verb, even when the subject is long."
+    },
+    {
+      "id": "its-possessive",
+      "category": "punctuation",
+      "wrong": "Every region of my country has it's own traditional dishes and festivals.",
+      "right": "Every region of my country has its own traditional dishes and festivals.",
+      "why": "Its (with no apostrophe) is the possessive form, while it's always means it is or it has."
+    },
+    {
+      "id": "plural-possessive-apostrophe",
+      "category": "punctuation",
+      "wrong": "Both companies profits rose steadily throughout the period.",
+      "right": "Both companies' profits rose steadily throughout the period.",
+      "why": "To show possession with a regular plural noun ending in s, add an apostrophe after the s (companies')."
+    },
+    {
+      "id": "childrens-apostrophe",
+      "category": "punctuation",
+      "wrong": "Our town is going to open a new childrens' library next to the town hall.",
+      "right": "Our town is going to open a new children's library next to the town hall.",
+      "why": "Irregular plurals that do not end in s, such as children, people and women, form the possessive with 's (children's)."
+    },
+    {
+      "id": "however-semicolon",
+      "category": "punctuation",
+      "wrong": "Many people enjoy living in big cities, however the cost of living there is very high.",
+      "right": "Many people enjoy living in big cities; however, the cost of living there is very high.",
+      "why": "However is an adverb, not a conjunction, so it cannot join two clauses after a comma; put a semicolon or full stop before it and a comma after it."
+    },
+    {
+      "id": "decades-no-apostrophe",
+      "category": "punctuation",
+      "wrong": "In the 1990's, very few households had access to the internet.",
+      "right": "In the 1990s, very few households had access to the internet.",
+      "why": "Plurals, including decades and abbreviations (the 1990s, DVDs), do not take an apostrophe."
+    },
+    {
+      "id": "indirect-question-full-stop",
+      "category": "punctuation",
+      "wrong": "I would like to know whether the price includes breakfast?",
+      "right": "I would like to know whether the price includes breakfast.",
+      "why": "An indirect question inside a statement ends with a full stop, not a question mark."
+    },
+    {
+      "id": "direct-question-mark",
+      "category": "punctuation",
+      "wrong": "Why are so many parents now choosing to educate their children at home.",
+      "right": "Why are so many parents now choosing to educate their children at home?",
+      "why": "A direct question, including a rhetorical question in an essay, must end with a question mark."
+    },
+    {
+      "id": "no-colon-after-such-as",
+      "category": "punctuation",
+      "wrong": "Contact sports, such as: rugby and boxing, carry a high risk of injury.",
+      "right": "Contact sports, such as rugby and boxing, carry a high risk of injury.",
+      "why": "Do not put a colon after such as (or directly after a verb or preposition), because a colon should follow a complete clause."
+    },
+    {
+      "id": "no-comma-after-although",
+      "category": "punctuation",
+      "wrong": "Although, the town is small, it has an excellent hospital.",
+      "right": "Although the town is small, it has an excellent hospital.",
+      "why": "Although is a conjunction that joins directly onto its clause, so no comma follows it (unlike the adverb however)."
+    },
+    {
+      "id": "semicolon-after-subordinate-clause",
+      "category": "punctuation",
+      "wrong": "Even though our flight was delayed; we still arrived in time for the wedding.",
+      "right": "Even though our flight was delayed, we still arrived in time for the wedding.",
+      "why": "A semicolon joins two independent clauses, so after a subordinate clause beginning with even though, use a comma."
+    },
+    {
+      "id": "non-defining-closing-comma",
+      "category": "punctuation",
+      "wrong": "My home town, which is on the coast attracts thousands of tourists every summer.",
+      "right": "My home town, which is on the coast, attracts thousands of tourists every summer.",
+      "why": "A non-defining relative clause in the middle of a sentence needs a comma at both ends."
+    },
+    {
+      "id": "whose-not-whos",
+      "category": "punctuation",
+      "wrong": "I have a colleague who's husband designs furniture for a living.",
+      "right": "I have a colleague whose husband designs furniture for a living.",
+      "why": "Whose is the possessive relative pronoun and has no apostrophe, while who's is a contraction of who is or who has."
+    },
+    {
+      "id": "colon-before-list",
+      "category": "punctuation",
+      "wrong": "The survey revealed three main concerns among residents; cost, safety and reliability.",
+      "right": "The survey revealed three main concerns among residents: cost, safety and reliability.",
+      "why": "Use a colon, not a semicolon, to introduce a list after a complete clause."
+    },
+    {
+      "id": "defining-clause-no-commas",
+      "category": "punctuation",
+      "wrong": "People, who live near airports, often suffer from poor sleep because of the noise.",
+      "right": "People who live near airports often suffer from poor sleep because of the noise.",
+      "why": "Do not put commas round a defining relative clause: who live near airports tells us which people you mean, and the commas would suggest that all people live near airports."
+    },
+    {
+      "id": "attraction-attractive",
+      "category": "word-formation",
+      "wrong": "The old town has become far more attraction to tourists since the river was cleaned up.",
+      "right": "The old town has become far more attractive to tourists since the river was cleaned up.",
+      "why": "After become and more, an adjective is needed, so the noun attraction becomes the adjective attractive."
+    },
+    {
+      "id": "develop-development",
+      "category": "word-formation",
+      "wrong": "Tourism has contributed greatly to the develop of the region.",
+      "right": "Tourism has contributed greatly to the development of the region.",
+      "why": "A noun is needed between the and of, so the verb develop becomes the noun development."
+    },
+    {
+      "id": "satisfy-satisfied",
+      "category": "word-formation",
+      "wrong": "Many commuters are not satisfy with the quality of public transport.",
+      "right": "Many commuters are not satisfied with the quality of public transport.",
+      "why": "After be, use the adjective satisfied to describe how people feel, not the verb satisfy."
+    },
+    {
+      "id": "confident-confidence",
+      "category": "word-formation",
+      "wrong": "Joining the debate club at university helped me gain a lot of confident.",
+      "right": "Joining the debate club at university helped me gain a lot of confidence.",
+      "why": "After a lot of, a noun is needed, so the adjective confident becomes the noun confidence."
+    },
+    {
+      "id": "sharply-sharp",
+      "category": "word-formation",
+      "wrong": "There was a sharply drop in membership of the sports club in its second year.",
+      "right": "There was a sharp drop in membership of the sports club in its second year.",
+      "why": "To describe a noun such as drop, use an adjective (a sharp drop), and keep the adverb for verbs (membership dropped sharply)."
+    },
+    {
+      "id": "healthy-health",
+      "category": "word-formation",
+      "wrong": "Regular exercise benefits both physical and mental healthy.",
+      "right": "Regular exercise benefits both physical and mental health.",
+      "why": "Adjectives such as physical and mental must describe a noun, so the adjective healthy becomes the noun health."
+    },
+    {
+      "id": "stressed-stressful",
+      "category": "word-formation",
+      "wrong": "Working long hours in a big city can be very stressed.",
+      "right": "Working long hours in a big city can be very stressful.",
+      "why": "Use stressful (with the suffix -ful) for a situation that causes stress, as stressed describes how a person feels."
+    },
+    {
+      "id": "discover-discoveries",
+      "category": "word-formation",
+      "wrong": "Scientists have made several important discovers about the human brain in recent years.",
+      "right": "Scientists have made several important discoveries about the human brain in recent years.",
+      "why": "Make needs a noun object here, and the noun form of the verb discover is discovery (plural discoveries)."
+    },
+    {
+      "id": "perform-performance",
+      "category": "word-formation",
+      "wrong": "Getting enough sleep can improve students' perform in exams.",
+      "right": "Getting enough sleep can improve students' performance in exams.",
+      "why": "After a possessive such as students', a noun is needed, so the verb perform becomes the noun performance."
+    },
+    {
+      "id": "mature-immature",
+      "category": "word-formation",
+      "wrong": "Some teenagers are too unmature to manage their own money.",
+      "right": "Some teenagers are too immature to manage their own money.",
+      "why": "The opposite of mature takes the prefix im- (immature), which is used with many adjectives beginning with m or p, such as immoral and impatient."
+    },
+    {
+      "id": "logical-illogical",
+      "category": "word-formation",
+      "wrong": "It seems unlogical to build a second airport when the existing one is rarely full.",
+      "right": "It seems illogical to build a second airport when the existing one is rarely full.",
+      "why": "The opposite of logical takes the prefix il- (illogical), as with illegal and illegible."
+    },
+    {
+      "id": "excitement-excited",
+      "category": "word-formation",
+      "wrong": "My little brother was so excitement about his first day at school that he couldn't sleep.",
+      "right": "My little brother was so excited about his first day at school that he couldn't sleep.",
+      "why": "After be (and so), use the adjective excited to describe how a person feels, not the noun excitement."
+    },
+    {
+      "id": "able-enable",
+      "category": "word-formation",
+      "wrong": "The new ramps will able wheelchair users to enter the station without help.",
+      "right": "The new ramps will enable wheelchair users to enter the station without help.",
+      "why": "Able is an adjective, so to form the verb meaning make it possible for someone, add the prefix en- (enable)."
+    },
+    {
+      "id": "nation-national",
+      "category": "word-formation",
+      "wrong": "In my country, football is the nation sport, and almost everyone follows it.",
+      "right": "In my country, football is the national sport, and almost everyone follows it.",
+      "why": "Before a noun, use the adjective national, formed by adding the suffix -al to the noun nation."
+    },
+    {
+      "id": "journalism-journalist",
+      "category": "word-formation",
+      "wrong": "When I was younger, I dreamt of becoming a journalism.",
+      "right": "When I was younger, I dreamt of becoming a journalist.",
+      "why": "Journalism is the activity, and the person who does it is a journalist, formed with the suffix -ist."
+    },
+    {
+      "id": "poor-poverty",
+      "category": "word-formation",
+      "wrong": "Thousands of families in the region still live in poor.",
+      "right": "Thousands of families in the region still live in poverty.",
+      "why": "After the preposition in, a noun is needed, and the noun form of poor is poverty."
+    }
+  ]
+}

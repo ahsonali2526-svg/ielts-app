@@ -1,0 +1,183 @@
+{
+  "kind": "listening",
+  "id": "ls-t03-p3",
+  "test": 3,
+  "part": 3,
+  "title": "Feedback on a coastal erosion field report",
+  "blurb": "Two geography students go through the draft of their field-trip report with their tutor, section by section, and rethink what their beach survey really shows.",
+  "topic": "environment",
+  "scenario": "You will hear two geography students, Zara and Kai, talking to their tutor about a report they have written on coastal erosion after a field trip.",
+  "speakers": [
+    { "id": "A", "name": "Dr Gabriel Fontaine", "role": "Geography tutor", "gender": "male", "accent": "canadian" },
+    { "id": "B", "name": "Zara Hussain", "role": "Student", "gender": "female", "accent": "british" },
+    { "id": "C", "name": "Kai Morrison", "role": "Student", "gender": "male", "accent": "australian" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Come in, Zara, Kai. So, I've read the draft of your field-trip report on Averley Bay, and I thought we'd take it one section at a time, starting with the abstract." },
+    { "speaker": "B", "text": "I was worried about that. It's nearly two hundred and fifty words, and I couldn't see what to cut." },
+    { "speaker": "A", "text": "Oh, the length doesn't bother me. You're inside the limit. No, you tell me why you went to the bay and how you measured the beach, but I got to the last line and I still had no idea what you'd discovered. I shouldn't have to wait until page nine for that." },
+    { "speaker": "B", "text": "Right, so a sentence or two on the results." },
+    { "speaker": "A", "text": "Next, the site description. Kai, was that yours?" },
+    { "speaker": "C", "text": "Yeah. I had a feeling I'd gone overboard. Should I trim it down?" },
+    { "speaker": "A", "text": "I wouldn't lose any of it, actually. The headlands, the town beach, where the sea wall stops: the reader needs all of that. My trouble was that I read it three times before I could picture the place. Give me one sketch map with those features marked on it, and I'm with you straight away." },
+    { "speaker": "C", "text": "Fair enough. I've got a decent aerial photo we could label." },
+    { "speaker": "A", "text": "Even better. Now, the method." },
+    { "speaker": "C", "text": "That's mine as well. I wasn't sure about the tone. I kept writing 'we', as in 'we laid the tape from the cliff foot to the water'. Is that too casual?" },
+    { "speaker": "A", "text": "Not these days, no. In fact, this is your strongest section. You give the spacing between the profile lines, the equipment, even the state of the tide. If next year's group walked onto that beach with your report in their hands, they could do exactly what you did, and that's the real test." },
+    { "speaker": "B", "text": "That's a relief. What about the results? I drew the graphs." },
+    { "speaker": "A", "text": "And they're well done, clearly labelled. But about halfway through, you stop reporting and start explaining. There's a whole paragraph on why the eastern end of the bay is losing ground so quickly. That's interpretation, Zara. Hold it back for the discussion." },
+    { "speaker": "B", "text": "Oh, I see. I'll move that paragraph, then." },
+    { "speaker": "A", "text": "Which brings us to the discussion itself. You do bring in the literature here, which I'm glad to see." },
+    { "speaker": "C", "text": "I can hear a 'but' coming." },
+    { "speaker": "A", "text": "You can. Nearly every claim leans on the same paper, that study by Hallworth. It's a fine piece of work, but it's one researcher on one stretch of coast. You have to read more widely." },
+    { "speaker": "B", "text": "We did find others, but they were harder going." },
+    { "speaker": "A", "text": "Persevere. Now, tell me about the day itself. Any trouble on the beach?" },
+    { "speaker": "B", "text": "Less than we'd expected. We'd been warned about the tide, so we watched the clock and packed up long before it turned." },
+    { "speaker": "C", "text": "One of the other groups had a clinometer that kept sticking, but ours behaved itself. No, the real headache was the two of us. I was sighting on the top of the far pole, and Zara was lining up with the stripe at eye level, so we got different angles for the same slope." },
+    { "speaker": "B", "text": "We only spotted it at lunchtime, after two of our four profiles." },
+    { "speaker": "A", "text": "Well, you admit that in the report. Now, your main finding is that erosion at the eastern end has speeded up. Why?" },
+    { "speaker": "B", "text": "My first thought was the geology. The cliffs at that end are soft clay, not sandstone like the rest of the bay." },
+    { "speaker": "C", "text": "But the clay's always been there, and the old maps show the retreat only picked up in the late 1990s. So we checked the storm records, in case winters were getting rougher." },
+    { "speaker": "B", "text": "And there was no pattern at all. What did change around then was that the council put in groynes, those timber barriers running down the town beach. They trap the sand, so less of it drifts east, and with no beach in front of it, the cliff takes the full force of the waves." },
+    { "speaker": "A", "text": "So you've changed your mind, Zara?" },
+    { "speaker": "B", "text": "I have. The clay explains why that cliff erodes, but it doesn't explain why it's got faster. The groynes do." },
+    { "speaker": "A", "text": "I agree. Which is why your recommendation puzzled me. You want the council to pile boulders along the foot of the eastern cliff." },
+    { "speaker": "C", "text": "I thought you might say it'd cost too much." },
+    { "speaker": "A", "text": "Nobody expects two second-year students to work out the price. And the people in those cliff-top houses would probably be all for it. My difficulty is this. You've spent ten pages showing that one hard defence pushed the problem along the coast, and then you propose another. It doesn't follow from your own evidence." },
+    { "speaker": "B", "text": "Hmm. When you put it like that, no, it doesn't. We'll rethink it." },
+    { "speaker": "A", "text": "Good. Now, is there anything you'd like to add before you hand it in?" },
+    { "speaker": "C", "text": "Should we go back and redo those first two profiles?" },
+    { "speaker": "A", "text": "It's two hours each way, Kai, and the minibus is booked up. I'd leave it." },
+    { "speaker": "B", "text": "I did wonder about a questionnaire, to find out how the residents feel about the defences." },
+    { "speaker": "A", "text": "Interesting, but that's really a separate project, and you'd need ethics approval first." },
+    { "speaker": "C", "text": "What about the other groups, then? Three of them surveyed the same beach on the same day. If we pooled everything, we'd have sixteen profiles instead of four." },
+    { "speaker": "A", "text": "Now that is worth doing, provided you credit them." },
+    { "speaker": "B", "text": "I'll email them tonight." },
+    { "speaker": "A", "text": "One last thing. Once it's revised, I think this deserves a wider audience." },
+    { "speaker": "B", "text": "Do you mean the student journal?" },
+    { "speaker": "A", "text": "That only takes final-year dissertations, I'm afraid. And some students post their work off to the local council, but those reports tend to go unread. No, I was thinking of the department's poster day in May. You'd boil the report down to a single poster and talk visitors through it." },
+    { "speaker": "C", "text": "I'd be up for that." },
+    { "speaker": "A", "text": "Excellent. Then send me the new draft by the twentieth." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching",
+      "instructions": "What comment does the tutor make about each of the following parts of the students' report? Choose FIVE answers from the box and write the correct letter, A-G, next to each part.",
+      "optionsTitle": "Tutor's comments",
+      "options": [
+        { "key": "A", "text": "It includes material that belongs in another section." },
+        { "key": "B", "text": "It would be easier to follow with an illustration." },
+        { "key": "C", "text": "It is longer than it needs to be." },
+        { "key": "D", "text": "It depends too heavily on a single source." },
+        { "key": "E", "text": "It is written in an unsuitable style." },
+        { "key": "F", "text": "It fails to say what the students found out." },
+        { "key": "G", "text": "It would allow other people to repeat the work." }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Abstract",
+          "answer": ["F"],
+          "explanation": "Dr Fontaine says he reached the last line of the abstract and 'still had no idea what you'd discovered', so it does not say what the students found out. Zara's worry about its length makes C tempting, but he dismisses that at once: 'the length doesn't bother me. You're inside the limit.' Her reply, 'a sentence or two on the results', confirms what is missing.",
+          "evidence": "I got to the last line and I still had no idea what you'd discovered"
+        },
+        {
+          "n": 2,
+          "prompt": "Site description",
+          "answer": ["B"],
+          "explanation": "The tutor read this part three times before he could 'picture the place', and says 'one sketch map' with the features marked on it would solve that: a map is an illustration. Kai offers to 'trim it down', which points to C, but the tutor refuses ('I wouldn't lose any of it') because the reader needs all the detail.",
+          "evidence": "Give me one sketch map with those features marked on it, and I'm with you straight away."
+        },
+        {
+          "n": 3,
+          "prompt": "Method",
+          "answer": ["G"],
+          "explanation": "The tutor praises the method because next year's group 'could do exactly what you did' with the report in their hands; in other words, other people could repeat the work. Kai fears that writing 'we' is 'too casual', which suggests E, but the tutor answers 'Not these days, no' and calls this the strongest section.",
+          "evidence": "they could do exactly what you did, and that's the real test"
+        },
+        {
+          "n": 4,
+          "prompt": "Results",
+          "answer": ["A"],
+          "explanation": "The graphs themselves are praised, so listen for the 'But'. Halfway through the results, the students 'stop reporting and start explaining', and the tutor tells Zara to keep that interpretation 'for the discussion'. A paragraph that should be in the discussion is material that belongs in another section, and Zara agrees to move it.",
+          "evidence": "That's interpretation, Zara. Hold it back for the discussion."
+        },
+        {
+          "n": 5,
+          "prompt": "Discussion",
+          "answer": ["D"],
+          "explanation": "After praising the use of literature, the tutor adds that 'Nearly every claim leans on the same paper'. 'Leans on' is paraphrased by 'depends on', and 'the same paper' is a single source. His advice to 'read more widely' confirms it. Nothing is said here about style or length.",
+          "evidence": "Nearly every claim leans on the same paper, that study by Hallworth."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "What was the main difficulty the students had while collecting their data?",
+          "choices": [
+            "They had less time on the beach than they needed.",
+            "The two of them were using different techniques.",
+            "One of their instruments did not work properly."
+          ],
+          "answer": ["B"],
+          "explanation": "Kai signals the answer with 'No, the real headache was the two of us': he sighted on the top of the pole while Zara used the stripe at eye level, so they were using different techniques and 'got different angles'. A is wrong because they 'packed up long before' the tide turned. C describes another group's clinometer; the students' own 'behaved itself'.",
+          "evidence": "I was sighting on the top of the far pole, and Zara was lining up with the stripe at eye level"
+        },
+        {
+          "n": 7,
+          "prompt": "What do the students now believe has caused erosion at the eastern end of the bay to speed up?",
+          "choices": [
+            "the soft material that the cliffs are made of",
+            "a change in the pattern of winter storms",
+            "structures put up on another part of the bay"
+          ],
+          "answer": ["C"],
+          "explanation": "The word 'now' in the question matters. Zara's 'first thought' was the soft clay, but she changes her mind: the clay 'doesn't explain why it's got faster. The groynes do.' The groynes are barriers on the town beach, so they are structures on another part of the bay. B is ruled out because the storm records showed 'no pattern at all'.",
+          "evidence": "The clay explains why that cliff erodes, but it doesn't explain why it's got faster. The groynes do."
+        },
+        {
+          "n": 8,
+          "prompt": "What is the tutor's objection to the students' recommendation?",
+          "choices": [
+            "It is at odds with what their research showed.",
+            "It would be too expensive to carry out.",
+            "It would be unpopular with local residents."
+          ],
+          "answer": ["A"],
+          "explanation": "The tutor points out that the report shows one hard defence 'pushed the problem along the coast', yet the students 'propose another', so the advice 'doesn't follow from your own evidence'. Kai expects him to mention cost, but he says nobody expects students 'to work out the price'. C is the opposite of what he says: the people in the cliff-top houses 'would probably be all for it'.",
+          "evidence": "It doesn't follow from your own evidence."
+        },
+        {
+          "n": 9,
+          "prompt": "What will the students add to the report before they hand it in?",
+          "choices": [
+            "a new set of measurements of their own",
+            "the views of people living nearby",
+            "results collected by other students"
+          ],
+          "answer": ["C"],
+          "explanation": "Three suggestions are made and only the last survives. Redoing the profiles is rejected ('I'd leave it') and the residents' questionnaire is 'really a separate project'. When Kai suggests pooling the profiles of the other groups, the tutor says 'that is worth doing', and Zara promises to email them that night.",
+          "evidence": "Now that is worth doing, provided you credit them."
+        },
+        {
+          "n": 10,
+          "prompt": "What does the tutor suggest the students should do with the finished report?",
+          "choices": [
+            "offer it to a student journal",
+            "present it at a departmental event",
+            "send a copy to the local council"
+          ],
+          "answer": ["B"],
+          "explanation": "The tutor's own suggestion comes after 'No, I was thinking of': the department's poster day, where the students would 'talk visitors through' a poster based on the report. The journal is Zara's guess, and it 'only takes final-year dissertations'. Sending work to the council is something other students do, but he warns that such reports 'tend to go unread'.",
+          "evidence": "No, I was thinking of the department's poster day in May."
+        }
+      ]
+    }
+  ]
+}

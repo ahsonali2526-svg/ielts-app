@@ -1,0 +1,260 @@
+{
+  "kind": "reading",
+  "id": "gt-t02-s1",
+  "module": "general",
+  "test": 2,
+  "part": 1,
+  "title": "Three phone plans and a parcel collection point",
+  "blurb": "Compare three mobile phone plans from the same company, then find out how to collect and send back parcels at a local shop.",
+  "topic": "communication",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Heron Mobile: Three Plans to Choose From",
+      "format": "advert",
+      "paragraphs": [
+        {
+          "text": "Whether you send a few messages a week or stream films every day, Heron Mobile has a plan for you. All three plans include unlimited texts and 5G at no extra cost."
+        },
+        {
+          "style": "heading",
+          "text": "Plan A: Flexi (£10 a month, no contract)"
+        },
+        {
+          "text": "Flexi gives you 6 GB of data and 300 minutes of calls. The plan renews each month until you tell us to stop, and you can walk away whenever you like without paying a penny. Any data you have not used is carried over to the next month. Flexi is a SIM-only plan, so you will need a handset of your own, and it cannot be used abroad. We may change the price, but you will always get 30 days' notice."
+        },
+        {
+          "style": "heading",
+          "text": "Plan B: Everyday (£17 a month, 12-month contract)"
+        },
+        {
+          "text": "Everyday comes with 25 GB of data and unlimited calls. The price you sign up for is the price you pay every month until your contract ends: we promise not to raise it. Unused data is lost at the end of each month. This is also a SIM-only plan. Going abroad? Use your allowance in 42 countries for £2 a day. New customers get our Heron Music service free for the first three months; after that it costs £4 a month unless you cancel it."
+        },
+        {
+          "style": "heading",
+          "text": "Plan C: Complete (£34 a month, 24-month contract)"
+        },
+        {
+          "text": "Complete means unlimited data, unlimited calls and a brand-new handset, which is included in the monthly price. Your allowance works in 42 countries at no extra cost. Phone insurance is free for the whole length of the contract. Up to three relatives living at your address can join for £12 each a month. The monthly price goes up by £1.80 every April."
+        },
+        {
+          "style": "heading",
+          "text": "Good to know"
+        },
+        {
+          "style": "bullet",
+          "text": "Changing your mind: you may cancel a contract within 14 days of ordering and get your money back. After that, customers who leave before their contract ends must pay all the monthly charges that remain."
+        },
+        {
+          "style": "bullet",
+          "text": "Students: show your student card in any Heron shop for 10% off Plan B or Plan C. The discount is not available on Plan A."
+        },
+        {
+          "style": "note",
+          "text": "Contract plans are for customers aged 18 or over and are subject to a credit check."
+        }
+      ]
+    },
+    {
+      "title": "Fernway Parcel Point at Marlow Street Stores: Collecting and Returning Parcels",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "text": "Tired of missing deliveries? When you shop online, choose 'Marlow Street Stores' at the checkout and your parcel will be sent here instead of to your home. The Parcel Point is the green counter at the back of the shop, beside the photocopier. Please do not queue at the tills."
+        },
+        {
+          "style": "heading",
+          "text": "Opening hours"
+        },
+        {
+          "text": "The shop is open from 7.00 am to 10.00 pm every day. However, parcels can only be collected or handed in between 8.00 am and 8.00 pm (10.00 am to 6.00 pm on Sundays)."
+        },
+        {
+          "style": "heading",
+          "text": "Collecting a parcel"
+        },
+        {
+          "style": "bullet",
+          "text": "Wait for our message. We will text or email you a six-digit collection code as soon as your parcel is ready. Please do not come before you have it, even if the parcel is shown as 'delivered' online."
+        },
+        {
+          "style": "bullet",
+          "text": "Bring the code and photo ID, such as a passport or driving licence. If the name on your ID is different from the one on the parcel, you will also need to show your order confirmation."
+        },
+        {
+          "style": "bullet",
+          "text": "Do not leave it too long. We keep parcels for 10 days and send a reminder on day 7. Any parcel still here when the counter closes on day 10 goes back to the sender. If you need longer, ask at the counter before then and we will hold your parcel for a further 4 days for a fee of £1.50."
+        },
+        {
+          "style": "heading",
+          "text": "Returning a parcel"
+        },
+        {
+          "style": "bullet",
+          "text": "Pack the item securely. Staff cannot supply boxes or tape, although padded envelopes are sold in the shop."
+        },
+        {
+          "style": "bullet",
+          "text": "Attach a returns label. Most retailers send a label by email for you to print and stick on the parcel. No printer? The email will also contain a QR code: show this at the counter and we will print the label free of charge."
+        },
+        {
+          "style": "bullet",
+          "text": "Hand the parcel over the counter and keep your receipt until the retailer confirms your refund."
+        },
+        {
+          "style": "bullet",
+          "text": "Returns handed in before 3.00 pm on a weekday leave with the courier the same day. All others go on the next working day."
+        },
+        {
+          "style": "bullet",
+          "text": "We can take parcels weighing up to 15 kg. For anything heavier, book a home collection through the Fernway app."
+        },
+        {
+          "style": "heading",
+          "text": "If something is wrong"
+        },
+        {
+          "text": "If your parcel looks damaged when you collect it, tell the staff before you leave the shop. They will photograph it and fill in a damage report. Claims cannot be accepted once a parcel has been taken away. Staff cannot answer questions about your order, such as missing or incorrect items: for these, please contact the retailer."
+        },
+        {
+          "style": "note",
+          "text": "Questions? Speak to the shop manager, Farida Rahimi, or call the Fernway helpline on 0808 157 0142."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-features",
+      "instructions": "Look at the three mobile phone plans, A-C, in the first text. For which plan are the following statements true? Choose the correct letter, A, B or C. You may use any letter more than once.",
+      "optionsTitle": "List of Plans",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Flexi" },
+        { "key": "B", "text": "Everyday" },
+        { "key": "C", "text": "Complete" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The monthly charge is guaranteed not to rise before the agreement ends.",
+          "answer": ["B"],
+          "explanation": "Plan B says 'the price you sign up for is the price you pay every month until your contract ends' and adds a promise not to raise it. That matches a charge that is 'guaranteed not to rise before the agreement ends'. Plan C is the trap: it also has a contract, but its price 'goes up by £1.80 every April'. The price of Plan A may change as well, as long as 30 days' notice is given.",
+          "evidence": "The price you sign up for is the price you pay every month until your contract ends: we promise not to raise it."
+        },
+        {
+          "n": 2,
+          "prompt": "Data left over at the end of one month can be used in the next.",
+          "answer": ["A"],
+          "explanation": "In Plan A, data you have not used 'is carried over to the next month', so nothing is wasted. Plan B says the opposite: 'Unused data is lost at the end of each month'. Plan C has unlimited data, so there is no monthly amount that could be left over.",
+          "evidence": "Any data you have not used is carried over to the next month."
+        },
+        {
+          "n": 3,
+          "prompt": "There is a daily charge for using this plan in another country.",
+          "answer": ["B"],
+          "explanation": "Plan B lets you use your allowance in 42 countries 'for £2 a day', which is a charge for each day abroad. Plan C mentions the same 42 countries, so it is tempting, but there the allowance works 'at no extra cost'. Plan A 'cannot be used abroad' at all, so no daily charge is possible.",
+          "evidence": "Use your allowance in 42 countries for £2 a day."
+        },
+        {
+          "n": 4,
+          "prompt": "A phone is supplied as part of this plan.",
+          "answer": ["C"],
+          "explanation": "Plan C comes with 'a brand-new handset, which is included in the monthly price'. 'Handset' is another word for a phone. Plans A and B are both called 'SIM-only', and Plan A adds that 'you will need a handset of your own', so neither of them gives you a phone.",
+          "evidence": "a brand-new handset, which is included in the monthly price"
+        },
+        {
+          "n": 5,
+          "prompt": "Customers can leave at any time without having to pay anything.",
+          "answer": ["A"],
+          "explanation": "Plan A has no contract, and you can 'walk away whenever you like without paying a penny': in other words, leave at any time at no cost. The 14-day rule under 'Good to know' may tempt you towards B or C, but it only covers the first two weeks. After that, customers who leave a contract early 'must pay all the monthly charges that remain'.",
+          "evidence": "you can walk away whenever you like without paying a penny"
+        },
+        {
+          "n": 6,
+          "prompt": "One extra service is free to begin with, but there is a charge for it later.",
+          "answer": ["B"],
+          "explanation": "Plan B's music service is 'free for the first three months', but 'after that it costs £4 a month unless you cancel it': free to begin with, then charged for. The phone insurance in Plan C is the near miss. It is an extra service too, but it is free 'for the whole length of the contract', so you never have to pay for it.",
+          "evidence": "New customers get our Heron Music service free for the first three months; after that it costs £4 a month unless you cancel it."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "short-answer",
+      "instructions": "Answer the questions below, using information from the second text, the Fernway Parcel Point leaflet. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Which piece of equipment is the Parcel Point counter next to?",
+          "answer": ["photocopier", "the photocopier"],
+          "explanation": "The opening paragraph describes the Parcel Point as 'the green counter at the back of the shop, beside the photocopier'. 'Beside' means 'next to'. The tills are mentioned in the following sentence, but only as the place where you should not queue.",
+          "evidence": "The Parcel Point is the green counter at the back of the shop, beside the photocopier."
+        },
+        {
+          "n": 8,
+          "prompt": "What extra document must customers show if the name on their ID does not match the name on the parcel?",
+          "answer": ["order confirmation", "the order confirmation", "your order confirmation", "their order confirmation", "my order confirmation"],
+          "explanation": "The second point under 'Collecting a parcel' says that if the name on your ID 'is different from the one on the parcel', you 'will also need to show your order confirmation'. A passport and a driving licence are examples of the photo ID that every customer brings, so they are not the extra document the question asks about.",
+          "evidence": "you will also need to show your order confirmation"
+        },
+        {
+          "n": 9,
+          "prompt": "For how many days does the Parcel Point normally keep a parcel?",
+          "answer": ["10 days", "10", "ten days", "ten"],
+          "explanation": "The third point under 'Collecting a parcel' says 'We keep parcels for 10 days'. Watch the other numbers nearby: day 7 is only when the reminder is sent, and the 'further 4 days' are available only if you ask and pay, so they are not part of the normal period.",
+          "evidence": "We keep parcels for 10 days and send a reminder on day 7."
+        },
+        {
+          "n": 10,
+          "prompt": "What should customers who are unable to print a label show at the counter?",
+          "answer": ["QR code", "a QR code", "the QR code"],
+          "explanation": "Under 'Returning a parcel', people with no printer are told that the retailer's email 'will also contain a QR code: show this at the counter'. 'This' refers to the QR code. 'No printer?' in the leaflet is paraphrased in the question as 'unable to print a label'.",
+          "evidence": "The email will also contain a QR code: show this at the counter"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text, the Fernway Parcel Point leaflet? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Parcels can be collected at any time when the shop is open.",
+          "answer": ["FALSE"],
+          "explanation": "The shop opens from 7.00 am to 10.00 pm, but the leaflet says parcels 'can only be collected or handed in between 8.00 am and 8.00 pm', with even shorter hours on Sundays. At 7.30 am or 9.00 pm, for example, the shop is open but you cannot collect a parcel. The word 'However' signals this exception.",
+          "evidence": "However, parcels can only be collected or handed in between 8.00 am and 8.00 pm (10.00 am to 6.00 pm on Sundays)."
+        },
+        {
+          "n": 12,
+          "prompt": "Customers have to pay if they want a parcel kept for longer than the usual period.",
+          "answer": ["TRUE"],
+          "explanation": "If you need more than the usual 10 days, the leaflet says staff 'will hold your parcel for a further 4 days for a fee of £1.50'. 'For a fee' means that you have to pay, so the statement agrees with the text.",
+          "evidence": "we will hold your parcel for a further 4 days for a fee of £1.50"
+        },
+        {
+          "n": 13,
+          "prompt": "Customers are charged for having a heavy parcel collected from their home.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The last point under 'Returning a parcel' says that anything over 15 kg needs 'a home collection' booked through the Fernway app. It tells you how to arrange this, but not what it costs or whether it is free. The charges that do appear in the leaflet (£1.50 for extra storage, free label printing) are for other services, so there is no information on this."
+        },
+        {
+          "n": 14,
+          "prompt": "A claim for a damaged parcel can still be made after the customer has taken it home.",
+          "answer": ["FALSE"],
+          "explanation": "The final section tells you to report damage 'before you leave the shop' and then states that 'Claims cannot be accepted once a parcel has been taken away'. Claiming after you have taken the parcel home is exactly what the leaflet rules out, so the statement contradicts the text.",
+          "evidence": "Claims cannot be accepted once a parcel has been taken away."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "SIM-only", "meaning": "Describes a phone plan that gives you a SIM card and a service but no phone." },
+    { "term": "allowance", "meaning": "The amount of something (here, data, calls and texts) that you are allowed to use for the price you pay." },
+    { "term": "credit check", "meaning": "A check a company makes on your history of paying bills before it agrees to give you a contract." },
+    { "term": "courier", "meaning": "A company or person that transports parcels and delivers them." }
+  ]
+}

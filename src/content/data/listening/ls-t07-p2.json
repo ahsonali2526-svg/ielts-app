@@ -1,0 +1,217 @@
+{
+  "kind": "listening",
+  "id": "ls-t07-p2",
+  "test": 7,
+  "part": 2,
+  "title": "A stallholders' briefing at the Brindlewood Park Festival",
+  "blurb": "A festival organiser walks stallholders through the site plan, then explains the arrangements for vehicles, electricity, cooking oil, a new award and bad weather.",
+  "topic": "culture",
+  "scenario": "You will hear an organiser talking to a group of stallholders about the layout of a community festival site and the arrangements for the weekend.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Bronwyn Lai",
+      "role": "Stalls organiser for the community festival",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Hi everyone, and thanks for coming down to the park this evening. I'm Bronwyn, and I'm looking after the stalls at this year's Brindlewood Park Community Festival. We've got sixty-two stalls booked, run by community groups from more than thirty cultures, which is a record for us. I'll start with the site plan in your packs, then cover a few practical points."
+    },
+    {
+      "speaker": "A",
+      "text": "So, we're standing just inside the main gate, with Garnet Road behind us. The wide path in front of us is Poplar Avenue, which runs north all the way up to the main stage. Halfway along is the fountain, where Lantern Walk crosses the avenue from west to east. The lake is over in the north-west corner, and at the eastern end of Lantern Walk is the service gate."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the first place you need to know about is the check-in tent, because that's where you'll collect your stall number and wristbands on Saturday morning. In past years, check-in was in the festival office, which is the building just south of the fountain on the east side of the avenue. This year, though, you'll be driving in through the service gate, so the check-in tent is just inside that gate, on the south side of Lantern Walk."
+    },
+    {
+      "speaker": "A",
+      "text": "The building directly opposite it, on the north side of the path, is the first aid post, so if you find yourself there, just cross over. Right, moving on to the stalls themselves. The craft and gift stalls are going on the lawn just north of the fountain. Now, there are actually two lawns there, one on each side of Poplar Avenue, so be careful."
+    },
+    {
+      "speaker": "A",
+      "text": "The one on the west side, nearer the lake, is the picnic lawn, and we're keeping that clear so that families have somewhere to sit and eat. The craft market is on the east side, between the avenue and the first aid post."
+    },
+    {
+      "speaker": "A",
+      "text": "Those of you running food stalls might expect to be next to the picnic lawn, and that was our first plan. The problem is that the food vans need to be close to the water supply, and that's at the southern end of the park. So the food court will be the big lawn in the south-west corner."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the storytelling tent. Elders from several of the community groups will be telling traditional stories there, mostly to children, so it needs to be somewhere quiet. Some of you suggested the building right next to the main stage, but that's the performers' changing area, and it would be far too noisy anyway. So we've put the storytelling tent on the far west side of the park, just south of the lake."
+    },
+    {
+      "speaker": "A",
+      "text": "The last place on the plan is the waste and recycling point, which you'll all be using a lot. From where we're standing, walk up Poplar Avenue towards the fountain. On your right, you'll pass the festival office I mentioned earlier. The recycling point is the building on your left, just before you reach Lantern Walk."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, moving on to the weekend itself. On Saturday, you can start setting up from 6:30. The gates open to the public at ten, but I need every vehicle off the site by nine o'clock. People often assume that's because of the visitors, but actually, that's not the reason. At nine, children from the local schools start lining up along Poplar Avenue for the opening parade, and we can't have vans moving around them."
+    },
+    {
+      "speaker": "A",
+      "text": "Once you've unloaded, you can leave your vehicle in the stallholders' car park across Garnet Road, where there's plenty of room. Next, electricity. Quite a few of you have asked about generators. I'm afraid they're not allowed this year, not even the quiet ones, because we had complaints from the neighbours last time."
+    },
+    {
+      "speaker": "A",
+      "text": "If you asked for power on your booking form, there'll be a socket waiting at your stall, and that's already covered by your stall fee, so there's nothing more to pay. If you didn't ask for it but you've since realised you need it, have a word with our electrician at check-in. He'll do his best to help, but there are only a handful of spare sockets."
+    },
+    {
+      "speaker": "A",
+      "text": "For those of you selling food, a quick word about cooking oil. The recycling point will take your cardboard, cans and food scraps, but it isn't set up for liquids, so please don't leave used oil there. A local company used to collect it from us, but sadly they've stopped. So let it cool, pour it back into its original container and take it home with you."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, something new this year. On Sunday afternoon, the festival committee will be choosing the best stall, and the winning group gets a free pitch next year. The judges won't be counting how much you sell, and they're not interested in expensive decorations either. What they really want is a stall that helps visitors learn something about your culture, perhaps a craft, a tradition or a festival from your community."
+    },
+    {
+      "speaker": "A",
+      "text": "A short demonstration, or a few photos with captions, can make all the difference. Finally, the weather. Saturday looks fine, but there's a chance of heavy rain on Sunday. If it's really bad, we may have to open later or, in the worst case, cancel the second day. We'll make that decision by seven on Sunday morning and send everyone a text message, so please wait for that rather than phoning the office."
+    },
+    {
+      "speaker": "A",
+      "text": "And I'm sorry, but we can't move any stalls into the marquees if it rains, because they're needed for the music and dance performances. Right, that's everything from me. I'll be around for the next half hour if you have any questions."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 78,
+        "compass": true,
+        "features": [
+          { "kind": "road", "points": [[0, 72], [100, 72]], "label": "Garnet Road" },
+          { "kind": "road", "points": [[50, 69], [50, 42], [50, 16]], "width": 2, "label": "Poplar Avenue" },
+          { "kind": "path", "points": [[6, 42], [93, 42]], "label": "Lantern Walk" },
+          { "kind": "building", "x": 38, "y": 5, "w": 24, "h": 10, "label": "Main stage" },
+          { "kind": "area", "fill": "water", "shape": "ellipse", "x": 6, "y": 6, "w": 22, "h": 15, "label": "Lake" },
+          { "kind": "building", "x": 65, "y": 6, "w": 19, "h": 10, "letter": "A" },
+          { "kind": "area", "fill": "park", "x": 28, "y": 21, "w": 15, "h": 15, "letter": "B" },
+          { "kind": "building", "x": 8, "y": 25.5, "w": 14, "h": 10, "letter": "C" },
+          { "kind": "area", "fill": "park", "x": 57, "y": 21, "w": 16, "h": 15, "letter": "D" },
+          { "kind": "building", "x": 75, "y": 27, "w": 17, "h": 10, "label": "First aid" },
+          { "kind": "point", "icon": "fountain", "x": 50, "y": 42, "label": "Fountain" },
+          { "kind": "building", "x": 32, "y": 46.5, "w": 12, "h": 10, "letter": "E" },
+          { "kind": "area", "fill": "park", "x": 8, "y": 48, "w": 18, "h": 16, "letter": "F" },
+          { "kind": "building", "x": 56, "y": 46.5, "w": 12, "h": 10, "letter": "G" },
+          { "kind": "building", "x": 75, "y": 47, "w": 17, "h": 10, "letter": "H" },
+          { "kind": "point", "icon": "toilets", "x": 70, "y": 62, "label": "Toilets" },
+          { "kind": "point", "icon": "gate", "x": 93, "y": 42, "label": "Service gate" },
+          { "kind": "point", "icon": "gate", "x": 50, "y": 68.5, "label": "Main gate" },
+          { "kind": "you-are-here", "x": 50, "y": 62.5 }
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Check-in tent",
+          "answer": ["H"],
+          "explanation": "Bronwyn says check-in used to be in the festival office, the building just south of the fountain on the east side of the avenue (G), but that was only 'in past years'. This year the tent is 'just inside' the service gate, on the south side of Lantern Walk, which is H. She confirms it by saying the first aid post is directly opposite, across the path.",
+          "evidence": "the check-in tent is just inside that gate, on the south side of Lantern Walk"
+        },
+        {
+          "n": 2,
+          "prompt": "Craft market",
+          "answer": ["D"],
+          "explanation": "There are two lawns just north of the fountain, one on each side of Poplar Avenue. The western one, nearer the lake (B), is the picnic lawn and is being kept clear, so it is the trap. The craft market is 'on the east side, between the avenue and the first aid post', which is D.",
+          "evidence": "The craft market is on the east side, between the avenue and the first aid post."
+        },
+        {
+          "n": 3,
+          "prompt": "Food court",
+          "answer": ["F"],
+          "explanation": "Bronwyn admits the first plan was to put the food next to the picnic lawn (B), but the vans need to be near the water supply at the southern end of the park. The food court is 'the big lawn in the south-west corner', which is F. E is also in the south-west part of the park, but it is a building beside the avenue, not a lawn in the corner.",
+          "evidence": "So the food court will be the big lawn in the south-west corner."
+        },
+        {
+          "n": 4,
+          "prompt": "Storytelling tent",
+          "answer": ["C"],
+          "explanation": "The building 'right next to the main stage' (A) was suggested, but it is the performers' changing area and would be too noisy, so it is a distractor. The storytelling tent is 'on the far west side of the park, just south of the lake', which is C. B is further east, beside the avenue, and is the picnic lawn.",
+          "evidence": "we've put the storytelling tent on the far west side of the park, just south of the lake"
+        },
+        {
+          "n": 5,
+          "prompt": "Recycling point",
+          "answer": ["E"],
+          "explanation": "Start at the 'You are here' dot and walk north up Poplar Avenue, so your right is east and your left is west. The building on your right (G) is the festival office mentioned earlier. The recycling point is 'the building on your left, just before you reach Lantern Walk', which is E.",
+          "evidence": "The recycling point is the building on your left, just before you reach Lantern Walk."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Why must stallholders' vehicles leave the site by nine o'clock on Saturday?",
+          "choices": [
+            "Members of the public will start to arrive.",
+            "Children will be gathering for a parade.",
+            "Parking spaces near the park are limited."
+          ],
+          "answer": ["B"],
+          "explanation": "Bronwyn says people 'often assume' the deadline is about the visitors, but 'that's not the reason', and the gates do not open until ten anyway, so A is wrong. The real reason is that school children start lining up on Poplar Avenue for the opening parade at nine. C is wrong because the stallholders' car park has 'plenty of room'.",
+          "evidence": "At nine, children from the local schools start lining up along Poplar Avenue for the opening parade"
+        },
+        {
+          "n": 7,
+          "prompt": "What does the organiser say about electricity?",
+          "choices": [
+            "Quiet generators may still be used.",
+            "Late requests for power will be refused.",
+            "Power booked in advance costs nothing extra."
+          ],
+          "answer": ["C"],
+          "explanation": "Power requested on the booking form is 'already covered by your stall fee, so there's nothing more to pay', which C paraphrases. A is wrong because generators are banned, 'not even the quiet ones'. B is tempting because there are only a few spare sockets, but late requests are not refused: the electrician will 'do his best to help'.",
+          "evidence": "that's already covered by your stall fee, so there's nothing more to pay"
+        },
+        {
+          "n": 8,
+          "prompt": "What are food stallholders asked to do with used cooking oil?",
+          "choices": [
+            "take it away from the site themselves",
+            "leave it at the recycling point",
+            "hand it to a local collection company"
+          ],
+          "answer": ["A"],
+          "explanation": "Bronwyn tells food stallholders to put the cooled oil back in its container 'and take it home with you', so A is correct. B is wrong because the recycling point 'isn't set up for liquids'. C is a trap: a local company 'used to collect it', but it has stopped doing so.",
+          "evidence": "pour it back into its original container and take it home with you"
+        },
+        {
+          "n": 9,
+          "prompt": "When choosing the best stall, the judges will mainly consider",
+          "choices": [
+            "how many items a stall sells.",
+            "how attractively a stall is decorated.",
+            "how much visitors can learn about a culture."
+          ],
+          "answer": ["C"],
+          "explanation": "The judges 'won't be counting how much you sell', which rules out A, and they are 'not interested in expensive decorations', which rules out B. What they want is 'a stall that helps visitors learn something about your culture', and C says the same thing in different words.",
+          "evidence": "What they really want is a stall that helps visitors learn something about your culture"
+        },
+        {
+          "n": 10,
+          "prompt": "If the weather is bad on Sunday, stallholders should",
+          "choices": [
+            "wait for a text message.",
+            "telephone the festival office.",
+            "move their stall into a marquee."
+          ],
+          "answer": ["A"],
+          "explanation": "The decision will be made by seven and sent to everyone by text, 'so please wait for that rather than phoning the office', which makes A correct and B wrong. C is wrong because the marquees are 'needed for the music and dance performances', so no stalls can be moved into them.",
+          "evidence": "please wait for that rather than phoning the office"
+        }
+      ]
+    }
+  ]
+}

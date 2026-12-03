@@ -1,0 +1,173 @@
+{
+  "kind": "listening",
+  "id": "ls-t02-p4",
+  "test": 2,
+  "part": 4,
+  "title": "Restoring damaged coral reefs",
+  "blurb": "A marine ecologist explains why coral reefs are in decline and weighs up the techniques now being used to rebuild them.",
+  "topic": "environment",
+  "scenario": "You will hear part of a lecture on the restoration of damaged coral reefs, given to students on a marine conservation course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Bronwyn Keane",
+      "role": "Lecturer in marine ecology",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone. So far on this course we've looked at how marine habitats are lost. Today I'd like to ask a more hopeful question: once a coral reef has been damaged, can we actually rebuild it? I'll begin with why reefs matter and what's harming them, then go through the main restoration techniques, and finish with a couple of their limitations."
+    },
+    {
+      "speaker": "A",
+      "text": "First, then, why do reefs matter? Well, they cover less than one per cent of the sea floor, yet about a quarter of all marine species depend on them at some stage of their lives. People depend on them too. Now, you're probably thinking of fishing and tourism, and those are important. But a reef is also a natural barrier. A healthy one takes more than ninety per cent of the energy out of the waves before they reach the shore."
+    },
+    {
+      "speaker": "A",
+      "text": "Right. To understand how reefs get damaged, you need a little biology. A coral may look like a rock, or perhaps a plant, but it's really a colony of tiny animals called polyps. And living inside each polyp are microscopic algae. These algae do two things for their host. Using sunlight, they make most of its food. They also give the coral most of its colour, because the animal's own tissue is almost transparent."
+    },
+    {
+      "speaker": "A",
+      "text": "The trouble starts when the sea stays too warm for too long. Just one degree above the usual summer maximum, if it lasts, can be enough. The coral pushes the algae out and turns white, which is what we call bleaching. Now, people tend to assume that a bleached coral is a dead coral. It isn't. It's a starving one. If the water cools again within a few weeks, the algae return and the coral recovers. If the heat drags on for months, it dies."
+    },
+    {
+      "speaker": "A",
+      "text": "Warm water isn't the only threat, though. There's local damage as well. Fertiliser washes off farmland into rivers and out to sea, and what it feeds there isn't the coral. It's seaweed, which grows over the coral and smothers it."
+    },
+    {
+      "speaker": "A",
+      "text": "And in several parts of the tropics, reefs have been shattered by people fishing with explosives. It's illegal almost everywhere, but a single blast can turn coral that took centuries to grow into loose rubble. And because rubble rolls around in strong currents, any young coral that settles on it rarely survives."
+    },
+    {
+      "speaker": "A",
+      "text": "What can be done, then? Well, the first step is always to deal with the cause. There's no point planting coral in polluted water. But where a reef can't recover by itself, we can give it a hand. The best-known approach is called coral gardening. Despite the name, the idea was borrowed, back in the nineteen nineties, from forestry: you raise young trees in a nursery, and then you plant them out where the forest has been lost."
+    },
+    {
+      "speaker": "A",
+      "text": "With coral, divers take small fragments, ideally ones already broken off in rough weather, and hang them in mid-water from ropes or plastic frames. After six to twelve months, they're big enough to be cemented onto the damaged reef. The weakness is that fragments from one parent are genetically identical, so a single disease could wipe out the lot."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, coral gardening suits fast-growing, branching species, like staghorn coral. But the solid framework of a reef is built by big, rounded species such as brain coral, which often grows less than a centimetre a year."
+    },
+    {
+      "speaker": "A",
+      "text": "For those, we now have a technique called micro-fragmentation. It was actually discovered by accident, when a researcher in Florida broke a coral and noticed how quickly the tiny pieces grew. Today, a colony is deliberately cut with a saw into pieces about the size of a fingernail, which grow more than twenty-five times faster than normal."
+    },
+    {
+      "speaker": "A",
+      "text": "The third technique follows nature's own timetable. Once a year, a few nights after a full moon in late spring, corals on the Great Barrier Reef release their eggs and sperm together."
+    },
+    {
+      "speaker": "A",
+      "text": "Teams now collect some of this material with nets. And they don't take it back to a laboratory. The larvae are raised for about a week in pools which float right there on the reef, and then they're released over a damaged area. The great advantage is that every larva is genetically different, and no existing coral has to be broken."
+    },
+    {
+      "speaker": "A",
+      "text": "The last approach is the most surprising, because it uses sound. A healthy reef is a noisy place, full of crackling shrimp and grunting fish, and young fish out at sea use that noise to find a home. A dying reef falls quiet."
+    },
+    {
+      "speaker": "A",
+      "text": "With that in mind, researchers on the Great Barrier Reef placed underwater speakers on patches of dead coral and played recordings of a healthy reef. Over six weeks, those patches attracted twice as many young fish as silent ones. And fish matter, because many of them eat seaweed and so clear space for new coral."
+    },
+    {
+      "speaker": "A",
+      "text": "So, does all this work? Well, on a small scale, yes. But let me finish with two problems. One is size. A review of several hundred projects found that the typical one covered about a hundred square metres, smaller than a tennis court, while reefs are being lost over thousands of square kilometres. The other is that most projects were monitored for under eighteen months. So we know how many corals were planted, but very little about their long-term survival."
+    },
+    {
+      "speaker": "A",
+      "text": "To sum up, restoration won't save coral reefs while the oceans go on warming. What it can do is buy time, and keep enough living coral in the water for reefs to rebuild themselves if conditions improve. Next week, we'll turn to seagrass meadows. Thank you."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Coral reefs and the threats they face",
+        "text": "Although coral reefs occupy under one per cent of the sea floor, roughly a quarter of marine species rely on them. They are valuable to people as well: apart from supporting fishing and tourism, a reef in good condition removes most of the power of [[1]] heading for the coast.\nCorals are colonies of tiny animals with microscopic algae inside them. The algae supply the greater part of the coral's food and are also largely responsible for its [[2]]. When the sea remains unusually warm, the coral expels the algae and goes white. A coral in this state is still alive, and it will get better provided that the temperature drops within a few [[3]].\nReefs suffer local damage too. Fertiliser carried down rivers from farmland causes [[4]] to spread across the coral. In some regions, explosives used to catch fish have reduced reefs to [[5]], which moves about so much that young corals are unlikely to live on it."
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["waves"],
+          "explanation": "The answer comes at the end of the section on why reefs matter. The lecturer calls a reef 'a natural barrier' that 'takes more than ninety per cent of the energy out of the waves'; the summary turns this into 'removes most of the power of ...'. Fishing and tourism are mentioned first, but they are already in the summary, and the word 'But' tells you the point being tested is still to come.",
+          "evidence": "A healthy one takes more than ninety per cent of the energy out of the waves before they reach the shore."
+        },
+        {
+          "n": 2,
+          "answer": ["colour", "color"],
+          "explanation": "The lecturer says the algae 'do two things': they 'make most of its food', which the summary already gives, and they 'give the coral most of its colour'. 'Give ... most of' is paraphrased as 'are largely responsible for'. 'Transparent' describes the coral's own tissue and would not fit the gap.",
+          "evidence": "They also give the coral most of its colour, because the animal's own tissue is almost transparent."
+        },
+        {
+          "n": 3,
+          "answer": ["weeks"],
+          "explanation": "'Still alive' in the summary matches the lecturer's point that a bleached coral is not a dead one. She then says that if the water 'cools again within a few weeks', the coral 'recovers', which the summary gives as 'will get better provided that the temperature drops'. 'Months' is the trap: that is how long the heat lasts when the coral dies.",
+          "evidence": "If the water cools again within a few weeks, the algae return and the coral recovers."
+        },
+        {
+          "n": 4,
+          "answer": ["seaweed"],
+          "explanation": "Listen for the local damage that follows 'Warm water isn't the only threat'. Fertiliser reaches the sea and 'what it feeds there isn't the coral. It's seaweed, which grows over the coral'; 'grows over' becomes 'spread across' in the summary. Do not write 'algae': that word was used earlier for the helpful organisms living inside the coral, not for what the fertiliser feeds.",
+          "evidence": "It's seaweed, which grows over the coral and smothers it."
+        },
+        {
+          "n": 5,
+          "answer": ["rubble"],
+          "explanation": "After mentioning fishing with explosives, the lecturer says a single blast can 'turn coral ... into loose rubble', and the summary paraphrases 'turn into' as 'reduced to'. She repeats the word straight away ('rubble rolls around in strong currents'), which matches 'moves about so much' and gives you a second chance to catch it. Only one word is allowed, so leave out 'loose'.",
+          "evidence": "a single blast can turn coral that took centuries to grow into loose rubble"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Techniques for restoring reefs",
+        "text": "# Coral gardening\n- Principle taken from [[6]] in the 1990s: young coral is grown in a nursery, then planted out\n- Fragments (preferably ones broken off naturally) hang in mid-water for 6-12 months before being fixed to the reef\n- Drawback: fragments from one parent are identical, so one illness could kill them all\n# Micro-fragmentation\n- Meant for slow-growing species that form the structure of a reef, e.g. [[7]] coral\n- A colony is sawn into very small pieces, which then grow far faster than usual\n# Larval restoration\n- Eggs and sperm are gathered during the annual spawning\n- Larvae are kept for around seven days in [[8]] floating on the sea, then set free above a damaged area\n- Benefit: no two larvae are genetically the same\n# Sound\n- Young fish find reefs by listening; a dying reef is silent\n- Experiment: healthy reef noise played through [[9]] on dead coral doubled the number of young fish\n# Limitations\n- A typical project covers only about 100 square metres\n- Checks usually stop within 18 months, so the [[10]] of planted coral over many years is uncertain"
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": ["forestry"],
+          "explanation": "The lecturer introduces coral gardening and then says, 'Despite the name, the idea was borrowed, back in the nineteen nineties, from forestry'. 'The idea was borrowed from' is paraphrased in the notes as 'Principle taken from'. 'Gardening' is the trap: it is only the name of the method, and 'Despite the name' warns you that the idea came from somewhere else.",
+          "evidence": "Despite the name, the idea was borrowed, back in the nineteen nineties, from forestry"
+        },
+        {
+          "n": 7,
+          "answer": ["brain"],
+          "explanation": "Two kinds of coral are named close together, so listen for which one is slow. Staghorn is the example of a 'fast-growing, branching' species that suits coral gardening. The 'solid framework' of a reef (its 'structure' in the notes) is built by species 'such as brain coral', which 'often grows less than a centimetre a year', and it is 'For those' that micro-fragmentation is used.",
+          "evidence": "the solid framework of a reef is built by big, rounded species such as brain coral, which often grows less than a centimetre a year"
+        },
+        {
+          "n": 8,
+          "answer": ["pools"],
+          "explanation": "The notes ask where the larvae spend about seven days, which is the lecturer's 'about a week'. She says they are 'raised ... in pools which float right there on the reef'. Two other words may tempt you: nets are only used to collect the eggs and sperm, and the laboratory is ruled out ('they don't take it back to a laboratory'). The plural is needed.",
+          "evidence": "The larvae are raised for about a week in pools which float right there on the reef"
+        },
+        {
+          "n": 9,
+          "answer": ["speakers"],
+          "explanation": "In the experiment, researchers 'placed underwater speakers on patches of dead coral and played recordings of a healthy reef'. The notes reverse the sentence: the noise was 'played through' the equipment, so the gap needs the devices, not the 'recordings'. 'Twice as many young fish' is expressed in the notes as 'doubled the number'.",
+          "evidence": "placed underwater speakers on patches of dead coral and played recordings of a healthy reef"
+        },
+        {
+          "n": 10,
+          "answer": ["survival"],
+          "explanation": "This is the second of the 'two problems' at the end. Most projects 'were monitored for under eighteen months' ('Checks usually stop within 18 months'), so we know 'very little about their long-term survival'. 'Long-term' is paraphrased as 'over many years' and 'very little' as 'uncertain'. The number of corals planted is something we do know, so it is not the answer.",
+          "evidence": "So we know how many corals were planted, but very little about their long-term survival."
+        }
+      ]
+    }
+  ]
+}

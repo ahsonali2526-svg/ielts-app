@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-GB" class="scroll-pt-20 scroll-pb-28 lg:scroll-pt-6 lg:scroll-pb-6">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#e3e8ff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121a3b" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Cloud Nine: a free, offline IELTS preparation app. Practice tests, vocabulary, grammar, writing, speaking, games and progress tracking." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Cloud Nine" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./icon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Cloud Nine IELTS</title>
+    <!--
+      Appearance before first paint (no flash of the wrong theme). Mirrors resolveTheme / motionAttribute /
+      fontScaleOf in src/shell/theme.ts, and src/shell/theme.test.ts runs this script to keep the two in step.
+      Reads the persisted profile defensively: storage can be missing, blocked or hold junk.
+    -->
+    <script id="c9-appearance">
+      (function () {
+        var root = document.documentElement;
+        var s = {};
+        try {
+          var raw = window.localStorage.getItem('c9.profile');
+          var saved = raw ? JSON.parse(raw) : null;
+          if (saved && saved.state && saved.state.settings && typeof saved.state.settings === 'object') s = saved.state.settings;
+        } catch (e) {}
+        var dark = false;
+        try {
+          dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        } catch (e) {}
+        var theme = s.theme === 'dark' || (s.theme !== 'light' && dark) ? 'dark' : 'light';
+        root.setAttribute('data-theme', theme);
+        root.style.colorScheme = theme;
+        if (s.motion === 'reduce' || s.motion === 'full') root.setAttribute('data-motion', s.motion);
+        var f = Number(s.fontScale);
+        if (f > 1.05 && isFinite(f)) root.style.setProperty('--font-scale', f > 1.15 ? '1.2' : '1.1');
+        var metas = document.querySelectorAll('meta[name="theme-color"]');
+        for (var i = 0; i < metas.length; i++) metas[i].setAttribute('content', theme === 'dark' ? '#121a3b' : '#e3e8ff');
+      })();
+    </script>
+    <style>
+      html, body, #root { margin: 0; min-height: 100%; }
+      body { background: #f4f6ff; }
+      html[data-theme="dark"] body { background: #0b1020; }
+      .preboot { display: grid; place-items: center; align-content: center; gap: 14px; min-height: 100vh; font: 600 15px/1.4 system-ui, sans-serif; color: #5746e0; }
+      html[data-theme="dark"] .preboot { color: #c8c1ff; }
+      .preboot img { width: 56px; height: 56px; border-radius: 16px; box-shadow: 0 14px 36px -12px rgb(109 94 245 / 0.55); animation: preboot 1.4s ease-in-out infinite; }
+      .preboot p { margin: 0; max-width: 22rem; padding: 0 24px; text-align: center; color: #565c78; font-weight: 500; }
+      .preboot strong { font-size: 18px; color: #171a2e; }
+      .preboot button { font: inherit; font-weight: 700; color: #fff; background: #6d5ef5; border: 0; border-radius: 16px; padding: 10px 22px; cursor: pointer; }
+      html[data-theme="dark"] .preboot p { color: #a9b0cf; }
+      html[data-theme="dark"] .preboot strong { color: #eef0ff; }
+      .preboot.failed img { animation: none; }
+      @keyframes preboot { 50% { transform: translateY(-6px); } }
+      @media (prefers-reduced-motion: reduce) { .preboot img { animation: none; } }
+    </style>
+    <!--
+      Boot guard: if the app's code cannot load or crashes before React draws anything (a failed download, a broken
+      update), the "Loading" message turns into a clear way out instead of spinning forever. Only acts while the
+      preboot is still on screen, so errors after start-up are left to the app's own error screens.
+    -->
+    <script id="c9-boot-guard">
+      (function () {
+        var shown = false;
+        function fail() {
+          var box = document.querySelector('#root > .preboot');
+          if (!box || shown) return;
+          shown = true;
+          box.className = 'preboot failed';
+          box.setAttribute('role', 'alert');
+          box.innerHTML = '<img src="./favicon.svg" alt="" /><strong>Cloud Nine could not start</strong><p>Your progress is safe on this device. Reload to try again.</p><button type="button">Reload</button>';
+          var button = box.querySelector('button');
+          if (button) button.onclick = function () { try { window.location.reload(); } catch (e) {} };
+        }
+        // A script that fails to load fires "error" on the element (seen in the capture phase); a crash fires it on window.
+        window.addEventListener('error', function (event) {
+          var target = event && event.target;
+          var script = target && target.tagName === 'SCRIPT';
+          if (script || target === window) setTimeout(fail, 400);
+        }, true);
+        window.addEventListener('unhandledrejection', function () { setTimeout(fail, 400); });
+        // Still loading after a long wait (a stalled download): offer the same way out.
+        setTimeout(fail, 20000);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"><div class="preboot" role="status"><img src="./favicon.svg" alt="" />Loading Cloud Nine…</div></div>
+    <script nomodule>
+      document.getElementById('root').innerHTML = '<div class="preboot failed" role="alert"><img src="./favicon.svg" alt="" /><strong>Cloud Nine needs a newer browser</strong><p>Open this page in a recent version of Chrome, Edge, Firefox or Safari.</p></div>';
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

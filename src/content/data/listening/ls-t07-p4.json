@@ -1,0 +1,188 @@
+{
+  "kind": "listening",
+  "id": "ls-t07-p4",
+  "test": 7,
+  "part": 4,
+  "title": "Hanging in the air: the engineering of suspension bridges",
+  "blurb": "A civil engineering lecturer explains how suspension bridges carry their load, how they are built, and what wind, marching feet and water can do to them.",
+  "topic": "technology",
+  "scenario": "You will hear part of a lecture on the engineering of suspension bridges, given to first-year students on a civil engineering course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Nathan Kowalski",
+      "role": "Lecturer in civil engineering",
+      "gender": "male",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Morning, everyone. Last week we looked at arch bridges, which work by pushing against the ground. Today it's the opposite: bridges that hang. And no, before you ask, the Sydney Harbour Bridge isn't one of them; that's an arch. I'll cover a little history, then how these bridges carry their load, how they're built, and what can go wrong."
+    },
+    {
+      "speaker": "A",
+      "text": "So, history. The idea is very old. In the Andes in Peru, local communities rebuild a footbridge across a gorge by hand every single year. And the ropes aren't made of hemp, or anything you could buy in a shop. They're twisted together from grass, gathered on the hillsides nearby."
+    },
+    {
+      "speaker": "A",
+      "text": "In China and the Himalayas, builders were hanging walkways from iron chains centuries before Europe tried it. Then, in eighteen eighty-three, the Brooklyn Bridge in New York became the first major bridge with main cables of steel wire, and that's what we still use."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, how do they work? The deck, the road itself, hangs from vertical cables called hangers, and these hang from two main cables, which pass over the towers and are fixed firmly at each end. So the main cables are in tension: they're being pulled. And steel wire is remarkably efficient when it's pulled. Push on it, and it simply bends."
+    },
+    {
+      "speaker": "A",
+      "text": "People often assume suspension bridges are chosen because they're cheap. Actually, over a short gap they rarely are. Their real strength is span. The longest now reach around two kilometres between towers, with nothing standing in the water underneath. That's crucial over a wide channel that's busy with shipping."
+    },
+    {
+      "speaker": "A",
+      "text": "Here's a question I get every year: what shape is the main cable? A chain hanging loosely between two hooks forms a curve called a catenary, and plenty of people stop there. But a bridge cable is also carrying a deck spread evenly along the span, and under that kind of load, its shape becomes very nearly a parabola."
+    },
+    {
+      "speaker": "A",
+      "text": "The dip in the middle, the sag, is usually about a tenth of the span. A flatter cable is pulled harder, so it needs far more steel. And all that pull goes into the anchorages at each end. Where the ground allows, the cables are fixed in tunnels cut deep into solid rock. Otherwise, engineers build enormous concrete blocks, heavy enough to hold their ground."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, construction. A main cable can be close to a metre thick, far too heavy to make in a factory and lift into place. So on many of the great bridges, the cables are spun in the air. A temporary walkway is hung over the towers, following the line of the cable, and a wheel runs back and forth above it, carrying a loop of wire from one anchorage to the other."
+    },
+    {
+      "speaker": "A",
+      "text": "This is repeated tens of thousands of times, and the wires are squeezed into a tight, round bundle. They lie side by side, by the way; they aren't twisted like a rope. The towers bring their own surprises. The two towers of the Humber Bridge in England are a hundred and fifty-five metres tall, and they're thirty-six millimetres further apart at the top than at the base."
+    },
+    {
+      "speaker": "A",
+      "text": "That isn't a mistake by the builders. Each tower points straight up, but they're more than a kilometre apart, and because of the curvature of the earth, straight up in one place isn't quite the same direction as straight up in the other."
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, what can go wrong? The most famous failure is the Tacoma Narrows Bridge in the United States. In nineteen forty, just four months after it opened, it tore itself apart in a wind of only about sixty-five kilometres an hour. Its deck was very shallow and narrow, with solid steel sides, so the wind pushed against it instead of passing through."
+    },
+    {
+      "speaker": "A",
+      "text": "You'll often read that the cause was resonance, like a singer shattering a glass. Engineers today prefer another term: flutter. The deck began to twist, and each twist changed the way the air flowed around it, which made the next twist bigger. The motion was feeding itself."
+    },
+    {
+      "speaker": "A",
+      "text": "After that, scale models were tested in wind tunnels before anything was built. Then, in the nineteen sixties, the Severn Bridge between England and Wales introduced a new kind of deck. It's often described as a box, but in cross-section it looks much more like the wing of an aircraft, so the air flows smoothly around it."
+    },
+    {
+      "speaker": "A",
+      "text": "People can set a bridge moving, too. In eighteen thirty-one, near Manchester, a small suspension bridge collapsed while a company of soldiers was marching across it in step. Luckily, nobody was killed. But the army took the lesson seriously, and to this day soldiers are ordered to break step when they cross a bridge."
+    },
+    {
+      "speaker": "A",
+      "text": "And in the year two thousand, a new footbridge in London had to close two days after it opened, because it swayed from side to side as crowds walked over it. Dampers, rather like giant shock absorbers, solved the problem."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, keeping these bridges in service. The weak point is hidden inside the main cables. Traditionally, they were coated in paste, wrapped in wire and painted. But in the early two thousands, inspectors opening up the cables of several older bridges found wires that had rusted and snapped deep inside, where nobody could see them. Rainwater had got in, and it couldn't get out."
+    },
+    {
+      "speaker": "A",
+      "text": "The answer now is to seal each cable in an airtight wrapping and pump dry air along it. The aim isn't to warm the cable up or cool it down. It's to keep the humidity so low that the steel effectively stops corroding."
+    },
+    {
+      "speaker": "A",
+      "text": "So: tension, wind and water. Keep those three in mind for the assignment. Next week we'll look at cable-stayed bridges, which may look similar but work quite differently. Thanks, everyone."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Suspension bridges",
+        "text": "# Origins\n- Peru: a footbridge with ropes made of [[1]] is rebuilt by hand every year\n- 1883: first major bridge with main cables of steel wire (New York)\n# How they carry loads\n- Main cables are in tension; steel wire is very efficient when pulled\n- Chief advantage: very long spans, with no supports in the water to obstruct [[2]]\n- Shape of a main cable supporting a uniform load: almost a [[3]]\n- Sag: usually about one tenth of the span\n- Anchorages: cable ends held either in tunnels bored into [[4]] or by huge concrete blocks\n# Construction\n- Main cables are 'spun' in place: a [[5]] repeatedly takes wire across from one end to the other\n- Wires lie side by side, not twisted\n- Humber Bridge: towers are 36 mm further apart at the top than at the base, due to the [[6]] of the earth\n# Problems and solutions\n- Tacoma Narrows (1940): collapse now explained by engineers as [[7]] (each twist of the deck increased the next)\n- Severn Bridge (1960s): the deck's cross-section resembles an aircraft [[8]], allowing smooth airflow\n- 1831, near Manchester: since this collapse, soldiers must not march in [[9]] across bridges\n- Old cables: trapped water makes wires rust and break; today, sealed cables have dry air pumped through them, reducing the [[10]] of the air inside"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "grass"
+          ],
+          "explanation": "Describing the footbridge in the Andes, the lecturer says the ropes are 'twisted together from grass'. Hemp is the trap: he mentions it only to say the ropes 'aren't made of hemp'. Notice the paraphrase: 'local communities rebuild a footbridge' becomes the passive 'a footbridge ... is rebuilt' in the notes.",
+          "evidence": "They're twisted together from grass, gathered on the hillsides nearby."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "shipping"
+          ],
+          "explanation": "The lecturer first rejects cost as the reason (over a short gap they are rarely cheap), then names span as the real strength: with 'nothing standing in the water underneath', a bridge can cross a channel that is 'busy with shipping'. The notes express this as no supports in the water to obstruct shipping.",
+          "evidence": "That's crucial over a wide channel that's busy with shipping."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "parabola"
+          ],
+          "explanation": "'Catenary' is the distractor: that is the curve of a chain hanging loosely between two hooks, and the lecturer says 'plenty of people stop there'. A bridge cable also carries a deck 'spread evenly along the span' (a uniform load in the notes), and then its shape becomes 'very nearly a parabola'.",
+          "evidence": "But a bridge cable is also carrying a deck spread evenly along the span, and under that kind of load, its shape becomes very nearly a parabola."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "rock"
+          ],
+          "explanation": "The lecturer gives two ways of holding the cable ends. Where the ground allows, they are 'fixed in tunnels cut deep into solid rock'; 'cut' is paraphrased as 'bored'. The other way, enormous concrete blocks, is already printed in the notes, so the gap needs 'rock'.",
+          "evidence": "Where the ground allows, the cables are fixed in tunnels cut deep into solid rock."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "wheel"
+          ],
+          "explanation": "The cables are 'spun in the air': a wheel 'runs back and forth' (the notes say 'repeatedly'), carrying wire 'from one anchorage to the other' (from one end to the other). The temporary walkway is also mentioned, but it is simply hung in place and does not move, so it is not what carries the wire.",
+          "evidence": "a wheel runs back and forth above it, carrying a loop of wire from one anchorage to the other"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "curvature"
+          ],
+          "explanation": "After saying the Humber Bridge towers are thirty-six millimetres further apart at the top, the lecturer explains it is not a builders' mistake but happens 'because of the curvature of the earth'. 'Because of' is paraphrased as 'due to'.",
+          "evidence": "because of the curvature of the earth, straight up in one place isn't quite the same direction as straight up in the other"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "flutter"
+          ],
+          "explanation": "Resonance is the tempting wrong answer: the lecturer says 'you'll often read' that it was the cause, but 'engineers today prefer another term: flutter'. He then describes how 'each twist ... made the next twist bigger', which matches the description in brackets in the notes.",
+          "evidence": "Engineers today prefer another term: flutter."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "wing"
+          ],
+          "explanation": "The lecturer says the Severn Bridge deck is 'often described as a box', but 'in cross-section it looks much more like the wing of an aircraft'. 'Box' does not fit, because the notes ask what the cross-section resembles, and he says it looks much more like a wing than a box.",
+          "evidence": "It's often described as a box, but in cross-section it looks much more like the wing of an aircraft"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "step"
+          ],
+          "explanation": "The 1831 bridge fell while soldiers were 'marching across it in step', and since then soldiers 'are ordered to break step' on bridges. The notes put this as soldiers 'must not march in step'. The London footbridge that follows is a different example, about crowds walking, not soldiers.",
+          "evidence": "But the army took the lesson seriously, and to this day soldiers are ordered to break step when they cross a bridge."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "humidity"
+          ],
+          "explanation": "Pumping dry air through the sealed cable is meant 'to keep the humidity so low that the steel effectively stops corroding'; 'keep ... so low' becomes 'reducing' in the notes. Temperature is the distractor: the lecturer says the aim 'isn't to warm the cable up or cool it down', so the dry air is there to lower the humidity, not the temperature. Words such as 'water' or 'rust' do not fit, because the gap is something 'of the air inside'.",
+          "evidence": "It's to keep the humidity so low that the steel effectively stops corroding."
+        }
+      ]
+    }
+  ]
+}

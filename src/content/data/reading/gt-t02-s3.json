@@ -1,0 +1,176 @@
+{
+  "kind": "reading",
+  "id": "gt-t02-s3",
+  "module": "general",
+  "test": 2,
+  "part": 3,
+  "title": "Community Gardens: Growing More Than Vegetables",
+  "blurb": "From the 'potato patches' of 1890s Detroit to a garden grown in bread crates on a Berlin wasteland: why city neighbours garden together, what they gain from it, and why their plots are so easily lost.",
+  "topic": "society",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Community Gardens: Growing More Than Vegetables",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Beside a railway line in almost any large city, you may come across an unexpected sight: rows of beans and tomatoes, a shed painted by schoolchildren, and a few neighbours arguing cheerfully about when to plant garlic. This is a community garden, a piece of land cultivated by a group of local people rather than by a single owner. It is easily confused with the allotment site familiar in Britain and northern Europe, but the two work differently. On an allotment site, each plot is rented by one household, which takes home whatever it grows. A community garden may give members a bed of their own, but the site as a whole is looked after by everyone together, and the tools, the compost and often the harvest are shared."
+        },
+        {
+          "label": "B",
+          "text": "Growing food on spare city land is not new, and it has usually been a response to hard times. In 1894, when an economic depression had left thousands in the American city of Detroit without work, the mayor, Hazen Pingree, persuaded the owners of vacant lots to let unemployed families plant vegetables on them. Critics mocked 'Pingree's potato patches', but the crops turned out to be worth several times what the scheme had cost, and other cities soon copied it. During both world wars, governments urged citizens to dig up lawns, parks and sports fields; at their peak, America's 'victory gardens' were estimated to produce around 40 per cent of the country's fresh vegetables. Once peace returned, however, most of these plots were abandoned or built over."
+        },
+        {
+          "label": "C",
+          "text": "The modern community garden grew out of a different kind of crisis. In the 1970s New York was in deep financial trouble, and its poorer districts were scarred by empty lots where buildings had burned down or been demolished. In 1973 a local resident, Liz Christy, and a group of friends calling themselves the Green Guerillas began throwing 'seed bombs' (small packages of seeds, water and fertiliser) over the fences of these lots. They then chose one in Manhattan, cleared it of rubbish, brought in fresh soil and planted it. The city, which owned the land, agreed the following year to rent it to them for one dollar a month, and the garden is still there today. Hundreds more have followed."
+        },
+        {
+          "label": "D",
+          "text": "Today's gardens are run in much the same spirit, though with rather more paperwork. Most are managed by an elected committee. Joining is rarely expensive, but it carries obligations. Members are generally expected to give a few hours each month to shared jobs such as turning the compost or mending fences, and to manage without chemical pesticides. Nor can a bed be left to the weeds: under the rules of many gardens, one that goes untended for more than a month in the growing season may be passed to the next person on the waiting list, which at a popular site can be two or three years long. Money is a constant worry. Seeds and tools are frequently donated, so the largest bill is often for water, and most committees rely on plant sales and small grants to pay it."
+        },
+        {
+          "label": "E",
+          "text": "What members get in return is not, for the most part, cheap food. A small bed will supply salads and herbs through the summer, but it will not noticeably reduce a family's shopping bill. Ask gardeners why they keep coming and they are more likely to mention company than cabbages. For an older person living alone, a morning's weeding may bring the longest conversation of the week; for someone recently arrived from another country, it is a chance to practise the language without the pressure of a classroom. Health may benefit as well. In a trial in the American city of Denver, nearly 300 adults who were not gardeners were chosen at random either to receive a plot or to wait a year for one. By harvest time, compared with those still waiting, the new gardeners were eating more fibre, taking more exercise and reporting a greater fall in stress and anxiety."
+        },
+        {
+          "label": "F",
+          "text": "For all their benefits, community gardens are fragile. Few groups own the ground they cultivate; most occupy it on a short lease, which can be ended whenever the land is wanted for something else. There is a cruel irony here: the more attractive a garden makes its street, the more the land beneath it is worth to developers. In 1999 the authorities in New York put more than a hundred gardens up for auction, and they were saved only when two charities bought the land shortly before the sale. Some groups plan for removal from the start. The Prinzessinnengarten, which opened on rented wasteland in Berlin in 2009, raised its plants in bread crates and rice sacks so that the whole garden could be packed up and taken elsewhere if the lease was not renewed."
+        },
+        {
+          "label": "G",
+          "text": "Some city governments, at least, no longer treat gardens as a temporary use of land awaiting something better. Singapore's national gardening programme, launched in 2005, now supports well over a thousand community gardens, many of them in the grounds of public housing estates. Nobody seriously claims that such gardens will feed a city. What they produce, their supporters argue, is harder to weigh than a basket of beans: neighbours who know one another's names, children who have pulled a carrot out of the ground, and a patch of the city that local people feel is theirs. As one long-serving volunteer puts it, the vegetables are simply the excuse."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The text has seven paragraphs, A-G. Which paragraph contains the following information? You may use any letter more than once.",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Paragraph A" },
+        { "key": "B", "text": "Paragraph B" },
+        { "key": "C", "text": "Paragraph C" },
+        { "key": "D", "text": "Paragraph D" },
+        { "key": "E", "text": "Paragraph E" },
+        { "key": "F", "text": "Paragraph F" },
+        { "key": "G", "text": "Paragraph G" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "what can happen to a bed that a member fails to look after",
+          "answer": ["D"],
+          "explanation": "Paragraph D sets out the rules that members accept. It says that a bed which 'goes untended for more than a month in the growing season may be passed to the next person on the waiting list'; 'fails to look after' paraphrases 'untended' and 'left to the weeds'. Paragraph F is also about losing ground, but there a whole garden is at risk from the owner of the land, not one member's bed from the committee.",
+          "evidence": "one that goes untended for more than a month in the growing season may be passed to the next person on the waiting list"
+        },
+        {
+          "n": 2,
+          "prompt": "a garden that was deliberately set up in a form that could be moved",
+          "answer": ["F"],
+          "explanation": "Paragraph F describes the Prinzessinnengarten in Berlin, where the plants grew in crates and sacks 'so that the whole garden could be packed up and taken elsewhere'. The sentence before it says that some groups 'plan for removal from the start', which matches 'deliberately set up', and 'taken elsewhere' matches 'moved'. The Manhattan garden in paragraph C was on rented city land as well, but it was planted in soil brought to the site and 'is still there today'.",
+          "evidence": "raised its plants in bread crates and rice sacks so that the whole garden could be packed up and taken elsewhere if the lease was not renewed"
+        },
+        {
+          "n": 3,
+          "prompt": "examples of the kinds of land that people were encouraged to turn over to food growing in wartime",
+          "answer": ["B"],
+          "explanation": "Paragraph B says that 'during both world wars' (in wartime) governments 'urged' (encouraged) citizens to dig up 'lawns, parks and sports fields': three kinds of land. Paragraphs C and F mention empty lots and wasteland, but those were planted by local groups acting on their own in 1973 and 2009, not in answer to a government's wartime appeal.",
+          "evidence": "During both world wars, governments urged citizens to dig up lawns, parks and sports fields"
+        },
+        {
+          "n": 4,
+          "prompt": "an explanation of how a community garden differs from another kind of growing site",
+          "answer": ["A"],
+          "explanation": "Paragraph A compares the community garden with the allotment site and says 'the two work differently': on an allotment site each plot is rented by one household, while a community garden is 'looked after by everyone together'. Paragraph D explains how gardens are run, but it describes community gardens only and does not set them against anything else.",
+          "evidence": "It is easily confused with the allotment site familiar in Britain and northern Europe, but the two work differently."
+        },
+        {
+          "n": 5,
+          "prompt": "the reason why a garden that improves its area may be more likely to lose its land",
+          "answer": ["F"],
+          "explanation": "Paragraph F calls it 'a cruel irony' that 'the more attractive a garden makes its street, the more the land beneath it is worth to developers', so success raises the chance that the land will be wanted 'for something else'. This is the second answer from paragraph F, which the instructions allow. Paragraph D mentions 'a popular site', but only to say that its waiting list is long.",
+          "evidence": "the more attractive a garden makes its street, the more the land beneath it is worth to developers"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Pingree's scheme produced food of greater value than the money spent on running it.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph B says 'the crops turned out to be worth several times what the scheme had cost'. If the crops were worth several times the cost, their value was greater than the money spent, so the statement agrees with the text. Do not be put off by the critics who 'mocked' the idea: the word 'but' shows that events proved them wrong.",
+          "evidence": "the crops turned out to be worth several times what the scheme had cost"
+        },
+        {
+          "n": 7,
+          "prompt": "In 1974 the Green Guerillas became the owners of the site they had planted in Manhattan.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph C says the garden was begun in 1973 and that 'the following year' (1974) the city, 'which owned the land', agreed 'to rent it to them'. Renting is not owning: the city remained the owner and the group paid one dollar a month. The correct date and the tiny sum make the statement tempting, but the verb that matters is 'rent'.",
+          "evidence": "The city, which owned the land, agreed the following year to rent it to them for one dollar a month"
+        },
+        {
+          "n": 8,
+          "prompt": "In the Denver trial, people who were given plots lost more weight than those on the waiting list.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph E reports three results for the people with plots: more fibre in their diet, more physical activity, and a greater fall in stress and anxiety. Body weight is never mentioned, so the text does not tell us whether it changed. Losing weight may seem a likely result of extra exercise, but that is your own reasoning, not information in the text."
+        },
+        {
+          "n": 9,
+          "prompt": "Supporters of community gardens argue that they could eventually supply all the food a city needs.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph G states that 'Nobody seriously claims that such gardens will feed a city', which is the opposite of the statement. It then explains what supporters do argue: that the gardens produce things that are 'harder to weigh', such as neighbours who know each other. The reference to 'well over a thousand' gardens in Singapore is about their number, not about how much food they grow.",
+          "evidence": "Nobody seriously claims that such gardens will feed a city."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the text for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+        {
+          "n": 10,
+          "prompt": "Before any soil could be added to the Green Guerillas' site in Manhattan, the ____ on it had to be taken away.",
+          "answer": ["rubbish"],
+          "explanation": "Paragraph C lists what the group did to the lot in order: they 'cleared it of rubbish, brought in fresh soil and planted it'. 'Cleared it of' is paraphrased as 'had to be taken away', and the word 'before' in the sentence reflects the order of the list. 'Buildings' is wrong because they had already burned down or been demolished, and the 'fences' are only mentioned as something the seed bombs were thrown over.",
+          "evidence": "cleared it of rubbish, brought in fresh soil and planted it"
+        },
+        {
+          "n": 11,
+          "prompt": "In many gardens, more money goes on ____ than on anything else.",
+          "answer": ["water"],
+          "explanation": "The end of paragraph D says 'the largest bill is often for water'; 'the largest bill' becomes 'more money ... than on anything else' and 'often' becomes 'in many gardens'. 'Seeds' and 'tools' are the traps: they appear in the same sentence, but they are 'frequently donated', which is exactly why they are not the main cost.",
+          "evidence": "Seeds and tools are frequently donated, so the largest bill is often for water"
+        },
+        {
+          "n": 12,
+          "prompt": "For people who have just moved from abroad, a garden is a more relaxed place than a ____ in which to improve their language.",
+          "answer": ["classroom"],
+          "explanation": "Paragraph E says that for 'someone recently arrived from another country' the garden is 'a chance to practise the language without the pressure of a classroom'. 'Recently arrived from another country' is paraphrased as 'just moved from abroad', and 'without the pressure of' as 'more relaxed ... than'. The gap follows 'a', so you need a singular noun for a place.",
+          "evidence": "it is a chance to practise the language without the pressure of a classroom"
+        },
+        {
+          "n": 13,
+          "prompt": "One experienced volunteer describes the vegetables as nothing more than the ____.",
+          "answer": ["excuse"],
+          "explanation": "The last sentence of paragraph G quotes 'one long-serving volunteer' ('experienced' in the question), who says 'the vegetables are simply the excuse'. 'Simply' is paraphrased as 'nothing more than'. The idea is that growing food is the reason people give for turning up, while the real rewards are the ones listed just before: neighbours who know one another and a place that feels like theirs.",
+          "evidence": "the vegetables are simply the excuse"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "vacant lot", "meaning": "(American English) a piece of land in a town or city that has no building on it and is not being used" },
+    { "term": "compost", "meaning": "a dark, rich material made from rotted plants and kitchen waste, which is added to soil or used in its place to help plants grow" },
+    { "term": "lease", "meaning": "a legal agreement to use land or a building for a fixed period in return for rent" }
+  ]
+}

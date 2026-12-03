@@ -1,0 +1,558 @@
+{
+  "kind": "cue-cards",
+  "id": "cue-skill-decision-01",
+  "items": [
+    {
+      "id": "cc-skill-decision-1-1",
+      "category": "skill",
+      "title": "Describe a skill that took you a long time to learn.",
+      "bullets": [
+        "what the skill is",
+        "when and how you started learning it",
+        "why it took you so long to learn",
+        "and explain how you feel about this skill now"
+      ],
+      "notes": [
+        "Arabic calligraphy, reed pen + ink",
+        "6 yrs, ~4 to be decent",
+        "age 19, graphic design, Amman",
+        "lecturer's framed piece",
+        "old master, room above stationery shop, Thursdays",
+        "1st year = alif only! dots",
+        "cutting pens, ruined dozens",
+        "now: exhibition, calm, slowness = point"
+      ],
+      "sample": "I'd like to talk about Arabic calligraphy, which is basically the art of writing beautifully with a reed pen and ink. I've been doing it for about six years now, but to be honest, it took me nearly four of those just to reach a level I wasn't embarrassed by.\n\nI got into it when I was nineteen. I was studying graphic design in Amman, and one of my lecturers had a framed piece of calligraphy above his desk. I asked him about it, and he gave me the name of an old master who taught in a tiny room above a stationery shop downtown. I used to go there every Thursday evening after lectures.\n\nSo why did it take so long? Well, for one thing, you're not allowed to move on until your teacher is satisfied. I spent almost my whole first year on one letter, the alif, which is just a single vertical stroke. It sounds easy, but its height has to match an exact number of dots, and mine were always too short or slightly crooked. On top of that, you cut your own pens, and I must have ruined dozens before I got the angle right. There were plenty of evenings when I nearly gave up.\n\nThese days, though, I'm really glad I stuck with it. I'm nowhere near my teacher's standard, and I probably never will be, but I've had a couple of pieces in a small exhibition, and when I sit down to write, the rest of the world just switches off. If anything, the slowness turned out to be the whole point.",
+      "highlights": [
+        { "phrase": "it took me nearly four of those just to reach a level I wasn't embarrassed by", "why": "A precise, slightly self-mocking way to show that progress was slow; ending a clause with a preposition ('embarrassed by') is perfectly natural in speech." },
+        { "phrase": "I used to go there every Thursday evening after lectures.", "why": "'Used to' describes a past habit that no longer happens, which adds grammatical range to a story set in the past." },
+        { "phrase": "Well, for one thing, you're not allowed to move on until your teacher is satisfied.", "why": "'For one thing' introduces the first of several reasons and signals to the examiner that more will follow." },
+        { "phrase": "On top of that, you cut your own pens", "why": "A natural spoken linker for adding a further point, less formal than 'furthermore'." },
+        { "phrase": "I must have ruined dozens before I got the angle right", "why": "'Must have + past participle' makes a confident guess about the past, which is an easy way to show speculation in Part 2." },
+        { "phrase": "I'm really glad I stuck with it", "why": "'Stick with something' means continue even when it is difficult: a useful idiomatic phrasal verb for any story about effort." },
+        { "phrase": "If anything, the slowness turned out to be the whole point.", "why": "'If anything' introduces a slightly surprising conclusion, and 'turn out to be' shows how your view developed. A strong final line." }
+      ],
+      "vocabulary": [
+        { "term": "calligraphy", "meaning": "the art of producing beautiful handwriting with a special pen or brush" },
+        { "term": "get into (something)", "meaning": "to become interested in an activity and start doing it" },
+        { "term": "crooked", "meaning": "not straight; bent or leaning to one side" },
+        { "term": "stick with (something)", "meaning": "to continue doing something even though it is difficult" },
+        { "term": "nowhere near", "meaning": "not at all close to a particular level or amount" },
+        { "term": "switch off", "meaning": "(of the mind) to stop thinking about other things and relax" }
+      ],
+      "followUps": [
+        "Do you think you will ever teach this skill to someone else?",
+        "Is there a skill you learned very quickly?"
+      ],
+      "part3": [
+        {
+          "q": "Why do you think many people give up on learning a skill before they become good at it?",
+          "function": "explain",
+          "sample": "I think the main reason is that the early stage is the least rewarding. When you start something new, you put in a lot of effort and the results are usually pretty disappointing, so it's easy to decide you just don't have a talent for it. Busy lives don't help either: if you're working long hours, a hobby is the first thing to go. That said, I don't think it's always a bad thing to quit. Sometimes people simply realise the skill isn't for them, and that's fair enough."
+        },
+        {
+          "q": "Is it better to be very good at one thing or reasonably good at many things?",
+          "function": "opinion",
+          "sample": "Personally, I'd say it depends on what you want from life, but I lean towards being reasonably good at several things. Jobs change so fast nowadays that someone with a range of skills can adapt more easily if their industry shrinks. A friend of mine was a photographer who could also edit video and write copy, and that's what kept her in work. Having said that, real expertise still matters in fields like surgery or engineering, where you want someone who has spent years on one thing."
+        },
+        {
+          "q": "How has the internet changed people's expectations about how quickly they can learn something?",
+          "function": "compare",
+          "sample": "It's raised them a lot, perhaps unrealistically. In the past, if you wanted to learn the guitar, you found a teacher and accepted that it would take years. Now there are videos promising you'll play a song in a weekend, so people expect fast results and feel like failures when they don't get them. On the other hand, the internet has made the first steps far more accessible, which is genuinely positive. The problem is that it's made the beginning easier without making the middle any shorter."
+        },
+        {
+          "q": "What are the advantages and disadvantages of parents making children continue an activity, such as music lessons, when the child wants to stop?",
+          "function": "evaluate",
+          "sample": "The main advantage is that children learn persistence. Plenty of adults say they're grateful their parents didn't let them quit the piano at ten, because they'd never have reached a level they enjoy. But there's a real risk too: if a child is forced for years, they may end up hating the activity and never touching it again once they leave home. I think the best approach is a compromise, for example agreeing to finish the year and then making a decision together, so the child feels listened to."
+        },
+        {
+          "q": "Do you think people will become less patient about learning slowly in the future?",
+          "function": "predict",
+          "sample": "In general, yes, I suspect they will, because so much of daily life is becoming instant, from food deliveries to answers from a search engine. People get used to that speed and carry the same expectation into learning. However, I can also imagine a kind of reaction against it. You can already see young people taking up slow, hands-on hobbies like pottery or bread-making precisely because they're a break from screens. So patience might become less common overall, but more valued by the people who have it."
+        }
+      ]
+    },
+    {
+      "id": "cc-skill-decision-1-2",
+      "category": "skill",
+      "title": "Describe something you learned outside school.",
+      "bullets": [
+        "what you learned",
+        "who or what you learned it from",
+        "how you learned it",
+        "and explain why it has been important to you"
+      ],
+      "notes": [
+        "recognising birds by song",
+        "Mr Lindqvist, retired postman, next door, Tampere",
+        "age 12, snowy garden, feeder",
+        "early walks, lake, he whistled",
+        "notebook, phone recordings",
+        "school: no time, exams",
+        "now: walks with headphones off, calm, notice more"
+      ],
+      "sample": "Something I learned completely outside school is how to recognise birds just from their songs. It's not exactly a practical skill, but it's one I really value.\n\nI picked it up from our next-door neighbour in Tampere, a retired postman called Mr Lindqvist. When I was about twelve, I noticed him standing very still in his garden one snowy morning, staring at a feeder, and I asked what he was doing. He said he was listening, which I thought was a bit odd at the time. A few days later he invited me to go on one of his early walks round the lake near our flats, and that was the start of it.\n\nThe way he taught was quite old-fashioned. He'd stop, point at a tree, and whistle the song back, then tell me the bird's name and some little trick for remembering it. I kept a notebook, and later I started recording songs on my phone so I could compare them at home. It took me a good couple of years before I could identify more than a dozen species without his help.\n\nI doubt I'd ever have learned this at school. Our biology lessons were mostly about passing exams, and nobody had time to stand in a forest for an hour. As for why it matters, I'd say it changed the way I pay attention. Even now, if I'm stressed, I'll go for a walk with my headphones off and just listen. It sounds a bit corny, but it really does calm me down.",
+      "highlights": [
+        { "phrase": "It's not exactly a practical skill, but it's one I really value.", "why": "'Not exactly' softens a statement in a natural, modest way, and 'one I really value' avoids repeating 'skill'." },
+        { "phrase": "I picked it up from our next-door neighbour", "why": "'Pick something up' means learn it informally, without lessons. It fits this topic perfectly." },
+        { "phrase": "which I thought was a bit odd at the time", "why": "A relative clause adding your reaction, with 'at the time' showing that your view has since changed." },
+        { "phrase": "He'd stop, point at a tree, and whistle the song back", "why": "'Would' for a repeated past action: a natural alternative to 'used to' when describing someone's habits." },
+        { "phrase": "It took me a good couple of years", "why": "'A good couple of' means at least two, a natural spoken way to emphasise a length of time." },
+        { "phrase": "I doubt I'd ever have learned this at school.", "why": "A third conditional idea expressed with 'I doubt', which shows speculation about an unreal past." },
+        { "phrase": "It sounds a bit corny, but it really does calm me down.", "why": "Admitting something sounds sentimental before making the point makes the ending feel honest. 'Does' adds emphasis." }
+      ],
+      "vocabulary": [
+        { "term": "pick (something) up", "meaning": "to learn a skill or language informally, by watching or doing, not through lessons" },
+        { "term": "species", "meaning": "a group of animals or plants of the same type that can breed together" },
+        { "term": "old-fashioned", "meaning": "typical of the past and not modern" },
+        { "term": "identify", "meaning": "to recognise someone or something and say what or who they are" },
+        { "term": "pay attention", "meaning": "to watch, listen to or think about something carefully" },
+        { "term": "corny", "meaning": "too sentimental or used so often that it is no longer interesting" }
+      ],
+      "followUps": [
+        "Do you still see the person who taught you?",
+        "Have you taught this to anyone else?"
+      ],
+      "part3": [
+        {
+          "q": "What kinds of things do you think people learn better outside a classroom?",
+          "function": "opinion",
+          "sample": "I'd say anything social or physical. You can read about negotiating or calming an angry customer, but you only really learn it by doing it, usually badly the first few times. The same goes for things like cooking, sport or finding your way around a new city. A classroom is great for building knowledge step by step, but it's an artificial environment. Real life throws unexpected problems at you, and dealing with them is what turns knowledge into actual skill."
+        },
+        {
+          "q": "How does what children learn from their hobbies compare with what they learn at school?",
+          "function": "compare",
+          "sample": "They're quite different, and I think they complement each other. School gives children a broad foundation in reading, maths, science and so on, whether they're interested or not. Hobbies, on the other hand, are chosen, so children often go much deeper and keep going without anyone pushing them. A child who loves building model trains might end up understanding electricity better than their classmates. What hobbies don't usually give is structure or a qualification, so I wouldn't want them to replace school, only to sit alongside it."
+        },
+        {
+          "q": "Why do some people keep learning new things throughout their lives while others stop?",
+          "function": "explain",
+          "sample": "Part of it is personality, obviously: some people are just naturally curious. But I think circumstances play a bigger role than we admit. If you have a demanding job and young children, there's very little time or energy left for learning anything new. Another factor is how people felt about education when they were young. Someone who struggled at school might associate learning with failure and avoid it. My grandmother only started painting in her seventies, once she felt there was nobody left to judge her."
+        },
+        {
+          "q": "How far should employers take into account skills that people have learned informally, for example through volunteering?",
+          "function": "evaluate",
+          "sample": "I think they should take them seriously, though with some care. Volunteering can show qualities like reliability or leadership that a degree certificate doesn't prove at all. Someone who organised a food bank for two years probably knows more about logistics than many graduates. The difficulty is that informal skills are hard to check, so employers can't simply accept claims at face value. Asking for specific examples at interview, or talking to the organisation involved, seems like a sensible way to judge them fairly."
+        },
+        {
+          "q": "What could local communities do to encourage people to share their knowledge with one another?",
+          "function": "suggest",
+          "sample": "One simple idea is a skills swap, where people meet regularly and trade what they know, so a retired carpenter might teach basic woodwork in exchange for help with his phone. Libraries and community centres could host these for free, since they already have the space. Another option is pairing older and younger residents for short projects, which also tackles loneliness. The key is keeping it informal and low-cost, because the moment it feels like a formal course, a lot of people lose interest."
+        }
+      ]
+    },
+    {
+      "id": "cc-skill-decision-1-3",
+      "category": "skill",
+      "title": "Describe a practical skill you have.",
+      "bullets": [
+        "what the skill is",
+        "how you learned it",
+        "how often you use it",
+        "and explain how this skill has been useful to you or to other people"
+      ],
+      "notes": [
+        "fixing bikes",
+        "Melbourne, 2nd-hand bike, gears slipping",
+        "community workshop, Brunswick, Tues nights",
+        "volunteer Dev: 'don't watch, do'",
+        "now: every couple of weeks, flatmates, neighbours",
+        "saves money, independence",
+        "volunteer now: teach others"
+      ],
+      "sample": "The practical skill I'm proudest of is repairing bikes. I'm not a professional mechanic or anything, but I can sort out most everyday problems: punctures, worn brakes, gears that won't change properly, that kind of thing.\n\nI learned it almost by accident. When I moved to Melbourne for uni, I bought a second-hand bike that turned out to be in a pretty bad state, and the first quote I got from a shop was nearly as much as I'd paid for the bike itself. A friend told me about a community bike workshop in Brunswick, where volunteers show you how to fix your own bike for a small donation. I started going on Tuesday nights. One of the volunteers, a guy called Dev, had this rule that he'd never touch your bike for you. He'd explain what to do, and then you had to do it yourself, even if it took ages.\n\nThese days I'd say I use it every couple of weeks, because once people know you can fix bikes, word gets around. My flatmates bring theirs to me, and so do a few neighbours.\n\nAs for why it's been useful, the obvious answer is money: I've probably saved hundreds of dollars. But it's also given me a sense of independence. If I get a flat tyre miles from home, I don't panic, I just get on with it. And a couple of years ago I started volunteering at the same workshop, so now I'm the one telling students to do it themselves.",
+      "highlights": [
+        { "phrase": "I'm not a professional mechanic or anything", "why": "'Or anything' is a casual spoken tag that keeps a claim modest. Good for sounding natural, as long as you don't overuse it." },
+        { "phrase": "punctures, worn brakes, gears that won't change properly, that kind of thing", "why": "A quick list of specific examples followed by 'that kind of thing' shows topic vocabulary without sounding like a textbook." },
+        { "phrase": "a second-hand bike that turned out to be in a pretty bad state", "why": "'Turn out to be' introduces something you discovered later; 'in a bad state' is a natural collocation for poor condition." },
+        { "phrase": "nearly as much as I'd paid for the bike itself", "why": "A comparison with 'as much as' plus a past perfect ('I'd paid') makes the order of events clear." },
+        { "phrase": "once people know you can fix bikes, word gets around", "why": "'Word gets around' is an idiom meaning that news spreads from person to person." },
+        { "phrase": "If I get a flat tyre miles from home, I don't panic, I just get on with it.", "why": "A zero conditional for a general truth, with 'get on with it' meaning deal with something without fuss." },
+        { "phrase": "so now I'm the one telling students to do it themselves", "why": "A neat ending that links back to the earlier detail about Dev, giving the talk a satisfying shape." }
+      ],
+      "vocabulary": [
+        { "term": "puncture", "meaning": "a small hole in a tyre that lets the air out" },
+        { "term": "second-hand", "meaning": "already used or owned by someone else before you" },
+        { "term": "quote", "meaning": "the price someone says they will charge for a piece of work" },
+        { "term": "word gets around", "meaning": "information spreads as people tell each other" },
+        { "term": "get on with it", "meaning": "to deal with a task calmly and without complaining" },
+        { "term": "a sense of independence", "meaning": "the feeling that you can manage by yourself without help" }
+      ],
+      "followUps": [
+        "Is there a practical skill you would like to be better at?",
+        "Did anyone in your family teach you practical skills when you were a child?"
+      ],
+      "part3": [
+        {
+          "q": "Why do so many people now throw things away instead of having them repaired?",
+          "function": "explain",
+          "sample": "Mainly because repairing is often more expensive than replacing. A new toaster or even a printer can cost less than an hour of a technician's time, so it simply makes economic sense to buy another. Products are also harder to fix than they used to be: everything is glued together and you can't get spare parts. And there's a cultural side too. Advertising encourages us to want the latest model, so a broken item can feel like a good excuse to upgrade rather than a problem to solve."
+        },
+        {
+          "q": "Should manufacturers be required to make products that are easier to repair?",
+          "function": "opinion",
+          "sample": "Yes, I think they should, at least for things like phones and household appliances. At the moment, companies benefit when their products break and can't be fixed, so there's no real incentive for them to change on their own. Requiring them to supply spare parts and repair manuals for a certain number of years would cut waste and save consumers money. Some people argue it would make products more expensive, and it might a little, but you'd be paying for something that lasts longer, so it evens out."
+        },
+        {
+          "q": "How has the way people view practical jobs, such as plumbers or electricians, changed in recent years?",
+          "function": "compare",
+          "sample": "In my experience, attitudes have improved, although slowly. When my parents were young, practical trades were seen as the option for people who weren't academic, and a university degree was considered far more respectable. Now people have noticed that a good electrician can earn more than many office workers and is almost never out of work. There's also more respect for skills that can't easily be done by a computer. That said, I think there's still some snobbery, especially among parents planning their children's futures."
+        },
+        {
+          "q": "Some people say that working with their hands is more satisfying than office work. Why might that be?",
+          "function": "speculate",
+          "sample": "I imagine it's because you can see the result straight away. If you fix a leaking pipe or build a shelf, the job is clearly finished, whereas a lot of office work involves emails and meetings where the outcome is vague or months away. There may also be something physical about it: concentrating on a task with your hands could be a kind of relief from constant thinking. Of course, manual work can be exhausting and badly paid, so I suspect the people who say this are often doing it as a hobby."
+        },
+        {
+          "q": "Do you think community repair workshops will become more common in the future?",
+          "function": "predict",
+          "sample": "I think they probably will, especially in cities. People are becoming more concerned about waste, and the cost of living has made everyone more careful with money, so learning to fix your own things is attractive for both reasons. They also meet a social need, since they're a place to meet people. What might hold them back is funding: most rely on volunteers and donated space. If local councils started supporting them, I could see them becoming as normal as public libraries in a decade or so."
+        }
+      ]
+    },
+    {
+      "id": "cc-skill-decision-1-4",
+      "category": "decision",
+      "title": "Describe a decision you made with the help of another person.",
+      "bullets": [
+        "what the decision was",
+        "who helped you make it",
+        "how this person helped you",
+        "and explain how you feel about the decision now"
+      ],
+      "notes": [
+        "moving out of parents' flat, age 26",
+        "Seoul: usual to stay until married",
+        "cousin Ji-won, 4 yrs older, already moved",
+        "pros/cons on napkin, café",
+        "talked to my mum with me",
+        "budget, small studio, Mapo",
+        "now: no regrets, closer to parents"
+      ],
+      "sample": "I'm going to talk about the decision to move out of my parents' flat, which I made a couple of years ago when I was twenty-six. That might sound a bit late, but in Korea it's still quite common to live with your family until you get married, so it was actually a big step for me.\n\nThe person who helped me was my cousin, Ji-won. She's about four years older than me and she'd already moved out herself, so I knew she'd understand. I'd been going back and forth about it for months. On the one hand, I wanted more independence; on the other, I was worried about the cost and, honestly, about upsetting my mother.\n\nWhat Ji-won did was quite practical. We met in a café one Saturday, and she made me write the pros and cons on a paper napkin. Then she went through my salary with me and worked out what kind of rent I could realistically afford. But I think the most helpful thing was that she came with me when I told my mum. She explained how moving out had actually improved her relationship with her own parents, and I could see my mum relaxing as she listened. If I'd done it alone, I'm not sure I'd have had the courage.\n\nNow I live in a tiny studio flat in Mapo, and I don't regret it at all. It's cramped and I'm definitely spending more on food, but the funny thing is, I get on better with my parents now than when we were under the same roof.",
+      "highlights": [
+        { "phrase": "That might sound a bit late, but in Korea it's still quite common", "why": "Anticipating the listener's reaction and then explaining the cultural context is a natural way to add detail." },
+        { "phrase": "I'd been going back and forth about it for months.", "why": "Past perfect continuous for a long process before a past moment; 'go back and forth' means keep changing your mind." },
+        { "phrase": "On the one hand, I wanted more independence; on the other, I was worried about the cost", "why": "A balanced contrast structure that shows you can organise two sides of a dilemma." },
+        { "phrase": "worked out what kind of rent I could realistically afford", "why": "'Work out' means calculate; the embedded question 'what kind of rent I could afford' is good grammatical range." },
+        { "phrase": "If I'd done it alone, I'm not sure I'd have had the courage.", "why": "A third conditional to imagine an unreal past, used here to show how important the helper was." },
+        { "phrase": "I get on better with my parents now than when we were under the same roof", "why": "A comparison across time, with 'under the same roof' as a natural idiom for living together." }
+      ],
+      "vocabulary": [
+        { "term": "move out", "meaning": "to leave the home where you have been living" },
+        { "term": "go back and forth", "meaning": "to keep changing your mind about something" },
+        { "term": "pros and cons", "meaning": "the advantages and disadvantages of something" },
+        { "term": "afford", "meaning": "to have enough money to pay for something" },
+        { "term": "cramped", "meaning": "uncomfortably small, with not enough space" },
+        { "term": "under the same roof", "meaning": "living in the same house or flat" }
+      ],
+      "followUps": [
+        "Do you usually ask other people for help with decisions?",
+        "Have you ever helped someone else make an important decision?"
+      ],
+      "part3": [
+        {
+          "q": "Who do young people usually turn to when they need to make an important decision?",
+          "function": "explain",
+          "sample": "It depends on the decision, I think. For money or education, most young people still go to their parents, partly because parents are often paying. But for personal matters, like relationships or whether to move cities, they tend to trust friends or siblings more, because they're closer in age and less likely to judge. Increasingly, people also look online, reading other people's experiences on forums. I don't think that replaces real advice, but it helps them feel less alone with the problem."
+        },
+        {
+          "q": "Is it better to make big decisions quickly or to take plenty of time over them?",
+          "function": "evaluate",
+          "sample": "Taking time is generally wiser for decisions you can't easily reverse, such as buying a home or changing careers, because it lets you gather information and cool down if emotions are running high. However, spending too long can be a problem in itself. Opportunities disappear, and some people use endless research as a way of avoiding the decision altogether. I think a sensible middle ground is to set yourself a deadline: think carefully, ask people you trust, and then commit rather than keep reopening the question."
+        },
+        {
+          "q": "How are the decisions young adults face today different from those their grandparents faced?",
+          "function": "compare",
+          "sample": "The biggest difference is probably the sheer number of choices. My grandparents more or less followed a path: they left school, started working, often in the same town, and married fairly young. Young adults now have to choose from hundreds of courses and careers, and they can live almost anywhere. That freedom is wonderful, but it can also be paralysing. On the other hand, some things are harder today. Buying a home, for instance, was a realistic goal for my grandparents in their twenties, whereas for many people now it isn't."
+        },
+        {
+          "q": "Do you think it's a good idea for people to ask strangers online for advice about personal decisions?",
+          "function": "opinion",
+          "sample": "I'd say it can be useful, but only up to a point. Strangers have nothing to lose, so they're sometimes more honest than friends, and you can hear from people who've been in exactly your situation. The trouble is that they only know the few lines you've written, not the full picture. Some advice online is also given very confidently by people with no real experience. So I think it's fine as one source among several, but I wouldn't want anyone to base a serious decision on it alone."
+        },
+        {
+          "q": "In the future, do you think people will let technology make more of their decisions for them?",
+          "function": "predict",
+          "sample": "In small ways, it's already happening. Apps choose the route we drive, the music we hear and even the people we might date. I expect that trend to continue, especially for everyday choices where convenience matters more than personal judgement. Where I think people will resist is in big, emotional decisions, like whether to have children or change careers. Most of us want to feel those choices are truly ours. That said, I can imagine people using technology more and more to compare options before they decide."
+        }
+      ]
+    },
+    {
+      "id": "cc-skill-decision-1-5",
+      "category": "decision",
+      "title": "Describe an important choice you made about your studies or career.",
+      "bullets": [
+        "what the choice was",
+        "when you made it",
+        "what other options you had",
+        "and explain why this choice was important to you"
+      ],
+      "notes": [
+        "geology, not medicine",
+        "Kraków, last yr of secondary",
+        "parents: doctor = safe",
+        "school trip, Tatra mountains, guide",
+        "options: medicine, chemistry, geology",
+        "told parents at dinner, silence",
+        "now: hydrogeologist, water supplies"
+      ],
+      "sample": "The choice I'd like to describe is when I decided to study geology instead of medicine. It's probably the most important decision I've made so far, because it shaped everything that came after.\n\nI made it in my final year of secondary school in Kraków. I'd always been good at science, and my parents had more or less assumed I'd become a doctor. To them, medicine was the safe option, a respected job you'd never lose. And for a while, I went along with that.\n\nWhat changed my mind was a school trip to the Tatra mountains. We had a guide who was a geologist, and she spent the whole walk explaining how the valleys had been carved out by glaciers and how you could read thousands of years of history in the layers of rock. I remember thinking, I want to understand this. I came home and started reading everything I could find.\n\nIn terms of options, I'd applied for medicine and also had an offer for chemistry, which would have been a sort of compromise. In the end, I chose geology. Telling my parents was awkward, to say the least. I announced it over dinner, and there was a long silence. My dad thought I'd regret it.\n\nWhy was it important? Because it was the first time I made a big decision for myself rather than to please others. And it worked out well: I'm now a hydrogeologist, which means I help find and protect underground water supplies. My dad has come round to it as well. He tells everyone what I do.",
+      "highlights": [
+        { "phrase": "it shaped everything that came after", "why": "'Shape' is a precise verb for long-term influence, and it explains importance right at the start." },
+        { "phrase": "my parents had more or less assumed I'd become a doctor", "why": "'More or less' is a natural hedge; the past perfect shows the assumption existed before the decision." },
+        { "phrase": "for a while, I went along with that", "why": "'Go along with' means accept someone else's plan without arguing, which sets up the change that follows." },
+        { "phrase": "how the valleys had been carved out by glaciers", "why": "A past perfect passive used naturally to describe a process, showing advanced grammar without sounding forced." },
+        { "phrase": "which would have been a sort of compromise", "why": "'Would have been' discusses an option you did not take, a good way to cover the 'other options' bullet." },
+        { "phrase": "Telling my parents was awkward, to say the least.", "why": "A gerund as the subject, followed by the understatement 'to say the least', which adds humour." },
+        { "phrase": "My dad has come round to it as well.", "why": "'Come round to something' means gradually accept an idea you first opposed: a strong idiomatic ending." }
+      ],
+      "vocabulary": [
+        { "term": "go along with (something)", "meaning": "to agree with or accept a plan, often without really wanting to" },
+        { "term": "carve out", "meaning": "to shape something by cutting or wearing it away over time" },
+        { "term": "compromise", "meaning": "a solution in which each side gets part of what it wants" },
+        { "term": "to say the least", "meaning": "used to show that the situation was actually more extreme than your words suggest" },
+        { "term": "come round to (something)", "meaning": "to change your opinion and accept something you disagreed with" },
+        { "term": "hydrogeologist", "meaning": "a scientist who studies water under the ground" }
+      ],
+      "followUps": [
+        "Do you ever wonder what would have happened if you had chosen differently?",
+        "Who do you usually talk to about decisions like this?"
+      ],
+      "part3": [
+        {
+          "q": "At what age do you think young people should have to choose what subject they will specialise in?",
+          "function": "opinion",
+          "sample": "I think the later, the better, within reason. At fifteen or sixteen, most teenagers don't really know what different jobs involve, so asking them to drop subjects can close doors they'd later want open. I was lucky that my school kept science broad until the end. Ideally, specialisation would happen at around eighteen, with a first year at university that allows some switching. Of course, some fields like music or sport need early focus, so there can't be one rule for everyone."
+        },
+        {
+          "q": "Why do some parents have such strong opinions about their children's choice of studies or career?",
+          "function": "explain",
+          "sample": "Mostly out of love and fear, I'd say. Parents want their children to be secure, and they tend to judge jobs by what was safe in their own generation, which may not match today's reality. There's also an element of status: in many families, having a child who's a doctor or a lawyer is a source of pride. And if parents are paying for the education, they naturally feel they deserve a say. It's understandable, but it can put a lot of pressure on young people."
+        },
+        {
+          "q": "How useful are university league tables when students choose where to study?",
+          "function": "evaluate",
+          "sample": "They're useful as a starting point, but I don't think they should be the deciding factor. Rankings often focus heavily on research output, which tells you a lot about professors but much less about the quality of teaching an undergraduate will actually receive. A university at number fifty might have a far better department in the subject you want. I'd say students should use the tables to make a shortlist, then look at things like course content, class sizes and what former students say."
+        },
+        {
+          "q": "How does choosing a university course compare with choosing a vocational training programme?",
+          "function": "compare",
+          "sample": "With vocational training, the link to a job is usually much clearer. If you train as a chef or an electrician, you know exactly what work you're preparing for, so the decision is really about the career itself. A university course is often broader and more abstract, so you're choosing a subject you enjoy and hoping it leads somewhere. That gives more flexibility later, but less certainty. In both cases, though, I think the biggest mistake is choosing just because friends are doing the same thing."
+        },
+        {
+          "q": "How do you think the way people choose their studies will change in the future?",
+          "function": "predict",
+          "sample": "I expect it to become less of a single, once-in-a-lifetime decision. As careers get longer and technology changes jobs, people will probably go back to study several times, perhaps taking short courses in their forties or fifties. That might take some of the pressure off teenagers, which would be a good thing. I also imagine more students will choose online or part-time options so they can work at the same time, especially with the cost of full-time study rising."
+        }
+      ]
+    },
+    {
+      "id": "cc-skill-decision-1-6",
+      "category": "decision",
+      "title": "Describe a rule at your school or workplace that you agree or disagree with.",
+      "bullets": [
+        "what the rule is",
+        "where it applies and who introduced it",
+        "how people have reacted to it",
+        "and explain why you agree or disagree with it"
+      ],
+      "notes": [
+        "no work messages after 7 pm or weekends",
+        "small architecture firm, São Paulo, 15 staff",
+        "new director, 2 yrs ago, after colleague burnt out",
+        "older staff sceptical, clients?",
+        "emergency phone, rotates weekly",
+        "agree: sleep better, ideas fresher",
+        "but: deadlines, sometimes bend it"
+      ],
+      "sample": "The rule I want to talk about is one at my workplace: nobody is allowed to send work messages after seven in the evening or at weekends, unless it's a genuine emergency. I work for a small architecture firm in São Paulo, about fifteen people, and our director introduced the rule two years ago.\n\nThe background is a bit sad, actually. One of our most talented designers burnt out and had to take three months off. Before that, it was normal to get messages at eleven at night, and people felt they had to reply immediately to look committed. The director decided that something had to change.\n\nPeople's reactions were mixed at first. Some of the older architects were quite sceptical. They thought clients would complain and that projects would fall behind. To deal with that, there's now an emergency phone that one person carries each week, so clients can still reach someone if there's a real problem. As it turns out, it hardly ever rings.\n\nPersonally, I'm all for it. I used to check my phone in bed, and I'd lie awake thinking about drawings. Now I switch off properly in the evenings, I sleep much better, and I genuinely think my ideas are fresher in the morning. I'm not saying it's perfect. When a big deadline is coming up, we sometimes bend the rule a little. But on the whole, I'd say it's made us a happier team, and I don't think the work has suffered at all. If anything, it's got better.",
+      "highlights": [
+        { "phrase": "unless it's a genuine emergency", "why": "'Unless' introduces the exception to a rule concisely, which is exactly what this topic needs." },
+        { "phrase": "One of our most talented designers burnt out", "why": "'Burn out' means become exhausted from overwork. 'Burnt' and 'burned' are both used in British English, and 'burnt out' is very common." },
+        { "phrase": "people felt they had to reply immediately to look committed", "why": "An infinitive of purpose ('to look committed') explains the hidden reason behind people's behaviour." },
+        { "phrase": "They thought clients would complain and that projects would fall behind.", "why": "Reported thoughts with 'would' show the future seen from the past; 'fall behind' means become late." },
+        { "phrase": "As it turns out, it hardly ever rings.", "why": "'As it turns out' introduces a result that proves the worry wrong; 'hardly ever' is a precise frequency adverb." },
+        { "phrase": "Personally, I'm all for it.", "why": "'Be all for something' is an informal, emphatic way of saying you strongly support it." },
+        { "phrase": "we sometimes bend the rule a little", "why": "'Bend the rules' means not follow them strictly. Admitting this adds balance to your opinion." }
+      ],
+      "vocabulary": [
+        { "term": "burn out", "meaning": "to become extremely tired and unable to work because of too much stress" },
+        { "term": "committed", "meaning": "willing to give a lot of time and energy to something" },
+        { "term": "sceptical", "meaning": "having doubts that something is true or will work" },
+        { "term": "fall behind", "meaning": "to fail to finish work by the time it should be done" },
+        { "term": "be all for (something)", "meaning": "to support an idea completely" },
+        { "term": "bend the rules", "meaning": "to allow something that is not strictly permitted, usually in a small way" }
+      ],
+      "followUps": [
+        "Is there a rule you would like to introduce at your school or workplace?",
+        "Were you a student who usually followed the rules?"
+      ],
+      "part3": [
+        {
+          "q": "Why do you think organisations need rules at all?",
+          "function": "explain",
+          "sample": "Basically, rules save people from having to negotiate everything from scratch. If there's a clear policy on holidays or safety, nobody has to argue about it each time, and everyone is treated the same, which feels fairer. Rules also protect people who have less power. A new employee might not feel able to refuse something unreasonable, but they can point to a rule. Of course, too many rules can make an organisation slow and rigid, so the trick is having only the ones that actually solve a problem."
+        },
+        {
+          "q": "Should governments make laws to stop employers contacting staff outside working hours?",
+          "function": "opinion",
+          "sample": "I'm in two minds about it. On one hand, a law would protect people in companies where the culture is unhealthy and individuals can't push back. Leaving it to each employer clearly hasn't worked everywhere. On the other hand, jobs vary enormously. A hospital or an international business can't run on fixed hours, and a rigid law might create more problems than it solves. I think the best approach would be a right to ignore messages, rather than a ban on sending them."
+        },
+        {
+          "q": "How effective are rewards compared with punishments in getting people to follow rules?",
+          "function": "evaluate",
+          "sample": "In my view, rewards are more effective in the long run, because they make people want to behave well, whereas punishments only make them avoid getting caught. At my old school, a system of points and small privileges did far more for attendance than detentions ever did. That said, punishments still have a role for serious matters, like safety or cheating, where you need a clear line. Ideally, an organisation would rely mainly on encouragement and keep penalties as a last resort."
+        },
+        {
+          "q": "How have school rules changed compared with when your parents were students?",
+          "function": "compare",
+          "sample": "From what my parents tell me, rules used to be much stricter about appearance and behaviour. They were punished for things like long hair or speaking without raising a hand. Nowadays schools seem more relaxed about how pupils look but stricter in other areas, particularly phones and online behaviour, which simply didn't exist before. There's also more emphasis on explaining rules rather than just enforcing them. I suppose that reflects a general shift in how adults see children, as people to reason with."
+        },
+        {
+          "q": "What do you think might happen if a workplace had almost no rules?",
+          "function": "speculate",
+          "sample": "It could go either way, I imagine. In a small team of motivated people who trust each other, it might work brilliantly: people would use their judgement and probably be more creative. But in a larger organisation, I suspect informal rules would appear anyway, and they'd usually favour the loudest or most senior people. Things like who does the boring jobs could become a constant source of conflict. So I'd guess that 'no rules' would gradually turn into unwritten rules, which are harder to challenge."
+        }
+      ]
+    },
+    {
+      "id": "cc-skill-decision-1-7",
+      "category": "skill",
+      "title": "Describe a piece of advice you received that helped you.",
+      "bullets": [
+        "who gave you the advice",
+        "what the advice was",
+        "whether you followed it",
+        "and explain how this advice has helped you"
+      ],
+      "notes": [
+        "Mrs Fernando, head waiter, hotel restaurant, Colombo",
+        "me 18, first job, summer",
+        "wrong dish, guest allergic? guessed",
+        "'A question costs nothing, a guess can cost a lot'",
+        "felt stupid asking at first",
+        "now: junior accountant, ask early",
+        "pass it on to new staff"
+      ],
+      "sample": "The advice I want to talk about came from Mrs Fernando, who was the head waiter at a hotel restaurant in Colombo where I had my first job. I was eighteen and working there for the summer before university.\n\nIn my second week, a guest asked whether one of the curries contained nuts. I wasn't sure, but I didn't want to look stupid, so I said no. Luckily, Mrs Fernando overheard me, went straight to the kitchen and checked. It did contain cashews, and the guest had a serious allergy. Afterwards she took me aside. She wasn't angry, but she said something I've never forgotten: 'A question costs nothing. A guess can cost a lot.'\n\nI'd love to say I followed it straight away, but honestly, it took a while. Asking questions made me feel slow and inexperienced, especially in front of the chefs, who were always rushing. But I noticed that Mrs Fernando herself asked questions constantly, even after twenty years in the job, and that made it feel less embarrassing.\n\nThese days I'm a junior accountant, and the advice is probably even more relevant. In my line of work, one wrong assumption about a figure can cause hours of problems later on. So if I'm not certain, I ask early, even if it means interrupting someone. I've also noticed that people seem to trust you more, not less, when you admit you don't know something. Now, whenever someone new joins our team, I find myself passing the same advice on, usually with the story about the cashews.",
+      "highlights": [
+        { "phrase": "I wasn't sure, but I didn't want to look stupid, so I said no.", "why": "Three short, linked clauses tell the key moment quickly and clearly, like real storytelling." },
+        { "phrase": "Afterwards she took me aside.", "why": "'Take someone aside' means speak to them privately, often about a problem: a useful narrative chunk." },
+        { "phrase": "I'd love to say I followed it straight away, but honestly, it took a while.", "why": "An honest admission answers the 'whether you followed it' bullet directly and sounds natural." },
+        { "phrase": "even after twenty years in the job", "why": "'Even' adds emphasis to something surprising, showing why her example was persuasive." },
+        { "phrase": "In my line of work, one wrong assumption about a figure can cause hours of problems", "why": "'In my line of work' is a natural way to say 'in my job', and the example shows the advice still matters." },
+        { "phrase": "people seem to trust you more, not less, when you admit you don't know something", "why": "The 'more, not less' structure gives a surprising contrast neatly." },
+        { "phrase": "I find myself passing the same advice on", "why": "'Find yourself doing something' describes doing something without planning to; 'pass something on' means give it to others." }
+      ],
+      "vocabulary": [
+        { "term": "overhear", "meaning": "to hear what someone says without them intending you to" },
+        { "term": "allergy", "meaning": "a medical condition in which your body reacts badly to a particular food or substance" },
+        { "term": "take someone aside", "meaning": "to move away from others with someone in order to talk privately" },
+        { "term": "inexperienced", "meaning": "having little knowledge or practice in a particular activity" },
+        { "term": "assumption", "meaning": "something you believe is true without having proof" },
+        { "term": "pass (something) on", "meaning": "to give information or advice that you received to another person" }
+      ],
+      "followUps": [
+        "Do you often give advice to other people?",
+        "Do you find it easy to accept advice?"
+      ],
+      "part3": [
+        {
+          "q": "Why do people often ignore advice, even when it is good?",
+          "function": "explain",
+          "sample": "One reason is pride. Accepting advice can feel like admitting you were wrong or that you can't manage alone, and people don't like that, especially from someone younger or someone they don't respect. Timing matters too: advice given when someone's upset tends to bounce off. And sometimes people simply need to learn by experience. I was told a hundred times to back up my laptop, and I only started after I lost a whole term's work. Some lessons just don't stick until they hurt."
+        },
+        {
+          "q": "Is advice from older people still relevant to young people today?",
+          "function": "opinion",
+          "sample": "I'd say it's relevant, but not always in the way older people think. Practical advice about things like finding a job or buying a house may be out of date, because the world has changed so much. But advice about relationships, handling setbacks or managing money is surprisingly timeless. My grandfather's advice never to sign anything when I'm tired still makes perfect sense. I think young people should listen for the principle underneath the advice, rather than the specific details, which may no longer apply."
+        },
+        {
+          "q": "How reliable is the advice that people find on social media?",
+          "function": "evaluate",
+          "sample": "It's very mixed. Some of it is genuinely excellent, from qualified people sharing their knowledge for free. The problem is that the most popular content isn't necessarily the most accurate; it's just the most confident or entertaining. Health and money advice are particularly risky, because a bad tip can do real harm. So I'd say it's reliable only if you check who's giving it and whether they're qualified. Treating it as a starting point for research, rather than a final answer, seems like the sensible approach."
+        },
+        {
+          "q": "How should people go about giving advice to a friend who hasn't asked for it?",
+          "function": "suggest",
+          "sample": "Carefully, and ideally by asking first. Something like 'Can I tell you what I think?' gives the friend a chance to say no, and if they say yes, they're far more likely to listen. It also helps to talk about your own experience rather than telling them what to do, so 'When that happened to me, I found...' rather than 'You should...'. And I think you have to accept that they might ignore you. Once you've said it, it's their decision, and pushing harder usually backfires."
+        },
+        {
+          "q": "Do you think more people will pay for professional advice, such as from life coaches, in the future?",
+          "function": "predict",
+          "sample": "I think so, yes, at least in cities. People move away from their families more than before, so the older relatives who used to give advice often aren't nearby. Paying someone to fill that gap seems like a natural next step. Workplaces are also starting to offer coaching as a benefit. However, the industry isn't well regulated, so anyone can call themselves a coach. Unless that changes, I suspect a lot of people will stay sceptical and keep relying on friends and family."
+        }
+      ]
+    },
+    {
+      "id": "cc-skill-decision-1-8",
+      "category": "decision",
+      "title": "Describe a time when you changed your opinion about something.",
+      "bullets": [
+        "what your original opinion was",
+        "when your opinion changed",
+        "what made you change your mind",
+        "and explain how you felt about changing your opinion"
+      ],
+      "notes": [
+        "video games = waste of time",
+        "brother Mateo, 14, Lima, hours online",
+        "argued, told parents",
+        "last year: he spoke to tourist in English, fluent!",
+        "game: team chat, players from Canada, Australia",
+        "now: still limits, but some games = learning",
+        "felt embarrassed, then relieved, apologised"
+      ],
+      "sample": "I'd like to talk about how I changed my mind about video games. For years, I was absolutely convinced they were a complete waste of time.\n\nA lot of that came from watching my younger brother, Mateo. We live in Lima, and from about the age of twelve he used to spend hours every evening playing online with headphones on. I was always the one complaining about it. I'd tell my parents he was wasting his life and that they should take his console away. We had some pretty heated arguments about it.\n\nMy opinion changed last year, quite suddenly. We were in the centre of town and a tourist came up to us, completely lost, asking for directions in English. Before I could even get my words together, Mateo started chatting away to him, explaining which bus to take and even making a joke. I was stunned. His English was far better than mine, and I'd paid for evening classes!\n\nLater I asked him how he'd learned, and he told me that his gaming team includes players from Canada and Australia, and they talk constantly while they play. He'd been practising for two years without anyone noticing. After that, I started paying more attention to what he was actually doing, and I realised a lot of it involved teamwork and quick problem-solving.\n\nI'll admit I felt a bit embarrassed at first, because I'd been so certain. But mostly I felt relieved, and I actually apologised to him. I still think there should be limits, but I don't dismiss games the way I used to.",
+      "highlights": [
+        { "phrase": "For years, I was absolutely convinced they were a complete waste of time.", "why": "A strong opening that states the original opinion clearly; 'absolutely convinced' is a natural intensifying collocation." },
+        { "phrase": "We had some pretty heated arguments about it.", "why": "'Heated argument' is a common collocation for an angry, emotional disagreement." },
+        { "phrase": "Before I could even get my words together, Mateo started chatting away to him", "why": "'Get your words together' and 'chat away' are natural spoken chunks that make the story vivid." },
+        { "phrase": "His English was far better than mine, and I'd paid for evening classes!", "why": "A comparative with 'far' for emphasis, plus a past perfect that adds humour through contrast." },
+        { "phrase": "He'd been practising for two years without anyone noticing.", "why": "Past perfect continuous for an action that had been going on before the moment of discovery." },
+        { "phrase": "I'll admit I felt a bit embarrassed at first, because I'd been so certain.", "why": "'I'll admit' is a natural way to introduce something slightly uncomfortable, which answers the final bullet honestly." },
+        { "phrase": "I don't dismiss games the way I used to", "why": "'The way I used to' contrasts present and past attitudes neatly and rounds off the talk." }
+      ],
+      "vocabulary": [
+        { "term": "be convinced", "meaning": "to feel completely sure that something is true" },
+        { "term": "heated", "meaning": "(of a discussion) full of angry or strong feelings" },
+        { "term": "chat away", "meaning": "to talk in a relaxed, friendly way for some time" },
+        { "term": "stunned", "meaning": "extremely surprised or shocked" },
+        { "term": "problem-solving", "meaning": "the process of finding solutions to difficulties" },
+        { "term": "dismiss", "meaning": "to decide that something is not important or not worth considering" }
+      ],
+      "followUps": [
+        "Do you change your mind easily?",
+        "Has anyone ever changed your opinion through an argument?"
+      ],
+      "part3": [
+        {
+          "q": "Why do you think people find it hard to admit that they were wrong?",
+          "function": "explain",
+          "sample": "I think it's because our opinions become part of our identity. If you've argued strongly for something, changing your mind can feel like losing face, especially in front of people who disagreed with you. There's also a fear that others will think you're unreliable. In some cultures, and in some families, admitting a mistake is seen as a weakness, so people learn early on to defend their position. Ironically, most of us actually respect people more when they're willing to say they got something wrong."
+        },
+        {
+          "q": "Are people's opinions influenced more by their friends or by the media?",
+          "function": "compare",
+          "sample": "I'd argue friends have more influence, although the two are increasingly mixed up. The media might introduce an idea, but we tend to adopt it when people we trust repeat it. If a newspaper says one thing and my close friends say another, I'm more likely to side with my friends, because I want to fit in. That said, a lot of what friends share actually comes from social media in the first place, so the media's influence often arrives through them rather than directly."
+        },
+        {
+          "q": "When a company leader or public figure changes their position on an issue, is that a sign of strength or weakness?",
+          "function": "evaluate",
+          "sample": "It can be either, depending on why they've changed. If new evidence has come out and they adjust their view openly, I'd see that as a strength, because it shows they're thinking rather than just defending their pride. But if they seem to change direction every time public opinion shifts, people quite rightly start to wonder whether they believe in anything. So I think the key is whether they explain their reasons honestly. A clear explanation turns what looks like a U-turn into a sensible decision."
+        },
+        {
+          "q": "How might social media make it harder for people to change their opinions?",
+          "function": "speculate",
+          "sample": "Probably by showing people more of what they already agree with. If the apps learn that you like a certain point of view, they'll keep feeding you similar content, so you might never come across a strong argument from the other side. Arguments online also tend to be quite aggressive, and when people feel attacked, they usually dig in rather than reconsider. I suspect that's why debates on social media rarely end with anyone saying, 'Actually, you've got a point.'"
+        },
+        {
+          "q": "What can people do to make a discussion with someone who disagrees with them more productive?",
+          "function": "suggest",
+          "sample": "The most useful thing, I think, is to listen properly before replying, and maybe even repeat the other person's view back to them to check you've understood. That alone lowers the temperature. It also helps to find some common ground first, because people are more open once they feel you're not their enemy. And it's worth asking genuine questions rather than just making counter-arguments. You might not change their mind in one conversation, but you'll make it much easier for them to do so later."
+        }
+      ]
+    }
+  ]
+}

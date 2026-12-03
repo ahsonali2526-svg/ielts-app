@@ -1,0 +1,181 @@
+{
+  "kind": "reading",
+  "id": "ac-t04-p2",
+  "module": "academic",
+  "test": 4,
+  "part": 2,
+  "title": "The Colour of Choice",
+  "blurb": "Does a red pack really make shoppers reach for it? Researchers disagree about how much colour sells, and why.",
+  "topic": "business",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "The Colour of Choice",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Walk along the breakfast aisle of almost any supermarket and the cereal boxes are competing for attention long before a single word on them can be read. Colour can be recognised from much further away than lettering, and packaging designers have long regarded it as their most powerful tool. Consultants now advise manufacturers on which shade will make a product seem fresher, more luxurious or more trustworthy. Yet the evidence behind much of this advice is thinner than its confident tone suggests, and researchers disagree not only about what particular colours do to shoppers but about whether colours carry fixed meanings at all."
+        },
+        {
+          "label": "B",
+          "text": "The popular view, repeated in countless marketing handbooks, is that each hue produces a predictable emotional response: red excites, blue soothes and green reassures. Charts linking colours to moods have circulated among advertisers for the best part of a century, although most were based on little more than their authors' intuition. When Ingrid Solberg, a consumer psychologist, reviewed 214 laboratory experiments on colour and emotion published since 1960, she found the effects to be small and strikingly inconsistent: a red background raised volunteers' heart rates in one study and made no measurable difference in the next. Solberg argues that a colour means very little until it is attached to something. 'Red on a fire engine signals danger; red on a box of chocolates signals romance,' she says. 'Shoppers read the object, not the colour.'"
+        },
+        {
+          "label": "C",
+          "text": "At first sight, cultural differences in colour associations seem to support her view. White suggests purity and cleanliness to many European consumers, whereas in parts of East Asia it has traditionally been worn for mourning. Kwame Mensah, who studies international branding, accepts that such differences exist but warns that they are often exaggerated in the training courses run for export managers. In surveys he carried out among young urban shoppers in eleven countries, the meanings people attached to colours were far more alike than the textbooks predicted, a convergence he puts down to decades of exposure to the same global brands. 'The cultural map of colour is real,' he says, 'but advertising itself is redrawing it.'"
+        },
+        {
+          "label": "D",
+          "text": "For the retail researcher Rafael Domínguez, the more useful question is not what a colour means in general but what it means within a single product category. Every aisle, he says, develops its own colour code, which customers absorb without noticing. In one country the cheese-and-onion crisps may come in a blue packet and the salt-and-vinegar in a green one; in the next, the pattern may be reversed. When his team persuaded a regional chain to swap the colours of two flavours of its own-brand crisps for a month, complaints about accidental purchases tripled and sales of both lines fell by almost a fifth, returning to their usual level only once the original packs were restored. Shoppers, Domínguez concludes, use colour as a shortcut that spares them the effort of reading."
+        },
+        {
+          "label": "E",
+          "text": "Colour on the outside of a pack can even change what people believe they experience inside it. In tastings run by the sensory scientist Mei Lin Tan, volunteers were served the same strawberry yoghurt in pots that differed only in colour. Those who ate from a deep pink pot rated it noticeably sweeter and fruitier than those given a white one, while a pale grey pot led many to describe the yoghurt as bland or even stale, although not a single ingredient had changed. Tan believes the effect arises because the brain forms an expectation before the first spoonful and then interprets the taste in line with it. Her findings carry a warning for manufacturers: a company that cuts the sugar in a product and switches to a paler pack at the same time may find customers complaining that it no longer tastes as good."
+        },
+        {
+          "label": "F",
+          "text": "Laila Haddad, who advises food companies on brand strategy, takes a different line again. In her view, the emotional associations of a colour are largely beside the point; what matters is whether shoppers can find a brand quickly and recognise it again. Her studies of brand recall suggest that a colour becomes valuable only after years of consistent use, at which point a glimpse of a particular orange or violet is enough to bring a name to mind. 'Which colour you pick matters far less than sticking with it,' she says. Haddad also urges clients to study the shelf before deciding: in a category where every competitor uses red, a red pack simply disappears."
+        },
+        {
+          "label": "G",
+          "text": "Haddad's advice seems to contradict that of Domínguez, since standing out from rivals means breaking the very code that guides shoppers around an aisle. In practice, many successful brands manage to do both, keeping the background colour that signals the type of product while adding a second, signature colour that belongs to them alone. Colour has become valuable enough that firms in several countries have gone to court to claim exclusive rights to a single shade, though judges have sometimes ruled that such claims are too vague to be enforced."
+        },
+        {
+          "label": "H",
+          "text": "Online shopping is changing the rules once more. On a screen, a pack is often shrunk to a thumbnail little more than a centimetre across, where textures, metallic finishes and small print vanish and colour is almost the only information left. Yet because no two screens display colour in quite the same way, the shade a customer sees may not be the one the designer approved. For an industry that has spent decades arguing over what colours mean, the more pressing question may now be whether shoppers are seeing the intended colour at all."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A, B, C, D or E. You may use any letter more than once.",
+      "optionsTitle": "List of Researchers",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Ingrid Solberg" },
+        { "key": "B", "text": "Kwame Mensah" },
+        { "key": "C", "text": "Rafael Domínguez" },
+        { "key": "D", "text": "Mei Lin Tan" },
+        { "key": "E", "text": "Laila Haddad" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "A product can seem to taste different because of what consumers anticipate before trying it.",
+          "answer": ["D"],
+          "explanation": "In paragraph E, Tan explains that 'the brain forms an expectation before the first spoonful and then interprets the taste in line with it'. 'What consumers anticipate' paraphrases 'an expectation', and 'before trying it' matches 'before the first spoonful'. Solberg's comment that shoppers 'read the object' is about what a colour means, not about how food tastes.",
+          "evidence": "the brain forms an expectation before the first spoonful and then interprets the taste in line with it"
+        },
+        {
+          "n": 2,
+          "prompt": "Long-term consistency in the use of a colour matters more than which colour is selected.",
+          "answer": ["E"],
+          "explanation": "In paragraph F, Haddad says that 'Which colour you pick matters far less than sticking with it', and her research shows a colour becomes valuable 'only after years of consistent use'. 'Long-term consistency' paraphrases 'sticking with it' and 'years of consistent use'. Domínguez is tempting because sales fell when his team changed the colours, but he never compares the importance of consistency with the choice of colour.",
+          "evidence": "Which colour you pick matters far less than sticking with it"
+        },
+        {
+          "n": 3,
+          "prompt": "Experiments on the emotional effects of colour have failed to produce consistent results.",
+          "answer": ["A"],
+          "explanation": "Paragraph B reports that when Solberg reviewed 214 experiments, she found the effects 'small and strikingly inconsistent', with red raising heart rates in one study and making 'no measurable difference in the next'. 'Failed to produce consistent results' paraphrases 'strikingly inconsistent'. Mensah's surveys also went against what the textbooks predicted, but they were about what colours mean in different cultures, not about emotional reactions measured in experiments.",
+          "evidence": "she found the effects to be small and strikingly inconsistent: a red background raised volunteers' heart rates in one study and made no measurable difference in the next"
+        },
+        {
+          "n": 4,
+          "prompt": "Shoppers rely on colour to save themselves the trouble of reading labels.",
+          "answer": ["C"],
+          "explanation": "At the end of paragraph D, Domínguez concludes that shoppers 'use colour as a shortcut that spares them the effort of reading'. 'Save themselves the trouble' paraphrases 'spares them the effort'. Haddad also talks about shoppers finding a brand 'quickly', but she says nothing about avoiding reading.",
+          "evidence": "Shoppers, Domínguez concludes, use colour as a shortcut that spares them the effort of reading."
+        },
+        {
+          "n": 5,
+          "prompt": "A pack in the same colour as its rivals' products may be hard to notice.",
+          "answer": ["E"],
+          "explanation": "Paragraph F ends with Haddad's advice that 'in a category where every competitor uses red, a red pack simply disappears'. 'Rivals' paraphrases 'competitor', and 'hard to notice' paraphrases 'simply disappears'. Domínguez also describes products in one category sharing colours, but he presents this as a helpful code, not as a reason why a pack goes unseen.",
+          "evidence": "in a category where every competitor uses red, a red pack simply disappears"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Most of the charts connecting colours and moods that advertisers used had a sound scientific basis.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph B says that most of these charts 'were based on little more than their authors' intuition'. Intuition, or personal feeling, is the opposite of 'a sound scientific basis', so the statement contradicts the passage. Do not be misled by Solberg's review of 214 experiments in the same paragraph: it is genuine research, but it found the effects of colour 'small and strikingly inconsistent', so it gives no support to the old charts.",
+          "evidence": "although most were based on little more than their authors' intuition"
+        },
+        {
+          "n": 7,
+          "prompt": "Mensah believes that some training for people who sell goods abroad overstates the cultural differences in how colours are understood.",
+          "answer": ["TRUE"],
+          "explanation": "In paragraph C, Mensah 'warns that they are often exaggerated in the training courses run for export managers'. 'Overstates' paraphrases 'exaggerated', and 'people who sell goods abroad' describes export managers. He does accept that the differences exist, but the statement only claims that the training overstates them, which matches the text.",
+          "evidence": "warns that they are often exaggerated in the training courses run for export managers"
+        },
+        {
+          "n": 8,
+          "prompt": "Sales of the two crisp flavours stayed below their normal level even after the original packaging was brought back.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph D says that sales fell by almost a fifth, 'returning to their usual level only once the original packs were restored'. So once the old packaging came back, sales recovered, which is the opposite of the statement. The fall in sales happened while the colours were swapped, not afterwards.",
+          "evidence": "returning to their usual level only once the original packs were restored"
+        },
+        {
+          "n": 9,
+          "prompt": "Tan has studied a case in which customers complained after a product's sugar content and packaging colour were both changed.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph E presents complaints only as a possible risk: a company that makes both changes 'may find customers complaining'. This is a warning drawn from Tan's yoghurt tastings, and the passage never says that she has investigated a real case of this kind, so there is no information either way."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Standing out, fitting in and new challenges",
+        "text": "Many successful brands manage to follow the colour code of their category and stand out at the same time. They retain the [[10]] colour that tells shoppers what kind of product they are looking at, while also using a second colour that is theirs alone. Some firms have even gone to law in the hope of becoming the only users of a particular shade, although courts have on occasion decided that such claims are too [[11]] to uphold.\nOnline shopping brings further problems. A product may appear only as a tiny [[12]] in which fine details are lost and colour carries almost all the information, and because [[13]] vary in the way they reproduce colour, customers may not see the shade that was originally chosen."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": ["background"],
+          "explanation": "Paragraph G says successful brands keep 'the background colour that signals the type of product'. 'Retain' paraphrases 'keeping', and 'tells shoppers what kind of product' paraphrases 'signals the type of product'. 'Signature' is wrong here: that is the second colour a brand adds, which the summary describes in the next part of the sentence.",
+          "evidence": "keeping the background colour that signals the type of product"
+        },
+        {
+          "n": 11,
+          "answer": ["vague"],
+          "explanation": "At the end of paragraph G, judges 'have sometimes ruled that such claims are too vague to be enforced'. 'On occasion' paraphrases 'sometimes', and 'uphold' replaces 'enforced'. 'Valuable' appears in the same sentence, but it describes colour itself, and 'too valuable to uphold' makes no sense.",
+          "evidence": "judges have sometimes ruled that such claims are too vague to be enforced"
+        },
+        {
+          "n": 12,
+          "answer": ["thumbnail"],
+          "explanation": "Paragraph H says that on a screen 'a pack is often shrunk to a thumbnail little more than a centimetre across'. 'Tiny' paraphrases 'little more than a centimetre across', and 'fine details are lost' matches 'textures, metallic finishes and small print vanish'. 'Screen' does not fit: the product is shown on a screen, but the gap needs the small picture of the product itself.",
+          "evidence": "a pack is often shrunk to a thumbnail little more than a centimetre across"
+        },
+        {
+          "n": 13,
+          "answer": ["screens"],
+          "explanation": "Paragraph H explains that 'no two screens display colour in quite the same way'. The summary's 'vary in the way they reproduce colour' paraphrases this, and 'the shade that was originally chosen' refers to 'the one the designer approved'. The answer must be plural to agree with 'vary', so 'screen' is wrong; 'designer' is tempting because it appears in the same sentence of the passage, but designers choose the shade rather than reproduce it.",
+          "evidence": "no two screens display colour in quite the same way"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "consumer psychologist", "meaning": "a researcher who studies why people choose and buy the things they do" },
+    { "term": "own-brand", "meaning": "sold under the name of the shop or supermarket itself rather than a separate manufacturer" },
+    { "term": "sensory scientist", "meaning": "a scientist who studies how people perceive taste, smell, texture and appearance" },
+    { "term": "brand recall", "meaning": "how easily people can remember a brand when they see a sign of it, such as its colour or logo" }
+  ]
+}

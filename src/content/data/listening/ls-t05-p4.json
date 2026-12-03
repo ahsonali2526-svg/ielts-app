@@ -1,0 +1,156 @@
+{
+  "kind": "listening",
+  "id": "ls-t05-p4",
+  "test": 5,
+  "part": 4,
+  "title": "Sustainable fashion and textile waste",
+  "blurb": "A business lecturer follows unwanted clothes from the charity bag to the landfill site and weighs up how brands and governments are responding.",
+  "topic": "business",
+  "scenario": "You will hear part of a lecture on sustainable fashion and textile waste, given to students on a business studies course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Anika Sandhu",
+      "role": "Lecturer in sustainable business",
+      "gender": "female",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, everyone. This term we've been asking whether a business can be both profitable and sustainable, and today I'd like to test that question on one industry: fashion. I'll start with how the fast-fashion model works, then look at what happens to the clothes we throw out and why so few of them are recycled. Finally, we'll turn to how companies and governments are responding."
+    },
+    {
+      "speaker": "A",
+      "text": "So, fast fashion. Traditionally, clothing brands produced two main collections a year. Today, some retailers introduce new designs every week, and a garment can go from a sketch to the shop floor in just a few weeks. Global clothing production roughly doubled in the first fifteen years of this century, while the number of times each item is worn fell sharply."
+    },
+    {
+      "speaker": "A",
+      "text": "Price is central to all this. When a T-shirt costs less than a sandwich, it stops feeling like something worth looking after. Clothes become disposable: you wear something a handful of times, and then it's gone. And for the retailer, that's exactly the idea. The model only works if customers keep coming back for more."
+    },
+    {
+      "speaker": "A",
+      "text": "So where do all these unwanted clothes end up? Many of us drop a bag off at a charity shop and assume someone nearby will buy what's in it. In fact, only a fairly small share of donations ever reaches the shop rail. The rest is sold by weight to dealers, who sort it and ship it abroad, much of it to huge second-hand markets in East and West Africa."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, you might expect the difficulty there to be style or size, that the clothes simply don't suit local tastes. That's part of it. But the traders themselves say the main issue is quality. A lot of fast fashion just isn't made to survive a second owner, so a large part of each shipment can't be sold at all. It ends up dumped or burnt, often in places with little capacity to manage waste."
+    },
+    {
+      "speaker": "A",
+      "text": "Globally, estimates suggest that less than one per cent of the material used to make clothing is recycled into new clothing. Rather more is downcycled, which means turned into something of lower value: cleaning cloths for factories, say, or the stuffing in mattresses, or insulation for the walls of buildings. But the great majority is either burnt or buried in landfill."
+    },
+    {
+      "speaker": "A",
+      "text": "So why is so little recycled? The most established method is mechanical recycling. The fabric is shredded until it's back to loose fibre, and that fibre is spun into new yarn. People often ask me whether colour is a problem. Not really, because clothes can be sorted by colour beforehand. The real difficulty is that shredding cuts the fibres, and short fibres produce a weak yarn."
+    },
+    {
+      "speaker": "A",
+      "text": "So recycled cotton generally has to be mixed with new cotton to give it enough strength. And even that's only possible once the buttons, zips and labels have been removed, which is still largely done by hand."
+    },
+    {
+      "speaker": "A",
+      "text": "But the biggest obstacle of all is blends. A huge amount of what we wear combines two or more fibres: a shirt that's part polyester and part cotton, for example, or jeans with a little elastane to make them stretch. Shredding can't pull those fibres apart. Chemical recycling can, in principle, by dissolving one fibre and leaving the other, but so far the plants are expensive and few in number."
+    },
+    {
+      "speaker": "A",
+      "text": "Right. Let's turn now to how businesses are responding, because this is where it gets interesting for you as future managers. I'll describe two newer business models, and then look at regulation."
+    },
+    {
+      "speaker": "A",
+      "text": "The first model is resale. A number of brands now buy back their own used clothes, clean them up and sell them again. Customers who bring items in usually receive a voucher. The obvious attraction for the company is a second sale from the same garment. But many firms say the bigger prize is actually loyalty. People who trade in their clothes keep coming back."
+    },
+    {
+      "speaker": "A",
+      "text": "The second model is rental, which suits clothes we only wear once or twice, like an outfit for a wedding. It's often presented as the greenest option, but be careful. Every rental means the garment travels out to a customer and back again, and it has to be cleaned in between. One study found that renting could have a larger carbon footprint than buying a garment and wearing it for years. And the main reason wasn't the cleaning, as you might expect. It was the transport."
+    },
+    {
+      "speaker": "A",
+      "text": "Which brings me to regulation. Some governments now make producers responsible for their clothes at the end of their life. France was the first country to do this, back in 2007, and others are following. Under these schemes, companies pay a small fee on every item they sell. Journalists often call it a tax, but strictly speaking it isn't one, because the money doesn't go to the government. Instead, it pays for used clothing to be collected and sorted."
+    },
+    {
+      "speaker": "A",
+      "text": "What's interesting for business is that the fee isn't always the same for every product. In some systems, a company pays less if its garments are durable, in other words built to last, or if they're easier to recycle, for example because they're made from a single fibre. So the rules reward good design, not just good intentions."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me finish with what I see as the fundamental challenge. It's often said that sustainable fashion struggles because greener materials cost more. That's true, but it isn't the deeper problem. The deeper problem is that the industry's profits depend on volume: selling more and more items every year. Resale, rental and repair all point somewhere else: earning more from each garment over a longer life. Whether companies can make that pay is our topic for next week's seminar."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Fashion, textile waste and new business models",
+        "text": "# The fast-fashion model\n- New designs can reach shops within weeks; output roughly doubled between 2000 and 2015\n- Because prices are so low, many consumers now treat clothing as [[1]]\n# What happens to unwanted clothes\n- Only a small share of donated items is sold in local charity shops\n- Much is exported, but traders say a lot of it is too low in [[2]] to resell\n- Under 1% is made into new clothes; some becomes cleaning cloths, mattress filling or building [[3]]\n# Problems with recycling\n- Mechanical method: shredding shortens the fibres, so new cotton is added to provide [[4]]\n- Hardest of all to recycle: [[5]], e.g. polyester mixed with cotton\n# Business responses\n- Resale: brands buy back used items; many say the main gain is customer [[6]]\n- Rental: possibly worse for the climate than buying, mainly because of [[7]]\n# Regulation\n- Producers pay a [[8]] on each item sold, which funds collection and sorting\n- Lower charges in some schemes for clothes that are [[9]] or easy to recycle\n# Conclusion\n- Underlying problem: the industry relies on growing sales [[10]] for its profits"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["disposable"],
+          "explanation": "The lecturer links low prices to how people see clothes: 'Clothes become disposable', which the notes paraphrase as 'treat clothing as ...'. The example of the T-shirt that 'costs less than a sandwich' explains the reason, and the phrase 'you wear something a handful of times, and then it's gone' confirms the meaning.",
+          "evidence": "Clothes become disposable: you wear something a handful of times, and then it's gone."
+        },
+        {
+          "n": 2,
+          "answer": ["quality"],
+          "explanation": "The lecturer first suggests 'style or size' might be the problem in the overseas markets, but then says 'That's part of it. But the traders themselves say the main issue is quality.' The word 'But' signals the real answer. 'Too low in quality to resell' matches the idea that much of each shipment 'can't be sold at all'.",
+          "evidence": "But the traders themselves say the main issue is quality."
+        },
+        {
+          "n": 3,
+          "answer": ["insulation"],
+          "explanation": "The lecturer lists three downcycled products. Cleaning cloths and mattress stuffing are already in the notes, so the missing one is 'insulation for the walls of buildings', which the notes shorten to 'building insulation'. Landfill comes straight afterwards, but that is where most clothing ends up, not a product made from it.",
+          "evidence": "cleaning cloths for factories, say, or the stuffing in mattresses, or insulation for the walls of buildings"
+        },
+        {
+          "n": 4,
+          "answer": ["strength"],
+          "explanation": "Because shredding cuts the fibres and 'short fibres produce a weak yarn', recycled cotton is 'mixed with new cotton to give it enough strength'. 'Is added to provide' paraphrases 'has to be mixed with ... to give it'. Colour is mentioned just before, but the lecturer says it is 'Not really' a problem.",
+          "evidence": "So recycled cotton generally has to be mixed with new cotton to give it enough strength."
+        },
+        {
+          "n": 5,
+          "answer": ["blends"],
+          "explanation": "'Hardest of all to recycle' paraphrases 'the biggest obstacle of all', and the lecturer names it immediately: 'blends'. She then gives the example of 'a shirt that's part polyester and part cotton', matching 'polyester mixed with cotton' in the notes. Removing buttons, zips and labels by hand is mentioned just before, but only as a preparation step, not as the biggest obstacle.",
+          "evidence": "But the biggest obstacle of all is blends."
+        },
+        {
+          "n": 6,
+          "answer": ["loyalty"],
+          "explanation": "The 'obvious attraction' of resale is 'a second sale from the same garment', but this is a distractor: the lecturer goes on to say 'many firms say the bigger prize is actually loyalty'. 'The main gain' paraphrases 'the bigger prize', and 'customer loyalty' is explained by 'People who trade in their clothes keep coming back.'",
+          "evidence": "But many firms say the bigger prize is actually loyalty."
+        },
+        {
+          "n": 7,
+          "answer": ["transport"],
+          "explanation": "The study found that renting 'could have a larger carbon footprint than buying', which the notes paraphrase as 'possibly worse for the climate'. Cleaning is the tempting wrong answer, but the lecturer rejects it directly: 'the main reason wasn't the cleaning ... It was the transport.'",
+          "evidence": "And the main reason wasn't the cleaning, as you might expect. It was the transport."
+        },
+        {
+          "n": 8,
+          "answer": ["fee"],
+          "explanation": "Companies 'pay a small fee on every item they sell', paraphrased as 'pay a ... on each item sold'. 'Tax' is a trap: the lecturer says journalists use that word, 'but strictly speaking it isn't one', because the money does not go to the government.",
+          "evidence": "Under these schemes, companies pay a small fee on every item they sell."
+        },
+        {
+          "n": 9,
+          "answer": ["durable"],
+          "explanation": "'Lower charges' paraphrases 'a company pays less', and the first condition is that the garments are 'durable', which she explains as 'built to last'. The second condition, being easier to recycle, is already given in the notes after 'or'.",
+          "evidence": "In some systems, a company pays less if its garments are durable, in other words built to last"
+        },
+        {
+          "n": 10,
+          "answer": ["volume"],
+          "explanation": "The lecturer first mentions the higher cost of greener materials, then sets it aside: 'That's true, but it isn't the deeper problem.' She goes on: 'The deeper problem is that the industry's profits depend on volume'. 'Underlying problem' paraphrases 'deeper problem', 'relies on' paraphrases 'depend on', and 'selling more and more items every year' explains 'growing sales volume'.",
+          "evidence": "The deeper problem is that the industry's profits depend on volume: selling more and more items every year."
+        }
+      ]
+    }
+  ]
+}

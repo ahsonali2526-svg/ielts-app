@@ -1,0 +1,178 @@
+{
+  "kind": "reading",
+  "id": "gt-t03-s3",
+  "module": "general",
+  "test": 3,
+  "part": 3,
+  "title": "Kitchens on Wheels: The Rise of the Street-Food Truck",
+  "blurb": "From a rancher's converted army wagon to Korean tacos tracked down on social media: how the food truck became a serious business, what running one really involves, and why success so often brings it to a halt.",
+  "topic": "food",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Kitchens on Wheels: The Rise of the Street-Food Truck",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Shortly before noon, a brightly painted van pulls into a car park behind some office blocks. A hatch swings open, a menu board goes up, and within twenty minutes thirty people are queuing for bowls of Sri Lankan curry. The owner announced the location on her phone at breakfast; tomorrow the van will be on the other side of the city. This is a food truck, which is not quite the same thing as the snack van that has stood for decades in lay-bys and outside football grounds, selling tea and reheated burgers. A modern truck is better described as a professional kitchen on wheels. It is often run by a trained chef, it offers a short menu of dishes cooked to order, and its owner regards it not as a sideline but as a serious restaurant that simply happens to move."
+        },
+        {
+          "label": "B",
+          "text": "Serving meals from a vehicle is hardly a new idea. In 1866 a Texas cattle rancher, Charles Goodnight, needed to feed the cowboys who spent months driving his herds to market. Rather than build something new, he bought an old army wagon and fitted it with shelves, drawers and a hinged worktop, creating what became known as the chuck wagon ('chuck' was slang for food). Six years later, a man in Providence, in the north-eastern United States, cut windows in a small horse-drawn wagon and parked it outside a newspaper office, selling sandwiches, pies and coffee to printers and reporters who worked through the night. Such 'night lunch' wagons spread to other cities and are generally seen as the ancestors of the American diner. From the 1970s, taco trucks became a familiar sight beside the building sites of Los Angeles. The pattern hardly changed: the vehicles followed people at work, and their food was quick, cheap and rarely admired."
+        },
+        {
+          "label": "C",
+          "text": "The truck in its present form was born in a crisis. When the global financial crash struck in 2008, restaurants closed in large numbers, experienced cooks lost their jobs, and banks all but stopped lending to anyone hoping to open a restaurant of their own. A second-hand van, by contrast, could be bought and fitted with a kitchen for a fraction of the cost. Late that year, a truck in Los Angeles began selling Korean-style barbecued meat wrapped in Mexican tortillas. What made it famous, however, was less the food than the way people found it. Instead of keeping to a fixed route, it announced each stop on social media shortly beforehand, and customers followed it across the city, some queuing for more than an hour. Within a few years, similar trucks had appeared in cities from Toronto to Melbourne. The vehicle had barely changed; what was new was that customers could track it on the phones in their pockets."
+        },
+        {
+          "label": "D",
+          "text": "For the people who run them, the chief attraction of trucks is reduced risk. There is no long lease to sign and no dining room to heat, and a crew of two or three can handle the busiest lunchtime. A truck can also go where the customers are: office districts on weekdays, then markets, music festivals and weddings at weekends. Many owners use one to test a menu before deciding whether it would succeed in a permanent restaurant. Yet the life is harder than the cheerful photographs suggest. Fuel, insurance and repairs are constant expenses, a single breakdown can mean a week without income, and one wet afternoon can empty a street. 'Customers see four hours of service,' says Tomás Reyes, who sells grilled arepas from a converted mobile library. 'They don't see the six hours of chopping beforehand, or the two hours of cleaning afterwards.'"
+        },
+        {
+          "label": "E",
+          "text": "Nor are trucks free to trade wherever they please. In most places an owner needs a licence from the local authority, and the truck is inspected as strictly as any restaurant kitchen. Many authorities also require it to operate from an approved base kitchen, often called a commissary, where each evening it is cleaned, emptied of waste water and restocked with ingredients for the next day. A common rule limits the time a truck may spend in one spot, often to two or three hours, and some cities forbid trucks to park within a set distance of a school, although in most cases this applies only during term time. The fiercest arguments involve restaurants, whose owners point out that they pay rent and local taxes all year round, while a truck can park outside their door on a busy evening and drive off when trade is slow. Several cities now ban trucks from stopping near a restaurant's entrance. Truck owners reply that competition is good for customers, and that a busy truck draws people into a street, where many stay to spend money elsewhere."
+        },
+        {
+          "label": "F",
+          "text": "Curiously, the more successful trucks become, the less they seem to move. In many cities, groups of them now gather every day on the same patch of unused land, in 'food parks' with tables, toilets and sometimes live music. In parts of Asia, gathering food sellers in one fixed place is nothing new: from the 1970s Singapore moved most of its street vendors into covered hawker centres. Meanwhile, owners whose trucks build a loyal following often use the profits to open a restaurant, keeping the vehicle for festivals and private events. In this light, the truck looks less like a rebellion against the restaurant trade than a way into it: a cheaper, more flexible first step for cooks who could never have afforded premises of their own."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has six paragraphs, A-F. Choose the correct heading for each paragraph from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        { "key": "i", "text": "Choosing the best place to park" },
+        { "key": "ii", "text": "Why success often means standing still" },
+        { "key": "iii", "text": "Lower risks, but harder work than it appears" },
+        { "key": "iv", "text": "Something more than a roadside snack van" },
+        { "key": "v", "text": "A dish that combined two national traditions" },
+        { "key": "vi", "text": "Official controls and complaints from fixed competitors" },
+        { "key": "vii", "text": "A long tradition of taking food to workers" },
+        { "key": "viii", "text": "Hygiene checks that force many trucks off the road" },
+        { "key": "ix", "text": "Hard times and a new way of tracking down a meal" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph A",
+          "answer": ["iv"],
+          "explanation": "Paragraph A opens with a lunchtime scene, but its main point is the contrast between the modern food truck and the older snack van: the truck is 'not quite the same thing' and is 'better described as a professional kitchen on wheels'. Heading iv sums up that contrast. Heading i is tempting because of the car park, but where the van stops is only part of the opening picture, not what the paragraph is about.",
+          "evidence": "This is a food truck, which is not quite the same thing as the snack van that has stood for decades in lay-bys and outside football grounds, selling tea and reheated burgers."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph B",
+          "answer": ["vii"],
+          "explanation": "Paragraph B begins 'Serving meals from a vehicle is hardly a new idea' (a long tradition) and then gives three examples from history: cowboys on cattle drives, printers and reporters working at night, and builders in Los Angeles. The last sentence sums them up: 'the vehicles followed people at work'. The dates, names and the link to the American diner are supporting details, so do not choose a heading about any one of them.",
+          "evidence": "The pattern hardly changed: the vehicles followed people at work, and their food was quick, cheap and rarely admired."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph C",
+          "answer": ["ix"],
+          "explanation": "Paragraph C has two linked ideas: the 2008 financial crash (the 'hard times') made trucks attractive to out-of-work cooks, and social media gave customers a new way to find them. The writer says what made the Los Angeles truck famous was 'less the food than the way people found it'. That sentence is exactly why heading v is wrong: the Korean and Mexican dish is mentioned, but the writer treats it as less important than the method of tracking the truck.",
+          "evidence": "What made it famous, however, was less the food than the way people found it."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph D",
+          "answer": ["iii"],
+          "explanation": "The first half of paragraph D explains why owners like trucks: 'reduced risk', with no lease and only a small crew. The second half, starting with 'Yet', shows the hard side: constant costs, breakdowns, bad weather and long hours of preparation and cleaning. Heading iii covers both halves. Heading i is tempting because a truck 'can also go where the customers are', but that is only one of the advantages listed.",
+          "evidence": "Yet the life is harder than the cheerful photographs suggest."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph E",
+          "answer": ["vi"],
+          "explanation": "Paragraph E first lists official rules (licences, inspections, base kitchens, time limits and distance limits), then describes the complaints of restaurant owners, who 'pay rent and local taxes all year round' and cannot drive away as trucks can: these are the 'fixed competitors'. Heading viii is a trap: the text says trucks are inspected, but it never says that inspections put trucks out of business.",
+          "evidence": "Nor are trucks free to trade wherever they please."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph F",
+          "answer": ["ii"],
+          "explanation": "The first sentence of paragraph F gives its main idea: successful trucks 'move' less. The rest of the paragraph supports it with food parks where trucks gather 'every day on the same patch of unused land' and with owners who use their profits to open a restaurant. The Singapore hawker centres are an example from Asia, not the topic of the whole paragraph.",
+          "evidence": "Curiously, the more successful trucks become, the less they seem to move."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Goodnight had a brand-new wagon built to feed his cowboys.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph B says that 'Rather than build something new', Goodnight bought 'an old army wagon' and adapted it. A second-hand army wagon is the opposite of a brand-new one built for the job. The shelves, drawers and worktop he added may make the statement sound right, but they were fitted to an existing vehicle.",
+          "evidence": "Rather than build something new, he bought an old army wagon and fitted it with shelves, drawers and a hinged worktop"
+        },
+        {
+          "n": 8,
+          "prompt": "After the 2008 crash, people who wanted to start a restaurant found it hard to borrow money.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph C says that in 2008 'banks all but stopped lending to anyone hoping to open a restaurant of their own'. 'All but stopped' means 'almost completely stopped', so borrowing was hard; 'hoping to open a restaurant' is paraphrased as 'wanted to start a restaurant'. The statement agrees with the text.",
+          "evidence": "banks all but stopped lending to anyone hoping to open a restaurant of their own"
+        },
+        {
+          "n": 9,
+          "prompt": "Trucks usually take more money at weekend events than in office districts during the week.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph D mentions both kinds of trading: 'office districts on weekdays, then markets, music festivals and weddings at weekends'. However, it only says that trucks can move between these places; it never compares how much they earn in each. You might guess that festivals are busier, but the text gives no information on this."
+        },
+        {
+          "n": 10,
+          "prompt": "According to Tomás Reyes, serving customers takes up more time than preparing food.",
+          "answer": ["FALSE"],
+          "explanation": "At the end of paragraph D, Reyes says customers see 'four hours of service' but not 'the six hours of chopping beforehand'. Preparing food ('chopping', six hours) therefore takes longer than serving customers ('service', four hours), which is the opposite of the statement. Read numbers carefully: the statement simply reverses the two activities, and the two hours of cleaning are a separate task that does not change the comparison.",
+          "evidence": "'Customers see four hours of service,' says Tomás Reyes, who sells grilled arepas from a converted mobile library. 'They don't see the six hours of chopping beforehand"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the text for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Rules for food trucks",
+        "text": "In most places a food truck cannot trade without a licence, and it is checked to the same standard as a restaurant kitchen. Many local authorities also insist that it works from an approved base, where it is cleaned at the end of the day and filled with [[11]] for the following day's trading. There are limits on location as well. A truck may be allowed to stay in one spot for only a few hours, and some cities keep trucks away from a [[12]], although this rule does not usually apply in the holidays. Restaurant owners often object to trucks parking near them, but truck owners claim that extra competition benefits [[13]]."
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": ["ingredients"],
+          "explanation": "Paragraph E describes the base kitchen, where each evening the truck is 'cleaned, emptied of waste water and restocked with ingredients for the next day'. 'Filled with' paraphrases 'restocked with'. 'Water' is the trap in the same sentence: the waste water is taken out of the truck, not loaded into it.",
+          "evidence": "restocked with ingredients for the next day"
+        },
+        {
+          "n": 12,
+          "answer": ["school"],
+          "explanation": "Paragraph E says some cities forbid trucks to park near 'a school, although in most cases this applies only during term time'. If a rule applies only in term time, it does not usually apply in the holidays. 'Restaurant' is tempting because several cities also keep trucks away from restaurant entrances, but the text gives no holiday exception for that rule.",
+          "evidence": "some cities forbid trucks to park within a set distance of a school, although in most cases this applies only during term time"
+        },
+        {
+          "n": 13,
+          "answer": ["customers"],
+          "explanation": "Near the end of paragraph E, 'Truck owners reply that competition is good for customers'. 'Claim' paraphrases 'reply', and 'benefits' paraphrases 'is good for'. 'People' appears in the next part of the sentence, but it belongs to a different argument (a busy truck draws people into a street), not to the point about competition.",
+          "evidence": "Truck owners reply that competition is good for customers"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "lay-by", "meaning": "(British English) an area at the side of a main road where vehicles can stop for a short time" },
+    { "term": "chuck wagon", "meaning": "a wagon carrying food and cooking equipment for people working outdoors, especially cowboys in the American West" },
+    { "term": "arepa", "meaning": "a round, flat bread made from maize flour, popular in Colombia and Venezuela" },
+    { "term": "commissary", "meaning": "in the food business, a shared kitchen where mobile food sellers prepare and store food and clean their vehicles" },
+    { "term": "hawker centre", "meaning": "(in Singapore and Malaysia) a large covered area with many small stalls selling cheap cooked food" }
+  ]
+}

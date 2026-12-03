@@ -1,0 +1,147 @@
+{
+  "kind": "listening",
+  "id": "ls-t02-p1",
+  "test": 2,
+  "part": 1,
+  "title": "Looking for a flat to rent",
+  "blurb": "A man who is moving for a new job calls in at a letting agency, explains what he needs and arranges to view two flats.",
+  "topic": "housing",
+  "scenario": "You will hear a conversation between a man who wants to rent a flat and an agent at a letting agency.",
+  "speakers": [
+    { "id": "A", "name": "Kiri Thompson", "role": "Agent at the letting agency", "gender": "female", "accent": "new-zealand" },
+    { "id": "B", "name": "Rohan", "role": "Customer looking for a flat", "gender": "male", "accent": "british" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Good morning, and welcome to Kingsmead Lettings. I'm Kiri. Have a seat. What can I do for you?" },
+    { "speaker": "B", "text": "Hi. I'm starting a new job at the hospital here next month, so I need somewhere to rent. I saw a few flats on your website, and I thought I'd come in and ask about them." },
+    { "speaker": "A", "text": "Good idea. It's always easier to talk it through face to face. Let me open a new enquiry form. So, what sort of place are you after?" },
+    { "speaker": "B", "text": "Well, I'd been thinking of a studio, to keep the cost down. But I've got hundreds of books and a big desk, so I can't really fit everything in one room. A one-bedroom flat, I think." },
+    { "speaker": "A", "text": "One bedroom. Right. And could I take your name?" },
+    { "speaker": "B", "text": "Yes, it's Rohan Malhotra." },
+    { "speaker": "A", "text": "Thanks, Rohan. Could you spell the surname for me?" },
+    { "speaker": "B", "text": "Sure. It's M-A-L-H-O-T-R-A. There's an H after the L, though people are always leaving it out." },
+    { "speaker": "A", "text": "I'll make sure we don't. And what's the best number to reach you on?" },
+    { "speaker": "B", "text": "My mobile. It's oh seven seven double oh, nine double oh, three six two. No, sorry, I've only had this phone a fortnight and I keep getting the end wrong. It's three two six." },
+    { "speaker": "A", "text": "So that's nine double oh, three two six. Got it. Now, when are you hoping to move in?" },
+    { "speaker": "B", "text": "Well, I have to be out of my current place by the 28th of March, and I was planning to move that same weekend. But the friend who's lending me his van is only free the weekend before, so it'll have to be the 21st." },
+    { "speaker": "A", "text": "The 21st. That's just over three weeks away, which shouldn't be a problem. And what's your budget? I think you can enter a figure on the website." },
+    { "speaker": "B", "text": "You can, and I put £850 a month as my maximum. But looking at what's actually available at the moment, I don't think that's realistic, so I can go up to £900. I'd rather not go beyond that, though." },
+    { "speaker": "A", "text": "Okay, that gives us a bit more to work with. Is there anything the flat absolutely must have? Parking, for instance, or a garden?" },
+    { "speaker": "B", "text": "Parking doesn't matter, because I sold my car last year. A garden would be lovely, but I can manage without one. The one thing I really do want is a bath. The house I'm in now only has a shower, and after a long shift on my feet, I miss having a proper soak." },
+    { "speaker": "A", "text": "Fair enough. I'd be exactly the same. And which part of town? I'm guessing you'd like to be near the hospital, if that's where you'll be working." },
+    { "speaker": "B", "text": "That was my first thought. But the hospital's right out on the edge of town, and I've been told there's a staff bus that leaves from the station every twenty minutes. So I'd much rather be close to the station." },
+    { "speaker": "A", "text": "That makes sense. Let me see what comes up. Okay, I've got two that could suit you, and you'll be glad to hear they both have a bath. The first is in a building called Tannery Court, about five minutes' walk from the station. It's on the third floor." },
+    { "speaker": "B", "text": "And how much is that one?" },
+    { "speaker": "A", "text": "It's £895 a month. Oh, hang on, that's the old listing. The landlord brought it down last week, so it's now £875, and that includes your water bill." },
+    { "speaker": "B", "text": "That's within my limit, then. Does it have any outside space?" },
+    { "speaker": "A", "text": "There's no garden, I'm afraid, being three floors up. But it does have a balcony, which looks out over the river. It gets the sun in the evening, and the last tenant even grew tomatoes out there." },
+    { "speaker": "B", "text": "Oh, I like the sound of that. Is there a catch?" },
+    { "speaker": "A", "text": "Only that the building doesn't have a lift. So you'd be carrying your shopping, and all those books, up three flights of stairs." },
+    { "speaker": "B", "text": "I'm sure I'd cope. It would keep me fit. What about the other one?" },
+    { "speaker": "A", "text": "The other one's on Alder Road, and it's the ground floor of a converted house. It's a little further out, about twelve minutes from the station on foot, and the rent is £820 a month. The big selling point is the kitchen, which was completely refitted in January, so everything in it is brand new." },
+    { "speaker": "B", "text": "That sounds good. I looked at Alder Road on the map, though, and it runs right beside the railway line. Don't the trains keep people awake?" },
+    { "speaker": "A", "text": "You'd think so, but the line sits down in a deep cutting, so you honestly can't hear the trains at all. What you do notice, I'm afraid, is the traffic. The living room faces the street, and it's fairly constant in there during the day. The bedroom's at the back, though, so the nights are quiet." },
+    { "speaker": "B", "text": "Hmm. I'd have to hear that for myself. Could I have a look at both of them?" },
+    { "speaker": "A", "text": "Of course. I'm doing viewings this Saturday morning. Could you manage 9:30 at Tannery Court?" },
+    { "speaker": "B", "text": "Yes, 9:30 is fine." },
+    { "speaker": "A", "text": "Great. Then we could go on to Alder Road for 10:15. Oh, no, sorry, I've already got another client booked in then. Could you do 10:45 instead?" },
+    { "speaker": "B", "text": "That works even better, actually. It means I'll have time to walk from one to the other and get a feel for the neighbourhood." },
+    { "speaker": "A", "text": "Lovely. I'll meet you outside the front door each time. And if you think you might want to go ahead with either flat, do bring some photo ID on Saturday, like a passport or a driving licence." },
+    { "speaker": "B", "text": "No problem. I'll bring my passport." },
+    { "speaker": "A", "text": "Perfect. I'll text you the two addresses this afternoon, with the postcodes, so you can find them easily." },
+    { "speaker": "B", "text": "Brilliant. Thanks very much for your help, Kiri." },
+    { "speaker": "A", "text": "You're welcome, Rohan. See you on Saturday." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Kingsmead Lettings: New Enquiry",
+        "text": "# Customer\nName: Rohan [[1]]\nMobile: [[2]]\nNew job: at the hospital\n# What he is looking for\nType of property: one-bedroom flat\nPlans to move in on: [[3]] March\nMaximum rent: £[[4]] per month\nMust have: a [[5]] (parking not needed)\nPreferred location: near the [[6]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["Malhotra"],
+          "explanation": "Rohan says his surname and then spells it one letter at a time: M-A-L-H-O-T-R-A. He points out the H after the L because people often leave it out, so do not write 'Malotra'. When a name is spelt out in Part 1, write down each letter as you hear it instead of guessing from the sound.",
+          "evidence": "It's M-A-L-H-O-T-R-A."
+        },
+        {
+          "n": 2,
+          "answer": ["07700 900326", "07700900326", "07700 900 326"],
+          "explanation": "Rohan gets the end of his own number wrong the first time ('three six two') and then corrects himself: 'It's three two six'. Kiri repeats the correct ending straight afterwards. Remember that 'oh' is 0 and 'double oh' is 00, and keep listening after a number in case the speaker changes it.",
+          "evidence": "It's oh seven seven double oh, nine double oh, three six two. No, sorry, I've only had this phone a fortnight and I keep getting the end wrong. It's three two six."
+        },
+        {
+          "n": 3,
+          "answer": ["21", "21st", "twenty-first"],
+          "explanation": "Two dates in March are mentioned. The 28th is the day Rohan has to leave his current home, and he was planning to move that weekend. However, his friend with the van is only free the weekend before, 'so it'll have to be the 21st'. The word 'But' is the signal that the plan has changed.",
+          "evidence": "so it'll have to be the 21st"
+        },
+        {
+          "n": 4,
+          "answer": ["900", "£900"],
+          "explanation": "£850 is the figure Rohan typed into the website, but he now says it is not realistic and that he 'can go up to £900'. 'Go up to' matches 'Maximum rent' in the notes. He then says he would rather not go beyond that, which confirms 900 as his limit.",
+          "evidence": "so I can go up to £900"
+        },
+        {
+          "n": 5,
+          "answer": ["bath"],
+          "explanation": "Kiri suggests parking or a garden. Rohan has sold his car, and a garden 'would be lovely' but he can manage without one, so neither is essential. 'The one thing I really do want' matches 'Must have' in the notes. The shower is what his present house has, not what he is asking for.",
+          "evidence": "The one thing I really do want is a bath."
+        },
+        {
+          "n": 6,
+          "answer": ["station"],
+          "explanation": "Kiri guesses that he will want to live near the hospital, and Rohan admits that this was his 'first thought'. He then explains that the hospital is on the edge of town and that the staff bus leaves from the station, so that is where he would prefer to be. 'Close to' in the recording becomes 'near' in the notes.",
+          "evidence": "So I'd much rather be close to the station."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "table",
+        "title": "Flats to view",
+        "headers": ["Flat", "Monthly rent", "Advantage", "Disadvantage", "Viewing on Saturday"],
+        "rows": [
+          ["Tannery Court (third floor)", "£[[7]]", "[[8]] overlooking the river", "building has no lift", "9:30"],
+          ["Alder Road (ground floor)", "£820", "new kitchen", "[[9]] can be heard in the living room", "[[10]]"]
+        ]
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": ["875", "£875"],
+          "explanation": "Kiri first reads out £895, then realises she is looking at the old listing. The landlord 'brought it down' (reduced it) last week, so the rent is 'now £875'. Listen for the difference between 'ninety-five' and 'seventy-five', and for 'now', which tells you which figure is current.",
+          "evidence": "so it's now £875"
+        },
+        {
+          "n": 8,
+          "answer": ["balcony"],
+          "explanation": "Rohan asks about outside space. There is 'no garden' because the flat is three floors up, 'but it does have a balcony, which looks out over the river'. 'Looks out over' is paraphrased as 'overlooking' in the table. Garden is the trap: it is only mentioned to say that the flat does not have one.",
+          "evidence": "But it does have a balcony, which looks out over the river."
+        },
+        {
+          "n": 9,
+          "answer": ["traffic"],
+          "explanation": "Rohan expects the railway to be the problem, but Kiri says the line is in a deep cutting, so 'you honestly can't hear the trains at all'. What you 'do notice' in the living room, which faces the street, is the traffic. 'Notice' is paraphrased as 'can be heard' in the table.",
+          "evidence": "What you do notice, I'm afraid, is the traffic."
+        },
+        {
+          "n": 10,
+          "answer": ["10.45", "10.45 am", "10:45am"],
+          "explanation": "The 9:30 viewing at Tannery Court is already printed in the table. For Alder Road, Kiri suggests 10:15 but then remembers that she has another client booked in at that time, so she offers 10:45 'instead' and Rohan accepts. The first time is withdrawn, so wait for the one both speakers agree on.",
+          "evidence": "Could you do 10:45 instead?"
+        }
+      ]
+    }
+  ]
+}

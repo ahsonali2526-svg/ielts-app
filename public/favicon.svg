@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Cloud Nine favicon: the app mark simplified for 16-32 px (bigger Nimbus, bolder face, sun without halo). -->
+  <defs>
+    <linearGradient id="t" x1=".1" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#9d8fff"/>
+      <stop offset=".55" stop-color="#6d5ef5"/>
+      <stop offset="1" stop-color="#4a39d6"/>
+    </linearGradient>
+    <radialGradient id="s" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#fff3b8"/>
+      <stop offset="1" stop-color="#fbb024"/>
+    </radialGradient>
+    <clipPath id="b"><path d="M36 98A24 24 0 0 1 28 51.4A27 27 0 0 1 78.2 36.2A19 19 0 0 1 100 56.1A24 24 0 0 1 84 98Z"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#t)"/>
+  <circle cx="46" cy="18.5" r="10.5" fill="url(#s)"/>
+  <g transform="translate(-1.6 1.6) scale(.56)">
+    <g clip-path="url(#b)">
+      <path d="M36 98A24 24 0 0 1 28 51.4A27 27 0 0 1 78.2 36.2A19 19 0 0 1 100 56.1A24 24 0 0 1 84 98Z" fill="#c9cfff"/>
+      <path d="M36 98A24 24 0 0 1 28 51.4A27 27 0 0 1 78.2 36.2A19 19 0 0 1 100 56.1A24 24 0 0 1 84 98Z" fill="#fff" transform="translate(-2.6 -6)"/>
+    </g>
+    <ellipse cx="45.5" cy="71" rx="6.6" ry="8" fill="#2a2466"/>
+    <ellipse cx="74.5" cy="71" rx="6.6" ry="8" fill="#2a2466"/>
+    <circle cx="43.4" cy="68" r="2.6" fill="#fff"/>
+    <circle cx="72.4" cy="68" r="2.6" fill="#fff"/>
+    <path d="M53.6 80Q60 87.4 66.4 80" fill="none" stroke="#2a2466" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="33.6" cy="82" rx="6.4" ry="4" fill="#fb7185" opacity=".7"/>
+    <ellipse cx="86.4" cy="82" rx="6.4" ry="4" fill="#fb7185" opacity=".7"/>
+  </g>
+</svg>

@@ -1,0 +1,402 @@
+{
+  "kind": "speaking-part1",
+  "id": "part1-02",
+  "items": [
+    {
+      "id": "p1-weather",
+      "topic": "Weather",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "What's the weather usually like where you live?",
+          "sample": "It's a climate of extremes, really. I live in Almaty, in the south-east of Kazakhstan, where the summers are hot and dry and in winter it regularly drops well below freezing. We get proper snow from about November to March. The good thing is that there are four very distinct seasons, so you never have time to get bored with one kind of weather.",
+          "tip": "Open with a short summary ('a climate of extremes'), then give two or three concrete details. Nobody expects exact temperatures."
+        },
+        {
+          "q": "What kind of weather do you like best?",
+          "sample": "Crisp, sunny winter days, without a doubt. When it's snowed overnight and the sky's completely clear the next morning, the mountains behind the city look incredible. I don't mind the cold as long as I'm wrapped up warm. What I can't stand is that grey, slushy weather in between, when the snow's half melted and everything looks dirty."
+        },
+        {
+          "q": "Does the weather ever affect your mood?",
+          "sample": "More than I'd like to admit. By February I've usually had enough of the short days, and I notice I'm more tired and a bit short-tempered. Then the first warm weekend in April comes along and the whole city seems to cheer up overnight. People pour into the parks, and suddenly I've got the energy to see friends again.",
+          "tip": "'More than I'd like to admit' is a natural way of saying 'yes, a lot'. After that, a before-and-after contrast (February, then April) gives you an easy structure."
+        },
+        {
+          "q": "Did you like the same kind of weather when you were a child?",
+          "sample": "Pretty much, yes, although for different reasons. As a kid, a heavy snowfall meant sledging down the hill behind our block of flats until it got dark, and occasionally a day off school. Summer I liked less, funnily enough. We were always sent to my grandparents' village, where it was baking hot and there wasn't much to do."
+        },
+        {
+          "q": "Would you like to live somewhere with a very different climate?",
+          "sample": "For a year or two, maybe, just to see what it's like. I've always been curious about living somewhere tropical, where you could swim in the sea in January. I suspect I'd miss the change of seasons before long, though. A winter without any snow wouldn't feel like a real winter to me.",
+          "tip": "You don't have to give a plain yes or no. 'For a year or two, maybe' accepts the idea with a limit, and 'I suspect I'd ...' adds a doubt without sounding negative."
+        }
+      ],
+      "vocabulary": [
+        { "term": "a climate of extremes", "meaning": "weather that is very hot at one time of year and very cold at another" },
+        { "term": "drop below freezing", "meaning": "(of the temperature) to fall to less than zero degrees Celsius: 'In winter it regularly drops well below freezing.'" },
+        { "term": "wrapped up warm", "meaning": "wearing plenty of warm clothes: 'I don't mind the cold as long as I'm wrapped up warm.'" },
+        { "term": "can't stand", "meaning": "to dislike something very strongly" },
+        { "term": "have had enough of something", "meaning": "to be tired of something and want it to end: 'By February I've usually had enough of the short days.'" },
+        { "term": "cheer up", "meaning": "to become happier and more lively" },
+        { "term": "baking hot", "meaning": "(informal) extremely hot" },
+        { "term": "before long", "meaning": "soon; after a fairly short time: 'I'd miss the change of seasons before long.'" }
+      ]
+    },
+    {
+      "id": "p1-music",
+      "topic": "Music",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "What kind of music do you listen to?",
+          "sample": "A bit of everything, but mostly rock sung in Spanish and some older salsa that I picked up from my parents. People assume everyone from Medellín is into reggaeton, and it's true that you hear it on every corner, but it's never really been my thing. I'd much rather put on something with loud guitars and a tune I can hum.",
+          "tip": "Avoid 'I like all kinds of music' on its own. Name one or two styles and say where the taste came from."
+        },
+        {
+          "q": "When do you usually listen to music?",
+          "sample": "Mainly when I'm on the move. I've got about forty minutes on the metro each way, so the headphones go in as soon as I leave the house. I also have something playing quietly while I cook. The one time I can't listen is when I'm working, because if there are lyrics I find myself singing along instead of concentrating."
+        },
+        {
+          "q": "Have you ever learned to play a musical instrument?",
+          "sample": "I had a go at the guitar when I was about fourteen. A cousin showed me a few chords and I practised for a whole summer, but I never got beyond three or four simple songs. I've still got the guitar, though, and every so often I dust it off. My neighbours probably wish I wouldn't.",
+          "tip": "After 'Have you ever ...?', switch to the past simple as soon as you give details: 'I had a go ...', 'A cousin showed me ...'."
+        },
+        {
+          "q": "Has your taste in music changed since you were younger?",
+          "sample": "Not as much as you'd think. As a teenager I was obsessed with a couple of very loud rock bands, and I still know every word of their albums. What's changed is that I've become more open-minded. I used to turn my nose up at my dad's salsa records, whereas now they're the first thing I put on when friends come round.",
+          "tip": "'I used to ..., whereas now ...' is a neat pattern for any then-and-now question."
+        },
+        {
+          "q": "Would you rather go to a concert or listen to music at home?",
+          "sample": "A concert, every time, if I've got the choice. Even an average band sounds exciting when you're standing a few metres from the stage and the whole crowd's singing. Tickets have got so expensive lately that, realistically, I only go to two or three concerts a year. The rest of the time it's just me and my headphones."
+        }
+      ],
+      "vocabulary": [
+        { "term": "pick something up from someone", "meaning": "to learn something or start to like it without being taught, just by being around another person: 'salsa that I picked up from my parents'" },
+        { "term": "not my thing", "meaning": "(informal) not something that I enjoy or am interested in: 'It's never really been my thing.'" },
+        { "term": "on the move", "meaning": "travelling from one place to another" },
+        { "term": "sing along", "meaning": "to sing together with a song that is playing" },
+        { "term": "come round", "meaning": "(British, informal) to visit someone at their home: 'They're the first thing I put on when friends come round.'" },
+        { "term": "dust something off", "meaning": "to start using something again after leaving it untouched for a long time" },
+        { "term": "be obsessed with", "meaning": "to be so interested in something that you think about it nearly all the time" },
+        { "term": "turn your nose up at something", "meaning": "to reject something because you think it is not good enough for you" }
+      ]
+    },
+    {
+      "id": "p1-reading",
+      "topic": "Reading and books",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "Do you enjoy reading?",
+          "sample": "I do, very much. I'm the sort of person who gets twitchy if there isn't a book on the bedside table. I mostly read for half an hour or so before I go to sleep. It's the one thing that properly switches my brain off after a day of staring at spreadsheets."
+        },
+        {
+          "q": "What kind of books do you like to read?",
+          "sample": "Crime novels are my weakness, especially the slow, atmospheric kind set in small towns where everybody's hiding something. Every now and then I'll pick up some popular science as well, just to feel I'm learning something. I've never got on with fantasy, though. Once there's a map and a dragon on the first page, I'm afraid you've lost me.",
+          "tip": "Say what you don't read as well as what you do. The contrast gives you more to say and room for a little humour."
+        },
+        {
+          "q": "Did you read much when you were a child?",
+          "sample": "Constantly. My grandmother was a librarian in Kraków, so I spent a lot of afternoons at a corner table in the children's section while she worked. I raced through adventure stories, usually ones about children solving mysteries without any help from adults. I suppose that's where my taste for crime fiction comes from."
+        },
+        {
+          "q": "Do you prefer printed books or reading on a screen?",
+          "sample": "Printed, if I'm at home. I like the feel of a real book, and I seem to remember the story better when I can see how far through it I am. Having said that, I gave in and bought an e-reader a couple of years ago for travelling. It's hard to argue with thirty novels in something lighter than a single paperback.",
+          "tip": "'Having said that' lets you add the other side of a preference without sounding as if you've changed your mind."
+        },
+        {
+          "q": "Are there any books you'd like to read in the future?",
+          "sample": "Plenty. There's a pile by my bed that never seems to get any smaller. The one I keep putting off is a classic Polish novel from the nineteenth century, which I was supposed to read at school and only pretended to. It's about nine hundred pages long, so I'm saving it for a holiday when I've got nothing else to do."
+        }
+      ],
+      "vocabulary": [
+        { "term": "get twitchy", "meaning": "(informal) to become nervous and unable to relax" },
+        { "term": "switch your brain off", "meaning": "to stop thinking about work or problems so that you can relax" },
+        { "term": "be someone's weakness", "meaning": "to be something that a person likes very much and finds hard to resist: 'Crime novels are my weakness.'" },
+        { "term": "not get on with something", "meaning": "to be unable to enjoy something or feel comfortable with it: 'I've never got on with fantasy.'" },
+        { "term": "you've lost me", "meaning": "said when you can no longer follow something or have stopped being interested in it" },
+        { "term": "race through (a book)", "meaning": "to read or finish something very quickly" },
+        { "term": "give in", "meaning": "to finally agree to do something that you did not want to do at first: 'I gave in and bought an e-reader.'" },
+        { "term": "put something off", "meaning": "to delay doing something until a later time" }
+      ]
+    },
+    {
+      "id": "p1-sleep",
+      "topic": "Sleep",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "How many hours of sleep do you usually get?",
+          "sample": "It varies a lot, because I'm a nurse and I work shifts. After a day shift I get a solid seven hours, which is about right for me. Night shifts are a different matter. I get home at eight in the morning and I'm lucky if I manage five, what with the heat and the neighbours' cockerels.",
+          "tip": "If the honest answer is 'it varies', say what it depends on and describe both situations. That gives a fuller answer than inventing one neat number."
+        },
+        {
+          "q": "Do you find it easy to fall asleep?",
+          "sample": "Usually, yes. I'm on my feet for most of the day, so I tend to drop off within minutes of lying down. The exception is when something's gone wrong at work. Then I lie there going over it again and again until I give up and make myself a hot drink."
+        },
+        {
+          "q": "Do you ever take a nap during the day?",
+          "sample": "Whenever I get the chance, to be honest. Before a night shift I'll have an hour or so in the afternoon with the fan on and the curtains closed, and it makes a huge difference. The secret is setting an alarm. If I sleep any longer than that, I wake up groggy and feel worse than I did before.",
+          "tip": "'Whenever I get the chance' answers a 'Do you ever ...?' question more naturally than 'Yes, I do'. Then say when, for how long and what difference it makes."
+        },
+        {
+          "q": "Did you sleep more when you were younger?",
+          "sample": "Far more. As a student in Cebu I could sleep until noon on a Saturday without the slightest guilt, and nothing would wake me, not even a thunderstorm. These days I'm a much lighter sleeper. A dog barking down the street is enough to wake me, and once I'm awake my brain starts making lists, so a long lie-in is a thing of the past."
+        },
+        {
+          "q": "Is there anything you'd like to change about your sleeping habits?",
+          "sample": "I'd love to stop looking at my phone in bed. I tell myself I'm just checking tomorrow's rota, and forty minutes later I'm still watching cooking videos. I've started leaving it to charge in the kitchen, which works when I stick to it. Ideally I'd go to bed at the same time every night, but shift work makes that impossible.",
+          "tip": "Admitting a small bad habit makes an answer sound real. Notice 'I'd love to stop ...' for the wish and 'I've started ...' for what is already changing."
+        }
+      ],
+      "vocabulary": [
+        { "term": "work shifts", "meaning": "to work at different times of the day or night on different days, instead of fixed office hours" },
+        { "term": "what with", "meaning": "(informal) used to introduce the reasons for a situation: 'what with the heat and the neighbours' cockerels'" },
+        { "term": "drop off", "meaning": "(informal) to fall asleep: 'I tend to drop off within minutes of lying down.'" },
+        { "term": "go over something", "meaning": "to think about or examine something carefully, often more than once: 'I lie there going over it again and again.'" },
+        { "term": "wake up groggy", "meaning": "to wake feeling weak, slow and unable to think clearly: 'If I sleep any longer than that, I wake up groggy.'" },
+        { "term": "a light sleeper", "meaning": "a person who is woken very easily by noise or movement: 'These days I'm a much lighter sleeper.'" },
+        { "term": "a lie-in", "meaning": "(British) a morning when you stay in bed later than usual" },
+        { "term": "a thing of the past", "meaning": "something that no longer happens or exists" }
+      ]
+    },
+    {
+      "id": "p1-public-transport",
+      "topic": "Public transport",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "How often do you use public transport?",
+          "sample": "Every working day. I live in a suburb south of Jakarta and my office is right in the centre, so I take the commuter train in and out. It's about fifty minutes door to door, which sounds like a lot, but the same journey by car can easily take two hours. At weekends I hardly ever use it."
+        },
+        {
+          "q": "What's public transport like where you live?",
+          "sample": "It's improved enormously, but it's still a mixed picture. The newer lines are clean, air-conditioned and surprisingly punctual. The trouble is getting to the station in the first place. There's no bus from my street, so I take a motorbike taxi for the first ten minutes, and that's no fun at all when it's pouring with rain.",
+          "tip": "One good point, one problem and a personal example: that simple shape gives you a balanced answer of just the right length."
+        },
+        {
+          "q": "Do you prefer travelling by bus or by train?",
+          "sample": "By train, definitely. A bus gets stuck in the same jams as everybody else, whereas the train just sails past them. I can also read on a train without feeling sick, so the commute has become my main reading time. The one thing the bus has got going for it is that you're more likely to get a seat.",
+          "tip": "Give your choice first, then compare with 'whereas'. Ending with one point for the other side shows you can weigh things up."
+        },
+        {
+          "q": "Did you use public transport much when you were a child?",
+          "sample": "Not really, no. I grew up in a small town in Central Java where everything was within cycling distance, so I went to school by bike, and my parents had a motorbike for longer trips. I think the first time I took a train on my own was when I left for university. I remember being terrified of missing my stop."
+        },
+        {
+          "q": "Do you think you'll use public transport more in the future?",
+          "sample": "I expect so. They're building a new line at the moment, and one of the stations should be within walking distance of my house in a couple of years. If that happens, I won't need the motorbike taxi any more. I can't see myself ever buying a car, anyway. Parking in the centre costs a fortune, and I'd only be sitting in traffic.",
+          "tip": "Notice how the certainty changes: 'I expect so' (probable), 'should be' (expected), 'If that happens, I won't ...' (certain on one condition), 'I can't see myself ...' (very unlikely)."
+        }
+      ],
+      "vocabulary": [
+        { "term": "door to door", "meaning": "from the place where you start to the place where you finish, counting every part of the journey" },
+        { "term": "a mixed picture", "meaning": "a situation that has both good and bad sides" },
+        { "term": "pouring with rain", "meaning": "raining very heavily" },
+        { "term": "get stuck in a jam", "meaning": "to be unable to move forward because there is too much traffic on the road" },
+        { "term": "sail past", "meaning": "to move past something quickly and without any difficulty" },
+        { "term": "have something going for it", "meaning": "(informal) to have a particular advantage or good quality: 'The one thing the bus has got going for it is that you're more likely to get a seat.'" },
+        { "term": "within walking distance", "meaning": "near enough to reach comfortably on foot" },
+        { "term": "cost a fortune", "meaning": "(informal) to be very expensive" }
+      ]
+    },
+    {
+      "id": "p1-shopping",
+      "topic": "Shopping",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "Do you enjoy shopping?",
+          "sample": "It depends what for. I could happily spend a whole morning in a food market, picking out vegetables and chatting to the stallholders. Shopping for clothes, on the other hand, wears me out. It's the crowds, the loud music and the bright lights, and after about an hour all I want is to sit down with a cup of tea."
+        },
+        {
+          "q": "Do you prefer shopping online or in shops?",
+          "sample": "Online for most things, I have to say. In Chengdu you can order something on your phone at breakfast and have it delivered to your building by the evening, so it's hard to justify a trip into town. The exception is shoes. I've sent back too many pairs that didn't fit, so now I insist on trying them on first.",
+          "tip": "State your general preference, then give one exception. Exceptions sound honest and hand you an easy extra sentence or two."
+        },
+        {
+          "q": "What was the last thing you bought for yourself?",
+          "sample": "A pair of noise-cancelling headphones, about two weeks ago. I'd been in two minds about them for months because they weren't cheap, but then my flatmate started learning the violin, and suddenly they felt like money well spent. I compared prices for days before I finally went for a pair that was on special offer.",
+          "tip": "Use the past simple for the purchase itself and the past perfect for the background: 'I'd been in two minds about them for months.'"
+        },
+        {
+          "q": "Have your shopping habits changed over the last few years?",
+          "sample": "Quite a bit. When I first started earning, I'd buy things on impulse, especially during the big online sales, and half of them ended up at the back of a cupboard. I'm a lot more careful now. If I see something I like, I leave it in my basket for a few days, and usually the urge has passed by then."
+        },
+        {
+          "q": "Are you planning to buy anything special soon?",
+          "sample": "Yes, I've got my eye on a decent bicycle. I've been using shared bikes to get to work, but they're often in poor condition, and I'd like one that actually fits me. This time I'm going to a proper bike shop rather than ordering online, because I want someone who knows what they're talking about to set it up for me."
+        }
+      ],
+      "vocabulary": [
+        { "term": "wear someone out", "meaning": "to make someone feel very tired: 'Shopping for clothes, on the other hand, wears me out.'" },
+        { "term": "hard to justify", "meaning": "difficult to give a good reason for: 'It's hard to justify a trip into town.'" },
+        { "term": "send something back", "meaning": "to return something you have bought because it is faulty or not what you wanted" },
+        { "term": "be in two minds about something", "meaning": "to be unable to decide whether or not to do something" },
+        { "term": "money well spent", "meaning": "money used on something that turns out to be worth the price" },
+        { "term": "on special offer", "meaning": "being sold at a lower price than usual for a short time" },
+        { "term": "on impulse", "meaning": "suddenly, without planning or thinking carefully first: 'I'd buy things on impulse.'" },
+        { "term": "have your eye on something", "meaning": "to have noticed something that you want and hope to get soon: 'I've got my eye on a decent bicycle.'" }
+      ]
+    },
+    {
+      "id": "p1-food",
+      "topic": "Food and cooking",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "What kind of food do you like most?",
+          "sample": "Anything with a bit of heat in it, basically. I grew up in Lahore, which a lot of Pakistanis think of as the country's food capital, so I was spoilt from an early age. If I had to pick one dish, it'd be my mother's chicken karahi, which is cooked quickly in a deep pan with tomatoes, ginger and green chillies. Nothing else comes close.",
+          "tip": "If you mention a local dish, describe it in a few plain words so that the examiner can picture it. You are being tested on your English, not on your cooking."
+        },
+        {
+          "q": "Do you enjoy cooking?",
+          "sample": "I've come to enjoy it, yes. I didn't cook at all until I moved away for university and realised I couldn't live on takeaways forever. Now it's how I wind down after lectures. There's something very satisfying about chopping onions with the radio on, and my housemates certainly don't complain when there's a pot of something on the stove."
+        },
+        {
+          "q": "Who did most of the cooking in your family when you were a child?",
+          "sample": "My mother, mostly, with my grandmother supervising from a chair in the corner. My father only ever made breakfast on Sundays, though he was very proud of his omelettes. I wasn't allowed anywhere near the stove myself. My job was to lay the table and to run to the shop whenever we were out of coriander.",
+          "tip": "Family questions are easy to extend: give each person one small detail. 'Only ever' and 'whenever' show that these were regular habits."
+        },
+        {
+          "q": "Do you prefer eating at home or eating out?",
+          "sample": "At home, on the whole. Restaurant food's fine as a treat, but it tends to be heavier and oilier than what I'd make myself, and it soon adds up on a student budget. That said, I'd never turn down an invitation. Eating out is really about the company, isn't it? I don't much care what's on the plate if the conversation's good.",
+          "tip": "A question tag such as 'isn't it?' makes you sound relaxed and conversational. Use one occasionally, not in every answer."
+        },
+        {
+          "q": "What would you like to learn to cook in the future?",
+          "sample": "Biryani, done properly. I can manage a rough version, but the real thing is layered and steamed very slowly, and getting the rice exactly right takes years of practice. My grandmother has promised to teach me next time I'm home for the holidays. She never writes anything down, so I'm going to have to watch closely and take notes."
+        }
+      ],
+      "vocabulary": [
+        { "term": "be spoilt", "meaning": "to be lucky enough to have had so much of something very good that you now expect it: 'I was spoilt from an early age.'" },
+        { "term": "nothing comes close", "meaning": "nothing else is nearly as good" },
+        { "term": "live on (takeaways)", "meaning": "to eat only, or mainly, one kind of food" },
+        { "term": "wind down", "meaning": "to relax gradually after work or a busy period" },
+        { "term": "lay the table", "meaning": "(British) to put plates, glasses, knives and forks on the table before a meal" },
+        { "term": "it adds up", "meaning": "used to say that small amounts gradually become a large total: 'It soon adds up on a student budget.'" },
+        { "term": "turn down (an invitation)", "meaning": "to say no to an offer or an invitation" },
+        { "term": "the real thing", "meaning": "the genuine, original version of something, not a simpler or cheaper copy" }
+      ]
+    },
+    {
+      "id": "p1-sport",
+      "topic": "Sport and exercise",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "Do you do any sport or exercise?",
+          "sample": "Yes, a fair bit, though not as much as I should. I play five-a-side football with some colleagues every Tuesday evening, and I try to get to the gym twice a week as well. In Riyadh it's too hot to exercise outside for much of the year, so nearly everything happens indoors or after dark.",
+          "tip": "Cover what you do, how often and who with. One detail that is particular to where you live makes the answer yours."
+        },
+        {
+          "q": "Did you enjoy sport when you were at school?",
+          "sample": "I loved it. PE was easily the best lesson of the week, mainly because it meant an hour of football instead of sitting at a desk. I wasn't especially talented, mind you. I usually got put in goal because nobody else wanted to, but I was just happy to be on the pitch."
+        },
+        {
+          "q": "Would you rather exercise on your own or with other people?",
+          "sample": "With other people, without question. On my own I give up far too easily. I'll tell myself twenty minutes on the treadmill is plenty and head for the showers. When there's a team relying on me, I can't just walk off, so I end up running for a full hour without really noticing. A bit of friendly competition helps too.",
+          "tip": "Explain a preference by setting the two situations side by side: 'On my own I ...', 'When there's a team ...'. You don't need any fancier linking than that."
+        },
+        {
+          "q": "Do you like watching sport?",
+          "sample": "Football, yes, I'm hooked. I follow one of the local clubs, and if there's a big match on, my brothers and I all pile onto the sofa at my parents' place to watch it. Other sports just don't hold my attention in the same way. I tried watching a tennis final once and I'd lost interest by the second set."
+        },
+        {
+          "q": "Is there a sport you'd like to try in the future?",
+          "sample": "I'd quite like to take up swimming properly. I can stay afloat, but my technique's terrible and I'm out of breath after two lengths. A friend of mine swims every morning before work and swears it's the best thing he's ever done for his back. There's a pool near my office, so I've really run out of excuses."
+        }
+      ],
+      "vocabulary": [
+        { "term": "five-a-side (football)", "meaning": "a kind of football played on a small pitch by two teams of five players" },
+        { "term": "mind you", "meaning": "(informal) used to add a comment that limits what you have just said: 'I wasn't especially talented, mind you.'" },
+        { "term": "friendly competition", "meaning": "a situation in which people try to do better than each other in an enjoyable, good-natured way" },
+        { "term": "be hooked", "meaning": "(informal) to enjoy something so much that you keep wanting more of it" },
+        { "term": "hold your attention", "meaning": "to keep you interested: 'Other sports just don't hold my attention.'" },
+        { "term": "take up (a sport)", "meaning": "to start doing an activity regularly" },
+        { "term": "out of breath", "meaning": "breathing fast and with difficulty after exercise" },
+        { "term": "run out of excuses", "meaning": "to have no reasons left for not doing something" }
+      ]
+    },
+    {
+      "id": "p1-mobile-phones",
+      "topic": "Mobile phones",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "How often do you use your mobile phone?",
+          "sample": "Far too often, probably. It's the first thing I reach for in the morning and the last thing I put down at night. In my defence, a lot of that is work. I run a small tailoring business in Accra, and my customers send me their measurements, photos of styles they like and even their payments, all through my phone.",
+          "tip": "'In my defence' is a light, natural way to justify a habit. Follow it with a concrete reason, not just 'because it's useful'."
+        },
+        {
+          "q": "Do you prefer making calls or sending messages?",
+          "sample": "Messages for anything practical, calls for anything personal. If I'm confirming a fitting or a price, I want it in writing so that nobody can argue later. But I'd never text my mother when I could ring her. She says she can tell from my voice whether I've been eating properly, and I wouldn't be surprised if she really can."
+        },
+        {
+          "q": "When did you get your first mobile phone?",
+          "sample": "When I was sixteen, I think. It was a hand-me-down from my older brother, a chunky little thing with buttons and a cracked screen. All it could do was call, text and play one very basic game, but to me it was the height of sophistication. The battery lasted nearly a week, which is more than I can say for my current one.",
+          "tip": "Bring an object to life with two or three quick details, then link it to the present with a comparison."
+        },
+        {
+          "q": "Is there anything you dislike about mobile phones?",
+          "sample": "What gets on my nerves is people being glued to them when you're out for a meal. You've made the effort to meet up, and then half the table are scrolling through messages instead of talking. I'm guilty of it myself now and then, which is why these days I try to leave mine in my bag when I'm out with friends."
+        },
+        {
+          "q": "Do you think you could manage without your phone for a week?",
+          "sample": "I'd survive, but it wouldn't be easy, mostly for work reasons, since the orders would simply stop coming in. On a personal level, though, I'd probably cope better than you'd think. I went without it for a weekend at my uncle's farm last year, where there's barely any signal, and I slept better than I had in months.",
+          "tip": "'Do you think you could ...?' asks you to imagine a situation, so use 'would' and 'I'd' for the guess. Ending on a real experience ('I went without it for a weekend ...') makes it convincing."
+        }
+      ],
+      "vocabulary": [
+        { "term": "reach for", "meaning": "to stretch out your hand in order to pick something up" },
+        { "term": "in my defence", "meaning": "used before a reason that makes your behaviour seem less bad" },
+        { "term": "in writing", "meaning": "in written form, so that there is a record: 'I want it in writing so that nobody can argue later.'" },
+        { "term": "a hand-me-down", "meaning": "something, such as clothing or a piece of equipment, that an older member of the family used before you" },
+        { "term": "the height of sophistication", "meaning": "the most advanced or stylish thing you can imagine (often said with humour)" },
+        { "term": "get on someone's nerves", "meaning": "(informal) to annoy someone" },
+        { "term": "be glued to", "meaning": "to be looking at a screen with all your attention, so that you notice nothing else" },
+        { "term": "go without", "meaning": "to manage without something that you usually have: 'I went without it for a weekend.'" }
+      ]
+    },
+    {
+      "id": "p1-social-media",
+      "topic": "Social media",
+      "frame": "general",
+      "questions": [
+        {
+          "q": "Do you use social media?",
+          "sample": "Yes, but in a fairly limited way these days. I'm a freelance illustrator in Cairo, so I keep one account purely for posting my work, and that's where most of my commissions come from. For my private life there's just a small group chat with family and a few close friends. I stopped posting holiday photos for strangers a long time ago."
+        },
+        {
+          "q": "How much time do you spend on social media each day?",
+          "sample": "Around an hour, I'd guess, split into lots of small chunks. I check my work account over coffee, again at lunch and once more in the evening to reply to comments. I try not to go on it in between, because I know what I'm like. I'll open the app to answer one message and resurface half an hour later with nothing done.",
+          "tip": "Estimate instead of calculating: 'Around an hour, I'd guess'. Then say when and why, which matters more than the exact figure."
+        },
+        {
+          "q": "What do you like most about social media?",
+          "sample": "The way it puts you in touch with people you'd never otherwise meet. Last year an author in Canada came across one of my drawings and asked me to illustrate her children's book, which simply couldn't have happened twenty years ago. I also like seeing what other artists are working on. It keeps me on my toes and gives me ideas."
+        },
+        {
+          "q": "Has the way you use social media changed over the years?",
+          "sample": "Completely. In my early twenties I posted practically everything: what I ate, where I went, every passing thought. Looking back, it makes me cringe a bit. At some point I noticed I was comparing myself with other people all the time and feeling worse for it, so I deleted most of my accounts and kept only the one that was useful.",
+          "tip": "'Looking back' is a handy phrase for giving today's opinion of your past self. Keep the old habits in the past simple."
+        },
+        {
+          "q": "Do you think you'll use social media more or less in the future?",
+          "sample": "Less, if I can help it. While it's still bringing in work, I can't walk away completely, but I'd rather not rely on it so heavily. I'm slowly building up a list of regular clients who contact me directly by email. If that keeps growing, I can imagine checking my account once a day and leaving it at that."
+        }
+      ],
+      "vocabulary": [
+        { "term": "bring in work", "meaning": "to produce paid jobs or new customers for you: 'While it's still bringing in work, I can't walk away completely.'" },
+        { "term": "I know what I'm like", "meaning": "said when you are well aware of your own bad habits" },
+        { "term": "put someone in touch with", "meaning": "to help someone make contact with another person" },
+        { "term": "come across", "meaning": "to find something by chance: 'Last year an author in Canada came across one of my drawings.'" },
+        { "term": "keep someone on their toes", "meaning": "to make someone stay alert and keep making an effort" },
+        { "term": "make someone cringe", "meaning": "to make someone feel embarrassed: 'Looking back, it makes me cringe a bit.'" },
+        { "term": "if I can help it", "meaning": "if I am able to avoid it: 'Less, if I can help it.'" },
+        { "term": "leave it at that", "meaning": "to do or say nothing more about something" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "kind": "reading",
+  "id": "ac-t01-p1",
+  "module": "academic",
+  "test": 1,
+  "part": 1,
+  "title": "The Story of the Barcode",
+  "blurb": "How a pattern of stripes first drawn in sand took a quarter of a century to reach the checkout, why shops were slow to adopt it, and how scanners and QR codes actually read it.",
+  "topic": "technology",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "The Story of the Barcode",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Every day, the short electronic beep of a barcode scanner is heard billions of times, in supermarkets, warehouses, hospitals and airports. Yet the modest pattern of stripes behind it took more than a quarter of a century to travel from an inventor's sketch to a shop counter, and its eventual success depended as much on cooperation between rival businesses as on clever engineering."
+        },
+        {
+          "label": "B",
+          "text": "The story begins in 1948 in Philadelphia, where Bernard Silver, a young graduate student at the Drexel Institute of Technology, happened to overhear the president of a local food chain asking one of the deans for help. The retailer wanted checkouts to record automatically what each customer had bought. The dean declined, but Silver told his friend Norman Joseph Woodland, and the two began work on the problem. Woodland's breakthrough reportedly came while he was sitting on a beach in Florida. Thinking about Morse code, he pushed his fingers into the sand and drew them towards him, turning dots and dashes into long thin lines. He later bent the lines into a series of rings, like a target, so that the code could be read whichever way a product was facing. The pair applied for a patent in 1949, and it was granted in 1952."
+        },
+        {
+          "label": "C",
+          "text": "The idea, however, was well ahead of the technology needed to use it. The inventors' early reader used a 500-watt bulb that gave off far too much heat, and it was roughly the size of a desk. In 1952 they sold their patent to the electronics company Philco for $15,000. Meanwhile, a different kind of code was being tried on North America's railways. From 1967, freight wagons carried panels of coloured stripes that were read by trackside scanners. The scheme was gradually abandoned during the following decade, chiefly because the panels became so covered in grime that the scanners could no longer read them reliably."
+        },
+        {
+          "label": "D",
+          "text": "Affordable lasers and cheaper computers, both products of the 1960s, changed the situation. In 1972 the Kroger grocery chain tested a version of the circular code in a store in Cincinnati, but the printing presses tended to smear the ink, making the symbols hard to read. The following year, a committee representing American food manufacturers and retailers chose a rectangular design developed at IBM by the engineer George Laurer as the Universal Product Code (UPC). On 26 June 1974, at a supermarket in Troy, Ohio, a packet of chewing gum became the first product to be sold using a scanned UPC."
+        },
+        {
+          "label": "E",
+          "text": "That historic sale did not lead to a sudden transformation. Scanners were expensive, and few shops were willing to buy them while only a handful of products carried codes. Manufacturers, for their part, saw little point in redesigning their packaging until enough shops had the equipment to read it. Each side was waiting for the other, and by 1978 fewer than one in a hundred American grocery stores had installed scanners. Attitudes changed only when retailers began to appreciate a benefit that went far beyond shorter queues: every scan produced a record of exactly what had been sold, where and when, allowing shops to order stock more precisely and to see at once which special offers were working. By the end of the 1980s the technology had become standard. Meanwhile, Europe had introduced a closely related thirteen-digit system in 1977, which later became the worldwide standard."
+        },
+        {
+          "label": "F",
+          "text": "How does a scanner actually read the code? A beam of light is passed across the code; the black bars absorb most of it, while the white spaces reflect it. A sensor measures how much light comes back and turns the changing brightness into an electrical signal. Each digit is represented not by a single line but by a combination of the widths of the dark bars and the white spaces between them, and the left and right halves of the code are arranged differently so that the scanner can tell which way round it is being read. This is why a cashier can pass a tin across the window upside down without causing a problem. The final digit is not part of the product number at all: it is calculated from the others and allows the machine to check that they have been read correctly. The code itself does not include the price. It simply identifies the product, and the price is looked up in the shop's database."
+        },
+        {
+          "label": "G",
+          "text": "Beyond the shop floor, the barcode quietly reorganised the movement of goods. Warehouses use codes on boxes and pallets to record each stage of a delivery; parcel carriers scan an item many times between sender and recipient; and hospitals label patients' wristbands and medicines so that staff can confirm that the right treatment is being given to the right person."
+        },
+        {
+          "label": "H",
+          "text": "A traditional barcode, though, can hold only a short string of numbers, because it stores information in one direction only. In 1994 engineers at Denso Wave, then a division of the Japanese automotive supplier Denso, released the QR (quick response) code to keep track of the thousands of components passing through vehicle assembly plants. By arranging small black and white squares in two dimensions, a QR code can store several thousand characters, including letters and web addresses. Three large squares in its corners help a reader locate the symbol from any angle, and built-in error correction means that the data can often be recovered even if as much as 30 per cent of the symbol is damaged. When smartphones with good cameras became common, QR codes spread from factories to restaurant menus, train tickets and payment systems, giving new life to an idea that had begun with lines drawn in sand."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Silver learned about the retailer's problem by chance.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B says Silver 'happened to overhear' the food chain's president asking a dean for help. 'Happened to overhear' is paraphrased by 'by chance': nobody told Silver about the problem directly.",
+          "evidence": "happened to overhear the president of a local food chain asking one of the deans for help"
+        },
+        {
+          "n": 2,
+          "prompt": "Woodland's circular design required products to be held in one particular position in order to be read.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B says the rings were chosen 'so that the code could be read whichever way a product was facing'. This is the opposite of needing one particular position, so the statement contradicts the text.",
+          "evidence": "so that the code could be read whichever way a product was facing"
+        },
+        {
+          "n": 3,
+          "prompt": "Silver and Woodland were disappointed with the amount Philco paid for their patent.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C gives the price ($15,000) but says nothing about how the inventors felt about it. Do not be tempted by the mention of the sum itself: the text gives no opinion on whether it was too little."
+        },
+        {
+          "n": 4,
+          "prompt": "Dirt was the main reason why the railway labelling system was given up.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C says the scheme was abandoned 'chiefly because the panels became so covered in grime' that they could not be read. 'Chiefly' matches 'main reason', 'grime' matches 'dirt' and 'abandoned' matches 'given up'.",
+          "evidence": "The scheme was gradually abandoned during the following decade, chiefly because the panels became so covered in grime"
+        },
+        {
+          "n": 5,
+          "prompt": "Shoppers at the Troy supermarket were reluctant at first to use the new scanning checkout.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D tells us the date, the place and the first product scanned (a packet of chewing gum), but nothing about how customers reacted. Paragraph E describes reluctance, but it is the reluctance of shops and manufacturers, not shoppers."
+        },
+        {
+          "n": 6,
+          "prompt": "Manufacturers were keen to put codes on their packaging before many shops had bought scanners.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph E says manufacturers 'saw little point in redesigning their packaging until enough shops had the equipment'. They were unwilling, not keen, so the statement contradicts the text. Each side was waiting for the other, rather than one side leading the way.",
+          "evidence": "Manufacturers, for their part, saw little point in redesigning their packaging until enough shops had the equipment to read it."
+        },
+        {
+          "n": 7,
+          "prompt": "An item can be scanned successfully even when its barcode is upside down.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph F explains that the two halves of the code are arranged differently, so 'a cashier can pass a tin across the window upside down without causing a problem'. 'Without causing a problem' is paraphrased by 'successfully'.",
+          "evidence": "This is why a cashier can pass a tin across the window upside down without causing a problem."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "table",
+        "title": "Linear barcodes and QR codes compared",
+        "headers": [
+          "Feature",
+          "Linear barcode (UPC)",
+          "QR code"
+        ],
+        "rows": [
+          [
+            "How the code is read",
+            "a sensor measures the amount of [[8]] that returns from the code",
+            "three corner squares allow it to be found from any angle"
+          ],
+          [
+            "How data is stored",
+            "different widths of black lines and white [[9]]",
+            "small squares arranged in two dimensions"
+          ],
+          [
+            "Protection against errors",
+            "the last digit is used to [[10]] the other numbers",
+            "information can still be restored when part of the symbol is damaged"
+          ],
+          [
+            "Information held",
+            "only a product number; the price is kept in the shop's [[11]]",
+            "several thousand characters, including web addresses"
+          ],
+          [
+            "Original purpose",
+            "selling goods at supermarket checkouts",
+            "following car [[12]] through factories"
+          ],
+          [
+            "Wider use",
+            "warehouses, parcel deliveries and hospitals",
+            "printed on [[13]] in restaurants, as well as on tickets and in payment systems"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "n": 8,
+          "answer": [
+            "light"
+          ],
+          "explanation": "Paragraph F says 'A sensor measures how much light comes back'. 'How much' is paraphrased as 'the amount of', and 'comes back' as 'returns'. 'Brightness' is what the sensor turns into a signal, not what it measures returning.",
+          "evidence": "A sensor measures how much light comes back"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "spaces"
+          ],
+          "explanation": "Paragraph F says each digit is shown by 'the widths of the dark bars and the white spaces between them'. 'Dark bars' is paraphrased as 'black lines', so the missing word is the other element, 'spaces'.",
+          "evidence": "a combination of the widths of the dark bars and the white spaces between them"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "check"
+          ],
+          "explanation": "Paragraph F says the final digit 'allows the machine to check that they have been read correctly'. 'Final' becomes 'last', and 'they' refers to the other digits. The gap needs a verb after 'to', so 'check' fits; 'calculated' does not fit the grammar.",
+          "evidence": "it is calculated from the others and allows the machine to check that they have been read correctly"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "database"
+          ],
+          "explanation": "Paragraph F says the code 'does not include the price' and that 'the price is looked up in the shop's database'. The table's 'kept in' paraphrases this. Be careful not to write 'number': that is what the code holds, not where the price is stored.",
+          "evidence": "the price is looked up in the shop's database"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "components"
+          ],
+          "explanation": "Paragraph H says the QR code was released 'to keep track of the thousands of components passing through vehicle assembly plants'. 'Keep track of' becomes 'following', and 'vehicle assembly plants' becomes 'factories'. Do not write 'characters' or 'squares': those describe what a QR code stores and how, not what it was made to follow.",
+          "evidence": "to keep track of the thousands of components passing through vehicle assembly plants"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "menus"
+          ],
+          "explanation": "Paragraph H says that once smartphones became common, QR codes 'spread from factories to restaurant menus, train tickets and payment systems'. The table moves 'restaurant' after the gap ('in restaurants'), so the missing word is 'menus'. 'Tickets' and 'payment systems' are already given in the table, and 'factories' was where QR codes started, not where they spread to.",
+          "evidence": "QR codes spread from factories to restaurant menus, train tickets and payment systems"
+        }
+      ]
+    }
+  ]
+}

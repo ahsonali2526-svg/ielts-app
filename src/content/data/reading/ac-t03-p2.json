@@ -1,0 +1,293 @@
+{
+  "kind": "reading",
+  "id": "ac-t03-p2",
+  "module": "academic",
+  "test": 3,
+  "part": 2,
+  "title": "Rewilding and the Return of Large Animals",
+  "blurb": "Letting wolves, cattle and ponies roam freely in farmed and fenced landscapes is meant to restore natural processes, but the results divide scientists, conservationists and the public.",
+  "topic": "environment",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Rewilding and the Return of Large Animals",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of the last century, protecting nature in densely settled countries was a kind of gardening. Wardens mowed meadows, cut back scrub and dug out ponds so that each reserve stayed much as it was on the day it was first protected, usually for the benefit of a handful of named species. Rewilding starts from a different premise. Its supporters, who first used the word in North America around 1990, argue that conservation should repair the natural processes that create habitats and then, as far as possible, stand aside. In practice, this nearly always means bringing back large animals. They are chosen not because they are popular with the public, although they are, but because their grazing, digging and hunting influence almost everything that lives around them. A landscape that contains such animals, the argument runs, will largely look after itself."
+        },
+        {
+          "label": "B",
+          "text": "The example cited most often comes from Yellowstone National Park in the United States, where wolves had been wiped out by the 1920s. In 1995 and 1996, 31 wolves captured in Canada were set free there. Over the following two decades, the elk herd in the north of the park fell from about 17,000 animals to under 5,000. Willows and aspens that the elk had been eating began to recover along some streams, and beavers and songbirds followed. A short film claiming that the wolves had even altered the course of rivers was watched by millions of people online. Later research has been more cautious. During the same period, elk were also being killed by bears, cougars and human hunters beyond the park boundary, and weakened by a run of dry years, while in many valleys the willows remain short. 'The wolf has been handed the credit for a result with many causes,' says Naomi Keller, an ecologist who studies predators and their prey. 'It is a good story, but ecosystems are rarely that tidy.'"
+        },
+        {
+          "label": "C",
+          "text": "In the crowded countryside of Western Europe, releasing large predators is rarely an option, so projects there have tended to begin with plant-eaters, and often with stand-ins for species that have been lost. At Knepp, a 1,400-hectare estate in southern England, the owners began taking their fields out of intensive farming in 2001, after years of losses on heavy clay soil. Because the aurochs, the wild ox that once grazed across Europe, died out about four centuries ago, they released longhorn cattle in its place; Exmoor ponies and Tamworth pigs were brought in to do the work of wild horses and wild boar. None of these breeds is truly wild, but each feeds and disturbs the ground in much the same way as its missing counterpart. The resulting patchwork of scrub, grass and bare earth now shelters nightingales, turtle doves and other birds that are in steep decline elsewhere in the country."
+        },
+        {
+          "label": "D",
+          "text": "The risks of this approach were exposed at Oostvaardersplassen, a Dutch reserve of some 56 square kilometres on land that lay under water until 1968. From the 1980s, cattle, horses and red deer were released there and given no extra feed, on the principle that the supply of grass, not a human manager, should decide how many survived. But the reserve had no wolves, and a fence stopped the herds from moving elsewhere when grazing ran short. Their numbers climbed past 5,000. In the winter of 2017-18 there was too little to eat and more than 3,000 animals died, most of them shot by rangers so that they would not starve slowly. Protesters threw bales of hay over the fence, and the outcry led the provincial government to set a ceiling on the size of the herds. For many observers, the episode showed that the public will not tolerate suffering simply because it is natural."
+        },
+        {
+          "label": "E",
+          "text": "Most European projects drew a practical lesson from the Dutch episode: the size of a herd has to be managed, even where almost everything else is left alone. At Knepp and many similar sites, surplus animals are now removed each year and sold as meat, which also brings in money to help run the project. Yet numbers turn out to be only part of the story. Ilse Verhoeven, a grazing ecologist, compared plant life on eighteen grazed reserves and found that variety depended less on how many animals each site held than on whether they could move freely between wet and dry ground as the seasons changed. Where herds were kept in small fenced paddocks, they ate the vegetation down evenly until one patch looked much like the next. Where they could roam, they ignored some areas for years and returned to others again and again. 'The unevenness is the point,' Verhoeven says. 'Animals that decide for themselves where to feed create a variety that no warden with a mower could match.'"
+        },
+        {
+          "label": "F",
+          "text": "Experiences like these have made practitioners more modest in their claims. Few now talk of returning land to some earlier condition: nobody can be sure what that condition was, and the climate has changed since. Rewilding is described instead as a scale, running from a farmer who lets a hedge grow tall to a national park that releases bison, and a project may move along it by degrees. What its advocates will not offer is a fixed target. 'We can choose the direction, but not the destination,' says Tomás Echeverría, a restoration ecologist. 'If you release animals and let them make the decisions, you have to accept that you cannot say what the place will look like in fifty years.' That is an awkward position for funding bodies, which expect measurable results by a stated date. It may nevertheless be the most honest account of what rewilding involves."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has six paragraphs, A-F. Choose the correct heading for each paragraph from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "Selling meat as a way of paying for conservation"
+        },
+        {
+          "key": "ii",
+          "text": "A hands-off experiment that ended in controversy"
+        },
+        {
+          "key": "iii",
+          "text": "An approach that cannot promise a particular result"
+        },
+        {
+          "key": "iv",
+          "text": "Scientific agreement on the role of predators"
+        },
+        {
+          "key": "v",
+          "text": "Domestic breeds taking over the role of wild animals"
+        },
+        {
+          "key": "vi",
+          "text": "A break with the traditional way of protecting nature"
+        },
+        {
+          "key": "vii",
+          "text": "The origins of a new term"
+        },
+        {
+          "key": "viii",
+          "text": "Variety created by animals choosing where to feed"
+        },
+        {
+          "key": "ix",
+          "text": "A famous case that is less straightforward than it first appeared"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph A",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph A sets the older method (wardens mowing, cutting and digging so that a reserve stays as it was) against rewilding, which 'starts from a different premise': repair natural processes and then stand aside. That contrast is the 'break with the traditional way of protecting nature'. Heading vii is a trap, because where the word was first used is mentioned only in passing, so it is a detail and not the main idea.",
+          "evidence": "Rewilding starts from a different premise."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph B",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "The first half of paragraph B presents Yellowstone as 'the example cited most often', with a film seen by millions, so it is a famous case. The second half then shows that the elk were dying for several other reasons and that many willows are still short. 'Less straightforward than it first appeared' paraphrases 'ecosystems are rarely that tidy'. Heading iv says the opposite: the paragraph shows that researchers do not agree about how much the wolves achieved.",
+          "evidence": "Later research has been more cautious."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph C",
+          "answer": [
+            "v"
+          ],
+          "explanation": "Paragraph C explains that European projects use 'stand-ins' for lost species: longhorn cattle 'in its place' for the aurochs, and ponies and pigs 'to do the work of' wild horses and wild boar. 'Domestic breeds' matches 'none of these breeds is truly wild', and 'taking over the role' paraphrases 'do the work of'. The farm's financial losses and the rare birds are supporting details, not the theme of the whole paragraph.",
+          "evidence": "None of these breeds is truly wild, but each feeds and disturbs the ground in much the same way as its missing counterpart."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph D",
+          "answer": [
+            "ii"
+          ],
+          "explanation": "At Oostvaardersplassen the animals were 'given no extra feed' because grass, 'not a human manager', was meant to control their numbers: this is the 'hands-off experiment'. It 'ended in controversy' when thousands died, protesters threw hay over the fence and the 'outcry' forced the government to act. Paragraph A also talks about standing aside, but only as a general idea, with no particular experiment and no public dispute.",
+          "evidence": "given no extra feed, on the principle that the supply of grass, not a human manager, should decide how many survived"
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph E",
+          "answer": [
+            "viii"
+          ],
+          "explanation": "Paragraph E says that herd size is 'only part of the story': Verhoeven found that plant variety depended mainly on whether animals 'could move freely' and choose where to graze, and she concludes that animals which 'decide for themselves where to feed create a variety'. 'Choosing where to feed' paraphrases 'decide for themselves where to feed'. Heading i is tempting because meat sales are mentioned, but they are a supporting detail in one sentence, not the main idea of the paragraph.",
+          "evidence": "Animals that decide for themselves where to feed create a variety that no warden with a mower could match."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph F",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph F says that supporters 'will not offer' a 'fixed target', and Echeverría admits that 'you cannot say what the place will look like in fifty years'. 'Cannot promise a particular result' paraphrases both ideas. The 'measurable results by a stated date' are what funding bodies want, not what rewilding provides, so do not be misled by words about results and dates.",
+          "evidence": "What its advocates will not offer is a fixed target."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "According to the writer, why do rewilding projects usually involve large animals?",
+          "choices": [
+            "They attract more public interest than other wildlife.",
+            "They are at greater risk than smaller species.",
+            "Their behaviour affects a wide range of other species.",
+            "They were the species older reserves had protected."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph A says large animals are chosen 'because their grazing, digging and hunting influence almost everything that lives around them'. 'Behaviour' sums up 'grazing, digging and hunting', and 'a wide range of other species' paraphrases 'almost everything that lives around them'. Option A is the classic trap: the writer agrees that they are popular, but says clearly that this is 'not' the reason they are chosen. Option D borrows the 'named species' of older reserves, but the passage never says that those species were large animals.",
+          "evidence": "They are chosen not because they are popular with the public, although they are, but because their grazing, digging and hunting influence almost everything that lives around them."
+        },
+        {
+          "n": 8,
+          "prompt": "What does the writer say about willows in Yellowstone since the wolves were released?",
+          "choices": [
+            "They have recovered in some places but not in others.",
+            "They grew back only after beavers had returned.",
+            "They have been weakened by several dry years.",
+            "They are now taller than they were in the 1920s."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph B says willows 'began to recover along some streams', but later adds that 'in many valleys the willows remain short', so the recovery is uneven. Option B reverses the order of events, since the beavers 'followed' the trees. Option C is tempting, but it was the elk, not the willows, that were 'weakened by a run of dry years', and the 1920s are mentioned only as the time by which the wolves had gone.",
+          "evidence": "while in many valleys the willows remain short"
+        },
+        {
+          "n": 9,
+          "prompt": "What did Ilse Verhoeven's study of eighteen grazed reserves show?",
+          "choices": [
+            "Sites with larger herds had a wider range of plants.",
+            "Animals kept in small areas made the vegetation similar everywhere.",
+            "Herds tended to avoid wet ground for most of the year.",
+            "Reserves that sold meat looked after their land more carefully."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "In paragraph E, Verhoeven found that where herds were 'kept in small fenced paddocks' they ate the vegetation down evenly 'until one patch looked much like the next'. 'Small areas' paraphrases 'small fenced paddocks', and 'similar everywhere' paraphrases 'one patch looked much like the next'. Option A is the opposite of her finding, since variety 'depended less on how many animals each site held'. Option D links two ideas from the paragraph, meat sales and good land, that the passage never connects.",
+          "evidence": "Where herds were kept in small fenced paddocks, they ate the vegetation down evenly until one patch looked much like the next."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-H, below.",
+      "options": [
+        {
+          "key": "A",
+          "text": "anger"
+        },
+        {
+          "key": "B",
+          "text": "approval"
+        },
+        {
+          "key": "C",
+          "text": "disease"
+        },
+        {
+          "key": "D",
+          "text": "enemies"
+        },
+        {
+          "key": "E",
+          "text": "food"
+        },
+        {
+          "key": "F",
+          "text": "movement"
+        },
+        {
+          "key": "G",
+          "text": "shelter"
+        },
+        {
+          "key": "H",
+          "text": "water"
+        }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "The Oostvaardersplassen experiment",
+        "text": "On this Dutch reserve, managers chose not to give the herds any additional [[10]], believing that nature should control how many animals lived there. However, the reserve lacked the natural [[11]] that would have kept the population down, and a fence made [[12]] to other areas impossible. After thousands of animals died in a single winter, public [[13]] forced the regional authorities to restrict herd sizes."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph D says the animals were 'given no extra feed'. 'Additional' in the summary paraphrases 'extra', and 'food' is a more general word for 'feed'. 'Shelter' and 'water' would fit the grammar, but the passage never says that these were withheld; 'water' appears only in the description of the land before 1968.",
+          "evidence": "cattle, horses and red deer were released there and given no extra feed"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "D"
+          ],
+          "explanation": "The passage states that 'the reserve had no wolves'. Wolves are predators, the natural 'enemies' of cattle, horses and deer, and they would have reduced the herds. 'Disease' can also keep a population down, which makes it tempting, but illness is not mentioned anywhere in the paragraph.",
+          "evidence": "But the reserve had no wolves"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "F"
+          ],
+          "explanation": "According to paragraph D, 'a fence stopped the herds from moving elsewhere'. The summary turns the verb 'moving' into the noun 'movement', and 'to other areas' paraphrases 'elsewhere'. No other word in the box makes sense before 'to other areas'.",
+          "evidence": "a fence stopped the herds from moving elsewhere when grazing ran short"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "A"
+          ],
+          "explanation": "After the deaths, 'protesters threw bales of hay over the fence, and the outcry led the provincial government to set a ceiling on the size of the herds'. An 'outcry' is a strong expression of public anger, and 'restrict herd sizes' paraphrases 'set a ceiling on the size of the herds'. 'Approval' is the opposite of how people reacted.",
+          "evidence": "the outcry led the provincial government to set a ceiling on the size of the herds"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "scrub",
+      "meaning": "land covered with bushes and small trees"
+    },
+    {
+      "term": "elk",
+      "meaning": "in North America, a large deer also known as the wapiti"
+    },
+    {
+      "term": "cougar",
+      "meaning": "a large wild cat of North and South America, also called a puma or mountain lion"
+    },
+    {
+      "term": "bison",
+      "meaning": "a large wild ox with a shaggy coat and a humped back"
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "kind": "cue-cards",
+  "id": "cue-person-01",
+  "items": [
+    {
+      "id": "cc-person-1-1",
+      "category": "person",
+      "title": "Describe someone who changed the way you feel about making mistakes.",
+      "bullets": [
+        "who this person is and how you know him or her",
+        "how you used to feel about making mistakes",
+        "what this person did or said about mistakes",
+        "and explain how this has changed the way you study or work"
+      ],
+      "notes": [
+        "Farid, supervisor, surveying firm",
+        "summer placement, before uni",
+        "before: scared, kept quiet at school",
+        "'oops board', every Friday, him too",
+        "Monday = coffee, Friday = fortune",
+        "week 3: wrong reference point",
+        "talked it through, fixed in an hour",
+        "now: ask early, less defensive"
+      ],
+      "sample": "I'm going to talk about a man called Farid, who was my supervisor during a summer placement at a small surveying firm, just before I started university. I'm studying civil engineering now, so it was my first taste of the real job.\n\nBefore that summer, I was honestly terrified of getting things wrong. At school a mistake simply meant losing marks, so I'd developed a habit of keeping quiet and hoping nobody noticed.\n\nFarid had a completely different attitude. There was a big whiteboard on the office wall that he called the 'oops board', and every Friday everyone had to write up one thing that had gone wrong that week, including him. The first time I saw him write 'sent the client the wrong drawing' in huge letters, I could hardly believe it. He'd say that a mistake you report on Monday costs a coffee, but one you hide until Friday costs a fortune.\n\nThat was put to the test in my third week, when I realised I'd taken a whole set of measurements from the wrong reference point. I was dreading telling him, but he just pulled up a chair, asked me to talk him through it, and we sorted it out together in about an hour. If I'd kept it to myself, the whole survey might have had to be redone.\n\nAs for how it's changed me, I'd say I'm far less defensive now. When I get stuck on an assignment, I ask for help straight away instead of pretending everything's fine. So, looking back, those few weeks taught me more than any textbook.",
+      "highlights": [
+        {
+          "phrase": "I'd developed a habit of keeping quiet and hoping nobody noticed",
+          "why": "The past perfect sets up background that existed before the summer being described, and 'a habit of' + -ing is a natural collocation."
+        },
+        {
+          "phrase": "He'd say that a mistake you report on Monday costs a coffee, but one you hide until Friday costs a fortune.",
+          "why": "'Would' (he'd) describes a repeated past habit, and 'one' replaces 'a mistake' so the contrast stays short and memorable."
+        },
+        {
+          "phrase": "That was put to the test in my third week",
+          "why": "An idiomatic passive that links the general description to a specific story, which keeps the talk moving."
+        },
+        {
+          "phrase": "I was dreading telling him",
+          "why": "'Dread' + -ing is a precise way to show strong worry about something that is about to happen."
+        },
+        {
+          "phrase": "If I'd kept it to myself, the whole survey might have had to be redone.",
+          "why": "A third conditional with a modal passive speculates about a different past. It shows grammatical range without sounding forced."
+        },
+        {
+          "phrase": "As for how it's changed me",
+          "why": "Clear signposting: the listener knows the speaker is moving on to the final 'explain' point on the card."
+        },
+        {
+          "phrase": "So, looking back",
+          "why": "A simple phrase that signals the talk is being rounded off with a reflection."
+        }
+      ],
+      "vocabulary": [
+        { "term": "summer placement", "meaning": "a short period of work experience with a company, usually done by students during the holidays" },
+        { "term": "a first taste of something", "meaning": "your first experience of an activity or situation" },
+        { "term": "put something to the test", "meaning": "to find out whether an idea or belief really works in practice" },
+        { "term": "dread doing something", "meaning": "to feel very worried about something you have to do" },
+        { "term": "talk someone through something", "meaning": "to explain something to someone step by step" },
+        { "term": "keep something to yourself", "meaning": "to not tell anyone about something" },
+        { "term": "defensive", "meaning": "quick to protect yourself from criticism, even when it is fair" },
+        { "term": "get stuck on something", "meaning": "to be unable to continue with a task because it is too difficult" }
+      ],
+      "followUps": [
+        "Are you still in touch with Farid?",
+        "Would you like to supervise other people one day?"
+      ],
+      "part3": [
+        {
+          "q": "Why do some students prefer to leave a question blank rather than risk a wrong answer?",
+          "function": "explain",
+          "sample": "I think it's mostly about how they've been marked over the years. If a wrong answer gets a big red cross and a blank one just gets nothing, then silence feels safer, even though you lose the chance of being right. There's a social side too. In a classroom, nobody wants to be the one whose answer gets read out and laughed at. And for some students, it's perfectionism, really. They'd rather not try than produce something that isn't good enough."
+        },
+        {
+          "q": "Do you think children today are given enough chances to fail?",
+          "function": "opinion",
+          "sample": "Not really, no, at least not where I live. Parents are understandably protective, but I think some of them step in far too quickly, finishing a child's project or sorting out every argument with friends. The trouble is that kids never get to discover that they can survive a bad mark or a lost match. I'm not saying we should leave them to struggle alone. It's more that a small failure at eight is much cheaper than the same lesson at twenty-five."
+        },
+        {
+          "q": "How do schools and workplaces differ in the way they deal with mistakes?",
+          "function": "compare",
+          "sample": "In my experience, schools tend to treat a mistake as something to be marked down, whereas good workplaces treat it as something to be fixed. At school, a wrong answer just costs you points and the class moves on. In a company, the error usually has to be traced and put right, so people care more about why it happened than who did it. That said, I'm generalising. Some offices have a real blame culture, and some teachers are brilliant at turning a wrong answer into a lesson."
+        },
+        {
+          "q": "Is it better for a manager to point out an employee's mistake privately or in front of the team?",
+          "function": "evaluate",
+          "sample": "Generally privately, I'd say. Criticising someone in public tends to make them defensive, and the rest of the team learns to hide things rather than to do better. On the other hand, if the error affects everybody, there's a case for discussing it openly, as long as the focus is on the process and not the person. My old supervisor's approach worked because the boss went first and owned up to his own slips. Without that, a public discussion would probably just feel like humiliation."
+        },
+        {
+          "q": "What could organisations do to make staff more willing to admit errors?",
+          "function": "suggest",
+          "sample": "The first step is probably for senior people to admit their own mistakes openly, because staff copy what managers do, not what they say. Companies could also separate honest errors from carelessness, so that someone who reports a problem early isn't treated the same as someone who covers it up. Short reviews after a project goes wrong can help as well, as long as they focus on what to change next time. And simple things matter, like actually thanking the person who spotted the problem."
+        }
+      ]
+    },
+    {
+      "id": "cc-person-1-2",
+      "category": "person",
+      "title": "Describe a friend you have known for a long time.",
+      "bullets": [
+        "who this friend is",
+        "how you first met",
+        "what you usually do together",
+        "and explain why your friendship has lasted so long"
+      ],
+      "notes": [
+        "Jun, nearly 20 yrs",
+        "age 6, same block, Chengdu",
+        "walked to school; courtyard football",
+        "him quiet / me talkative",
+        "now: Shenzhen (software job)",
+        "Sunday video calls, online games",
+        "Spring Festival: hotpot + basketball",
+        "why: honest, no pretending, pick up again"
+      ],
+      "sample": "The friend I'm going to describe is Jun. We've known each other for nearly twenty years now, so he's more like a brother than a friend.\n\nWe met when we were six. Our families lived in the same block of flats in Chengdu, and our mothers decided we should walk to primary school together. I didn't like him much at first, because he was so quiet and I never stopped talking. But we'd spend every afternoon in the courtyard kicking a ball around until someone's grandmother shouted that dinner was ready, and by the end of that year we were inseparable.\n\nThese days we don't see each other nearly as often as we'd like. He moved to Shenzhen, over two hours away by plane, for a job in software, while I stayed in Chengdu. So mostly we just video call on Sunday evenings, or chat while we play a game online. When he comes home for Spring Festival, though, we always do the same two things: we go for hotpot at a little place near our old school, and we play basketball, badly.\n\nWhy has it lasted? I think it's because we're honest with each other. We're like chalk and cheese, and he's far more patient than I am, but neither of us has ever had to pretend. He's seen me at my worst, and he'll still tell me when I'm being an idiot. And even if we haven't spoken for a month, we just pick up where we left off. I imagine we'll still be arguing about basketball when we're seventy.",
+      "highlights": [
+        {
+          "phrase": "We've known each other for nearly twenty years now",
+          "why": "Present perfect with 'for' for a situation that began in the past and continues. A common error is 'we know each other for twenty years'."
+        },
+        {
+          "phrase": "he's more like a brother than a friend",
+          "why": "'More like X than Y' is a natural way to compare two descriptions of the same person."
+        },
+        {
+          "phrase": "we'd spend every afternoon in the courtyard kicking a ball around",
+          "why": "'Would' for a repeated past activity, inside the useful pattern 'spend + time + -ing' ('spend every afternoon kicking a ball around')."
+        },
+        {
+          "phrase": "we don't see each other nearly as often as we'd like",
+          "why": "'Not nearly as ... as' is a strong comparative structure that sounds completely natural in speech."
+        },
+        {
+          "phrase": "We're like chalk and cheese",
+          "why": "A mild British idiom meaning two people are completely different. Use idioms like this sparingly: one or two in a talk is plenty."
+        },
+        {
+          "phrase": "we just pick up where we left off",
+          "why": "A useful chunk for old friendships: continuing easily after a long gap."
+        },
+        {
+          "phrase": "I imagine we'll still be arguing about basketball when we're seventy",
+          "why": "Speculation about the future with the future continuous, and a light, humorous ending to the talk."
+        }
+      ],
+      "vocabulary": [
+        { "term": "inseparable", "meaning": "always together; such close friends that people rarely see one without the other" },
+        { "term": "like chalk and cheese", "meaning": "completely different from each other in character" },
+        { "term": "pick up where you left off", "meaning": "to continue a friendship or activity easily after a break, as if no time had passed" },
+        { "term": "see someone at their worst", "meaning": "to know how someone behaves in their most difficult or least attractive moments" },
+        { "term": "kick a ball around", "meaning": "to play football casually, without a real match" },
+        { "term": "pretend", "meaning": "to behave as if something is true when it is not" }
+      ],
+      "followUps": [
+        "Do your other friends know this person well?",
+        "Do you find it easy to make new friends?"
+      ],
+      "part3": [
+        {
+          "q": "Are friendships formed in childhood different from those people make as adults?",
+          "function": "compare",
+          "sample": "They are, I think, mainly in how they start. As a child you become friends with whoever sits next to you or lives next door, so it's almost accidental, and you grow up sharing the same memories. Adult friendships are more of a choice. You meet through work or a hobby, so you tend to have more interests in common, but there's less shared history and far less free time to build it. That doesn't make them weaker, necessarily. Some of my closest friends are people I met only a few years ago, although it did take more effort."
+        },
+        {
+          "q": "Why do some friendships fade as people get older?",
+          "function": "explain",
+          "sample": "Usually it's nothing dramatic, just life getting in the way. People move to another city, start working long hours or have children, and suddenly meeting up needs three weeks of planning. If neither person makes the first move, months go by. I also think people simply change. The friend you shared everything with at sixteen might have completely different values at thirty, and conversations start to feel like hard work. A few friendships survive all that, but I'd say those are the ones where both sides are willing to forgive long silences."
+        },
+        {
+          "q": "How far has social media helped people to keep their friendships going?",
+          "function": "evaluate",
+          "sample": "It's helped a great deal with the practical side. I can see what a friend in another country had for lunch, send a quick message and feel that the connection is still alive, which would have been impossible for my parents' generation. Where it's less successful is depth. Liking someone's photo takes a second, and it can give you the illusion that you're in touch when you haven't had a proper conversation in years. So I'd say it's excellent for stopping friendships from disappearing, but it can't really replace sitting down together."
+        },
+        {
+          "q": "Is it better to have a few close friends or a large number of friends?",
+          "function": "opinion",
+          "sample": "Personally, I'd go for a few close ones every time. When something goes badly wrong, you don't need fifty people sending a sad emoji; you need one or two who'll actually turn up at your door. Close friendships also take time, and there are only so many evenings in a week, so if you spread yourself too thinly, nobody really knows you. Having said that, I can see the value of a wide circle for things like finding a job or hearing different opinions. Ideally you'd have both, but if I had to choose, it'd be depth over numbers."
+        },
+        {
+          "q": "How might friendships be affected if most people worked from home all the time?",
+          "function": "speculate",
+          "sample": "That's an interesting one. I suppose a lot of adult friendships would simply never begin, because the office is where many people meet their friends, over lunch or while complaining about the boss. If everyone were at home, you'd probably have to be far more deliberate, joining a sports club or a class just to meet anyone. On the other hand, people might end up closer to their neighbours, since they'd be spending more time locally. So we might have fewer friends from work but stronger ties to our own area, which wouldn't be a bad thing."
+        }
+      ]
+    },
+    {
+      "id": "cc-person-1-3",
+      "category": "person",
+      "title": "Describe an older person you admire.",
+      "bullets": [
+        "who this person is",
+        "how you know him or her",
+        "what he or she is like",
+        "and explain why you admire this person"
+      ],
+      "notes": [
+        "'Uncle' Kemal, 82, neighbour",
+        "flat below ours, Izmir",
+        "ex ship's carpenter, bench in courtyard",
+        "fixes kids' bikes for free",
+        "quiet, dry humour, fit: seafront walk, swims",
+        "wife died 6 yrs ago",
+        "learnt video calls + computer course",
+        "admire: attitude, curious, useful"
+      ],
+      "sample": "I'm going to talk about a neighbour of ours called Kemal, although everyone in the building calls him Uncle Kemal. He's eighty-two, and he's lived in the flat below my family's, in Izmir, for as long as I can remember.\n\nHe used to be a ship's carpenter, and he's never stopped working with his hands. There's an old workbench in our courtyard, and when I was a child he'd be out there most afternoons, repairing a chair or sharpening knives for the neighbours. If your bike had a problem, you took it to him and he'd fix it for nothing. He still does that for the kids in our street.\n\nAs a person, he's quiet but very funny, in a dry sort of way. He's also much fitter than I am, which is a bit embarrassing. He walks down to the seafront every morning, and from May to October he swims.\n\nWhat I admire most, though, is his attitude. He lost his wife about six years ago, and I think a lot of people his age might have given up at that point. Instead, he asked me to teach him how to make video calls so he could talk to his grandchildren abroad, and then he signed up for a computer course at the community centre. He was by far the oldest person there, and he couldn't have cared less.\n\nI suppose he's shown me that getting old doesn't have to mean your world getting smaller. If I'm half as curious and useful as he is when I'm in my eighties, I'll be more than happy.",
+      "highlights": [
+        {
+          "phrase": "for as long as I can remember",
+          "why": "A natural chunk for something that has been true all your life. It works well with the present perfect ('he's lived')."
+        },
+        {
+          "phrase": "he'd be out there most afternoons",
+          "why": "'Would' for a typical scene in the past: a good alternative to repeating 'used to'."
+        },
+        {
+          "phrase": "He's also much fitter than I am",
+          "why": "A comparative strengthened with 'much'. Adding a personal comparison makes the description more vivid."
+        },
+        {
+          "phrase": "a lot of people his age might have given up at that point",
+          "why": "'Might have' + past participle speculates about what other people would possibly have done in the past."
+        },
+        {
+          "phrase": "He was by far the oldest person there",
+          "why": "'By far' strengthens a superlative and is easy to reuse: 'by far the best', 'by far the most difficult'."
+        },
+        {
+          "phrase": "he couldn't have cared less",
+          "why": "An idiomatic way to say it did not bother him at all. It shows his character in five words."
+        },
+        {
+          "phrase": "If I'm half as curious and useful as he is when I'm in my eighties, I'll be more than happy.",
+          "why": "'Half as ... as' plus a first conditional gives the talk a personal, reflective ending."
+        }
+      ],
+      "vocabulary": [
+        { "term": "work with your hands", "meaning": "to do practical, physical work such as making or repairing things" },
+        { "term": "for nothing", "meaning": "without asking for any payment" },
+        { "term": "dry (humour)", "meaning": "funny in a quiet, serious-sounding way, without smiling or exaggerating" },
+        { "term": "seafront", "meaning": "the part of a town that lies next to the sea, often with a road or path along it" },
+        { "term": "sign up for", "meaning": "to put your name down to join a course or activity" },
+        { "term": "attitude", "meaning": "the way a person thinks and feels about life or a situation, shown in how they behave" },
+        { "term": "give up", "meaning": "to stop trying or stop making an effort" }
+      ],
+      "followUps": [
+        "How often do you see this person?",
+        "Do other people in your area admire this person too?"
+      ],
+      "part3": [
+        {
+          "q": "What do you think younger people can learn from older generations?",
+          "function": "opinion",
+          "sample": "Quite a lot, actually, and I don't just mean practical skills like cooking or repairing things, although those are disappearing fast. I think the main thing is perspective. Someone who has lived through real hardship, losing a job or starting again in a new country, knows that most problems pass, and that's reassuring when you're twenty-two and convinced a failed exam is the end of the world. Older people also tend to have more patience. Admittedly, not all their advice fits modern life, particularly about careers, but the attitude behind it usually does."
+        },
+        {
+          "q": "Do you think life is better for older people now than it was fifty years ago?",
+          "function": "compare",
+          "sample": "In some ways, yes, but not in every way. In my country the biggest difference is probably where they live. Fifty years ago, grandparents nearly always lived with their children, so they were looked after but also had a clear role, helping with the cooking or the grandchildren. Today far more of them live alone, especially in the cities. On the positive side, they're generally healthier and many have a pension, so they're more independent than their own parents were. The price of that independence, I think, is that loneliness is much more common than it used to be."
+        },
+        {
+          "q": "Why might some societies show more respect to older people than others do?",
+          "function": "speculate",
+          "sample": "I can only guess, but I imagine it has a lot to do with how quickly a society is changing. In a farming community, the oldest person probably knows the most about the land and the weather, so listening to them makes sense. In a place where technology moves fast, a twenty-five-year-old may well know more that's relevant to work than a seventy-year-old, and status follows that. Family structure could be another factor: if three generations share a home, respect is practised daily. I may be wrong, but I suspect it's less about values and more about circumstances."
+        },
+        {
+          "q": "How well do governments generally look after their older citizens?",
+          "function": "evaluate",
+          "sample": "It varies enormously, but on the whole I'd say they do the financial part reasonably well and the social part rather badly. Most countries now have some kind of pension and basic healthcare, which is real progress. What tends to be missing is everyday support: transport in rural areas, help at home, places to meet other people. Those things aren't expensive compared with hospitals, yet they're often the first to be cut. To be fair, populations are ageing so fast that any government would struggle to keep up, but I still think the priorities could be better."
+        },
+        {
+          "q": "What could be done to bring younger and older people together more often?",
+          "function": "suggest",
+          "sample": "One simple idea would be to use the skills each group already has. Schools could invite retired people in to help children with reading or to teach things like woodwork, and in return teenagers could run sessions on using smartphones or booking appointments online. I've also heard of housing schemes where students get cheaper rent for spending a few hours a week with elderly residents, which sounds like a sensible arrangement. The key is that it shouldn't feel like charity. If both sides get something out of it, they'll keep coming back."
+        }
+      ]
+    },
+    {
+      "id": "cc-person-1-4",
+      "category": "person",
+      "title": "Describe someone you know who is good at their job.",
+      "bullets": [
+        "who this person is",
+        "what his or her job involves",
+        "how you know this person",
+        "and explain why you think he or she is so good at this job"
+      ],
+      "notes": [
+        "Wanjiru, pharmacist, main road nr my flat",
+        "Nairobi, 4 yrs, Mum's blood pressure tablets",
+        "job: prescriptions, advice, stock",
+        "knows names, plain language, never rushes",
+        "last yr: new tablets clash with old",
+        "she rang doctor herself, changed",
+        "honest: 'you don't need that'",
+        "cares > sells; trust her"
+      ],
+      "sample": "The person I've chosen is Wanjiru, who runs the small pharmacy on the main road near my flat in Nairobi. I've been going there for about four years, mostly to collect my mother's blood pressure tablets, so I've had plenty of chances to watch her at work.\n\nOn the face of it, her job is fairly simple. She hands over what the doctor has prescribed, gives advice about minor problems like coughs and stomach upsets, and keeps the shelves stocked. But she does far more than that. She knows most of her customers by name, and she explains things in plain language, how to take the medicine, what to avoid, when to go back to the doctor, without ever making you feel rushed, even when there's a queue out of the door.\n\nThe moment I realised how good she was came last year. My mother had been given a new prescription by a different clinic, and when I handed it over, Wanjiru frowned and said the new tablets shouldn't be taken with the old ones. She phoned the doctor herself, there and then, and got it changed. If she hadn't been paying attention, my mother could have become quite ill.\n\nWhat makes her so good is partly knowledge, of course, but I think it's mainly that she really cares, and she's honest. More than once she's told me, 'You don't need that, save your money,' which can't be good for business. She's worth her weight in gold to our neighbourhood, and frankly I'd choose her over a bigger, shinier pharmacy any day.",
+      "highlights": [
+        {
+          "phrase": "I've been going there for about four years",
+          "why": "Present perfect continuous for a repeated activity that started in the past and is still happening."
+        },
+        {
+          "phrase": "On the face of it, her job is fairly simple.",
+          "why": "'On the face of it' introduces how something appears, preparing the listener for the contrast that follows ('But she does far more than that')."
+        },
+        {
+          "phrase": "without ever making you feel rushed",
+          "why": "'Without' + -ing packs extra information into the sentence smoothly, a mark of flexible grammar."
+        },
+        {
+          "phrase": "The moment I realised how good she was came last year.",
+          "why": "This sentence opens a short story inside the talk. A specific incident is far more convincing than general praise."
+        },
+        {
+          "phrase": "If she hadn't been paying attention, my mother could have become quite ill.",
+          "why": "A third conditional with 'could have' to imagine a different result in the past."
+        },
+        {
+          "phrase": "She's worth her weight in gold",
+          "why": "A mild, well-known idiom for someone extremely useful or valuable. It fits a talk about a person's work."
+        },
+        {
+          "phrase": "I'd choose her over a bigger, shinier pharmacy any day",
+          "why": "'I'd choose X over Y any day' states a strong hypothetical preference, and the two comparatives ('bigger, shinier') finish the talk with a clear personal judgement."
+        }
+      ],
+      "vocabulary": [
+        { "term": "prescribe", "meaning": "(of a doctor) to say officially which medicine a patient should take; the written order is a prescription" },
+        { "term": "in plain language", "meaning": "using simple, clear words that anyone can understand" },
+        { "term": "a stomach upset", "meaning": "a minor illness that makes you feel sick or gives you a pain in your stomach" },
+        { "term": "keep the shelves stocked", "meaning": "to make sure a shop always has enough goods to sell" },
+        { "term": "there and then", "meaning": "immediately, at that moment and in that place" },
+        { "term": "pay attention", "meaning": "to watch, listen or think carefully about something" },
+        { "term": "worth your weight in gold", "meaning": "extremely useful or valuable to other people" }
+      ],
+      "followUps": [
+        "Would you like to do the same job as this person?",
+        "Do most people you know enjoy their work?"
+      ],
+      "part3": [
+        {
+          "q": "Is natural talent or hard work more important for being good at a job?",
+          "function": "opinion",
+          "sample": "I'd put hard work first for the vast majority of jobs. Talent might decide who becomes a concert pianist, but in ordinary professions like nursing, accounting or plumbing, what separates the excellent from the average is usually years of careful practice and a willingness to keep learning. I've worked with naturally clever people who took it easy and were overtaken by slower colleagues who simply cared more. Talent does give you a head start, I admit, and in a few creative fields you probably can't manage without it. Still, on its own it's rarely enough."
+        },
+        {
+          "q": "Why do some people stay in jobs that do not really suit them?",
+          "function": "explain",
+          "sample": "Money is the obvious reason. If you've got rent to pay and a family to support, you can't just walk away because the work doesn't suit you. But fear plays a part too. Starting again means being a beginner, possibly on a lower salary, and after ten years in one field that's a frightening idea. There's also pressure from relatives, at least where I'm from, where a secure office job is seen as a success even if you're miserable in it. Some people do eventually make the leap, but usually only when something forces them to."
+        },
+        {
+          "q": "Do people change jobs more often now than previous generations did?",
+          "function": "compare",
+          "sample": "Definitely, at least in the cities. My grandfather worked for the same railway company for thirty-five years and would have considered leaving disloyal. People my age expect to move every three or four years, partly because that's how you get a pay rise and partly because companies themselves are less loyal than they were. The older system gave people security and a pension, whereas ours gives variety and faster progress, if you're lucky. I'm not convinced we're happier, though, because constantly proving yourself to a new employer is tiring."
+        },
+        {
+          "q": "Which skills do you think employers will value most in twenty years' time?",
+          "function": "predict",
+          "sample": "My guess is that the human skills will matter more, not less. A lot of technical tasks, writing basic reports, analysing figures, even some coding, are already being done by software, and that trend will surely continue. What's harder to automate is dealing with people: calming an angry customer, leading a team, persuading someone to change their mind. I'd also expect adaptability to be near the top of the list, since nobody will be able to rely for long on what they learnt at university. Predictions like this are often wrong, of course, but that's where I'd put my money."
+        },
+        {
+          "q": "How should companies reward employees who do their jobs especially well?",
+          "function": "suggest",
+          "sample": "A bonus is always welcome, but I'd suggest companies think beyond money. In my experience, what good employees want most is to be trusted, so giving them more freedom over how and when they work is a powerful reward and costs almost nothing. Paying for training is another option, because it shows the company sees a future for them. And simple recognition matters more than managers realise: a specific thank-you in front of the team, not a general email. The one thing I'd avoid is rewarding a star performer only with extra work, which happens far too often."
+        }
+      ]
+    },
+    {
+      "id": "cc-person-1-5",
+      "category": "person",
+      "title": "Describe a family member you spend a lot of time with.",
+      "bullets": [
+        "who this person is",
+        "what he or she is like",
+        "what you usually do together",
+        "and explain why you spend so much time with this person"
+      ],
+      "notes": [
+        "Dad, 58, bike repair shop, Gdańsk",
+        "me: afternoons after lectures + Saturdays",
+        "him: wheels, gears / me: customers, parts, website",
+        "perfectionist, quiet, radio, awful jokes",
+        "Sunday a.m. ride along coast, coffee, talk",
+        "why 1: practical (no staff, I need money)",
+        "why 2: distant as teen, close now",
+        "after graduation: will miss it"
+      ],
+      "sample": "The family member I spend the most time with is definitely my dad. He's fifty-eight, and he owns a small bicycle repair shop in Gdańsk, in the north of Poland, which is where I work most afternoons once my lectures are over, and all day on Saturdays.\n\nIn the shop we've got quite a clear division of labour. He does the difficult mechanical jobs, things like rebuilding wheels and adjusting gears, while I deal with customers, order parts and look after the website, which he refuses to go anywhere near. He's a real perfectionist, so he'll happily spend an hour on something the customer would never notice. He doesn't talk much while he's working, but the radio's always on, and every so often he comes out with a truly terrible joke.\n\nOutside work, we usually go for a ride together on Sunday mornings, out along the coast and back, with a stop for coffee. That's when we actually talk, about my course, football, whatever's on our minds.\n\nThe reason we spend so much time together is partly practical. He can't afford to take on staff, and I need the money. But it's become more than that. When I was a teenager we weren't especially close. He used to leave before I got up and come home exhausted, so I hardly saw him. Working side by side has changed that completely, and I feel I know him far better now than I did five years ago. I'll probably move away after I graduate, and I suspect these afternoons are what I'll miss most.",
+      "highlights": [
+        {
+          "phrase": "we've got quite a clear division of labour",
+          "why": "A precise collocation ('division of labour') used lightly, to explain who does what."
+        },
+        {
+          "phrase": "which he refuses to go anywhere near",
+          "why": "A relative clause that adds a humorous detail about his character without starting a new sentence."
+        },
+        {
+          "phrase": "he'll happily spend an hour on something the customer would never notice",
+          "why": "'Will' here describes typical present behaviour, not the future. It is a natural way to describe someone's habits."
+        },
+        {
+          "phrase": "every so often he comes out with a truly terrible joke",
+          "why": "'Every so often' (occasionally) and 'come out with' (say something unexpectedly) are natural spoken chunks."
+        },
+        {
+          "phrase": "He used to leave before I got up and come home exhausted",
+          "why": "'Used to' contrasts the past routine with the present situation, which is the heart of the explanation."
+        },
+        {
+          "phrase": "I know him far better now than I did five years ago",
+          "why": "A comparison across time, strengthened with 'far' and completed with 'than I did'."
+        },
+        {
+          "phrase": "I suspect these afternoons are what I'll miss most",
+          "why": "'I suspect' is a natural way to speculate, and the ending looks ahead to the future."
+        }
+      ],
+      "vocabulary": [
+        { "term": "division of labour", "meaning": "the way work is shared so that each person does particular tasks" },
+        { "term": "perfectionist", "meaning": "a person who is not satisfied unless every detail is exactly right" },
+        { "term": "every so often", "meaning": "sometimes, but not regularly" },
+        { "term": "come out with something", "meaning": "to say something suddenly or unexpectedly" },
+        { "term": "take on staff", "meaning": "to employ new workers" },
+        { "term": "side by side", "meaning": "next to each other, especially when working together" },
+        { "term": "on your mind", "meaning": "in your thoughts, especially because it worries or interests you" }
+      ],
+      "followUps": [
+        "Do you and this person ever disagree about anything?",
+        "Is there another relative you would like to see more often?"
+      ],
+      "part3": [
+        {
+          "q": "How have families in your country changed over the last few decades?",
+          "function": "compare",
+          "sample": "They've become smaller and more spread out, I'd say. My grandparents grew up with five or six brothers and sisters, all living within walking distance, whereas most couples I know have one or two children, and it's quite normal to have a sister in another country. Roles at home have shifted as well. When my father was young, cooking was his mother's job and nobody questioned it, but in my generation it's shared far more equally. What hasn't changed much is that people still turn to family first in a crisis, even if they only meet a few times a year."
+        },
+        {
+          "q": "Why do many young adults now live with their parents for longer than in the past?",
+          "function": "explain",
+          "sample": "The main reason is financial, without a doubt. Rents in the big cities have risen much faster than starting salaries, so a graduate in a first job simply can't afford a flat alone, let alone save for a deposit. People are also studying for longer and marrying later, which removes the traditional moment for moving out. And I think attitudes have softened. Living at home at twenty-eight used to be slightly embarrassing, whereas now it's seen as sensible. Not everyone enjoys it, of course, but for many it's the only realistic way to get on their feet."
+        },
+        {
+          "q": "Is it a good idea for members of the same family to run a business together?",
+          "function": "evaluate",
+          "sample": "It can work brilliantly, but it's riskier than people assume. The big advantage is trust. You know your relatives won't cheat you, and they'll work late without being asked because the business is theirs too. The danger is that work problems follow you home. An argument about money at the office becomes an argument at the dinner table, and it's very hard to criticise your own brother, never mind dismiss him. From what I've seen, family firms do well when everyone has a clearly defined role. Without that, the relationship usually suffers before the business does."
+        },
+        {
+          "q": "Do you think parents today spend enough time with their children?",
+          "function": "opinion",
+          "sample": "Not really, although I don't think that's entirely their fault. In a lot of families both parents work full time and commute, so on a weekday there might be an hour between getting home and the children's bedtime, and part of that goes on cooking. What bothers me more is the quality of the time. You often see a family in a restaurant with everyone looking at a different screen. I'd argue that half an hour of real attention, reading together or just chatting, is worth more than a whole evening in the same room."
+        },
+        {
+          "q": "Do you think family ties will become weaker in the future?",
+          "function": "predict",
+          "sample": "I don't think they'll become weaker so much as different. People will almost certainly live further apart, because careers are more international, so the daily contact my grandparents had with their relatives is unlikely to come back. On the other hand, technology makes distance matter less; my cousins abroad are in our family group chat every day. I'd also predict that as populations age, the generations will need each other more, for childcare in one direction and care in the other. So there'll probably be fewer Sunday lunches, but I'd be surprised if the bond itself disappeared."
+        }
+      ]
+    },
+    {
+      "id": "cc-person-1-6",
+      "category": "person",
+      "title": "Describe a person who helped you when you needed it.",
+      "bullets": [
+        "who this person was",
+        "what situation you were in",
+        "how he or she helped you",
+        "and explain how you felt about this help"
+      ],
+      "notes": [
+        "2 yrs ago, scholarship interview 9 a.m.",
+        "Yogyakarta, motorbike died 3 km away",
+        "best shirt, heat, phone 5%",
+        "Ratna, food stall, waved me over",
+        "iced tea, rang nephew (workshop)",
+        "her son gave me a lift",
+        "5 min to spare, got scholarship",
+        "relieved, then humbled; now I stop for others"
+      ],
+      "sample": "I want to tell you about a woman called Ratna, who helped me out on what could have been one of the worst mornings of my life.\n\nAbout two years ago, I had a nine o'clock interview for a university scholarship on the other side of Yogyakarta, and I'd set off early on my motorbike. Roughly three kilometres from the campus, the engine just died. So there I was, in my best shirt, pushing a bike along a main road in the heat, with five per cent battery on my phone and no idea what to do.\n\nRatna had a small food stall by the roadside, and she must have seen the panic on my face, because she waved me over. Before I'd even finished explaining, she'd sat me down with a glass of iced tea and was phoning her nephew, who had a repair workshop round the corner. When he said it would take at least an hour, she didn't hesitate. She told her teenage son to take me to the campus on his bike and promised to keep an eye on mine.\n\nI got there with five minutes to spare and, believe it or not, I got the scholarship. If it hadn't been for her, I'd have missed the interview altogether.\n\nAt the time I was enormously relieved, but afterwards I felt more humbled than anything. She was a complete stranger, and she wouldn't take any money when I went back for the bike, only the cakes I'd bought on the way. It's made me far more willing to stop when I see someone else in trouble.",
+      "highlights": [
+        {
+          "phrase": "what could have been one of the worst mornings of my life",
+          "why": "'Could have been' tells the listener at once that disaster was avoided, which creates interest in the story."
+        },
+        {
+          "phrase": "So there I was, in my best shirt, pushing a bike along a main road in the heat",
+          "why": "'So there I was' is a classic storytelling phrase that sets the scene before the key event."
+        },
+        {
+          "phrase": "she must have seen the panic on my face",
+          "why": "'Must have' + past participle makes a confident guess about the past."
+        },
+        {
+          "phrase": "Before I'd even finished explaining, she'd sat me down",
+          "why": "'Before' + past perfect shows that she acted while the speaker was still talking, and 'even' stresses how quickly she took charge."
+        },
+        {
+          "phrase": "promised to keep an eye on mine",
+          "why": "'Keep an eye on' (watch and look after) is an everyday idiom that fits the situation exactly."
+        },
+        {
+          "phrase": "with five minutes to spare",
+          "why": "A useful chunk meaning five minutes earlier than necessary; change the number to fit your own story."
+        },
+        {
+          "phrase": "If it hadn't been for her, I'd have missed the interview altogether.",
+          "why": "'If it hadn't been for' + a person or thing is a compact third conditional: it says the good result depended entirely on her help."
+        },
+        {
+          "phrase": "I felt more humbled than anything",
+          "why": "'More ... than anything' picks out the strongest feeling and answers the final point on the card precisely."
+        }
+      ],
+      "vocabulary": [
+        { "term": "set off", "meaning": "to begin a journey" },
+        { "term": "wave someone over", "meaning": "to move your hand to tell someone to come to you" },
+        { "term": "round the corner", "meaning": "very near, a short walk away" },
+        { "term": "keep an eye on", "meaning": "to watch something or someone to make sure they are safe" },
+        { "term": "believe it or not", "meaning": "used before saying something that is true but may surprise the listener" },
+        { "term": "with time to spare", "meaning": "earlier than necessary, with some time left over" },
+        { "term": "humbled", "meaning": "feeling grateful and less proud because of someone else's kindness or ability" },
+        { "term": "a complete stranger", "meaning": "a person you have never met before and know nothing about" }
+      ],
+      "followUps": [
+        "Have you ever helped someone in a similar situation?",
+        "Do you still see this person?"
+      ],
+      "part3": [
+        {
+          "q": "Why are some people more willing to help strangers than others?",
+          "function": "explain",
+          "sample": "Upbringing has a lot to do with it, I think. If you grew up watching your parents stop for a neighbour or give someone a lift, helping feels normal and you don't stop to calculate the cost. Personal experience matters too. People who've been stuck themselves, like I was that morning, tend to recognise the look on someone's face. And then there's simple confidence: plenty of people would like to help but are afraid of looking foolish or being rejected. So I wouldn't say the others are selfish, exactly. Often they're just shy or in a hurry."
+        },
+        {
+          "q": "Do people in small towns help each other more than people in big cities?",
+          "function": "compare",
+          "sample": "On the whole, yes, though I think it's about familiarity, not character. In a small town you know the person whose car has broken down, or at least you know their cousin, and you'll see them again next week, so ignoring them isn't really an option. In a city of several million, everyone's a stranger and everyone assumes somebody else will deal with it. That said, city people can be extremely generous in an organised way, donating online or volunteering at weekends. The help is there, but it's less spontaneous and more planned than in a village."
+        },
+        {
+          "q": "Should schools require students to do voluntary work in the community?",
+          "function": "opinion",
+          "sample": "I'm in favour of it, as long as it's done properly. Teenagers can easily get through school without ever meeting someone who lives alone or can't afford food, and a few hours a month in a care home or a food bank opens their eyes in a way no lesson can. I realise some people argue that it isn't truly voluntary if it's compulsory, and they have a point. But most of us only discover we enjoy something after being pushed into it. Even if only one student in five carries on afterwards, that seems worth it to me."
+        },
+        {
+          "q": "What do you imagine motivates people who give up their free time to help others?",
+          "function": "speculate",
+          "sample": "It's hard to know for certain, but I'd guess there's usually a mixture of reasons. Some probably do it out of gratitude, because they were helped once and want to pass it on. Others may be looking for company or a sense of purpose, especially after retiring, and volunteering gives them a reason to get up in the morning. I suppose a few are thinking about their CV as well. Personally, I don't think mixed motives matter very much. If a lonely person serves meals to hungry people, both sides come out better off, whatever the original reason was."
+        },
+        {
+          "q": "What could local councils do to encourage neighbours to support one another?",
+          "function": "suggest",
+          "sample": "The first thing I'd suggest is giving people somewhere to meet, because you can't help neighbours you've never spoken to. That could be as modest as a shared garden or a room in the library that residents can book for free. Councils could also set up a simple noticeboard, online or on paper, where people post what they need and what they can offer, like a lift to hospital or help with a form. And small grants for street parties would cost very little. None of this forces anyone to be friendly, but it makes the first conversation much easier."
+        }
+      ]
+    },
+    {
+      "id": "cc-person-1-7",
+      "category": "person",
+      "title": "Describe someone you know who speaks a foreign language well.",
+      "bullets": [
+        "who this person is",
+        "which language he or she speaks",
+        "how he or she learnt it",
+        "and explain why you think he or she speaks it so well"
+      ],
+      "notes": [
+        "cousin Yasmine, 29, tour guide, Alexandria",
+        "Spanish, from 18 (uni), no one at home",
+        "series: subtitles, then none",
+        "exchange partner, nurse, Seville, 2x a week",
+        "Madrid couple: 'where in Spain did you live?'",
+        "jokes, slang, switches fast",
+        "why: not afraid of mistakes (me: too careful)",
+        "uses it daily, never rusty"
+      ],
+      "sample": "The person who comes to mind straight away is my cousin Yasmine. She's twenty-nine and works as a tour guide in Alexandria, where we both grew up, and the language she's brilliant at is Spanish.\n\nWhat's impressive is that she didn't grow up with it at all. Nobody in our family speaks a word of Spanish, and she only started at eighteen, when she chose it as her second language at university. The classes gave her the grammar, but she says she really learnt it outside the classroom. She used to watch Spanish series every night, first with subtitles and then without. She also found a language exchange partner online, a nurse from Seville, and they'd talk for half an hour, twice a week, for years. They're still in touch, actually.\n\nTo give you an idea of how good she is, I once joined one of her walking tours, and a couple from Madrid asked her which part of Spain she'd lived in. She's never even been there. She can tell jokes, she picks up slang, and she switches between Arabic and Spanish without having to stop and think.\n\nI think there are two reasons she's so good. First, she isn't afraid of making a fool of herself. She'd rather say something wrong and be corrected than stay silent, whereas I'm much more cautious with my English, and I'm sure it's held me back. Second, she uses it for hours every day at work, so it never gets rusty. If she ever moved to Spain, I imagine she'd pass for a local within a few months.",
+      "highlights": [
+        {
+          "phrase": "The person who comes to mind straight away is my cousin Yasmine.",
+          "why": "A confident opening that paraphrases the card instead of repeating its words."
+        },
+        {
+          "phrase": "Nobody in our family speaks a word of Spanish",
+          "why": "'Not speak a word of' is the natural collocation for having no knowledge of a language at all."
+        },
+        {
+          "phrase": "She used to watch Spanish series every night, first with subtitles and then without",
+          "why": "'Used to' for a past routine, with a clear two-step sequence that shows how she progressed."
+        },
+        {
+          "phrase": "they'd talk for half an hour, twice a week, for years",
+          "why": "'Would' for a repeated past action. The three short time phrases give a strong sense of regular effort."
+        },
+        {
+          "phrase": "She'd rather say something wrong and be corrected than stay silent",
+          "why": "'Would rather ... than ...' expresses a preference between two actions; both verbs are bare infinitives."
+        },
+        {
+          "phrase": "whereas I'm much more cautious with my English",
+          "why": "'Whereas' sets up a direct contrast, and the comparison with the speaker makes the point personal."
+        },
+        {
+          "phrase": "so it never gets rusty",
+          "why": "'Rusty' is an idiomatic way to describe a skill that has become weak through lack of practice."
+        },
+        {
+          "phrase": "If she ever moved to Spain, I imagine she'd pass for a local within a few months.",
+          "why": "A second conditional with 'ever' and 'I imagine' to speculate about something that may never happen. It also ends the talk by looking ahead."
+        }
+      ],
+      "vocabulary": [
+        { "term": "subtitles", "meaning": "words shown at the bottom of a screen that give the speech in writing, often in translation" },
+        { "term": "language exchange partner", "meaning": "someone who helps you practise their language while you help them practise yours" },
+        { "term": "pick up (slang)", "meaning": "to learn something informally, by hearing it, without studying it" },
+        { "term": "switch between", "meaning": "to change quickly from one language or thing to another and back" },
+        { "term": "make a fool of yourself", "meaning": "to do or say something that makes you look silly in front of others" },
+        { "term": "hold someone back", "meaning": "to stop someone from making as much progress as they could" },
+        { "term": "rusty", "meaning": "(of a skill) not as good as it used to be because you have not practised" },
+        { "term": "pass for", "meaning": "to be accepted as or mistaken for something you are not, such as a native speaker" }
+      ],
+      "followUps": [
+        "Would you like to learn the language this person speaks?",
+        "Do many people in your country speak a second language?"
+      ],
+      "part3": [
+        {
+          "q": "Why do you think some people seem to learn languages more easily than others?",
+          "function": "speculate",
+          "sample": "I'm not a linguist, so this is partly guesswork, but I suspect personality matters at least as much as ability. Outgoing people are happy to chat and make mistakes, so they simply get far more practice than someone who waits until every sentence is perfect. A good ear might help as well; people who are musical often seem to copy accents easily. And there could be an advantage in already knowing a second language, because you understand how learning one works. It may also be that some people just need it more, and necessity is a very effective teacher."
+        },
+        {
+          "q": "Is learning a language in a classroom as effective as learning it by living in the country?",
+          "function": "compare",
+          "sample": "They're good at different things, I'd say. A classroom gives you structure: someone explains the grammar, corrects your writing and makes sure you don't skip the boring parts. Living abroad gives you volume, hours of listening every day and real situations where you have to make yourself understood, so your fluency and confidence grow much faster. The problem is that people who only learn 'on the street' often keep the same basic mistakes for years because nobody corrects them. Ideally you'd do a year or two of classes first and then go, to make the most of being there."
+        },
+        {
+          "q": "At what age do you think children should start learning a foreign language?",
+          "function": "opinion",
+          "sample": "As early as possible, in my view, ideally at five or six. At that age children absorb sounds without effort and, just as importantly, they aren't embarrassed, so they'll happily sing or repeat things that would make a teenager cringe. I wouldn't want formal grammar lessons for children that young, though. It should be songs, games and stories. The usual objection is that it might confuse them or harm their first language, but children in bilingual families cope perfectly well. If anything, the risk is starting early with a poorly trained teacher, which can put them off for life."
+        },
+        {
+          "q": "How useful are translation apps for people who do not speak a language?",
+          "function": "evaluate",
+          "sample": "For practical survival, they're remarkably good now. You can point your phone at a menu or a train timetable and understand it instantly, and for a tourist that's often enough. Where they fall short is in real conversation. There's an awkward pause while the phone does its work, humour gets lost, and you can't build a friendship or negotiate a contract through a screen. They also make mistakes with tone, so you can sound rude without meaning to. So I'd call them an excellent tool for emergencies and a rather poor substitute for actually knowing the language."
+        },
+        {
+          "q": "Do you think fewer languages will be spoken around the world in the future?",
+          "function": "predict",
+          "sample": "Sadly, I think that's almost certain. Small languages are already disappearing as young people move to cities and switch to whichever language gets them a job, and I can't see that reversing. Within a century, a good many of today's languages may well have fallen out of daily use, and a handful of big ones will dominate business and the internet even more. That said, I'm cautiously hopeful about a few cases, because recordings, apps and school programmes have helped some communities bring their languages back. So the overall number will fall, but perhaps not as far as people fear."
+        }
+      ]
+    },
+    {
+      "id": "cc-person-1-8",
+      "category": "person",
+      "title": "Describe a famous person from your country you would like to meet.",
+      "bullets": [
+        "who this person is",
+        "what he or she is famous for",
+        "what you would like to ask or talk about",
+        "and explain why you would like to meet this person"
+      ],
+      "notes": [
+        "Tomás Huarcaya, wildlife film-maker",
+        "TV series: coast, Andes, Amazon",
+        "I was ~12, family watched Sundays",
+        "before: nature shows all foreign",
+        "weeks in a hide for one shot",
+        "ask: what went wrong? places still OK now?",
+        "why: me = environmental science because of him",
+        "down-to-earth, visits small-town schools"
+      ],
+      "sample": "If I could meet anyone from my country, it'd be Tomás Huarcaya. He's a wildlife film-maker, and in Peru he's pretty much a household name because of a television series he made about our landscapes, from the Pacific coast up into the Andes and down to the Amazon.\n\nI must have been about twelve when it was first shown, and I remember my whole family sitting down to watch it on Sunday evenings. Before that, nature programmes here had nearly always been foreign, filmed in Africa or the Arctic. His was the first one that showed us our own country, with a narrator who sounded like one of us. He'd spend weeks in a hide waiting for one shot of a bird, and somehow he made that patience look exciting.\n\nIf I did get the chance to meet him, I wouldn't want to waste it on a selfie. I'd ask about what went wrong, the trips where it rained for a month or the animal never appeared, because I suspect those stories are better than the ones on screen. I'd also love to know whether he thinks the places he filmed are still in good shape.\n\nI'd choose him mainly for personal reasons. I'm studying environmental science, and I can trace that decision straight back to those Sunday evenings. On top of that, he's stayed remarkably down-to-earth. He still visits schools in small towns, and by all accounts he's just as happy talking to children as he is appearing on television. An hour with him would teach me more than a term of lectures.",
+      "highlights": [
+        {
+          "phrase": "If I could meet anyone from my country, it'd be",
+          "why": "Opening with a second conditional immediately matches the hypothetical nature of the card ('would like to meet'). The film-maker in this sample is invented: in the test, choose a real person you can say plenty about."
+        },
+        {
+          "phrase": "he's pretty much a household name",
+          "why": "'A household name' is the standard idiom for someone almost everybody has heard of; 'pretty much' softens it naturally."
+        },
+        {
+          "phrase": "I must have been about twelve when it was first shown",
+          "why": "'Must have been' makes a logical guess about the past. It shows more range than 'I think I was', which is also correct."
+        },
+        {
+          "phrase": "His was the first one that showed us our own country",
+          "why": "The possessive pronoun 'his' stands alone as the subject (his programme), and 'the first one that ...' says exactly what made it special."
+        },
+        {
+          "phrase": "If I did get the chance to meet him, I wouldn't want to waste it on a selfie.",
+          "why": "Emphatic 'did' inside a second conditional stresses that the meeting is unlikely but worth imagining."
+        },
+        {
+          "phrase": "I can trace that decision straight back to those Sunday evenings",
+          "why": "'Trace something back to' links a present situation to its origin: a clear way to explain a person's influence."
+        },
+        {
+          "phrase": "by all accounts he's just as happy talking to children as he is appearing on television",
+          "why": "'By all accounts' reports what people generally say, and 'just as ... as' makes an equal comparison."
+        },
+        {
+          "phrase": "An hour with him would teach me more than a term of lectures.",
+          "why": "A hypothetical comparison that rounds off the talk with a strong final reason."
+        }
+      ],
+      "vocabulary": [
+        { "term": "a household name", "meaning": "a person or product that almost everyone in a country knows" },
+        { "term": "narrator", "meaning": "the person whose voice explains what is happening in a film or programme" },
+        { "term": "hide", "meaning": "a small covered shelter where people wait quietly to watch or film wild animals" },
+        { "term": "in good shape", "meaning": "in good condition" },
+        { "term": "trace something back to", "meaning": "to find the origin or cause of something in an earlier time or event" },
+        { "term": "down-to-earth", "meaning": "practical, modest and easy to talk to, not behaving as if you are important" },
+        { "term": "by all accounts", "meaning": "according to what people say" }
+      ],
+      "followUps": [
+        "Do your friends admire this person as well?",
+        "Would you like to be famous yourself?"
+      ],
+      "part3": [
+        {
+          "q": "Why are so many people interested in the private lives of famous people?",
+          "function": "explain",
+          "sample": "Partly it's ordinary curiosity on a bigger scale. People have always gossiped about their neighbours, and celebrities are like neighbours that everybody shares, so they give us something to talk about with almost anyone. There's also an element of escape: reading about someone's enormous house or glamorous wedding is a break from your own routine. And, if I'm honest, I suspect some people enjoy the bad news most, because a star's divorce or failure makes them seem more human. It isn't a very noble instinct, but it does seem to be a universal one."
+        },
+        {
+          "q": "How has the internet changed what it means to be famous?",
+          "function": "compare",
+          "sample": "I'd say the main change is distance. Fifty years ago a film star was a remote figure you saw at the cinema and in the occasional magazine interview, and that mystery was part of the appeal. Today famous people are expected to post daily and reply to fans, so they seem closer but have far less privacy. It's also much quicker to become famous, and to be forgotten. A teenager can reach millions with one video and be yesterday's news within a year, whereas in the past fame took longer to earn and generally lasted longer too."
+        },
+        {
+          "q": "Do famous people have a responsibility to set a good example?",
+          "function": "opinion",
+          "sample": "To some extent, yes, though I don't think it's fair to expect them to be saints. Nobody signs a contract promising to be a role model when they become a footballer or a singer. Still, they know perfectly well that children copy them, and they earn a great deal from that attention, so I'd say a basic level of responsibility comes with it: not advertising gambling to teenagers, for instance, or boasting about dangerous driving. Beyond that, their private mistakes are their own business. I'd actually put more responsibility on parents to explain that talent and good character are different things."
+        },
+        {
+          "q": "What problems might someone face if they became famous at a very young age?",
+          "function": "speculate",
+          "sample": "I can imagine quite a few. For a start, they'd probably miss out on the ordinary experiences that teach you who you are, like going to school, making mistakes in private and having friends who aren't paid to be around you. There might be a lot of pressure as well, if the whole family's income depended on a fifteen-year-old. And I suppose the hardest part could come later: if the attention disappeared at twenty-five, they might struggle to cope with being ordinary. Some young stars clearly manage very well, but I'd guess they're the ones with unusually sensible parents."
+        },
+        {
+          "q": "How could the media report on famous people in a more responsible way?",
+          "function": "suggest",
+          "sample": "The most obvious step would be to leave their children alone completely; I'd support a firm rule against publishing photos of minors without permission. Editors could also draw a clearer line between what's in the public interest and what the public is merely curious about. A singer dodging tax is a legitimate story, whereas the same singer on a beach in a swimsuit isn't. Finally, I'd like to see corrections given the same space as the original story when something turns out to be false. Realistically, though, none of this will happen unless readers stop clicking on the gossip."
+        }
+      ]
+    }
+  ]
+}

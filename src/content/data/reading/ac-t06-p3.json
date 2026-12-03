@@ -1,0 +1,210 @@
+{
+  "kind": "reading",
+  "id": "ac-t06-p3",
+  "module": "academic",
+  "test": 6,
+  "part": 3,
+  "title": "The Price of the Sky",
+  "blurb": "Has spaceflight passed from governments to companies? A writer weighs up who should build, fund and police our activity in orbit.",
+  "topic": "space",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "The Price of the Sky",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "The history of spaceflight is usually told in two acts. In the first, opened by the Soviet launch of Sputnik in 1957, rival governments poured money into rockets for national prestige. In the second, now under way, the state has stepped aside and private companies have taken the controls. It is a tidy story, and a misleading one. Even the Apollo programme, the high point of public ambition, was largely built by industry: at its peak in the mid-1960s it involved some 400,000 people, most of them employed not by the government but by around 20,000 firms and universities. The historian Dr Leila Farahani calls Apollo 'a public mission carried out by private hands'."
+        },
+        {
+          "label": "B",
+          "text": "What is genuinely new, Farahani argues, is not who builds spacecraft but who owns them once they are built. I would add a second change: who pays when things go wrong. For decades, space agencies relied on 'cost-plus' contracts, which reimbursed a manufacturer's expenses in full and added a fee on top. The arrangement made sense when nobody knew what a moon rocket ought to cost, but it gave contractors little reason to economise, since any overspending was simply passed on to the taxpayer."
+        },
+        {
+          "label": "C",
+          "text": "In 2006 the American space agency tried something different. Rather than design its own supply vehicle for the International Space Station, it offered companies fixed payments for agreed milestones, letting them keep their designs but leaving them to absorb any overruns. Private cargo craft began reaching the station in 2012, and private crew capsules in 2020; until then, following the Shuttle's retirement in 2011, the United States had to buy seats on Russian spacecraft, eventually at more than 80 million dollars each. Judged by results, the experiment has been a success, though it is worth remembering that delivering supplies to a known destination is a well-defined task of exactly the kind that fixed prices suit."
+        },
+        {
+          "label": "D",
+          "text": "By most estimates, the cost of lifting a kilogram into low orbit has fallen more than tenfold since the Shuttle era, and the sight of a booster landing upright, first achieved with an orbital rocket in 2015, has become almost routine. Admirers credit engineering brilliance, but Dr Chiara Vitale, an aerospace economist, is less impressed. Vertical landing, she points out, had been demonstrated in test flights in the 1990s; what was missing was not the know-how but an organisation with a reason to use it, and an agency funded regardless of its launch costs had none. I find her account persuasive as far as it goes, although it rather underplays the years of patient, expensive trial and error that reusable rockets demanded."
+        },
+        {
+          "label": "E",
+          "text": "There are, however, tasks that no market is likely to take on. The James Webb Space Telescope, launched in 2021 at a cost of roughly ten billion dollars, will never repay its builders in any currency a shareholder would recognise. Professor Diego Salcedo, an astrophysicist, gives two reasons for keeping such missions public: markets do not produce knowledge that has no buyer, and public observatories must normally release their data after a fixed period, whereas a company owning a telescope would keep what it saw to itself. On the first point he is surely right: an instrument that looks back towards the earliest galaxies offers nothing that anyone could sell. The second is more doubtful, since a company might well find that selling access to its observations, or simply publishing them to build a reputation, paid better than secrecy."
+        },
+        {
+          "label": "F",
+          "text": "Nor should we imagine that the commercial sector grew up independently of the state. Rajiv Menon, who once negotiated launch contracts for a European government, describes most so-called private space companies as 'contractors with better marketing'. Their early survival, he notes, depended on public money, and government agencies remain their largest and most reliable customers. There is truth in this, yet the description now looks somewhat dated. The biggest operators earn a growing share of their income from ordinary households and businesses, satellite broadband being the obvious example, and it is this independence that ought to concern us."
+        },
+        {
+          "label": "G",
+          "text": "Once a company no longer needs the state as a customer, the state's influence rests largely on regulation, and here the record is thin. In early 2019 around 2,000 working satellites circled the Earth; by the mid-2020s there were at least four times as many, most belonging to a single operator. Astronomers complain that the bright trails these satellites leave spoil long-exposure images, while engineers warn that one collision could scatter debris that triggers others. The Outer Space Treaty of 1967 already makes each country responsible for what its companies do in space, and Dr Hiroko Takahashi, a specialist in space law, considers it sound in principle. The difficulty, she argues, is that national licensing authorities compete to attract firms, rather as some countries offer ships a 'flag of convenience', and few are willing to impose conditions that might drive business elsewhere."
+        },
+        {
+          "label": "H",
+          "text": "None of this means that the commercial turn has been a mistake; for routine tasks such as delivering cargo, it would be perverse to want the old arrangements back. I am more doubtful about claims that private enterprise will soon carry settlers to Mars; deadlines of that kind have been announced, and quietly moved, often enough to justify some caution. Governments, it seems to me, should buy transport where a genuine market exists, pay for the science that nobody will sell and, above all, act as guardians of an orbital environment that belongs to no one and is therefore in danger of becoming the property of whoever arrives first."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The writer mentions the number of people who worked on the Apollo programme in order to",
+          "choices": [
+            "emphasise how much the government was prepared to spend on national prestige.",
+            "show that the space industry once employed more people than it does today.",
+            "question the belief that private involvement in spaceflight is something new.",
+            "suggest that universities made the greatest contribution to the programme."
+          ],
+          "answer": ["C"],
+          "explanation": "The answer is in paragraph A. After describing the popular 'two acts' story, in which private companies take over only recently, the writer calls it 'misleading' and says that 'even' Apollo was 'largely built by industry', with most of its 400,000 workers employed by firms and universities rather than the government. The figure therefore challenges the idea that private involvement is new. Option A is tempting because 'national prestige' and 'public ambition' are mentioned, but the number describes who did the work, not how much was spent.",
+          "evidence": "Even the Apollo programme, the high point of public ambition, was largely built by industry"
+        },
+        {
+          "n": 2,
+          "prompt": "What does the writer suggest about the scheme introduced in 2006?",
+          "choices": [
+            "Its success was mainly due to companies being allowed to keep their designs.",
+            "It ended up costing more than buying seats on Russian spacecraft.",
+            "It was set up as a response to the retirement of the Space Shuttle.",
+            "The approach it used may be less suitable for tasks that are harder to specify."
+          ],
+          "answer": ["D"],
+          "explanation": "At the end of paragraph C the writer calls the scheme 'a success' but adds a warning: supplying 'a known destination' is 'a well-defined task of exactly the kind that fixed prices suit'. This implies that the same approach might work less well for tasks that are harder to define. Option C is a trap: the passage gives no reason for setting up the scheme, and the Shuttle's retirement in 2011 is mentioned only to explain why the United States had to buy seats on Russian spacecraft.",
+          "evidence": "though it is worth remembering that delivering supplies to a known destination is a well-defined task of exactly the kind that fixed prices suit"
+        },
+        {
+          "n": 3,
+          "prompt": "How does the writer respond to Vitale's explanation of why launch costs have fallen?",
+          "choices": [
+            "The writer rejects it, pointing out that vertical landing was not achieved until 2015.",
+            "The writer partly accepts it but feels it gives too little weight to the effort required.",
+            "The writer questions it on the grounds that the cost figures are only estimates.",
+            "The writer shares its view that engineering skill played little part in the reduction."
+          ],
+          "answer": ["B"],
+          "explanation": "In paragraph D the writer finds Vitale's account 'persuasive as far as it goes', which is partial acceptance, but says it 'underplays' the long and costly 'trial and error' behind reusable rockets. 'Underplays' is paraphrased as 'gives too little weight to'. Option D goes too far: Vitale plays down engineering, but the writer's reservation shows that the writer thinks the engineering effort did matter.",
+          "evidence": "I find her account persuasive as far as it goes, although it rather underplays the years of patient, expensive trial and error"
+        },
+        {
+          "n": 4,
+          "prompt": "According to the writer, Menon's description of commercial space companies is out of date because",
+          "choices": [
+            "the largest of them increasingly earn money from customers other than governments.",
+            "governments have now stopped buying launch services from private firms.",
+            "the companies have since become more skilled at promoting their services.",
+            "European governments have changed the way that they award launch contracts."
+          ],
+          "answer": ["A"],
+          "explanation": "In paragraph F the writer says Menon's description 'now looks somewhat dated' and explains why in the next sentence: the biggest operators earn 'a growing share of their income from ordinary households and businesses', who are customers other than governments. Option C is a word-spotting trap built on 'marketing', which comes from Menon's own phrase, not from the writer's reason. Option B contradicts the text, which says agencies remain the companies' largest customers.",
+          "evidence": "The biggest operators earn a growing share of their income from ordinary households and businesses"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of commentators below. Match each statement with the correct commentator, A, B, C, D or E. You may use any letter more than once.",
+      "optionsTitle": "List of Commentators",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Leila Farahani" },
+        { "key": "B", "text": "Chiara Vitale" },
+        { "key": "C", "text": "Diego Salcedo" },
+        { "key": "D", "text": "Rajiv Menon" },
+        { "key": "E", "text": "Hiroko Takahashi" }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "prompt": "The main international agreement on space activity is not fundamentally flawed.",
+          "answer": ["E"],
+          "explanation": "In paragraph G, Takahashi 'considers it sound in principle', where 'it' refers to the Outer Space Treaty of 1967, the main international agreement. Do not be put off by the criticism that follows: her complaint is aimed at national licensing authorities, not at the treaty itself. Menon once worked for a government, but he gives no view on any international agreement.",
+          "evidence": "Dr Hiroko Takahashi, a specialist in space law, considers it sound in principle"
+        },
+        {
+          "n": 6,
+          "prompt": "Organisations are unlikely to adopt a cost-cutting technique unless they stand to gain from it.",
+          "answer": ["B"],
+          "explanation": "In paragraph D, Vitale argues that the technology for vertical landing already existed, and that what was missing was 'an organisation with a reason to use it'; an agency funded regardless of its launch costs had no such reason. In other words, the technique was taken up only when someone could profit from it. Paragraph B says something similar about contractors having 'little reason to economise', but that is the writer's own point, not Farahani's.",
+          "evidence": "what was missing was not the know-how but an organisation with a reason to use it"
+        },
+        {
+          "n": 7,
+          "prompt": "Firms that are now seen as commercial could not have got started without government money.",
+          "answer": ["D"],
+          "explanation": "In paragraph F, Menon notes that the 'early survival' of so-called private space companies 'depended on public money'. 'Early survival' is paraphrased as 'got started' and 'public money' as 'government money'. Farahani also links private firms with a state project, but she is talking about the contractors who built Apollo, not about today's commercial companies.",
+          "evidence": "Their early survival, he notes, depended on public money"
+        },
+        {
+          "n": 8,
+          "prompt": "The most important recent change concerns the ownership of spacecraft rather than their construction.",
+          "answer": ["A"],
+          "explanation": "At the start of paragraph B, Farahani argues that what is 'genuinely new' is not who builds spacecraft but 'who owns them once they are built'. 'Builds' becomes 'construction' and 'owns' becomes 'ownership'. The writer then adds a further change, who pays when things go wrong, but that is the writer's own point and not one made by any of the listed commentators.",
+          "evidence": "What is genuinely new, Farahani argues, is not who builds spacecraft but who owns them once they are built."
+        },
+        {
+          "n": 9,
+          "prompt": "Countries' reluctance to lose business to other states leads to weak oversight of companies.",
+          "answer": ["E"],
+          "explanation": "In paragraph G, Takahashi explains that national licensing authorities 'compete to attract firms' and that few will impose conditions 'that might drive business elsewhere'. Licensing authorities are the bodies that oversee companies, and 'drive business elsewhere' is paraphrased as 'lose business to other states'. Menon is a distractor: he once negotiated contracts for a government but does not discuss regulation.",
+          "evidence": "few are willing to impose conditions that might drive business elsewhere"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 10,
+          "prompt": "Cost-plus contracts were never a sensible way to pay for space hardware.",
+          "answer": ["NO"],
+          "explanation": "In paragraph B the writer criticises cost-plus contracts for encouraging overspending, but first concedes that 'the arrangement made sense when nobody knew what a moon rocket ought to cost'. So the writer believes they were sensible at one stage, which contradicts 'never'. Do not let the criticism that follows push you towards YES.",
+          "evidence": "The arrangement made sense when nobody knew what a moon rocket ought to cost"
+        },
+        {
+          "n": 11,
+          "prompt": "Research into the earliest period of the universe is unlikely to attract commercial investment.",
+          "answer": ["YES"],
+          "explanation": "In paragraph E the writer agrees with Salcedo's first point and adds that an instrument studying 'the earliest galaxies' (the earliest period of the universe) 'offers nothing that anyone could sell'. If there is nothing to sell, companies have no reason to invest, so the statement matches the writer's view. The paragraph also opens with the writer's own claim that some tasks are ones 'no market is likely to take on'.",
+          "evidence": "On the first point he is surely right: an instrument that looks back towards the earliest galaxies offers nothing that anyone could sell."
+        },
+        {
+          "n": 12,
+          "prompt": "A company that owned a telescope would certainly keep its observations to itself.",
+          "answer": ["NO"],
+          "explanation": "This is Salcedo's second point, but the writer calls it 'more doubtful' and suggests that a company 'might well' sell access to its data or publish them, because that could pay 'better than secrecy'. The writer therefore rejects the idea that secrecy is certain. Remember that the question asks for the writer's view, not Salcedo's.",
+          "evidence": "The second is more doubtful, since a company might well find that selling access to its observations, or simply publishing them to build a reputation, paid better than secrecy."
+        },
+        {
+          "n": 13,
+          "prompt": "Astronomers have overstated the harm that satellites do to their work.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph G reports that astronomers 'complain' about bright satellite trails spoiling their images, but the writer neither supports nor questions these complaints; the paragraph moves straight on to engineers' fears and then to regulation. NO is tempting because the writer is clearly worried about the growth in satellites, but being concerned about a problem is not the same as judging how accurately astronomers describe its effect on their work. It is therefore impossible to say whether the writer thinks the complaints are exaggerated."
+        },
+        {
+          "n": 14,
+          "prompt": "Announcements about when people will begin living on Mars should not be taken entirely at face value.",
+          "answer": ["YES"],
+          "explanation": "In paragraph H the writer says that deadlines for carrying settlers to Mars have been 'announced, and quietly moved, often enough to justify some caution'. Not taking announcements 'entirely at face value' paraphrases treating them with 'some caution'. The writer does not dismiss the ambition altogether, but is doubtful about the timetables.",
+          "evidence": "deadlines of that kind have been announced, and quietly moved, often enough to justify some caution"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "low orbit", "meaning": "a path around the Earth relatively close to its surface, up to about 2,000 kilometres high" },
+    { "term": "booster", "meaning": "the first and most powerful stage of a rocket, which lifts it off the ground and then separates" },
+    { "term": "long-exposure", "meaning": "(of a photograph) taken with the camera's shutter open for a long time so that faint light is recorded" },
+    { "term": "flag of convenience", "meaning": "the registration of a ship in a country whose rules are less strict than those of the owner's own country" }
+  ]
+}

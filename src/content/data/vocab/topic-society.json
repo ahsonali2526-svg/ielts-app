@@ -1,0 +1,1870 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-society",
+  "title": "Society and social issues",
+  "description": "Seventy band-raising words and expressions for discussing inequality, poverty, community life, ageing populations, social change and values in Writing Task 2 and Speaking Part 3, with the collocations, word families and usage traps that help you build precise, balanced arguments.",
+  "category": "topic",
+  "topic": "society",
+  "items": [
+    {
+      "id": "poverty",
+      "term": "poverty",
+      "pos": "noun",
+      "ipa": "/ˈpɒvəti/",
+      "definition": "the state of being very poor and not having enough money for basic needs such as food, clothing and housing",
+      "example": "Investing in early childhood education is one of the most effective ways to break the cycle of poverty, because the gaps that open up before children start school tend to widen over time.",
+      "synonyms": [
+        "hardship",
+        "deprivation"
+      ],
+      "antonyms": [
+        "wealth",
+        "prosperity"
+      ],
+      "collocations": [
+        "live in poverty",
+        "extreme poverty",
+        "lift people out of poverty"
+      ],
+      "family": [
+        "poor (adj)",
+        "the poor (n)",
+        "impoverished (adj)"
+      ],
+      "band": 5,
+      "note": "'Poverty' is uncountable: say 'a high level of poverty', not 'a poverty' or 'poverties'. When you mean poverty in general, drop the article: 'Poverty affects children's health', not 'The poverty affects children's health'.",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "charity",
+      "term": "charity",
+      "pos": "noun",
+      "ipa": "/ˈtʃærəti/",
+      "definition": "an organisation that collects money or gives practical help to people who need it, or the act of giving such help",
+      "example": "My aunt runs a small charity that collects school uniforms and books for families who can't afford them, and she's always looking for volunteers.",
+      "synonyms": [
+        "good cause",
+        "non-profit organisation"
+      ],
+      "collocations": [
+        "a local charity",
+        "raise money for charity",
+        "a charity shop"
+      ],
+      "family": [
+        "charitable (adj)",
+        "charitably (adv)"
+      ],
+      "band": 5,
+      "note": "As an organisation it is countable ('several charities'); as the idea of giving it is uncountable ('people living on charity'). You give money 'to charity' with no article, and raise money 'for charity'.",
+      "tags": [
+        "community",
+        "poverty"
+      ]
+    },
+    {
+      "id": "old-age",
+      "term": "old age",
+      "pos": "noun",
+      "ipa": "/ˌəʊld ˈeɪdʒ/",
+      "definition": "the last part of a person's life, after they have lived for many years",
+      "example": "Because families are smaller than they used to be, more people will have to plan for how they will be looked after in old age.",
+      "synonyms": [
+        "later life"
+      ],
+      "collocations": [
+        "in old age",
+        "live to a ripe old age",
+        "provide for old age"
+      ],
+      "band": 5,
+      "note": "Say 'in old age' with no article, not 'in the old age'. When you describe people, 'older people' usually sounds more respectful than 'old people', and 'the elderly' can sound impersonal in some contexts.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "volunteer",
+      "term": "volunteer",
+      "pos": "verb",
+      "ipa": "/ˌvɒlənˈtɪə(r)/",
+      "definition": "to offer to do work or give help without being paid, often for an organisation that helps others",
+      "example": "When I was at university I volunteered at a night shelter twice a week, and honestly it taught me more about my city than any lecture did.",
+      "collocations": [
+        "volunteer at a shelter",
+        "volunteer your time",
+        "volunteer to help"
+      ],
+      "family": [
+        "volunteer (n)",
+        "voluntary (adj)",
+        "voluntarily (adv)",
+        "volunteering (n)"
+      ],
+      "band": 5,
+      "note": "Use 'at' or 'with' for the place or group ('volunteer at a food bank', 'volunteer with a youth club') and 'to' + infinitive for the task ('volunteer to help'). 'Voluntary work' is the usual British noun phrase: 'I do voluntary work at weekends'.",
+      "tags": [
+        "community"
+      ]
+    },
+    {
+      "id": "donate",
+      "term": "donate",
+      "pos": "verb",
+      "ipa": "/dəʊˈneɪt/",
+      "definition": "to give money, goods or blood to an organisation or person in order to help, without expecting anything back",
+      "example": "Over two thirds of respondents said they had donated money to a good cause in the previous year, although the average amount given was fairly modest.",
+      "synonyms": [
+        "give",
+        "contribute"
+      ],
+      "collocations": [
+        "donate money to charity",
+        "donate generously",
+        "donate blood"
+      ],
+      "family": [
+        "donation (n)",
+        "donor (n)"
+      ],
+      "band": 5,
+      "note": "The pattern is 'donate something to someone': 'donate clothes to a shelter', not 'donate a shelter clothes'. Unlike 'give', it cannot take two objects.",
+      "tags": [
+        "community"
+      ]
+    },
+    {
+      "id": "struggle",
+      "term": "struggle",
+      "pos": "verb",
+      "ipa": "/ˈstrʌɡl/",
+      "definition": "to try very hard to do something that is difficult, especially to manage with too little money",
+      "example": "Lots of young people here struggle to pay rent and save for a deposit at the same time, so they end up living with their parents well into their twenties.",
+      "synonyms": [
+        "have difficulty",
+        "find it hard"
+      ],
+      "collocations": [
+        "struggle to make ends meet",
+        "struggle financially",
+        "struggle to cope"
+      ],
+      "family": [
+        "struggle (n)",
+        "struggling (adj)"
+      ],
+      "band": 5,
+      "note": "Use 'struggle to do something' ('struggle to pay the bills') or 'struggle with something' ('struggle with debt'), not 'struggle for paying'. 'Struggling families' is a sympathetic, natural way to describe people on low incomes.",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "wealthy",
+      "term": "wealthy",
+      "pos": "adjective",
+      "ipa": "/ˈwelθi/",
+      "definition": "having a large amount of money, property or valuable possessions",
+      "example": "It seems unfair that children from wealthy families can pay for private tutors while equally bright classmates have nobody to help them with their homework.",
+      "synonyms": [
+        "rich",
+        "affluent",
+        "prosperous"
+      ],
+      "antonyms": [
+        "poor",
+        "impoverished"
+      ],
+      "collocations": [
+        "wealthy families",
+        "a wealthy elite",
+        "extremely wealthy"
+      ],
+      "family": [
+        "wealth (n)",
+        "the wealthy (n)"
+      ],
+      "band": 5,
+      "note": "'The wealthy' (with 'the' and no noun) means wealthy people as a group and takes a plural verb: 'the wealthy are'. 'Wealthy' is slightly more formal than 'rich', so it helps you avoid repeating 'rich' in an essay.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "equal",
+      "term": "equal",
+      "pos": "adjective",
+      "ipa": "/ˈiːkwəl/",
+      "definition": "the same in size, value, rights or status as someone or something else",
+      "example": "I'd say everyone in my country has equal rights on paper, but whether they get equal treatment in practice is another matter.",
+      "antonyms": [
+        "unequal"
+      ],
+      "collocations": [
+        "equal rights",
+        "equal access to",
+        "on equal terms"
+      ],
+      "family": [
+        "equality (n)",
+        "equally (adv)",
+        "equalise (v)"
+      ],
+      "band": 5,
+      "note": "Say 'equal to' for amounts ('a sum equal to a month's wages') and 'equal in' for qualities ('equal in status'). 'Equal pay' means the same pay for the same work, which is a narrower idea than 'equal opportunities'.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "lonely",
+      "term": "lonely",
+      "pos": "adjective",
+      "ipa": "/ˈləʊnli/",
+      "definition": "unhappy because you have no friends or nobody to talk to; also used of a place that is far from other people",
+      "example": "Young adults who move to a big city for work can feel surprisingly lonely, even though they are surrounded by people all day.",
+      "collocations": [
+        "feel lonely",
+        "a lonely existence",
+        "lonely and isolated"
+      ],
+      "family": [
+        "loneliness (n)"
+      ],
+      "band": 5,
+      "note": "'Lonely' is an adjective, not an adverb, so say 'live a lonely life', not 'live lonely'. 'Alone' simply means without other people and is not always negative: you can be alone without feeling lonely.",
+      "tags": [
+        "ageing",
+        "community"
+      ]
+    },
+    {
+      "id": "in-need",
+      "term": "in need",
+      "pos": "phrase",
+      "definition": "without enough money, food or other things that are necessary for life",
+      "example": "Every December our neighbourhood collects warm clothes and tinned food for families in need, and people are incredibly generous.",
+      "synonyms": [
+        "needy",
+        "less fortunate"
+      ],
+      "collocations": [
+        "families in need",
+        "those most in need",
+        "in need of help"
+      ],
+      "band": 5,
+      "note": "'In need' comes after the noun: 'people in need', not 'in need people'. Before a noun you can use 'needy' ('needy families'), but be careful: describing a person's character as 'needy' means they demand too much attention.",
+      "tags": [
+        "poverty",
+        "community"
+      ]
+    },
+    {
+      "id": "wealth-gap",
+      "term": "wealth gap",
+      "pos": "noun",
+      "ipa": "/ˈwelθ ɡæp/",
+      "definition": "the difference between the amount of money and property owned by the richest people in a society and the amount owned by the poorest",
+      "example": "Although the economy has grown steadily, the wealth gap has also widened, because most of the gains have gone to people who already owned property and shares.",
+      "synonyms": [
+        "the gap between rich and poor",
+        "wealth inequality"
+      ],
+      "collocations": [
+        "a growing wealth gap",
+        "narrow the wealth gap",
+        "the wealth gap between rich and poor"
+      ],
+      "family": [
+        "wealth (n)",
+        "wealthy (adj)"
+      ],
+      "band": 6,
+      "note": "Use it with 'the': 'the wealth gap is growing'. Strictly, 'wealth' is what people own (savings, property, shares) and 'income' is what they earn, so 'the wealth gap' and 'the income gap' are not exactly the same thing.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "discrimination",
+      "term": "discrimination",
+      "pos": "noun",
+      "ipa": "/dɪˌskrɪmɪˈneɪʃn/",
+      "definition": "treating a person or group unfairly because of their race, sex, age, religion, disability or another characteristic",
+      "example": "Laws against discrimination in the workplace are essential, but on their own they cannot change the attitudes that lie behind it.",
+      "synonyms": [
+        "unfair treatment",
+        "unequal treatment"
+      ],
+      "collocations": [
+        "racial discrimination",
+        "age discrimination",
+        "face discrimination"
+      ],
+      "family": [
+        "discriminate (v)",
+        "discriminatory (adj)"
+      ],
+      "band": 6,
+      "note": "Both the noun and the verb take 'against': 'discrimination against women', 'discriminate against older applicants'. 'Discriminate between' two things has a neutral meaning: to see the difference between them.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "prejudice",
+      "term": "prejudice",
+      "pos": "noun",
+      "ipa": "/ˈpredʒədɪs/",
+      "definition": "an unfair opinion or feeling about a person or group, formed without enough knowledge or reason",
+      "example": "I think a lot of prejudice comes from simply never having met people from a different background, so mixing children in schools really helps.",
+      "synonyms": [
+        "bias",
+        "intolerance"
+      ],
+      "collocations": [
+        "deep-rooted prejudice",
+        "prejudice against",
+        "overcome prejudice"
+      ],
+      "family": [
+        "prejudiced (adj)",
+        "prejudicial (adj)"
+      ],
+      "band": 6,
+      "note": "Prejudice is the attitude; discrimination is the unfair action that may result from it. Say 'prejudice against someone', and describe a person who holds it as 'prejudiced' (with -d), not 'prejudice'.",
+      "tags": [
+        "inequality",
+        "values"
+      ]
+    },
+    {
+      "id": "stereotype",
+      "term": "stereotype",
+      "pos": "noun",
+      "ipa": "/ˈsteriətaɪp/",
+      "definition": "a fixed and oversimplified idea of what a particular type of person is like, which is often untrue or unfair",
+      "example": "Advertisements that show only women doing housework reinforce the stereotype that domestic tasks are not a man's responsibility.",
+      "synonyms": [
+        "generalisation",
+        "preconception"
+      ],
+      "collocations": [
+        "reinforce a stereotype",
+        "a negative stereotype",
+        "gender stereotypes"
+      ],
+      "family": [
+        "stereotypical (adj)",
+        "stereotype (v)",
+        "stereotyping (n)"
+      ],
+      "band": 6,
+      "note": "As a verb it is often passive and followed by 'as': 'teenagers are often stereotyped as lazy'. The usual adjective is 'stereotypical': 'a stereotypical image of older people'.",
+      "tags": [
+        "inequality",
+        "social-change"
+      ]
+    },
+    {
+      "id": "equal-opportunities",
+      "term": "equal opportunities",
+      "pos": "noun",
+      "ipa": "/ˌiːkwəl ˌɒpəˈtjuːnətiz/",
+      "definition": "the principle that everyone should have the same chances in education and employment, whatever their background, sex or race",
+      "example": "A genuinely fair society would guarantee equal opportunities from birth, rather than merely banning unfair treatment once people reach adulthood.",
+      "synonyms": [
+        "equality of opportunity"
+      ],
+      "collocations": [
+        "equal opportunities for all",
+        "promote equal opportunities",
+        "an equal opportunities policy"
+      ],
+      "family": [
+        "equal (adj)",
+        "opportunity (n)"
+      ],
+      "band": 6,
+      "note": "British English uses the plural as a fixed phrase, especially before a noun ('an equal opportunities employer'); American English more often says 'equal opportunity'. Remember that 'equal opportunities' does not mean equal results.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "social-class",
+      "term": "social class",
+      "pos": "noun",
+      "ipa": "/ˌsəʊʃl ˈklɑːs/",
+      "definition": "a group of people in a society who share a similar economic position and status, based on things such as income, education and type of job",
+      "example": "In some societies, social class still shapes which universities people attend and even which accent they speak with.",
+      "synonyms": [
+        "class",
+        "social status"
+      ],
+      "collocations": [
+        "people of all social classes",
+        "the working class",
+        "class divisions"
+      ],
+      "family": [
+        "classless (adj)",
+        "class-conscious (adj)"
+      ],
+      "band": 6,
+      "note": "In everyday use people often just say 'class': 'class divisions', 'working-class communities'. Hyphenate the compound before a noun ('a middle-class family') but not after a verb ('the family is middle class').",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "ageing-population",
+      "term": "ageing population",
+      "pos": "noun",
+      "ipa": "/ˌeɪdʒɪŋ ˌpɒpjuˈleɪʃn/",
+      "definition": "a situation in which the proportion of older people in a country is growing, because people are living longer and fewer babies are being born",
+      "example": "An ageing population places increasing pressure on health services, since older people tend to need more frequent and more expensive treatment.",
+      "synonyms": [
+        "greying population"
+      ],
+      "collocations": [
+        "a rapidly ageing population",
+        "cope with an ageing population",
+        "the challenges of an ageing population"
+      ],
+      "family": [
+        "age (v)",
+        "ageing (n)"
+      ],
+      "band": 6,
+      "note": "British spelling is 'ageing'; 'aging' is American. Use 'an' with the singular ('many countries have an ageing population') or the plural with no article ('countries facing ageing populations').",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "retirement-age",
+      "term": "retirement age",
+      "pos": "noun",
+      "ipa": "/rɪˈtaɪəmənt eɪdʒ/",
+      "definition": "the point in life at which people normally stop working or can start receiving a state pension",
+      "example": "Personally, I think raising the retirement age makes sense for office workers, but it seems a bit harsh on people in physically demanding jobs like construction.",
+      "collocations": [
+        "raise the retirement age",
+        "reach retirement age",
+        "the official retirement age"
+      ],
+      "family": [
+        "retire (v)",
+        "retirement (n)",
+        "retiree (n)"
+      ],
+      "band": 6,
+      "note": "Use the active verb for the event: 'she retired at 60'. 'She is retired' describes her present situation, while the passive 'she was retired early' suggests her employer made her leave.",
+      "tags": [
+        "ageing",
+        "welfare"
+      ]
+    },
+    {
+      "id": "inequality",
+      "term": "inequality",
+      "pos": "noun",
+      "ipa": "/ˌɪnɪˈkwɒləti/",
+      "definition": "an unfair situation in which some people or groups have more money, power or opportunities than others",
+      "example": "Unless governments take steps to reduce inequality, the children of today's lowest earners are likely to face the same limited choices as their parents.",
+      "synonyms": [
+        "disparity",
+        "imbalance"
+      ],
+      "antonyms": [
+        "equality"
+      ],
+      "collocations": [
+        "income inequality",
+        "reduce inequality",
+        "growing inequality"
+      ],
+      "family": [
+        "unequal (adj)",
+        "unequally (adv)",
+        "equality (n)"
+      ],
+      "band": 6,
+      "note": "The noun takes 'in-', not 'un-': 'inequality', never 'unequality'. It is uncountable for the general problem ('inequality has grown') and countable for specific differences ('inequalities in health'). Use 'in' for the area and 'between' for the groups: 'inequality in pay between men and women'.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "living-conditions",
+      "term": "living conditions",
+      "pos": "noun",
+      "ipa": "/ˈlɪvɪŋ kənˌdɪʃnz/",
+      "definition": "the physical circumstances of people's homes and surroundings, such as the quality of their housing, water supply and sanitation",
+      "example": "The survey found that living conditions on the older estates had improved, with far fewer homes reporting damp or overcrowding than ten years earlier.",
+      "synonyms": [
+        "housing conditions"
+      ],
+      "collocations": [
+        "poor living conditions",
+        "improve living conditions",
+        "cramped living conditions"
+      ],
+      "band": 6,
+      "note": "Always plural in this sense: 'living conditions', not 'living condition'. It refers to physical surroundings; for overall material comfort and wealth, use 'standard of living' instead.",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "basic-necessities",
+      "term": "basic necessities",
+      "pos": "noun",
+      "ipa": "/ˌbeɪsɪk nəˈsesətiz/",
+      "definition": "the things people must have in order to live decently, such as food, clean water, shelter and clothing",
+      "example": "No one in a wealthy country should have to choose between paying for heating and buying basic necessities like food and soap.",
+      "synonyms": [
+        "essentials",
+        "the bare necessities"
+      ],
+      "collocations": [
+        "afford basic necessities",
+        "lack basic necessities",
+        "access to basic necessities"
+      ],
+      "family": [
+        "necessary (adj)",
+        "necessitate (v)"
+      ],
+      "band": 6,
+      "note": "In this sense 'necessity' is countable and usually plural ('basic necessities'), whereas 'out of necessity' (because you have no choice) is uncountable. Spelling: one c, double s.",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "community-spirit",
+      "term": "community spirit",
+      "pos": "noun",
+      "ipa": "/kəˌmjuːnəti ˈspɪrɪt/",
+      "definition": "a feeling of friendliness and shared responsibility among people who live in the same area, which makes them willing to help one another",
+      "example": "There's a real community spirit in my street; when the old lady at number ten broke her hip, the neighbours took turns doing her shopping for weeks.",
+      "synonyms": [
+        "sense of community",
+        "neighbourliness"
+      ],
+      "collocations": [
+        "a strong community spirit",
+        "foster community spirit",
+        "a lack of community spirit"
+      ],
+      "family": [
+        "community (n)",
+        "communal (adj)"
+      ],
+      "band": 6,
+      "note": "It can be used with or without 'a' ('a real community spirit', 'little community spirit') but not in the plural. It names the feeling, so it is more precise than repeating 'community' on its own.",
+      "tags": [
+        "community"
+      ]
+    },
+    {
+      "id": "values",
+      "term": "values",
+      "pos": "noun",
+      "ipa": "/ˈvæljuːz/",
+      "definition": "the beliefs a person or group holds about what is right, wrong and important in life",
+      "example": "Schools do not only pass on knowledge; they also teach values such as honesty, fairness and respect for others.",
+      "synonyms": [
+        "principles",
+        "ideals"
+      ],
+      "collocations": [
+        "traditional values",
+        "shared values",
+        "moral values"
+      ],
+      "family": [
+        "value (v)",
+        "valued (adj)"
+      ],
+      "band": 6,
+      "note": "In this sense the word is plural. The singular 'value' usually means how much something is worth or how useful it is, so 'the value of education' and 'the values of a community' mean quite different things.",
+      "tags": [
+        "values"
+      ]
+    },
+    {
+      "id": "gender-equality",
+      "term": "gender equality",
+      "pos": "noun",
+      "definition": "the situation in which men and women have the same rights, responsibilities and opportunities",
+      "example": "Real gender equality would mean fathers taking an equal share of childcare, not simply mothers being allowed to return to work.",
+      "synonyms": [
+        "equality between the sexes"
+      ],
+      "antonyms": [
+        "gender inequality"
+      ],
+      "collocations": [
+        "promote gender equality",
+        "achieve gender equality",
+        "progress towards gender equality"
+      ],
+      "family": [
+        "gender (n)",
+        "equal (adj)"
+      ],
+      "band": 6,
+      "note": "Pair it with verbs of progress such as 'promote', 'achieve' and 'work towards'; avoid 'make gender equality'. For the problem, use 'gender inequality' or a specific term such as 'the gender pay gap'.",
+      "tags": [
+        "inequality",
+        "social-change"
+      ]
+    },
+    {
+      "id": "widen",
+      "term": "widen",
+      "pos": "verb",
+      "ipa": "/ˈwaɪdn/",
+      "definition": "to become greater in difference or distance, or to make something do this",
+      "example": "Between the first and last years of the period, the gap between the highest and lowest earners widened considerably.",
+      "synonyms": [
+        "grow",
+        "increase"
+      ],
+      "antonyms": [
+        "narrow",
+        "close"
+      ],
+      "collocations": [
+        "the gap widens",
+        "widen inequality",
+        "a widening divide"
+      ],
+      "family": [
+        "wide (adj)",
+        "width (n)",
+        "widening (adj)"
+      ],
+      "band": 6,
+      "note": "It can be used with or without an object ('policies that widen the gap', 'the gap widened'), and it is more concise than 'the gap became wider and wider'. The opposite is 'narrow': 'measures to narrow the gap'.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "address",
+      "term": "address",
+      "pos": "verb",
+      "ipa": "/əˈdres/",
+      "definition": "to start dealing with a problem in a serious and organised way",
+      "example": "To address child poverty effectively, governments need to look beyond cash payments and improve access to affordable childcare.",
+      "synonyms": [
+        "deal with",
+        "tackle",
+        "confront"
+      ],
+      "collocations": [
+        "address the problem",
+        "address the root causes of",
+        "address inequality"
+      ],
+      "band": 6,
+      "note": "It takes a direct object with no preposition: 'address the issue', not 'address to the issue'. It sounds more purposeful and formal than 'deal with', which makes it a useful verb for proposing solutions in Task 2.",
+      "tags": [
+        "poverty",
+        "inequality"
+      ]
+    },
+    {
+      "id": "resist",
+      "term": "resist",
+      "pos": "verb",
+      "ipa": "/rɪˈzɪst/",
+      "definition": "to refuse to accept a change, an idea or pressure from other people, and to try to stop it affecting you",
+      "example": "It's often assumed that older people resist change, but the computer class at our local library is packed with people in their seventies who are really keen to learn.",
+      "synonyms": [
+        "oppose",
+        "fight against"
+      ],
+      "antonyms": [
+        "accept",
+        "embrace"
+      ],
+      "collocations": [
+        "resist change",
+        "resist pressure to conform",
+        "strongly resist"
+      ],
+      "family": [
+        "resistance (n)",
+        "resistant (adj)",
+        "irresistible (adj)"
+      ],
+      "band": 6,
+      "note": "Follow it with a noun or an -ing form: 'resist change', 'resist moving abroad', not 'resist to change'. The adjective takes 'to': 'resistant to new ideas'. The noun is often used with 'meet': 'the reform met strong resistance'.",
+      "tags": [
+        "social-change"
+      ]
+    },
+    {
+      "id": "challenge",
+      "term": "challenge",
+      "pos": "verb",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "definition": "to question whether an idea, rule or belief is right, fair or true",
+      "example": "Campaigns featuring older athletes and entrepreneurs challenge the assumption that retirement means a slow withdrawal from active life.",
+      "synonyms": [
+        "question",
+        "dispute"
+      ],
+      "collocations": [
+        "challenge stereotypes",
+        "challenge the status quo",
+        "challenge assumptions"
+      ],
+      "family": [
+        "challenge (n)",
+        "challenging (adj)"
+      ],
+      "band": 6,
+      "note": "Learners sometimes use it to mean 'try something difficult' ('I want to challenge a new job'), which is wrong. Say 'take on a new challenge' instead, and keep the verb for questioning ideas, rules or decisions.",
+      "tags": [
+        "social-change",
+        "values"
+      ]
+    },
+    {
+      "id": "stand-up-for",
+      "term": "stand up for",
+      "pos": "phrasal verb",
+      "definition": "to defend or support a person, group or principle that is being attacked or treated unfairly",
+      "example": "I really admire my cousin because she always stands up for people who get picked on, even when it makes her unpopular.",
+      "synonyms": [
+        "defend",
+        "support",
+        "speak up for"
+      ],
+      "collocations": [
+        "stand up for your rights",
+        "stand up for yourself",
+        "stand up for what you believe in"
+      ],
+      "band": 6,
+      "note": "Keep all three parts together and put the object at the end: 'stand up for minorities', not 'stand up minorities for'. Do not confuse it with 'stand for', which means to represent something or to tolerate it ('I won't stand for it').",
+      "tags": [
+        "values",
+        "inequality"
+      ]
+    },
+    {
+      "id": "give-back",
+      "term": "give back",
+      "pos": "phrasal verb",
+      "ipa": "/ˌɡɪv ˈbæk/",
+      "definition": "to help a community or society that has helped you, for example by volunteering or donating money",
+      "example": "Now that I've got a decent job, I feel I ought to give back a little, so I coach a children's football team on Saturday mornings.",
+      "synonyms": [
+        "contribute",
+        "do your bit"
+      ],
+      "collocations": [
+        "give back to the community",
+        "give something back",
+        "a chance to give back"
+      ],
+      "band": 6,
+      "note": "In this sense it is used without an object or with 'something': 'give something back to society'. It sounds warm and personal, so it works especially well in Speaking.",
+      "tags": [
+        "community",
+        "values"
+      ]
+    },
+    {
+      "id": "look-down-on",
+      "term": "look down on",
+      "pos": "phrasal verb",
+      "definition": "to think that you are better than someone, especially because of their job, background or how much money they have",
+      "example": "Some people still look down on manual jobs, which is strange when you think how much we all depend on plumbers and electricians.",
+      "synonyms": [
+        "be snobbish about",
+        "sneer at"
+      ],
+      "antonyms": [
+        "look up to",
+        "respect"
+      ],
+      "collocations": [
+        "look down on someone",
+        "be looked down on",
+        "look down on manual work"
+      ],
+      "band": 6,
+      "note": "The three parts stay together and the object comes at the end: 'they look down on cleaners', not 'they look cleaners down on'. The passive is common: 'manual work is often looked down on'.",
+      "tags": [
+        "inequality",
+        "values"
+      ]
+    },
+    {
+      "id": "get-by",
+      "term": "get by",
+      "pos": "phrasal verb",
+      "ipa": "/ˌɡet ˈbaɪ/",
+      "definition": "to manage to live with only just enough money or resources",
+      "example": "My uncle's been retired for a few years and he gets by on his pension, but he really has to watch every penny in winter, when the heating's on all day.",
+      "synonyms": [
+        "manage",
+        "scrape by",
+        "make ends meet"
+      ],
+      "collocations": [
+        "get by on a low income",
+        "just about get by",
+        "struggle to get by"
+      ],
+      "band": 6,
+      "note": "Use 'on' with an amount of money: 'get by on a small pension'. It is neutral to informal and very natural in Speaking; in a formal essay 'manage' or 'survive' may fit better.",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "disadvantaged",
+      "term": "disadvantaged",
+      "pos": "adjective",
+      "ipa": "/ˌdɪsədˈvɑːntɪdʒd/",
+      "definition": "having less money, education or opportunity than most people in society",
+      "example": "Free breakfast clubs give children from disadvantaged backgrounds a better chance of concentrating in morning lessons.",
+      "synonyms": [
+        "underprivileged",
+        "deprived"
+      ],
+      "antonyms": [
+        "privileged",
+        "advantaged"
+      ],
+      "collocations": [
+        "disadvantaged backgrounds",
+        "the most disadvantaged groups",
+        "socially disadvantaged"
+      ],
+      "family": [
+        "disadvantage (n)",
+        "disadvantageous (adj)"
+      ],
+      "band": 6,
+      "note": "It is a respectful, neutral way to describe people with fewer chances, so it is often preferred to 'poor' in formal writing. 'The disadvantaged' (no noun) refers to the group: 'support for the disadvantaged'.",
+      "tags": [
+        "inequality",
+        "poverty"
+      ]
+    },
+    {
+      "id": "privileged",
+      "term": "privileged",
+      "pos": "adjective",
+      "ipa": "/ˈprɪvəlɪdʒd/",
+      "definition": "having special advantages, such as money, a good education or useful connections, that most people do not have",
+      "example": "Students from privileged backgrounds often have family contacts who can open doors to work experience, an advantage that grades alone cannot match.",
+      "synonyms": [
+        "advantaged",
+        "fortunate"
+      ],
+      "antonyms": [
+        "underprivileged",
+        "disadvantaged"
+      ],
+      "collocations": [
+        "a privileged background",
+        "a privileged few",
+        "a privileged position"
+      ],
+      "family": [
+        "privilege (n)",
+        "underprivileged (adj)"
+      ],
+      "band": 6,
+      "note": "Spelling trap: 'privilege' has no 'd' and ends in '-ege', so avoid 'priviledge' and 'privilage'. 'Feel privileged to do something' has a different, positive meaning: to feel honoured.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "unequal",
+      "term": "unequal",
+      "pos": "adjective",
+      "ipa": "/ʌnˈiːkwəl/",
+      "definition": "unfair because some people have more money, rights or opportunities than others; also, different in size or amount",
+      "example": "In a deeply unequal society, the neighbourhood a child is born into can predict their future income more accurately than their talent or effort.",
+      "synonyms": [
+        "unfair",
+        "uneven",
+        "imbalanced"
+      ],
+      "antonyms": [
+        "equal",
+        "egalitarian"
+      ],
+      "collocations": [
+        "a deeply unequal society",
+        "unequal access to",
+        "the unequal distribution of wealth"
+      ],
+      "family": [
+        "inequality (n)",
+        "unequally (adv)"
+      ],
+      "band": 6,
+      "note": "'Unequal' can simply mean different in size or amount ('pieces of unequal length'), so in essays add context to make the unfairness clear: 'deeply unequal', 'unequal access to healthcare'. The adverb is 'unequally': 'resources are shared unequally'.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "disabled",
+      "term": "disabled",
+      "pos": "adjective",
+      "ipa": "/dɪsˈeɪbld/",
+      "definition": "having an illness, injury or condition that makes it difficult to do some things that other people do easily",
+      "example": "When public buildings have no ramps or lifts, disabled people are effectively shut out of much of everyday life, however capable they are.",
+      "synonyms": [
+        "with a disability"
+      ],
+      "antonyms": [
+        "able-bodied",
+        "non-disabled"
+      ],
+      "collocations": [
+        "disabled people",
+        "disabled access",
+        "severely disabled"
+      ],
+      "family": [
+        "disability (n)"
+      ],
+      "band": 6,
+      "note": "Both 'disabled people' and 'people with disabilities' are widely accepted, and 'disabled people' is common in British usage. In formal writing avoid 'the disabled' as a group noun, and avoid 'handicapped', which many people now find offensive.",
+      "tags": [
+        "inequality",
+        "community"
+      ]
+    },
+    {
+      "id": "tolerant",
+      "term": "tolerant",
+      "pos": "adjective",
+      "ipa": "/ˈtɒlərənt/",
+      "definition": "willing to accept beliefs, ways of life or behaviour that are different from your own",
+      "example": "A tolerant society does not require everyone to agree; it requires people to accept the right of others to live differently.",
+      "synonyms": [
+        "open-minded",
+        "accepting",
+        "broad-minded"
+      ],
+      "antonyms": [
+        "intolerant",
+        "narrow-minded"
+      ],
+      "collocations": [
+        "tolerant of other views",
+        "a more tolerant society",
+        "become more tolerant"
+      ],
+      "family": [
+        "tolerance (n)",
+        "tolerate (v)",
+        "intolerance (n)"
+      ],
+      "band": 6,
+      "note": "The prepositions are 'of' and 'towards': 'tolerant of differences', 'tolerant towards newcomers'. The noun is 'tolerance' ('a lack of tolerance'); 'toleration' exists but is much more formal and rarer.",
+      "tags": [
+        "values"
+      ]
+    },
+    {
+      "id": "self-centred",
+      "term": "self-centred",
+      "pos": "adjective",
+      "ipa": "/ˌself ˈsentəd/",
+      "definition": "thinking only about your own wishes and needs, and not caring about other people",
+      "example": "People often say the younger generation is self-centred, but nearly everyone in my class does some kind of volunteering, so I don't really buy that.",
+      "synonyms": [
+        "selfish",
+        "egocentric",
+        "self-absorbed"
+      ],
+      "antonyms": [
+        "selfless",
+        "considerate"
+      ],
+      "collocations": [
+        "a self-centred society",
+        "selfish and self-centred",
+        "increasingly self-centred"
+      ],
+      "family": [
+        "self-centredness (n)"
+      ],
+      "band": 6,
+      "note": "British spelling is 'self-centred'; 'self-centered' is American. Always keep the hyphen. In an essay it is safer to report the view ('Some argue that society has become more self-centred') than to accuse a group directly.",
+      "tags": [
+        "values",
+        "social-change"
+      ]
+    },
+    {
+      "id": "increasingly",
+      "term": "increasingly",
+      "pos": "adverb",
+      "ipa": "/ɪnˈkriːsɪŋli/",
+      "definition": "more and more as time passes",
+      "example": "Banks, shops and even doctors' surgeries increasingly expect people to manage everything online, which can leave many older people feeling left behind.",
+      "synonyms": [
+        "more and more",
+        "progressively"
+      ],
+      "collocations": [
+        "increasingly common",
+        "increasingly difficult",
+        "become increasingly"
+      ],
+      "family": [
+        "increase (v, n)",
+        "increasing (adj)"
+      ],
+      "band": 6,
+      "note": "Put it before an adjective ('increasingly unequal') or before the main verb ('they increasingly expect', 'are increasingly choosing'). It shows a trend neatly without repeating 'more and more'.",
+      "tags": [
+        "social-change"
+      ]
+    },
+    {
+      "id": "below-the-poverty-line",
+      "term": "below the poverty line",
+      "pos": "phrase",
+      "definition": "having an income lower than the minimum level considered necessary to meet basic needs in a particular country",
+      "example": "According to the report, roughly one in five children in the region lives below the poverty line, a figure that has barely changed in a decade.",
+      "synonyms": [
+        "in poverty"
+      ],
+      "antonyms": [
+        "above the poverty line"
+      ],
+      "collocations": [
+        "live below the poverty line",
+        "fall below the poverty line",
+        "push families below the poverty line"
+      ],
+      "band": 6,
+      "note": "The poverty line is a fixed income threshold, so the phrase sounds precise and suits reports and essays. Use 'live' for the state, 'fall' or 'slip' for the change ('thousands more families fell below the poverty line'), and 'push' when you name the cause ('rising rents pushed many families below the poverty line').",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "social-mobility",
+      "term": "social mobility",
+      "pos": "noun",
+      "ipa": "/ˌsəʊʃl məʊˈbɪləti/",
+      "definition": "the ability of people to move to a higher or lower position in society than their parents had, or than they started with",
+      "example": "Free university education is often defended on the grounds that it increases social mobility, allowing bright students from poor homes to enter well-paid professions.",
+      "collocations": [
+        "improve social mobility",
+        "upward social mobility",
+        "a lack of social mobility"
+      ],
+      "family": [
+        "mobile (adj)",
+        "upwardly mobile (adj)"
+      ],
+      "band": 7,
+      "note": "It usually refers to moving up ('upward mobility'). It describes movement between classes, not physically moving house, which is 'geographical mobility'.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "social-cohesion",
+      "term": "social cohesion",
+      "pos": "noun",
+      "ipa": "/ˌsəʊʃl kəʊˈhiːʒn/",
+      "definition": "the extent to which people in a society feel connected, trust one another and share a sense of belonging",
+      "example": "Shared public spaces such as parks and libraries strengthen social cohesion because they bring together people who might otherwise never meet.",
+      "synonyms": [
+        "solidarity",
+        "social unity"
+      ],
+      "collocations": [
+        "strengthen social cohesion",
+        "undermine social cohesion",
+        "promote social cohesion"
+      ],
+      "family": [
+        "cohesive (adj)",
+        "cohere (v)"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Formal and uncountable: ideal in Task 2 but rather heavy in Speaking, where 'people pulling together' or 'a sense of community' sounds more natural. The adjective is 'cohesive': 'a cohesive society'.",
+      "tags": [
+        "community"
+      ]
+    },
+    {
+      "id": "safety-net",
+      "term": "safety net",
+      "pos": "noun",
+      "ipa": "/ˈseɪfti net/",
+      "definition": "a system of help, especially from the government, that protects people from extreme hardship if they lose their income",
+      "example": "Unemployment benefit is a kind of safety net; it's not meant to be comfortable, just enough so that nobody ends up on the street.",
+      "synonyms": [
+        "social protection"
+      ],
+      "collocations": [
+        "a social safety net",
+        "provide a safety net",
+        "fall through the safety net"
+      ],
+      "band": 7,
+      "note": "The metaphor comes from the net that catches circus performers if they fall. When the system fails someone, you can say they 'fall through the safety net' or 'slip through the net'.",
+      "tags": [
+        "welfare",
+        "poverty"
+      ]
+    },
+    {
+      "id": "deprivation",
+      "term": "deprivation",
+      "pos": "noun",
+      "ipa": "/ˌdeprɪˈveɪʃn/",
+      "definition": "a lack of the things needed for a reasonable life, such as enough money, decent housing or local services",
+      "example": "Areas of high deprivation often suffer from a combination of problems: poor housing, fewer jobs and lower school results.",
+      "synonyms": [
+        "hardship",
+        "poverty"
+      ],
+      "collocations": [
+        "areas of deprivation",
+        "social deprivation",
+        "multiple deprivation"
+      ],
+      "family": [
+        "deprive (v)",
+        "deprived (adj)"
+      ],
+      "band": 7,
+      "note": "In social topics it describes a condition affecting areas or groups, so it pairs naturally with 'area', 'level' and 'social'. 'Sleep deprivation' uses a different sense (not having enough of one thing), so check the context.",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "poverty-trap",
+      "term": "poverty trap",
+      "pos": "noun",
+      "ipa": "/ˈpɒvəti træp/",
+      "definition": "a situation in which people on very low incomes find it almost impossible to improve their position, often because earning a little more makes them lose financial support",
+      "example": "If benefits are withdrawn the moment someone takes a part-time job, the system creates a poverty trap in which working barely pays.",
+      "collocations": [
+        "be caught in the poverty trap",
+        "escape the poverty trap",
+        "create a poverty trap"
+      ],
+      "family": [
+        "poverty (n)"
+      ],
+      "band": 7,
+      "note": "It is often used with 'the': 'stuck in the poverty trap'. In British usage it often has the specific meaning of losing benefits as income rises; for poverty passing from parents to children, 'the cycle of poverty' is more accurate.",
+      "tags": [
+        "poverty",
+        "welfare"
+      ]
+    },
+    {
+      "id": "disparity",
+      "term": "disparity",
+      "pos": "noun",
+      "ipa": "/dɪˈspærəti/",
+      "definition": "a large and often unfair difference between two or more things or groups",
+      "example": "The data reveal a marked disparity between urban and rural incomes, with average earnings in the cities almost double those in the countryside.",
+      "synonyms": [
+        "gap",
+        "inequality",
+        "imbalance"
+      ],
+      "collocations": [
+        "a wide disparity",
+        "regional disparities",
+        "disparities in income"
+      ],
+      "family": [
+        "disparate (adj)"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Use 'between' for the two sides and 'in' for the area: 'disparities in health between rich and poor'. It is formal and works well in both Task 1 reports and Task 2 essays.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "civic-duty",
+      "term": "civic duty",
+      "pos": "noun",
+      "ipa": "/ˌsɪvɪk ˈdjuːti/",
+      "definition": "something that a person is expected to do as a responsible member of society, such as voting or helping their local area",
+      "example": "Some people regard volunteering as a civic duty rather than an act of charity, arguing that everyone owes something to the society that supports them.",
+      "synonyms": [
+        "civic responsibility",
+        "public duty"
+      ],
+      "collocations": [
+        "a sense of civic duty",
+        "see it as a civic duty",
+        "fulfil your civic duty"
+      ],
+      "family": [
+        "citizen (n)",
+        "citizenship (n)"
+      ],
+      "band": 7,
+      "note": "'Civic' is about taking part in public life or about a town ('civic pride', 'a civic centre'). Do not confuse it with 'civil', which is used for citizens' legal rights and non-military life ('civil rights', 'civil servants') or means polite ('a civil reply').",
+      "tags": [
+        "community",
+        "values"
+      ]
+    },
+    {
+      "id": "individualism",
+      "term": "individualism",
+      "pos": "noun",
+      "ipa": "/ˌɪndɪˈvɪdʒuəlɪzəm/",
+      "definition": "the belief that each person's own choices, goals and independence matter more than the wishes or traditions of the group",
+      "example": "I think the rise of individualism has a good side, actually; people my age feel much freer to choose their own careers and partners than their parents ever did.",
+      "antonyms": [
+        "collectivism"
+      ],
+      "collocations": [
+        "the rise of individualism",
+        "growing individualism",
+        "a culture of individualism"
+      ],
+      "family": [
+        "individualist (n, adj)",
+        "individualistic (adj)",
+        "individual (n, adj)"
+      ],
+      "band": 7,
+      "note": "It is not automatically negative: it can mean personal freedom and self-reliance as well as selfishness, so make your attitude clear ('excessive individualism', 'a healthy individualism'). Likewise, 'individualistic' describes valuing independence and is not simply another word for 'selfish'.",
+      "tags": [
+        "values",
+        "social-change"
+      ]
+    },
+    {
+      "id": "taboo",
+      "term": "taboo",
+      "pos": "noun",
+      "ipa": "/təˈbuː/",
+      "definition": "a subject, word or action that people avoid because it is considered offensive, embarrassing or socially unacceptable",
+      "example": "Talking openly about money was long a taboo in many families, which left young people with little idea of how to budget or manage debt.",
+      "synonyms": [
+        "no-go area",
+        "forbidden subject"
+      ],
+      "collocations": [
+        "break a taboo",
+        "a social taboo",
+        "a taboo subject"
+      ],
+      "family": [
+        "taboo (adj)"
+      ],
+      "band": 7,
+      "note": "It works as a noun ('break a taboo') and as an adjective ('a taboo subject', 'money is taboo'). The stress is on the second syllable: ta-BOO.",
+      "tags": [
+        "values",
+        "social-change"
+      ]
+    },
+    {
+      "id": "ageism",
+      "term": "ageism",
+      "pos": "noun",
+      "ipa": "/ˈeɪdʒɪzəm/",
+      "definition": "unfair treatment of people because of their age, especially older people",
+      "example": "Ageism in recruitment means that experienced workers over fifty often struggle to find new jobs, despite having valuable skills.",
+      "synonyms": [
+        "age discrimination"
+      ],
+      "collocations": [
+        "tackle ageism",
+        "ageism in the workplace",
+        "casual ageism"
+      ],
+      "family": [
+        "ageist (adj, n)"
+      ],
+      "band": 7,
+      "note": "Keep the 'e': 'ageism', 'ageist'. Like 'racism' and 'sexism' it is uncountable, and it can affect young people too, for example when their opinions are dismissed because of their age.",
+      "tags": [
+        "ageing",
+        "inequality"
+      ]
+    },
+    {
+      "id": "compassion",
+      "term": "compassion",
+      "pos": "noun",
+      "ipa": "/kəmˈpæʃn/",
+      "definition": "a strong feeling of sympathy for people who are suffering, together with a wish to help them",
+      "example": "Public attitudes to homelessness tend to swing between compassion and blame, which makes it hard for any government to stick to a long-term policy.",
+      "synonyms": [
+        "sympathy",
+        "kindness",
+        "humanity"
+      ],
+      "collocations": [
+        "show compassion for",
+        "deep compassion",
+        "treat people with compassion"
+      ],
+      "family": [
+        "compassionate (adj)",
+        "compassionately (adv)"
+      ],
+      "band": 7,
+      "note": "Use 'compassion for' or 'towards' someone. It is stronger than 'sympathy' because it includes a desire to act. It is uncountable: 'great compassion', not 'a compassion'.",
+      "tags": [
+        "values"
+      ]
+    },
+    {
+      "id": "marginalise",
+      "term": "marginalise",
+      "pos": "verb",
+      "ipa": "/ˈmɑːdʒɪnəlaɪz/",
+      "definition": "to treat a person or group as unimportant and keep them away from the main activities and decisions of society",
+      "example": "When planners ignore the views of local residents, they risk marginalising the very communities their projects are supposed to help.",
+      "synonyms": [
+        "sideline",
+        "exclude",
+        "push aside"
+      ],
+      "collocations": [
+        "marginalised groups",
+        "feel marginalised",
+        "be marginalised by society"
+      ],
+      "family": [
+        "marginalised (adj)",
+        "marginalisation (n)",
+        "margin (n)"
+      ],
+      "band": 7,
+      "note": "British spelling is 'marginalise'; American is 'marginalize'. The past participle is very common as an adjective: 'the most marginalised members of society'.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "empower",
+      "term": "empower",
+      "pos": "verb",
+      "ipa": "/ɪmˈpaʊə(r)/",
+      "definition": "to give someone the confidence, skills or authority to control their own life and make their own decisions",
+      "example": "Small loans can empower women in rural areas to start their own businesses and become financially independent.",
+      "synonyms": [
+        "enable",
+        "give power to"
+      ],
+      "antonyms": [
+        "disempower"
+      ],
+      "collocations": [
+        "empower women",
+        "empower local communities",
+        "feel empowered"
+      ],
+      "family": [
+        "empowerment (n)",
+        "empowered (adj)",
+        "empowering (adj)"
+      ],
+      "band": 7,
+      "note": "The pattern is 'empower someone to do something': 'empower residents to make decisions'. Avoid using it as a vague buzzword; say what people are empowered to do.",
+      "tags": [
+        "inequality",
+        "community"
+      ]
+    },
+    {
+      "id": "alienate",
+      "term": "alienate",
+      "pos": "verb",
+      "ipa": "/ˈeɪliəneɪt/",
+      "definition": "to make someone feel that they do not belong to a group or society, or that they have lost their connection with it",
+      "example": "Teenagers who feel that adults never listen to them can easily become alienated from their communities, which is one reason why youth councils matter.",
+      "synonyms": [
+        "estrange",
+        "distance",
+        "isolate"
+      ],
+      "collocations": [
+        "feel alienated",
+        "be alienated from society",
+        "alienate young people"
+      ],
+      "family": [
+        "alienation (n)",
+        "alienated (adj)",
+        "alien (adj)"
+      ],
+      "band": 7,
+      "note": "The pattern is 'alienate someone from something': 'alienated from mainstream society'. The adjective 'alienated' is very common after 'feel' and 'become'. The main stress is on the first syllable, which sounds like 'day': /ˈeɪliəneɪt/.",
+      "tags": [
+        "community",
+        "social-change"
+      ]
+    },
+    {
+      "id": "uphold",
+      "term": "uphold",
+      "pos": "verb",
+      "ipa": "/ʌpˈhəʊld/",
+      "definition": "to support and keep a principle, law or tradition, especially when it is under threat",
+      "example": "Courts can uphold the rights of minorities, but those rights mean little unless ordinary people are willing to respect them in everyday life.",
+      "synonyms": [
+        "maintain",
+        "defend",
+        "preserve"
+      ],
+      "antonyms": [
+        "abandon",
+        "undermine"
+      ],
+      "collocations": [
+        "uphold traditional values",
+        "uphold the law",
+        "uphold human rights"
+      ],
+      "family": [
+        "upholder (n)"
+      ],
+      "band": 7,
+      "note": "Irregular: uphold, upheld, upheld. It sounds fairly formal, so in relaxed conversation you might 'stick to' your values or 'keep up' a tradition instead.",
+      "tags": [
+        "values"
+      ]
+    },
+    {
+      "id": "frown-upon",
+      "term": "frown upon",
+      "pos": "phrasal verb",
+      "definition": "to disapprove of something, especially a kind of behaviour that a society or group considers unacceptable",
+      "example": "Asking someone's age is frowned upon in some cultures, whereas in others it is a perfectly polite way of working out how to address them.",
+      "synonyms": [
+        "disapprove of",
+        "take a dim view of"
+      ],
+      "antonyms": [
+        "approve of"
+      ],
+      "collocations": [
+        "be frowned upon",
+        "widely frowned upon",
+        "frowned upon by society"
+      ],
+      "band": 7,
+      "note": "It is most often passive: 'Smoking in public is increasingly frowned upon'. 'Frown on' means the same and is slightly less formal.",
+      "tags": [
+        "values",
+        "social-change"
+      ]
+    },
+    {
+      "id": "pull-together",
+      "term": "pull together",
+      "pos": "phrasal verb",
+      "ipa": "/ˌpʊl təˈɡeðə(r)/",
+      "definition": "to cooperate and help one another in order to deal with a difficult situation",
+      "example": "After the river burst its banks a few years ago, the whole town pulled together; people who'd never spoken before were filling sandbags side by side.",
+      "synonyms": [
+        "cooperate",
+        "rally round",
+        "join forces"
+      ],
+      "collocations": [
+        "the community pulled together",
+        "pull together in a crisis",
+        "everyone pulled together"
+      ],
+      "band": 7,
+      "note": "In this meaning it has no object: 'the community pulled together'. 'Pull yourself together' is a different idea: to calm down and control your emotions.",
+      "tags": [
+        "community"
+      ]
+    },
+    {
+      "id": "frail",
+      "term": "frail",
+      "pos": "adjective",
+      "ipa": "/freɪl/",
+      "definition": "physically weak and thin, especially because of old age or illness",
+      "example": "My grandad's quite frail now, so we've had handrails fitted all over his flat and a neighbour pops in to check on him every morning.",
+      "synonyms": [
+        "weak",
+        "feeble",
+        "infirm"
+      ],
+      "antonyms": [
+        "robust",
+        "strong"
+      ],
+      "collocations": [
+        "frail older people",
+        "increasingly frail",
+        "in frail health"
+      ],
+      "family": [
+        "frailty (n)"
+      ],
+      "band": 7,
+      "note": "It describes physical weakness, usually from age or illness, and sounds gentler than 'weak'. Do not confuse it with 'fragile', which is used mostly for objects and situations ('a fragile economy').",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "public-spirited",
+      "term": "public-spirited",
+      "pos": "adjective",
+      "ipa": "/ˌpʌblɪk ˈspɪrɪtɪd/",
+      "definition": "willing to do things that help other people in the community, without expecting any reward",
+      "example": "Quite a few village libraries now stay open only because public-spirited residents give up their weekends to run them for free.",
+      "synonyms": [
+        "community-minded",
+        "civic-minded",
+        "altruistic"
+      ],
+      "antonyms": [
+        "selfish",
+        "self-centred"
+      ],
+      "collocations": [
+        "public-spirited citizens",
+        "a public-spirited gesture",
+        "public-spirited volunteers"
+      ],
+      "family": [
+        "public spirit (n)"
+      ],
+      "band": 7,
+      "note": "Keep the hyphen both before a noun ('a public-spirited neighbour') and after a verb ('she is very public-spirited'). It is a warm, slightly formal word and a precise alternative to repeating 'kind' or 'helpful'.",
+      "tags": [
+        "community",
+        "values"
+      ]
+    },
+    {
+      "id": "inclusive",
+      "term": "inclusive",
+      "pos": "adjective",
+      "ipa": "/ɪnˈkluːsɪv/",
+      "definition": "deliberately welcoming and involving all kinds of people, especially those who are often left out",
+      "example": "The new leisure centre was designed to be genuinely inclusive, with step-free access throughout, signs in several languages and cheaper sessions for people on low incomes.",
+      "synonyms": [
+        "welcoming",
+        "open to all"
+      ],
+      "antonyms": [
+        "exclusive",
+        "discriminatory"
+      ],
+      "collocations": [
+        "an inclusive society",
+        "socially inclusive",
+        "inclusive policies"
+      ],
+      "family": [
+        "inclusion (n)",
+        "include (v)",
+        "inclusivity (n)"
+      ],
+      "band": 7,
+      "note": "In social topics 'inclusive' is positive, but its opposite 'exclusive' can also be positive in other contexts ('an exclusive hotel'). With prices, 'inclusive of' means 'including': 'inclusive of tax'.",
+      "tags": [
+        "community",
+        "inequality"
+      ]
+    },
+    {
+      "id": "under-represented",
+      "term": "under-represented",
+      "pos": "adjective",
+      "ipa": "/ˌʌndə ˌreprɪˈzentɪd/",
+      "definition": "not present in a group, job or activity in numbers that match their share of the whole population",
+      "example": "Young people are heavily under-represented on local councils, so decisions about youth services are often made without them.",
+      "antonyms": [
+        "over-represented"
+      ],
+      "collocations": [
+        "under-represented groups",
+        "be under-represented in",
+        "heavily under-represented"
+      ],
+      "family": [
+        "under-representation (n)",
+        "representation (n)"
+      ],
+      "band": 7,
+      "note": "Use 'in' or 'on' for the area: 'under-represented in politics', 'on boards'. It is a measured, factual word, ideal for describing inequality without sounding emotional. The spelling 'underrepresented' is also common.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "conventional",
+      "term": "conventional",
+      "pos": "adjective",
+      "ipa": "/kənˈvenʃənl/",
+      "definition": "following the ways of behaving or thinking that most people in a society accept, sometimes in a way that seems old-fashioned",
+      "example": "Conventional wisdom says you should own a home before you start a family, but most of my friends rent and honestly don't see it as a failure.",
+      "synonyms": [
+        "traditional",
+        "mainstream",
+        "orthodox"
+      ],
+      "antonyms": [
+        "unconventional",
+        "alternative"
+      ],
+      "collocations": [
+        "conventional gender roles",
+        "conventional wisdom",
+        "a conventional lifestyle"
+      ],
+      "family": [
+        "convention (n)",
+        "conventionally (adv)",
+        "unconventional (adj)"
+      ],
+      "band": 7,
+      "note": "It can be neutral ('conventional methods') or slightly critical ('rather conventional views'). 'Conventional wisdom' means what most people believe and is often used just before you challenge it: 'Conventional wisdom holds that ..., but ...'.",
+      "tags": [
+        "values",
+        "social-change"
+      ]
+    },
+    {
+      "id": "for-better-or-worse",
+      "term": "for better or worse",
+      "pos": "phrase",
+      "definition": "used to say that something has happened or is true and must be accepted, whether its effects turn out to be good or bad",
+      "example": "For better or worse, people my age live a lot of their social lives online now, and I don't think that's going to change.",
+      "synonyms": [
+        "like it or not",
+        "whether we like it or not"
+      ],
+      "collocations": [
+        "for better or for worse",
+        "changed, for better or worse",
+        "for better or worse, it is here to stay"
+      ],
+      "band": 7,
+      "note": "It usually opens a sentence, followed by a comma, to show you accept a change while staying neutral about it. This makes it very useful in Speaking Part 3 when you are asked whether a social change is positive.",
+      "tags": [
+        "social-change"
+      ]
+    },
+    {
+      "id": "on-the-breadline",
+      "term": "on the breadline",
+      "pos": "idiom",
+      "definition": "very poor, with only just enough money to survive",
+      "example": "Even a small rise in food prices can push households that are already on the breadline into serious debt.",
+      "synonyms": [
+        "hard up",
+        "below the poverty line"
+      ],
+      "collocations": [
+        "live on the breadline",
+        "families on the breadline",
+        "just above the breadline"
+      ],
+      "band": 7,
+      "note": "A British idiom that sounds vivid in Speaking and in less formal essays; in very formal writing, prefer 'living in poverty' or 'below the poverty line'. 'Breadline' is written as one word.",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "meritocracy",
+      "term": "meritocracy",
+      "pos": "noun",
+      "ipa": "/ˌmerɪˈtɒkrəsi/",
+      "definition": "a social system in which people gain success, power and status through their ability and effort rather than their family, wealth or connections",
+      "example": "We like to think we live in a meritocracy, yet when top jobs go mainly to graduates of a handful of expensive schools, that belief becomes hard to defend.",
+      "collocations": [
+        "a true meritocracy",
+        "the myth of meritocracy",
+        "a so-called meritocracy"
+      ],
+      "family": [
+        "meritocratic (adj)",
+        "merit (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "The main stress is on the third syllable: meri-TOC-racy. It is useful for evaluating an argument: show you can question the idea ('a society that claims to be a meritocracy') rather than simply praise it.",
+      "tags": [
+        "inequality",
+        "values"
+      ]
+    },
+    {
+      "id": "dependency-ratio",
+      "term": "dependency ratio",
+      "pos": "noun",
+      "ipa": "/dɪˈpendənsi ˌreɪʃiəʊ/",
+      "definition": "the number of people who are too young or too old to work compared with the number of people of working age who support them",
+      "example": "The chart shows the old-age dependency ratio climbing steadily, which implies that fewer workers will be supporting each retired person in the future.",
+      "collocations": [
+        "a rising dependency ratio",
+        "the old-age dependency ratio",
+        "a high dependency ratio"
+      ],
+      "family": [
+        "dependant (n)",
+        "dependent (adj)",
+        "depend (v)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A technical term from population studies: one accurate use in an essay on ageing populations is impressive, but explain it briefly. In British spelling, a person who depends on you is a 'dependant' (noun), while the adjective is 'dependent'.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "perpetuate",
+      "term": "perpetuate",
+      "pos": "verb",
+      "ipa": "/pəˈpetʃueɪt/",
+      "definition": "to make a bad situation, belief or system continue for a long time",
+      "example": "Unpaid internships perpetuate inequality, because only young people whose families can support them are able to take the first step into prestigious careers.",
+      "synonyms": [
+        "prolong",
+        "maintain",
+        "keep alive"
+      ],
+      "collocations": [
+        "perpetuate inequality",
+        "perpetuate stereotypes",
+        "perpetuate the cycle of poverty"
+      ],
+      "family": [
+        "perpetual (adj)",
+        "perpetuation (n)"
+      ],
+      "band": 8,
+      "note": "It almost always has a negative object ('stereotypes', 'myths', 'injustice'). Do not confuse it with 'perpetrate', which means to commit a crime or a harmful act.",
+      "tags": [
+        "inequality"
+      ]
+    },
+    {
+      "id": "entrenched",
+      "term": "entrenched",
+      "pos": "adjective",
+      "ipa": "/ɪnˈtrentʃt/",
+      "definition": "(of an attitude, idea or problem) so firmly established that it is very difficult to change",
+      "example": "In regions where poverty has been entrenched for generations, short-term grants rarely produce lasting change.",
+      "synonyms": [
+        "deep-rooted",
+        "ingrained",
+        "established"
+      ],
+      "collocations": [
+        "deeply entrenched",
+        "entrenched attitudes",
+        "entrenched inequality"
+      ],
+      "family": [
+        "entrench (v)",
+        "entrenchment (n)"
+      ],
+      "band": 8,
+      "note": "It is usually negative and often modified by 'deeply' or 'firmly'. Use it for attitudes, interests and problems rather than for physical objects.",
+      "tags": [
+        "inequality",
+        "social-change"
+      ]
+    },
+    {
+      "id": "egalitarian",
+      "term": "egalitarian",
+      "pos": "adjective",
+      "ipa": "/iˌɡælɪˈteəriən/",
+      "definition": "based on the belief that all people are equal and should have the same rights and opportunities",
+      "example": "Some of the most egalitarian societies combine relatively high taxes with generous public services, which keeps the gap between top and bottom incomes narrow.",
+      "synonyms": [
+        "equal",
+        "fair",
+        "classless"
+      ],
+      "antonyms": [
+        "elitist",
+        "hierarchical"
+      ],
+      "collocations": [
+        "an egalitarian society",
+        "egalitarian values",
+        "a more egalitarian approach"
+      ],
+      "family": [
+        "egalitarianism (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal and mainly used in writing. It can also be a noun for a person who holds these beliefs ('a committed egalitarian'). The main stress falls on the fourth syllable: e-gal-i-TAIR-i-an.",
+      "tags": [
+        "inequality",
+        "values"
+      ]
+    },
+    {
+      "id": "disproportionately",
+      "term": "disproportionately",
+      "pos": "adverb",
+      "ipa": "/ˌdɪsprəˈpɔːʃənətli/",
+      "definition": "to a much greater or smaller degree than is fair or expected compared with something else",
+      "example": "Cuts to local bus services disproportionately affect older people, who are less likely to drive and more likely to depend on public transport.",
+      "synonyms": [
+        "unequally",
+        "unduly"
+      ],
+      "collocations": [
+        "disproportionately affect",
+        "disproportionately high",
+        "be disproportionately represented"
+      ],
+      "family": [
+        "disproportionate (adj)",
+        "proportion (n)",
+        "proportionate (adj)"
+      ],
+      "band": 8,
+      "note": "It goes before the verb ('disproportionately affect') or the adjective ('disproportionately high'). It turns a plain claim into a precise one: 'the poor are hit hardest' becomes 'low-income groups are disproportionately affected'.",
+      "tags": [
+        "inequality"
+      ]
+    }
+  ]
+}

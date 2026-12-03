@@ -1,0 +1,562 @@
+{
+  "kind": "band-samples",
+  "id": "band-samples-04",
+  "items": [
+    {
+      "id": "bs-04-1",
+      "task": "task2",
+      "topic": "business",
+      "title": "Online shopping: a positive or negative development?",
+      "prompt": "In many countries, a growing share of everyday shopping, from food and clothes to furniture, is now done online rather than in shops.\n\nIs this a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "Nowadays, online shopping is becoming more and more popular in all over the world. Many people prefer to buy things on the internet instead of going to the shops. In my opinion, this is a positive development for the most of people, and I will explain the reasons in this essay.\n\nFirst of all, online shopping is very convinient. People can buy anything they want in any time, even at night, and they don't need to go out of their house. For example, my mother is working until late every day, so she order the food from supermarket website and it arrive the next morning. This save her a lot of time. Secondly, the price on the internet is usually more cheaper than in the shop, because the online companies do not pay rent for a shop, so customers can save money.\n\nHowever, there is some disadvantages also. Some people buy too much things because it is very easy to click and pay, and they spend all their money. Also, when you buy clothes online you can not try it, so sometimes the size is wrong and you have to send back. In my country many young people have a lot of debt from credit cards, and the banks should not give credit cards to students.\n\nIn conclusion, online shopping have advantages and disadvantages. But I think it is a positive development because it is convinient and cheap. People should be careful to not spend too much money.",
+          "comments": {
+            "task": "A position (positive) is given in the introduction and the conclusion, but only from the point of view of one shopper: the effects on local shops, jobs or town centres are never considered, so the question is only partly explored. The mother's supermarket orders support the time-saving point, but price gets one brief reason, and the disadvantages end with an irrelevant comment about banks and students. The disadvantages are never weighed against the advantages, so the reader cannot see why the overall verdict is 'positive'.",
+            "coherence": "There is a recognisable four-paragraph structure, but progression is mechanical: 'First of all', 'Secondly', 'However', 'Also', 'In conclusion', 'But'. The third paragraph drifts from overspending to returns to student debt without a central idea. Referencing is sometimes faulty ('you can not try it' for clothes), and opening the second sentence of the conclusion with 'But' is informal.",
+            "lexical": "Vocabulary is limited and repetitive: 'buy', 'shop' and 'money' recur throughout, and 'convinient' is misspelt both times it appears. There are some suitable phrases ('click and pay', 'save her a lot of time'), but also errors in word choice and collocation ('in any time', 'for the most of people', 'debt from credit cards'). The meaning is clear throughout.",
+            "grammar": "Mainly simple and compound sentences joined with 'so', 'and' and 'because'. Errors are frequent: third person -s ('she order', 'it arrive', 'This save'), agreement ('there is some disadvantages', 'online shopping have'), a double comparative ('more cheaper'), quantifiers ('too much things'), articles ('from supermarket website') and the present continuous for a routine ('is working until late every day'). They rarely obscure meaning."
+          },
+          "annotations": [
+            {
+              "quote": "this is a positive development for the most of people, and I will explain the reasons in this essay",
+              "type": "weakness",
+              "note": "Giving a clear position in the introduction is the right move, but 'the most of people' is incorrect (use 'most people'), and 'I will explain the reasons in this essay' is a memorised phrase that adds nothing. Use the space to preview your main reason instead.",
+              "fix": "In my opinion, this is a positive development for most people, mainly because it saves them time and money."
+            },
+            {
+              "quote": "People can buy anything they want in any time",
+              "type": "weakness",
+              "note": "The preposition is 'at any time'. 'Anything they want' is also an exaggeration; a more careful claim sounds more convincing to an examiner.",
+              "fix": "People can buy almost anything at any time of the day or night"
+            },
+            {
+              "quote": "my mother is working until late every day, so she order the food from supermarket website and it arrive the next morning",
+              "type": "weakness",
+              "note": "A relevant personal example, which is exactly what this point needs, but the grammar lets it down. A daily routine takes the present simple ('works'), third person verbs need -s ('orders', 'arrives'), and 'website' needs an article.",
+              "fix": "my mother works late every day, so she orders food from a supermarket website and it arrives the next morning"
+            },
+            {
+              "quote": "the price on the internet is usually more cheaper than in the shop",
+              "type": "weakness",
+              "note": "'Cheaper' is already a comparative, so 'more' must go. The price point is also thin: one short reason and no example, so it adds little to the argument.",
+              "fix": "prices online are often lower than in shops, because online companies do not have to pay rent for a building"
+            },
+            {
+              "quote": "Some people buy too much things because it is very easy to click and pay",
+              "type": "strength",
+              "note": "A relevant disadvantage (overspending) with a clear reason, and 'click and pay' is a natural, vivid phrase. The only error is the quantifier: 'things' is countable, so it should be 'too many things'."
+            },
+            {
+              "quote": "you can not try it, so sometimes the size is wrong and you have to send back",
+              "type": "weakness",
+              "note": "'Clothes' is plural, so the pronoun is 'them'; you 'try clothes on' and 'send them back' (this verb needs an object). 'Cannot' is written as one word.",
+              "fix": "you cannot try them on, so sometimes they are the wrong size and you have to send them back"
+            },
+            {
+              "quote": "In my country many young people have a lot of debt from credit cards, and the banks should not give credit cards to students.",
+              "type": "weakness",
+              "note": "This sentence is about banks and students, not about online shopping, so it earns nothing for Task Response. A disadvantage that is really about the trend, such as the effect on local shops, would keep the paragraph relevant and widen the essay's view.",
+              "fix": "Another problem is that local shops lose customers, and in my town several small clothes shops have closed in the last few years."
+            },
+            {
+              "quote": "online shopping have advantages and disadvantages",
+              "type": "weakness",
+              "note": "'Online shopping' is singular, so the verb is 'has'. More importantly, this sentence could end any essay: the conclusion should say why the advantages matter more than the disadvantages you have just described.",
+              "fix": "In conclusion, although online shopping can make people spend too much, I believe it is a positive development because it saves busy families time and money."
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Over the last ten years, buying goods on the internet has become a normal part of daily life for millions of people, and many traditional shops have closed as a result. Although this trend causes some problems, I believe it is a positive development overall, mainly because it makes shopping easier and fairer for consumers.\n\nThe main advantage of online shopping is accessibility. People who live in villages far from a city, or elderly people who cannot walk long distances, can now order almost any product from their home and receive it within a few days. For instance, my grandmother lives in a small town without a pharmacy or a bookshop, but she orders her medicine and magazines online, and this allows her to stay independent instead of relying on her neighbours. Moreover, customers can compare prices on different websites in a few minutes, which forces companies to keep their prices competitive. Moreover, the choice of products online is much bigger than in any local shop.\n\nOn the other hand, the growth of online shopping has some negative effects. Firstly, many small shops cannot compete with large online retailers, and when they close, the town centre loses its atmosphere and the people who worked there loses their jobs. In addition, deliveries create a lot of traffic and packaging waste, which is harmful for the environment. However, I think these problems can be reduced if governments will support local businesses with lower taxes and companies use less plastic.\n\nIn conclusion, despite online shopping has some disadvantages for town centres and the environment, I am convinced that its benefits for ordinary customers are bigger. In the future, the best solution will probably be a combination of online and traditional shopping.",
+          "comments": {
+            "task": "The question is answered clearly: the trend is judged positive overall in the introduction and again in the conclusion. Accessibility is well developed through the grandmother who buys medicine online in a town without a pharmacy. Other ideas are listed rather than explained: price comparison, choice, traffic and packaging get one sentence each, and the solutions (lower taxes, less plastic) are asserted without showing how they would work. The final sentence adds a new idea about combining online and traditional shopping.",
+            "coherence": "The essay is logically organised into advantages, disadvantages and a conclusion, and the position is consistent. Some cohesive devices are over-used or mechanical: two consecutive sentences begin with 'Moreover', 'Firstly' is never followed by 'Secondly', and the 'However' that turns from problems to solutions is abrupt. Referencing is generally accurate ('this allows her', 'these problems').",
+            "lexical": "There is an adequate range of topic vocabulary ('accessibility', 'online retailers', 'keep their prices competitive', 'packaging waste'), and spelling is accurate. Some word choice is imprecise: 'much bigger' for a wider range, 'benefits ... are bigger' for greater, 'loses its atmosphere', and 'harmful for' where 'harmful to' is the collocation. 'Problems' and 'shops' are repeated.",
+            "grammar": "A mix of simple and complex structures is used, including relative and conditional clauses, 'allows her to stay' and 'instead of relying'. Most sentences are error-free, but errors appear in longer ones: agreement after a relative clause ('the people who worked there loses'), 'will' in an if-clause ('if governments will support') and 'despite' followed by a full clause. They do not cause difficulty for the reader."
+          },
+          "annotations": [
+            {
+              "quote": "Although this trend causes some problems, I believe it is a positive development overall",
+              "type": "strength",
+              "note": "A direct answer to the question in the introduction, and the 'Although' clause shows that the writer has considered the other side. The position stays the same in the conclusion."
+            },
+            {
+              "quote": "my grandmother lives in a small town without a pharmacy or a bookshop, but she orders her medicine and magazines online",
+              "type": "strength",
+              "note": "A specific, believable example that shows why accessibility matters. It is followed by a clear consequence ('this allows her to stay independent'), so the point is fully developed."
+            },
+            {
+              "quote": "which forces companies to keep their prices competitive",
+              "type": "strength",
+              "note": "A relative clause that explains the effect of price comparison rather than just stating it, with an accurate collocation ('keep prices competitive')."
+            },
+            {
+              "quote": "Moreover, the choice of products online is much bigger than in any local shop.",
+              "type": "weakness",
+              "note": "The second 'Moreover' in a row, which makes the paragraph read like a list. 'Much bigger' is an imprecise way to describe choice, and the point is not explained. Either develop it or leave it out.",
+              "fix": "Online stores also offer a far wider range of products than any local shop, which matters to people who need specialist items such as spare parts."
+            },
+            {
+              "quote": "the people who worked there loses their jobs",
+              "type": "weakness",
+              "note": "The subject is 'the people', so the verb must be plural, even though a relative clause comes in between. Agreement slips like this are typical of band 6.5 when sentences get longer.",
+              "fix": "the people who worked there lose their jobs"
+            },
+            {
+              "quote": "if governments will support local businesses with lower taxes and companies use less plastic",
+              "type": "weakness",
+              "note": "In a first conditional, the if-clause takes the present simple, not 'will'. The solutions are also stated without any explanation of how they would work, so the paragraph ends with an assertion rather than an argument.",
+              "fix": "if governments support local businesses, for example by lowering taxes for small shops in town centres"
+            },
+            {
+              "quote": "despite online shopping has some disadvantages",
+              "type": "weakness",
+              "note": "'Despite' is followed by a noun or an -ing form, not by a full clause. Use 'although' before a subject and verb.",
+              "fix": "although online shopping has some disadvantages"
+            },
+            {
+              "quote": "In the future, the best solution will probably be a combination of online and traditional shopping.",
+              "type": "weakness",
+              "note": "A new idea in the final sentence. 'Solution' also has nothing clear to refer to, because the essay has not presented one main problem to be solved. End by confirming your judgement instead.",
+              "fix": "Provided that town centres receive some support, I see the growth of online shopping as a change for the better."
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Online retail was once mainly a way to buy books and electronics; today many households order their weekly groceries, their clothes and even their sofas with a few taps on a phone. For the individual shopper this is undeniably convenient, but I would argue that the shift is, on the balance, a negative one, because its costs are borne largely by people who never appear at the checkout.\n\nIt would be wrong to dismiss the benefits. Online stores offer a range of products no physical shop could stock, and price-comparison sites make it far harder for retailers to overcharge. For people with limited mobility or those in remote areas, home delivery can make the difference between independence and reliance on others. These gains are genuine, and they explain why the habit has spread so quickly.\n\nThe difficulty is that convenience for the buyer is paid for elsewhere. The first casualty is the high street. When independent shops close, a town loses not only retail jobs but also the passing trade that keeps its cafes and markets alive, and each empty shopfront makes the street less inviting for those who still visit. A second cost falls on delivery drivers, many of whom are paid per parcel and work under intense pressure to meet tight schedules. Finally, there is the environmental burden of excess packaging and returns: clothing bought online is sent back far more often than items tried on in a store, and not all of it can be resold.\n\nTaken together, these effects suggest that the popularity of online shopping reflects what is easiest for each of us rather than what is best for all of us. The trend is unlikely to be reversed, but its hidden costs deserve far more attention than they currently receive.",
+          "comments": {
+            "task": "A clear, reasoned answer (negative on balance) is given in the first paragraph and kept to the end. The benefits are treated fairly in a paragraph of their own (range, price comparison, access for people with limited mobility), which makes the negative verdict more convincing. Three distinct costs are developed with specific detail: lost passing trade on the high street, drivers paid per parcel, and waste from packaging and returned clothing. The conclusion draws the argument together without adding new material.",
+            "coherence": "Progression is well controlled: a short concession paragraph, then a turning-point sentence ('The difficulty is that convenience for the buyer is paid for elsewhere') that organises the main paragraph into three costs ('The first casualty', 'A second cost', 'Finally'). Reference is precise ('These gains', 'these effects', 'its hidden costs'), and the colon introducing the evidence on returns is used well. Linking never draws attention to itself.",
+            "lexical": "Vocabulary is wide, natural and precise: 'online retail', 'overcharge', 'limited mobility', 'casualty', 'passing trade', 'shopfront', 'environmental burden'. Collocations are accurate ('costs are borne', 'meet tight schedules', 'deserve far more attention'), and 'benefits', 'gains', 'costs' and 'effects' are chosen to suit each sentence. The only slip is the fixed phrase 'on balance', written with an extra article.",
+            "grammar": "A wide range of structures is used with full control: passives ('are borne', 'is paid for', 'be reversed'), 'not only ... but also', 'many of whom', reduced relative clauses ('clothing bought online', 'items tried on in a store') and a balanced 'rather than' comparison. Punctuation, including the semicolon in the first sentence, is accurate. Apart from 'on the balance', the essay is error-free."
+          },
+          "annotations": [
+            {
+              "quote": "because its costs are borne largely by people who never appear at the checkout",
+              "type": "strength",
+              "note": "The position is given a reason in the very first paragraph, and the reason previews the whole argument. 'Costs are borne by' is a precise, formal collocation."
+            },
+            {
+              "quote": "on the balance",
+              "type": "weakness",
+              "note": "A rare slip in a fixed phrase: the expression is 'on balance', with no article.",
+              "fix": "on balance"
+            },
+            {
+              "quote": "It would be wrong to dismiss the benefits.",
+              "type": "strength",
+              "note": "A short paragraph that concedes the other side before the main argument. Acknowledging the benefits fairly makes the negative verdict more convincing, not less."
+            },
+            {
+              "quote": "The difficulty is that convenience for the buyer is paid for elsewhere.",
+              "type": "strength",
+              "note": "A topic sentence that turns the argument and organises the whole paragraph. The passive with a preposition ('is paid for') is accurate and natural."
+            },
+            {
+              "quote": "the passing trade that keeps its cafes and markets alive",
+              "type": "strength",
+              "note": "Precise vocabulary ('passing trade') explains why shop closures affect a whole town centre, not just the shop owners. This is exactly the explanation that the 6.5 essay's 'loses its atmosphere' lacks."
+            },
+            {
+              "quote": "many of whom are paid per parcel and work under intense pressure to meet tight schedules",
+              "type": "strength",
+              "note": "A second, less obvious cost, made concrete by a detail about pay. 'Many of whom' is an accurate and economical relative structure."
+            },
+            {
+              "quote": "clothing bought online is sent back far more often than items tried on in a store",
+              "type": "strength",
+              "note": "The environmental point is supported with a specific comparison rather than a general phrase such as 'it is bad for the environment'. The reduced relative clauses ('bought online', 'tried on in a store') keep the sentence compact."
+            },
+            {
+              "quote": "reflects what is easiest for each of us rather than what is best for all of us",
+              "type": "strength",
+              "note": "A balanced, memorable sentence that sums up the argument: individual convenience against shared costs. The conclusion adds no new information, only a final judgement."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: look beyond your own shopping basket. The 5.5 essay judges online shopping only by what it means for one shopper; the 6.5 essay also considers small shops, jobs and deliveries, so its 'positive' answer covers the whole question rather than part of it.",
+        "5.5 to 6.5: cut ideas that do not answer the question and support the ones you keep. The comment about banks giving credit cards to students earns nothing, while a specific example such as the grandmother who orders medicine in a town without a pharmacy shows the examiner exactly why a point matters.",
+        "5.5 to 6.5: fix the errors that appear in every paragraph: third person -s ('she orders', 'it arrives', 'This saves'), agreement with 'there are' and singular subjects ('online shopping has'), 'too many' with countable nouns, and no double comparatives ('cheaper', not 'more cheaper').",
+        "6.5 to 8: weigh the two sides instead of listing them. The 6.5 essay gives price comparison, traffic and packaging one sentence each; the band 8 essay concedes the benefits in a short paragraph, turns with 'The difficulty is that convenience for the buyer is paid for elsewhere' and develops three costs with concrete detail, such as drivers paid per parcel.",
+        "6.5 to 8: choose exact words and let reference do the linking. 'Much bigger', 'loses its atmosphere' and two consecutive 'Moreover' sentences become 'a range of products no physical shop could stock', 'the passing trade that keeps its cafes and markets alive' and summarising nouns ('These gains', 'these effects'). Check long sentences for agreement, and use 'although', not 'despite', before a clause."
+      ]
+    },
+    {
+      "id": "bs-04-2",
+      "task": "task2",
+      "topic": "sport",
+      "title": "Competitive sport for children: life lessons or too much pressure?",
+      "prompt": "Some people believe that competitive sport, in which children play to win matches, medals and trophies, teaches them valuable lessons for later life. Others think that it puts young people under too much pressure, and that children's sport should focus on enjoyment and taking part.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "It is a controversial issue whether competitive sport is good or bad for children. Some people think it teach children important lessons for the life, but other people think it give them too much pressure. In this essay I will discuss both views.\n\nOn the one hand, competitive sport have many benefits for children. When children play to win, they learn to work hard and they learn how to work in a team. Also they learn that if you lose, you must try again next time. For example, in my school we had a football team and every week we played with other schools, it was very good experience for me. In addition, sport is good for health, nowadays many children are overweight because they eat fast food and play computer games all day, so they need to do more sport.\n\nOn the other hand, some people believe competitive sport is not good for children. Because children are young and they feel very sad when they lose. Sometimes the parents and the coach shout at the children and this make them stressful. My cousin stopped to play tennis when he was eleven because his father was angry every time he lost a match. Children should enjoy the sport, not only think about winning.\n\nIn conclusion, both views have good points. In my opinion competitive sport is good for children but parents should not give them too much pressure. Sport is very important for every child.",
+          "comments": {
+            "task": "Both views are addressed, but the writer's opinion appears only in the conclusion and is not explained; the introduction promises a discussion without one. The school football team and the cousin who gave up tennis are relevant, but neither is developed to show what was learned or why the pressure mattered. Part of the second paragraph is off the point: children becoming overweight from fast food and computer games is an argument for any exercise, not for competitive sport.",
+            "coherence": "The essay follows a familiar four-paragraph plan, but within paragraphs ideas are simply added with 'Also', 'For example' and 'In addition', and the second paragraph combines three unrelated points. Sentence boundaries are often unclear: there are comma splices after 'other schools' and 'good for health', and a fragment beginning 'Because'. The conclusion is short and ends with a general sentence that adds nothing.",
+            "lexical": "Vocabulary is basic and repetitive: 'children' appears in most sentences, 'learn' three times in two sentences, and 'good' is the main evaluative word ('good for children', 'good for health', 'good points'). Collocation errors include 'give them too much pressure' and 'played with other schools', and 'stressful' is used where 'stressed' is needed. A few topic words are used appropriately ('competitive', 'overweight', 'coach').",
+            "grammar": "Simple sentences are usually accurate, and there are some complex sentences with 'when', 'because' and 'if'. Errors are frequent: subject-verb agreement ('it teach', 'it give', 'competitive sport have', 'this make'), articles ('for the life', 'very good experience'), verb patterns ('stopped to play' for 'stopped playing') and sentence punctuation. The meaning is still clear."
+          },
+          "annotations": [
+            {
+              "quote": "In this essay I will discuss both views.",
+              "type": "weakness",
+              "note": "The task has two parts: discuss both views and give your own opinion. This sentence promises only the first, and the opinion does not appear until the last paragraph. A memorised line like this also tells the examiner nothing about your ideas.",
+              "fix": "In my view, competition is good for children, as long as adults do not put them under too much pressure."
+            },
+            {
+              "quote": "it give them too much pressure",
+              "type": "weakness",
+              "note": "Two problems: the verb needs -s after 'it' ('gives'), and the natural collocation is 'put someone under pressure', not 'give someone pressure'.",
+              "fix": "it puts them under too much pressure"
+            },
+            {
+              "quote": "they learn to work hard and they learn how to work in a team",
+              "type": "weakness",
+              "note": "'Learn' and 'work' are each repeated in one short sentence, and 'learn' comes again in the next. Two lessons are named, but neither is explained or illustrated.",
+              "fix": "they learn to train hard and to cooperate with teammates, because a team only wins when everyone plays their part"
+            },
+            {
+              "quote": "every week we played with other schools, it was very good experience for me",
+              "type": "weakness",
+              "note": "A comma cannot join two sentences, so a full stop is needed. In sport you play 'against' another team, and 'experience' is countable here ('a very good experience'). The example would also be stronger if it showed what you learned.",
+              "fix": "every week we played against other schools. Losing heavily in our first season taught me to keep training even when I felt disappointed."
+            },
+            {
+              "quote": "nowadays many children are overweight because they eat fast food and play computer games all day",
+              "type": "weakness",
+              "note": "This is an argument for exercise in general, not for competitive sport, so it does not answer the question: children could get fitter through sport played just for fun. Replace it with a point about winning and losing.",
+              "fix": "In addition, competition gives children a clear goal, which makes them more motivated to practise."
+            },
+            {
+              "quote": "Because children are young and they feel very sad when they lose.",
+              "type": "weakness",
+              "note": "A sentence that begins with 'Because' needs a main clause; on its own this is a fragment. Join it to the sentence before it or add a main clause.",
+              "fix": "This is because young children often feel very upset when they lose."
+            },
+            {
+              "quote": "this make them stressful",
+              "type": "weakness",
+              "note": "The verb needs -s ('makes'). 'Stressful' describes a situation that causes stress; a person who feels it is 'stressed'.",
+              "fix": "this makes them feel stressed"
+            },
+            {
+              "quote": "because his father was angry every time he lost a match",
+              "type": "strength",
+              "note": "A relevant, specific example that shows a real consequence of pressure: the cousin gave up tennis at eleven. This clause is accurate, although the verb pattern before it should be 'stopped playing', not 'stopped to play'."
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Organised sport is an important part of many children's lives, but people disagree about whether it should be based on competition. While I understand why some parents worry about the pressure involved, I believe that competitive sport is mostly beneficial, as long as adults keep it in proportion.\n\nThose who criticise competitive sport argue that it can damage children's confidence. When the result of a match becomes the most important thing, children who are less talented may be left on the bench and begin to feel that they are not good enough. Besides, some parents and coaches behave aggressively at matches, which put a lot of stress on young players. As a result, many children give up sport completely in their early teens, which is the opposite of what we want.\n\nOn the other hand, supporters of competition believe that it teaches lessons that are difficult to learn in other ways. Firstly, children who compete learn that improvement needs regular practise and effort. Secondly, they learn to cope with losing, which is an experience they will face many times in their adult lives, for example when they fail an exam or do not get a job. For instance, my younger sister was very upset when her basketball team lost every game in her first season, but she continued training and the following year they reached the final of a local tournament. This experience made her much more determined in other areas, especially her studies.\n\nIn conclusion, both sides have valid arguments. In my view, competitive sport is valuable for children, however, schools and clubs should make sure that every child has the chance to play and that winning is not the only aim.",
+          "comments": {
+            "task": "Both views are discussed and a clear opinion is given in the introduction and conclusion. The supporters' side is best developed, through the sister whose basketball team lost every game and later reached a tournament final. The writer's own condition, 'as long as adults keep it in proportion', is never explained in the body, and the concern about aggressive parents and coaches is raised but not answered, so the final recommendation (every child should have the chance to play) appears without support.",
+            "coherence": "The essay is logically organised, with one paragraph for each view and clear progression within each. Cohesion is sometimes mechanical: 'Firstly' and 'Secondly' introduce points of very different weight, 'for example' is followed immediately by 'For instance', and 'Besides' is a little informal here. 'In conclusion, both sides have valid arguments' is a formula that says little. Referencing is generally clear ('This experience', 'which is an experience').",
+            "lexical": "There is a good range of relevant vocabulary ('left on the bench', 'behave aggressively', 'cope with losing', 'determined', 'keep it in proportion'), used mostly accurately. Some expressions are vague ('the most important thing', 'the opposite of what we want', 'other areas'), and 'practise' is used as a noun, although in British English that spelling is the verb. 'Learn' is repeated three times in the third paragraph.",
+            "grammar": "A mix of complex structures is used with good control, including 'while' and 'when' clauses, relative clauses, the passive 'may be left' and 'as long as'. Errors are few and occur in longer sentences: 'which put' (puts) referring back to a whole clause, and a comma splice around 'however' in the conclusion. These do not reduce clarity."
+          },
+          "annotations": [
+            {
+              "quote": "I believe that competitive sport is mostly beneficial, as long as adults keep it in proportion",
+              "type": "strength",
+              "note": "A clear opinion in the introduction with a sensible condition, and 'keep it in proportion' is a natural idiom. The weakness is that the essay never returns to explain what this condition means in practice."
+            },
+            {
+              "quote": "children who are less talented may be left on the bench and begin to feel that they are not good enough",
+              "type": "strength",
+              "note": "The critics' view is explained through a specific mechanism (less talented players sitting on the bench) rather than a general claim that competition is stressful."
+            },
+            {
+              "quote": "which put a lot of stress on young players",
+              "type": "weakness",
+              "note": "'Which' refers to the whole situation (adults behaving aggressively), so it takes a singular verb: 'puts'. 'A lot of' is also rather informal for an essay.",
+              "fix": "which puts young players under considerable stress"
+            },
+            {
+              "quote": "which is the opposite of what we want",
+              "type": "weakness",
+              "note": "Vague: who are 'we', and what do we want? Say exactly why giving up sport is a problem.",
+              "fix": "which defeats the purpose of encouraging them to be active"
+            },
+            {
+              "quote": "improvement needs regular practise and effort",
+              "type": "weakness",
+              "note": "In British English, 'practise' is the verb and 'practice' is the noun. 'Requires' is also more precise than 'needs' in formal writing.",
+              "fix": "improvement requires regular practice and effort"
+            },
+            {
+              "quote": "or do not get a job. For instance, my younger sister",
+              "type": "weakness",
+              "note": "'For example' and 'For instance' appear in consecutive sentences, which feels mechanical. Vary the signal or let the example follow naturally.",
+              "fix": "or are turned down for a job. My younger sister, for instance,"
+            },
+            {
+              "quote": "she continued training and the following year they reached the final of a local tournament",
+              "type": "strength",
+              "note": "The example has a clear outcome that proves the point about coping with losing. This is the best-developed part of the essay."
+            },
+            {
+              "quote": "In my view, competitive sport is valuable for children, however, schools and clubs should make sure",
+              "type": "weakness",
+              "note": "'However' cannot join two clauses with commas; use a semicolon or a full stop before it. The condition that follows (every child should play) is also new: it should have been developed in the body to explain 'keep it in proportion'.",
+              "fix": "In my view, competitive sport is valuable for children; however, schools and clubs should make sure"
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Few parents would want their children to grow up unable to cope with defeat, yet many are uneasy when they see an eight-year-old in tears after a lost match. Both reactions are understandable, and in my view the answer lies not in choosing between competition and enjoyment but in deciding when, and how, competition is introduced.\n\nAdvocates of competitive sport point out that it offers a safe rehearsal for adult life. A child who loses a close race learns, in a low-stakes setting, that disappointment passes and that effort can change the next result. Team competitions add further lessons: players must accept the referee's decisions, support weaker teammates and put the team's success ahead of personal glory. These habits are hard to teach in a classroom, but a season of matches instils them almost without anyone noticing.\n\nCritics, however, argue that these benefits are often outweighed by the pressure placed on young players. Their concern is less the competition itself than the adults around it: coaches who give the strongest children all the playing time, and parents who shout from the touchline as if a junior fixture were a professional final. Children who feel that their worth depends on the scoreboard are more likely to give up sport altogether as teenagers, losing the health benefits that were the point of encouraging them in first place.\n\nI believe both arguments are correct, but for different ages. Younger children should play mainly for enjoyment and skill, and some junior leagues have already stopped publishing results for their youngest teams. Competition can then be introduced gradually from around the age of ten, provided that every child is guaranteed a fair share of playing time. Handled in this way, it turns the result of a match into a lesson rather than a verdict.",
+          "comments": {
+            "task": "Both views are presented fully and fairly, and the opinion is not a simple choice of side: enjoyment and competition are each right at different ages. Ideas are developed with precise illustration (the child who loses a close race, parents shouting from the touchline, teenagers giving up sport), and the final paragraph answers the critics' specific concern about playing time, so the opinion grows out of the discussion rather than being attached to it.",
+            "coherence": "The essay is organised with great control. The introduction raises the question of 'when, and how', and the last paragraph answers exactly that. Each body paragraph has a clear focus, and 'Critics, however,' moves between the views without a stock phrase. Reference chains ('Both reactions', 'These habits', 'these benefits', 'Handled in this way') carry ideas across sentences smoothly.",
+            "lexical": "A wide, precise vocabulary is used naturally: 'safe rehearsal', 'low-stakes setting', 'personal glory', 'instils', 'touchline', 'junior fixture', 'a lesson rather than a verdict'. Repetition of 'children' is kept in check by alternatives such as 'an eight-year-old', 'young players', 'teenagers' and 'their youngest teams'. The one slip is the missing article in the fixed phrase 'in the first place'.",
+            "grammar": "A wide range of structures is used accurately: 'not in ... but in', 'less ... than', the subjunctive in 'as if a junior fixture were', passives ('are outweighed', 'be introduced', 'is guaranteed'), a participle clause ('losing the health benefits') and 'provided that'. Commas around 'and how' and the colon introducing a list are well controlled."
+          },
+          "annotations": [
+            {
+              "quote": "the answer lies not in choosing between competition and enjoyment but in deciding when, and how, competition is introduced",
+              "type": "strength",
+              "note": "Instead of simply picking a side, the writer reframes the question, and the rest of the essay delivers on this promise. The 'not in ... but in' structure and the commas around 'and how' are precisely controlled."
+            },
+            {
+              "quote": "it offers a safe rehearsal for adult life",
+              "type": "strength",
+              "note": "A precise image that sums up the supporters' view in a few words. 'Rehearsal' suggests practice for a real performance later, which is exactly the argument."
+            },
+            {
+              "quote": "A child who loses a close race learns, in a low-stakes setting, that disappointment passes",
+              "type": "strength",
+              "note": "The abstract idea of 'valuable lessons' is made concrete with one specific situation. 'Low-stakes' is a precise compound adjective."
+            },
+            {
+              "quote": "Their concern is less the competition itself than the adults around it",
+              "type": "strength",
+              "note": "The writer narrows the critics' view to its real target, the behaviour of adults, which prepares for the solution in the final paragraph."
+            },
+            {
+              "quote": "as if a junior fixture were a professional final",
+              "type": "strength",
+              "note": "The subjunctive 'were' after 'as if' is accurate, and the comparison makes the parents' behaviour vivid. 'Fixture' is precise sports vocabulary."
+            },
+            {
+              "quote": "in first place",
+              "type": "weakness",
+              "note": "A rare slip in a fixed phrase: the expression is 'in the first place'.",
+              "fix": "in the first place"
+            },
+            {
+              "quote": "some junior leagues have already stopped publishing results for their youngest teams",
+              "type": "strength",
+              "note": "A concrete, real-world detail that shows the proposal is practical rather than just an idea."
+            },
+            {
+              "quote": "provided that every child is guaranteed a fair share of playing time",
+              "type": "strength",
+              "note": "The condition answers the critics' specific complaint about coaches who give 'the strongest children all the playing time', so the opinion grows directly out of the discussion."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: answer both parts of the task from the start. 'Discuss both these views and give your own opinion' needs an opinion in the introduction; the 5.5 essay only promises to 'discuss both views' and adds a one-line opinion at the end, while the 6.5 essay states its view ('mostly beneficial, as long as adults keep it in proportion') straight away.",
+        "5.5 to 6.5: keep every point on the exact question. Children becoming overweight from fast food is an argument for exercise in general, not for competition. Replace it with an idea about winning and losing, and develop each example to show what was learned, as the 6.5 essay does with the sister's basketball team.",
+        "5.5 to 6.5: control sentences and verbs: a full stop instead of a comma between two sentences, no sentence that begins with 'Because' and stops there, -s with singular subjects ('it teaches', 'sport has', 'this makes'), and correct patterns such as 'stopped playing' and 'put them under pressure'.",
+        "6.5 to 8: develop your own view as fully as the two views in the question. The 6.5 essay never explains 'keep it in proportion'; the band 8 essay turns its opinion into a specific proposal (enjoyment for younger children, competition from about ten, guaranteed playing time) that answers the critics' concerns directly.",
+        "6.5 to 8: let ideas and reference carry the cohesion. Instead of 'Firstly', 'Secondly', 'for example' and 'For instance' in quick succession, use reference words ('These habits', 'these benefits') and contrast structures ('less the competition itself than the adults around it'), and replace vague phrases such as 'the opposite of what we want' with precise ones."
+      ]
+    },
+    {
+      "id": "bs-04-3",
+      "task": "task2",
+      "topic": "nature",
+      "title": "Should all zoos be closed?",
+      "prompt": "Some people believe that keeping wild animals in captivity can no longer be justified, and that all zoos should therefore be closed.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "In my country, almost every big city has a zoo and many families go there in the weekend. However some people think that zoos are cruel and they should be closed. I am disagree with this opinion because zoos have many advantages for animals and for people.\n\nFirstly, zoos are very important for the education. Many children never see a real animal like lion or elephant in their life, they only see it on TV. When they go to the zoo they can see the animals closely and learn about them, so they will love the animals and protect them in the future. When I was child I visited the zoo in my city with my school and it was the best day of the year. Secondly, zoos protect the animals which are in danger. In the nature many animals are killed by hunters or they don't have enough food, but in the zoo they are safe and they have food every day. Some animals are disappear in the wild, so zoos can help them to survive.\n\nBut I agree that some zoos are not good. The cages are very small and animals look bored and sad. Also in some countries people use animals in the circus and this is very cruel.\n\nIn conclusion, I disagree that all zoos should be closed, because they are good for education and they protect animals. The goverment should check the zoos and close the bad zoos only.",
+          "comments": {
+            "task": "The writer disagrees and gives two relevant reasons, education and protecting endangered animals, but neither goes beyond a general claim: that children who see animals will 'love the animals and protect them' is asserted, and the school trip only shows it was 'the best day of the year'. The third paragraph concedes that some zoos are bad, then turns to circuses, which are not part of the question. 'Close the bad zoos only' is really partial agreement, so the position is less clear at the end than at the start.",
+            "coherence": "Paragraphing is weak: the second paragraph holds both main reasons and a personal story, while the third is three short sentences on two different points. Linking relies on 'Firstly', 'Secondly', 'Also' and 'But', and some sentences are joined with commas instead of full stops. Reference is sometimes unclear ('they only see it on TV' for animals).",
+            "lexical": "Vocabulary is mostly basic and repetitive: 'zoo(s)' appears more than a dozen times and 'animals' nearly as often, with 'good' and 'bad' doing most of the evaluation. Some topic words are used ('hunters', 'in danger', 'survive', 'in the wild'), but there are errors in prepositions and collocation ('in the weekend', 'see the animals closely') and in spelling ('goverment').",
+            "grammar": "There is some variety, with 'when', 'because' and relative clauses, but errors are frequent: 'I am disagree', a mixed verb form ('are disappear'), articles ('for the education', 'like lion or elephant', 'When I was child', 'In the nature') and comma splices. Most errors do not prevent understanding."
+          },
+          "annotations": [
+            {
+              "quote": "I am disagree with this opinion",
+              "type": "weakness",
+              "note": "'Disagree' is a verb, so it does not need 'am'. This is one of the most common errors in opinion essays, and it appears in the sentence that states your position.",
+              "fix": "I disagree with this opinion"
+            },
+            {
+              "quote": "Many children never see a real animal like lion or elephant in their life, they only see it on TV.",
+              "type": "weakness",
+              "note": "Singular countable nouns need an article ('a lion', 'an elephant'), and 'animals' needs the plural pronoun 'them'. The comma joins two sentences, so use a semicolon or a full stop.",
+              "fix": "Many children never see a real animal such as a lion or an elephant; they only see them on TV."
+            },
+            {
+              "quote": "so they will love the animals and protect them in the future",
+              "type": "weakness",
+              "note": "A big jump in logic: seeing an animal does not automatically make a child love and protect it. Explain the link or make a more careful claim.",
+              "fix": "so they may become more interested in protecting wildlife when they are older"
+            },
+            {
+              "quote": "When I was child I visited the zoo in my city with my school and it was the best day of the year.",
+              "type": "weakness",
+              "note": "'When I was a child' needs an article. The bigger problem is relevance: enjoying a school trip does not show that zoos are educational. A personal example must support the point it follows.",
+              "fix": "When I was a child, my class visited the zoo, and a keeper explained how the tigers there were part of a breeding programme."
+            },
+            {
+              "quote": "zoos protect the animals which are in danger",
+              "type": "strength",
+              "note": "Conservation is the strongest argument against closing all zoos, so this is a well-chosen main idea. It needs its own paragraph and an example to have real impact, and 'the' is not needed before 'animals' here."
+            },
+            {
+              "quote": "Some animals are disappear in the wild",
+              "type": "weakness",
+              "note": "Two verb forms are mixed. Use the present continuous for a change that is happening now.",
+              "fix": "Some animals are disappearing in the wild"
+            },
+            {
+              "quote": "Also in some countries people use animals in the circus and this is very cruel.",
+              "type": "weakness",
+              "note": "Circuses are not zoos, so this sentence is off the topic. The paragraph would be stronger if it explained the real problem it mentions, small cages, and then answered it.",
+              "fix": "Small cages are a real problem, but they are a reason to improve zoos, not to close all of them."
+            },
+            {
+              "quote": "The goverment should check the zoos and close the bad zoos only.",
+              "type": "weakness",
+              "note": "'Government' is misspelt. This new idea also changes the position: closing bad zoos is partial agreement, but the introduction said 'I disagree'. Decide on your view before you write and state it the same way at the start and the end.",
+              "fix": "Instead of closing all zoos, the government should inspect them regularly and close only those that keep animals in poor conditions."
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Zoos have been a popular attraction for more than a century, but many people now question whether it is right to keep wild animals behind fences for human entertainment. I strongly agree that zoos should be closed, because the harm they cause to animals is greater than any benefit they bring.\n\nThe most important reason is animal welfare. Many species, especially large mammals such as elephants, polar bears and big cats, travel long distances every day in the wild, so even a large enclosure is extremely small for them. Therefore, it is common to see animals in zoos walking up and down the same path for hours, which experts consider as a sign of stress. When I visited a zoo in a nearby city a few years ago, I watched a polar bear swimming in circles in a concrete pool under the hot summer sun, and I remember thinking that it was not a natural life at all. Therefore, no matter how modern a zoo is, it cannot give these animals the freedom they need.\n\nSupporters of zoos claim that they educate the public and protect endangered species. However, I believe that these aims can be achieved in other ways. Nowadays, high-quality nature documentaries allow people watching animals behaving naturally in their real habitat, which is more educational than seeing them in a cage. Therefore, zoos are not necessary for learning about wildlife. As for conservation, the money could be spent on protecting habitats instead.\n\nIn conclusion, I am convinced that zoos should be closed, because keeping wild animals in captivity cause them a lot of suffering. Governments should move the animals to wildlife sanctuaries and invest in protecting natural areas, so that future generations can still enjoy wild animals.",
+          "comments": {
+            "task": "The writer agrees with the statement clearly from the first paragraph to the last. Animal welfare is well developed, moving from the distances large mammals travel in the wild to repetitive pacing and a personal example of a polar bear in a concrete pool. The opposing arguments get far less attention: documentaries replace education in one sentence, and conservation, the strongest case for zoos, is dismissed in a single line without considering species that survive only in captivity. The sanctuary proposal in the conclusion is reasonable but new.",
+            "coherence": "There is a clear overall structure, with a central idea in each paragraph and a conclusion that matches the introduction. 'Therefore' is over-used (three times, twice in the same paragraph), and the second one draws a sweeping conclusion ('no matter how modern a zoo is') from a single example. Referencing is mostly clear, though 'the money' in the third paragraph has nothing clear to refer back to.",
+            "lexical": "The vocabulary is generally appropriate and sometimes precise: 'animal welfare', 'large mammals', 'enclosure', 'endangered species', 'wildlife sanctuaries'. Some choices are imprecise ('extremely small' where 'far too small' is meant, 'real habitat' for 'natural habitat', 'enjoy wild animals'), and 'consider as' is a collocation error. Spelling is accurate.",
+            "grammar": "A range of complex structures is attempted with reasonable success: 'no matter how modern a zoo is', 'remember thinking', relative clauses and a 'so that' clause. Errors occur in more complex patterns: 'allow people watching' (allow people to watch), 'consider as a sign', and a gerund subject with a plural verb ('keeping wild animals in captivity cause'). They do not impede communication."
+          },
+          "annotations": [
+            {
+              "quote": "I strongly agree that zoos should be closed, because the harm they cause to animals is greater than any benefit they bring",
+              "type": "strength",
+              "note": "A clear position with a reason, given in the introduction. The comparison of harm and benefit tells the reader how the essay will argue."
+            },
+            {
+              "quote": "even a large enclosure is extremely small for them",
+              "type": "weakness",
+              "note": "'Extremely small' sounds odd straight after 'large'. The writer means that the enclosure is nowhere near big enough compared with the animals' natural range, so say that precisely.",
+              "fix": "even a large enclosure is a tiny fraction of the territory they would cover naturally"
+            },
+            {
+              "quote": "which experts consider as a sign of stress",
+              "type": "weakness",
+              "note": "'Consider' takes an object and a complement directly ('consider it a sign'); 'as' belongs with 'regard'. Unnamed 'experts' also sounds vague; a passive avoids the problem.",
+              "fix": "which is widely regarded as a sign of stress"
+            },
+            {
+              "quote": "I watched a polar bear swimming in circles in a concrete pool under the hot summer sun",
+              "type": "strength",
+              "note": "A vivid, specific personal example that supports the welfare argument directly. 'Watch + object + -ing' is used accurately."
+            },
+            {
+              "quote": "Therefore, no matter how modern a zoo is",
+              "type": "weakness",
+              "note": "The second 'Therefore' in the paragraph, and one example cannot prove a claim about every zoo. Signal that you are generalising from the evidence.",
+              "fix": "This suggests that, no matter how modern a zoo is"
+            },
+            {
+              "quote": "allow people watching animals behaving naturally in their real habitat",
+              "type": "weakness",
+              "note": "The pattern is 'allow someone to do something'. The collocation is 'natural habitat', not 'real habitat'.",
+              "fix": "allow people to watch animals in their natural habitat"
+            },
+            {
+              "quote": "As for conservation, the money could be spent on protecting habitats instead.",
+              "type": "weakness",
+              "note": "Conservation is the strongest argument for zoos, but it is dismissed in one short sentence, and 'the money' has nothing to refer to. An argument you reject still needs a reason for rejecting it.",
+              "fix": "As for conservation, the money spent on running zoos would do more good if it were used to protect habitats, because this saves whole ecosystems rather than a few animals in enclosures."
+            },
+            {
+              "quote": "keeping wild animals in captivity cause them a lot of suffering",
+              "type": "weakness",
+              "note": "The subject is the -ing phrase 'keeping wild animals in captivity', which is singular, so the verb needs -s. Plural 'animals' just before the verb causes the slip.",
+              "fix": "keeping wild animals in captivity causes them great suffering"
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "The case against zoos has grown stronger as we have learned more about the inner lives of animals. I agree that many zoos in their current form can no longer be defended, but closing every one of them would be a mistake, since some now do work that could not easily be done elsewhere.\n\nThere is little doubt that certain species suffer in captivity. Elephants, which may walk many kilometres a day in the wild and live in complex family groups, often develop joint problems and repetitive behaviours such as swaying when confined to a few acres. Polar bears and other wide-ranging predators show similar signs of distress. For these animals, no enclosure, however carefully designed, can replace the territory they have evolved to cover, and zoos that keep them to sell tickets deserve the criticism they receive.\n\nHowever, to condemn all zoos on this basis is to ignore how much their role has changed. The best now operate primarily as conservation centres, maintaining closely managed breeding populations of species whose wild habitats are disappearing. Przewalski's horse, for instance, survived only in captivity for more than twenty years before being reintroduced to the grasslands of Mongolia. Similar programmes now protect frogs threatened by a fungal disease that has wiped out populations across several continents. Such work depends on funding, expertise and public support that a well-run zoo is unusually able to provide.\n\nWhat is needed, then, is reform rather than abolition. Zoos should be licensed according to the welfare needs of each species, phasing out animals that cannot thrive in captivity and concentrating on those whose survival they can genuinely secure. A zoo that meets that standard is not a prison but an ark, and closing it would leave some of the most vulnerable species with no refuge.",
+          "comments": {
+            "task": "The essay responds to the exact wording of the statement: it agrees that many zoos cannot be defended but rejects closing 'all' of them, and this position is clear from the first paragraph. Each side is developed with precise, accurate support (elephants swaying in small enclosures, Przewalski's horse returning to Mongolia, frogs threatened by a fungal disease), and the conclusion turns the argument into a concrete proposal: licensing zoos species by species.",
+            "coherence": "The argument moves logically from concession to counter-argument to recommendation. Paragraph openings signal the function of each stage ('There is little doubt', 'However, to condemn all zoos on this basis', 'What is needed, then'), and reference is handled skilfully ('For these animals', 'Such work', 'that standard'). Cohesion comes from ideas and reference rather than a list of linking words.",
+            "lexical": "Vocabulary is sophisticated and precise: 'the inner lives of animals', 'wide-ranging predators', 'evolved to cover', 'breeding populations', 'reintroduced', 'phasing out', 'abolition', 'refuge'. Collocation is natural throughout ('closely managed', 'wiped out populations', 'genuinely secure'), with one awkward choice: 'unusually able to provide', where 'well placed to provide' is the natural phrase.",
+            "grammar": "A wide range of structures is used flexibly and accurately: non-defining relative clauses, 'whose', the inserted clause 'however carefully designed', a reduced clause ('when confined to a few acres'), 'before being reintroduced', the 'to ... is to ...' pattern and a cleft sentence ('What is needed, then, is ...'). Grammar and punctuation are free of error."
+          },
+          "annotations": [
+            {
+              "quote": "I agree that many zoos in their current form can no longer be defended, but closing every one of them would be a mistake",
+              "type": "strength",
+              "note": "A partly-agree position that responds to the exact wording of the statement: the writer accepts the criticism of many zoos but rejects the word 'all'. The view is clear from the start and kept to the end."
+            },
+            {
+              "quote": "often develop joint problems and repetitive behaviours such as swaying when confined to a few acres",
+              "type": "strength",
+              "note": "The welfare argument is supported with precise, accurate detail rather than a general claim that animals look 'sad'. The reduced clause 'when confined to' is economical."
+            },
+            {
+              "quote": "no enclosure, however carefully designed, can replace the territory they have evolved to cover",
+              "type": "strength",
+              "note": "The inserted clause 'however carefully designed' answers in advance the reply that modern enclosures are better, and 'evolved to cover' explains why size matters."
+            },
+            {
+              "quote": "to condemn all zoos on this basis is to ignore how much their role has changed",
+              "type": "strength",
+              "note": "The 'to ... is to ...' structure turns the argument confidently, and 'all zoos' brings the reader back to the key word in the statement."
+            },
+            {
+              "quote": "Przewalski's horse, for instance, survived only in captivity for more than twenty years",
+              "type": "strength",
+              "note": "A specific, accurate example of a species saved by captive breeding. One well-chosen fact persuades more than several general claims."
+            },
+            {
+              "quote": "a well-run zoo is unusually able to provide",
+              "type": "weakness",
+              "note": "A rare awkward collocation. The natural phrase for being in a good position to do something is 'well placed to'.",
+              "fix": "a well-run zoo is particularly well placed to provide"
+            },
+            {
+              "quote": "What is needed, then, is reform rather than abolition.",
+              "type": "strength",
+              "note": "A cleft sentence that states the final position in one short line. 'Then' signals that this conclusion follows from both sides of the argument."
+            },
+            {
+              "quote": "is not a prison but an ark",
+              "type": "strength",
+              "note": "A memorable image that contrasts the two roles a zoo can play and links back to the conservation paragraph."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: decide your position before you write and keep it. The 5.5 essay disagrees in the introduction but ends by saying the government should 'close the bad zoos only', which is partial agreement; the 6.5 essay agrees in its first paragraph and every paragraph supports that view.",
+        "5.5 to 6.5: give each main idea its own paragraph and cut what is off the question. In the 5.5 essay, education and conservation are squeezed into one paragraph while circuses take space they do not deserve; the 6.5 essay gives welfare a full paragraph with a reason, evidence and an example (the polar bear in a concrete pool).",
+        "5.5 to 6.5: check the basics in every sentence: 'I disagree' (not 'I am disagree'), an article with singular countable nouns ('a lion', 'when I was a child'), no article with general uncountable nouns ('in nature', 'for education'), and one complete sentence per full stop.",
+        "6.5 to 8: treat the strongest opposing argument seriously. The 6.5 essay dismisses conservation in one line; the band 8 essay gives it a full paragraph with specific evidence and lets it shape the final position (reform rather than abolition). Read the statement closely too: the word 'all' is what makes a partly-agree answer possible.",
+        "6.5 to 8: replace repeated linkers and approximate words with precise ones. Three uses of 'Therefore' and phrases such as 'extremely small' and 'real habitat' give way to reference ('For these animals', 'Such work') and exact terms ('wide-ranging predators', 'closely managed breeding populations', 'reintroduced')."
+      ]
+    }
+  ]
+}

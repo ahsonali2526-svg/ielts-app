@@ -1,0 +1,231 @@
+{
+  "kind": "grammar-lesson",
+  "id": "tenses-for-describing-data",
+  "title": "Tenses for describing data",
+  "category": "tenses",
+  "level": "intermediate",
+  "summary": "Let the chart's time frame choose your tense: past simple for finished periods, present perfect for periods up to now, the past perfect with 'by' a past date, and projection language or the future perfect for forecasts.",
+  "whyItMatters": "In Academic Writing Task 1 the chart's time frame decides the tense of almost every sentence, so one wrong choice is repeated throughout the report. Grammatical Range and Accuracy rewards accurate tense control and a variety of forms: a report that moves correctly from 'rose' to 'had doubled by 2010' and 'is projected to reach' shows range many candidates never attempt. Correct irregular forms (rise, rose, risen) matter just as much, because trend verbs appear in every paragraph.",
+  "sections": [
+    {
+      "heading": "Read the time frame first",
+      "body": "Before you write a word of a Task 1 report, look at the **dates**. The time frame of the chart decides the tense of nearly every sentence.\n\n| What the dates show | Main tense | Example |\n| --- | --- | --- |\n| a finished period in the past | past simple | Exports **rose** between 1990 and 2010. |\n| a period that runs up to now | present perfect | Exports **have risen** since 2015. |\n| a total reached by a past date | past perfect | By 2005, exports **had doubled**. |\n| future years (a forecast) | projection language or future perfect | Exports **are projected to** fall. |\n| no time at all (a process, a diagram) | present simple | The water **is** then filtered. |\n\nThe verb that introduces the chart stays in the **present simple**, because the chart exists now: *The graph **shows** how exports **changed** between 1990 and 2010.*\n\nMany charts mix time frames, for example recorded figures followed by forecasts. Change tense exactly where the data changes, and nowhere else.",
+      "examples": [
+        { "en": "The line graph shows how the number of cinema tickets sold to four age groups changed between 1995 and 2015.", "note": "Present simple for the graph, past simple for the finished period." },
+        { "en": "Overall, coal use declined over the period, while wind and solar power are expected to grow rapidly in the coming decades.", "note": "Past simple for recorded data, projection language for the forecast." }
+      ]
+    },
+    {
+      "heading": "Past simple for finished periods",
+      "body": "If the last date on the chart is in the past, describe the whole period, including the overview, in the **past simple**. Typical signals: *in 2010, between 1990 and 2000, from 1995 to 2005, over the period, in the following decade, ten years later*.\n\nLearn the irregular trend verbs. A mistake with one of them is repeated every time you use it.\n\n| Base form | Past simple | Past participle |\n| --- | --- | --- |\n| rise | rose | risen |\n| fall | fell | fallen |\n| grow | grew | grown |\n| stand (at) | stood | stood |\n| overtake | overtook | overtaken |\n| hit (a peak) | hit | hit |\n\nRegular verbs such as *increase, decrease, decline, drop (dropped), double, peak* and *fluctuate* add *-ed*.\n\n**Rise** and **fall** never take an object, so they have no passive: *Prices **rose***, not *Prices were risen*. When someone causes the change, use **raise** (*The council **raised** parking fees*) or a passive of *increase* or *reduce* (*Fees **were reduced***).",
+      "examples": [
+        { "en": "Between 1995 and 2005, membership of the club rose from 1,200 to 3,400.", "note": "A finished period: past simple." },
+        { "en": "In 2008, spending on transport stood at about 12% of the total, slightly lower than in the previous year.", "note": "stand at, stood at: gives the figure at a particular point in time." },
+        { "en": "In 2012, online sales overtook in-store sales for the first time.", "note": "overtake, overtook, overtaken." }
+      ]
+    },
+    {
+      "heading": "Present perfect: periods up to now",
+      "body": "Use the **present perfect** only when the chart's period reaches the **present**: the last label says *now, today* or *present*, or the data is described as *to date*.\n\nSignals: *since 2015, over the past decade, in the last five years, so far, to date*.\n\n- *Since 2015, the number of cyclists **has risen** by a third.*\n- *Over the past decade, rents **have increased** faster than wages.*\n\nA chart that runs up to now often needs **both** tenses: the past simple for a dated point and the present perfect for the period since then.\n\n- *Visitor numbers **dropped** sharply in 2020 but **have recovered** steadily since then.*\n\nFor a trend that is still in progress, the **present perfect continuous** also works: *Prices **have been rising** since January.*\n\n**Careful:** a chart that ends in 2020 describes finished history, even if it seems recent. Use the past simple for it, not the present perfect.",
+      "examples": [
+        { "en": "Since 2010, the proportion of adults who shop online every week has more than doubled.", "note": "since + a past point: present perfect." },
+        { "en": "Membership fell in 2016 but has grown in every year since then.", "note": "Past simple for the dated fall, present perfect for the period up to now." }
+      ]
+    },
+    {
+      "heading": "Past perfect: totals reached by a past date",
+      "body": "Use the **past perfect** (*had* + past participle) for a total or change that was **complete by a point in the past**. The usual signal is **by** + a past date, or *by the end of the period*.\n\n- *By 2010, the number of mobile phone users **had risen** to 4 million.*\n- *Sales peaked in 2014; **by 2018** they **had fallen** to half that level.*\n\nThe past perfect looks **back** from a past moment, so the sentence needs that moment. Use it once or twice in a report to show range; most of the report stays in the past simple.\n\n**By** has two jobs in data language:\n\n| by + a date | by + an amount |\n| --- | --- |\n| a deadline: at or before that time | the size of the change |\n| **By 2010**, prices had risen ... | ... prices had risen **by 15%**. |\n\nTogether: *By 2010, prices **had risen by** 15%.* Compare **to** + the final figure: *Prices rose **to** £20.*",
+      "examples": [
+        { "en": "By the end of the period, the share of households with solar panels had reached 18%.", "note": "by the end of the period: past perfect." },
+        { "en": "Rail journeys rose steadily until 2008; by 2012, however, they had dropped by 15%.", "note": "by + a date and by + an amount in one sentence." }
+      ]
+    },
+    {
+      "heading": "Future projections and the future perfect",
+      "body": "When a chart includes forecasts, the figures are **predictions**, so do not present them as facts. Use **projection language**:\n\n- *be* **projected / expected / predicted / forecast to** + base verb: *Demand **is expected to reach** a peak in 2035.*\n- **will** + base verb is fine occasionally, but repeated *will* sounds over-certain: *The figure **will** probably **level off**.*\n\nUse the **future perfect** (*will have* + past participle) with **by** + a future date, for a total that will be complete by then:\n\n- *By 2050, the number of residents over 80 **will have doubled**.*\n- *In the northern region, solar power **is expected to have overtaken** coal by 2040.* (a perfect infinitive: an advanced form)\n\n| Form | Pattern | Example |\n| --- | --- | --- |\n| projection | be projected to + base verb | is projected to fall |\n| future simple | will + base verb | will fall |\n| future perfect | will have + past participle | will have fallen |\n\nMixed charts are common. Describe the recorded years in the past simple and switch at the first forecast year: *Exports **grew** until 2020 and **are forecast to** keep growing until 2030.*",
+      "examples": [
+        { "en": "The proportion of people aged over 65 is projected to rise from 12% to 21% by 2050.", "note": "be projected to + base verb." },
+        { "en": "By 2040, electric vehicles will have overtaken petrol cars in the city's taxi fleet.", "note": "will have + past participle: complete before 2040." }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The graph shows how the number of passengers has changed between 1995 and 2015.",
+      "right": "The graph shows how the number of passengers changed between 1995 and 2015.",
+      "why": "Between 1995 and 2015 is a finished period, so it takes the past simple. Only the introductory verb (shows) stays in the present, because the graph exists now."
+    },
+    {
+      "wrong": "Since 2018, the price of electric scooters fell by around 30%.",
+      "right": "Since 2018, the price of electric scooters has fallen by around 30%.",
+      "why": "Since + a past point describes a period that continues up to the present, so it needs the present perfect: has fallen."
+    },
+    {
+      "wrong": "By 2010, the share of online sales has risen to 15%.",
+      "right": "By 2010, the share of online sales had risen to 15%.",
+      "why": "By + a past date looks back from a moment in the past, so it takes the past perfect. The present perfect links to now and cannot be used with 2010."
+    },
+    {
+      "wrong": "The number of tourists was risen sharply in 2012.",
+      "right": "The number of tourists rose sharply in 2012.",
+      "why": "Rise has no object and no passive form; its past simple is rose (rise, rose, risen). Raise is the verb that takes an object: The museum raised its prices."
+    },
+    {
+      "wrong": "Sales felt to their lowest point in 2009.",
+      "right": "Sales fell to their lowest point in 2009.",
+      "why": "The past simple of fall is fell (fall, fell, fallen). Felt is the past of feel, a completely different verb."
+    },
+    {
+      "wrong": "The number of electric buses is projected to reached 12,000 by 2030.",
+      "right": "The number of electric buses is projected to reach 12,000 by 2030.",
+      "why": "After be projected, expected or predicted to, use the base form: to reach. A past form never follows to."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "Before you start, circle the first and last dates and decide whether the period is finished, runs up to now or includes forecasts. Keep that tense throughout and switch only where the time frame changes.",
+      "example": "Between 2000 and 2015, the proportion of commuters who drove to work fell from 64% to 41%, and it is projected to drop below 30% by 2035."
+    },
+    {
+      "where": "writing-task-1",
+      "tip": "Use by + a date with a perfect form once or twice to describe a total reached at a point. It shows range and gives you an alternative to repeating 'reached'.",
+      "example": "By 2010, membership had doubled to 4,000, and by 2035 it will have doubled again."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "When you support an argument with a trend, use the present perfect for change up to now and a projection verb for the future. It sounds measured rather than over-certain.",
+      "example": "The number of people working from home has risen sharply in recent years, and the trend is expected to continue as technology improves."
+    },
+    {
+      "where": "speaking",
+      "tip": "Part 3 questions about change ('How has ... changed?', 'How will ... change?') invite the same tenses. Use the present perfect for the change so far and will have for a confident prediction about a future point.",
+      "example": "Well, shopping habits have changed enormously. I'd say that by the time my kids are adults, most people will have stopped using cash altogether."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "Between 1990 and 2010, the number of cinema visits in the region ____ by about a quarter.",
+      "options": ["fell", "has fallen", "had fallen", "is falling"],
+      "answer": 0,
+      "explanation": "Between 1990 and 2010 is a finished period, so the past simple is correct: fell. The present perfect would link the change to now, and the past perfect needs a 'by' point to look back from."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-02",
+      "prompt": "Ticket sales at the theatre ____ to a peak of 52,000 in 2009 and then fell sharply.",
+      "hint": "(rise)",
+      "answers": ["rose"],
+      "explanation": "2009 is a finished past date, so use the past simple. Rise is irregular (rise, rose, risen), so 'rised' does not exist."
+    },
+    {
+      "kind": "match",
+      "id": "ex-03",
+      "prompt": "Match each beginning with the ending in the correct tense.",
+      "pairs": [
+        ["Between 1995 and 2005,", "the figure rose to 40%."],
+        ["Since 2015,", "the figure has risen to 40%."],
+        ["By 2005,", "the figure had risen to 40%."],
+        ["By 2040,", "the figure will have risen to 40%."]
+      ],
+      "explanation": "A finished period takes the past simple; since + a past point takes the present perfect; by + a past date takes the past perfect; by + a future date takes the future perfect (will have + past participle)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-04",
+      "prompt": "Since 2016, the number of electric buses in the city ____ steadily.",
+      "hint": "(grow)",
+      "answers": ["has grown", "has been growing"],
+      "explanation": "Since + a past point describes a period that continues up to now, so use the present perfect: has grown (grow, grew, grown). The continuous form has been growing is also correct for a trend still in progress."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-05",
+      "segments": ["The table shows", "how the price of bread", "has changed", "between 1980 and 2000."],
+      "errorIndex": 2,
+      "correction": "changed",
+      "explanation": "Between 1980 and 2000 is a finished period, so the verb describing it takes the past simple: changed. The introductory verb shows stays in the present because the table exists now."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-06",
+      "prompt": "By 2008, the company ____ its workforce from 200 to over 1,000 employees.",
+      "options": ["has expanded", "expanded", "had expanded", "was expanding"],
+      "answer": 2,
+      "explanation": "By + a past date describes a total that was complete at that point, so it takes the past perfect: had expanded. The past simple expanded and the past continuous was expanding describe the action itself, not a result already reached by 2008, and the present perfect cannot be used with a past date such as 2008."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-07",
+      "segments": ["The number of overseas visitors", "was risen", "sharply in 2015", "after the new airport opened."],
+      "errorIndex": 1,
+      "correction": "rose",
+      "explanation": "Rise never takes an object, so it has no passive form. Use the active past simple: rose (rise, rose, risen). Only verbs that take an object have a passive, for example raise: The airport raised its fees."
+    },
+    {
+      "kind": "order",
+      "id": "ex-08",
+      "prompt": "Put the words in order to describe an energy chart in which the forecast line for wind power rises above the line for coal.",
+      "tokens": ["Wind power", "is", "projected", "to", "overtake", "coal", "by 2035."],
+      "explanation": "Projection language follows the pattern be projected + to + base verb: is projected to overtake. The future date goes at the end."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-09",
+      "prompt": "Air passenger numbers are projected ____ by 15% over the next decade.",
+      "hint": "(fall)",
+      "answers": ["to fall"],
+      "explanation": "After be projected, expected or predicted, use to + the base verb: are projected to fall. Leaving out to, or using a past form (to fell), are both errors."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-10",
+      "prompt": "Car ownership peaked in 2004, but by 2012 it ____ back to its 1990 level.",
+      "hint": "(fall)",
+      "answers": ["had fallen"],
+      "explanation": "By 2012 is a past point, and the fall was complete by then, so use the past perfect: had fallen (fall, fell, fallen). The peak itself is a single past event, so it stays in the past simple."
+    },
+    {
+      "kind": "order",
+      "id": "ex-11",
+      "prompt": "Put the words in order to describe a projection.",
+      "tokens": ["By 2030,", "the number of", "charging points", "will", "have", "tripled."],
+      "explanation": "By + a future date often takes the future perfect: will have + past participle (tripled). It describes a total that will be reached before that date."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-12",
+      "prompt": "A bar chart shows a sports club's membership in 2005, 2010, 2015 and 2020, and the figure is higher each time. Which sentence describes it accurately?",
+      "options": [
+        "Since 2005, membership has risen every five years.",
+        "Membership rose in each five-year period between 2005 and 2020.",
+        "Membership has risen in each five-year period between 2005 and 2020.",
+        "By 2005, membership had risen in each five-year period."
+      ],
+      "answer": 1,
+      "explanation": "The chart ends in 2020, a finished point in the past, so the whole period takes the past simple: rose. The present perfect (has risen) suggests the trend continues up to now, which the chart does not show, and 'by 2005' points to the first year, before any of the rises."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-13",
+      "segments": ["Since 2019,", "the city has opened", "four new libraries,", "and two more", "are expected to open", "by 2030."],
+      "errorIndex": -1,
+      "explanation": "There is no error. Since 2019 describes a period up to now, so the present perfect has opened is right, and the forecast uses projection language with the base verb: are expected to open."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-14",
+      "prompt": "A line graph shows visitor numbers at a museum from 2000 to the present day. Which sentence describes it correctly?",
+      "options": [
+        "Visitor numbers rose sharply in 2005 and remained stable since then.",
+        "Visitor numbers have risen sharply in 2005 and remained stable since then.",
+        "Visitor numbers had risen sharply in 2005 and have remained stable since then.",
+        "Visitor numbers rose sharply in 2005 and have remained stable since then."
+      ],
+      "answer": 3,
+      "explanation": "A dated point (in 2005) takes the past simple: rose. 'Since then' covers the period from 2005 up to the present, so it takes the present perfect: have remained. The past perfect is wrong because there is no later past moment to look back from."
+    }
+  ]
+}

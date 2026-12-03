@@ -1,0 +1,179 @@
+{
+  "kind": "listening",
+  "id": "ls-t01-p3",
+  "test": 1,
+  "part": 3,
+  "title": "Planning a presentation on urban noise",
+  "blurb": "Two students meet their tutor to sharpen the argument of a presentation on noise pollution in cities and decide what to change in each section.",
+  "topic": "cities",
+  "scenario": "You will hear two students, Ethan and Imogen, talking to their tutor about a presentation they are preparing on noise pollution in cities.",
+  "speakers": [
+    { "id": "A", "name": "Dr Nadia Rahman", "role": "Tutor on an urban studies course", "gender": "female", "accent": "british" },
+    { "id": "B", "name": "Ethan Kowalski", "role": "Student", "gender": "male", "accent": "american" },
+    { "id": "C", "name": "Imogen Clarke", "role": "Student", "gender": "female", "accent": "australian" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Come in, both of you. So, your presentation's next Thursday, and you've gone for noise pollution in cities. What drew you to it? I barely touched on it in my lectures." },
+    { "speaker": "C", "text": "No, there was just the one slide. Everyone assumes it's because I live above a bar, but I sleep straight through that now. What struck us was the module reading list. There were pages and pages on air quality and traffic, and almost nothing on noise." },
+    { "speaker": "B", "text": "Right. It seemed like the one kind of pollution that nobody pays any attention to, and that's what made us want to do it." },
+    { "speaker": "A", "text": "Interesting. Now, I've read your outline. Your sources are all from the last few years, which is good to see. And I'd half expected you to take on too much, but three cities is perfectly manageable in fifteen minutes. What I couldn't find was any sense of what you're actually arguing. At the moment, it reads as a collection of facts." },
+    { "speaker": "B", "text": "Yeah, we kind of knew that. My instinct was to build it around health. You know, lost sleep, stress, even heart disease." },
+    { "speaker": "C", "text": "But that's the part everyone's already heard, isn't it? What I find more interesting is who gets the noise. It tends to be the poorer districts that end up beside the main roads and under the flight paths." },
+    { "speaker": "B", "text": "Hmm. I did wonder about the economic side, like what noise does to house prices, but I couldn't find any reliable figures. OK, you've persuaded me, actually. Let's go with the idea that noise isn't shared out equally. The health material can support that, instead of being the main point." },
+    { "speaker": "A", "text": "Good. That gives you a real question to answer. Now, you said you'd taken some measurements of your own." },
+    { "speaker": "C", "text": "Yes, at six places around the city, using a sound-level app on Ethan's phone." },
+    { "speaker": "A", "text": "Ah. Those apps aren't always very accurate, you know." },
+    { "speaker": "B", "text": "That's what I figured, so we tested it against the department's sound meter first, and it was within a couple of decibels every time. No, the trouble was when we went. We did the whole thing mid-morning, so we missed the rush hour completely, and our numbers make the ring road look almost peaceful." },
+    { "speaker": "A", "text": "I see. And nobody objected to you standing there recording?" },
+    { "speaker": "C", "text": "No, nobody even noticed us." },
+    { "speaker": "A", "text": "Right. Before we look at the sections, a word about the marking. Students always imagine the slides count for most, and spend hours on them. In fact, they're worth ten per cent. You'll lose a mark or two for running over time, but no more. The largest share, forty per cent, goes on how you deal with questions at the end, because that shows whether you really understand the subject." },
+    { "speaker": "B", "text": "Wow, OK. That's good to know." },
+    { "speaker": "A", "text": "Now, let's go through it section by section, starting with your introduction. How are you planning to open?" },
+    { "speaker": "B", "text": "I wanted to start by playing a recording of the ring road, really loud, to get everyone's attention." },
+    { "speaker": "C", "text": "I'm not sure about that, Ethan. If the speakers in that room don't work, we've wasted our first minute." },
+    { "speaker": "A", "text": "I'd agree with Imogen there. Is there some way of getting the group to do something instead?" },
+    { "speaker": "C", "text": "Well, we could ask everyone to sit in silence for twenty seconds and write down every sound they notice. Then a few people could read out their lists." },
+    { "speaker": "B", "text": "Oh, I like that. OK, we'll do that." },
+    { "speaker": "A", "text": "Then there's the background section, on where noise comes from. Roads, railways, aircraft, building sites, nightlife: it goes on for three pages." },
+    { "speaker": "B", "text": "That one's mine. I guess I got carried away." },
+    { "speaker": "C", "text": "Would it help if I did that part instead of Ethan?" },
+    { "speaker": "A", "text": "It isn't a question of who says it, Imogen. Your audience already knows what makes a city noisy. There's simply too much in it." },
+    { "speaker": "B", "text": "Fair enough. I'll keep road traffic and aircraft, since they matter most for our argument, and take everything else out. One slide." },
+    { "speaker": "C", "text": "What about the case studies? We wondered whether to drop one of the cities." },
+    { "speaker": "A", "text": "No, keep all three. My problem is with how you show them. A bar chart of the average noise level in each city hides exactly the thing you're now arguing about." },
+    { "speaker": "C", "text": "Because an average doesn't tell you which districts are affected. So, what if we showed a map of each city with the noisiest areas shaded, next to one showing income?" },
+    { "speaker": "A", "text": "That would be far more convincing." },
+    { "speaker": "C", "text": "Right, the chart goes, then, and I'll make the maps this weekend." },
+    { "speaker": "B", "text": "Then it's our own measurements. Should we go back and do them all again at rush hour?" },
+    { "speaker": "A", "text": "You haven't really got time before Thursday, and I wouldn't expect it. Just be honest about the limitation when you present the figures. What that section lacks is anything to bring the numbers to life. Sixty-eight decibels means very little to most people." },
+    { "speaker": "B", "text": "Well, I do have audio from all six places on my phone. Maybe that's where my recording belongs. Ten seconds of the ring road, then ten seconds of the park, while the readings are up on the screen." },
+    { "speaker": "C", "text": "Yes, that works much better there than at the start. And I'll test the speakers beforehand." },
+    { "speaker": "A", "text": "Good. That leaves the conclusion. Who's doing that?" },
+    { "speaker": "B", "text": "Me, at the moment. I was wondering about finishing with a story about my grandmother, who's lived under a flight path for thirty years." },
+    { "speaker": "A", "text": "Hmm. It's a touching idea, but a personal story at that stage can sound sentimental. I wouldn't." },
+    { "speaker": "B", "text": "OK, forget that. You know, thinking about it, the whole inequality argument was Imogen's idea, and she explains it better than I do. It makes more sense for her to do the conclusion." },
+    { "speaker": "C", "text": "Well, if you're sure, I'd be happy to." },
+    { "speaker": "A", "text": "That's sensible. Right, send me the revised outline by Monday, and good luck to you both." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What led the students to choose noise pollution as their topic?",
+          "choices": [
+            "a problem that one of them has at home",
+            "a point that the tutor made in a lecture",
+            "the lack of interest shown in the subject"
+          ],
+          "answer": ["C"],
+          "explanation": "Ethan sums up their reason: noise seemed like 'the one kind of pollution that nobody pays any attention to', which matches 'the lack of interest shown in the subject'. Imogen's flat above a bar is tempting for A, but she says that is only what 'everyone assumes' and that she sleeps straight through the noise. B is wrong because the tutor 'barely touched on it' in her lectures; it was the reading list, not anything she said, that struck them.",
+          "evidence": "It seemed like the one kind of pollution that nobody pays any attention to, and that's what made us want to do it."
+        },
+        {
+          "n": 2,
+          "prompt": "What is the tutor's main criticism of the students' outline?",
+          "choices": [
+            "It lacks a clear line of argument.",
+            "It attempts to cover too many places.",
+            "It uses sources that are out of date."
+          ],
+          "answer": ["A"],
+          "explanation": "Listen for the contrast after two pieces of praise. Dr Rahman says the sources are 'all from the last few years' (so not C) and that three cities is 'perfectly manageable' (so not B). Her real concern follows: there was no 'sense of what you're actually arguing', and a plan that 'reads as a collection of facts' has no clear line of argument.",
+          "evidence": "What I couldn't find was any sense of what you're actually arguing."
+        },
+        {
+          "n": 3,
+          "prompt": "Which aspect of urban noise do the students agree to make their main focus?",
+          "choices": [
+            "the damage it does to people's health",
+            "the way it affects some areas more than others",
+            "the effect it has on the value of housing"
+          ],
+          "answer": ["B"],
+          "explanation": "Ethan first suggests health and then mentions house prices, but he drops both: health will support the argument 'instead of being the main point', and he 'couldn't find any reliable figures' on prices. He accepts Imogen's idea with 'you've persuaded me', and noise that 'isn't shared out equally' is noise that affects some areas more than others. In Part 3, wait for the moment when the speakers actually agree.",
+          "evidence": "Let's go with the idea that noise isn't shared out equally."
+        },
+        {
+          "n": 4,
+          "prompt": "What went wrong when the students measured noise levels themselves?",
+          "choices": [
+            "The app they used proved to be inaccurate.",
+            "Some people objected to being recorded.",
+            "They went out at an unsuitable time of day."
+          ],
+          "answer": ["C"],
+          "explanation": "The key signal is 'No, the trouble was when we went': they measured mid-morning and 'missed the rush hour completely', so the time of day was unsuitable. A is the tutor's worry rather than what happened, because the app was 'within a couple of decibels' of the department's meter. B is ruled out when Imogen says 'nobody even noticed us'.",
+          "evidence": "We did the whole thing mid-morning, so we missed the rush hour completely"
+        },
+        {
+          "n": 5,
+          "prompt": "According to the tutor, which aspect of the presentation earns the most marks?",
+          "choices": [
+            "how well the students respond to questions",
+            "how closely they keep to the time limit",
+            "how much work has gone into their slides"
+          ],
+          "answer": ["A"],
+          "explanation": "Dr Rahman says 'The largest share, forty per cent' is for how they 'deal with questions at the end'. The slides are what students 'imagine' count for most, but they are worth only ten per cent, and running over time costs just 'a mark or two'. Notice that she mentions the two wrong ideas first and saves the answer for last.",
+          "evidence": "The largest share, forty per cent, goes on how you deal with questions at the end"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What do the students decide to do about each of the following sections of their presentation? Choose FIVE answers from the box and write the correct letter, A-G, next to each section.",
+      "optionsTitle": "Actions",
+      "options": [
+        { "key": "A", "text": "ask the audience to take part" },
+        { "key": "B", "text": "change the type of visual used" },
+        { "key": "C", "text": "repeat the fieldwork" },
+        { "key": "D", "text": "give it to the other speaker" },
+        { "key": "E", "text": "include a personal story" },
+        { "key": "F", "text": "add a sound recording" },
+        { "key": "G", "text": "reduce the amount of content" }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Introduction",
+          "answer": ["A"],
+          "explanation": "Ethan's first idea is to play a recording, but Imogen and the tutor both argue against it, so F is a trap here. The tutor asks for a way of 'getting the group to do something', and Imogen suggests that everyone sits in silence, writes down the sounds they notice and reads out their lists. Ethan confirms the decision with 'OK, we'll do that', and this is the audience taking part.",
+          "evidence": "we could ask everyone to sit in silence for twenty seconds and write down every sound they notice"
+        },
+        {
+          "n": 7,
+          "prompt": "Background",
+          "answer": ["G"],
+          "explanation": "The tutor's complaint is that the background 'goes on for three pages' and that 'There's simply too much in it'. Ethan agrees to keep only two sources of noise and 'take everything else out', so the content is reduced. Imogen's offer to present it herself is turned down ('It isn't a question of who says it'), which rules out D.",
+          "evidence": "I'll keep road traffic and aircraft, since they matter most for our argument, and take everything else out."
+        },
+        {
+          "n": 8,
+          "prompt": "Case studies",
+          "answer": ["B"],
+          "explanation": "Imogen wonders about dropping a city, but the tutor says 'keep all three', so nothing is cut and G is wrong. The real problem is 'how you show them': the bar chart hides the point they want to make. Imogen settles it with 'the chart goes, then, and I'll make the maps', and swapping a chart for maps is a change in the type of visual.",
+          "evidence": "Right, the chart goes, then, and I'll make the maps this weekend."
+        },
+        {
+          "n": 9,
+          "prompt": "Measurements",
+          "answer": ["F"],
+          "explanation": "Ethan asks whether they should repeat the measurements at rush hour, but the tutor says there is no time and she 'wouldn't expect it', so C is wrong. What the section needs is something 'to bring the numbers to life', and Ethan realises 'that's where my recording belongs'. The recording that was rejected for the introduction is accepted here, which is a typical Part 3 twist.",
+          "evidence": "Maybe that's where my recording belongs. Ten seconds of the ring road, then ten seconds of the park, while the readings are up on the screen."
+        },
+        {
+          "n": 10,
+          "prompt": "Conclusion",
+          "answer": ["D"],
+          "explanation": "Ethan wonders about ending with a story about his grandmother, but the tutor says 'I wouldn't' and he drops the idea with 'OK, forget that', so E is not the answer. He then proposes that Imogen should present the conclusion because the argument was her idea, and both Imogen and the tutor agree. The section therefore passes from Ethan to the other speaker.",
+          "evidence": "It makes more sense for her to do the conclusion."
+        }
+      ]
+    }
+  ]
+}

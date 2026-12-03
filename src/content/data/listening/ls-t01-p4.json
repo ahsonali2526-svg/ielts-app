@@ -1,0 +1,148 @@
+{
+  "kind": "listening",
+  "id": "ls-t01-p4",
+  "test": 1,
+  "part": 4,
+  "title": "From treasure to tin foil: the story of aluminium",
+  "blurb": "A lecture tracing how aluminium went from a metal more precious than gold to one we throw away every day.",
+  "topic": "history",
+  "scenario": "You will hear part of a lecture on the history of aluminium, given to students on a course about materials and society.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Graham Whitfield",
+      "role": "Lecturer in the history of science",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, everyone. In this session of our series on materials and society, I want to tell the story of a metal you've almost certainly got in your kitchen right now, and probably in your bag as well: aluminium. What makes its history so interesting is that, for a few decades in the nineteenth century, it was rarer and more expensive than gold. So how did it become something we wrap sandwiches in and throw away without a second thought?"
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start with a puzzle. Aluminium isn't actually rare at all. In fact, it's the most abundant metal in the Earth's crust, making up around eight per cent of it by weight. Only oxygen and silicon are more plentiful. So why was it once so precious? Well, the answer is chemistry. Aluminium bonds very tightly with oxygen, so it's never found as a pure metal in nature. It's always locked up inside rocks and minerals, and getting it out is extremely difficult."
+    },
+    {
+      "speaker": "A",
+      "text": "That doesn't mean people ignored it. For thousands of years, one compound containing aluminium, a salt called alum, was traded right across the ancient world. Some writers recommended it for treating wounds, but its real value was to people who made cloth. Without alum, dyes simply washed out of wool and cotton. With it, the colour stayed fixed in the fabric. So alum was a valuable commodity long before anyone knew there was a metal hidden inside it."
+    },
+    {
+      "speaker": "A",
+      "text": "The metal itself was first isolated in the 1820s, by the Danish scientist Hans Christian Oersted, and then, rather more successfully, by the German chemist Friedrich Wöhler. But they only managed to produce tiny grains of it. It wasn't until the 1850s that a French chemist, Henri Sainte-Claire Deville, found a way to make it in lumps you could actually hold. His process relied on sodium, which was itself costly, so the aluminium that came out was still worth more, gram for gram, than gold."
+    },
+    {
+      "speaker": "A",
+      "text": "And this is where an emperor comes into the story. Napoleon the Third of France was fascinated by the new metal. He'd hoped it might give his soldiers lighter armour, though in the end that turned out to be far too expensive. Instead, it became a status symbol. There's a well-known story that at one state banquet, the most honoured guests were given aluminium cutlery to eat with, while everyone else had to make do with gold."
+    },
+    {
+      "speaker": "A",
+      "text": "Across the Atlantic, the metal had much the same image. When the Washington Monument was completed in 1884, the engineers needed something for the very top that would protect the structure from lightning. They chose a small pyramid of aluminium, weighing less than three kilograms. Before it was fixed in place, it was put on display in a New York jeweller's window, and visitors queued to step over it, just so they could say they'd walked across aluminium."
+    },
+    {
+      "speaker": "A",
+      "text": "So that's the precious-metal era. What changed everything was a discovery in 1886, made independently, and almost at the same moment, by two young men who never met: Charles Martin Hall in the United States and Paul Héroult in France. Both were in their early twenties. And both realised that, rather than using chemicals such as sodium, you could dissolve the aluminium compound in a molten mineral and then use electricity to pull the metal out."
+    },
+    {
+      "speaker": "A",
+      "text": "Two years later, an Austrian chemist, Carl Josef Bayer, came up with an efficient way of extracting the pure compound, alumina, from its main ore. That ore is called bauxite. It's a reddish rock, and it takes its name from a small village in the south of France, Les Baux, where it was first identified. These days, most bauxite actually comes from Australia, Guinea and China, but the French name has stuck."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the combination of these two processes made aluminium cheap, but there was a catch. The electrical method uses enormous amounts of power. That's why the first large smelters, as the factories are called, were built close to big rivers, where dams could provide cheap hydroelectric power. Coal was considered, but it simply couldn't compete on price. And within about twenty years, the price of aluminium had fallen by more than ninety per cent."
+    },
+    {
+      "speaker": "A",
+      "text": "So what did people do with a metal that was suddenly affordable? At first, surprisingly little. Manufacturers weren't sure what it was good for. A few tried novelty items, such as combs and buttons, but those never really caught on. The breakthrough for ordinary households came in the kitchen. Aluminium pans were light, they didn't rust, and they heated up quickly, and by the early twentieth century salesmen were going from door to door selling them. For a lot of families, a set of pans was their very first aluminium possession."
+    },
+    {
+      "speaker": "A",
+      "text": "The other great change came in transport. When the Wright brothers made their first powered flight in 1903, they couldn't find a car engine that was light enough, so their mechanic built one himself, and he used aluminium for part of the engine to save weight. That set the pattern. By the Second World War, aircraft were being built almost entirely from aluminium alloys, which are much stronger than the pure metal."
+    },
+    {
+      "speaker": "A",
+      "text": "And then, in the late 1950s, along came the drinks can, which is probably the object most of us associate with the metal today. That brings me to my final point, which is about recycling. Producing aluminium from bauxite is still hugely demanding. But melting down old cans and turning them into new metal takes only about five per cent of the energy. What's more, it can be recycled again and again without losing its quality."
+    },
+    {
+      "speaker": "A",
+      "text": "So, a metal that was once laid out on an emperor's table in place of gold is now something we drop into a recycling bin. Next week, we'll turn to another everyday material, glass, and ask whether its story follows the same pattern."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "The history of aluminium",
+        "text": "# Why it was once precious\n- the most common metal in the Earth's [[1]], but never found pure because it combines strongly with oxygen\n- alum (a compound of aluminium) was traded in ancient times because it made [[2]] stay in cloth\n# The era of a luxury metal\n- 1850s: Deville's process made larger pieces, but the metal was still dearer than gold\n- Napoleon III: at a banquet, the top guests were given [[3]] made of aluminium\n- 1884: a small aluminium [[4]] was put on top of the Washington Monument\n# Becoming cheap\n- 1886: Hall and Héroult developed a method that used [[5]] to separate the metal\n- the ore, bauxite, is named after a French [[6]]\n- smelters were built near large [[7]], where hydroelectric dams could be constructed\n# Everyday uses\n- first popular household items: [[8]] for cooking\n- 1903: part of the [[9]] of the Wright brothers' aeroplane was made of aluminium\n- recycling cans needs only around 5% of the [[10]] used in making new aluminium"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["crust"],
+          "explanation": "Near the start, the lecturer says aluminium is 'the most abundant metal in the Earth's crust'; 'most abundant' is paraphrased as 'most common'. Oxygen and silicon are mentioned straight afterwards, but they are elements that are more plentiful, not where the metal is found.",
+          "evidence": "it's the most abundant metal in the Earth's crust"
+        },
+        {
+          "n": 2,
+          "answer": ["dyes", "dye", "colour", "color"],
+          "explanation": "The lecturer explains that without alum 'dyes simply washed out', but with it 'the colour stayed fixed in the fabric', so alum made dyes stay in cloth ('colour' is also accepted). Treating wounds is mentioned as a use, but the word 'but' signals that the real value lay elsewhere.",
+          "evidence": "Without alum, dyes simply washed out of wool and cotton. With it, the colour stayed fixed in the fabric."
+        },
+        {
+          "n": 3,
+          "answer": ["cutlery"],
+          "explanation": "At the state banquet, 'the most honoured guests were given aluminium cutlery'; 'most honoured guests' becomes 'top guests'. Armour is the tempting wrong answer: Napoleon hoped to make it from aluminium, but the plan proved too expensive and has nothing to do with the banquet.",
+          "evidence": "the most honoured guests were given aluminium cutlery to eat with, while everyone else had to make do with gold"
+        },
+        {
+          "n": 4,
+          "answer": ["pyramid"],
+          "explanation": "For the top of the Washington Monument, the engineers 'chose a small pyramid of aluminium'. Protection from lightning was its purpose, not what the object was, and the jeweller's window is where it was shown before it was fixed in place.",
+          "evidence": "They chose a small pyramid of aluminium, weighing less than three kilograms."
+        },
+        {
+          "n": 5,
+          "answer": ["electricity"],
+          "explanation": "Hall and Héroult realised you could 'use electricity to pull the metal out'; 'pull the metal out' is paraphrased as 'separate the metal'. Sodium is a distractor: it was what Deville's older method used, and the lecturer says the new method was 'rather than using chemicals such as sodium'.",
+          "evidence": "you could dissolve the aluminium compound in a molten mineral and then use electricity to pull the metal out"
+        },
+        {
+          "n": 6,
+          "answer": ["village"],
+          "explanation": "Bauxite 'takes its name from a small village in the south of France'; 'takes its name from' matches 'is named after'. Australia, Guinea and China are where most bauxite comes from now, not the origin of the name.",
+          "evidence": "it takes its name from a small village in the south of France, Les Baux, where it was first identified"
+        },
+        {
+          "n": 7,
+          "answer": ["rivers"],
+          "explanation": "The first smelters 'were built close to big rivers, where dams could provide cheap hydroelectric power'. 'Close to big' is paraphrased as 'near large'. Dams are already in the notes, so the gap needs the place where the smelters were built; coal is a distractor because it was considered and rejected.",
+          "evidence": "were built close to big rivers, where dams could provide cheap hydroelectric power"
+        },
+        {
+          "n": 8,
+          "answer": ["pans"],
+          "explanation": "The breakthrough for households 'came in the kitchen' with aluminium pans, which salesmen sold door to door. 'Ordinary households' and 'first aluminium possession' are paraphrased as 'first popular household items'. Combs and buttons are a distractor: they were tried first, but they 'never really caught on', so they were not popular.",
+          "evidence": "Aluminium pans were light, they didn't rust, and they heated up quickly"
+        },
+        {
+          "n": 9,
+          "answer": ["engine"],
+          "explanation": "The Wright brothers' mechanic 'used aluminium for part of the engine to save weight'. Aircraft built 'almost entirely' from aluminium alloys belong to the Second World War, not to 1903, so 'body' or 'frame' would be wrong.",
+          "evidence": "he used aluminium for part of the engine to save weight"
+        },
+        {
+          "n": 10,
+          "answer": ["energy"],
+          "explanation": "Melting down old cans 'takes only about five per cent of the energy' needed to produce aluminium from bauxite. The notes say '5%' for 'five per cent' and 'making new aluminium' for 'producing aluminium from bauxite'.",
+          "evidence": "But melting down old cans and turning them into new metal takes only about five per cent of the energy."
+        }
+      ]
+    }
+  ]
+}

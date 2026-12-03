@@ -1,0 +1,421 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-pie-01",
+  "items": [
+    {
+      "id": "t1-pie-1",
+      "visualType": "pie",
+      "topic": "education",
+      "title": "A university student's weekly budget in two years",
+      "prompt": "The pie charts below show how a typical university student in one country divided a weekly budget between six categories of spending in 2005 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "Weekly spending of a typical university student, 2005 and 2025",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "2005",
+              "slices": [
+                { "label": "Accommodation", "value": 32 },
+                { "label": "Food and drink", "value": 24 },
+                { "label": "Leisure", "value": 18 },
+                { "label": "Books and course materials", "value": 12 },
+                { "label": "Transport", "value": 9 },
+                { "label": "Phone and internet", "value": 5 }
+              ]
+            },
+            {
+              "title": "2025",
+              "slices": [
+                { "label": "Accommodation", "value": 45 },
+                { "label": "Food and drink", "value": 22 },
+                { "label": "Leisure", "value": 10 },
+                { "label": "Books and course materials", "value": 4 },
+                { "label": "Transport", "value": 8 },
+                { "label": "Phone and internet", "value": 11 }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Accommodation is the biggest slice in both years and grows further. Leisure and books shrink, phone and internet more than doubles, and food and transport hardly change.",
+        "keyFeatures": [
+          "Accommodation: 32% to 45%, from just under a third of the budget to nearly half.",
+          "Food and drink (24% to 22%) and transport (9% to 8%) are almost unchanged.",
+          "Accommodation plus food and drink: 56% in 2005, 67% in 2025, about two-thirds.",
+          "Leisure falls from 18% to 10%; books and course materials from 12% to 4%, a third of the earlier share.",
+          "Phone and internet: from 5% (the smallest slice) to 11% (the third largest), overtaking leisure."
+        ],
+        "grouping": "Put the essentials that stay large or stable (accommodation, food and drink, transport) in the first detail paragraph, and the three categories that change rank (leisure, books and course materials, phone and internet) in the second."
+      },
+      "modelAnswer": "The two pie charts illustrate how an average university student in one country allocated a weekly budget to six types of expense in 2005 and again in 2025.\n\nOverall, accommodation was the largest item in both years and claimed a considerably bigger share in 2025. Leisure and study materials took up less of the budget than before, whereas the proportion spent on phone and internet services more than doubled.\n\nIn 2005, accommodation absorbed 32% of the weekly budget, just under a third, and food and drink a further 24%. Twenty years later the figure for housing had climbed to 45%, while that for food and drink had barely moved, slipping to 22%. Between them, these two essentials rose from 56% of all spending to roughly two-thirds (67%). Transport was similarly stable, at 9% and then 8%.\n\nThe remaining categories changed far more. Leisure, the third biggest expense in 2005 at 18%, fell to 10%, and books and course materials dropped from 12% to only 4%, a third of their earlier share. By contrast, phone and internet costs, which had been the smallest slice at 5%, reached 11% in 2025 and overtook leisure to become the third largest.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "allocated a weekly budget to six types of expense", "why": "Paraphrases the task ('divided a weekly budget between six categories of spending') with a new verb and a new noun instead of copying it." },
+        { "phrase": "claimed a considerably bigger share in 2025", "why": "The overview gives the direction and rough size of the main change in words alone. The exact figures are saved for the detail paragraphs." },
+        { "phrase": "just under a third", "why": "Turning 32% into a fraction shows that you can interpret a slice, not just read its label. The percentage sits beside it, so no precision is lost." },
+        { "phrase": "had barely moved, slipping to 22%", "why": "The past perfect looks back from 2025 at a change that was already complete, and 'slipping' is a verb sized to a fall of two points." },
+        { "phrase": "rose from 56% of all spending to roughly two-thirds (67%)", "why": "Adding two slices together reveals a pattern that neither figure shows alone: the essentials took up more and more of the budget." },
+        { "phrase": "a third of their earlier share", "why": "A proportion (4% against 12%) is more telling than two bare figures and proves the comparison has been thought about." },
+        { "phrase": "which had been the smallest slice at 5%", "why": "A relative clause carries the 2005 ranking and figure, so there is no need for a separate sentence." },
+        { "phrase": "overtook leisure to become the third largest", "why": "Reports a change in rank order between the two charts, the pie-chart equivalent of two lines crossing on a graph." }
+      ],
+      "tips": [
+        "Two pies for two different years make a change-over-time task. Organise by category and compare each one across the years, instead of describing the 2005 chart and then the 2025 chart.",
+        "Turn a few percentages into fractions (32% is just under a third, 67% is roughly two-thirds), but keep the exact figure nearby so the report stays precise.",
+        "A pie shows shares, not sums of money. Write 'the share spent on leisure fell', never 'students spent less money on leisure': the size of the weekly budget is not given.",
+        "Add slices together when the total tells a story: accommodation plus food and drink went from 56% to 67% of the budget."
+      ]
+    },
+    {
+      "id": "t1-pie-2",
+      "visualType": "pie",
+      "topic": "energy",
+      "title": "Sources of electricity in 1990 and 2020",
+      "prompt": "The pie charts below show the proportion of electricity generated from six energy sources in one country in 1990 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "Electricity generation by energy source, 1990 and 2020",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "1990",
+              "slices": [
+                { "label": "Coal", "value": 46 },
+                { "label": "Natural gas", "value": 9 },
+                { "label": "Oil", "value": 15 },
+                { "label": "Nuclear", "value": 20 },
+                { "label": "Hydropower", "value": 9 },
+                { "label": "Wind and solar", "value": 1 }
+              ]
+            },
+            {
+              "title": "2020",
+              "slices": [
+                { "label": "Coal", "value": 12 },
+                { "label": "Natural gas", "value": 34 },
+                { "label": "Oil", "value": 2 },
+                { "label": "Nuclear", "value": 20 },
+                { "label": "Hydropower", "value": 7 },
+                { "label": "Wind and solar", "value": 25 }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Coal loses first place to natural gas, wind and solar grow from almost nothing to a quarter, and nuclear is the one source that does not change.",
+        "keyFeatures": [
+          "Coal: 46% in 1990, more than double any other source, down to 12% in 2020.",
+          "Oil: 15% to 2%, almost gone. Natural gas: 9% to 34%, nearly four times its earlier share and the new leader.",
+          "The three fossil fuels together: 70% in 1990, 48% in 2020.",
+          "Wind and solar: 1% to 25%, the second largest source in 2020.",
+          "Nuclear unchanged at 20%; hydropower slightly down, 9% to 7%."
+        ],
+        "grouping": "Fossil fuels (coal, oil and natural gas) in the first detail paragraph, finishing with their combined share. The other three sources (wind and solar, nuclear, hydropower) in the second."
+      },
+      "modelAnswer": "The pie charts compare the mix of energy sources from which one country generated its electricity in 1990 and in 2020.\n\nThe most striking change is the decline of coal, which lost its position as the leading source to natural gas. Wind and solar power also expanded dramatically, while nuclear energy was the only source whose share did not alter.\n\nCoal accounted for 46% of electricity production in 1990, more than twice as much as any other source, but thirty years later it supplied a mere 12%. Oil all but disappeared from the mix, shrinking from 15% to 2%. Natural gas moved in the opposite direction, almost quadrupling from 9% to 34% to become the largest single contributor. Even so, the combined share of the three fossil fuels fell from 70% to just under half (48%).\n\nThe ground they lost was taken up by wind and solar power, which provided only 1% of electricity in 1990 but exactly a quarter in 2020, the second largest share of any source. Nuclear power contributed 20% in both years, and hydropower slipped slightly, from 9% to 7%.",
+      "modelBand": 8.5,
+      "highlights": [
+        { "phrase": "the mix of energy sources", "why": "'Mix' is the natural collocation for a set of energy sources, and it avoids repeating 'proportion of electricity generated' from the task." },
+        { "phrase": "lost its position as the leading source to natural gas", "why": "The overview states the change in ranking, which is the single most important message of the two charts." },
+        { "phrase": "the only source whose share did not alter", "why": "A good overview mentions the exception as well as the trend. 'Whose' adds a relative clause that many candidates avoid." },
+        { "phrase": "more than twice as much as any other source", "why": "Compares coal with every other slice at once (46% against a next-best 20%), which is more economical than listing the others." },
+        { "phrase": "all but disappeared from the mix", "why": "'All but' means 'almost completely': an idiomatic and accurate way to describe a fall to 2%." },
+        { "phrase": "almost quadrupling from 9% to 34%", "why": "The multiple is hedged with 'almost' because 34 is a little less than four times 9. Accuracy matters more than a dramatic word." },
+        { "phrase": "the combined share of the three fossil fuels fell from 70% to just under half (48%)", "why": "Grouping three slices gives the reader the bigger picture: gas grew, but fossil fuels as a group still declined." },
+        { "phrase": "exactly a quarter", "why": "25% is a clean fraction, so 'exactly' is justified. Use 'about' or 'roughly' only when the figure is approximate." }
+      ],
+      "tips": [
+        "These charts show shares of electricity, not quantities. Coal's share fell from 46% to 12%, but you cannot say how much less coal was burned, because total output may have changed.",
+        "Do not follow the legend order. Grouping the sources as fossil fuels (coal, oil, gas) and the rest gives each detail paragraph a clear theme.",
+        "A slice that stays the same is still a feature. One short clause about nuclear power (20% in both years) shows the examiner that you looked at every category.",
+        "Check a multiple before you use it: 9% to 34% is 'almost quadrupled', not 'tripled'. For a slice that starts at 1%, simply give the two figures instead of a huge multiple."
+      ]
+    },
+    {
+      "id": "t1-pie-3",
+      "visualType": "pie",
+      "topic": "economy",
+      "title": "How shoppers paid in one country, 2012 to 2022",
+      "prompt": "The pie charts below show the methods customers in one country used to pay for purchases in shops in 2012, 2017 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "In-store purchases by payment method, 2012, 2017 and 2022",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "2012",
+              "slices": [
+                { "label": "Cash", "value": 52 },
+                { "label": "Debit card", "value": 24 },
+                { "label": "Credit card", "value": 15 },
+                { "label": "Mobile phone", "value": 2 },
+                { "label": "Other", "value": 7 }
+              ]
+            },
+            {
+              "title": "2017",
+              "slices": [
+                { "label": "Cash", "value": 36 },
+                { "label": "Debit card", "value": 33 },
+                { "label": "Credit card", "value": 17 },
+                { "label": "Mobile phone", "value": 9 },
+                { "label": "Other", "value": 5 }
+              ]
+            },
+            {
+              "title": "2022",
+              "slices": [
+                { "label": "Cash", "value": 15 },
+                { "label": "Debit card", "value": 38 },
+                { "label": "Credit card", "value": 16 },
+                { "label": "Mobile phone", "value": 28 },
+                { "label": "Other", "value": 3 }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Cash loses its leading position; debit cards and especially mobile phones gain; credit cards stay almost unchanged.",
+        "keyFeatures": [
+          "Cash: 52% (over half) to 36% to 15%, second smallest share by 2022.",
+          "Debit card: 24% to 33% to 38%, first place in 2022. In 2017 it was still three points behind cash (33% against 36%).",
+          "Mobile phone: 2% to 9% to 28%, the biggest change, nearly double cash in 2022.",
+          "Credit card: stable at 15%, 17% and 16%.",
+          "Other (cheques, vouchers): 7% to 5% to 3%."
+        ],
+        "grouping": "Methods that decline (cash, other) in the first detail paragraph; methods that grow (debit card, mobile phone) plus the stable credit card in the second. Follow each method across the three years."
+      },
+      "modelAnswer": "The pie charts illustrate how customers in one country paid for purchases made in shops in 2012, 2017 and 2022, expressed as percentages of all transactions.\n\nOverall, cash lost its dominant position over the decade, while debit cards and, above all, mobile phones gained ground. Credit cards, by contrast, accounted for a remarkably consistent share throughout.\n\nIn 2012, notes and coins were used for just over half of all purchases (52%), more than twice the proportion paid by debit card (24%). Five years later, cash had slipped to 36%, only three points ahead of debit cards at 33%, and by 2022 it had shrunk to a mere 15%, the second smallest share. Other methods, such as cheques and vouchers, also dwindled, from 7% to 5% and then 3%.\n\nDebit cards, meanwhile, rose steadily to become the leading method in 2022, at 38%. The most dramatic change, however, involved mobile phones: almost negligible at 2% in 2012, their share climbed to 9% in 2017 and then more than tripled to 28%, nearly double that of cash. Credit card use barely moved, hovering between 15% and 17% across the three years.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "expressed as percentages of all transactions", "why": "Tells the reader at once what the figures measure: shares of purchases, not amounts of money or numbers of people." },
+        { "phrase": "cash lost its dominant position over the decade", "why": "The overview captures the central change across all three charts without quoting a single figure." },
+        { "phrase": "accounted for a remarkably consistent share throughout", "why": "A stable category is worth a line in the overview because it contrasts with everything else that moved." },
+        { "phrase": "notes and coins were used for just over half of all purchases (52%)", "why": "'Notes and coins' avoids repeating 'cash', and 'just over half' turns 52% into an easy-to-picture fraction." },
+        { "phrase": "only three points ahead of debit cards at 33%", "why": "Comparing two slices in the middle year shows that the gap was closing before the order changed." },
+        { "phrase": "it had shrunk to a mere 15%, the second smallest share", "why": "The past perfect links the final figure to the earlier ones, and the ranking shows how far cash fell." },
+        { "phrase": "almost negligible at 2% in 2012", "why": "An evaluative adjective describes a very small slice accurately and prepares the reader for the large rise that follows." },
+        { "phrase": "more than tripled to 28%, nearly double that of cash", "why": "A multiple describes the change, and a second comparison with another category in the same year shows its significance." },
+        { "phrase": "hovering between 15% and 17% across the three years", "why": "'Hovering between' is the right verb for small ups and downs that amount to no real trend." }
+      ],
+      "tips": [
+        "With three pies for three years, treat each payment method like a line on a graph: follow it from 2012 to 2022 instead of describing one pie at a time.",
+        "Look for a category that hardly changes. Credit cards stay between 15% and 17%, and saying so briefly is a key feature, not a detail to skip.",
+        "Use the middle year to show when rankings changed: cash was still just ahead of debit cards in 2017 but well behind by 2022.",
+        "Report shares, not reasons. The charts do not say why people stopped using cash, so leave out ideas about technology or safety."
+      ]
+    },
+    {
+      "id": "t1-pie-4",
+      "visualType": "pie",
+      "topic": "environment",
+      "title": "Household water use in two countries",
+      "prompt": "The pie charts below show how the water used by households is divided between different purposes in two countries.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "Household water use by purpose in Country A and Country B",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "Country A",
+              "slices": [
+                { "label": "Showers and baths", "value": 34 },
+                { "label": "Toilet flushing", "value": 26 },
+                { "label": "Washing clothes", "value": 14 },
+                { "label": "Kitchen use", "value": 13 },
+                { "label": "Garden and outdoor use", "value": 7 },
+                { "label": "Other", "value": 6 }
+              ]
+            },
+            {
+              "title": "Country B",
+              "slices": [
+                { "label": "Showers and baths", "value": 22 },
+                { "label": "Toilet flushing", "value": 15 },
+                { "label": "Washing clothes", "value": 11 },
+                { "label": "Kitchen use", "value": 9 },
+                { "label": "Garden and outdoor use", "value": 38 },
+                { "label": "Other", "value": 5 }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Country A uses most of its household water in the bathroom; Country B uses by far its largest share outdoors. Every indoor share is smaller in Country B.",
+        "keyFeatures": [
+          "Showers and baths: 34% in Country A (its largest slice) against 22% in Country B.",
+          "Toilet flushing: 26% against 15%. Bathroom total in Country A: 60%, or three-fifths.",
+          "Washing clothes and kitchen use: 14% and 13% in Country A, 11% and 9% in Country B.",
+          "Garden and outdoor use: 38% in Country B (its largest slice), more than five times the 7% in Country A.",
+          "Other: the smallest slice in both countries, 6% and 5%."
+        ],
+        "grouping": "Indoor purposes, where Country A has the higher shares, in the first detail paragraph. Outdoor use, where Country B is far ahead, and the small 'Other' slice in the second."
+      },
+      "modelAnswer": "In the two pie charts, the water consumed by households in Country A and Country B is broken down according to the purpose for which it is used.\n\nBroadly speaking, households in Country A use most of their water in the bathroom, whereas in Country B the largest share by far goes on gardens and other outdoor uses. Every indoor purpose takes a smaller proportion in Country B than in Country A.\n\nShowers and baths make up 34% of domestic water use in Country A, and toilet flushing adds another 26%, so these two purposes alone represent three-fifths of the total. The equivalent figures for Country B are considerably lower, at 22% and 15% respectively. Washing clothes and kitchen use are also somewhat more significant in Country A (14% and 13%) than in Country B (11% and 9%).\n\nThe pattern is reversed out of doors. Watering the garden and similar activities take up 38% of the water used by households in Country B, more than five times the proportion in Country A, where this is a minor category at only 7%. Other purposes account for the smallest share in both countries, at 6% and 5%.",
+      "modelBand": 8.5,
+      "highlights": [
+        { "phrase": "is broken down according to the purpose for which it is used", "why": "Opening with 'In the two pie charts' and a passive verb varies the usual 'The charts show' pattern, and 'broken down' is exactly what a pie chart does to a total." },
+        { "phrase": "whereas in Country B the largest share by far goes on gardens and other outdoor uses", "why": "The overview is built on a 'whereas' contrast between the two countries, and 'by far' signals the size of the lead without a figure." },
+        { "phrase": "so these two purposes alone represent three-fifths of the total", "why": "34% and 26% are added and turned into a fraction, which supports the overview's claim about the bathroom." },
+        { "phrase": "The equivalent figures for Country B are considerably lower, at 22% and 15% respectively", "why": "'The equivalent figures' avoids naming both categories again, and 'respectively' matches each number to its category in order." },
+        { "phrase": "somewhat more significant", "why": "A graded comparison: 'somewhat' fits gaps of three or four points, just as 'considerably' fitted gaps of eleven and twelve." },
+        { "phrase": "The pattern is reversed out of doors", "why": "A topic sentence that announces the contrast before any numbers arrive, so the reader knows what the paragraph will show." },
+        { "phrase": "more than five times the proportion in Country A", "why": "A multiple (38% against 7%) makes the biggest difference between the two charts impossible to miss." },
+        { "phrase": "where this is a minor category at only 7%", "why": "A relative clause adds the second country's figure and an evaluation of its size without starting a new sentence." }
+      ],
+      "tips": [
+        "There is no time element here, so use the present simple throughout and comparison language (whereas, more than, the equivalent figure) instead of trend verbs such as 'rose' or 'fell'.",
+        "Compare the two countries category by category. A paragraph about Country A followed by a paragraph about Country B leaves all the comparing to the reader.",
+        "Match the adverb to the size of the gap: 34% against 22% is 'considerably' higher, while 14% against 11% is only 'somewhat' higher.",
+        "The charts show how water is shared out, not how much is used. Households in Country B may use more or less water in total; you cannot tell, so do not claim it."
+      ]
+    },
+    {
+      "id": "t1-pie-5",
+      "visualType": "pie",
+      "topic": "society",
+      "title": "Living arrangements of people aged 75+, 1970 and 2040",
+      "prompt": "The pie charts below show the living arrangements of people aged 75 and over in one country in 1970 and the projected arrangements for 2040.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "People aged 75 and over by living arrangement, 1970 and 2040 (projected)",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "1970",
+              "slices": [
+                { "label": "With children or other relatives", "value": 46 },
+                { "label": "With spouse or partner only", "value": 27 },
+                { "label": "Alone", "value": 19 },
+                { "label": "In a care home", "value": 5 },
+                { "label": "Other", "value": 3 }
+              ]
+            },
+            {
+              "title": "2040 (projected)",
+              "slices": [
+                { "label": "With children or other relatives", "value": 13 },
+                { "label": "With spouse or partner only", "value": 38 },
+                { "label": "Alone", "value": 35 },
+                { "label": "In a care home", "value": 10 },
+                { "label": "Other", "value": 4 }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "A projected move away from living with family towards living with a partner or alone; care homes grow but stay a minority.",
+        "keyFeatures": [
+          "With children or other relatives: 46%, the largest group in 1970, down to 13% (third place) in 2040.",
+          "With spouse or partner only: 27% to 38%, the most common arrangement in 2040.",
+          "Alone: 19% to 35%, almost double. Partner plus alone in 2040: 73%.",
+          "In a care home: 5% to 10%, a doubling but still small.",
+          "Other: 3% to 4%, marginal."
+        ],
+        "grouping": "1970 picture and the decline of family households in the first detail paragraph; the growing arrangements (partner, alone, care home) and the small 'other' group in the second. Past tense for 1970, future forms for 2040."
+      },
+      "modelAnswer": "The two charts compare the living arrangements of people aged 75 and over in one country in 1970 with those forecast for 2040.\n\nThe most striking feature is the projected move away from multi-generational households. Whereas living with family was the norm in 1970, by 2040 the great majority of older people are expected to live either with a partner or on their own.\n\nIn 1970, almost half of this age group (46%) shared a home with their children or other relatives, considerably more than lived with only a spouse or partner (27%). Just under a fifth (19%) lived alone. By 2040, the family household is projected to account for only 13%, less than a third of its earlier share, falling from first place to third.\n\nIn contrast, the proportion living only with a partner is set to climb to 38%, making this the most common arrangement, while the share living alone is forecast to almost double to 35%. Together, these two groups will make up nearly three quarters of the over-75s (73%). Residential care, though still a minority option, is expected to double from 5% to 10%, whereas other arrangements will remain marginal, edging up from 3% to 4%.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "in 1970 with those forecast for 2040", "why": "The introduction makes clear from the start that the second chart is a projection, not a record." },
+        { "phrase": "the projected move away from multi-generational households", "why": "One noun phrase sums up the main change and keeps the overview free of figures." },
+        { "phrase": "Whereas living with family was the norm in 1970", "why": "A contrast clause sets the old pattern against the new one, using the past for 1970 and a future form for 2040." },
+        { "phrase": "shared a home with their children or other relatives", "why": "Rewords the chart label naturally instead of copying it." },
+        { "phrase": "less than a third of its earlier share, falling from first place to third", "why": "A fraction and a change in ranking show the size of the fall without just repeating 46% and 13%." },
+        { "phrase": "is set to climb to 38%, making this the most common arrangement", "why": "'Is set to' varies the language of prediction, and the participle clause reports the new ranking in passing." },
+        { "phrase": "nearly three quarters of the over-75s (73%)", "why": "Adding two slices together gives a combined figure that supports the overview." },
+        { "phrase": "though still a minority option, is expected to double from 5% to 10%", "why": "Balances a large relative rise against a small absolute share, so the reader does not overestimate it." }
+      ],
+      "tips": [
+        "One chart is fact and one is a forecast: use the past simple for 1970 and future forms for 2040 (is projected to, is set to, is expected to, will). Never write 'fell to 13% in 2040'.",
+        "Rankings matter. Living with family drops from first place to third, and living with a partner moves to the top: say so.",
+        "A slice that doubles can still be small. Report care homes as doubling to 10% but make clear they remain a minority.",
+        "These are shares of the over-75s, not numbers of people. Do not claim that fewer older people will live with family in absolute terms."
+      ]
+    },
+    {
+      "id": "t1-pie-6",
+      "visualType": "pie",
+      "topic": "nature",
+      "title": "A wildlife charity's income and spending",
+      "prompt": "The pie charts below show the sources of income of a wildlife conservation charity in 2023 and how the charity spent its money in the same year.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "Wildlife charity: income by source, 2023",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "Total income",
+              "slices": [
+                { "label": "Membership fees", "value": 34 },
+                { "label": "Public donations", "value": 23 },
+                { "label": "Gifts in wills", "value": 18 },
+                { "label": "Government grants", "value": 11 },
+                { "label": "Shop sales", "value": 9 },
+                { "label": "Investment income", "value": 5 }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "pie",
+          "title": "Wildlife charity: spending by area, 2023",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "Total spending",
+              "slices": [
+                { "label": "Nature reserves", "value": 51 },
+                { "label": "Research", "value": 15 },
+                { "label": "Education and campaigns", "value": 10 },
+                { "label": "Fundraising", "value": 14 },
+                { "label": "Administration", "value": 7 },
+                { "label": "Shop running costs", "value": 3 }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Income comes from a broad range of sources, none much above a third; spending is concentrated on one area, with over half going on nature reserves.",
+        "keyFeatures": [
+          "Income: membership fees 34%, public donations 23%, gifts in wills 18%. Together these make up three-quarters of income.",
+          "Smaller income sources: government grants 11%, shop sales 9%, investment income 5%.",
+          "Spending on the charity's work: nature reserves 51%, more than three times research (15%); education and campaigns 10%.",
+          "Costs of running the charity: fundraising 14%, twice administration (7%); shop running costs 3%."
+        ],
+        "grouping": "One detail paragraph for each chart, because the two pies have different categories. Income from the largest source to the smallest, then spending, with the charity's work first and its running costs second."
+      },
+      "modelAnswer": "The first pie chart shows where a wildlife conservation charity obtained its income in 2023, and the second shows how its expenditure was divided between six areas in the same year.\n\nWhat stands out is that the charity relied on a broad range of income sources, none of which supplied much more than a third of the total, whereas over half of its spending was concentrated on a single activity, the management of nature reserves.\n\nMembership fees were the principal source of funds, bringing in 34% of total income, followed by public donations at 23% and gifts in wills at 18%. In other words, three-quarters of the money came from individual supporters in one form or another. Government grants contributed 11%, shop sales 9% and investment income the remaining 5%.\n\nTurning to expenditure, nature reserves received 51% of the total, more than three times as much as research (15%), the next largest area of conservation work. A further 10% went on education and campaigns. Raising money was itself a notable cost, since fundraising absorbed 14% of spending, twice the share taken by administration (7%). Running the shops accounted for only 3%.",
+      "modelBand": 8.5,
+      "highlights": [
+        { "phrase": "where a wildlife conservation charity obtained its income", "why": "Rewords 'the sources of income' as a clause, and the introduction deals with each chart in turn because they show different things." },
+        { "phrase": "relied on a broad range of income sources", "why": "Describes the overall shape of the first chart (many medium-sized slices) instead of listing them in the overview." },
+        { "phrase": "whereas over half of its spending was concentrated on a single activity", "why": "The overview covers both charts by contrasting their shapes, spread on one side and concentration on the other, and uses a fraction instead of an exact figure." },
+        { "phrase": "bringing in 34% of total income", "why": "A participle clause attaches the figure to the category neatly, and 'bring in' is a natural verb for income." },
+        { "phrase": "three-quarters of the money came from individual supporters in one form or another", "why": "Three slices (34%, 23% and 18%) are added together and grouped under one idea, which is selecting, not just listing." },
+        { "phrase": "Turning to expenditure", "why": "A signpost that moves the reader from the first chart to the second in three words." },
+        { "phrase": "more than three times as much as research (15%)", "why": "Compares the largest slice with the next one and checks the multiple before using it: 51 is a little more than three times 15." },
+        { "phrase": "twice the share taken by administration (7%)", "why": "An exact multiple (14% against 7%) links two smaller slices so that neither is reported as an isolated number." }
+      ],
+      "tips": [
+        "These pies show two different things, not one thing at two dates, so there are no trends to describe. Give each chart its own paragraph and compare the slices inside it.",
+        "The overview still has to cover both charts. Look for a contrast in their shape: here, income is spread across several sources while spending is dominated by one area.",
+        "Do not compare a percentage of income with a percentage of spending as if they were sums of money. The totals are not given, so shop sales at 9% of income and shop running costs at 3% of spending do not prove that the shops made a profit.",
+        "Use different verbs for money coming in (brought in, contributed, came from) and money going out (went on, received, absorbed, accounted for)."
+      ]
+    }
+  ]
+}

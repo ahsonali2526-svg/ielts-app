@@ -1,0 +1,130 @@
+{
+  "kind": "listening",
+  "id": "ls-t05-p1",
+  "test": 5,
+  "part": 1,
+  "title": "Booking a campsite pitch",
+  "blurb": "A father phones a farm campsite to book a tent pitch for a summer holiday with his family.",
+  "topic": "travel",
+  "scenario": "You will hear a telephone conversation between a man who wants to book a pitch for a family camping holiday and a receptionist at a campsite.",
+  "speakers": [
+    { "id": "A", "name": "Aroha", "role": "Receptionist at the campsite", "gender": "female", "accent": "new-zealand" },
+    { "id": "B", "name": "Daniel", "role": "Caller booking a pitch", "gender": "male", "accent": "british" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Good morning, Thornbeck Farm Campsite, Aroha speaking. How can I help?" },
+    { "speaker": "B", "text": "Oh, hi there. I'm hoping to book a pitch for a family holiday in August. A friend of mine stayed with you last summer and hasn't stopped talking about it since, so I thought I'd ring before everything gets snapped up." },
+    { "speaker": "A", "text": "Good thinking, August does fill up fast. Let me just bring up the bookings page. Okay, what dates did you have in mind?" },
+    { "speaker": "B", "text": "We'd like to arrive on the 8th of August and stay for five nights. Oh, hang on, no, that's no good. My son's got a football tournament that weekend, and he'd never forgive me. Could we make it a week later instead? Still five nights." },
+    { "speaker": "A", "text": "No worries. So that's arriving on the 15th of August and leaving on the morning of the 20th. And yes, we've still got space on those dates, so that's a good start. Will you be bringing a tent, or a caravan?" },
+    { "speaker": "B", "text": "A tent. A fairly big one, actually, it sleeps six. And we'll have the car with us, of course." },
+    { "speaker": "A", "text": "That's fine, you can park beside the tent on all our pitches. So, we've got three areas for tents. The riverside pitches are the most popular, because they look right out over the water. Then there's the meadow, which is the big open field near the playground. And up the hill we've got the woodland pitches, in among the trees." },
+    { "speaker": "B", "text": "Oh, the riverside ones sound lovely. Could we have one of those?" },
+    { "speaker": "A", "text": "You could, but I should mention that there's no electricity down by the river. It floods now and then in the winter, so we can't run cables there. Will you need an electric hook-up?" },
+    { "speaker": "B", "text": "Ah. Yes, we will, really. We've got an electric cool box for the food, and with the kids there's always a phone or a tablet that needs charging. What about the meadow?" },
+    { "speaker": "A", "text": "The meadow pitches all have hook-ups, and they're the closest to the showers. The only thing is, being right next to the playground, they can get quite noisy, especially in the school holidays. The woodland ones are much quieter, and the trees give you a bit of shade in the afternoons. It's a slightly longer walk to the shower block, though." },
+    { "speaker": "B", "text": "Shade would be good. My wife really struggles in the heat. Last year we spent every afternoon sitting in the car with the air conditioning on. Let's go for the woodland, then." },
+    { "speaker": "A", "text": "Woodland it is. And how many people will there be altogether?" },
+    { "speaker": "B", "text": "Two adults and two children. Oh, wait, sorry, I nearly forgot. My daughter asked if her best friend could come along, and we've said yes. So that makes three children." },
+    { "speaker": "A", "text": "Three children, lovely. Are any of them under five? Under-fives stay free." },
+    { "speaker": "B", "text": "No, the youngest is nine." },
+    { "speaker": "A", "text": "Okay. So in August, a woodland pitch is £26 a night. That includes the electric hook-up and two adults. Then children are £4 each per night, so with three of them, that comes to £38 a night altogether." },
+    { "speaker": "B", "text": "£38. That's not bad at all, really. Do you need a deposit?" },
+    { "speaker": "A", "text": "We do. It's £40, and you pay the rest when you arrive. I can take the deposit by card at the end of the call, if that suits you." },
+    { "speaker": "B", "text": "Great. Oh, one other thing. Are we allowed to bring one of those disposable barbecues? The kids love cooking sausages outside." },
+    { "speaker": "A", "text": "I'm afraid not. They scorch the grass, and up in the woodland there's too much of a fire risk. What a lot of families do instead is hire one of our fire pits. They stand on legs, so they're raised up off the ground, and we drop off a bag of logs with it. It's £7 a night." },
+    { "speaker": "B", "text": "Oh, they'd love that. Toasting marshmallows and all that. Yes, please put us down for a fire pit for every night." },
+    { "speaker": "A", "text": "Done. Right, can I take your name, please?" },
+    { "speaker": "B", "text": "It's Daniel Penhallow." },
+    { "speaker": "A", "text": "And could you spell the surname for me?" },
+    { "speaker": "B", "text": "Sure. P-E-N-H-A, double L, O-W. It's a Cornish name, originally. There aren't many of us about." },
+    { "speaker": "A", "text": "Thanks, Daniel. And what's your postcode?" },
+    { "speaker": "B", "text": "It's B-A-2, 7-R-M. No, sorry, not M, it's N. N for November. I always rush that bit." },
+    { "speaker": "A", "text": "So that's B-A-2, 7-R-N. And a phone number, in case we need to get hold of you?" },
+    { "speaker": "B", "text": "My mobile's best. It's oh seven seven double oh, nine double oh, eight six two." },
+    { "speaker": "A", "text": "Eight six two. Thank you. Now, roughly what time do you think you'll get here on the 15th?" },
+    { "speaker": "B", "text": "Oh, probably about four. Actually, no, let me think. I'm working that morning, and it's at least a four-hour drive, plus we'll have to stop for food on the way. So realistically, more like half past seven." },
+    { "speaker": "A", "text": "Okay, I'll put you down for 7:30. Just so you know, reception closes at six, so there won't be anyone in the office to check you in." },
+    { "speaker": "B", "text": "Oh, right. Is there somewhere else we should go, then?" },
+    { "speaker": "A", "text": "Yes, the café by the main gate stays open till nine during the summer holidays. Just call in there and they'll give you your welcome pack, with your pitch number and the code for the car barrier." },
+    { "speaker": "B", "text": "The café, perfect. We'll probably be starving by then anyway. Is there anything else we ought to bring? We've camped a few times, so we've got most of the basics." },
+    { "speaker": "A", "text": "Well, the one thing I'd say is that the ground in the woodland is quite stony. The thin pegs that come with most tents tend to bend, so I'd definitely bring some steel pegs. And if you forget your mallet, don't worry, the café can lend you one." },
+    { "speaker": "B", "text": "Steel pegs. I'll pick some up from the camping shop this weekend. Right, shall I give you my card details for the deposit now?" },
+    { "speaker": "A", "text": "Yes, please, whenever you're ready." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Thornbeck Farm Campsite: Pitch Booking Form",
+        "text": "# Stay\nArrival date: [[1]]\nLength of stay: 5 nights\nArea of site: [[2]]\nGroup: 2 adults and [[3]] children\nCost per night for whole group: [[4]]\nExtra: [[5]] hire, £7 per night\n# Customer\nName: Daniel [[6]]\nPostcode: [[7]]\nMobile: 07700 900862\n# Arrival\nExpected arrival time: [[8]]\nCollect welcome pack from the [[9]]\nAdvice: bring [[10]] for the tent"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["15 August", "15th August", "15th of August", "August 15", "August 15th"],
+          "explanation": "Daniel first says the 8th of August, but then changes his mind because of his son's football tournament and asks for 'a week later instead'. Aroha confirms the new date: 'arriving on the 15th of August'. The 20th is the day they leave, so it does not go in this gap.",
+          "evidence": "So that's arriving on the 15th of August and leaving on the morning of the 20th."
+        },
+        {
+          "n": 2,
+          "answer": ["woodland", "woodland pitch"],
+          "explanation": "Aroha describes 'three areas for tents', so this gap asks which area Daniel books, not whether he has a tent or needs electricity. He likes the riverside pitches, but they have no electricity, and the meadow is next to the noisy playground. He wants shade for his wife, so he chooses 'the woodland'. Riverside is the trap: it is the first area he asks for, not the one he books.",
+          "evidence": "Let's go for the woodland, then."
+        },
+        {
+          "n": 3,
+          "answer": ["3", "three"],
+          "explanation": "Daniel begins with 'two adults and two children', then corrects himself because his daughter's best friend is coming too. 'So that makes three children' is his final answer. Listen for words such as 'wait' and 'sorry', which often signal that a number is about to change.",
+          "evidence": "So that makes three children."
+        },
+        {
+          "n": 4,
+          "answer": ["£38", "38", "38 pounds", "thirty-eight", "thirty-eight pounds", "£38 a night"],
+          "explanation": "Several prices are mentioned here. £26 is the basic woodland price, which only covers two adults, and £4 is the charge for each child. Aroha then gives the total for the whole group: 'that comes to £38 a night altogether'. The £40 that follows is the deposit, and the £7 fire pit is listed separately on the form as an extra.",
+          "evidence": "so with three of them, that comes to £38 a night altogether"
+        },
+        {
+          "n": 5,
+          "answer": ["fire pit", "firepit", "fire pits"],
+          "explanation": "Daniel asks about a disposable barbecue, but these are not allowed because of the fire risk in the woodland. Aroha suggests hiring a fire pit instead, and the form's '£7 per night' matches the price she gives. The barbecue is the distractor: it is mentioned first and then rejected.",
+          "evidence": "Yes, please put us down for a fire pit for every night."
+        },
+        {
+          "n": 6,
+          "answer": ["Penhallow"],
+          "explanation": "Daniel gives his full name and then spells the surname: P-E-N-H-A, double L, O-W. 'Double L' means two Ls together, so the name has nine letters. His first name is already printed on the form, so only the surname is needed.",
+          "evidence": "P-E-N-H-A, double L, O-W."
+        },
+        {
+          "n": 7,
+          "answer": ["BA2 7RN", "BA27RN"],
+          "explanation": "Daniel's first attempt ends in M, but he corrects it straight away: 'not M, it's N. N for November.' Aroha then reads the corrected postcode back, which is a good chance to check what you have written. Postcodes are made of letters and numbers, so they count as one number in the word limit.",
+          "evidence": "So that's B-A-2, 7-R-N."
+        },
+        {
+          "n": 8,
+          "answer": ["7:30", "7.30", "7:30 pm", "19:30", "seven thirty"],
+          "explanation": "Daniel's first guess is 'about four', but he changes it after thinking about work and the long drive. Aroha confirms the final time: 'I'll put you down for 7:30'. Six o'clock is when reception closes and nine is when the café shuts, so neither is his arrival time.",
+          "evidence": "Okay, I'll put you down for 7:30."
+        },
+        {
+          "n": 9,
+          "answer": ["café", "cafe"],
+          "explanation": "Reception is the distractor here, because it 'closes at six', long before Daniel arrives. Aroha tells him to go to 'the café by the main gate', where staff will give him his welcome pack. 'Main gate' only tells you where the café is: it is the café staff who hand over the pack, so the answer is the café.",
+          "evidence": "the café by the main gate stays open till nine during the summer holidays. Just call in there and they'll give you your welcome pack"
+        },
+        {
+          "n": 10,
+          "answer": ["steel pegs"],
+          "explanation": "Aroha explains that the woodland ground is stony, so the thin pegs that come with most tents bend. She advises 'I'd definitely bring some steel pegs', which matches 'Advice: bring' on the form. Writing 'pegs' alone is not enough, because the tent already comes with thin pegs; the advice is about steel ones. A mallet is also mentioned, but Daniel does not need to bring one because the café can lend him one.",
+          "evidence": "so I'd definitely bring some steel pegs"
+        }
+      ]
+    }
+  ]
+}

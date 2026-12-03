@@ -1,0 +1,205 @@
+/* Art styles sit in the components layer so Tailwind utilities passed through className (hidden, lg:block, sizes) win. */
+@layer components {
+/*
+ * Cloud Nine illustration styles: theme-aware art colours + the small set of keyframes the artwork uses.
+ * Everything is namespaced (--art-*, .c9a-*) so it cannot collide with the design tokens in styles/index.css.
+ * The global reduced-motion kill switch (styles/index.css) stops every animation here: each one starts and ends on
+ * the resting pose, so a stopped animation still looks right.
+ */
+
+:root {
+  /* Nimbus and every white cloud */
+  --art-cloud: #ffffff;
+  --art-cloud-2: #eef0ff;
+  --art-cloud-shade: #c3caff;
+  --art-cloud-line: #a2aaf0;
+  --art-ink: #2a2466;
+  --art-blush: #fb7185;
+  --art-shadow: rgb(70 60 170 / 0.16);
+  /* violet accents that float free of the body (sleep z's): the strongest one has the most contrast per theme */
+  --art-accent-1: #8b7dff;
+  --art-accent-2: #6d5ef5;
+  --art-accent-3: #4636c9;
+
+  /* neutral props (paper, screens) */
+  --art-paper: #ffffff;
+  --art-paper-line: #cfd5f7;
+
+  /* indoor scenes and spot illustrations */
+  --art-wall-1: #ebe8ff;
+  --art-wall-2: #dfe6ff;
+  --art-wood-1: #f0bd84;
+  --art-wood-2: #d99a5b;
+  --art-blob: #e7e4ff;
+  --art-blob-2: #d9e6ff;
+  --art-mute: #a9b0c8;
+  --art-device: #2a2466;
+
+  /* locked badges */
+  --art-lock-1: #f3f5fa;
+  --art-lock-2: #d9dde8;
+  --art-lock-3: #c0c6d6;
+  --art-lock-4: #a9b0c4;
+  --art-lock-edge: #979fb5;
+  --art-lock-glyph: #f1f3f9;
+  --art-lock-pad: #eef0f8;
+  --art-lock-ink: #6b7391;
+
+  /* auto sky = dawn */
+  --art-sky-1: #b9c7ff;
+  --art-sky-2: #e3d4ff;
+  --art-sky-3: #ffd9d4;
+  --art-sky-4: #fff0cf;
+  --art-hill-1: #c8b8ff;
+  --art-hill-2: #9f8cf7;
+  --art-hill-3: #7463e6;
+  --art-haze: #ffe3ea;
+  /* far clouds are solid (no group opacity), so the sun and moon never show through them */
+  --art-far-cloud: #f8f4ff;
+  --art-far-cloud-o: 1;
+  --art-star-o: 0;
+  --art-sun-o: 1;
+  --art-moon-o: 0;
+  --art-bird: #5746e0;
+  --art-near-cloud: #ffffff;
+  --art-near-cloud-shade: #d3d9ff;
+  --art-sun-y: 0px;
+}
+
+[data-theme="dark"] {
+  --art-cloud: #ffffff;
+  --art-cloud-2: #e9ecff;
+  --art-cloud-shade: #aeb7fb;
+  --art-cloud-line: #8690e6;
+  --art-shadow: rgb(0 0 0 / 0.35);
+  --art-accent-1: #6d5ef5;
+  --art-accent-2: #8b7dff;
+  --art-accent-3: #b4abff;
+  --art-paper: #f4f5ff;
+  --art-paper-line: #b9c0ee;
+
+  --art-wall-1: #232a5c;
+  --art-wall-2: #1a2048;
+  --art-wood-1: #a9744a;
+  --art-wood-2: #7d5231;
+  --art-blob: #262e63;
+  --art-blob-2: #1f2a5a;
+  --art-mute: #6a75ab;
+  --art-device: #4a4f9e;
+
+  --art-lock-1: #4b5589;
+  --art-lock-2: #3b4475;
+  --art-lock-3: #303864;
+  --art-lock-4: #293158;
+  --art-lock-edge: #1f2647;
+  --art-lock-glyph: #8189b8;
+  --art-lock-pad: #232c55;
+  --art-lock-ink: #aab0d2;
+
+  --art-sky-1: #0c1030;
+  --art-sky-2: #1a1a52;
+  --art-sky-3: #33287a;
+  --art-sky-4: #5a3f9c;
+  --art-hill-1: #3a3391;
+  --art-hill-2: #2a256f;
+  --art-hill-3: #1b1850;
+  --art-haze: #6d5ef5;
+  --art-far-cloud: #3c3d88;
+  --art-far-cloud-o: 1;
+  --art-star-o: 1;
+  --art-sun-o: 0;
+  --art-moon-o: 1;
+  --art-bird: #c8c1ff;
+  --art-near-cloud: #aab1f5;
+  --art-near-cloud-shade: #7f88e0;
+}
+
+/* Explicit sky variants beat the theme. */
+.c9a-sky--dawn {
+  --art-sky-1: #b9c7ff; --art-sky-2: #e3d4ff; --art-sky-3: #ffd9d4; --art-sky-4: #fff0cf;
+  --art-hill-1: #c8b8ff; --art-hill-2: #9f8cf7; --art-hill-3: #7463e6; --art-haze: #ffe3ea;
+  --art-far-cloud: #f8f4ff; --art-far-cloud-o: 1; --art-star-o: 0; --art-sun-o: 1; --art-moon-o: 0; --art-bird: #5746e0;
+  --art-near-cloud: #ffffff; --art-near-cloud-shade: #d3d9ff; --art-sun-y: 0px;
+}
+.c9a-sky--day {
+  --art-sky-1: #6cc4ff; --art-sky-2: #9bd8ff; --art-sky-3: #c9ecff; --art-sky-4: #eefaff;
+  --art-hill-1: #9be3c9; --art-hill-2: #56cfa6; --art-hill-3: #1fa37f; --art-haze: #e8fbff;
+  --art-far-cloud: #f4fbff; --art-far-cloud-o: 1; --art-star-o: 0; --art-sun-o: 1; --art-moon-o: 0; --art-bird: #2563eb;
+  --art-near-cloud: #ffffff; --art-near-cloud-shade: #cfe6ff; --art-sun-y: -96px;
+}
+.c9a-sky--night {
+  --art-sky-1: #0c1030; --art-sky-2: #1a1a52; --art-sky-3: #33287a; --art-sky-4: #5a3f9c;
+  --art-hill-1: #3a3391; --art-hill-2: #2a256f; --art-hill-3: #1b1850; --art-haze: #6d5ef5;
+  --art-far-cloud: #3c3d88; --art-far-cloud-o: 1; --art-star-o: 1; --art-sun-o: 0; --art-moon-o: 1; --art-bird: #c8c1ff;
+  --art-near-cloud: #aab1f5; --art-near-cloud-shade: #7f88e0;
+}
+
+/* Skill emblem tints derived from the surrounding .skill-<name> scope. */
+.c9a-skill {
+  --a-from: var(--skill-from);
+  --a-to: var(--skill-to);
+  --a-main: var(--skill);
+  --a-tint: color-mix(in oklab, var(--skill-from) 26%, white);
+  --a-tint-2: color-mix(in oklab, var(--skill-from) 55%, white);
+  --a-deep: color-mix(in oklab, var(--skill-to) 72%, #1a1446);
+  --a-glow: color-mix(in oklab, var(--skill-from) 30%, transparent);
+}
+
+.c9a-svg { display: block; overflow: visible; }
+/* Animated parts transform around their own box. Never put these classes on an element that also carries a
+   transform attribute: a running CSS animation replaces it. Wrap the element in a <g> instead. */
+:is(.c9a-float, .c9a-shadow, .c9a-blink, .c9a-wave, .c9a-twinkle, .c9a-twinkle-2, .c9a-twinkle-3, .c9a-rise,
+  .c9a-rise-2, .c9a-rise-3, .c9a-bob, .c9a-bob-slow, .c9a-sway, .c9a-drift-a, .c9a-drift-b, .c9a-drift-c, .c9a-pulse,
+  .c9a-spin-slow, .c9a-flame, .c9a-flame-core, .c9a-shine, .c9a-flap, .c9a-flag, .c9a-confetti, .c9a-confetti-2) {
+  transform-box: fill-box;
+}
+
+/* ---------------------------------------------------------------- keyframes */
+
+@keyframes c9a-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3.5%); } }
+@keyframes c9a-shadow { 0%, 100% { transform: scaleX(1); opacity: 1; } 50% { transform: scaleX(0.86); opacity: 0.7; } }
+@keyframes c9a-blink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.08); } }
+@keyframes c9a-wave { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(-14deg); } 75% { transform: rotate(10deg); } }
+@keyframes c9a-twinkle { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.55); opacity: 0.45; } }
+@keyframes c9a-rise { 0%, 100% { transform: translateY(0); opacity: 1; } 45% { opacity: 1; } 70% { transform: translateY(-14%); opacity: 0; } 71% { transform: translateY(5%); opacity: 0; } }
+@keyframes c9a-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes c9a-sway { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+@keyframes c9a-drift-a { 0% { transform: translateX(0); } 100% { transform: translateX(40px); } }
+@keyframes c9a-drift-b { 0% { transform: translateX(0); } 100% { transform: translateX(-60px); } }
+@keyframes c9a-pulse { 0%, 100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(1.08); opacity: 0.6; } }
+@keyframes c9a-spin { to { transform: rotate(360deg); } }
+@keyframes c9a-flame { 0%, 100% { transform: scale(1, 1) rotate(0deg); } 30% { transform: scale(0.96, 1.05) rotate(-2deg); } 65% { transform: scale(1.04, 0.96) rotate(2deg); } }
+@keyframes c9a-flame-core { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(0.9, 1.1); } }
+@keyframes c9a-shine { 0%, 55% { transform: translateX(-90px); } 85%, 100% { transform: translateX(90px); } }
+@keyframes c9a-flap { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.45); } }
+@keyframes c9a-flag { 0%, 100% { transform: skewY(0deg); } 50% { transform: skewY(-6deg); } }
+@keyframes c9a-confetti { 0% { transform: translateY(-6px) rotate(0deg); } 50% { transform: translateY(3px) rotate(20deg); } 100% { transform: translateY(-6px) rotate(0deg); } }
+
+.c9a-float { animation: c9a-float 4.6s ease-in-out infinite; transform-origin: center; }
+.c9a-shadow { animation: c9a-shadow 4.6s ease-in-out infinite; transform-origin: center; }
+.c9a-blink { animation: c9a-blink 5.2s ease-in-out infinite; transform-origin: center; }
+.c9a-wave { animation: c9a-wave 1.4s ease-in-out infinite; transform-origin: 20% 100%; }
+.c9a-twinkle { animation: c9a-twinkle 2.6s ease-in-out infinite; transform-origin: center; }
+.c9a-twinkle-2 { animation: c9a-twinkle 3.4s ease-in-out 0.8s infinite; transform-origin: center; }
+.c9a-twinkle-3 { animation: c9a-twinkle 4.2s ease-in-out 1.6s infinite; transform-origin: center; }
+.c9a-rise { animation: c9a-rise 3.2s ease-in-out infinite; }
+.c9a-rise-2 { animation: c9a-rise 3.2s ease-in-out 1s infinite; }
+.c9a-rise-3 { animation: c9a-rise 3.2s ease-in-out 2s infinite; }
+.c9a-bob { animation: c9a-bob 5s ease-in-out infinite; }
+.c9a-bob-slow { animation: c9a-bob 7.5s ease-in-out 1s infinite; }
+.c9a-sway { animation: c9a-sway 6s ease-in-out infinite; transform-origin: 50% 0%; }
+.c9a-drift-a { animation: c9a-drift-a 26s ease-in-out infinite alternate; }
+.c9a-drift-b { animation: c9a-drift-b 38s ease-in-out infinite alternate; }
+.c9a-drift-c { animation: c9a-drift-a 52s ease-in-out infinite alternate; }
+.c9a-pulse { animation: c9a-pulse 5s ease-in-out infinite; transform-origin: center; }
+.c9a-spin-slow { animation: c9a-spin 60s linear infinite; transform-origin: center; }
+.c9a-flame { animation: c9a-flame 1.3s ease-in-out infinite; transform-origin: 50% 100%; }
+.c9a-flame-core { animation: c9a-flame-core 0.9s ease-in-out infinite; transform-origin: 50% 100%; }
+/* Rests off the medal, so a stopped animation leaves no stripe behind. */
+.c9a-shine { transform: translateX(-90px); animation: c9a-shine 4.5s ease-in-out infinite; }
+.c9a-flap { animation: c9a-flap 0.9s ease-in-out infinite; transform-origin: center; }
+.c9a-flag { animation: c9a-flag 2.4s ease-in-out infinite; transform-origin: 0% 50%; }
+.c9a-confetti { animation: c9a-confetti 2.2s ease-in-out infinite; transform-origin: center; }
+.c9a-confetti-2 { animation: c9a-confetti 2.8s ease-in-out 0.5s infinite; transform-origin: center; }
+
+}

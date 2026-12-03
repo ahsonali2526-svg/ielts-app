@@ -1,0 +1,250 @@
+{
+  "kind": "reading",
+  "id": "ac-t01-p2",
+  "module": "academic",
+  "test": 1,
+  "part": 2,
+  "title": "Heat Beneath the Streets",
+  "blurb": "Power stations, data centres and even underground railways give off heat that cities waste. Can pipes under the streets put it to use?",
+  "topic": "cities",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Heat Beneath the Streets",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "On a cold evening in almost any large city, an enormous quantity of heat is thrown away. Power stations release it through cooling towers, factories vent it into the air, data centres blow warm air from their servers outside, and the trains of underground railways leave their tunnels several degrees warmer than the streets above. Meanwhile, in the flats and offices nearby, millions of individual boilers burn gas to produce exactly what is being wasted. District heating is an attempt to connect the two: a network of insulated pipes carries hot water from wherever heat is available to the buildings that need it, then returns the cooled water to be heated again. The principle is simple; making it work in a real city is not."
+        },
+        {
+          "label": "B",
+          "text": "The idea itself is not new. In 1882, a company in New York began sending steam through pipes beneath Manhattan, and a descendant of that system still serves well over a thousand buildings there today. Yet it was in northern Europe that district heating became a mainstream way of keeping warm. The turning point came with the oil crisis of 1973, when Denmark, which then imported almost all of its energy, decided it could no longer afford to burn oil in individual homes. A law passed in 1979 required local authorities to plan how each area would be heated, which in many towns meant laying pipes. Today almost every building in Copenhagen is connected, and around two-thirds of Danish households receive their heat in this way."
+        },
+        {
+          "label": "C",
+          "text": "What has changed recently is where the heat comes from. The early Scandinavian networks relied mostly on large plants burning coal, oil or rubbish. Planners are now hunting for heat that already exists and would otherwise escape. In Stockholm, the network operator buys surplus heat from data centres, which are glad to be paid for something they once treated as a nuisance. A small town north of Helsinki has warmed many of its homes with heat from a large data centre since the 2010s. Steelworks, food factories and sewage treatment plants have been plugged in elsewhere. Perhaps the most surprising source is the underground railway: in Islington, north London, warm air drawn up a ventilation shaft on the Northern line now helps to heat more than a thousand homes, a school and two leisure centres."
+        },
+        {
+          "label": "D",
+          "text": "Many of these sources share one drawback: the heat they offer is lukewarm. Air from a railway tunnel might be between 18 and 28 degrees Celsius, far too cool to warm a radiator directly. The solution is the large-scale heat pump, which works rather like a refrigerator in reverse, using electricity to lift low-grade heat to a useful temperature. Older systems circulated water at 90 degrees or more, and the hotter the water, the more heat escapes through the walls of the pipes before it reaches anyone's home. So-called fourth-generation networks run at between 50 and 70 degrees, losing far less on the way and accepting heat from cooler sources more easily. The catch is that buildings must be able to use cooler water, which often means better insulation or larger radiators."
+        },
+        {
+          "label": "E",
+          "text": "Laying insulated pipes under a road can cost hundreds of pounds per metre, and a network may take twenty or thirty years to repay its builders. This is sometimes taken as proof that the idea does not pay, but that conclusion seems to me mistaken: roads and sewers are also expensive to build, and nobody judges them over five years. What genuinely matters is density. Dr Ingrid Solheim, an energy planner at a Norwegian university, judges schemes by how much heat they sell for each metre of pipe. 'In a district of apartment blocks, a short pipe serves hundreds of customers,' she explains. 'In a suburb of detached houses, the same length might serve six.' That is why networks have spread through crowded city centres, while thinly populated areas keep their own boilers."
+        },
+        {
+          "label": "F",
+          "text": "Ownership raises different questions. A household that dislikes its electricity supplier can usually move to another, but a building connected to a heat network cannot easily leave it, which gives whoever runs the pipes a natural monopoly. In Denmark this risk has been managed by keeping most networks in the hands of municipalities or consumer-owned cooperatives, which by law may not make a profit from selling heat. In countries where private companies built networks with little oversight, residents have sometimes complained of high charges and slow repairs. It would be wrong, however, to conclude that private firms cannot run heat networks well. The difficulty in those cases was weak regulation rather than ownership itself, and several governments are now introducing price rules and service standards."
+        },
+        {
+          "label": "G",
+          "text": "The greatest challenge of all may lie beneath the streets of older cities. Under a nineteenth-century road, water mains, gas pipes, electricity cables and telecommunications lines are already packed into a narrow strip of ground, often poorly mapped, and in historic centres every trench may uncover archaeological remains. Dr Kwame Asante, a civil engineer who has studied retrofitting projects in European capitals, argues that the answer is coordination. 'If a street is being opened to replace a water main, heat pipes should go in at the same time,' he says. 'Digging twice is where the money disappears.' Even then, old buildings with draughty windows and small radiators may need upgrading first. None of this makes district heating impossible in old cities, only slow. The real question is no longer whether such streets can be connected, but how patiently cities are prepared to do the work."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "An old invention given new purpose by a crisis"
+        },
+        {
+          "key": "ii",
+          "text": "A system abandoned in the country where it began"
+        },
+        {
+          "key": "iii",
+          "text": "The particular difficulties of older urban areas"
+        },
+        {
+          "key": "iv",
+          "text": "A wasteful situation and a simple-sounding solution"
+        },
+        {
+          "key": "v",
+          "text": "Technical changes that make weak heat sources usable"
+        },
+        {
+          "key": "vi",
+          "text": "Public opposition to the use of industrial waste heat"
+        },
+        {
+          "key": "vii",
+          "text": "The problem of customers who cannot switch"
+        },
+        {
+          "key": "viii",
+          "text": "Why the spacing of buildings determines value"
+        },
+        {
+          "key": "ix",
+          "text": "Collecting heat that would otherwise be lost"
+        },
+        {
+          "key": "x",
+          "text": "Comparing the running costs of boilers and heat pumps"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph A",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph A describes how a city throws away large amounts of heat while boilers nearby burn gas 'to produce exactly what is being wasted', then introduces district heating as the way 'to connect the two'. The final sentence says the principle is simple but hard to put into practice, which matches 'simple-sounding'. The paragraph does not compare costs, so heading x does not fit.",
+          "evidence": "an enormous quantity of heat is thrown away"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph B",
+          "answer": [
+            "i"
+          ],
+          "explanation": "Paragraph B explains that district heating dates back to 1882 but only became mainstream in northern Europe after 'the oil crisis of 1973', which is the 'crisis' in the heading. Heading ii is a trap: the New York system was not abandoned, because 'a descendant of that system still serves well over a thousand buildings there today'.",
+          "evidence": "The turning point came with the oil crisis of 1973"
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph C",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "The main idea of paragraph C is the shift to 'heat that already exists and would otherwise escape', illustrated by data centres, factories, sewage plants and an underground railway. 'Would otherwise be lost' paraphrases 'would otherwise escape'. Nothing is said about people objecting to these sources, so heading vi is wrong.",
+          "evidence": "Planners are now hunting for heat that already exists and would otherwise escape"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph D",
+          "answer": [
+            "v"
+          ],
+          "explanation": "Paragraph D deals with the problem that many sources are 'lukewarm' and describes two technical answers: heat pumps that 'lift low-grade heat to a useful temperature' and cooler fourth-generation networks. 'Weak heat sources' paraphrases 'low-grade heat'. Heat pumps are mentioned, but their running costs are not compared with boilers, so heading x does not fit.",
+          "evidence": "using electricity to lift low-grade heat to a useful temperature"
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph E",
+          "answer": [
+            "viii"
+          ],
+          "explanation": "Although paragraph E opens with construction costs, its key point is that 'What genuinely matters is density': Dr Solheim shows that a pipe serves hundreds of customers among apartment blocks but only six among detached houses. 'The spacing of buildings' paraphrases 'density', and 'determines value' reflects how much heat is sold per metre of pipe.",
+          "evidence": "What genuinely matters is density"
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph F",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "Paragraph F focuses on the fact that a connected building 'cannot easily leave' its network, unlike a household that can change electricity supplier, and then discusses how this monopoly is controlled. 'Cannot switch' paraphrases 'cannot easily leave it'. Complaints about charges are mentioned, but only as a result of this central problem.",
+          "evidence": "a building connected to a heat network cannot easily leave it"
+        },
+        {
+          "n": 7,
+          "prompt": "Paragraph G",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph G is about 'the streets of older cities': crowded and poorly mapped ground under nineteenth-century roads, archaeological remains and draughty old buildings. 'Older urban areas' paraphrases 'older cities' and 'historic centres'. Do not choose heading ii: the paragraph says district heating is not impossible there, 'only slow'.",
+          "evidence": "The greatest challenge of all may lie beneath the streets of older cities"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Making use of low-grade heat",
+        "text": "Heat recovered from places such as railway tunnels is usually not warm enough to heat homes on its own. Large heat pumps therefore use [[8]] to bring it up to a practical temperature. Newer networks also circulate cooler water than earlier systems did, so less heat leaks out through the [[9]] of the pipes on its way to customers. One disadvantage is that buildings may need to be better insulated or fitted with bigger [[10]] before they can be supplied in this way."
+      },
+      "items": [
+        {
+          "n": 8,
+          "answer": [
+            "electricity"
+          ],
+          "explanation": "Paragraph D says the heat pump works by 'using electricity to lift low-grade heat to a useful temperature'. 'Bring it up to a practical temperature' paraphrases 'lift ... to a useful temperature'. 'Refrigerator' also appears in the sentence, but it is only a comparison, not what the pump uses.",
+          "evidence": "using electricity to lift low-grade heat to a useful temperature"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "walls"
+          ],
+          "explanation": "Paragraph D explains that with hot water 'the more heat escapes through the walls of the pipes'. 'Leaks out' paraphrases 'escapes', and cooler water means less is lost. The answer must be plural to fit 'the ____ of the pipes'.",
+          "evidence": "the more heat escapes through the walls of the pipes before it reaches anyone's home"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "radiators"
+          ],
+          "explanation": "The last sentence of paragraph D says that using cooler water 'often means better insulation or larger radiators'. 'Bigger' paraphrases 'larger'. 'Boilers' would not make sense here, because the buildings are being connected to a network instead of using their own boilers.",
+          "evidence": "which often means better insulation or larger radiators"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the views of the writer in the passage? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "The long period that heat networks need to pay back their cost does not prove that they are a poor investment.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph E the writer notes that some people treat the twenty or thirty year payback as 'proof that the idea does not pay', but says 'that conclusion seems to me mistaken', comparing networks with roads and sewers. So the writer agrees that the long payback period proves nothing negative.",
+          "evidence": "This is sometimes taken as proof that the idea does not pay, but that conclusion seems to me mistaken"
+        },
+        {
+          "n": 12,
+          "prompt": "Private companies are unlikely ever to manage heat networks satisfactorily.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "Paragraph F mentions complaints about privately built networks, which makes this statement tempting. However, the writer then says 'It would be wrong, however, to conclude that private firms cannot run heat networks well', blaming weak regulation instead. The statement contradicts the writer's view.",
+          "evidence": "It would be wrong, however, to conclude that private firms cannot run heat networks well"
+        },
+        {
+          "n": 13,
+          "prompt": "Most historic city centres will be connected to heat networks within the next few decades.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "In paragraph G the writer says that district heating in old cities is not impossible, 'only slow', and that the question is 'how patiently cities are prepared to do the work'. The writer never predicts how many centres will be connected or by when, so there is no way of knowing the writer's view on this timescale."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "low-grade heat",
+      "meaning": "heat at a fairly low temperature, which is hard to use without first raising its temperature"
+    },
+    {
+      "term": "natural monopoly",
+      "meaning": "a situation in which one supplier controls a service because it would make no sense for rivals to build a second network"
+    },
+    {
+      "term": "ventilation shaft",
+      "meaning": "a vertical passage that lets air move between an underground space and the surface"
+    },
+    {
+      "term": "cooperatives",
+      "meaning": "organisations owned and run by their members, who share the benefits"
+    }
+  ]
+}

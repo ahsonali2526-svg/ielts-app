@@ -1,0 +1,476 @@
+{
+  "kind": "writing-letter",
+  "id": "letters-informal-01",
+  "items": [
+    {
+      "id": "lt-informal-1-1",
+      "tone": "informal",
+      "purpose": "invitation",
+      "topic": "culture",
+      "title": "Inviting a friend to stay for a local festival",
+      "situation": "Every summer, the town where you live holds a festival that attracts visitors from all over the country. You would like a friend who lives in another city to come and stay with you while it is on.",
+      "task": "Write a letter to your friend. In your letter:",
+      "bullets": [
+        "describe what happens during the festival",
+        "explain why you think your friend would enjoy it",
+        "suggest some arrangements for your friend's stay"
+      ],
+      "salutation": "Dear Arash,",
+      "plan": [
+        {
+          "label": "Opening: make the invitation",
+          "notes": "Open warmly with a line about not having seen each other for a while, then make the invitation and say when the festival is, all in the first paragraph, so the purpose of the letter is clear at once."
+        },
+        {
+          "label": "Bullet 1: what happens at the festival",
+          "notes": "Pick two or three vivid details rather than a long list: the old town closed to traffic, bands and food stalls, candlelit boats on the river on the last night. A short personal comment keeps the description chatty."
+        },
+        {
+          "label": "Bullet 2: why your friend would enjoy it",
+          "notes": "Connect the festival to the person you are writing to. Your friend loves live music, so mention the jazz stage; they have been working too hard, so the weekend is a chance to relax."
+        },
+        {
+          "label": "Bullet 3: arrangements",
+          "notes": "Be practical: which days to come, where your friend will sleep, how you will meet them and one thing to pack."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "Ask for a reply and give a reason to answer quickly (booking a restaurant table). End with 'Lots of love,' and your first name."
+        }
+      ],
+      "modelAnswer": "Dear Arash,\n\nIt feels like ages since we last caught up, so here's a plan: come and stay with me for the Harbour Festival at the end of August!\n\nIt's easily the best weekend of the year round here. For three days the old town is closed to traffic, and the streets fill with bands, dancers and food stalls selling everything from grilled corn to honey pastries. On the final night, everyone gathers by the river to watch hundreds of candlelit paper boats drift out to sea. It sounds a bit cheesy, I know, but it's genuinely magical.\n\nI really think it's your kind of thing. You've always loved live music, and there's an open-air jazz stage on the quayside that keeps going until midnight. Besides, you said work has been exhausting lately, and I can't imagine a better way to switch off.\n\nWhy don't you come on the Friday and stay until Monday? You can have the spare room, and if you text me your train times, I'll meet you off the train. Pack comfortable shoes, because we'll be on our feet all weekend!\n\nWrite back soon so I can book a table at my favourite fish restaurant.\n\nLots of love,\n\nLucía",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "It feels like ages since we last caught up",
+          "why": "A warm, natural opening between friends. 'Ages' and the phrasal verb 'catch up' set an informal tone from the very first line."
+        },
+        {
+          "phrase": "come and stay with me for the Harbour Festival at the end of August!",
+          "why": "The invitation and the timing are both in the first paragraph, so the reader knows the purpose of the letter immediately."
+        },
+        {
+          "phrase": "selling everything from grilled corn to honey pastries",
+          "why": "'Everything from X to Y' suggests a wide range with just two examples, which is more vivid and more economical than a long list."
+        },
+        {
+          "phrase": "It sounds a bit cheesy, I know, but it's genuinely magical.",
+          "why": "The writer comments on her own description as if she were talking. Asides like 'I know' are a strong marker of informal tone."
+        },
+        {
+          "phrase": "I really think it's your kind of thing.",
+          "why": "A clear, friendly topic sentence for the second bullet. The reasons that follow are personal to Arash, not general facts about festivals."
+        },
+        {
+          "phrase": "Why don't you come on the Friday and stay until Monday?",
+          "why": "'Why don't you ...?' is a relaxed way to make a suggestion, and it moves the letter neatly on to the third bullet."
+        },
+        {
+          "phrase": "if you text me your train times, I'll meet you off the train",
+          "why": "A request and an offer in one sentence. 'Meet someone off the train' is a natural British phrase, and the arrangement is specific enough for the friend to act on."
+        },
+        {
+          "phrase": "Lots of love,",
+          "why": "A suitable closing for a close friend. It matches the warm 'Dear Arash,' opening and the chatty style of the whole letter."
+        }
+      ],
+      "tips": [
+        "Make the invitation in your opening paragraph. A clear purpose is part of the Band 7 description for Task Achievement, and an examiner who has to wait until paragraph three to find out why you are writing will not see one.",
+        "When a bullet asks you to describe something, choose two or three concrete details (candlelit boats on the river, a jazz stage on the quayside) instead of general words such as 'fun' or 'interesting'.",
+        "'Explain why your friend would enjoy it' is about your friend, not the event. Link each reason to something you know about them: their hobbies, their job, their mood.",
+        "For an 'arrangements' bullet, think dates, transport, accommodation and what to bring. Two or three of these are enough for a full, convincing paragraph."
+      ]
+    },
+    {
+      "id": "lt-informal-1-2",
+      "tone": "informal",
+      "purpose": "thanks",
+      "topic": "lifestyle",
+      "title": "Thanking a friend for a weekend by the sea",
+      "situation": "You recently spent a weekend with a friend and their family at their home on the coast.",
+      "task": "Write a letter to your friend to thank them for the weekend. In your letter:",
+      "bullets": [
+        "say what you enjoyed most about the weekend",
+        "tell your friend about something you have started doing since the visit",
+        "ask your friend to send you something you left behind"
+      ],
+      "salutation": "Dear Nadia,",
+      "plan": [
+        {
+          "label": "Opening: say thank you",
+          "notes": "Say where you are now and how you feel (still missing the sea air), then thank your friend directly. Mention their family too, since they were your hosts as well."
+        },
+        {
+          "label": "Bullet 1: the best moment",
+          "notes": "Choose one specific moment and say why it stood out: the cliff walk out to the headland and seeing seals for the first time. A second, lighter memory (the barbecue) adds warmth."
+        },
+        {
+          "label": "Bullet 2: something new since the visit",
+          "notes": "Link the new activity clearly to the weekend: struggling on the hills made you join a walking group. Add a concrete detail (your first fifteen-kilometre route) and a touch of humour."
+        },
+        {
+          "label": "Bullet 3: the thing you left behind",
+          "notes": "Say what it is, what it looks like and where you left it, then ask politely and offer to pay for the postage. An item that matters to you but is not urgent (a grandparent's watch) suits a relaxed request."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "Thank your friend once more in a few words, look ahead to the next meeting and sign off with 'Best wishes,' and your first name."
+        }
+      ],
+      "modelAnswer": "Dear Nadia,\n\nI've been back in the city for over a week now, and I'm still missing the sea air! Thank you so much for having me to stay, and please pass on my thanks to your parents too. They made me feel like one of the family.\n\nThe highlight for me was definitely Saturday morning, when we walked along the cliffs out to the headland. I'd never seen seals in the wild before, and watching them bask on the rocks below was unforgettable. Your dad's barbecue that evening came a close second, though.\n\nYou'll laugh, but the weekend has actually inspired me to get fitter. After struggling to keep up with you on those hills, I've joined a walking group that meets every Sunday, and yesterday I managed my first fifteen-kilometre route. I can barely get down the stairs today!\n\nOne small favour: I think I left my grandad's old watch, the one with the brown leather strap, on the bedside table in the spare room. Would you mind posting it to me when you get a chance? I'll happily pay for the postage.\n\nThanks again for a brilliant weekend. Next time, it's my turn to show you around.\n\nBest wishes,\n\nBen",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I'm still missing the sea air!",
+          "why": "Opening with a feeling rather than a formula sounds natural and shows straight away how much the writer enjoyed the visit."
+        },
+        {
+          "phrase": "Thank you so much for having me to stay",
+          "why": "'Have someone to stay' is the natural British way to talk about hosting a guest. The thanks comes in the first paragraph, where the purpose belongs."
+        },
+        {
+          "phrase": "They made me feel like one of the family.",
+          "why": "A warm, idiomatic compliment to the hosts that goes beyond a simple 'thank you'."
+        },
+        {
+          "phrase": "The highlight for me was definitely Saturday morning",
+          "why": "A clear signal that the first bullet is being answered, followed by a specific scene rather than a vague 'I enjoyed everything'."
+        },
+        {
+          "phrase": "came a close second, though",
+          "why": "'Come a close second' is a light, humorous way to mention another good memory, and 'though' at the end of a sentence is typical of relaxed, spoken-style English."
+        },
+        {
+          "phrase": "You'll laugh, but",
+          "why": "Speaking directly to the reader like this makes the letter sound like a real conversation between friends."
+        },
+        {
+          "phrase": "Would you mind posting it to me when you get a chance?",
+          "why": "A polite but friendly request. 'When you get a chance' shows the writer is not in a hurry, which softens the favour."
+        },
+        {
+          "phrase": "Next time, it's my turn to show you around.",
+          "why": "A natural way to close a thank-you letter: it repays the kindness with an offer and looks forward to meeting again."
+        }
+      ],
+      "tips": [
+        "Even when 'thank your friend' is not a bullet, it is the purpose of the letter, so do it clearly in the opening paragraph and briefly again at the end.",
+        "'What you enjoyed most' means one thing, described well. A single scene with a reason (seeing seals for the first time) is better than a list of everything you did.",
+        "When you ask for a favour, give the details your friend needs to help you (what the item is, what it looks like, where you left it) and offer something in return, such as paying the postage.",
+        "Informal does not mean careless. Ben uses contractions, idioms and humour, but his sentences are still accurate and varied, which is what earns a high band for grammar."
+      ]
+    },
+    {
+      "id": "lt-informal-1-3",
+      "tone": "informal",
+      "purpose": "advice",
+      "topic": "work",
+      "title": "Advising a friend on two job offers",
+      "situation": "A friend of yours has been offered two different jobs and has written to ask for your advice about which one to accept.",
+      "task": "Write a letter to your friend. In your letter:",
+      "bullets": [
+        "say which job you think your friend should accept",
+        "explain why the other job might not suit your friend",
+        "suggest how your friend could find out more before deciding"
+      ],
+      "salutation": "Dear Daniyar,",
+      "plan": [
+        {
+          "label": "Opening: react to the news",
+          "notes": "Your friend has shared good news, so start with congratulations. The task does not describe the jobs, so you are free to invent them: here, a solar-energy start-up and a large engineering firm in the capital."
+        },
+        {
+          "label": "Bullet 1: your recommendation",
+          "notes": "State your choice in the first sentence of the paragraph ('If I were you, I'd ...'). Admit the main drawback (a lower salary), then give personal reasons why the job still suits your friend."
+        },
+        {
+          "label": "Bullet 2: the other job",
+          "notes": "Show you understand why the job is attractive, then give reasons it may not suit this particular friend: moving away from family and hobbies, and long hours they have disliked before."
+        },
+        {
+          "label": "Bullet 3: finding out more",
+          "notes": "Make one practical suggestion (spending a day with the team) and say what your friend could learn from it."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "Wish your friend luck whatever they choose, ask to hear what happens ('Keep me posted!') and sign off with 'All the best,' and your first name."
+        }
+      ],
+      "modelAnswer": "Dear Daniyar,\n\nCongratulations! Getting two job offers in the same week is quite an achievement, and I can't say I'm surprised that both companies want you.\n\nIf I were you, I'd go for the solar-energy start-up. I know the salary is lower, but you've been talking about working in renewables ever since university, and this sounds like the chance you've been waiting for. In a small team, you'd also get to try a bit of everything instead of doing the same task every day.\n\nAs for the engineering firm, I can see why the money is tempting. However, moving to the capital would mean leaving your football team, your family and, let's be honest, your beloved allotment. You also mentioned that their engineers regularly work until eight, and I remember how miserable you were the last time you had hours like that.\n\nBefore you sign anything, why not ask the start-up if you could spend a day with the team? You'd get a feel for the place, and it would be a good opportunity to ask how secure their funding is.\n\nWhatever you decide, I'm sure you'll do brilliantly. Keep me posted!\n\nAll the best,\n\nAisha",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "I can't say I'm surprised that both companies want you",
+          "why": "The writer reacts to the news before giving advice, as a real friend would. 'I can't say I'm surprised' is a warm, slightly playful way of paying a compliment."
+        },
+        {
+          "phrase": "If I were you, I'd go for the solar-energy start-up.",
+          "why": "A classic structure for advice. The recommendation is the first sentence of the paragraph, so the first bullet is answered clearly and at once."
+        },
+        {
+          "phrase": "I know the salary is lower, but",
+          "why": "Admitting the weak point before arguing for the job makes the advice sound balanced and thoughtful."
+        },
+        {
+          "phrase": "this sounds like the chance you've been waiting for",
+          "why": "'The chance you've been waiting for' is a natural, enthusiastic phrase, and the present perfect continuous shows that Daniyar's ambition started long ago and is still alive. It is personal, not general, advice."
+        },
+        {
+          "phrase": "As for the engineering firm,",
+          "why": "'As for ...' is a neat informal way to change topic, and it signals that the second bullet is now being answered."
+        },
+        {
+          "phrase": "let's be honest, your beloved allotment",
+          "why": "A gently teasing aside that only a close friend would write. Humour like this is a strong sign of the right informal tone."
+        },
+        {
+          "phrase": "why not ask the start-up if you could spend a day with the team?",
+          "why": "'Why not + base verb' makes a suggestion sound friendly rather than bossy, which is ideal for the third bullet."
+        },
+        {
+          "phrase": "Whatever you decide, I'm sure you'll do brilliantly.",
+          "why": "An encouraging close that respects the friend's right to make his own choice."
+        }
+      ],
+      "tips": [
+        "When a bullet asks which option you would choose, say it plainly in one sentence before you start explaining. Examiners look for a clear answer to every bullet.",
+        "Make the advice personal. Reasons such as 'you've been talking about working in renewables ever since university' show you know your friend, and they are more convincing than general points about big and small companies.",
+        "Vary your advice language: 'If I were you, I'd ...', 'why not ...?', 'it might be worth ...'. Using 'you should' in every sentence sounds repetitive and rather bossy.",
+        "The task does not tell you what the two jobs are, so invent them in a sentence or two. Keep the details simple and realistic so that you spend your words on the bullets."
+      ]
+    },
+    {
+      "id": "lt-informal-1-4",
+      "tone": "informal",
+      "purpose": "apology",
+      "topic": "family",
+      "title": "Apologising for missing a friend's wedding",
+      "situation": "A close friend got married abroad recently. You had promised to go to the wedding, but in the end you were unable to attend.",
+      "task": "Write a letter to your friend. In your letter:",
+      "bullets": [
+        "apologise for missing the wedding",
+        "explain what happened",
+        "suggest how you could celebrate with your friend soon"
+      ],
+      "salutation": "Dear Zeynep,",
+      "plan": [
+        {
+          "label": "Bullet 1: apologise at once",
+          "notes": "Say sorry in the first paragraph and show how bad you feel. A personal touch, such as admitting that you have struggled to write the letter, makes the apology sound sincere."
+        },
+        {
+          "label": "Bullet 2: what happened",
+          "notes": "Tell the story step by step in the past simple and past perfect: the late passport application, the phone calls, waiting with your suitcase. Take the blame yourself rather than blaming the passport office."
+        },
+        {
+          "label": "Bullet 3: celebrating together",
+          "notes": "Suggest something specific and personal: dinner at a restaurant you both know, after the honeymoon, when you can also hand over the present."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "Repeat the apology briefly, add a warm compliment about the wedding and sign off with 'With love,' and your first name."
+        }
+      ],
+      "modelAnswer": "Dear Zeynep,\n\nI've started this letter about five times, because I still don't know how to tell you how sorry I am for missing your big day. I really wanted to be there, and I feel awful that I let you down.\n\nThe embarrassing truth is that it was entirely my own fault. I'd left renewing my passport far too late, and even though I phoned the passport office almost every day, the new one still hadn't arrived on the morning of my flight. I sat by the front door with my suitcase until midday, hoping the postman would turn up, but he never did. Seeing all the photos of you and Luis online afterwards made me feel even worse.\n\nI'd love to make it up to you both. Once you're back from your honeymoon, could I take you out for dinner at that Lebanese place we used to go to? I've still got your present here, and I'm dying to hear every detail of the day, especially the speeches!\n\nAgain, I'm so sorry. You looked absolutely beautiful, and Luis is a very lucky man.\n\nWith love,\n\nRohan",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I've started this letter about five times",
+          "why": "An honest, personal opening that shows how upset the writer is. It sounds far more sincere than a ready-made phrase such as 'I am writing to apologise'."
+        },
+        {
+          "phrase": "how sorry I am for missing your big day",
+          "why": "The apology is made clearly in the first paragraph. 'Your big day' is a warm, informal way to refer to a wedding."
+        },
+        {
+          "phrase": "I feel awful that I let you down",
+          "why": "'Let someone down' is the natural informal phrase for disappointing a person who trusted you."
+        },
+        {
+          "phrase": "The embarrassing truth is that it was entirely my own fault.",
+          "why": "The writer accepts responsibility before telling the story, which makes the explanation sound honest rather than like an excuse."
+        },
+        {
+          "phrase": "I'd left renewing my passport far too late",
+          "why": "The past perfect shows that the mistake happened before the day of the flight. 'Far too late' adds emphasis."
+        },
+        {
+          "phrase": "I'd love to make it up to you both.",
+          "why": "'Make it up to someone' means doing something kind to repair a mistake. It introduces the third bullet smoothly."
+        },
+        {
+          "phrase": "could I take you out for dinner at that Lebanese place we used to go to?",
+          "why": "A suggestion phrased as a question sounds humble, which suits an apology. The shared memory makes it personal."
+        },
+        {
+          "phrase": "With love,",
+          "why": "A gentle, affectionate closing that suits a letter to a close friend after an apology."
+        }
+      ],
+      "tips": [
+        "An apology letter needs the word 'sorry' (or 'apologise') near the start and a short repeat at the end. Do not wait until the explanation is finished before you apologise.",
+        "Explain with a short story in the past: what you planned, what went wrong and how it ended. The past perfect ('I'd left ...', 'it still hadn't arrived') helps the examiner follow the order of events.",
+        "If the problem was your fault, say so. Taking responsibility sounds more genuine than blaming other people, and it is what a friend would expect to read.",
+        "Make the 'celebrate soon' suggestion specific: when, where and what you will do. 'Let's meet sometime' is too vague to cover the bullet fully."
+      ]
+    },
+    {
+      "id": "lt-informal-1-5",
+      "tone": "informal",
+      "purpose": "arrangement",
+      "topic": "society",
+      "title": "Planning a surprise party with a friend",
+      "situation": "A friend of yours is going to live abroad next month. You and another friend want to organise a surprise party for them before they leave.",
+      "task": "Write a letter to the friend who is helping you organise the party. In your letter:",
+      "bullets": [
+        "suggest a date and place for the party",
+        "say what you would like your friend to do to help",
+        "explain how you will keep the party a secret"
+      ],
+      "salutation": "Dear Clara,",
+      "plan": [
+        {
+          "label": "Opening: why you are writing now",
+          "notes": "Mention the news that makes the planning urgent (Tobias has booked his flight) and say that you have some ideas to share."
+        },
+        {
+          "label": "Bullet 1: date and place",
+          "notes": "Give the date and a reason for it, then name the venue with two or three reasons why it works: the size, the cost and the memories attached to it."
+        },
+        {
+          "label": "Bullet 2: jobs for your friend",
+          "notes": "Ask for two specific tasks and say why your friend is the right person for them. Mention what you will do yourself so that the work is shared fairly."
+        },
+        {
+          "label": "Bullet 3: keeping it secret",
+          "notes": "Name the difficulty, then give your plan: a cover story and a group chat that leaves him out. Finish the paragraph with a request to your friend."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "Ask for your friend's opinion in a few casual words ('What do you reckon?') and sign off with 'Speak soon,' and your first name."
+        }
+      ],
+      "modelAnswer": "Dear Clara,\n\nNow that Tobias has booked his flight to Wellington, we really need to start planning his surprise party! Here are my ideas so far.\n\nHow about Saturday the 14th? It's his last weekend here, and he's already told me he's got nothing on that evening. For the venue, I was thinking of the upstairs room at the Copper Kettle. It holds about forty people, the owner says we can have it for free if we order food from the bar, and it's where we all met, so it would feel right.\n\nCould you take care of the guest list? You know far more of his colleagues from the hospital than I do. It would also be great if you could get a card for everyone to sign. I'll sort out the food order, the decorations and a playlist of his favourite terrible eighties songs.\n\nKeeping it secret is the tricky part, because nothing ever gets past Tobias. I'll tell him we're just going for a quiet farewell drink, and I've set up a separate group chat without him in it. Please make sure nobody mentions it at work!\n\nWhat do you reckon?\n\nSpeak soon,\n\nFemi",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "we really need to start planning his surprise party!",
+          "why": "The purpose of the letter is clear in the first sentence, and the exclamation mark adds a note of excitement."
+        },
+        {
+          "phrase": "How about Saturday the 14th?",
+          "why": "'How about ...?' is a light, friendly way to make a suggestion. The writer then gives a reason, so the date does not seem random."
+        },
+        {
+          "phrase": "For the venue, I was thinking of the upstairs room at the Copper Kettle.",
+          "why": "'I was thinking of ...' makes the idea sound open to discussion, which is right when you are planning something with someone else."
+        },
+        {
+          "phrase": "Could you take care of the guest list?",
+          "why": "A direct but polite request that answers the second bullet. The next sentence explains why Clara is the right person to do it."
+        },
+        {
+          "phrase": "It would also be great if you could get a card for everyone to sign.",
+          "why": "A second request in a softer form. Using two different request structures avoids repetition."
+        },
+        {
+          "phrase": "Keeping it secret is the tricky part",
+          "why": "Starting with a gerund phrase as the subject signals the third bullet clearly, and 'the tricky part' sounds natural and conversational."
+        },
+        {
+          "phrase": "Please make sure nobody mentions it at work!",
+          "why": "A friendly instruction that ends the paragraph with a clear action for the reader."
+        },
+        {
+          "phrase": "What do you reckon?",
+          "why": "'Reckon' is an everyday British word for 'think'. Asking for Clara's opinion in three casual words ends a planning letter naturally and invites a reply."
+        }
+      ],
+      "tips": [
+        "Arrangement letters reward precise details. Give a date, a place and reasons for both, as if your friend could act on the letter without asking you anything else.",
+        "When you ask for help, say exactly what you want your friend to do, and mention what you will do yourself. It sounds fairer and adds natural detail.",
+        "Use a mix of suggestion and request forms: 'How about ...?', 'I was thinking of ...', 'Could you ...?', 'It would be great if you could ...'.",
+        "Read the task line carefully: you are writing to the friend who is helping, not to the friend who is leaving. Writing to the wrong person would mean the letter misses its purpose."
+      ]
+    },
+    {
+      "id": "lt-informal-1-6",
+      "tone": "informal",
+      "purpose": "information",
+      "topic": "housing",
+      "title": "Telling a friend about taking in a lodger",
+      "situation": "You have recently decided to rent out a spare room in your home to a lodger.",
+      "task": "Write a letter to a friend. In your letter:",
+      "bullets": [
+        "explain why you decided to take in a lodger",
+        "say how you chose the person who has moved in",
+        "describe how your daily life at home has changed"
+      ],
+      "salutation": "Dear Tomasz,",
+      "plan": [
+        {
+          "label": "Opening: the big news",
+          "notes": "Apologise briefly for the slow reply, then announce the news in one lively sentence so the purpose is clear at once."
+        },
+        {
+          "label": "Bullet 1: why you did it",
+          "notes": "Give one main reason (higher mortgage payments) and support it: the room was unused, and renting it out was better than the alternative (selling the car)."
+        },
+        {
+          "label": "Bullet 2: choosing the person",
+          "notes": "Say how you looked (an advert, meeting six people) and what made you choose Leila. Introduce her with one detail that matters later: she works nights."
+        },
+        {
+          "label": "Bullet 3: what has changed",
+          "notes": "Balance two things you have had to get used to (sharing the fridge, keeping quiet in the mornings) with two benefits (a tidier house, cooking lessons)."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "End with a short invitation that links back to the news (the spare room is gone, so the friend gets the sofa) and an informal sign-off such as 'Speak soon,'."
+        }
+      ],
+      "modelAnswer": "Dear Tomasz,\n\nThanks for your last message, and sorry it's taken me a while to reply. You'll never guess what I've done: I've taken in a lodger!\n\nTo be honest, it was mostly about money. Since my mortgage payments went up in January, things have been tight, and the box room was just collecting junk. Renting it out seemed far more sensible than selling the car.\n\nFinding the right person took longer than I'd expected. I put an advert on a local website and met six people for coffee before choosing Leila, a nurse who works nights at the hospital. What won me over was that she asked as many questions as I did.\n\nDay-to-day life has changed more than I imagined. I've had to give up half the fridge and get used to tiptoeing around in the mornings while she sleeps. On the plus side, the house has never been tidier, and she's teaching me to cook proper Persian rice.\n\nCome and stay one weekend so you can meet her yourself. You'll have to sleep on the sofa now, though!\n\nSpeak soon,\n\nIrina",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "You'll never guess what I've done: I've taken in a lodger!",
+          "why": "A playful build-up followed by the news itself. It tells the reader the purpose of the letter in the first paragraph, which is exactly what an examiner looks for."
+        },
+        {
+          "phrase": "To be honest, it was mostly about money.",
+          "why": "'To be honest' is a natural informal way to admit something, and the short sentence answers the first bullet directly before the details follow."
+        },
+        {
+          "phrase": "the box room was just collecting junk",
+          "why": "'Box room' (a very small spare room) and 'collecting junk' are everyday British expressions that make the reason concrete and a little humorous."
+        },
+        {
+          "phrase": "Renting it out seemed far more sensible than selling the car.",
+          "why": "A comparison with an alternative shows that the decision was thought through. 'Far more' strengthens the comparative naturally."
+        },
+        {
+          "phrase": "What won me over was that she asked as many questions as I did.",
+          "why": "A cleft sentence ('What ... was that ...') puts the focus on the deciding reason. 'Win someone over' is an idiomatic phrasal verb for persuading someone."
+        },
+        {
+          "phrase": "get used to tiptoeing around in the mornings while she sleeps",
+          "why": "'Get used to + -ing' is exactly the right structure for a new habit, and it links back to the detail that Leila works nights, which makes the letter feel coherent."
+        },
+        {
+          "phrase": "On the plus side,",
+          "why": "A relaxed linker that turns from the drawbacks to the benefits, so the third bullet is covered from both sides."
+        },
+        {
+          "phrase": "You'll have to sleep on the sofa now, though!",
+          "why": "A light joke to finish that connects to the news: the spare room has gone. 'Though' at the end of a sentence is typical of friendly, spoken English."
+        }
+      ],
+      "tips": [
+        "When the news is the reason for writing, announce it in the opening paragraph. A friend would not wait until the third paragraph to say what has happened, and neither should you.",
+        "'Say how you chose' asks about the process, not just the result. Mention what you did (an advert, meeting several people) and what finally made up your mind.",
+        "For 'how your daily life has changed', include both drawbacks and benefits. Balancing them gives you more to say and shows a range of linking language such as 'On the plus side'.",
+        "Plant a small detail early (she works nights) and use it again later (tiptoeing in the mornings). Links like this make a letter feel natural and well organised without heavy linking words."
+      ]
+    }
+  ]
+}

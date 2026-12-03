@@ -1,0 +1,134 @@
+{
+  "kind": "listening",
+  "id": "ls-t03-p1",
+  "test": 3,
+  "part": 1,
+  "title": "Reporting a lost bag",
+  "blurb": "An American visitor phones a railway lost property office about a rucksack he left on an airport train.",
+  "topic": "transport",
+  "scenario": "You will hear a telephone conversation between a passenger who has left a bag on a train and an officer at a railway lost property office.",
+  "speakers": [
+    { "id": "A", "name": "Farah Ellis", "role": "Officer at the railway lost property office", "gender": "female", "accent": "british" },
+    { "id": "B", "name": "Marcus", "role": "Passenger reporting a lost bag", "gender": "male", "accent": "american" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Good morning, Westmere Railways lost property office, Farah speaking. How can I help you?" },
+    { "speaker": "B", "text": "Hi there. I'm hoping you can help me out. I left a bag on one of your trains a few days ago, and I'd like to report it. I'm visiting from the States, so I'm not really sure how this works over here." },
+    { "speaker": "A", "text": "That's no problem at all. I'll fill in a report form with you now, and then I can search our records to see whether anything's been handed in. Could I start with your name, please?" },
+    { "speaker": "B", "text": "Sure. It's Marcus Lindqvist." },
+    { "speaker": "A", "text": "Lindqvist. Would that be L-I-N-D-Q-U-I-S-T?" },
+    { "speaker": "B", "text": "Almost. There's no U in it. It's L-I-N-D-Q-V-I-S-T. My grandfather brought the name over from Sweden, and nobody's spelled it right since." },
+    { "speaker": "A", "text": "Q-V-I-S-T. Got it, thank you. And could I take a contact number, in case we need to ring you back?" },
+    { "speaker": "B", "text": "Yeah, I bought a British SIM card when I landed, so let me read the number off the packet. It's oh seven seven double oh, nine double oh, four one eight." },
+    { "speaker": "A", "text": "Four one eight. Lovely. Now, tell me about the journey. Where were you travelling from?" },
+    { "speaker": "B", "text": "From Tarnmouth Airport into Kingsford Central. I stayed on right to the end of the line." },
+    { "speaker": "A", "text": "And what date was that?" },
+    { "speaker": "B", "text": "Uh, the 16th. No, wait, the 16th was the day I flew in, and I spent that night at the airport hotel. It was the morning after, so the 17th of October." },
+    { "speaker": "A", "text": "The 17th. And do you know which service you were on? They leave the airport roughly every half hour." },
+    { "speaker": "B", "text": "Well, my ticket was for the 10:40, but that one got cancelled. A signal problem, I think they said. So everybody piled onto the next one, which left at 11:15." },
+    { "speaker": "A", "text": "Ah, yes, I remember that morning. It must have been packed. Whereabouts on the train were you sitting?" },
+    { "speaker": "B", "text": "I was in coach C. I had the bag on the seat beside me at first, but then the train filled up and I had to move it. I tried the overhead shelf, but it was way too big to go up there. So in the end I put it in the luggage rack at the end of the coach, right by the doors. And then I walked off without it at Kingsford." },
+    { "speaker": "A", "text": "It happens more often than you'd think, especially with those racks. Right, let's get a description down. What kind of bag is it?" },
+    { "speaker": "B", "text": "It's a backpack. A big one, the kind you'd take hiking." },
+    { "speaker": "A", "text": "So, a large rucksack. And what colour is it?" },
+    { "speaker": "B", "text": "It's black. Well, no, that's not quite right. The straps and the base are black, but the bag itself is dark green." },
+    { "speaker": "A", "text": "Dark green with black straps. Is there a label on it, or anything else that would help us pick it out?" },
+    { "speaker": "B", "text": "There was a luggage tag with my name on it, but that got torn off somewhere between Minneapolis and here. What it does have is a red ribbon. My daughter tied it to the top handle so I could spot the bag at the airport." },
+    { "speaker": "A", "text": "That's really useful, actually. And can you tell me what's inside? We sometimes have to open a bag to confirm who it belongs to." },
+    { "speaker": "B", "text": "Sure. Mostly clothes, and a guidebook. And my laptop. Oh, no, hold on, the laptop's right here in my briefcase, thank goodness. But my camera is in there, and that's the thing I'm really worried about." },
+    { "speaker": "A", "text": "Clothes, a guidebook and a camera. Bear with me a moment while I look through what's come in." },
+    { "speaker": "A", "text": "Right, I think I've got good news for you. Our cleaning team at Kingsford found a green rucksack on the 17th, and the notes mention a ribbon. I'm fairly confident that's yours." },
+    { "speaker": "B", "text": "Oh, that is a relief. So what happens now? I think I read on your website that it costs £10 to get something back." },
+    { "speaker": "A", "text": "It did until last month, but I'm afraid the charges have gone up. Small things like phones and umbrellas are £6. For luggage it's now £15, and you pay that when you pick the bag up." },
+    { "speaker": "B", "text": "That's fine. I'm just glad it turned up. Could you maybe send it over to my hotel instead?" },
+    { "speaker": "A", "text": "We can arrange a courier, yes. That would be an extra £22, and it can take up to five working days to arrive." },
+    { "speaker": "B", "text": "Five days? I'm leaving Kingsford on Thursday, so that's cutting it too close. I'll come and get it myself. Where are you, exactly? Inside the station, I guess, by the ticket office?" },
+    { "speaker": "A", "text": "We were, until a few months ago, but we've moved since then. We're now outside the main building, right beside the taxi rank. Look for a blue door with our name on it." },
+    { "speaker": "B", "text": "Blue door, by the taxis. Got it. And when are you open?" },
+    { "speaker": "A", "text": "Nine till half past five on weekdays, and until one o'clock on Saturdays. We're closed on Sundays." },
+    { "speaker": "B", "text": "Then I'll come by tomorrow afternoon. Do I need to bring anything with me?" },
+    { "speaker": "A", "text": "Two things. I'll text you a reference number as soon as we finish, so have that with you. And we'll need to see some identification before we can hand anything over." },
+    { "speaker": "B", "text": "Will my driver's licence do? It's an American one." },
+    { "speaker": "A", "text": "I'm afraid not. We can only accept UK licences, so for overseas visitors it has to be a passport." },
+    { "speaker": "B", "text": "No problem, I carry mine with me anyway. So that's the reference number, my passport and £15." },
+    { "speaker": "A", "text": "That's everything. You can pay by card or in cash, whichever you prefer. The bag will be waiting for you, Mr Lindqvist." },
+    { "speaker": "B", "text": "Thank you so much, Farah. You've made my day." },
+    { "speaker": "A", "text": "You're very welcome. Enjoy the rest of your stay. Goodbye." },
+    { "speaker": "B", "text": "Bye now." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Westmere Railways: Lost Property Report",
+        "text": "# Passenger\nFirst name: Marcus\nSurname: [[1]]\nMobile: [[2]]\n# Journey\nRoute: Tarnmouth Airport to Kingsford Central\nDate of travel: [[3]]\nTrain departed at: [[4]] am\nItem was left in the [[5]] at one end of coach C\n# Description of item\nType: large rucksack\nColour: dark green with black straps\nIdentifying feature: a [[6]] attached to the handle\nContents: clothes, a guidebook and a [[7]]\n# Collection\nFee to pay on collection: £[[8]]\nOffice location: outside the station, next to the [[9]]\nType of identification required: [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["Lindqvist"],
+          "explanation": "Farah guesses the spelling with Q-U, as in most English words, but Marcus corrects her: 'There's no U in it'. The letters after D are Q-V-I-S-T. When a name is spelt twice, the second spelling is usually the correction, so be ready to cross out what you wrote the first time.",
+          "evidence": "It's L-I-N-D-Q-V-I-S-T."
+        },
+        {
+          "n": 2,
+          "answer": ["07700 900418", "07700900418", "07700 900 418"],
+          "explanation": "Marcus reads the number of his new SIM card off the packet. In phone numbers 'oh' means zero and 'double oh' means two zeros, so the three groups are 07700, 900 and 418. Farah repeats the last three digits, 'Four one eight', which gives you a chance to check the ending.",
+          "evidence": "It's oh seven seven double oh, nine double oh, four one eight."
+        },
+        {
+          "n": 3,
+          "answer": ["17 October", "17th October", "October 17", "October the 17th", "17 Oct", "17th Oct", "Oct 17", "17/10"],
+          "explanation": "Marcus first says 'the 16th', then realises that was the day he flew in and stayed at the airport hotel. He took the train 'the morning after', which he confirms as the 17th of October. 'No, wait' is a clear signal that the first date is about to be replaced.",
+          "evidence": "so the 17th of October"
+        },
+        {
+          "n": 4,
+          "answer": ["11.15", "11:15", "11.15 am", "eleven fifteen"],
+          "explanation": "His ticket was for the 10:40, but that train 'got cancelled', so he never travelled on it. He caught 'the next one, which left at 11:15', and 'left at' matches 'departed at' on the form. The time printed on a ticket is not always the time of the train someone actually took.",
+          "evidence": "the next one, which left at 11:15"
+        },
+        {
+          "n": 5,
+          "answer": ["luggage rack", "rack"],
+          "explanation": "Marcus describes three places in turn. The bag started on the seat beside him, and he tried the overhead shelf but it was 'way too big to go up there'. 'So in the end' introduces the final position: the luggage rack 'at the end of the coach', which the form gives as 'at one end of coach C'.",
+          "evidence": "So in the end I put it in the luggage rack"
+        },
+        {
+          "n": 6,
+          "answer": ["red ribbon", "ribbon"],
+          "explanation": "The luggage tag is a trap: it 'got torn off' somewhere on his journey from Minneapolis, so it is no longer on the bag. 'What it does have' introduces the real feature, a red ribbon that his daughter tied to the top handle. 'Tied to' in the recording becomes 'attached to' on the form.",
+          "evidence": "What it does have is a red ribbon."
+        },
+        {
+          "n": 7,
+          "answer": ["camera"],
+          "explanation": "Marcus lists clothes and a guidebook, which are already on the form, and then adds his laptop. He takes that back straight away ('hold on, the laptop's right here in my briefcase'), so the laptop is not in the lost bag. The third item is the camera, which Farah repeats when she reads the list back.",
+          "evidence": "But my camera is in there"
+        },
+        {
+          "n": 8,
+          "answer": ["15", "£15", "15.00", "fifteen", "15 pounds", "fifteen pounds"],
+          "explanation": "Four prices are mentioned. £10 is the old charge Marcus saw on the website, £6 is for small things like phones and umbrellas, and £22 is the extra cost of a courier, which he decides not to use. A rucksack counts as luggage, so the fee is £15, and 'you pay that when you pick the bag up' matches 'to pay on collection'.",
+          "evidence": "For luggage it's now £15"
+        },
+        {
+          "n": 9,
+          "answer": ["taxi rank", "taxis"],
+          "explanation": "Marcus guesses that the office is inside the station by the ticket office. Farah says 'We were', but the office has moved: it is 'now outside the main building, right beside the taxi rank'. 'Beside' means the same as 'next to' on the form, and Marcus checks it back as 'by the taxis'. The ticket office is only the old location.",
+          "evidence": "right beside the taxi rank"
+        },
+        {
+          "n": 10,
+          "answer": ["passport"],
+          "explanation": "Marcus offers his driver's licence, but Farah answers 'I'm afraid not' because the office only accepts UK licences and his is American. As an overseas visitor, 'it has to be a passport'. The reference number is also needed, but that is not a type of identification.",
+          "evidence": "for overseas visitors it has to be a passport"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Cloud Nine app icon. Full-bleed background; all artwork sits inside the central 80% (maskable safe zone). -->
+  <defs>
+    <linearGradient id="t" x1=".1" y1="0" x2=".9" y2="1">
+      <stop offset="0" stop-color="#9d8fff"/>
+      <stop offset=".55" stop-color="#6d5ef5"/>
+      <stop offset="1" stop-color="#4a39d6"/>
+    </linearGradient>
+    <radialGradient id="s" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#fff3b8"/>
+      <stop offset="1" stop-color="#fbb024"/>
+    </radialGradient>
+    <radialGradient id="h">
+      <stop offset="0" stop-color="#ffe08a" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffe08a" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="b"><path d="M36 98A24 24 0 0 1 28 51.4A27 27 0 0 1 78.2 36.2A19 19 0 0 1 100 56.1A24 24 0 0 1 84 98Z"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="url(#t)"/>
+  <circle cx="60" cy="20" r="250" fill="#fff" opacity=".07"/>
+  <circle cx="338" cy="186" r="130" fill="url(#h)"/>
+  <circle cx="338" cy="186" r="62" fill="url(#s)"/>
+  <path d="M300 168a44 44 0 0 1 26-28" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".7"/>
+  <g transform="translate(94 126) scale(2.7)">
+    <g clip-path="url(#b)">
+      <path d="M36 98A24 24 0 0 1 28 51.4A27 27 0 0 1 78.2 36.2A19 19 0 0 1 100 56.1A24 24 0 0 1 84 98Z" fill="#cdd3ff"/>
+      <path d="M36 98A24 24 0 0 1 28 51.4A27 27 0 0 1 78.2 36.2A19 19 0 0 1 100 56.1A24 24 0 0 1 84 98Z" fill="#fff" transform="translate(-2.6 -5.4)"/>
+    </g>
+    <ellipse cx="46.5" cy="71" rx="5.4" ry="6.7" fill="#2a2466"/>
+    <ellipse cx="73.5" cy="71" rx="5.4" ry="6.7" fill="#2a2466"/>
+    <circle cx="44.8" cy="68.4" r="2.2" fill="#fff"/>
+    <circle cx="71.8" cy="68.4" r="2.2" fill="#fff"/>
+    <circle cx="48.5" cy="73.6" r="1" fill="#fff" opacity=".75"/>
+    <circle cx="75.5" cy="73.6" r="1" fill="#fff" opacity=".75"/>
+    <path d="M54.4 78.6Q60 84.8 65.6 78.6" fill="none" stroke="#2a2466" stroke-width="2.8" stroke-linecap="round"/>
+    <ellipse cx="35.6" cy="81" rx="5.8" ry="3.6" fill="#fb7185" opacity=".55"/>
+    <ellipse cx="84.4" cy="81" rx="5.8" ry="3.6" fill="#fb7185" opacity=".55"/>
+  </g>
+  <path d="M148 150q6 16 22 22q-16 6-22 22q-6-16-22-22q16-6 22-22Z" fill="#fff" opacity=".85"/>
+  <path d="M406 338q4 10 14 14q-10 4-14 14q-4-10-14-14q10-4 14-14Z" fill="#ffd66b"/>
+</svg>

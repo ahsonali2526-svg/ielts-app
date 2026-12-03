@@ -1,0 +1,376 @@
+{
+  "kind": "grammar-lesson",
+  "id": "subject-verb-agreement",
+  "title": "Subject-verb agreement",
+  "category": "accuracy",
+  "level": "foundation",
+  "summary": "Make the verb agree with the real subject of the sentence, even when the subject is long, comes after 'there', starts with 'each' or 'every', or is a group noun or a percentage.",
+  "whyItMatters": "Agreement slips such as 'there is many reasons' or 'one of the problems are' are among the most frequent errors in IELTS Writing and Speaking. Each one is small and rarely blocks meaning, but under Grammatical Range and Accuracy the examiner notices how many of your sentences are error-free, and Band 7 expects them to be frequent. Long subjects, 'there is / there are' and percentages are exactly where agreement goes wrong, so checking them is one of the quickest ways to raise your accuracy.",
+  "sections": [
+    {
+      "heading": "The basic rule: singular or plural?",
+      "body": "The verb must agree with its subject. In the present simple, a **singular** subject (he, she, it, or one person or thing) takes a verb ending in **-s**; a **plural** subject does not. The verbs *be*, *have* and *do* change form completely, and *be* also changes in the past.\n\n| Subject | be (present) | be (past) | have | do | other verbs |\n| --- | --- | --- | --- | --- | --- |\n| singular: *my sister, the city, it* | is | was | has | does | works, lives |\n| plural: *my parents, cities, they* | are | were | have | do | work, live |\n\nModal verbs (*can, must, should, will*) never change: *She can drive* and *They can drive*.\n\n**Subjects that are always singular**\n\n- **uncountable nouns:** *Traffic is heavy. Public transport is cheap.*\n- **nouns that end in -s but mean one thing:** *The news was good. Economics is a popular subject.*\n- **an -ing form used as a subject:** *Living in a big city is expensive.* It is one activity, even when a plural noun follows it: *Learning languages takes time.*\n\n**Subjects that are always plural**\n\n- two subjects joined by **and**: *My brother and his wife live nearby.* (The exception is a fixed pair that names one thing: *Fish and chips is my favourite meal.*)\n- **people** and **children**, which are plural without -s: *People are very friendly here.*",
+      "examples": [
+        {
+          "en": "My aunt runs a small bakery, and her sons deliver the bread every morning.",
+          "note": "Singular 'aunt' takes -s; plural 'sons' does not."
+        },
+        {
+          "en": "Living close to work saves a lot of time.",
+          "note": "An -ing subject is one activity, so the verb is singular."
+        },
+        {
+          "en": "Rising rents and low wages are pushing young people out of the city.",
+          "note": "Two subjects joined by 'and' make a plural subject."
+        },
+        {
+          "en": "The news about the new hospital was very welcome.",
+          "note": "'News' looks plural but is uncountable, so the verb is singular."
+        }
+      ]
+    },
+    {
+      "heading": "Long subjects: find the main noun",
+      "body": "Good IELTS writing often has long subjects, and long subjects hide agreement errors. The verb agrees with the **main noun** of the subject, not with the noun that happens to stand nearest to the verb.\n\nTo find the main noun, put the extra information in brackets in your head:\n\n- a phrase with **of, in, for, with**: *The **quality** (of the roads in rural areas) **is** poor.*\n- a **relative clause**: *The **students** (who live on campus) **pay** less for transport.*\n- a **participle phrase**: *The **flats** (built next to the river) **are** the most expensive.*\n\n**One of + plural noun.** The subject is *one*, so the verb is singular: *One of my friends **is** a pilot. One of the main causes of stress **is** overwork.*\n\n**As well as, along with, together with.** These phrases add information but do not make the subject plural: *The manager, as well as two assistants, **was** at the meeting.*\n\n**Inside a relative clause**, the verb agrees with the noun the clause describes: *a student who **works** part-time*, but *students who **work** part-time*.\n\n**Check:** after a long subject, ask yourself 'What is the one word this sentence is really about?', then check the verb against that word.",
+      "examples": [
+        {
+          "en": "The cost of living in most capital cities has risen sharply.",
+          "note": "The main noun is 'cost'; 'cities' is only part of the description."
+        },
+        {
+          "en": "One of the most popular attractions in my hometown is the night market.",
+          "note": "'One of' + plural noun + singular verb."
+        },
+        {
+          "en": "Children who spend several hours a day on screens often sleep badly.",
+          "note": "'Who spend' agrees with 'children', and so does the main verb 'sleep'."
+        },
+        {
+          "en": "The main advantage of these schemes is that they cost very little.",
+          "note": "'Advantage' is the main noun, so the verb is singular even though 'schemes' is closer."
+        }
+      ]
+    },
+    {
+      "heading": "There is and there are",
+      "body": "After **there**, the verb agrees with the noun that **follows** it, because that noun is the real subject.\n\n| Singular or uncountable noun | Plural noun |\n| --- | --- |\n| There **is** a market every Saturday. | There **are** two markets in the old town. |\n| There **was** a lot of traffic. | There **were** a lot of cars. |\n| There **has been** a sharp rise in prices. | There **have been** several changes. |\n| There **is going to be** a new stadium. | There **are going to be** more flats. |\n\n**A lot of, some, any:** the noun after them decides. *There **is** a lot of noise* but *There **are** a lot of people*.\n\n**Lists:** the verb normally agrees with the first item: *There **are** two bedrooms and a small kitchen.*\n\n**Questions and negatives** follow the same rule: *Are there any good cafés nearby? There isn't much space, and there aren't enough seats.*\n\n**In speech** you may hear *there's* before a plural noun in very casual conversation, but in the test, in writing and in speaking, use **there are** with plural nouns. It is a small slip, but examiners notice it.",
+      "examples": [
+        {
+          "en": "There was a sharp fall in sales in March, but there were clear signs of recovery by May.",
+          "note": "Singular 'fall', then plural 'signs': the verb changes with the noun."
+        },
+        {
+          "en": "There has been a lot of debate about the new airport.",
+          "note": "'Debate' is uncountable here, so the verb is singular: has been."
+        },
+        {
+          "en": "There aren't many places to eat near the station, but there is a very good bakery.",
+          "note": "A natural Speaking answer: check the noun after each verb."
+        },
+        {
+          "en": "There are far more cycle lanes in the city than there were ten years ago.",
+          "note": "Both verbs agree with the plural noun 'cycle lanes'."
+        }
+      ]
+    },
+    {
+      "heading": "Each, every and everyone",
+      "body": "**Each** and **every** are followed by a **singular noun** and a **singular verb**, even though they describe a whole group:\n\n- *Every student **has** a locker.* (not *every students have*)\n- *Each room **has** its own bathroom.*\n\n**Each of** is followed by *the, my, these* and a **plural noun**, but the verb is still **singular**, because the subject is *each*: the members one by one.\n\n- *Each of the rooms **has** a balcony.*\n\nPronouns ending in **-one, -body** and **-thing** are singular too: *everyone, everybody, everything, someone, nobody, nothing*.\n\n- *Everyone **wants** to live somewhere safe.*\n- *Nothing **was** done about the problem.*\n\nWords that describe the group as a whole take a **plural** verb:\n\n| Singular verb | Plural verb |\n| --- | --- |\n| Every child **needs** ... | All children **need** ... |\n| Each of the bedrooms **has** ... | Both bedrooms **have** ... |\n| Everyone **agrees** ... | Most people **agree** ... |\n\nAfter *everyone* or *each student*, it is normal to refer back with **they** or **their**: *Everyone should bring their own lunch.* The verb after *everyone* is still singular: *everyone **brings***, never *everyone bring*.",
+      "examples": [
+        {
+          "en": "Every household in the survey owns at least one bicycle.",
+          "note": "'Every' + singular noun + singular verb: owns."
+        },
+        {
+          "en": "Each of the three proposals has clear advantages.",
+          "note": "'Each of' + plural noun, but the verb agrees with 'each'."
+        },
+        {
+          "en": "Everybody in my family loves cooking, so our kitchen is always busy.",
+          "note": "'Everybody' is singular: loves."
+        },
+        {
+          "en": "All of the students have access to the library at weekends.",
+          "note": "'All' describes the whole group, so the verb is plural."
+        }
+      ]
+    },
+    {
+      "heading": "Group nouns, percentages and proportions",
+      "body": "**Group nouns** such as *government, family, team, company, staff, audience* and *committee* name one group made of many people. In British English the verb can be **singular** (the group as one unit) or **plural** (the members as individuals):\n\n- *The government **has** announced a new tax.*\n- *My family **are** all keen cyclists.*\n\nBoth are correct, and the singular is usually the safer choice in formal writing. Keep the verb and any pronoun that follows consistent: *The team **is** proud of **its** record* or *The team **are** proud of **their** record*.\n\n**Always plural:** *the police* and *people*: *The police **are** investigating. People **are** worried.*\n\n**Percentages, fractions and most of:** the verb agrees with the noun **after of**.\n\n| Singular or uncountable noun | Plural noun |\n| --- | --- |\n| 40% of the budget **was** spent on wages. | 40% of the employees **were** part-time. |\n| Half of the land **is** used for farming. | Half of the respondents **say** ... |\n| Most of the food **comes** from abroad. | Most of the vegetables **come** from local farms. |\n\n**The percentage of, the proportion of** and **the number of** are different: the main noun is *percentage*, *proportion* or *number*, which is one figure, so the verb is **singular**: *The proportion of adults who smoke **has** fallen.*\n\n**The majority of** + plural noun takes a plural verb: *The majority of students **live** at home.*",
+      "examples": [
+        {
+          "en": "In 2015, 28% of the town's electricity was generated by wind.",
+          "note": "'Electricity' is uncountable, so the verb is singular."
+        },
+        {
+          "en": "Just over a quarter of the respondents were under 25.",
+          "note": "'Respondents' is plural, so the verb is plural."
+        },
+        {
+          "en": "The proportion of students who study abroad has doubled.",
+          "note": "The main noun is 'proportion'; 'who study' agrees with 'students'."
+        },
+        {
+          "en": "The team has won every match this season.",
+          "note": "The team as one unit, so singular; 'the team have' is also correct in British English."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "One of the biggest problems in my city are the lack of parking.",
+      "right": "One of the biggest problems in my city is the lack of parking.",
+      "why": "The subject is 'one', not 'problems', so the verb is singular. 'One of the + plural noun' always takes a singular verb."
+    },
+    {
+      "wrong": "There is many reasons why young people move to the city.",
+      "right": "There are many reasons why young people move to the city.",
+      "why": "After 'there', the verb agrees with the noun that follows. 'Reasons' is plural, so use 'there are'."
+    },
+    {
+      "wrong": "Every student have to wear a uniform at my school.",
+      "right": "Every student has to wear a uniform at my school.",
+      "why": "'Every' is followed by a singular noun and a singular verb: has, not have."
+    },
+    {
+      "wrong": "The quality of the roads in rural areas are very poor.",
+      "right": "The quality of the roads in rural areas is very poor.",
+      "why": "The main noun is 'quality'. 'Roads' and 'areas' are part of the description, so they do not decide the verb."
+    },
+    {
+      "wrong": "In 2020, almost a third of the water were used in agriculture.",
+      "right": "In 2020, almost a third of the water was used in agriculture.",
+      "why": "With fractions and percentages, the verb agrees with the noun after 'of'. 'Water' is uncountable, so use 'was'; compare 'a third of the farms were'."
+    },
+    {
+      "wrong": "Learning foreign languages are useful for travel.",
+      "right": "Learning foreign languages is useful for travel.",
+      "why": "'Learning foreign languages' is one activity, so the verb is singular. 'Languages' is the object of 'learning', not the subject of the sentence."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "With percentages and fractions, make the verb agree with the noun after 'of'. With 'the proportion of' and 'the percentage of', the main noun is the figure itself, so the verb is singular.",
+      "example": "In 2010, 35% of the electricity was produced by wind, while 65% of homes were heated by gas."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "Long subjects show range, but they hide the main noun. When you check your essay, underline the main noun of each subject and make sure the verb agrees with it, especially after 'one of' and phrases with 'of'.",
+      "example": "The rapid growth of online shopping has forced many small shops in town centres to close."
+    },
+    {
+      "where": "letter",
+      "tip": "Complaint letters often list problems with 'there is / there are'. Check the noun after the verb each time, and remember that 'each' and 'every' take a singular verb.",
+      "example": "There are several problems with the flat: every window in the living room lets in cold air, and there is a leak under the kitchen sink."
+    },
+    {
+      "where": "speaking",
+      "tip": "In fast speech the third-person -s is easy to drop. When you describe family and friends, listen for it, and say 'there are' before plural nouns even when you are speaking quickly.",
+      "example": "My best friend lives just round the corner, and there are a couple of cafés where we usually meet."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "My brother ____ in a bank in the city centre.",
+      "options": [
+        "works",
+        "work",
+        "working",
+        "are working"
+      ],
+      "answer": 0,
+      "explanation": "'My brother' is a singular subject (he), so the present simple verb takes -s: works. 'Work' and 'are working' need a plural subject such as 'my brothers', and 'working' on its own is not a complete verb."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-02",
+      "prompt": "Diet and exercise ____ both important for staying healthy.",
+      "hint": "(be)",
+      "answers": [
+        "are"
+      ],
+      "explanation": "Two subjects joined by 'and' (diet + exercise) make a plural subject, so the verb is plural: are. The word 'both' confirms that there are two things."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-03",
+      "prompt": "There ____ a lot of tourists in the old town every summer.",
+      "options": [
+        "is",
+        "are",
+        "has",
+        "have"
+      ],
+      "answer": 1,
+      "explanation": "After 'there', the verb agrees with the noun that follows. With 'a lot of', look at the noun after it: 'tourists' is plural, so the verb is 'are'. To say that something exists we use 'there is / there are', not 'there has / there have'."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-04",
+      "prompt": "Every student in our class now ____ a laptop provided by the school.",
+      "hint": "(have)",
+      "answers": [
+        "has",
+        "has got"
+      ],
+      "explanation": "'Every' is followed by a singular noun and a singular verb, even though it describes the whole class. 'Every student' is like 'he' or 'she', so the verb is 'has' (or 'has got')."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-05",
+      "segments": [
+        "Near my flat,",
+        "there is",
+        "two small parks",
+        "and a sports centre."
+      ],
+      "errorIndex": 1,
+      "correction": "there are",
+      "explanation": "After 'there', the verb agrees with the noun that follows. 'Two small parks' is plural, so it must be 'there are'. In a list, the verb normally agrees with the first item, and here that item is plural."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-06",
+      "prompt": "Almost everyone in my office ____ to work by bus every day, so the car park is always nearly empty.",
+      "hint": "(travel)",
+      "answers": [
+        "travels"
+      ],
+      "explanation": "'Every day' and 'always' show a regular habit, so the verb is present simple. 'Everyone' is grammatically singular, like the other words ending in -one, -body and -thing, so the verb takes -s: travels. 'Almost' does not change this."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-07",
+      "prompt": "The quality of the roads in rural areas ____ improved a great deal since 2015.",
+      "options": [
+        "have",
+        "are",
+        "has",
+        "were"
+      ],
+      "answer": 2,
+      "explanation": "The main noun of the subject is 'quality'; 'roads' and 'areas' are only part of the description. 'Quality' is singular, and 'since 2015' needs the present perfect, so the answer is 'has'."
+    },
+    {
+      "kind": "order",
+      "id": "ex-08",
+      "prompt": "Put the words in order to make one sentence.",
+      "tokens": [
+        "One",
+        "of",
+        "the biggest",
+        "problems",
+        "in my city",
+        "is",
+        "air pollution."
+      ],
+      "explanation": "'One of the biggest problems in my city is air pollution.' The subject is 'one', not 'problems', so the verb is singular. The pattern is: one of + the + superlative + plural noun + singular verb."
+    },
+    {
+      "kind": "match",
+      "id": "ex-09",
+      "prompt": "Match each correct sentence with the rule it shows.",
+      "pairs": [
+        [
+          "Every room has a desk and a lamp.",
+          "each / every + singular noun: singular verb"
+        ],
+        [
+          "There are three cafés on the campus.",
+          "after 'there', the verb agrees with the noun that follows"
+        ],
+        [
+          "The cost of textbooks is rising.",
+          "in a long subject, the main noun decides the verb"
+        ],
+        [
+          "Forty per cent of the land is farmed.",
+          "with a percentage, the verb agrees with the noun after 'of'"
+        ],
+        [
+          "The police are questioning two men.",
+          "a group noun that always takes a plural verb"
+        ],
+        [
+          "Cycling to work is good for your health.",
+          "an -ing subject takes a singular verb"
+        ]
+      ],
+      "explanation": "'Every room' is singular, so 'has'. 'Cafés' follows 'there', so 'are'. 'Cost' is the main noun, not 'textbooks', so 'is'. 'Land' follows 'of' in a percentage, so 'is'. 'The police' is always plural, so 'are'. 'Cycling to work' is one activity, so 'is'."
+    },
+    {
+      "kind": "order",
+      "id": "ex-10",
+      "prompt": "Put the words in order to make one sentence.",
+      "tokens": [
+        "There",
+        "have been",
+        "several",
+        "important changes",
+        "to the town centre",
+        "since 2015."
+      ],
+      "explanation": "'There have been several important changes to the town centre since 2015.' After 'there', the verb agrees with the noun that follows: 'changes' is plural, so 'have been'. With a singular noun it would be 'there has been a change'. This pattern is very useful for describing maps in Task 1."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-11",
+      "prompt": "Choose the correct pair of verbs: 'In 2022, a quarter of the money ____ spent on advertising, and two-thirds of the workers ____ under 30.'",
+      "options": [
+        "was / were",
+        "were / was",
+        "was / was",
+        "were / were"
+      ],
+      "answer": 0,
+      "explanation": "With fractions and percentages, the verb agrees with the noun after 'of'. 'Money' is uncountable, so 'a quarter of the money was spent'; 'workers' is plural, so 'two-thirds of the workers were under 30'."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-12",
+      "segments": [
+        "Each of the hotel rooms",
+        "has",
+        "a private bathroom,",
+        "and all of them",
+        "have",
+        "a sea view."
+      ],
+      "errorIndex": -1,
+      "explanation": "There is no error. 'Each of the hotel rooms' takes a singular verb because the subject is 'each', so 'has' is right. 'All of them' refers to the whole group, so the plural 'have' is right too."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-13",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "The proportion of young people who owns a car have fallen since 2010.",
+        "The proportion of young people who own a car have fallen since 2010.",
+        "The proportion of young people who owns a car has fallen since 2010.",
+        "The proportion of young people who own a car has fallen since 2010."
+      ],
+      "answer": 3,
+      "explanation": "The main noun of the subject is 'proportion', which is one figure, so the main verb is singular: has fallen. Inside the relative clause, 'who' refers to 'young people', which is plural, so the verb there is 'own', not 'owns'."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-14",
+      "segments": [
+        "The main reason",
+        "why so many families",
+        "are moving",
+        "to the suburbs",
+        "are",
+        "the high cost of housing."
+      ],
+      "errorIndex": 4,
+      "correction": "is",
+      "explanation": "The subject of the main verb is 'the main reason', which is singular, so the verb must be 'is'. 'Are moving' is correct because it belongs to the clause 'why so many families are moving', where the subject is the plural 'families'."
+    }
+  ]
+}

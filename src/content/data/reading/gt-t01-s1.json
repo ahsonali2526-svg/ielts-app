@@ -1,0 +1,236 @@
+{
+  "kind": "reading",
+  "id": "gt-t01-s1",
+  "module": "general",
+  "test": 1,
+  "part": 1,
+  "title": "Evening courses and a new pool timetable",
+  "blurb": "Choose between five evening courses at a community centre, then check the new opening hours and rules at a local swimming pool.",
+  "topic": "lifestyle",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Evening Courses at Elmfield Community Centre: Autumn Term",
+      "format": "advert",
+      "paragraphs": [
+        {
+          "text": "Learn something new this autumn. All five courses below start in the week beginning 14 September. Unless the description says otherwise, courses are open to anyone aged 16 or over and the fee must be paid in full when you book. Book online or at reception, which is open until 8.00 pm on weekdays."
+        },
+        {
+          "text": "Course A: Spanish for Beginners. Mondays, 6.30-8.00 pm. Ten weeks. £95. Tutor: Carlos Mendes."
+        },
+        {
+          "text": "For people who know no Spanish at all. No homework is set, but you will need the coursebook (£18 from reception), which is not covered by the fee. In the final week the class meets at Casa Luz, a restaurant in the town centre, to practise ordering a meal. Learners who complete the course can move on to 'Spanish: Next Steps' in January."
+        },
+        {
+          "text": "Course B: Pottery by Hand. Tuesdays, 7.00-9.00 pm. Eight weeks. £120. Tutor: Amara Okafor."
+        },
+        {
+          "text": "Make bowls, mugs and tiles without using a wheel. Clay, glazes, tools and aprons are all supplied, and there is no extra charge for firing your work. Only eight places are available. Former learners are welcome to take the course again, as the projects change every term."
+        },
+        {
+          "text": "Course C: Evening Yoga. Wednesdays, 6.00-7.15 pm. Every week until 16 December. Tutor: Priya Nair."
+        },
+        {
+          "text": "Suitable for all levels of experience. There is no need to book: simply pay £7 at the door each time you come. Mats are not supplied, so please bring your own. On fine evenings early in the term, the class may be held in the centre's garden."
+        },
+        {
+          "text": "Course D: Digital Photography. Thursdays, 7.00-9.00 pm. Six weeks. £80 (this may be paid in two instalments of £40). Tutor: Li Wei."
+        },
+        {
+          "text": "Learn how to control light, focus and composition. A phone camera is not suitable for this course. If you do not own a camera, the tutor has three to lend: please ask when you book. Each week you will be given a short assignment to complete in your own time, and your pictures will be discussed at the next class."
+        },
+        {
+          "text": "Course E: World Kitchen. Fridays, 6.30-9.00 pm. Five weeks. £110. Tutor: Tomasz Nowak."
+        },
+        {
+          "text": "Cook a different dish each week, from Thai curry to Moroccan tagine, then sit down and eat together in the centre's cafe. Ingredients are not included in the fee: a single charge of £30 is collected at the first class. Because sharp knives and hot ovens are used, learners must be at least 18. The course will be repeated, with the same recipes, in the spring term."
+        },
+        {
+          "text": "Cancellations: you will receive a full refund if you cancel at least seven days before your course begins. After that, fees are returned only if the centre cancels the course."
+        }
+      ]
+    },
+    {
+      "title": "Tasman Road Swimming Pool: New Timetable and Pool Rules",
+      "format": "notice",
+      "paragraphs": [
+        {
+          "text": "From Monday 2 March a new timetable will apply at Tasman Road Swimming Pool. The changes follow our January customer survey, in which the most common request was for more family time at weekends. Some pool rules are also changing, so please read this notice carefully."
+        },
+        {
+          "text": "New timetable"
+        },
+        {
+          "text": "Early lane swimming: Monday to Friday, 6.00-8.30 am (previously from 6.30 am). For swimmers aged 16 and over only."
+        },
+        {
+          "text": "Public swimming: Monday to Friday, 12.00-4.00 pm and 6.00-9.00 pm; Saturday and Sunday, 1.00-5.30 pm. Last admission is 45 minutes before the end of each session."
+        },
+        {
+          "text": "Family swim: Saturday and Sunday, 9.00 am-12.30 pm. Adults are admitted to this session only if they are accompanying a child."
+        },
+        {
+          "text": "Aqua-fitness: Tuesday and Thursday, 9.30-10.15 am. The class is limited to 25 people, so places must be reserved at reception or by phone. Bookings open seven days before each class."
+        },
+        {
+          "text": "On weekdays the pool is closed to the public between 4.00 and 6.00 pm, when it is used by local schools and the swimming club."
+        },
+        {
+          "text": "Pool rules"
+        },
+        {
+          "text": "Supervision: Children under eight must be accompanied in the water by someone aged 16 or over. One person may look after no more than two children of this age."
+        },
+        {
+          "text": "Swimming caps: Caps are no longer compulsory, although long hair must be tied back."
+        },
+        {
+          "text": "Lockers: The lockers now take a $2 coin, which is returned when you collect your things. Staff at reception can give change. We cannot accept responsibility for belongings left in the changing rooms."
+        },
+        {
+          "text": "Photography: Taking photographs or video is not allowed anywhere in the building without written permission from the duty manager."
+        },
+        {
+          "text": "Hygiene: Please shower before entering the water and do not wear outdoor shoes at the poolside."
+        },
+        {
+          "text": "Prices and passes: Admission prices are unchanged. Ten-swim passes bought before 2 March remain valid and may be used at any public or lane swimming session."
+        },
+        {
+          "text": "If you have any questions about these changes, please speak to a member of staff."
+        },
+        {
+          "text": "Mere Tamihana, Pool Manager"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-features",
+      "instructions": "Look at the descriptions of the five evening courses, A-E, in the first text. For which course are the following statements true? Choose the correct letter, A-E. You may use any letter more than once.",
+      "optionsTitle": "List of Courses",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Spanish for Beginners" },
+        { "key": "B", "text": "Pottery by Hand" },
+        { "key": "C", "text": "Evening Yoga" },
+        { "key": "D", "text": "Digital Photography" },
+        { "key": "E", "text": "World Kitchen" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Learners can pay for one class at a time.",
+          "answer": ["C"],
+          "explanation": "Course C is the only one where you 'simply pay £7 at the door each time you come', so you pay class by class and never for a whole term. Course D is the trap: its fee can be split into 'two instalments of £40', but that is still the full course fee in two halves, not a payment for each class. Course E's £30 for ingredients is a single extra charge, not a weekly one.",
+          "evidence": "simply pay £7 at the door each time you come"
+        },
+        {
+          "n": 2,
+          "prompt": "One class is held in a place that is not part of the community centre.",
+          "answer": ["A"],
+          "explanation": "In Course A, the final-week class 'meets at Casa Luz, a restaurant in the town centre', so that lesson is held away from the community centre. Do not be caught by Course C (the centre's garden) or Course E (the centre's cafe): the word 'centre's' tells you that both of those places belong to the centre itself.",
+          "evidence": "In the final week the class meets at Casa Luz, a restaurant in the town centre"
+        },
+        {
+          "n": 3,
+          "prompt": "This course has a higher minimum age than the others.",
+          "answer": ["E"],
+          "explanation": "The introduction gives the normal rule: courses are open to anyone aged 16 or over 'unless the description says otherwise'. Course E is the exception, because knives and ovens are used and 'learners must be at least 18'. No other course description changes the age rule; Course C's 'all levels' is about experience, not age.",
+          "evidence": "learners must be at least 18"
+        },
+        {
+          "n": 4,
+          "prompt": "You should say when you book if you need to borrow equipment.",
+          "answer": ["D"],
+          "explanation": "Course D says that if you have no camera, 'the tutor has three to lend: please ask when you book'. 'Lend' matches 'borrow' and 'ask when you book' matches 'say when you book'. In Course B the tools are simply supplied to everybody, so there is nothing to request, and in Course C mats are not supplied at all.",
+          "evidence": "the tutor has three to lend: please ask when you book"
+        },
+        {
+          "n": 5,
+          "prompt": "The fee covers all the materials you will use.",
+          "answer": ["B"],
+          "explanation": "Course B lists clay, glazes, tools and aprons as 'all supplied' and adds that firing costs nothing extra, so the £120 covers every material. The near misses are Course A, where the £18 coursebook 'is not covered by the fee', and Course E, where ingredients 'are not included in the fee'.",
+          "evidence": "Clay, glazes, tools and aprons are all supplied, and there is no extra charge for firing your work."
+        },
+        {
+          "n": 6,
+          "prompt": "There is a follow-up course for people who finish this one.",
+          "answer": ["A"],
+          "explanation": "Course A ends by saying that learners who complete it 'can move on to' a second Spanish course in January, which is a follow-up at the next level. Course B (former learners may 'take the course again') and Course E (the course 'will be repeated, with the same recipes') only offer the same course a second time, not a next step.",
+          "evidence": "Learners who complete the course can move on to 'Spanish: Next Steps' in January."
+        },
+        {
+          "n": 7,
+          "prompt": "Learners are given practice tasks to do between classes.",
+          "answer": ["D"],
+          "explanation": "In Course D you get 'a short assignment to complete in your own time' every week, and the pictures are discussed 'at the next class', so the work is done between classes. Course A says the opposite: 'No homework is set'. Its restaurant visit is practice too, but it happens during a class, not between classes.",
+          "evidence": "Each week you will be given a short assignment to complete in your own time"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text, the notice from Tasman Road Swimming Pool? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "In the survey, more people asked for extra early-morning sessions than for anything else.",
+          "answer": ["FALSE"],
+          "explanation": "The opening paragraph says the request made most often in the survey was for 'more family time at weekends'. If family time was the most common request, early-morning sessions cannot have been, so the statement contradicts the notice. The earlier start for lane swimming makes the statement tempting, but it was not the top request.",
+          "evidence": "the most common request was for more family time at weekends"
+        },
+        {
+          "n": 9,
+          "prompt": "Lane swimmers will be able to start half an hour earlier than they could before.",
+          "answer": ["TRUE"],
+          "explanation": "Early lane swimming now begins at 6.00 am, and the words in brackets tell you it was 'previously from 6.30 am'. From 6.30 back to 6.00 is thirty minutes, so the statement agrees with the notice. You have to work out the half hour yourself: the notice gives the two times but not the difference.",
+          "evidence": "Monday to Friday, 6.00-8.30 am (previously from 6.30 am)"
+        },
+        {
+          "n": 10,
+          "prompt": "It costs more to attend the aqua-fitness class than a public swimming session.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The notice explains how to reserve a place at aqua-fitness (at reception or by phone) and, near the end, says that admission prices are unchanged. It never gives the price of the class or compares it with the price of a public swim, so we cannot tell whether it costs more, less or the same."
+        },
+        {
+          "n": 11,
+          "prompt": "A child of seven may be supervised in the water by a 16-year-old.",
+          "answer": ["TRUE"],
+          "explanation": "Under 'Supervision', the rule is that under-eights must have 'someone aged 16 or over' with them in the water. A seven-year-old is under eight and a 16-year-old meets the age rule, so this is allowed. Many readers expect the helper to be an adult of 18, but the notice does not ask for that.",
+          "evidence": "Children under eight must be accompanied in the water by someone aged 16 or over."
+        },
+        {
+          "n": 12,
+          "prompt": "Swimmers with long hair are required to wear a cap.",
+          "answer": ["FALSE"],
+          "explanation": "The notice says 'Caps are no longer compulsory', and that is true for every swimmer. People with long hair only have to tie it back; nobody is told to wear a cap. The statement mixes the two halves of the sentence and so says the opposite of the notice.",
+          "evidence": "Caps are no longer compulsory, although long hair must be tied back."
+        },
+        {
+          "n": 13,
+          "prompt": "Reception staff will look after valuable items for swimmers.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The 'Lockers' rule says that reception staff can give change and that the pool is not responsible for belongings left in the changing rooms. Nothing is said about whether staff will, or will not, keep valuables for you at reception, so there is no information on this."
+        },
+        {
+          "n": 14,
+          "prompt": "Ten-swim passes bought before the new timetable starts can still be used.",
+          "answer": ["TRUE"],
+          "explanation": "The new timetable starts on 2 March, and the last rule says passes 'bought before 2 March remain valid' and may be used at public or lane swimming sessions. 'Remain valid' is paraphrased in the statement as 'can still be used'.",
+          "evidence": "Ten-swim passes bought before 2 March remain valid"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "instalments", "meaning": "Smaller payments that together make up the full price of something, paid at different times." },
+    { "term": "glazes", "meaning": "Liquid coatings put on pottery to give it colour and a hard, shiny surface." },
+    { "term": "firing", "meaning": "Baking clay objects in a very hot oven so that they become hard." },
+    { "term": "lane swimming", "meaning": "A session in which the pool is divided into narrow lanes for people who want to swim lengths without stopping." }
+  ]
+}

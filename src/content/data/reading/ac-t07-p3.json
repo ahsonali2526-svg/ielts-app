@@ -1,0 +1,211 @@
+{
+  "kind": "reading",
+  "id": "ac-t07-p3",
+  "module": "academic",
+  "test": 7,
+  "part": 3,
+  "title": "Running on Empty?",
+  "blurb": "Does self-control really run out like fuel in a tank? A critical look at how a celebrated psychological theory rose, spread and then failed its toughest tests.",
+  "topic": "psychology",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Running on Empty?",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few ideas from psychology have travelled beyond the laboratory as successfully as the claim that self-control behaves like a fuel. On this view, every act of restraint, whether declining dessert or holding back an angry reply, draws on a single reserve of mental energy. Use too much of it and the reserve runs low, leaving us less able to resist the next temptation. The idea has an obvious appeal, since it seems to match the familiar experience of abandoning every good intention after a demanding day. Over the past decade, however, the evidence for it has weakened so dramatically that many researchers now doubt whether the effect exists at all. The story of how that happened is, I would argue, more instructive than the theory itself."
+        },
+        {
+          "label": "B",
+          "text": "The theory gained its scientific credentials in 1998, when a team in Ohio published what became one of the most cited experiments in social psychology. Volunteers who had skipped a meal sat in a room smelling of freshly baked chocolate chip cookies. Some were allowed to eat them; others had to make do with raw radishes. Everyone was then given geometric puzzles which, unknown to them, had no solution. Those who had resisted the chocolate gave up after roughly eight minutes, less than half as long as those who had eaten it. The researchers named the phenomenon 'ego depletion', a nod to Freud's notion that the self runs on limited energy, and a steady stream of later studies appeared to confirm that one act of self-control impairs the next, whether it involved suppressing emotions, making difficult choices or sustaining concentration."
+        },
+        {
+          "label": "C",
+          "text": "By 2007 the theory seemed to have a physical basis. In several experiments, participants who drank lemonade sweetened with sugar recovered their self-control after a demanding task, whereas those given an artificially sweetened version did not. Glucose, it was proposed, was the fuel itself. It was this claim, more than anything else, that made the theory irresistible to journalists and to the authors of self-help books, because it appeared to turn a metaphor into biology. Unfortunately, the biology was never persuasive. The brain consumes energy at a remarkably steady rate, and the extra glucose burned by a few minutes of hard thinking is trivial. More awkwardly, later studies found that merely rinsing the mouth with a sugary liquid and spitting it out produced a similar improvement, far too quickly for any sugar to have been digested. Whatever the sugar was doing, it was not refilling a tank."
+        },
+        {
+          "label": "D",
+          "text": "A more serious blow came from attempts to reproduce the basic finding. A 2010 review had combined nearly 200 tests of ego depletion and reported a substantial effect, but critics noted that journals favour striking positive results, while studies that find nothing tend to remain unpublished. Once statistical corrections for this bias were made, the estimated effect shrank dramatically, in some analyses almost to zero. In 2016, 23 laboratories in several countries ran an identical computer-based depletion experiment, having agreed their methods and analyses in advance. With more than 2,000 participants in total, they found an effect so small that it was practically indistinguishable from none at all. A second collaborative project, published in 2021 and designed partly by supporters of the theory, detected at most a very slight effect."
+        },
+        {
+          "label": "E",
+          "text": "Defenders of ego depletion have replied that the replication projects relied on tasks that were too brief or too mild to tire anyone, and the objection deserves to be taken seriously: a weak manipulation can hardly be expected to produce a strong effect. Yet the argument cuts both ways. If depletion emerges only under conditions that nobody can specify in advance, it can scarcely be the robust, everyday phenomenon described in popular books. Nor does the theory's decline imply that mental fatigue is an illusion. People plainly do feel drained after long periods of concentration, and their performance can suffer. What has been undermined is one explanation of that experience: the idea that self-control consumes a measurable resource which runs down predictably."
+        },
+        {
+          "label": "F",
+          "text": "Two alternative accounts now attract growing support. The first holds that effort alters our motivation rather than emptying a store: after working hard at an unwelcome task, our attention shifts towards rewards and rest, so we become less willing, rather than less able, to carry on. The second treats the sensation of effort as a signal, rather like boredom, indicating that our time might be better spent elsewhere. Both accounts are strengthened by a 2010 study showing that people's beliefs about willpower influenced how they performed. Participants who agreed that strenuous mental activity uses up our resources showed the classic depletion pattern; those who believed that effort can be energising showed little or none. A fuel tank does not empty faster because its owner expects it to."
+        },
+        {
+          "label": "G",
+          "text": "It would be wrong, in my view, to treat this episode simply as an embarrassment for psychology. The researchers who proposed ego depletion were not careless by the standards of their day; the fault lay largely with practices, such as small samples and selective publication, that were widespread across the discipline. The theory's decline is, if anything, evidence that science can correct itself, however slowly. The lesson for the rest of us is more practical. When we tell ourselves that our willpower is used up, we may be offering ourselves a convenient excuse rather than an accurate report. It would be equally mistaken to declare self-control limitless. But to regard it as a judgement about what matters most at a given moment seems both closer to the evidence and considerably more useful."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What does the writer suggest in the first paragraph?",
+          "choices": [
+            "The idea that self-control is a fuel became popular because the evidence for it was strong.",
+            "The way in which the theory came to be doubted offers more valuable lessons than the theory does.",
+            "Most psychologists are now certain that the effect described by the theory does not exist.",
+            "People's everyday experience proves that self-control depends on a store of energy."
+          ],
+          "answer": ["B"],
+          "explanation": "The last sentence of paragraph A gives the writer's position: the story of how the theory lost support is 'more instructive than the theory itself'. 'More instructive' is paraphrased as 'offers more valuable lessons'. Option C goes too far, because the passage says only that 'many researchers now doubt' whether the effect exists, and option D overstates the point that the idea 'seems to match' ordinary experience.",
+          "evidence": "The story of how that happened is, I would argue, more instructive than the theory itself."
+        },
+        {
+          "n": 2,
+          "prompt": "The writer mentions suppressing emotions, making difficult choices and sustaining concentration in order to illustrate",
+          "choices": [
+            "the weaknesses in the design of the original experiment.",
+            "the tasks that the volunteers in the 1998 study were asked to perform.",
+            "the activities that use up mental energy most quickly.",
+            "the wide range of situations to which the finding seemed to apply."
+          ],
+          "answer": ["D"],
+          "explanation": "At the end of paragraph B, these three activities are examples from the 'steady stream of later studies' that seemed to show that 'one act of self-control impairs the next'. Listing such different activities shows how broadly the effect appeared to apply. Option B is the trap: the 1998 volunteers resisted chocolate and then worked on puzzles, so these were not their tasks.",
+          "evidence": "a steady stream of later studies appeared to confirm that one act of self-control impairs the next, whether it involved suppressing emotions, making difficult choices or sustaining concentration"
+        },
+        {
+          "n": 3,
+          "prompt": "What does the writer conclude from the studies in which participants rinsed their mouths with a sugary liquid?",
+          "choices": [
+            "Sugar influences self-control in some way other than by supplying energy.",
+            "Sugar has no genuine effect on people's ability to control themselves.",
+            "Artificial sweeteners are just as effective as sugar.",
+            "The brain needs more glucose during mental effort than was previously thought."
+          ],
+          "answer": ["A"],
+          "explanation": "Paragraph C reports that rinsing and spitting out sugar still produced 'a similar improvement', too fast for digestion, and the writer concludes that 'whatever the sugar was doing, it was not refilling a tank'. In other words, sugar had an effect, but not by acting as fuel. Option B is wrong because the improvement shows sugar did do something, and option D contradicts the writer's point that the extra glucose used is 'trivial'.",
+          "evidence": "Whatever the sugar was doing, it was not refilling a tank."
+        },
+        {
+          "n": 4,
+          "prompt": "How does the writer respond to the criticism that the replication projects did not use sufficiently tiring tasks?",
+          "choices": [
+            "The writer rejects it as an excuse that does not deserve serious attention.",
+            "The writer accepts that it proves the replication projects were badly designed.",
+            "The writer finds it reasonable but believes it weakens the theory in another respect.",
+            "The writer concludes that future studies will need to use more demanding tasks."
+          ],
+          "answer": ["C"],
+          "explanation": "In paragraph E the writer says the objection 'deserves to be taken seriously' but then adds that 'the argument cuts both ways': if depletion appears only in special conditions, it cannot be the 'robust, everyday phenomenon' of popular books. Option A is the opposite of 'taken seriously', and option D sounds sensible but is never suggested by the writer.",
+          "evidence": "the objection deserves to be taken seriously: a weak manipulation can hardly be expected to produce a strong effect. Yet the argument cuts both ways."
+        },
+        {
+          "n": 5,
+          "prompt": "Why does the writer say 'A fuel tank does not empty faster because its owner expects it to'?",
+          "choices": [
+            "to question how reliable the 2010 study of beliefs about willpower was",
+            "to point out that the findings about beliefs are hard to reconcile with the idea of a limited resource",
+            "to suggest that most people's beliefs about their own willpower are inaccurate",
+            "to show that the motivational account is more convincing than the account based on signals"
+          ],
+          "answer": ["B"],
+          "explanation": "The sentence comes straight after the finding that only people who believed effort 'uses up our resources' showed depletion. A real store of energy would not depend on what someone believes, so the result does not fit the fuel idea. Option A is wrong because the writer uses the study as evidence, not as a target, and option D contradicts the statement that 'both accounts' are strengthened.",
+          "evidence": "those who believed that effort can be energising showed little or none. A fuel tank does not empty faster because its owner expects it to."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the views of the writer in the passage? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "The glucose explanation was the main reason why the theory became so appealing to the media and popular writers.",
+          "answer": ["YES"],
+          "explanation": "Paragraph C says the glucose claim, 'more than anything else', made the theory 'irresistible to journalists and to the authors of self-help books'. 'More than anything else' matches 'the main reason', 'irresistible' matches 'so appealing', and journalists and self-help authors are 'the media and popular writers'. The intuitive appeal mentioned in paragraph A does not change this, because the writer ranks the glucose claim above everything else.",
+          "evidence": "It was this claim, more than anything else, that made the theory irresistible to journalists and to the authors of self-help books"
+        },
+        {
+          "n": 7,
+          "prompt": "Researchers should be required to publish the results of all their studies, including unsuccessful ones.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph D explains that studies which find nothing 'tend to remain unpublished', and paragraph G lists 'selective publication' among the practices that caused problems. However, the writer never says what should be done about it, so we cannot tell whether the writer thinks publication of every study should be compulsory."
+        },
+        {
+          "n": 8,
+          "prompt": "The decline of the ego depletion theory suggests that the tiredness people feel after concentrating hard is imaginary.",
+          "answer": ["NO"],
+          "explanation": "Paragraph E states that the theory's decline does not 'imply that mental fatigue is an illusion', and adds that people 'plainly do feel drained' after concentrating for a long time. 'Imaginary' is a paraphrase of 'an illusion', so the statement contradicts the writer.",
+          "evidence": "Nor does the theory's decline imply that mental fatigue is an illusion."
+        },
+        {
+          "n": 9,
+          "prompt": "The researchers who first proposed ego depletion were less careful than most psychologists working at that time.",
+          "answer": ["NO"],
+          "explanation": "In paragraph G the writer says the original researchers 'were not careless by the standards of their day' and blames practices that were 'widespread across the discipline'. This means they were no less careful than other psychologists of the time, so the statement contradicts the writer's view.",
+          "evidence": "The researchers who proposed ego depletion were not careless by the standards of their day; the fault lay largely with practices, such as small samples and selective publication, that were widespread across the discipline."
+        },
+        {
+          "n": 10,
+          "prompt": "It is more helpful to think of self-control as a decision about priorities than as a limited supply of energy.",
+          "answer": ["YES"],
+          "explanation": "The final sentence of the passage recommends regarding self-control as 'a judgement about what matters most at a given moment', which the writer finds 'considerably more useful'. 'A judgement about what matters most' is paraphrased as 'a decision about priorities'. Do not be put off by the previous sentence: the writer rejects the idea that self-control is limitless, but that does not change this preference.",
+          "evidence": "But to regard it as a judgement about what matters most at a given moment seems both closer to the evidence and considerably more useful."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-sentence-endings",
+      "instructions": "Complete each sentence with the correct ending, A-G, below.",
+      "options": [
+        { "key": "A", "text": "appeared to show that the effects of earlier effort could be reversed by sugar." },
+        { "key": "B", "text": "demonstrated that expectations about willpower can affect performance." },
+        { "key": "C", "text": "found almost no sign of the effect that it had set out to test." },
+        { "key": "D", "text": "showed that rinsing the mouth with sugar is as effective as swallowing it." },
+        { "key": "E", "text": "suggested that resisting one temptation made people quicker to abandon a later task." },
+        { "key": "F", "text": "was criticised for failing to agree its methods before collecting data." },
+        { "key": "G", "text": "reported a large effect that may have been inflated by the way results are published." }
+      ],
+      "items": [
+        {
+          "n": 11,
+          "prompt": "The 1998 experiment in which some hungry volunteers had to eat radishes",
+          "answer": ["E"],
+          "explanation": "Paragraph B describes volunteers who resisted chocolate and then 'gave up after roughly eight minutes' on impossible puzzles, much sooner than those who ate it. Resisting the chocolate is 'resisting one temptation', and giving up on the puzzles is being 'quicker to abandon a later task'. Ending B describes a different study, the 2010 study of beliefs in paragraph F.",
+          "evidence": "Those who had resisted the chocolate gave up after roughly eight minutes, less than half as long as those who had eaten it."
+        },
+        {
+          "n": 12,
+          "prompt": "The experiments in which participants were given lemonade",
+          "answer": ["A"],
+          "explanation": "In paragraph C, people who drank lemonade sweetened with sugar 'recovered their self-control after a demanding task', which is what 'the effects of earlier effort could be reversed by sugar' means. Ending D is a trap: it refers to the later mouth-rinsing studies, not to the lemonade experiments, in which participants actually drank the sugar.",
+          "evidence": "participants who drank lemonade sweetened with sugar recovered their self-control after a demanding task, whereas those given an artificially sweetened version did not"
+        },
+        {
+          "n": 13,
+          "prompt": "The 2010 review of nearly 200 tests of ego depletion",
+          "answer": ["G"],
+          "explanation": "Paragraph D says the review 'reported a substantial effect', but critics pointed out that journals prefer positive results while studies that find nothing stay unpublished. When this bias was corrected for, the effect 'shrank dramatically', so the original figure may have been inflated by publication practices. 'Substantial' is paraphrased as 'large'.",
+          "evidence": "A 2010 review had combined nearly 200 tests of ego depletion and reported a substantial effect, but critics noted that journals favour striking positive results, while studies that find nothing tend to remain unpublished."
+        },
+        {
+          "n": 14,
+          "prompt": "The 2016 project carried out by 23 laboratories",
+          "answer": ["C"],
+          "explanation": "Paragraph D reports that the 2016 project found an effect 'practically indistinguishable from none at all', which means almost no sign of ego depletion. Ending F is the opposite of what the passage says, since the laboratories had 'agreed their methods and analyses in advance'.",
+          "evidence": "they found an effect so small that it was practically indistinguishable from none at all"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "glucose", "meaning": "a simple sugar that is the body's main source of energy" },
+    { "term": "replication", "meaning": "repeating an experiment to check whether the same result is obtained" },
+    { "term": "manipulation", "meaning": "(in an experiment) the condition that researchers deliberately change in order to measure its effect" }
+  ]
+}

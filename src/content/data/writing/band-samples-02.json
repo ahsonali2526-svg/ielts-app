@@ -1,0 +1,559 @@
+{
+  "kind": "band-samples",
+  "id": "band-samples-02",
+  "items": [
+    {
+      "id": "bs-02-1",
+      "task": "task2",
+      "topic": "transport",
+      "title": "Traffic congestion in large cities: causes and solutions",
+      "prompt": "In many large cities, traffic congestion has become so severe that a journey of just a few kilometres can take more than an hour at busy times of day.\n\nWhat are the main causes of this problem, and what measures could be taken to reduce it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "Nowadays, traffic jam is a very big problem in many big cities. Every day people spend a lot of time on the road and they feel stress and tired. In this essay I will discuss about the causes and solutions of this problem.\n\nThere are many causes for traffic jam. Firstly, the population of big cities is increase every year, because many people move from the villages to find a job. When there is more people, there is more cars. Secondly, the cars are more cheaper than before and every family want to have a car. Also, the public transport is not good, the buses are always late and crowded so people prefer to use their own car. In addition, traffic jam make a lot of pollution and this is very bad for people health, especially the childrens.\n\nTo solve this problem, the government should improve the public transport. For example they can buy more buses and build metro. If the public transport is good, people will leave their car at home. Another solution is the government should make the price of petrol more expensive, so people will not use car every day. Also people can use bicycle, it is good for health and for environment.\n\nIn conclusion, traffic jam is a big problem and it have many causes like the population and the cheap cars. I think the government and the people must work together to solve this problem, then the cities will be better place for live.",
+          "comments": {
+            "task": "Both parts of the question are addressed, but unevenly. Three relevant causes are given (population growth, cheaper cars, poor public transport); population growth and public transport each get a reason, but the point about cheaper cars is simply stated. The pollution sentence describes an effect of congestion, not a cause, so it is off the point. The solutions are listed rather than developed: the petrol price and bicycles get one sentence each, with no explanation of how they would reduce traffic. The conclusion repeats the causes but does not say which solution matters most.",
+            "coherence": "There is an introduction, a paragraph on causes, a paragraph on solutions and a conclusion, so the overall organisation is clear. Inside the paragraphs, linking is mechanical: 'Firstly', 'Secondly', 'Also', 'In addition', 'Another solution' and 'Also' simply add one point after another. Several sentences are joined with a comma where a full stop is needed ('is not good, the buses'; 'use bicycle, it is good'; 'this problem, then the cities'). Reference is basic but clear.",
+            "lexical": "The vocabulary is adequate for the topic but limited and repetitive: 'traffic jam' and 'big' appear four times each and 'problem' five times, and there is little topic language beyond 'public transport' and 'pollution'. Errors in word form and collocation are frequent ('feel stress and tired', 'discuss about', 'make the price of petrol more expensive', 'people health', 'childrens'), but they rarely hide the meaning. Spelling of common words is accurate.",
+            "grammar": "Some complex structures are formed correctly, notably the first conditional ('If the public transport is good, people will ...') and a clause of reason with 'because'. Errors are frequent, though: agreement ('there is more cars', 'every family want', 'traffic jam make', 'it have'), verb form ('is increase', 'for live'), a double comparative ('more cheaper') and missing or unnecessary articles ('build metro', 'use bicycle', 'better place', 'the public transport'). The message is still clear throughout."
+          },
+          "annotations": [
+            {
+              "quote": "Nowadays, traffic jam is a very big problem in many big cities.",
+              "type": "weakness",
+              "note": "A memorised opening that only repeats the topic. 'Traffic jam' is a countable noun, so it needs 'a' or a plural ('traffic jams'), and 'big' appears twice in one sentence. Start from a specific detail in the question instead.",
+              "fix": "In many large cities, traffic jams now turn a short journey into an hour-long ordeal at rush hour."
+            },
+            {
+              "quote": "In this essay I will discuss about the causes and solutions of this problem.",
+              "type": "weakness",
+              "note": "'Discuss' takes a direct object, so 'about' must go, and we speak of solutions 'to' a problem, not 'of' it. More importantly, the sentence only announces the topic. A stronger introduction previews the answer by naming the main causes and the solution you will recommend.",
+              "fix": "In my view, the main causes are the growing number of cars and poor public transport, and the most effective solution is to make buses and trains a real alternative to driving."
+            },
+            {
+              "quote": "When there is more people, there is more cars.",
+              "type": "weakness",
+              "note": "The logic is sound (more residents mean more vehicles), but both verbs must be plural because 'people' and 'cars' are plural. This agreement error returns several times in the essay, so check every 'there is / there are' when you proofread.",
+              "fix": "When there are more people, there are also more cars on the roads."
+            },
+            {
+              "quote": "the cars are more cheaper than before and every family want to have a car",
+              "type": "weakness",
+              "note": "Three slips in one line: 'cheaper' is already comparative, so 'more' must go; 'the' is not used for cars in general; and 'every family' takes a singular verb. 'One' avoids repeating 'a car'.",
+              "fix": "cars are cheaper than before and every family wants to have one"
+            },
+            {
+              "quote": "the public transport is not good, the buses are always late and crowded so people prefer to use their own car",
+              "type": "strength",
+              "note": "This is the best-developed cause in the essay: it states the problem, gives two concrete details (late, crowded) and shows the result with 'so'. It only needs a full stop or 'because' after 'not good', where two sentences are joined by a comma, and no 'the' before 'public transport' when it means transport in general."
+            },
+            {
+              "quote": "In addition, traffic jam make a lot of pollution and this is very bad for people health, especially the childrens.",
+              "type": "weakness",
+              "note": "This sentence describes an effect of congestion, not a cause, so it does not answer the question and weakens Task Response. It also has three errors: 'make' (makes), 'people health' (people's health) and 'childrens' (children). Replace it with another real cause.",
+              "fix": "In addition, most offices and schools start at the same time, so everyone is on the road during the same hour."
+            },
+            {
+              "quote": "If the public transport is good, people will leave their car at home.",
+              "type": "strength",
+              "note": "A correctly formed first conditional (only 'the' before 'public transport' is unnecessary) that links the solution directly to its result. This is the kind of reasoning the solution paragraph needs more of: one more sentence saying why good public transport persuades drivers (speed, cost) would develop it fully."
+            },
+            {
+              "quote": "Another solution is the government should make the price of petrol more expensive",
+              "type": "weakness",
+              "note": "Grammatically, 'Another solution is' needs 'that' or 'for ... to'. Lexically, a price becomes higher, not more expensive. The idea is also left undeveloped: how would it reduce traffic, and who would change their habits?",
+              "fix": "Another solution is for the government to raise the price of petrol, so that people think twice before using the car for short journeys."
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Traffic congestion has become a daily reality in large cities, and many commuters now spend hours in their cars every week. In my view, this problem is mainly caused by the rapid growth in car ownership and by poor urban planning, and it can only be reduced if governments make public transport more attractive than driving.\n\nThe most obvious cause is the huge amount of private cars on the roads. As people's incomes have risen, owning a car has become a symbol of success, and many families now have two or more vehicles. Moreover, many drivers travel alone, which means that each car carries only one person but takes the same space as a car with four passengers. Furthermore, many cities were designed before cars became common, so their narrow streets cannot cope with the volume of traffic. In addition, offices, schools and shops are often concentrated in the city centre, therefore everyone is travelling to the same area at the same time.\n\nTo solve this problem, the most effective measure is to invest in fast and reliable public transport. For example, when a new metro line opened in my home city, many office workers who had always drove to work started to take the train, because it was quicker and cheaper than sitting in traffic. Moreover, governments could introduce a charge for driving into the centre at peak hours, which would discourage unnecessary journeys. Building wider roads, on the other hand, is not a long-term solution, since it usually just encourage more people to drive.\n\nIn conclusion, congestion is the result of too many cars and cities that were not planned for them. Although there is no quick solution, better public transport combined with charges for drivers would make a real difference.",
+          "comments": {
+            "task": "Both parts of the question are answered and the position is clear from the introduction: car ownership and poor planning cause the problem, and better public transport is the main solution. Development is uneven. Car ownership is well explained, and the metro example shows a solution changing behaviour, but planning gets two quick sentences and the congestion charge is stated without saying how it would work. The introduction also says congestion 'can only be reduced' through public transport, yet the conclusion adds charges, so the position shifts slightly.",
+            "coherence": "The essay is logically organised, with causes and solutions in separate paragraphs and a conclusion that matches the introduction. Cohesive devices are over-used, however: the cause paragraph runs 'Moreover ... Furthermore ... In addition', and 'Moreover' returns straight after the metro example, so the new measure briefly looks like part of that example. Reference is generally effective ('this problem', 'which means that', 'planned for them'), and 'on the other hand' correctly signals the contrast with road building.",
+            "lexical": "There is a good range of topic vocabulary, mostly used appropriately: 'car ownership', 'urban planning', 'volume of traffic', 'peak hours', 'discourage unnecessary journeys', 'long-term solution'. Some choices are imprecise: 'amount' is used with a countable noun, 'takes the same space' needs 'up', 'charges for drivers' is vaguer than 'a congestion charge', and 'make a real difference' is a weak final claim. Spelling and word formation are accurate.",
+            "grammar": "A variety of complex structures is used: relative clauses, a 'when' time clause, passives ('were designed', 'were not planned') and a 'which' clause for consequence. Most sentences are error-free. Errors appear in the more ambitious ones: a wrong past participle ('had always drove'), 'therefore' used as a conjunction after a comma, and a missing third person -s ('it usually just encourage'). None of these makes the meaning unclear."
+          },
+          "annotations": [
+            {
+              "quote": "In my view, this problem is mainly caused by the rapid growth in car ownership and by poor urban planning",
+              "type": "strength",
+              "note": "A clear thesis that names both causes before the body begins, so the reader knows what the essay will cover. The rest of the sentence previews the main solution, which answers the second part of the question as well."
+            },
+            {
+              "quote": "the huge amount of private cars",
+              "type": "weakness",
+              "note": "'Amount' goes with uncountable nouns (an amount of traffic, of money). With a countable plural such as 'cars', use 'number'. It is a small imprecision, but an examiner notices it in the first sentence of a paragraph.",
+              "fix": "the sheer number of private cars"
+            },
+            {
+              "quote": "which means that each car carries only one person but takes the same space as a car with four passengers",
+              "type": "strength",
+              "note": "Genuine development: instead of just saying 'many people drive alone', the writer explains why that matters for road space. 'Which means that' is used accurately to draw the consequence; only the verb needs 'up' ('takes up the same space')."
+            },
+            {
+              "quote": "Furthermore, many cities were designed before cars became common",
+              "type": "weakness",
+              "note": "This is the third additive linker in a row ('Moreover', 'Furthermore', 'In addition'), so the paragraph reads like a list. It also shows the uneven development: the planning cause promised in the introduction gets two short sentences and no example.",
+              "fix": "Poor planning makes the situation worse. Many older cities were designed before cars became common, so their narrow streets cannot cope with today's volume of traffic."
+            },
+            {
+              "quote": "concentrated in the city centre, therefore everyone is travelling",
+              "type": "weakness",
+              "note": "'Therefore' is an adverb, not a conjunction, so it cannot join two clauses after a comma. Use 'so', or begin a new sentence with 'Therefore,'. The present simple also suits a daily routine better than the continuous.",
+              "fix": "concentrated in the city centre, so everyone travels"
+            },
+            {
+              "quote": "when a new metro line opened in my home city",
+              "type": "strength",
+              "note": "A specific, believable example from experience that shows the solution working: drivers changed their behaviour because the train was quicker and cheaper. This makes public transport the most convincing part of the essay."
+            },
+            {
+              "quote": "many office workers who had always drove to work",
+              "type": "weakness",
+              "note": "The past perfect needs the past participle: 'had driven', not 'had drove'. Slips like this tend to appear in the longest, most ambitious sentences of a band 6.5 essay; the structure itself is well chosen.",
+              "fix": "many office workers who had always driven to work"
+            },
+            {
+              "quote": "Moreover, governments could introduce a charge for driving into the centre at peak hours, which would discourage unnecessary journeys.",
+              "type": "weakness",
+              "note": "A good idea that is stated but not developed: there is no explanation of who would pay, why drivers would change their plans or what the money could be used for. Coming straight after the metro example, 'Moreover' also blurs the move to a second, separate solution; a phrase such as 'A second measure' marks it clearly.",
+              "fix": "A second measure would be a charge for driving into the centre at peak hours. Drivers who could travel at another time would do so, and the money raised could pay for more buses."
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Gridlock is now a familiar feature of many large cities, where commuters may lose the equivalent of several working days a year sitting in stationary traffic. In my view, the problem has two main roots: the way cities have grown and the artificially low cost of driving. Tackling it therefore requires both better alternatives to the car and a fairer price for road use.\n\nThe first cause is urban sprawl. As cities expand outwards, new housing is often built far from where people work, in suburbs that buses and trains do not reach. For residents of these areas, the car is not a luxury but a neccessity, and every morning tens of thousands of them converge on the same few routes into the centre. The second cause is that driving seems cheap to the person behind the wheel. A motorist pays for fuel, but not for the delay he or she imposes on everyone else, so there is little incentive to share a car, travel at a quieter time or leave it at home.\n\nIt follows that lasting solutions must address both supply and demand. On the supply side, governments should extend rail and bus networks to the outer suburbs and give buses dedicated lanes, so that public transport becomes faster than driving rather than merely cheaper. On the demand side, a charge for entering the centre at peak times would put a price on road space, and the revenue could fund those improvements. Building more roads, by contrast, tends to attract additional traffic until the new lanes are as crowded as the old ones.\n\nIn short, congestion arises when cities outgrow their transport systems and drivers do not pay the full cost of their journeys. Only measures that tackle both at once will bring more than temporary relief.",
+          "comments": {
+            "task": "All parts of the task are fully addressed with a clear, consistent position. Each cause is explained as a chain: sprawl puts homes beyond the reach of buses and trains, so cars converge on a few routes; drivers do not pay for the delay they cause, so they have no reason to change. The solutions answer those causes directly (extended networks and bus lanes, a peak-time charge), and road building is rejected with a reason. What it lacks is a concrete example of a scheme in action, which the question invites; one real case would make the argument even more persuasive.",
+            "coherence": "Information is sequenced logically and paragraphing is skilful: the introduction names two causes, the second paragraph explains them in the same order, and 'It follows that' turns them into criteria for the solutions. 'On the supply side' and 'On the demand side' organise the third paragraph more precisely than 'Firstly' and 'Secondly' could. Cohesion comes from reference and substitution ('these areas', 'those improvements', 'the old ones') rather than heavy linkers.",
+            "lexical": "Vocabulary is wide, precise and natural: 'gridlock', 'stationary traffic', 'urban sprawl', 'converge on', 'imposes on everyone else', 'dedicated lanes', 'put a price on road space', 'outgrow'. Collocations are accurate, and the essay never needs to repeat 'traffic jam' or 'problem' to carry the argument. The only slip is the spelling of 'neccessity' (necessity), which does not affect meaning.",
+            "grammar": "A wide range of structures is used flexibly and accurately: a 'not ... but' contrast, a defining relative clause ('that buses and trains do not reach'), 'would' for a proposal, 'so that' for purpose, an 'until' clause and the 'It follows that' frame. Punctuation, including the colon in the introduction, is well controlled. The sentences are free from grammatical error."
+          },
+          "annotations": [
+            {
+              "quote": "where commuters may lose the equivalent of several working days a year sitting in stationary traffic",
+              "type": "strength",
+              "note": "An opening that makes the problem concrete instead of relying on a general statement. 'May' hedges the claim sensibly, and 'stationary traffic' is a precise collocation."
+            },
+            {
+              "quote": "the problem has two main roots: the way cities have grown and the artificially low cost of driving",
+              "type": "strength",
+              "note": "The colon introduces the two causes neatly, and the next sentence links each one to a type of solution. The whole essay is mapped out in two sentences without any 'This essay will discuss' formula."
+            },
+            {
+              "quote": "the car is not a luxury but a neccessity",
+              "type": "weakness",
+              "note": "A strong 'not ... but' contrast spoilt only by a spelling slip: 'necessity' has one 'c' and a double 's'. At band 8, slips like this are expected to be rare, as they are here.",
+              "fix": "the car is not a luxury but a necessity"
+            },
+            {
+              "quote": "every morning tens of thousands of them converge on the same few routes into the centre",
+              "type": "strength",
+              "note": "This completes the chain of reasoning: sprawl forces people into cars, and the cars all head for the same roads. 'Converge on' is a precise verb that replaces a vague phrase such as 'go to the same place'."
+            },
+            {
+              "quote": "but not for the delay he or she imposes on everyone else",
+              "type": "strength",
+              "note": "The second cause is explained, not just named: drivers do not pay for the cost they create, so they have no reason to change. 'Impose a delay on someone' is an accurate, advanced collocation."
+            },
+            {
+              "quote": "It follows that lasting solutions must address both supply and demand.",
+              "type": "strength",
+              "note": "A cohesive bridge that turns the analysis of causes into the basis for the solutions. The reader can see why these measures were chosen, so the argument feels connected rather than listed."
+            },
+            {
+              "quote": "On the demand side, a charge for entering the centre at peak times would put a price on road space",
+              "type": "strength",
+              "note": "Compare the 6.5 essay, which mentions a charge in one undeveloped sentence. Here the charge answers the second cause (the hidden cost of driving), and its revenue pays for the first solution, so the ideas support each other."
+            },
+            {
+              "quote": "Building more roads, by contrast, tends to attract additional traffic",
+              "type": "strength",
+              "note": "The writer anticipates the most obvious solution and explains why it fails, which shows a fully worked-out position. 'Tends to' is a careful generalisation rather than an absolute claim."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: keep every sentence on the question. The 5.5 essay's sentence about pollution and health describes an effect of traffic, not a cause. For each point, ask 'Does this explain why the roads are crowded, or how to make them less crowded?' and cut anything that does not.",
+        "5.5 to 6.5: explain your solutions instead of listing them. Raising the petrol price and cycling each get one sentence in the 5.5 essay. The 6.5 essay shows a solution working through an example: a new metro line that persuaded office workers to leave their cars at home.",
+        "5.5 to 6.5: proofread for the errors that repeat and widen your topic words. Check plural agreement ('there are more cars', 'it has'), articles ('build a metro', 'use a bicycle') and comma splices, and vary repeated words: 'congestion' or 'heavy traffic' for 'traffic jam', 'large' or 'serious' for 'big', and 'the situation' or 'the issue' for 'this problem'.",
+        "6.5 to 8: develop every idea to the same depth. The 6.5 essay explains car ownership well but gives urban planning and the congestion charge a sentence or two each. The band 8 essay turns each cause into a chain of reasons and then makes each solution answer one of those causes.",
+        "6.5 to 8: let the logic link the paragraphs. Replace stacked linkers ('Moreover ... Furthermore ... In addition') with phrases that show the relationship ('It follows that', 'On the supply side', 'On the demand side', 'by contrast'), and check long sentences for slips such as 'had always drove' and 'it usually just encourage'."
+      ]
+    },
+    {
+      "id": "bs-02-2",
+      "task": "task2",
+      "topic": "work",
+      "title": "Working from home: do the advantages outweigh the disadvantages?",
+      "prompt": "Now that fast internet connections and video-calling software are widely available, many employees do their jobs from home for all or part of the working week instead of travelling to an office.\n\nDo the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "In recent years, the technology is developing very fast and many people are working from home instead of go to the office. This situation has both advantages and disadvantages, which I will discuss in this essay.\n\nOn the one hand, there are many advantages of working from home. The first advantage is that workers do not need to travel to the office, so they can save time and money. For example, my brother was spend two hours every day in the bus, but now he works from home and he have more time for his family. Another advantage is that people can work in comfortable place and they can wear what they want. Also, company can save money because they don't need big office.\n\nOn the other hand, working from home has also some disadvantages. First, some people feel lonely because they are alone in the house all day and they cannot talk with their colleagues. Second, it is difficult to concentrate at home, because there are many distractions like children, television and housework. My friend told me she always watch TV when she should work. Furthermore, nowadays many students also study online at home and they do not learn as good as in the classroom.\n\nIn conclusion, working from home has advantages and disadvantages. In my opinion the advantages are more than the disadvantages, because people can save time and money, but the companies must check their workers to make sure they are working hard.",
+          "comments": {
+            "task": "The essay discusses both sides but does not fully answer the question asked, which is whether the advantages outweigh the disadvantages. The introduction only promises to 'discuss' them, and the opinion appears for the first time in the conclusion, where a new point about checking workers weakens it. Some ideas are relevant and supported (the brother's commute, distractions at home), others are thin (a comfortable place, clothes), and the sentence about students studying online is not about employees at all.",
+            "coherence": "The four-paragraph structure is clear, with advantages and disadvantages in separate paragraphs. The linking, however, is a memorised sequence ('On the one hand', 'The first advantage', 'Another advantage', 'Also', 'On the other hand', 'First', 'Second', 'Furthermore') that numbers the points without showing how they relate or which matter most. Reference is sometimes faulty: in 'company can save money because they', the pronoun does not match its noun.",
+            "lexical": "The vocabulary is adequate for the topic but repetitive: 'advantage(s)' and 'disadvantages' appear ten times between them, and 'save time and money' is used twice. A few topic words are used well ('colleagues', 'distractions', 'concentrate'). Word choice is sometimes inaccurate ('the advantages are more than the disadvantages', 'check their workers', 'learn as good as'), but the meaning is always clear.",
+            "grammar": "Simple sentences are often correct, and there are attempts at complex ones with 'because', 'so' and 'when'. Errors are frequent, however: verb forms ('instead of go', 'was spend'), agreement ('he have', 'she always watch'), articles ('the technology is developing', 'in comfortable place', 'big office'), word order ('has also some disadvantages') and an adjective in place of an adverb ('as good as'). The errors rarely make the meaning unclear."
+          },
+          "annotations": [
+            {
+              "quote": "This situation has both advantages and disadvantages, which I will discuss in this essay.",
+              "type": "weakness",
+              "note": "The question asks whether the advantages outweigh the disadvantages, so the introduction must give an answer. This sentence only promises a discussion, and the writer's view does not appear until the conclusion, which limits Task Response.",
+              "fix": "In my opinion, the advantages are greater, although working from home does not suit everyone."
+            },
+            {
+              "quote": "my brother was spend two hours every day in the bus",
+              "type": "weakness",
+              "note": "A relevant personal example, which is a good choice, but the verb form is wrong. For a past habit that has stopped, use 'used to' + base verb, and we travel 'on' a bus, not 'in' it. Later in the same sentence, 'he have' also needs to be 'he has'.",
+              "fix": "my brother used to spend two hours a day on the bus"
+            },
+            {
+              "quote": "Another advantage is that people can work in comfortable place and they can wear what they want.",
+              "type": "weakness",
+              "note": "Two minor points, stated without any explanation of why they matter to workers or employers. 'Place' is a singular countable noun and needs 'a'. One well-explained benefit is worth more than two thin ones.",
+              "fix": "Another advantage is that people can organise their own working hours, which helps those who concentrate best early in the morning or late in the evening."
+            },
+            {
+              "quote": "Also, company can save money because they don't need big office.",
+              "type": "weakness",
+              "note": "'Company' needs an article or a plural, and the plural also matches the pronoun 'they'. 'Big office' needs 'a' too. The idea is relevant, but it would be stronger with a reason: why are offices expensive?",
+              "fix": "Companies can also save money, because they no longer need large offices in expensive city-centre areas."
+            },
+            {
+              "quote": "some people feel lonely because they are alone in the house all day and they cannot talk with their colleagues",
+              "type": "strength",
+              "note": "A relevant disadvantage with a clear reason, written accurately. Losing contact with colleagues is one of the central arguments on this topic, although 'lonely' and 'alone' side by side sound repetitive."
+            },
+            {
+              "quote": "Second, it is difficult to concentrate at home, because there are many distractions like children, television and housework.",
+              "type": "strength",
+              "note": "An accurate complex sentence supported by specific examples of distractions. The friend who watches TV, mentioned in the next sentence, illustrates the point well."
+            },
+            {
+              "quote": "nowadays many students also study online at home and they do not learn as good as in the classroom",
+              "type": "weakness",
+              "note": "The question is about employees, so a point about students studying online is irrelevant and uses up words. Note also the adverb: 'learn as well as', not 'as good as'. Use the space for a disadvantage connected to work.",
+              "fix": "Furthermore, managers may find it harder to help new staff when they never meet them in person."
+            },
+            {
+              "quote": "the advantages are more than the disadvantages",
+              "type": "weakness",
+              "note": "The natural verb here is 'outweigh', and it is already in the question. The conclusion then adds a new idea (companies checking their workers) that was never discussed, which blurs the final position.",
+              "fix": "the advantages outweigh the disadvantages, mainly because employees save so much time and money"
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Over the past decade, working from home has changed from a rare privilege into a normal arrangement for millions of office employees. Although this trend has some drawbacks, I believe that its advantages are more significant, both for workers and for their employers.\n\nThe biggest benefit for employees is the time and money they save by not commuting. Instead of spending an hour or more in traffic each day, they can use this time to rest, exercise or be with their families, which makes their life more balanced. For example, a colleague of mine who lives sixty kilometres from our office used to leave home at six in the morning, but since he started working remotely three days a week, he says he feels much less tired and is able to take his children to school. Furthermore, employers also benefit, because staff who are less stressed tend to be more productive. In addition, companies can rent smaller offices, which reduces their costs.\n\nHowever, there are some disadvantages that should not be ignored. Some employees, especially young people who has just started their career, may feel isolated and miss the chance to learn from more experienced colleagues. Furthermore, it can be difficult to separate work and personal life when your office is also your living room. However, these problems can be solved by a hybrid system, where people come to the office one or two days per week.\n\nIn conclusion, while working from home is not suitable for every person or every job, I am convinced that the benefits overweigh the problems, provided that companies organise it in a sensible way.",
+          "comments": {
+            "task": "The question is answered directly: the introduction says the advantages are more significant, and the conclusion repeats this with a sensible condition. The benefit of not commuting is well developed through the colleague who no longer leaves home at six. Other points are less developed: the claim that less stressed staff are more productive is not supported, and the hybrid system is offered as a cure for both disadvantages without explaining how it would help people separate work from home life.",
+            "coherence": "Paragraphing is clear and logical, with benefits, drawbacks and a conclusion that matches the introduction. Cohesive devices are over-used and sometimes mechanical: 'Furthermore' opens a sentence in both body paragraphs, 'In addition' follows the first, and 'However' begins two sentences in the same paragraph, which blurs the real turn in the argument. Reference is mostly effective ('this time', 'these problems', 'which reduces their costs').",
+            "lexical": "There is a good range of topic vocabulary used with some flexibility: 'a rare privilege', 'commuting', 'working remotely', 'feel isolated', 'productive', 'hybrid system'. Some word choice is imprecise or wrong: 'overweigh' for 'outweigh', 'makes their life more balanced' where 'work-life balance' is meant, and 'in a sensible way', which says very little. The shift from 'employees' to 'your office' is slightly informal. Spelling is accurate.",
+            "grammar": "A mix of simple and complex sentences is used, including relative clauses, 'used to', a 'since' clause, 'while' and 'provided that'. Most sentences are accurate. Errors occur in the longer ones: a singular verb after a plural noun in a relative clause ('young people who has'), and singular nouns where plurals are more natural ('their life', 'their career'). These are noticeable but never cause confusion."
+          },
+          "annotations": [
+            {
+              "quote": "Although this trend has some drawbacks, I believe that its advantages are more significant",
+              "type": "strength",
+              "note": "The question is answered in the introduction, and the 'Although' clause shows that both sides have been considered. The conclusion keeps the same position, so the writer's view is clear throughout."
+            },
+            {
+              "quote": "which makes their life more balanced",
+              "type": "weakness",
+              "note": "'Their' refers to many people, so the plural 'their lives' is more natural. 'More balanced' is also vague; the fixed expression 'work-life balance' says exactly what is meant.",
+              "fix": "which gives them a better work-life balance"
+            },
+            {
+              "quote": "a colleague of mine who lives sixty kilometres from our office used to leave home at six in the morning",
+              "type": "strength",
+              "note": "A precise, personal example with real details (the distance, the early start, the school run). It turns a general claim about saving time into something the reader can picture, and it is the best-developed point in the essay."
+            },
+            {
+              "quote": "Furthermore, employers also benefit, because staff who are less stressed tend to be more productive.",
+              "type": "weakness",
+              "note": "A claim with no support: why are staff less stressed, and how do we know they produce more? 'Furthermore' and 'also' both signal addition, so one is redundant. Develop the idea or link it to the example already given.",
+              "fix": "Employers benefit too: staff who are not exhausted by a long journey tend to work more efficiently, as my colleague has found since he stopped commuting every day."
+            },
+            {
+              "quote": "especially young people who has just started their career",
+              "type": "weakness",
+              "note": "The verb in a relative clause agrees with the noun it refers to, so 'people who have'. Because 'young people' is plural, 'careers' is more natural too. Agreement slips like this appear as sentences grow longer.",
+              "fix": "especially young people who have just started their careers"
+            },
+            {
+              "quote": "when your office is also your living room",
+              "type": "strength",
+              "note": "A short, concrete image that explains why work and home are hard to separate. The switch to 'your' is a little informal for an essay, but the point is clear and memorable."
+            },
+            {
+              "quote": "However, these problems can be solved by a hybrid system",
+              "type": "weakness",
+              "note": "This is the second 'However' in the paragraph, and the solution is asserted rather than explained. A hybrid system could help junior staff learn from colleagues, but the reader is not told how it would help people separate work from home life.",
+              "fix": "A hybrid system, in which staff come to the office on fixed days, would reduce the first problem, because junior employees could learn from senior colleagues face to face."
+            },
+            {
+              "quote": "the benefits overweigh the problems",
+              "type": "weakness",
+              "note": "'Overweigh' is not the word needed; the verb is 'outweigh', which the question itself uses. 'Problems' is also a less precise opposite of 'benefits' than 'drawbacks' or 'disadvantages'.",
+              "fix": "the benefits outweigh the drawbacks"
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "The shift towards home-based work, once confined to a handful of freelancers, now affects a large share of office employees. While it has genuine drawbacks, I would argue that for most desk-based jobs these are outweighed by the benefits, as long as remote work is offered as an option rather than imposed.\n\nThe strongest case against working from home concerns people at the start of their careers. Much of what junior staff learn comes not from formal training but from overhearing how an experienced colleague handles a difficult client, or from a quick question asked across a desk. On a video call, this informal learning largely disappears, and a recent graduate working alone in a rented room may also find the isolation hard to bear. There is, too, a risk that the working day expands to fill every hour when the laptop never leaves the kitchen table.\n\nThese costs are real, but they are smaller and easier to manage than the gains. Removing the commute gives many employees back an hour or more a day, time that tends to go on sleep, exercise or family. Remote work also widens access to employment: a parent with young children, or someone whose disability makes travelling difficult, can now compete for jobs that were once out of reach. Employers, meanwhile, can recruit from a far wider area and spend less for expensive city-centre premises. Crucially, the main drawback can be addressed through hybrid arrangements in which teams meet in person on fixed days, specifically so that newer members can be mentored.\n\nOverall, then, the balance falls clearly on the side of remote working. Its drawbacks call for careful management, not for a return to five days a week in the office.",
+          "comments": {
+            "task": "The question is answered with a clear, qualified position (for most desk-based jobs, provided remote work is optional) that is kept to the end. Both sides are developed: the loss of informal learning for junior staff is illustrated precisely, and the benefits go beyond the obvious commute to wider access for parents and disabled people and savings for employers. The hybrid point answers the strongest objection directly, so the weighing of advantages against disadvantages is explicit rather than implied.",
+            "coherence": "The essay is skilfully organised: it presents the strongest objection first and then turns with 'These costs are real, but ...', so the second body paragraph reads as a reply rather than a separate list. Linking is varied and unobtrusive ('too', 'meanwhile', 'Crucially', 'then'), and summarising nouns ('this informal learning', 'These costs', 'the main drawback') carry ideas across sentences. Each paragraph has a clear central topic.",
+            "lexical": "Vocabulary is wide and used with precision: 'confined to a handful of freelancers', 'desk-based jobs', 'overhearing', 'hard to bear', 'widens access to employment', 'out of reach', 'premises', 'mentored'. The writer does not lean on 'advantage' and 'disadvantage': 'benefits', 'costs', 'gains' and 'drawbacks' are chosen to suit each sentence. The only slip is the preposition in 'spend less for' (spend less on).",
+            "grammar": "A wide range of structures is used accurately and flexibly: passives ('are outweighed', 'is offered', 'can be addressed', 'be mentored'), the contrast 'not from ... but from', relative clauses with 'whose' and 'in which', and the inserted 'too' in 'There is, too, a risk'. Punctuation, including the colon that introduces an explanation, is precise. Apart from the preposition slip, the essay is free from error."
+          },
+          "annotations": [
+            {
+              "quote": "I would argue that for most desk-based jobs these are outweighed by the benefits, as long as remote work is offered as an option rather than imposed",
+              "type": "strength",
+              "note": "A precise, qualified answer: it limits the claim to desk-based jobs and adds a condition. The passive 'are outweighed by' reuses the language of the question naturally instead of copying it."
+            },
+            {
+              "quote": "The strongest case against working from home concerns people at the start of their careers.",
+              "type": "strength",
+              "note": "Beginning with the opposing side, and narrowing it to the group most affected, is a confident structural choice. It allows the next paragraph to answer this objection directly instead of simply listing benefits."
+            },
+            {
+              "quote": "from overhearing how an experienced colleague handles a difficult client, or from a quick question asked across a desk",
+              "type": "strength",
+              "note": "The abstract idea of 'informal learning' is made concrete with two everyday examples. This kind of precise development is what separates band 8 from band 6.5."
+            },
+            {
+              "quote": "the working day expands to fill every hour when the laptop never leaves the kitchen table",
+              "type": "strength",
+              "note": "A vivid way to describe the blurred line between work and home, using a concrete image instead of a general phrase such as 'it is hard to separate work and life'."
+            },
+            {
+              "quote": "These costs are real, but they are smaller and easier to manage than the gains.",
+              "type": "strength",
+              "note": "A summarising noun ('These costs') picks up the whole previous paragraph, and the sentence states the writer's judgement before the evidence. This is how the essay weighs the two sides instead of listing them."
+            },
+            {
+              "quote": "someone whose disability makes travelling difficult",
+              "type": "strength",
+              "note": "A less obvious benefit (wider access to work) supported by two specific groups of people. The 'whose' clause is accurate and adds information economically."
+            },
+            {
+              "quote": "spend less for expensive city-centre premises",
+              "type": "weakness",
+              "note": "A rare slip: 'spend' takes 'on' (spend money on something). The rest of the sentence, including 'premises' for business buildings, is precise.",
+              "fix": "spend less on expensive city-centre premises"
+            },
+            {
+              "quote": "Crucially, the main drawback can be addressed through hybrid arrangements",
+              "type": "strength",
+              "note": "The essay returns to the strongest objection from the first body paragraph and shows how it can be reduced, which completes the argument. 'Crucially' signals that this is the decisive point."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: give your answer in the introduction. 'Do the advantages outweigh the disadvantages?' needs a clear view in the first paragraph ('I believe that its advantages are more significant'), not a promise to discuss both sides, and the conclusion should repeat that view without adding new ideas.",
+        "5.5 to 6.5: choose fewer, relevant ideas and support each one. Drop points that are minor or off the topic, such as wearing what you want and students studying online, and give each remaining idea a reason and an example, as the 6.5 essay does with the colleague who lives sixty kilometres from the office.",
+        "5.5 to 6.5: correct the verb and article errors that appear in every paragraph: the -ing form after a preposition ('instead of going'), 'used to' for past habits ('used to spend'), third person -s ('he has', 'she watches') and articles with singular nouns ('a comfortable place', 'a big office').",
+        "6.5 to 8: weigh the two sides instead of listing them. The band 8 essay presents the strongest disadvantage first, answers it ('These costs are real, but ...') and ends by showing how hybrid working reduces it. Every claim, such as 'staff who are less stressed tend to be more productive', needs a reason or an example.",
+        "6.5 to 8: vary cohesion and tighten word choice. Replace repeated 'Furthermore' and 'However' with summarising nouns ('These costs', 'the main drawback') and precise signals ('meanwhile', 'Crucially'), use the exact word ('outweigh', 'work-life balance') and check agreement in relative clauses ('people who have')."
+      ]
+    },
+    {
+      "id": "bs-02-3",
+      "task": "letter",
+      "topic": "travel",
+      "title": "Informal letter: inviting a friend from abroad to visit",
+      "prompt": "A friend who lives in another country has written to tell you that they will have some holiday next spring and would like to travel somewhere new. You would like this friend to come and visit you.\n\nWrite a letter to your friend. In your letter\n\n- invite your friend to come and stay with you\n- explain why spring is a good time to visit your area\n- suggest some things you could do together during the visit\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear ............,",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "Dear Sara,\n\nHow are you? I hope you and your family are fine. I was very happy when I receive your letter and I read that you have holiday in the spring. I am writing to invite you to come to my country and stay in my house.\n\nI think spring is the best time for visit my city because the weather is very nice, it is not too hot and not too cold. Also there are many flowers in the parks and everything is very beautiful. In the summer it is very hot and too many tourist come here.\n\nWhen you will come, we can do many things together. First we can visit the old part of the city, there are many beautiful buildings and a big market where you can buy some souvenirs. Then we can go to the mountain which is near from my city and make a picnic. Also I will cook for you our traditional food, I am sure you will like it very much.\n\nPlease tell me the date of your flight, so I can pick up you from the airport.\n\nYours sincerely,\nLeila",
+          "comments": {
+            "task": "All three bullet points are mentioned, but they are not equally developed. The invitation is clear, and the suggestions (the old city, the market, a picnic, home cooking) are relevant. The reasons for visiting in spring are thin and general ('the weather is very nice', 'many flowers'), although the comparison with hot, crowded summers helps. The tone is uneven: the letter is friendly overall, but 'I am writing to invite you' and 'Yours sincerely' belong to formal letters, and it opens with set phrases before it reacts to the friend's news.",
+            "coherence": "The letter is organised in paragraphs that follow the bullet points, so it is easy to follow. Within the paragraphs, ideas are added with 'Also', 'First' and 'Then', and several sentences are joined with commas where a full stop or a linking word is needed ('very nice, it is not too hot'; 'old part of the city, there are'; 'traditional food, I am sure'). The final request for flight details is a sensible, practical way to finish.",
+            "lexical": "The vocabulary is enough for the task but basic and repetitive: 'very' appears five times, and 'nice', 'beautiful', 'many' and 'big' do most of the descriptive work. A few useful words appear ('souvenirs', 'traditional food'). Errors in word choice and collocation are noticeable ('near from my city', 'make a picnic' for 'have a picnic'), but they do not hide the meaning.",
+            "grammar": "There are some accurate simple and complex sentences, including a relative clause ('a big market where you can buy') and a reason clause with 'because'. Errors are frequent, though: tense ('when I receive'), 'will' after 'When' ('When you will come'), a missing determiner ('you have holiday' for 'some holiday'), 'for' + base verb ('for visit'), a missing plural ('too many tourist') and word order ('cook for you our traditional food', 'pick up you'). The meaning remains clear throughout."
+          },
+          "annotations": [
+            {
+              "quote": "How are you? I hope you and your family are fine.",
+              "type": "weakness",
+              "note": "A memorised opening that could begin any letter. Your friend has just shared some news, so react to it first: that makes the tone warmer and leads naturally into the invitation.",
+              "fix": "It was so good to hear from you, and what great news that you've got some time off in the spring!"
+            },
+            {
+              "quote": "I am writing to invite you to come to my country and stay in my house.",
+              "type": "strength",
+              "note": "The first bullet point is covered clearly and early, so the reader knows the purpose at once. 'I am writing to' belongs to formal letters, though; with a friend, a question such as 'Why don't you come and stay with me?' sounds more natural."
+            },
+            {
+              "quote": "the weather is very nice, it is not too hot and not too cold",
+              "type": "weakness",
+              "note": "The second bullet point needs a real reason, and 'very nice' could describe almost anywhere. Two sentences are also joined by a comma. Give one specific detail about your area in spring.",
+              "fix": "the weather is perfect then: it's usually about 22 degrees, warm enough to eat outside but not too hot for walking round the city."
+            },
+            {
+              "quote": "In the summer it is very hot and too many tourist come here.",
+              "type": "strength",
+              "note": "Comparing spring with summer is a sensible way to explain why spring is better, and it gives the friend a reason to come at that time. Only the plural needs correcting: 'too many tourists'."
+            },
+            {
+              "quote": "When you will come, we can do many things together.",
+              "type": "weakness",
+              "note": "After time words such as 'when', 'before' and 'as soon as', English uses the present simple for the future, not 'will'. 'Many things' is also vague; this sentence could introduce the activities more warmly.",
+              "fix": "When you come, there's so much we can do together."
+            },
+            {
+              "quote": "the mountain which is near from my city",
+              "type": "weakness",
+              "note": "'Near' is followed directly by the place, without 'from'. A small detail about the mountain (how far away it is, what you can see) would make the suggestion more attractive.",
+              "fix": "the mountains just outside the city, where there's a lovely spot for a picnic"
+            },
+            {
+              "quote": "so I can pick up you from the airport",
+              "type": "weakness",
+              "note": "With a phrasal verb such as 'pick up', a pronoun object must go between the verb and the particle: 'pick you up'. With a noun, both positions are possible ('pick up my friend' or 'pick my friend up').",
+              "fix": "so I can pick you up from the airport"
+            },
+            {
+              "quote": "Yours sincerely,",
+              "type": "weakness",
+              "note": "This closing belongs to formal letters to a named person. To a friend, use 'Best wishes', 'Love' or 'See you soon'. Examiners notice the closing because it shows whether the writer controls the tone.",
+              "fix": "Lots of love,"
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Dear Marco,\n\nIt was great to hear from you, and I'm so happy you finally have some free time. Why don't you come and spend it here with me? You can stay in our spare room, so you will only have to pay for the flight.\n\nSpring is the perfect season to visit my region. It is usually around twenty degrees, which is comfortable for walking, and the nature is very fresh and green after the winter rain. Also, the summer crowds haven't arrived yet, so hotel prices are still low.\n\nThere are lots of things we could do together. I'd love to take you to the lake, which is only forty minutes by car, because we can rent a boat and have lunch at a small fish restaurant there that I'm sure you will enjoy it. Also, we could visit the night market in the old town, and if you are interested, we could join a cooking class. Besides, my cousins want to meet you since a long time.\n\nLet me know which dates suit you best and I will arrange everything.\n\nBest wishes,\nAna",
+          "comments": {
+            "task": "All three bullet points are covered and the purpose is clear from the second sentence. The invitation is warm and practical (the spare room, only the flight to pay for), and spring is explained with real details: the temperature and the absence of summer crowds. However, the point about hotel prices is irrelevant, since the friend will stay for free, and two of the suggestions (the night market and the cooking class) are only listed. The tone is consistently friendly and the closing is appropriate.",
+            "coherence": "The letter is well organised, with one paragraph for each bullet point and a short closing line. Linking within paragraphs is less successful: 'Also' begins a sentence in two paragraphs, 'Besides' introduces news rather than an extra argument, and 'because' is used where the writer means 'where' ('the lake ... because we can rent a boat'), which briefly confuses the logic. Reference is generally clear ('spend it here', 'which is only forty minutes by car').",
+            "lexical": "There is a good range of natural informal language: 'Why don't you come', 'spare room', 'summer crowds', 'suit you best'. Some word choices are imprecise or slightly unnatural: 'the nature' (no article is needed, and 'countryside' is more exact) and 'very fresh' to describe a landscape. Spelling is accurate.",
+            "grammar": "The writer uses a variety of complex structures, including non-defining relative clauses, a conditional and contractions that suit the tone. Errors appear mainly in the longer sentences: an extra pronoun in a relative clause ('that I'm sure you will enjoy it'), the present simple with 'since' and a length of time ('want to meet you since a long time'), and the article in 'the nature'. These do not cause real difficulty for the reader."
+          },
+          "annotations": [
+            {
+              "quote": "Why don't you come and spend it here with me?",
+              "type": "strength",
+              "note": "A natural, friendly way to invite someone, and 'it' refers neatly back to the free time in the previous sentence. This sets the right informal tone straight away."
+            },
+            {
+              "quote": "It is usually around twenty degrees, which is comfortable for walking",
+              "type": "strength",
+              "note": "A specific detail that answers the second bullet point: the reader learns exactly why spring suits a visit. The non-defining relative clause is accurate."
+            },
+            {
+              "quote": "the nature is very fresh and green",
+              "type": "weakness",
+              "note": "'Nature' meaning the natural world is uncountable and takes no article. Even so, 'countryside' or 'hills' is more precise, and 'fresh' is an unusual adjective for a landscape.",
+              "fix": "the countryside is green and full of flowers"
+            },
+            {
+              "quote": "so hotel prices are still low",
+              "type": "weakness",
+              "note": "Your friend will be staying in your spare room, so hotel prices do not matter to them. Every detail should be relevant to the reader; mention something the friend will actually benefit from.",
+              "fix": "so we won't have to queue at the places I want to show you"
+            },
+            {
+              "quote": "because we can rent a boat",
+              "type": "weakness",
+              "note": "'Because' gives a reason, but the writer is describing what you can do at the lake, so the relative adverb 'where' is needed. The wrong linker makes this long sentence hard to follow.",
+              "fix": "where we can rent a boat"
+            },
+            {
+              "quote": "a small fish restaurant there that I'm sure you will enjoy it",
+              "type": "weakness",
+              "note": "In a relative clause, 'that' already stands for the object, so the extra 'it' must go. Slips like this are typical when a sentence becomes long and complex.",
+              "fix": "a small fish restaurant there that I'm sure you'll enjoy"
+            },
+            {
+              "quote": "Also, we could visit the night market in the old town, and if you are interested, we could join a cooking class.",
+              "type": "weakness",
+              "note": "Two suggestions are listed without any detail, after a well-developed one about the lake. Choose one and say why your friend would like it. 'Also' has already opened a sentence in the paragraph before.",
+              "fix": "On another evening, we could wander round the night market in the old town; you love trying street food, so I know you'd enjoy it."
+            },
+            {
+              "quote": "Besides, my cousins want to meet you since a long time.",
+              "type": "weakness",
+              "note": "'Since' is used with a point in time ('since last year'); a length of time takes 'for'. Because the wish began in the past and continues now, the verb should be present perfect. 'Besides' is also an odd signal for a piece of news.",
+              "fix": "My cousins have wanted to meet you for ages, too."
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Dear Hannah,\n\nWhat brilliant news that you've finally got some time off! I've been hoping you'd say that for ages, so I'll be direct: come and spend it here. The spare room is all yours, and you're welcome to stay for as long as your holiday allows.\n\nYou couldn't have picked a better season. By April the winter storms have usually died down, but it's still too early for the summer crowds, so the coast path is almost empty and you can actually get a table at the harbour cafes. The cliffs are covered in wild flowers at that time of year, a sight I still haven't got tired of.\n\nAs for what we could do, I thought we might spend a day walking to the lighthouse at the Fenwick Point (it's about twelve kilometres, but there's a bus back if our legs give up). If the weather's kind, my neighbour runs kayaking trips round the bay, and I'm sure he'd take us out. And if it rains, there's a fascinating little museum on the town's shipbuilding history.\n\nLet me know your dates once you've booked, and I'll be waiting for you at arrivals.\n\nLots of love,\nDivya",
+          "comments": {
+            "task": "All three bullet points are fully and naturally covered. The invitation is direct and generous (the spare room, 'for as long as your holiday allows'). Spring is justified with specific, relevant reasons: the storms are over, the summer crowds have not arrived, the coast path is empty and the cliffs are full of wild flowers. The suggestions are varied and practical: a walk, kayaking if the weather is kind and a museum for a wet day. The tone is warm and personal from the opening reaction to 'Lots of love'.",
+            "coherence": "Each paragraph has a clear purpose that matches one bullet point, and the ideas inside them are sequenced naturally. Linking is varied and suited to an informal letter: 'so', 'but', 'As for what we could do', 'If the weather's kind', 'And if it rains'. The bracketed comment about the bus adds information without breaking the flow. Nothing is repeated, and the last line turns the invitation into a practical next step.",
+            "lexical": "The vocabulary is precise, idiomatic and consistently informal: 'brilliant news', 'got some time off', 'for ages', 'died down', 'summer crowds', 'if our legs give up', 'the weather's kind', 'waiting for you at arrivals'. Descriptions are specific (the harbour cafes, kayaking trips round the bay, the town's shipbuilding history) rather than relying on 'nice' or 'beautiful'.",
+            "grammar": "A wide range of structures is used accurately and naturally: the present perfect continuous ('I've been hoping'), 'couldn't have picked' for emphasis, a summarising noun phrase with a relative clause that leaves out its pronoun ('a sight I still haven't got tired of'), conditionals and contractions that suit the register. The only slip is the article in 'at the Fenwick Point', where a named headland takes no article."
+          },
+          "annotations": [
+            {
+              "quote": "What brilliant news that you've finally got some time off!",
+              "type": "strength",
+              "note": "The letter opens by reacting to the friend's news, which sounds genuinely personal and leads straight into the invitation. 'Brilliant' and 'got some time off' are natural informal choices."
+            },
+            {
+              "quote": "so I'll be direct: come and spend it here",
+              "type": "strength",
+              "note": "The invitation is delivered warmly and with a touch of humour, and the colon gives it emphasis. An imperative is perfectly appropriate between close friends."
+            },
+            {
+              "quote": "you're welcome to stay for as long as your holiday allows",
+              "type": "strength",
+              "note": "A practical, generous detail that completes the first bullet point. It answers a question the friend would actually have: how long can I stay?"
+            },
+            {
+              "quote": "By April the winter storms have usually died down, but it's still too early for the summer crowds",
+              "type": "strength",
+              "note": "Two precise reasons why spring is the right time, balanced with 'but'. 'Died down' is an accurate phrasal verb for storms, and the next clause shows the practical result (an empty path, a free table at the cafes)."
+            },
+            {
+              "quote": "a sight I still haven't got tired of",
+              "type": "strength",
+              "note": "A noun phrase that sums up the previous clause, followed by a relative clause with the pronoun left out ('a sight [that] I ...'). It adds a personal feeling to the description. Small touches like this make the letter sound like a real person writing to a real friend."
+            },
+            {
+              "quote": "walking to the lighthouse at the Fenwick Point",
+              "type": "weakness",
+              "note": "A rare slip: names of headlands, like most place names, take no article. The suggestion itself is excellent, with the distance and a back-up plan in brackets.",
+              "fix": "walking to the lighthouse at Fenwick Point"
+            },
+            {
+              "quote": "there's a bus back if our legs give up",
+              "type": "strength",
+              "note": "Light humour and an idiomatic use of 'give up' keep the tone relaxed while adding useful practical information. Brackets are a natural way to add an aside in an informal letter."
+            },
+            {
+              "quote": "If the weather's kind, my neighbour runs kayaking trips round the bay",
+              "type": "strength",
+              "note": "Each suggestion is linked to conditions ('If the weather's kind', 'if it rains'), which shows real planning and organises the paragraph without any need for 'Firstly' or 'Also'."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: keep the tone informal from start to finish. Drop formal-letter phrases such as 'I am writing to invite you' and 'Yours sincerely'; open by reacting to your friend's news ('It was great to hear from you') and close with 'Best wishes' or 'Lots of love'.",
+        "5.5 to 6.5: give real reasons for each bullet point. 'The weather is very nice' could describe anywhere; the 6.5 letter gives a temperature and mentions the absence of summer crowds. One specific detail is worth more than three uses of 'very'.",
+        "5.5 to 6.5: fix the verb errors that informal letters expose: no 'will' after 'When' ('When you come'), the past tense for finished events ('when I got your letter') and pronouns inside phrasal verbs ('pick you up'). Use a full stop, 'and' or 'so' instead of joining two sentences with a comma.",
+        "6.5 to 8: make every detail serve the reader. The 6.5 letter mentions hotel prices to a guest who will stay for free and lists two activities without detail; the band 8 letter gives each suggestion a practical note or a reason ('there's a bus back if our legs give up').",
+        "6.5 to 8: link with meaning, not with 'Also' and 'Besides'. Use connectors that show the real relationship ('where we can rent a boat', 'If the weather's kind', 'And if it rains'), and check long sentences for extra pronouns ('a restaurant that you'll enjoy', not 'that you will enjoy it') and tense with 'for' and 'since'."
+      ]
+    }
+  ]
+}

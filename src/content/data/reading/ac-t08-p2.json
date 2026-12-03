@@ -1,0 +1,191 @@
+{
+  "kind": "reading",
+  "id": "ac-t08-p2",
+  "module": "academic",
+  "test": 8,
+  "part": 2,
+  "title": "Tomorrow, Probably: The Science of Putting Things Off",
+  "blurb": "Poor planning was long blamed for our habit of delaying important tasks. Newer research points instead to our emotions and to the way we imagine the future.",
+  "topic": "society",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Tomorrow, Probably: The Science of Putting Things Off",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "A doctoral student in Lisbon cleans her oven rather than write the last chapter of her thesis. A manager in Nairobi answers forty unimportant emails while the budget due on Friday sits unopened. Neither is idle, and both know what they should be doing. Psychologists are careful to separate this kind of behaviour from ordinary delay. A farmer who waits for the soil to dry before planting, or a shopper who holds off buying a laptop until the sales begin, is postponing for a good reason. Procrastination, as researchers use the word, is the voluntary postponement of something we intend to do, even though we expect the delay to leave us worse off. It is this final condition, the knowledge that we are harming ourselves, that has made the habit such a puzzle."
+        },
+        {
+          "label": "B",
+          "text": "The puzzle is far from trivial. Surveys in several countries suggest that roughly one adult in five considers themselves a chronic procrastinator, someone whose delays damage their work, finances or health, and the proportion is much higher among students. The habit does not, however, reflect a shortage of intelligence: people who score well on reasoning tests delay as often as anyone else. The traits that predict procrastination most reliably are impulsiveness and what psychologists call low conscientiousness, a weak tendency to organise and persist. Encouragingly, most people delay less as they grow older, perhaps because experience teaches them what last-minute work really costs."
+        },
+        {
+          "label": "C",
+          "text": "For much of the twentieth century, the standard response was to treat procrastination as a failure of organisation. Self-help books recommended diaries, timetables and the division of large projects into manageable stages. Such advice is not worthless, but many researchers now regard it as aimed at the wrong target. When Dr Leila Haddad, an occupational psychologist, studied 1,800 employees at insurance and shipping firms, she found that the most persistent delayers wrote to-do lists just as often as their punctual colleagues, and their lists were frequently more detailed. Planning, she suggests, can even become a form of avoidance, since it feels productive without touching the genuinely unpleasant part of the task. 'Procrastinators rarely lack a plan,' she observes. 'What they lack is a tolerance for the discomfort of carrying it out.'"
+        },
+        {
+          "label": "D",
+          "text": "That discomfort is central to the explanation most specialists now favour: procrastination is less a problem of managing time than of managing feelings. Tasks that are boring, confusing or likely to expose our weaknesses generate unpleasant emotions, and turning away from them brings immediate relief. Because that relief is rewarding, the brain learns to repeat the escape the next time the task appears. In one experiment in Melbourne, a team led by Dr Hannah Clarke-Wu showed volunteers either a sad or a neutral film clip and then let them choose whether to begin a dull counting exercise at once or after ten minutes with puzzles and magazines. Those in a low mood were almost twice as likely to delay, even though the break gave them no advantage. As Clarke-Wu puts it, 'We are not avoiding the task so much as the feeling the task produces.'"
+        },
+        {
+          "label": "E",
+          "text": "A second line of research concerns the way we picture time. The reward for delay, an evening free of the dreaded task, is available now, whereas the penalty belongs to a future that can seem strangely remote. Brain-imaging studies have found that when people think about themselves several years ahead, their brain activity resembles that produced when they think about another person. In effect, procrastinators hand their work to a stranger who happens to share their name. This has practical implications. In a study in Seoul, Dr Park Min-jun gave 300 students an identical deadline but described it to half of them as 'in 60 days' and to the rest as 'in two months'. The first group began their projects an average of nine days earlier, apparently because counting in days made the deadline feel closer."
+        },
+        {
+          "label": "F",
+          "text": "Not everyone accepts that delay is always harmful. Some writers and designers insist that leaving a problem alone allows ideas to mature, and a minority of students claim to do their best work as a deadline approaches. Professor Kofi Mensah, an educational psychologist in Accra, decided to test this second claim. He asked students who described themselves as 'pressure workers' to write two comparable essays, one started a fortnight before the deadline and the other begun in the final 24 hours. Assessors who did not know which was which gave the earlier essay a higher mark in four cases out of five, yet the students themselves rated their last-minute work more highly. Mensah accepts that a pause for reflection can be valuable, but calls this deliberate incubation, not procrastination. 'Useful delay is chosen in advance,' he says. 'The other kind simply happens to us.'"
+        },
+        {
+          "label": "G",
+          "text": "If procrastination is driven by emotion, the most promising remedies are likely to be emotional too. One is to make the first step so small that it no longer triggers dread: instead of 'write the report', the goal becomes 'open the file and type a heading'. Another is to fix in advance exactly when and where a task will be done, which removes the need to choose at the very moment when escape is most tempting. Perhaps the most surprising finding concerns self-forgiveness. Students who are harsh on themselves after one episode of delay tend to delay more next time, because their guilt adds to the bad feelings that caused the problem. Being kind to oneself, it seems, is not an excuse for further delay but one of the surest ways of preventing it."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        { "key": "i", "text": "A long-standing solution based on a false diagnosis" },
+        { "key": "ii", "text": "Creative professions in which delay is essential" },
+        { "key": "iii", "text": "How widespread the habit is and who is most prone to it" },
+        { "key": "iv", "text": "A search for short-term emotional comfort" },
+        { "key": "v", "text": "Harsh self-criticism as a spur to change" },
+        { "key": "vi", "text": "Putting a claimed benefit of delay to the test" },
+        { "key": "vii", "text": "Why the future seems less real than the present" },
+        { "key": "viii", "text": "Evidence that clever people delay less" },
+        { "key": "ix", "text": "Practical methods that address the underlying cause" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": ["iii"],
+          "explanation": "Paragraph B first gives the scale of the problem (roughly one adult in five, and more among students) and then describes who is most likely to delay: impulsive people, those low in conscientiousness, and younger rather than older people. Together these match 'how widespread the habit is and who is most prone to it'. Heading viii is a trap: the paragraph says clever people put things off 'as often as anyone else', not less.",
+          "evidence": "roughly one adult in five considers themselves a chronic procrastinator"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": ["i"],
+          "explanation": "Paragraph C describes the advice that dominated 'for much of the twentieth century' (diaries, timetables, dividing projects into stages): this is the 'long-standing solution'. Researchers now think it is 'aimed at the wrong target', and Haddad's study shows that delayers already plan, so the diagnosis behind the advice was false. Heading ix does not fit, because these methods are presented as missing the real cause, not addressing it.",
+          "evidence": "Such advice is not worthless, but many researchers now regard it as aimed at the wrong target."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": ["iv"],
+          "explanation": "Paragraph D explains procrastination as a problem 'of managing feelings': avoiding an unpleasant task 'brings immediate relief', and the Melbourne experiment shows that people in a low mood delay more. 'Short-term emotional comfort' paraphrases 'immediate relief' from 'unpleasant emotions'. Heading vii may look possible because the relief comes at once, but this paragraph says nothing about how people imagine the future.",
+          "evidence": "procrastination is less a problem of managing time than of managing feelings"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": ["vii"],
+          "explanation": "Paragraph E is about 'the way we picture time': the penalty for delay lies in a future that 'can seem strangely remote', and the brain treats our future selves rather like 'another person'. Park's study adds that a deadline counted in days feels 'closer'. All of this explains why the future seems less real than the present. Heading vi is wrong here, because Park tests how a deadline is described, not a claimed benefit of delay.",
+          "evidence": "the penalty belongs to a future that can seem strangely remote"
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": ["vi"],
+          "explanation": "Paragraph F opens with arguments in favour of delay, including the claim that some students work best under pressure, and Mensah 'decided to test' that claim, finding that the earlier essays usually received higher marks. The students' claim to work best under pressure is the 'claimed benefit of delay' that his study puts to the test. Heading ii is a trap: writers and designers are mentioned only as people who make a claim, and the paragraph never says delay is essential in their work.",
+          "evidence": "Professor Kofi Mensah, an educational psychologist in Accra, decided to test this second claim."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": ["ix"],
+          "explanation": "Paragraph G offers three remedies (a tiny first step, deciding in advance when and where to work, and self-forgiveness), and each one targets emotion, which the passage has identified as the real cause. Heading v says the opposite of the paragraph: being harsh on yourself leads to more delay, not to change.",
+          "evidence": "If procrastination is driven by emotion, the most promising remedies are likely to be emotional too."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Why does the writer mention a farmer and a shopper in paragraph A?",
+          "choices": [
+            "to show that people in all kinds of jobs put things off",
+            "to give examples of delay that has a sensible purpose",
+            "to illustrate how people disguise avoidance as useful activity",
+            "to argue that most delay does no harm to the person who delays"
+          ],
+          "answer": ["B"],
+          "explanation": "The farmer and the shopper come straight after the writer says psychologists 'separate this kind of behaviour from ordinary delay', and both are 'postponing for a good reason', which B paraphrases as 'a sensible purpose'. Option C describes the student and the manager, who clean an oven and answer emails, not the farmer and the shopper. Nothing compares different jobs (A) or claims that most delay is harmless (D).",
+          "evidence": "A farmer who waits for the soil to dry before planting, or a shopper who holds off buying a laptop until the sales begin, is postponing for a good reason."
+        },
+        {
+          "n": 8,
+          "prompt": "What did Dr Haddad find about the employees in her study?",
+          "choices": [
+            "The most frequent delayers made plans at least as often as other employees.",
+            "Punctual employees rarely bothered to write lists of tasks.",
+            "Detailed to-do lists helped most workers to stop delaying.",
+            "Staff at shipping firms delayed more than staff at insurance firms."
+          ],
+          "answer": ["A"],
+          "explanation": "Haddad found that the most persistent delayers 'wrote to-do lists just as often as their punctual colleagues', and their lists were often more detailed, so they planned at least as much as everyone else. B is wrong because the comparison shows that punctual employees wrote lists too, and C is the opposite of her view that planning can become a way of avoiding work. Both kinds of firm are mentioned, but they are never compared (D).",
+          "evidence": "the most persistent delayers wrote to-do lists just as often as their punctual colleagues, and their lists were frequently more detailed"
+        },
+        {
+          "n": 9,
+          "prompt": "What did Professor Mensah's study reveal?",
+          "choices": [
+            "Pressure workers wrote better essays when they started at the last minute.",
+            "The assessors were able to tell which essays had been written early.",
+            "A short pause before writing improved the quality of the essays.",
+            "Students and assessors disagreed about which essays were stronger."
+          ],
+          "answer": ["D"],
+          "explanation": "The assessors gave the earlier essay 'a higher mark in four cases out of five', 'yet the students themselves rated their last-minute work more highly', so the two groups disagreed. A is the opposite of the result, and B is wrong because the assessors 'did not know which was which'. C is tempting, but the value of a pause for reflection is Mensah's general opinion, not something his study measured.",
+          "evidence": "Assessors who did not know which was which gave the earlier essay a higher mark in four cases out of five, yet the students themselves rated their last-minute work more highly."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 10,
+          "prompt": "Along with impulsiveness, the trait that best predicts procrastination is a lack of ____.",
+          "answer": ["conscientiousness"],
+          "explanation": "Paragraph B names the two traits that 'predict procrastination most reliably': impulsiveness and 'low conscientiousness'. 'Best predicts' paraphrases 'predict procrastination most reliably', and 'a lack of' paraphrases 'low'. 'Intelligence' is a trap: the paragraph says people who reason well put things off as often as anyone else.",
+          "evidence": "The traits that predict procrastination most reliably are impulsiveness and what psychologists call low conscientiousness"
+        },
+        {
+          "n": 11,
+          "prompt": "The instant feeling of ____ that people get from avoiding an unpleasant task encourages them to avoid it again.",
+          "answer": ["relief"],
+          "explanation": "Paragraph D says that turning away from an unpleasant task 'brings immediate relief', and because the relief is rewarding, 'the brain learns to repeat the escape'. 'Instant' paraphrases 'immediate', and 'avoid it again' paraphrases 'repeat the escape'.",
+          "evidence": "turning away from them brings immediate relief. Because that relief is rewarding, the brain learns to repeat the escape"
+        },
+        {
+          "n": 12,
+          "prompt": "In Park's study, the students who started their projects sooner had been told how many ____ were left before the deadline.",
+          "answer": ["days"],
+          "explanation": "The group told 'in 60 days' began nine days earlier than the group told 'in two months', because 'counting in days made the deadline feel closer'. So the faster starters had been given the number of days left. 'Months' is the trap: that is how the slower group heard the deadline.",
+          "evidence": "The first group began their projects an average of nine days earlier, apparently because counting in days made the deadline feel closer."
+        },
+        {
+          "n": 13,
+          "prompt": "To prevent feelings of dread, the ____ of a task should be made extremely small.",
+          "answer": ["first step"],
+          "explanation": "Paragraph G advises making 'the first step so small that it no longer triggers dread', for example just opening a file and typing a heading. 'To prevent feelings of dread' paraphrases 'no longer triggers dread'. 'Goal' and 'heading' come from the example and do not fit the gap.",
+          "evidence": "make the first step so small that it no longer triggers dread"
+        }
+      ]
+    }
+  ]
+}

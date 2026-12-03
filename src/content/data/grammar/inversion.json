@@ -1,0 +1,285 @@
+{
+  "kind": "grammar-lesson",
+  "id": "inversion",
+  "title": "Inversion after negative adverbials",
+  "category": "sentence-structure",
+  "level": "advanced",
+  "summary": "Put the auxiliary before the subject after a fronted negative or limiting expression such as Never, Rarely, Not only, Only when or Under no circumstances, and use Had, Were and Should to make formal conditionals without if.",
+  "whyItMatters": "Grammatical Range and Accuracy rewards a wide range of structures used flexibly and accurately. Inversion is a clear sign of an advanced, formal writer: it lets you stress a point (Not only does the scheme save money, but ...), state a firm rule (Under no circumstances should ...) or open a formal conditional (Had the warning come earlier, ...). The word order is fixed, so slips such as Never I have seen ... or If had I known ... stand out. One accurate inversion in the right place does more for your score than several careless ones.",
+  "sections": [
+    {
+      "heading": "The basic pattern: auxiliary before subject",
+      "body": "When a **negative or limiting adverbial** (*never, rarely, seldom, not only, only when, under no circumstances* ...) moves to the **start** of a clause for emphasis, the subject and the auxiliary change places, exactly as they do in a question:\n\n**negative adverbial + auxiliary + subject + main verb**\n\n| Normal order | Inverted order |\n| --- | --- |\n| *I have **never** seen such a crowd.* | ***Never have I** seen such a crowd.* |\n| *The council **rarely** consults residents.* | ***Rarely does the council** consult residents.* |\n| *We **seldom** had a free weekend.* | ***Seldom did we** have a free weekend.* |\n| *The town centre is **rarely** this quiet.* | ***Rarely is the town centre** this quiet.* |\n\nThe rules:\n\n- **Use the auxiliary that is already there** (*have, has, had, will, can, should, must* ...). Only the **first** auxiliary moves: *Never **has** the museum **been** so busy.*\n- **No auxiliary? Add do, does or did.** In the present simple and the past simple, put *do / does / did* before the subject and use the **base form** of the main verb: *Rarely **does** the bus **arrive** on time.*\n- **Be as a main verb** moves in front of the subject by itself, with no *do*: *Rarely **is** the beach this empty.*\n- **No fronting, no inversion.** If the adverbial stays in its usual place, keep normal word order: *I have never seen ...*\n\nInversion is **formal and emphatic**. Use it to make one or two key points stand out, not in every paragraph.",
+      "examples": [
+        {
+          "en": "Never before has the city faced such a severe shortage of affordable housing.",
+          "note": "Present perfect: has moves in front of the subject, the city."
+        },
+        {
+          "en": "Rarely do people stop to consider where their electricity actually comes from.",
+          "note": "Present simple: add do and keep the base form, stop."
+        },
+        {
+          "en": "Seldom is the old harbour as lively as it is during the summer food festival.",
+          "note": "Be is the main verb, so it moves itself: no do."
+        }
+      ]
+    },
+    {
+      "heading": "Never, rarely, seldom, little and no sooner",
+      "body": "These expressions come first to stress how **unusual**, **surprising** or **sudden** something was.\n\n- **Never / Never before** often goes with the **present perfect** (it has not happened until now) or the **past perfect** (it had not happened until a moment in the past): *Never before **had** the company **made** a loss.*\n- **Rarely / Seldom** mean *not often*; *seldom* is more formal. *Rarely, if ever, **do** ...* means *almost never*.\n- **At no time / At no point** mean *not at any moment*, a strong form of *never*. They are very useful in complaints: *At no point **was** I **told** that the course had been cancelled.*\n- **Little** + a verb of knowing (*know, realise, suspect, imagine*) means *not at all*, usually about something the person discovered later: *Little **did** we **know** that the road ahead was closed.*\n- **No sooner ... than** and **Hardly ... when** say that one event happened **immediately** after another. Use the **past perfect** in the inverted clause: *No sooner **had** the match **started** than it began to rain.* / *Hardly **had** we **sat** down when the fire alarm went off.*\n\nNote the partner words: *no sooner* takes **than** (it is a comparative), while *hardly* and *scarcely* take **when**.",
+      "examples": [
+        {
+          "en": "Seldom have so many young people taken such an active interest in local politics.",
+          "note": "Seldom (formal) + present perfect: have moves before so many young people."
+        },
+        {
+          "en": "Little did the residents realise that the quiet field behind their homes would soon become a motorway junction.",
+          "note": "Little did + base form: they had no idea at all."
+        },
+        {
+          "en": "No sooner had the new bridge opened than the traffic jams simply moved to the next junction.",
+          "note": "No sooner + past perfect ... than + past simple."
+        },
+        {
+          "en": "At no point during the flight were we told why the plane had been diverted.",
+          "note": "Complaint letter: At no point + was / were + subject."
+        }
+      ]
+    },
+    {
+      "heading": "Not only ... but (also)",
+      "body": "**Not only** at the start of a clause adds a first point and prepares the reader for a second, often stronger one. Invert **only the first clause**. The second clause, introduced by *but*, keeps **normal word order**, and *also* goes in mid position: after the auxiliary or *be*, or before a main verb.\n\n| Clause 1 (inverted) | Clause 2 (normal order) |\n| --- | --- |\n| *Not only **does cycling save** money,* | *but it **also** keeps you fit.* |\n| *Not only **is the scheme** cheap,* | *but it is **also** popular with residents.* |\n| *Not only **have prices** risen,* | *but wages have **also** fallen.* |\n\nPoints to remember:\n\n- You can leave out *also*, or use *as well* or *too* at the end instead: *..., but it keeps you fit as well.*\n- **Do not invert the second clause**: *but also does it keep you fit* is wrong.\n- **When not only belongs to the subject, there is no inversion.** In *Not only students but also teachers have complained about the timetable*, the whole phrase *Not only students but also teachers* is the subject, so the verb follows it in the normal way and agrees with the nearer part (*teachers have*).",
+      "examples": [
+        {
+          "en": "Not only does tourism create jobs, but it also helps to keep traditional crafts alive.",
+          "note": "Writing Task 2: does + base form in the first clause, normal order after but."
+        },
+        {
+          "en": "Not only was the hotel a long way from the beach, but the room was also much smaller than advertised.",
+          "note": "Letter of complaint: be as the main verb moves before the subject."
+        },
+        {
+          "en": "Not only parents but also employers have a part to play in teaching young people how to manage money.",
+          "note": "Not only + subject: no inversion."
+        }
+      ]
+    },
+    {
+      "heading": "Only, not until and under no circumstances",
+      "body": "With **Only + an expression of time, condition or method** (*Only when, Only after, Only if, Only by + -ing, Only then*) and with **Not until**, the inversion goes in the **main clause**, after the whole fronted phrase. A *when / after / if* clause inside that phrase keeps **normal order**:\n\n- *Only when the floods reached the town centre **did the council act**.* (not *Only when did the floods reach ...*)\n- *Not until the last week of the course **did I feel** confident.*\n\n**Negative phrases with no** (*Under no circumstances, On no account, In no way, At no time*) are very strong. They are typical of rules, warnings and firm arguments.\n\n| Expression | Meaning | Example |\n| --- | --- | --- |\n| Only when / Only after | not before that moment | *Only after the inspection **did** the café reopen.* |\n| Only by + -ing | this is the only way | *Only by cutting costs **can** the firm survive.* |\n| Not until | not before a certain time | *Not until midnight **did** the noise stop.* |\n| Under no circumstances / On no account | never, for any reason | *On no account **should** you share your password.* |\n| In no way | not at all | *In no way **does** this justify the delay.* |\n\n**Two traps.** When *only* goes with the subject, there is no inversion: *Only a few students **passed** the test.* And *in no time* means *very quickly*; it is not negative, so it takes normal order: *In no time, the tickets **had sold** out.*",
+      "examples": [
+        {
+          "en": "Only when public transport becomes cheaper and more reliable will people be willing to give up their cars.",
+          "note": "Future: will moves in the main clause; the when-clause stays in the present simple."
+        },
+        {
+          "en": "Only by investing in teacher training can schools raise standards in the long term.",
+          "note": "Only by + -ing: the modal can moves before schools."
+        },
+        {
+          "en": "Under no circumstances should young children be left alone near open water.",
+          "note": "Modal + passive: only should moves; be left stays after the subject."
+        }
+      ]
+    },
+    {
+      "heading": "Conditionals without if: Had I known, Were it not for, Should you",
+      "body": "In formal English you can drop *if* and put **had**, **were** or **should** before the subject instead. Only these three verbs work in this way.\n\n| With if | Inverted, without if |\n| --- | --- |\n| *If I had known about the strike, I would have driven.* | ***Had I known** about the strike, I would have driven.* |\n| *If it had not been for her help, I would have failed.* | ***Had it not been for** her help, I would have failed.* |\n| *If it were not for the bridge, the village would be cut off.* | ***Were it not for** the bridge, the village would be cut off.* |\n| *If the firm were to move abroad, hundreds of jobs would go.* | ***Were the firm to move** abroad, hundreds of jobs would go.* |\n| *If you should need any help, please call me.* | ***Should you need** any help, please call me.* |\n\nThe rules:\n\n- **Use inversion or if, never both**: *If had I known ...* is wrong.\n- **Never contract the negative.** *Not* comes after the subject: *Had it **not** been for ..., Were it **not** for ..., Should you **not** wish to ...* (not *Hadn't it been ...*).\n- **Time.** *Had + past participle* refers to the **past** (third conditional). *Were it not for + noun* describes a **present** situation; *Had it not been for + noun* describes a **past** one. *Were + subject + to-infinitive* imagines a possible future.\n- **Should + base form** presents something as possible but not certain. It is common in formal letters and notices.",
+      "examples": [
+        {
+          "en": "Had the authorities acted sooner, much of the damage could have been prevented.",
+          "note": "Third conditional: Had + subject + past participle."
+        },
+        {
+          "en": "Were it not for international students, several of the university's smaller courses would have to close.",
+          "note": "Were it not for + noun: a present situation."
+        },
+        {
+          "en": "Should you require any further details, please do not hesitate to contact me.",
+          "note": "Formal letter: Should + subject + base form."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Never I have seen so many people at a local football match.",
+      "right": "Never have I seen so many people at a local football match.",
+      "why": "When a negative adverbial such as Never starts the sentence, the auxiliary comes before the subject, as in a question. If you do not want inversion, keep never in mid position: I have never seen ..."
+    },
+    {
+      "wrong": "Rarely the council consults residents before it approves a new building.",
+      "right": "Rarely does the council consult residents before it approves a new building.",
+      "why": "The present simple has no auxiliary to move, so add does before the subject. After does, the main verb goes back to its base form: consult, not consults."
+    },
+    {
+      "wrong": "Not only it reduces traffic, but also it improves air quality.",
+      "right": "Not only does it reduce traffic, but it also improves air quality.",
+      "why": "Only the clause that begins with Not only is inverted. The clause after but keeps normal word order, and also goes before the main verb: but it also improves."
+    },
+    {
+      "wrong": "Only when the train had left I realised my passport was still on the seat.",
+      "right": "Only when the train had left did I realise my passport was still on the seat.",
+      "why": "After Only when + clause, the inversion goes in the main clause that follows. The when-clause keeps normal order, and the main clause needs did + base form: did I realise."
+    },
+    {
+      "wrong": "Hadn't it been for my teacher's encouragement, I would never have applied.",
+      "right": "Had it not been for my teacher's encouragement, I would never have applied.",
+      "why": "In an inverted conditional the negative is never contracted. Put not after the subject: Had it not been for, Were it not for."
+    },
+    {
+      "wrong": "If had I known the road was closed, I would have taken the train.",
+      "right": "Had I known the road was closed, I would have taken the train.",
+      "why": "Inversion replaces if. Use either If I had known or Had I known, but never both together."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-2",
+      "tip": "One well-chosen inversion, usually Not only ... but also or Only by + -ing, can give a key argument extra force. Two is plenty for a whole essay; more starts to sound forced, and an inaccurate one costs more than it gains.",
+      "example": "Not only does remote working cut commuting costs, but it also allows firms to recruit from a far wider area. Only by investing in reliable broadband, however, can rural regions share in these benefits."
+    },
+    {
+      "where": "writing-task-1",
+      "tip": "Use Only in or Not until to highlight when a key change happened, and At no point to stress a limit that a figure never passed. Keep the rest of the report in plain, accurate sentences.",
+      "example": "Only in the final year did spending on online advertising overtake spending on print, and at no point did the figure for radio rise above 10%."
+    },
+    {
+      "where": "letter",
+      "tip": "In a formal letter, Should you ... is a polite way to offer help or information, while Not only ... but and At no point make a complaint sound firm without being rude.",
+      "example": "Not only was the delivery two weeks late, but the table was also badly scratched. Should you need photographs of the damage, I would be happy to send them."
+    },
+    {
+      "where": "speaking",
+      "tip": "Inversion sounds very formal in conversation, so save it for storytelling in Part 2 (Little did I know ..., Never have I ...) or for a strong opinion in Part 3, and say it naturally rather than as a memorised phrase.",
+      "example": "My friend said it was a short walk to the waterfall. Little did we know it would take us most of the afternoon!"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "Never ____ such a beautiful view as the one from the top of the old lighthouse.",
+      "options": ["I have seen", "I saw", "have I seen", "did I saw"],
+      "answer": 2,
+      "explanation": "After Never at the start of a sentence, the auxiliary comes before the subject: Never have I seen. I have seen and I saw keep normal word order, and did must be followed by the base form (see), not saw."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-02",
+      "prompt": "Rarely ____ the number 9 bus arrive on time these days, so I usually walk to work.",
+      "hint": "(do)",
+      "answers": ["does"],
+      "explanation": "Rarely at the start of a clause needs inversion. The sentence is in the present simple, which has no auxiliary to move, so add does before the subject (the number 9 bus) and keep the main verb in its base form, arrive."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-03",
+      "prompt": "Not only ____ cheaper to run than the old buses, but it is also much quieter.",
+      "options": ["is the new tram", "the new tram is", "does the new tram", "does the new tram be"],
+      "answer": 0,
+      "explanation": "After Not only at the start of a clause, the verb comes before the subject. When be is the main verb, be itself moves (is the new tram); do is never used with be. The new tram is keeps normal word order, which is wrong here."
+    },
+    {
+      "kind": "match",
+      "id": "ex-04",
+      "prompt": "Match each inverted sentence with the sentence that has the same meaning.",
+      "pairs": [
+        ["Seldom have I eaten so well.", "I have not often eaten so well."],
+        ["Little did I know what was coming.", "I had no idea what was coming."],
+        ["Only then did I understand.", "I understood at that moment and not before."],
+        ["Under no circumstances should you reply.", "You must not reply, whatever happens."],
+        ["No sooner had I arrived than it started to rain.", "It started to rain immediately after I arrived."]
+      ],
+      "explanation": "Each fronted expression has a fixed meaning: seldom = not often; little (with know or realise) = not at all; only then = at that moment and not before; under no circumstances = never, for any reason; no sooner ... than = one event straight after another."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-05",
+      "segments": ["Under no circumstances", "you should leave", "your luggage", "unattended in the terminal."],
+      "errorIndex": 1,
+      "correction": "should you leave",
+      "explanation": "Under no circumstances is a negative phrase, so when it starts the sentence the modal must come before the subject: Under no circumstances should you leave ... Normal order is only possible if the phrase is not fronted: You should not leave your luggage unattended under any circumstances."
+    },
+    {
+      "kind": "order",
+      "id": "ex-06",
+      "prompt": "Put the words in order to make an emphatic sentence.",
+      "tokens": ["Seldom", "has", "the city council", "taken", "such a bold", "decision."],
+      "explanation": "Seldom (= not often) at the start is followed by the auxiliary and then the subject: Seldom has the city council taken ... Only the auxiliary has moves; the past participle taken stays after the subject."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-07",
+      "prompt": "Little ____ we know that the hotel we had booked was on the other side of the city.",
+      "hint": "(one word)",
+      "answers": ["did"],
+      "explanation": "Little + a verb of knowing at the start of a sentence means not at all, and it needs inversion. The story is in the past and know has no auxiliary, so use did + base form: Little did we know."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-08",
+      "prompt": "Only when the final results were announced ____ how close the vote had been.",
+      "options": ["the public realised", "the public did realise", "did the public realised", "did the public realise"],
+      "answer": 3,
+      "explanation": "With Only when + clause, the inversion goes in the main clause that follows. The past simple has no auxiliary, so add did before the subject and use the base form realise. The when-clause (the final results were announced) keeps normal word order."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-09",
+      "segments": ["Not only cycling keeps you fit,", "but it also", "saves you money", "on bus fares."],
+      "errorIndex": 0,
+      "correction": "Not only does cycling keep you fit,",
+      "explanation": "Not only at the start of a sentence needs inversion in its own clause. The present simple has no auxiliary, so add does and use the base form: Not only does cycling keep you fit. The second clause (but it also saves you money) correctly keeps normal word order."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-10",
+      "segments": ["Not only the students", "but also their teachers", "were surprised", "by the new timetable."],
+      "errorIndex": -1,
+      "explanation": "There is no error. Here not only ... but also joins the two parts of the subject (the students and their teachers), so there is no inversion and the verb simply follows the subject. Inversion is needed only when Not only introduces a clause of its own, as in Not only were the students surprised, but ..."
+    },
+    {
+      "kind": "match",
+      "id": "ex-11",
+      "prompt": "Match each if-clause with the formal inverted version that has the same meaning.",
+      "pairs": [
+        ["If I had known about the strike,", "Had I known about the strike,"],
+        ["If it had not been for the scholarship,", "Had it not been for the scholarship,"],
+        ["If it were not for the scholarship,", "Were it not for the scholarship,"],
+        ["If the company were to close the factory,", "Were the company to close the factory,"],
+        ["If you should need any help,", "Should you need any help,"]
+      ],
+      "explanation": "In formal English, if can be dropped and had, were or should moved before the subject. Had it not been for refers to the past, Were it not for to the present, and Were + subject + to-infinitive to an imagined future. The negative not is never contracted in these patterns."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-12",
+      "prompt": "____ it not for the volunteers who run it, the community library would have to close.",
+      "hint": "(one word)",
+      "answers": ["Were"],
+      "explanation": "Were it not for + noun is the formal, inverted form of If it were not for, used for a present situation: the library would have to close now. Had cannot fill the gap, because the past form Had it not been for needs been."
+    },
+    {
+      "kind": "order",
+      "id": "ex-13",
+      "prompt": "Put the words in order to make a formal conditional sentence.",
+      "tokens": ["Had", "the organisers", "checked", "the forecast,", "the match", "would have been", "postponed."],
+      "explanation": "Had + subject + past participle replaces If + subject + had + past participle in a third conditional: Had the organisers checked the forecast = If the organisers had checked the forecast. The main clause keeps normal order: the match would have been postponed."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-14",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "Not only the price has risen, but the quality has also fallen.",
+        "Were the government to raise fuel taxes, many families would struggle.",
+        "Hadn't the government raised fuel taxes, fewer families would be struggling now.",
+        "Should the government raises fuel taxes, many families will struggle."
+      ],
+      "answer": 1,
+      "explanation": "Were + subject + to-infinitive is the formal inverted form of If ... were to, so the second sentence is correct. The first needs inversion after Not only (Not only has the price risen), the third cannot contract the negative (Had the government not raised), and after Should the verb is the base form (Should the government raise)."
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "kind": "listening",
+  "id": "ls-t08-p4",
+  "test": 8,
+  "part": 4,
+  "title": "From frozen lakes to the kitchen fridge",
+  "blurb": "A history lecturer traces refrigeration from the nineteenth-century trade in natural ice, through the first cooling machines, to the domestic fridge.",
+  "topic": "history",
+  "scenario": "You will hear part of a lecture on the history of refrigeration, given to students on a social history course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Owen Hartwell",
+      "role": "Lecturer in social history",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, everyone. Today we're moving away from the big industrial stories of the nineteenth century to something more domestic, though as you'll see, it started out as a very large industry indeed. The topic is refrigeration: how people kept food cold before electricity, and how we got from blocks of frozen lake water to the fridge that's probably sitting in your kitchen right now."
+    },
+    {
+      "speaker": "A",
+      "text": "I'll take it in four stages. First, the trade in natural ice. Then ice in the home. Then the arrival of machines that could make cold artificially. And finally, the domestic refrigerator itself."
+    },
+    {
+      "speaker": "A",
+      "text": "So, natural ice. In the early eighteen hundreds, a merchant in Boston called Frederic Tudor had what most people thought was a ridiculous idea: to cut ice from the frozen ponds and lakes of New England and sell it in hot countries. At first the ice was cut by hand, with axes and saws, which was slow and gave very uneven blocks."
+    },
+    {
+      "speaker": "A",
+      "text": "The breakthrough came with a kind of plough, fitted with metal blades, that cut a grid of deep grooves across the frozen surface. And it wasn't pushed by men; it was dragged along by horses. That meant a whole lake could be divided into identical blocks, which stacked neatly and, just as importantly, melted more slowly."
+    },
+    {
+      "speaker": "A",
+      "text": "The next problem was keeping the ice frozen on a voyage of several weeks. Various materials were tried, including straw and even rice husks. But the one that really worked was sawdust. It was cheap, because the timber mills of the region had mountains of it they were glad to get rid of, and it's a very good insulator. Packed tightly around the blocks, it meant a ship could arrive with most of its cargo intact."
+    },
+    {
+      "speaker": "A",
+      "text": "Of course, a cargo of ice is worthless if nobody wants it. In the Caribbean, where Tudor sent his first shipments, people simply weren't used to ice. So his approach was rather clever. He gave it away to bars and hotels for nothing at first, so that their customers got used to cold drinks. Once people had acquired the taste, they were happy to pay for it."
+    },
+    {
+      "speaker": "A",
+      "text": "The trade grew enormously, reaching as far as India. Britain was a customer too, but American ice was expensive by the time it crossed the Atlantic. So by the later part of the century, most of the ice sold in British cities came from Norway, where it was cut from lakes and fjords and shipped across the North Sea."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's move on to the home. For families who could afford it, the key piece of equipment was the icebox. This was essentially a wooden cabinet, with a block of ice in a compartment at the top. Cold air sinks, so it flowed down over the food below. The inside had a metal lining. Some expensive models used copper, but the vast majority were lined with zinc, which was cheaper and didn't rust."
+    },
+    {
+      "speaker": "A",
+      "text": "Ice was delivered to the door, usually a couple of times a week, and somebody had to remember to empty the tray of meltwater underneath, or the kitchen floor got very wet."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, natural ice had some serious weaknesses. A mild winter could mean a shortage the following summer, and prices would shoot up. But what really damaged its reputation was pollution. As towns and factories grew, the rivers and ponds where ice was harvested became dirtier, and doctors began to warn that disease could be carried in the ice itself."
+    },
+    {
+      "speaker": "A",
+      "text": "That brings us to the third stage: mechanical refrigeration. Scientists had understood for some time that when a liquid evaporates, it absorbs heat. Several inventors, in Britain, France and Australia, built machines that used this principle, compressing a gas and letting it expand over and over again to produce cold."
+    },
+    {
+      "speaker": "A",
+      "text": "So who bought these early machines? You might guess butchers, or perhaps hospitals. In fact, the first really important customers were breweries. Certain kinds of beer, lager especially, need to be kept cool while they ferment, and brewers no longer had to depend on the weather or the ice merchants."
+    },
+    {
+      "speaker": "A",
+      "text": "Refrigeration also transformed international trade in food. In eighteen eighty-two, a sailing ship left New Zealand with refrigeration machinery on board, and arrived in London more than three months later. People often assume it was carrying beef, but in fact the cargo was almost entirely frozen mutton, several thousand carcasses of it, and it arrived in perfect condition."
+    },
+    {
+      "speaker": "A",
+      "text": "That voyage was the start of a huge export industry for New Zealand, and later for Argentina and Australia as well."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, the domestic fridge. Electric refrigerators for the home appeared in the early twentieth century, but they had a serious problem. The gases inside them, things like ammonia and sulphur dioxide, were poisonous. The machines worked well enough. The real danger was leaks, and there were cases of whole families falling ill because a fridge had leaked overnight."
+    },
+    {
+      "speaker": "A",
+      "text": "Chemists eventually developed new gases that weren't toxic and didn't burn, and these made fridges far safer. Unfortunately, decades later, those same chemicals were found to be damaging the ozone layer, so they've since been replaced in turn. But that's a story for another week."
+    },
+    {
+      "speaker": "A",
+      "text": "In the United States, the fridge became a normal household item quite quickly. Britain was much slower. Even in the nineteen-fifties, most British homes didn't have one. Kitchens were small, fridges were expensive, and the climate is mild. Most families simply kept their milk, meat and butter in a larder, a cool, shaded cupboard or small room, usually on the north side of the house."
+    },
+    {
+      "speaker": "A",
+      "text": "It was only in the nineteen-sixties and seventies that the fridge became standard in Britain. Right, for next week, I'd like you to read the chapter on food preservation, and we'll look at canning and freeze-drying."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "The history of refrigeration",
+        "text": "# The natural ice trade\n- Ice was cut from frozen lakes using bladed ploughs pulled by [[1]]\n- On long voyages, blocks were insulated with [[2]], a waste product from local mills\n- In the Caribbean, free ice was offered to bars so that customers would get used to cold [[3]]\n- Later in the century, most ice sold in Britain was imported from [[4]]\n# Ice in the home\n- The icebox: a wooden cabinet, usually lined with [[5]]\n- Natural ice lost its good reputation mainly because of [[6]]\n# Mechanical refrigeration\n- Based on the fact that evaporating liquids absorb heat\n- The first important buyers of machines were [[7]]\n- 1882: a ship's cargo from New Zealand to London consisted mostly of frozen [[8]]\n# The domestic fridge\n- Early gases were poisonous; the main risk came from [[9]]\n- In 1950s Britain, many families used a [[10]], a cool room or cupboard, instead of a fridge"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "horses"
+          ],
+          "explanation": "The speaker says the plough 'wasn't pushed by men; it was dragged along by horses'. 'Dragged along' is paraphrased as 'pulled'. 'Men' is the distractor: it is mentioned only to be rejected.",
+          "evidence": "dragged along by horses"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "sawdust"
+          ],
+          "explanation": "Straw and rice husks were tried, but 'the one that really worked was sawdust'. The note's 'waste product from local mills' matches 'the timber mills of the region had mountains of it they were glad to get rid of'. Straw and husks are distractors.",
+          "evidence": "But the one that really worked was sawdust."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "drinks"
+          ],
+          "explanation": "Tudor 'gave it away to bars and hotels for nothing at first', which the notes call 'free ice', so that 'their customers got used to cold drinks'. The phrase 'acquired the taste' later confirms the idea.",
+          "evidence": "so that their customers got used to cold drinks"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "Norway"
+          ],
+          "explanation": "American ice was 'expensive by the time it crossed the Atlantic', so it is the distractor. By the later part of the century 'most of the ice sold in British cities came from Norway'.",
+          "evidence": "most of the ice sold in British cities came from Norway"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "zinc"
+          ],
+          "explanation": "Copper is mentioned but only for 'some expensive models'. The note says 'usually lined with', which matches 'the vast majority were lined with zinc'.",
+          "evidence": "the vast majority were lined with zinc"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "pollution"
+          ],
+          "explanation": "Mild winters and shortages are mentioned first, but the speaker signals the main point with 'what really damaged its reputation was pollution'. 'Lost its good reputation mainly' paraphrases 'really damaged its reputation'.",
+          "evidence": "But what really damaged its reputation was pollution."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "breweries",
+            "brewers"
+          ],
+          "explanation": "Butchers and hospitals are suggested as guesses and then rejected with 'In fact'. 'The first important buyers' paraphrases 'the first really important customers'. 'Brewers', used in the next sentence, is also accepted; the singular 'brewery' would not fit the plural verb 'were'.",
+          "evidence": "the first really important customers were breweries"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "mutton"
+          ],
+          "explanation": "The speaker says people 'often assume it was carrying beef', which is the trap, and then corrects this: 'the cargo was almost entirely frozen mutton'. 'Consisted mostly of' paraphrases 'was almost entirely'. Mutton is the meat of sheep.",
+          "evidence": "the cargo was almost entirely frozen mutton"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "leaks"
+          ],
+          "explanation": "The gases were poisonous, but 'the machines worked well enough. The real danger was leaks'. 'The main risk' paraphrases 'the real danger'. The speaker adds that families fell ill 'because a fridge had leaked overnight', which supports the answer.",
+          "evidence": "The real danger was leaks"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "larder"
+          ],
+          "explanation": "In the nineteen-fifties 'most British homes didn't have' a fridge, so families 'kept their milk, meat and butter in a larder'. The note's 'a cool room or cupboard' paraphrases the speaker's definition, 'a cool, shaded cupboard or small room', so the gap needs the name of the place itself, not 'cupboard'.",
+          "evidence": "Most families simply kept their milk, meat and butter in a larder"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "kind": "grammar-lesson",
+  "id": "relative-clauses",
+  "title": "Relative clauses",
+  "category": "clauses",
+  "level": "intermediate",
+  "summary": "Use who, which, that, whose and where accurately, punctuate defining and non-defining clauses correctly, know when the pronoun can be left out, and place prepositions in both everyday and formal styles.",
+  "whyItMatters": "Grammatical Range and Accuracy looks at whether you can build complex sentences and how many of your sentences are free of errors. Relative clauses are one of the most natural ways to do both: they let you say exactly which person or thing you mean, add detail without starting a new sentence, and comment on a whole idea with ', which ...'. Errors such as 'that' after a comma, a repeated pronoun ('the book which I read it') or 'where I live in' are easy for an examiner to notice, so accurate relative clauses are a quick way to show control.",
+  "sections": [
+    {
+      "heading": "Choosing the relative pronoun",
+      "body": "A relative clause gives information about a noun. It begins with a **relative pronoun**, which stands for that noun, so you **do not repeat** the noun or add another pronoun such as *he, she* or *it*.\n\n| Pronoun | Refers to | Example |\n| --- | --- | --- |\n| who | people | The engineer **who** designed the bridge was only 26. |\n| which | things, animals, ideas | Wind farms produce energy **which** is clean and renewable. |\n| that | people or things (defining clauses only) | Try to find a job **that** you enjoy. |\n| whose | possession (people and things) | I met a woman **whose** son studies in Busan. |\n| where | places (= in which / at which) | This is the café **where** we first met. |\n\n*When* works in the same way for times: *the year **when** the factory closed*.\n\n**Whose** replaces *his, her, its* or *their* and is always followed by a noun: *a company **whose** profits have doubled* (= its profits have doubled). Do not confuse it with *who's* (= who is / who has).\n\n**Where** is followed by a complete clause with its own subject: *the town **where** I live*. If the pronoun is itself the subject of the clause, use *which* or *that*: *a town **which** has a famous castle* (not *where has*).",
+      "examples": [
+        {
+          "en": "People who work night shifts often find it hard to keep a regular sleep pattern.",
+          "note": "Who for people; it is the subject of work."
+        },
+        {
+          "en": "Governments should invest in technology that reduces air pollution.",
+          "note": "That for a thing in a defining clause."
+        },
+        {
+          "en": "Parents whose children walk to school say their mornings are less stressful.",
+          "note": "Whose + noun replaces their: their children walk to school."
+        },
+        {
+          "en": "I'd love to visit the region where my grandparents grew up.",
+          "note": "Where + a full clause (my grandparents grew up)."
+        }
+      ]
+    },
+    {
+      "heading": "Defining and non-defining clauses",
+      "body": "A **defining** clause tells us **which** person or thing we mean. Without it, the sentence is incomplete or its meaning changes. A **non-defining** clause adds **extra information** about something that is already identified. You could delete it and the main sentence would still make sense.\n\n| | Defining | Non-defining |\n| --- | --- | --- |\n| Job | identifies the noun | adds extra information |\n| Commas | none | yes |\n| *that* | allowed | not allowed |\n| Leaving out the pronoun | possible when it is the object | never |\n\n- Defining: *Students **who live on campus** pay less for transport.* (only those students)\n- Non-defining: *Our main campus, **which opened in 2008**, has its own sports centre.* (there is only one main campus, so the clause is extra)\n\nThe commas can change the meaning:\n\n- *My cousin **who lives in Toronto** is a nurse.* (I have more than one cousin; I mean the one in Toronto.)\n- *My cousin, **who lives in Toronto**, is a nurse.* (I have only one cousin, or you already know which one I mean.)\n\nAfter a **name**, or a noun that is already unique (*my mother, the Pacific Ocean, the capital of Kenya*), the clause is almost always non-defining.",
+      "examples": [
+        {
+          "en": "The students who took the online course scored higher than those who attended classes in person.",
+          "note": "Defining: the clauses tell us which students."
+        },
+        {
+          "en": "My grandfather, who left school at fourteen, taught himself three languages.",
+          "note": "Non-defining: extra information about a person who is already identified."
+        },
+        {
+          "en": "The Amazon, which flows through several South American countries, carries more water than any other river.",
+          "note": "A name is already identified, so the clause is non-defining and needs commas."
+        }
+      ]
+    },
+    {
+      "heading": "Commas, and which for a whole idea",
+      "body": "A non-defining clause works like a pair of brackets. In the middle of a sentence it needs **two commas**; at the end of a sentence it needs **one**:\n\n- *The new library, **which cost £12 million**, opened last spring.*\n- *We stayed with my aunt, **who lives near the coast**.*\n\nA common error is to forget the second comma: *The new library, which cost £12 million opened last spring* is wrong.\n\nNever use **that** to begin a relative clause after a comma: *my car, **which** is ten years old* (not *my car, that is ten years old*).\n\n**Which for a whole clause.** *Which* can refer back to the **whole idea** before it, not just one noun. This kind of clause always follows a comma, and you cannot use *that* or *what* here:\n\n- *Fewer people are buying newspapers, **which** has forced many local papers to close.*\n- *The bus was forty minutes late, **which** meant I missed my interview.*\n\nThis structure is ideal for linking a fact to its result or to your comment on it: *..., which is hardly surprising* / *..., which suggests that ...*",
+      "examples": [
+        {
+          "en": "The city's tram network, which was completed in 2019, carries over 100,000 passengers a day.",
+          "note": "Two commas around a clause in the middle of the sentence."
+        },
+        {
+          "en": "Online shopping has grown rapidly, which has put pressure on high-street shops.",
+          "note": "Which refers to the whole previous clause, not to 'shopping'."
+        },
+        {
+          "en": "The figure then fell to just 8%, which was the lowest point in the period.",
+          "note": "Task 1: a comment on a figure with ', which ...'."
+        }
+      ]
+    },
+    {
+      "heading": "Leaving out the pronoun",
+      "body": "In a **defining** clause you can leave out *who, which* or *that* when it is the **object** of the clause, that is, when another subject comes straight after it:\n\n- *The book (**that**) **I** borrowed was fascinating.* (I is the subject; that is the object, so it can go.)\n- *The people (**who**) **we** met in Kraków were very friendly.*\n\nYou **cannot** leave it out when it is the **subject** of the clause, because the verb would have no subject: *The man **who runs** the bakery is my uncle* (not *The man runs the bakery is my uncle*).\n\nYou **never** leave out the pronoun in a non-defining clause: *My laptop, **which** I bought in 2020, is still fast.*\n\n| Phrase | Can the pronoun go? |\n| --- | --- |\n| the song (that) we heard | yes: it is the object |\n| the song that won the competition | no: it is the subject |\n| the song, which we heard twice, ... | no: the clause is non-defining |\n\n**Shortened clauses.** When the pronoun is the subject, a defining clause can often be shortened to an **-ing** form (active meaning) or a **past participle** (passive meaning). This is very common in Task 1:\n\n- *people who live in rural areas* becomes *people **living** in rural areas*\n- *goods which are made in the region* becomes *goods **made** in the region*",
+      "examples": [
+        {
+          "en": "The best advice my tutor gave me was to plan every essay before writing it.",
+          "note": "That is left out: my tutor is the subject, and the advice is the object of gave."
+        },
+        {
+          "en": "Households earning less than £20,000 a year spent the largest share of their income on food.",
+          "note": "Earning = who earned (a shortened active clause)."
+        },
+        {
+          "en": "Most of the electricity generated in the region comes from hydropower.",
+          "note": "Generated = which is generated (a shortened passive clause)."
+        }
+      ]
+    },
+    {
+      "heading": "Prepositions in relative clauses",
+      "body": "Many verbs and adjectives need a preposition (*apply for, depend on, interested in, talk to*). In a relative clause, the preposition can go in two places:\n\n| Style | Pattern | Example |\n| --- | --- | --- |\n| everyday or spoken | preposition at the end | the job (that) I applied **for** |\n| formal or written | preposition + which / whom | the job **for which** I applied |\n\nRules to remember:\n\n- Straight after a preposition, use **which** for things and **whom** for people, never *that* or *who*: *the manager **to whom** I reported* (not *to that* or *to who*).\n- Do not use the preposition twice: *the job for which I applied* (not *for which I applied for*).\n- **Where** already contains the preposition, so do not add one: *the house **where** I grew up*, or *the house (that) I grew up **in***, but not *where I grew up in*.\n\n**Quantity + of + which / whom.** In non-defining clauses you can use *some of, many of, most of, all of, none of, two of* + **which** (things) or **whom** (people). This is very useful in Task 1:\n\n- *The survey asked 2,000 adults, **most of whom** said they rarely used public transport.*\n- *The company has four factories, **two of which** are in the south.*",
+      "examples": [
+        {
+          "en": "The speed at which cities are growing is putting pressure on housing and transport.",
+          "note": "Formal style: preposition + which (cities are growing at a certain speed)."
+        },
+        {
+          "en": "That's the shop I was telling you about.",
+          "note": "Spoken style: no pronoun, and the preposition goes at the end."
+        },
+        {
+          "en": "Sixty employees took part, half of whom worked from home at least twice a week.",
+          "note": "Quantity + of whom in a non-defining clause."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The laptop which I bought it last month has already stopped working.",
+      "right": "The laptop which I bought last month has already stopped working.",
+      "why": "Which already stands for the object (the laptop), so do not add it. The same goes for subjects: the man who helped me, not the man who he helped me."
+    },
+    {
+      "wrong": "My grandmother, that is 92, still walks to the market every morning.",
+      "right": "My grandmother, who is 92, still walks to the market every morning.",
+      "why": "That cannot begin a non-defining clause. After a comma, use who for people and which for things."
+    },
+    {
+      "wrong": "Students, who submit their essays late, will lose marks.",
+      "right": "Students who submit their essays late will lose marks.",
+      "why": "The clause tells us which students will lose marks, so it is defining and takes no commas. With commas, the sentence says that all students submit their essays late."
+    },
+    {
+      "wrong": "I have a friend who his father is an airline pilot.",
+      "right": "I have a friend whose father is an airline pilot.",
+      "why": "Use whose + noun to show possession. Whose replaces his, her, its or their, so do not use both."
+    },
+    {
+      "wrong": "The thing what impressed me most was the friendliness of the staff.",
+      "right": "The thing that impressed me most was the friendliness of the staff.",
+      "why": "What is not used after a noun. Use that or which, or remove the noun: What impressed me most was the friendliness of the staff."
+    },
+    {
+      "wrong": "The flat where we lived in had no lift.",
+      "right": "The flat where we lived had no lift.",
+      "why": "Where already means in which, so it does not take a preposition at the end. You can also say the flat (that) we lived in."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "Use ', which ...' to comment on a figure, and 'most of whom / two of which' to add detail without starting a new sentence. Shortened clauses (people aged over 65, goods sold online) keep your descriptions compact.",
+      "example": "Sales of electric cars tripled between 2018 and 2022, which made them the fastest-growing of the five categories, two of which actually declined."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "Defining clauses make your ideas precise, and a ', which ...' clause lets you add a consequence or comment smoothly. Both raise the proportion of complex sentences in your essay.",
+      "example": "Young people who spend several hours a day online often sleep less, which can affect their concentration at school."
+    },
+    {
+      "where": "letter",
+      "tip": "In a complaint or request, relative clauses help you identify items, people and dates precisely, which makes your letter clear and convincing.",
+      "example": "The jacket that I ordered on 4 June, which was described on your website as fully waterproof, let in water the first time I wore it."
+    },
+    {
+      "where": "speaking",
+      "tip": "In Part 2, use relative clauses to describe people and places in detail. In speech, the pronoun is often left out and the preposition goes at the end, which sounds natural rather than formal.",
+      "example": "It's a little café my friends and I go to after work, just round the corner from the station. The owner, who's from Lisbon, makes the best custard tarts I've ever had."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "The nurse ____ looked after my grandmother was very kind.",
+      "options": ["which", "who", "whose", "where"],
+      "answer": 1,
+      "explanation": "Use who for people. The nurse is a person, and who is the subject of looked after. Which is for things, whose shows possession and where is for places."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-02",
+      "prompt": "This is the hospital ____ I was born.",
+      "hint": "(one word)",
+      "answers": ["where"],
+      "explanation": "Where is used for places and means in which: the hospital where I was born = the hospital in which I was born. Which or that would need in at the end (the hospital that I was born in)."
+    },
+    {
+      "kind": "match",
+      "id": "ex-03",
+      "prompt": "Match each definition with the correct relative clause.",
+      "pairs": [
+        ["A pharmacist is someone", "who prepares and sells medicines."],
+        ["A greenhouse is a glass building", "where plants are grown."],
+        ["A landlocked country is one", "whose land has no coastline."],
+        ["A thermometer is an instrument", "which measures temperature."]
+      ],
+      "explanation": "Choose the pronoun by what it refers to: who for a person (a pharmacist), where for a place (a greenhouse), whose for possession (its land becomes whose land) and which for a thing (a thermometer). Notice that whose works for things such as countries as well as for people."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-04",
+      "prompt": "We interviewed a farmer ____ land had been flooded three times in ten years.",
+      "options": ["who", "which", "who's", "whose"],
+      "answer": 3,
+      "explanation": "Whose + noun shows possession: his land had been flooded becomes whose land had been flooded. Who's means who is or who has, and who and which cannot be followed by a noun in this way."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-05",
+      "segments": ["The hotel", "that we stayed in it", "had a lovely garden", "and a rooftop pool."],
+      "errorIndex": 1,
+      "correction": "that we stayed in",
+      "explanation": "That already stands for the object of stayed in (the hotel), so the extra pronoun it must go: the hotel that we stayed in. A relative clause never repeats the noun it describes."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-06",
+      "prompt": "My uncle, ____ works as a pilot, has visited over sixty countries.",
+      "hint": "(relative pronoun)",
+      "answers": ["who"],
+      "explanation": "This is a non-defining clause: it adds extra information about my uncle, who is already identified, and it sits between commas. That cannot begin a non-defining clause, so the only correct pronoun for a person is who."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-07",
+      "prompt": "Which sentence is punctuated correctly?",
+      "options": [
+        "Mount Everest which is in the Himalayas, attracts climbers from all over the world.",
+        "Mount Everest, that is in the Himalayas, attracts climbers from all over the world.",
+        "Mount Everest, which is in the Himalayas, attracts climbers from all over the world.",
+        "Mount Everest, which is in the Himalayas attracts climbers from all over the world."
+      ],
+      "answer": 2,
+      "explanation": "A name is already identified, so the clause is non-defining. In the middle of a sentence it needs a comma at both ends and must begin with which, not that. The first option is missing the opening comma, the second uses that, and the last is missing the closing comma."
+    },
+    {
+      "kind": "order",
+      "id": "ex-08",
+      "prompt": "Put the words in order. The relative pronoun has been left out.",
+      "tokens": ["The course", "I", "signed up", "for", "starts", "next week."],
+      "explanation": "The pronoun (that or which) can be left out because it is the object of signed up for, and I is the subject. In everyday English the preposition goes at the end of the clause: the course I signed up for."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-09",
+      "prompt": "The train was cancelled, ____ meant that we missed the start of the concert.",
+      "hint": "(relative pronoun)",
+      "answers": ["which"],
+      "explanation": "Which can refer back to a whole clause (the train was cancelled). This kind of clause always follows a comma, and that and what cannot be used here."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-10",
+      "prompt": "In which sentence can the relative pronoun be left out?",
+      "options": [
+        "The film that we watched last night was very moving.",
+        "The woman who lives next door is a vet.",
+        "My car, which is ten years old, still runs perfectly.",
+        "The man who phoned this morning didn't leave his name."
+      ],
+      "answer": 0,
+      "explanation": "The pronoun can be left out only in a defining clause where it is the object. In the film that we watched, that is the object of watched (we is the subject), so it can go. In the woman and man sentences, who is the subject, and the car sentence has a non-defining clause, so the pronoun must stay."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-11",
+      "segments": ["The town", "where I grew up in", "has changed", "a great deal", "since the 1990s."],
+      "errorIndex": 1,
+      "correction": "where I grew up",
+      "explanation": "Where already means in which, so it cannot be followed by in at the end. Say the town where I grew up, or the town (that) I grew up in."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-12",
+      "prompt": "The official ____ I spoke on the phone was extremely helpful.",
+      "hint": "(to + relative pronoun)",
+      "answers": ["to whom"],
+      "explanation": "In formal English, the preposition can come before the relative pronoun, and straight after a preposition you use whom for people, never who or that. I spoke to the official becomes the official to whom I spoke."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-13",
+      "segments": ["The survey", "questioned 800 parents,", "most of whom", "said that they", "limited their children's screen time."],
+      "errorIndex": -1,
+      "explanation": "There is no error. Most of whom is correct in a non-defining clause about people (800 parents), and it follows a comma. After of, use whom for people, not who or them."
+    },
+    {
+      "kind": "order",
+      "id": "ex-14",
+      "prompt": "Put the words in order to make a formal sentence.",
+      "tokens": ["The rate", "at", "which", "the ice", "is", "melting", "has", "alarmed", "scientists."],
+      "explanation": "In formal writing, a preposition can go before which: the rate at which the ice is melting (from the ice is melting at a certain rate). The whole phrase the rate at which the ice is melting is the subject of has alarmed."
+    }
+  ]
+}

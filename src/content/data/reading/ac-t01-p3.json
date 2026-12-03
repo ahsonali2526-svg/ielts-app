@@ -1,0 +1,212 @@
+{
+  "kind": "reading",
+  "id": "ac-t01-p3",
+  "module": "academic",
+  "test": 1,
+  "part": 3,
+  "title": "The Sound of Then",
+  "blurb": "Gut strings, valveless horns and a lower pitch: can going back to old instruments really bring us closer to what composers meant?",
+  "topic": "arts",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "The Sound of Then",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When a symphony orchestra performs a work by Mozart today, most listeners assume they are hearing what Mozart wrote. In one narrow sense they are: the notes on the page have barely changed in two and a half centuries. In almost every other sense, they are not. The violins of Mozart's Vienna were strung with gut rather than steel, the horns had no valves, the flutes were made of wood, and the pitch to which the whole ensemble tuned was, in most places, somewhat lower than the international standard of 440 vibrations per second for the note A, which was agreed only in 1939. The movement known as historically informed performance set out from a simple question: if the instruments were different, how different was the music?"
+        },
+        {
+          "label": "B",
+          "text": "The question is older than many people suppose. In the 1890s the French-born craftsman Arnold Dolmetsch was already reconstructing viols and clavichords in London, and in the years before the First World War the Polish keyboard player Wanda Landowska persuaded audiences that the harpsichord deserved to be heard rather than merely displayed. Ironically, the instrument she played was a modern design built by the Paris firm Pleyel, with a heavy iron frame that no eighteenth-century maker would have recognised. The movement became a real force in concert life only after the Second World War, when groups such as the Concentus Musicus of Vienna, founded in 1953, began performing baroque music on original instruments or copies. By the 1980s, period-instrument recordings of Bach and Handel had moved from the margins of the catalogue to its centre."
+        },
+        {
+          "label": "C",
+          "text": "Its advocates could point to substantial evidence. The eighteenth century produced a remarkable series of instruction manuals, among them Johann Joachim Quantz's treatise on flute playing of 1752 and Leopold Mozart's guide to the violin, published in 1756, the year his son was born. These books discuss bowing, ornamentation, speed and expression in detail, and they frequently run against modern habits. Leopold Mozart, for instance, treats the continuous vibrato that every student violinist is now taught as an ornament to be used sparingly, and mocks players who shake on every note as though suffering from a nervous illness. Read alongside surviving instruments, such sources allowed performers to recover, gradually, a way of playing that had all but vanished."
+        },
+        {
+          "label": "D",
+          "text": "The difficulty begins when this evidence is turned into a claim of authenticity. A treatise records what one author believed players ought to do, not necessarily what they actually did; indeed, manuals tend to be written precisely because their authors disapprove of something they hear around them. Nor did any single practice prevail. Pitch is a telling example. Surviving organs and wind instruments show that the A of the early eighteenth century ranged from below 400 to above 460 vibrations per second, depending on the city and even on the church. The figure of 415 now used by most baroque ensembles is a modern convenience, chosen largely because it lies almost exactly a semitone below 440, which allows keyboard instruments to be shifted easily from one standard to the other. To call such a performance authentic is to describe a compromise as if it were a discovery."
+        },
+        {
+          "label": "E",
+          "text": "Deeper still lies the problem of intention. Supporters of the movement often argue that composers wrote for particular sounds, and that respecting those sounds is a form of loyalty. Yet composers did not always welcome the conditions under which they worked. Beethoven complained about the players available to him and wrote for pianos that were growing larger and louder throughout his lifetime. We cannot know whether he would have embraced the more powerful instruments that followed, though it is at least arguable that he would. As Ilse Brandner, a musicologist at a conservatoire in central Europe, has put it, a composer's intentions are not a buried object waiting to be dug up but a story that each generation tells differently. Indeed, the brisk speeds and lean textures of period performances from the 1970s now sound, to many ears, unmistakably like the 1970s."
+        },
+        {
+          "label": "F",
+          "text": "Then there are the listeners. Even if an orchestra could reproduce exactly the sound of a premiere in the 1780s, it could not reproduce the audience. Mozart's first listeners heard his symphonies against the background of music written in the previous decade; we hear them after Wagner, Stravinsky and the electric guitar. A harmony that startled an eighteenth-century ear may pass unnoticed today, while the soft, slightly grainy tone of a gut string, once entirely ordinary, now strikes many people as exotic. In one informal experiment at a Dutch music school, 120 regular concert-goers compared two recordings of the same Haydn movement. Fewer than half correctly identified the version played on period instruments, yet most said they preferred whichever one they believed to be the original. Authenticity, it seems, lies partly in the expectations of the listener."
+        },
+        {
+          "label": "G",
+          "text": "None of this makes the movement a failure. On the contrary, its greatest achievement may be one that its founders hardly sought. Over the past three decades, many conventional symphony orchestras have absorbed its lessons, playing Haydn and Mozart with lighter bowing, less vibrato and quicker speeds, often under conductors trained in period practice, while continuing to use modern instruments. Period ensembles, meanwhile, have moved forward in time to Brahms, Debussy and beyond. The once sharp line between the authentic and the modern has blurred. What historically informed performance offers, I would argue, is not the composer's own performance restored, but a way of hearing familiar music as if for the first time. That is no small thing, provided we stop pretending it is something else."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "In the first paragraph, what does the writer suggest about a performance of Mozart by a modern symphony orchestra?",
+          "choices": [
+            "The notes have been considerably altered by later editors.",
+            "It resembles Mozart's music in its notes but in little else.",
+            "It is played at a higher pitch than any that was used in Mozart's time.",
+            "It relies on instruments that Mozart himself considered inferior."
+          ],
+          "answer": ["B"],
+          "explanation": "Paragraph A says the notes 'have barely changed', but 'In almost every other sense, they are not' hearing what Mozart wrote. 'In little else' paraphrases 'in almost every other sense ... not'. C goes too far: the old pitch was lower 'in most places', which does not mean every pitch used then was lower. A contradicts the passage, and D is never mentioned.",
+          "evidence": "In one narrow sense they are: the notes on the page have barely changed in two and a half centuries. In almost every other sense, they are not."
+        },
+        {
+          "n": 2,
+          "prompt": "What does the writer find ironic about Wanda Landowska?",
+          "choices": [
+            "She was trained as a pianist rather than as a harpsichordist.",
+            "She made her name in London rather than in her own country.",
+            "Her audiences valued the harpsichord mainly as a museum piece.",
+            "The harpsichord she played was quite unlike those of the eighteenth century."
+          ],
+          "answer": ["D"],
+          "explanation": "Paragraph B begins its key sentence with 'Ironically': Landowska's harpsichord was 'a modern design' that 'no eighteenth-century maker would have recognised', which is the same idea as D. C is the opposite: she persuaded audiences that the instrument deserved to be heard 'rather than merely displayed'. London is linked to Dolmetsch, not Landowska, and her training is not discussed.",
+          "evidence": "Ironically, the instrument she played was a modern design built by the Paris firm Pleyel, with a heavy iron frame that no eighteenth-century maker would have recognised."
+        },
+        {
+          "n": 3,
+          "prompt": "The writer refers to Leopold Mozart's guide to the violin in order to show that",
+          "choices": [
+            "it was the earliest manual of its type to be published.",
+            "it was intended chiefly for the instruction of his son.",
+            "some techniques were regarded very differently from the way they are today.",
+            "its advice contradicted what Quantz had recommended a few years earlier."
+          ],
+          "answer": ["C"],
+          "explanation": "In paragraph C, Leopold Mozart treats vibrato, which every student is 'now taught' to use continuously, as 'an ornament to be used sparingly'. This is an example of the manuals running 'against modern habits'. B is a trap: the book appeared in the year his son was born, but the writer does not say it was written for him. A is contradicted by the dates: Quantz's treatise appeared in 1752, four years earlier. D is a trap built from the same sentence, but the writer never compares Leopold Mozart's advice with Quantz's.",
+          "evidence": "treats the continuous vibrato that every student violinist is now taught as an ornament to be used sparingly"
+        },
+        {
+          "n": 4,
+          "prompt": "Why does the writer mention the pitch of 415 vibrations per second?",
+          "choices": [
+            "to show that today's baroque ensembles have chosen a practical standard rather than a historical one",
+            "to suggest that pitch in the early eighteenth century was more consistent than is often thought",
+            "to argue that keyboard instruments should no longer be tuned to the modern standard",
+            "to demonstrate that it represents an average of the pitches used in different cities"
+          ],
+          "answer": ["A"],
+          "explanation": "Paragraph D calls 415 'a modern convenience', chosen because it is a semitone below 440 so that keyboards can be shifted easily: a practical choice, not one based on history. B is the opposite, since pitch 'ranged from below 400 to above 460'. D sounds reasonable because 415 falls within that range, but the writer never says it was calculated as an average.",
+          "evidence": "The figure of 415 now used by most baroque ensembles is a modern convenience, chosen largely because it lies almost exactly a semitone below 440"
+        },
+        {
+          "n": 5,
+          "prompt": "What does the experiment at the Dutch music school suggest?",
+          "choices": [
+            "Most experienced concert-goers can recognise the sound of period instruments.",
+            "Listeners' judgements were shaped by what they thought they were hearing.",
+            "Recordings made on period instruments were generally preferred.",
+            "Haydn's music is better suited to modern instruments than to old ones."
+          ],
+          "answer": ["B"],
+          "explanation": "In paragraph F, most listeners preferred 'whichever one they believed to be the original', even though fewer than half could actually identify it, so belief rather than sound guided their choice. A is contradicted by 'Fewer than half correctly identified' the period version. C is wrong because listeners preferred the recording they believed was original, which was not always the period one, and D is not stated.",
+          "evidence": "Fewer than half correctly identified the version played on period instruments, yet most said they preferred whichever one they believed to be the original."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Interest in playing early music on historical instruments first arose after the Second World War.",
+          "answer": ["NO"],
+          "explanation": "Paragraph B says the question 'is older than many people suppose' and gives examples from the 1890s and before the First World War. The war is mentioned only as the point when the movement became 'a real force in concert life', which is not the same as when it began.",
+          "evidence": "The question is older than many people suppose. In the 1890s the French-born craftsman Arnold Dolmetsch was already reconstructing viols and clavichords in London"
+        },
+        {
+          "n": 7,
+          "prompt": "The authors of eighteenth-century manuals may have been responding to performing habits they objected to.",
+          "answer": ["YES"],
+          "explanation": "In paragraph D the writer claims that manuals 'tend to be written precisely because their authors disapprove of something they hear around them'. 'Objected to' paraphrases 'disapprove of', and the writer's point is that a manual may describe an ideal rather than what players really did.",
+          "evidence": "manuals tend to be written precisely because their authors disapprove of something they hear around them"
+        },
+        {
+          "n": 8,
+          "prompt": "Baroque ensembles ought to tune to the pitch used in the city where each piece was first performed.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph D explains that early eighteenth-century pitch varied 'depending on the city' and criticises calling the 415 compromise authentic. However, the writer never recommends what pitch ensembles should use instead, so we cannot tell whether they would support this idea."
+        },
+        {
+          "n": 9,
+          "prompt": "It is possible to establish how Beethoven would have reacted to the pianos built after his death.",
+          "answer": ["NO"],
+          "explanation": "Paragraph E states 'We cannot know whether he would have embraced the more powerful instruments that followed'. The writer does think it 'arguable' that he would have liked them, but an argument is not the same as being able to establish the answer, so the statement contradicts the writer.",
+          "evidence": "We cannot know whether he would have embraced the more powerful instruments that followed"
+        },
+        {
+          "n": 10,
+          "prompt": "Certain qualities of old instruments that were once unremarkable now sound unfamiliar to many listeners.",
+          "answer": ["YES"],
+          "explanation": "Paragraph F says the tone of a gut string, 'once entirely ordinary, now strikes many people as exotic'. 'Unremarkable' paraphrases 'entirely ordinary' and 'unfamiliar' paraphrases 'exotic'. The sentence about harmony describes the reverse change, but the gut-string example matches the statement exactly.",
+          "evidence": "the soft, slightly grainy tone of a gut string, once entirely ordinary, now strikes many people as exotic"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-sentence-endings",
+      "instructions": "Complete each sentence with the correct ending, A-G, below.",
+      "options": [
+        { "key": "A", "text": "made it possible to rebuild a forgotten technique step by step." },
+        { "key": "B", "text": "seem today to reflect the taste of the period in which they were made." },
+        { "key": "C", "text": "regards what a composer wanted as an interpretation that keeps changing." },
+        { "key": "D", "text": "have taken on period playing styles without giving up modern instruments." },
+        { "key": "E", "text": "were chiefly concerned with making old music sound louder." },
+        { "key": "F", "text": "believes that written sources should be ignored altogether." },
+        { "key": "G", "text": "have persuaded audiences that early music belongs in museums." }
+      ],
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Combining the evidence of old manuals with that of surviving instruments",
+          "answer": ["A"],
+          "explanation": "At the end of paragraph C, the writer says that sources 'Read alongside surviving instruments' allowed performers to 'recover, gradually, a way of playing that had all but vanished'. 'Step by step' paraphrases 'gradually' and 'forgotten technique' paraphrases 'a way of playing that had all but vanished'.",
+          "evidence": "Read alongside surviving instruments, such sources allowed performers to recover, gradually, a way of playing that had all but vanished."
+        },
+        {
+          "n": 12,
+          "prompt": "Ilse Brandner",
+          "answer": ["C"],
+          "explanation": "In paragraph E, Brandner says intentions are 'not a buried object waiting to be dug up but a story that each generation tells differently'. That is, they are an interpretation that changes over time. F is tempting because she questions the idea of recovering intentions, but she says nothing about ignoring written sources.",
+          "evidence": "a composer's intentions are not a buried object waiting to be dug up but a story that each generation tells differently"
+        },
+        {
+          "n": 13,
+          "prompt": "The period performances given in the 1970s",
+          "answer": ["B"],
+          "explanation": "Paragraph E says these performances 'now sound, to many ears, unmistakably like the 1970s', in other words they reveal the style of their own decade rather than the composer's. E may tempt candidates who remember the 'louder' pianos in the same paragraph, but the 1970s performances are described as 'lean', not loud.",
+          "evidence": "the brisk speeds and lean textures of period performances from the 1970s now sound, to many ears, unmistakably like the 1970s"
+        },
+        {
+          "n": 14,
+          "prompt": "In recent decades, many mainstream symphony orchestras",
+          "answer": ["D"],
+          "explanation": "Paragraph G reports that conventional orchestras play with 'lighter bowing, less vibrato and quicker speeds' while 'continuing to use modern instruments'. 'Mainstream' paraphrases 'conventional', and 'without giving up' paraphrases 'continuing to use'. G is the reverse of Landowska's achievement in paragraph B and is not said of any orchestra.",
+          "evidence": "many conventional symphony orchestras have absorbed its lessons, playing Haydn and Mozart with lighter bowing, less vibrato and quicker speeds, often under conductors trained in period practice, while continuing to use modern instruments"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "viols", "meaning": "a family of bowed string instruments, played upright, that were popular before the violin family took over" },
+    { "term": "clavichords", "meaning": "small, quiet keyboard instruments in which the strings are struck by small metal blades" },
+    { "term": "treatise", "meaning": "a long, formal piece of writing that explains a subject in detail" },
+    { "term": "vibrato", "meaning": "a rapid, slight wavering of a note's pitch, used to make the sound richer" },
+    { "term": "semitone", "meaning": "the smallest step between two notes in Western music, such as between two neighbouring keys on a piano" }
+  ]
+}

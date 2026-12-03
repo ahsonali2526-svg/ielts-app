@@ -1,0 +1,562 @@
+{
+  "kind": "band-samples",
+  "id": "band-samples-01",
+  "items": [
+    {
+      "id": "bs-01-1",
+      "task": "task2",
+      "topic": "education",
+      "title": "Teaching sign language to every primary pupil",
+      "prompt": "In most countries, only a small number of hearing people can communicate in sign language, the visual language used by many deaf people. Some people think that every child should be taught the basics of their country's sign language at primary school.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "Nowadays, many people cannot talk with deaf people because they don't know sign language. Some people think all children should learn the basic of sign language in primary school. I agree with this idea and I will explain my reasons in this essay.\n\nFirstly, if children learn sign language they can communicate with deaf classmates and neighbours. In my school there was a deaf boy and nobody could talk with him, so he was always alone in the break time. If we knew some signs, he will have more friends. Secondly, sign language is very easy for young children because they like to use their hands and their body. They can learn it with games and songs and it is not boring for them like other subjects. Moreover, deaf people have many problem in their life. For example, it is difficult for them to find a job and many company don't want to employ them. Also the hospitals and the banks does not have staff who can help them, so the government must to do more for this people.\n\nOn the other hand, some people says that the timetable in primary school is already very full and children must learn maths and reading first. I think this is true, but sign language is also important.\n\nIn conclusion, I agree that every children should learn sign language in primary school because they can make friends with deaf people, it is easy for them and deaf people have many problems in the society.",
+          "comments": {
+            "task": "The writer agrees and keeps that position from the introduction to the conclusion, which is a strength. Only the first two reasons (pupils can talk to deaf classmates; signing is easy for young children) explain why sign language belongs in primary school. The sentences on jobs, hospitals and banks describe problems deaf adults face and what the government should do, but they never connect these problems to teaching children. The timetable objection gets a one-line, unsupported answer, and most ideas are stated in a single sentence.",
+            "coherence": "There is a recognisable introduction, body and conclusion, but the first body paragraph holds three separate ideas with no single central topic, so the paragraphing is inadequate. Linking is mechanical: 'Firstly', 'Secondly', 'Moreover' and 'Also' simply list the points without showing how they relate. 'On the other hand' opens an opposing view that is closed in one line. Reference is simple but mostly clear, although 'this people' and 'them' are sometimes loose.",
+            "lexical": "The vocabulary is sufficient for the topic but narrow and repetitive: 'sign language' appears six times with no alternatives such as 'signing', and 'deaf people' four times. Description relies on basic words such as 'easy', 'boring' and 'important'. Word-form and countability errors are noticeable ('the basic of', 'many problem', 'many company'), and 'in the society' and 'in the break time' show article confusion in fixed phrases. Spelling is accurate, which helps the reader.",
+            "grammar": "Some simple sentences are accurate, and the writer attempts complex ones with 'if', 'because', 'so' and 'who'. Errors are frequent, however, and several are systematic: subject-verb agreement ('the banks does not', 'some people says'), plurals after quantifiers ('many problem', 'many company'), 'every' with a plural noun ('every children'), 'must to do' and 'this people'. The conditional mixes past and future ('If we knew ..., he will have'). The meaning is always clear, but most sentences contain at least one error."
+          },
+          "annotations": [
+            {
+              "quote": "Nowadays, many people cannot talk with deaf people because they don't know sign language.",
+              "type": "weakness",
+              "note": "A general opening that starts with a memorised word ('Nowadays') and uses a contraction ('don't'), which is too informal for an essay. It also uses 'people' twice in one short sentence.",
+              "fix": "Very few hearing people can communicate in sign language, so many deaf people are left out of the conversations around them."
+            },
+            {
+              "quote": "I agree with this idea",
+              "type": "strength",
+              "note": "The position is stated directly in the introduction and never changes. A clear, consistent opinion is the main reason this essay scores better for Task Response than for grammar."
+            },
+            {
+              "quote": "In my school there was a deaf boy and nobody could talk with him, so he was always alone in the break time.",
+              "type": "strength",
+              "note": "A relevant personal example that shows the real problem the policy would solve, which is exactly what the task invites. One small slip: the fixed phrase is 'at break time', with no article."
+            },
+            {
+              "quote": "If we knew some signs, he will have more friends.",
+              "type": "weakness",
+              "note": "The conditional mixes a past form ('knew') with a future result ('will have'). Because the story is about the past, both halves need the third conditional.",
+              "fix": "If we had known some signs, he would have had more friends."
+            },
+            {
+              "quote": "Moreover, deaf people have many problem in their life.",
+              "type": "weakness",
+              "note": "'Moreover' promises another reason for teaching children, but the next three sentences (jobs, hospitals, banks, the government) are about adult services in general. The essay drifts away from the question here, which limits Task Response. Note also 'many problems'.",
+              "fix": "Moreover, a generation of children who can sign would grow up into shop assistants, nurses and bank staff who can help deaf customers."
+            },
+            {
+              "quote": "the government must to do more for this people",
+              "type": "weakness",
+              "note": "Two typical slips: a modal verb is followed by the base form without 'to', and 'people' is plural, so it needs 'these'.",
+              "fix": "the government must do more for these people"
+            },
+            {
+              "quote": "I think this is true, but sign language is also important.",
+              "type": "weakness",
+              "note": "A serious objection is accepted and then answered only with 'also important', which gives the reader no reason to agree. An answer needs a practical solution or an explanation.",
+              "fix": "This is a fair point, but signing could be taught in short sessions during music or PE lessons, so it would take no time away from maths and reading."
+            },
+            {
+              "quote": "every children should learn",
+              "type": "weakness",
+              "note": "'Every' is always followed by a singular noun and a singular verb.",
+              "fix": "every child should learn"
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "At present, only a small minority of hearing people can use sign language, which means that deaf people often struggle to take part in everyday conversations. In my view, teaching the basics of sign language at primary school is a good idea, although it should not replace the subjects that children already study.\n\nThe main benefit is that it would make schools and communities more inclusive. When deaf children attend a mainstream school, they often feel isolated because their classmates cannot understand them. If every pupil knew simple signs for greetings, feelings and classroom instructions, deaf children could join in games and group work more easily. For example, a primary school near my home started a weekly signing club, and the parents said that the only deaf pupil became much more confident and played with other children at break. Furthermore, children who learn signs early will remember them as adults, which mean that the next generation of shop assistants, nurses and police officers will be able to communicate with deaf customers and patients.\n\nOn the other hand, there are some disadvantages. Firstly, there are not enough teachers who can use sign language well. Moreover, primary pupils already have a lot of subjects, and parents may worry that reading and maths will be affected. However, I think these problems are not serious. In addition, the lessons can be short.\n\nIn conclusion, I agree that sign language should be taught at primary school, because it helps deaf children to feel included and prepares all children for the future. Despite there are some practical difficulties, the advantages are more than the disadvantages. Therefore, all schools should start it immediately.",
+          "comments": {
+            "task": "All parts of the question are addressed and the position (teach the basics, but without replacing existing subjects) is clear from the first paragraph. The first body paragraph is well supported with a reason, an explanation and a local example. Development then becomes uneven: two drawbacks are listed and dismissed in two short sentences ('these problems are not serious'; 'the lessons can be short'), and the condition promised in the introduction is never explained. The final sentence ('start it immediately') claims more than the essay has argued.",
+            "coherence": "The essay is logically organised into four paragraphs, each with a clear function, and the argument is easy to follow. Cohesion is sometimes mechanical, though. Almost every sentence in the third paragraph opens with a linker ('On the other hand', 'Firstly', 'Moreover', 'However', 'In addition'), and these labels stand in for real connections between the ideas. 'Furthermore' and 'Therefore' are used in the same automatic way. Reference is generally clear, but 'start it' in the last line is vague.",
+            "lexical": "There is enough vocabulary to discuss the topic with some flexibility, and several items are well chosen: 'a small minority of hearing people', 'mainstream school', 'feel isolated', 'more inclusive', 'a weekly signing club'. Precision drops elsewhere: 'a lot of subjects', 'these problems are not serious' and 'the advantages are more than the disadvantages' are understandable but general. 'Children' appears seven times; using 'pupils' or 'young learners' more often would add variety.",
+            "grammar": "A mix of simple and complex sentences is used, including relative clauses, a 'when' clause, an 'although' clause and an accurate second conditional, and many sentences are error-free. The errors appear where the structure becomes more ambitious: agreement inside a relative clause ('which mean') and 'despite' followed by a full clause ('Despite there are'). These do not obscure the meaning, but they show incomplete control of complex forms. Punctuation is accurate."
+          },
+          "annotations": [
+            {
+              "quote": "teaching the basics of sign language at primary school is a good idea, although it should not replace the subjects that children already study",
+              "type": "strength",
+              "note": "A clear position with a condition attached. This is more thoughtful than a simple 'I agree' and tells the reader what to expect. (The essay loses marks later because the condition is never explained.)"
+            },
+            {
+              "quote": "If every pupil knew simple signs for greetings, feelings and classroom instructions",
+              "type": "strength",
+              "note": "An accurate second conditional with a specific list. It shows exactly what 'the basics' would mean in practice, which makes the argument concrete."
+            },
+            {
+              "quote": "a primary school near my home started a weekly signing club, and the parents said that the only deaf pupil became much more confident",
+              "type": "strength",
+              "note": "A specific example with a result. It shows how the idea worked in one school and what changed for the child, so it supports the claim that comes before it."
+            },
+            {
+              "quote": "which mean that the next generation",
+              "type": "weakness",
+              "note": "Here 'which' refers to the whole idea before it and takes a singular verb. It is a small slip, but slips inside complex sentences are what keep Grammar below band 7.",
+              "fix": "which means that the next generation"
+            },
+            {
+              "quote": "primary pupils already have a lot of subjects",
+              "type": "weakness",
+              "note": "'A lot of subjects' is vague and informal. The real worry is time, so a precise noun phrase would raise Lexical Resource.",
+              "fix": "primary pupils already have a crowded timetable"
+            },
+            {
+              "quote": "In addition, the lessons can be short.",
+              "type": "weakness",
+              "note": "This could be the strongest answer to the timetable problem, but it is a single unexplained sentence attached with a mechanical 'In addition'. Rebuttals that are stated but not developed are the main reason Task Response stays below band 7.",
+              "fix": "As for the timetable, ten minutes of signing at the start of each day, or a few signed songs in music lessons, would be enough to learn the basics without taking time from reading or maths."
+            },
+            {
+              "quote": "Despite there are some practical difficulties, the advantages are more than the disadvantages",
+              "type": "weakness",
+              "note": "Two slips in the sentence that sums up the argument. 'Despite' is a preposition, so it is followed by a noun or an -ing form; before a full clause, use 'although'. And in natural English advantages 'outweigh' disadvantages; they are not 'more than' them.",
+              "fix": "Although there are some practical difficulties, the advantages clearly outweigh the disadvantages."
+            },
+            {
+              "quote": "Therefore, all schools should start it immediately.",
+              "type": "weakness",
+              "note": "The final line undoes some good work. 'Start it' has nothing exact to refer to, 'Therefore' is added automatically, and 'immediately' claims more than the essay has argued: the introduction said that signing should not replace existing subjects, and the teacher shortage has not been solved.",
+              "fix": "Primary schools should introduce basic signing gradually, as training becomes available, without cutting time from the subjects pupils already study."
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Sign language is usually treated as a specialist skill, learned by the families and teachers of deaf children and by almost nobody else. I largely agree that it deserves a modest place in every primary school, provided that it is taught as a practical means of communication rather than as one more subject to be tested.\n\nThe most compelling reason is that inclusion depends on the hearing majority, not only on the deaf child. A deaf pupil in a mainstream class can have an excellent interpreter and still spend every break time on the edge of the playground, because friendship happens in the quick, unplanned exchanges that no adult can translate. Thirty classmates who can sign 'Do you want to play?' or 'What did the teacher say?' change that child's day far more than extra support staff ever could.\n\nThere is a longer-term gain as well. Children who learn to sign at seven tend to keep at least the basics, and in twenty years' time they will be the receptionists, pharmacists and bus drivers whom deaf adults rely on. A skill picked up casually in childhood could, in this way, remove a great many small barriers from public life.\n\nAdmittedly, the practical objections are real. Few primary teachers can sign themselves, and the timetable is already crowded with literacy and numeracy, which parents rightly regard as essential. Some critics also argue that the effort would be wasted in schools with no deaf pupils at all. Yet none of these points is decisive. Basic signing could be woven into existing routines, such as morning registration or songs in music lessons, and supported by visiting deaf instructors, an approach that cost relatively little. As for schools without deaf pupils, their children will still grow up to share streets, workplaces and families with deaf people.\n\nIn short, I believe a foundation in sign language would benefit deaf and hearing children alike, so long as it remains light, practical and well supported rather than another examination subject.",
+          "comments": {
+            "task": "The question is fully addressed with a clear, qualified position: sign language deserves a modest place in primary schools, on condition that it is practical rather than examined. That condition is set in the first paragraph, applied in the fourth and restated at the end, so the position never shifts. Ideas are extended and supported (the pupil 'on the edge of the playground'). Three objections are raised and answered. One claim about memory is stated more firmly than the essay supports, which keeps it just short of a 9.",
+            "coherence": "Ideas are sequenced logically: strongest reason, second reason, objections and replies, conclusion. Each paragraph has one clear job. Cohesion is managed without drawing attention to itself: 'as well', 'Admittedly', 'Yet', 'As for' and 'In short' are used sparingly, and much of the linking is done through reference ('that child's day', 'in this way', 'none of these points', 'an approach that'). The reader never has to re-read a sentence to follow the argument.",
+            "lexical": "A wide range of vocabulary is used naturally and precisely: 'a specialist skill', 'a modest place', 'the hearing majority', 'quick, unplanned exchanges', 'picked up casually', 'woven into existing routines', 'decisive'. The everyday examples ('Do you want to play?') are chosen with care rather than inflated. Collocation and word form are accurate, and there is no memorised phrasing. Spelling is error-free.",
+            "grammar": "A wide range of structures is used flexibly: 'provided that', a past participle phrase ('learned by the families ...'), a relative clause with 'whom' after a preposition-final verb, a modal of possibility ('could, in this way, remove') and a long noun phrase in apposition ('an approach that ...'). Short sentences ('Yet none of these points is decisive.') are placed for emphasis. Almost every sentence is error-free; the one slip is an agreement error in a relative clause ('an approach that cost'). Punctuation is fully under control."
+          },
+          "annotations": [
+            {
+              "quote": "I largely agree that it deserves a modest place in every primary school, provided that it is taught as a practical means of communication",
+              "type": "strength",
+              "note": "A precise, qualified position in one sentence. 'Largely', 'modest' and 'provided that' show the exact extent of the writer's agreement, which is what 'To what extent' asks for."
+            },
+            {
+              "quote": "inclusion depends on the hearing majority, not only on the deaf child",
+              "type": "strength",
+              "note": "The main reason reframes the question: the policy is not about helping deaf pupils but about changing everyone else. An original angle like this, stated in one clear sentence, is typical of band 8 and above."
+            },
+            {
+              "quote": "friendship happens in the quick, unplanned exchanges that no adult can translate",
+              "type": "strength",
+              "note": "The explanation shows why an interpreter is not enough, so the reason is fully extended rather than simply asserted. The adjectives 'quick, unplanned' are exact and natural."
+            },
+            {
+              "quote": "Children who learn to sign at seven tend to keep at least the basics",
+              "type": "weakness",
+              "note": "The one place where the essay states a general claim as fact without support. A band 9 writer would either hedge the claim or link it to experience, so that the reader is not asked to accept it on trust.",
+              "fix": "Children who learn to sign at seven are likely to keep at least the basics, just as most adults still remember the songs they learned in their first years at school"
+            },
+            {
+              "quote": "the receptionists, pharmacists and bus drivers whom deaf adults rely on",
+              "type": "strength",
+              "note": "A concrete list turns an abstract benefit into a picture of everyday life, and 'whom ... rely on' is accurate formal grammar used without strain."
+            },
+            {
+              "quote": "Yet none of these points is decisive.",
+              "type": "strength",
+              "note": "After three objections, one short sentence turns the argument. 'None of these points' sums up the whole previous paragraph, so the writer links by reference instead of with a list of connectors."
+            },
+            {
+              "quote": "an approach that cost relatively little",
+              "type": "weakness",
+              "note": "A rare slip. 'Approach' is singular and the sentence is about the present, so the verb needs -s. One isolated error like this does not threaten a band 8 for grammar, but a final read-through would catch it.",
+              "fix": "an approach that costs relatively little"
+            },
+            {
+              "quote": "so long as it remains light, practical and well supported rather than another examination subject",
+              "type": "strength",
+              "note": "The conclusion returns to the condition set in the introduction, so the position at the end is exactly the position at the start, and no new idea is added."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: answer the exact question. The 5.5 essay spends three sentences on jobs, hospitals and banks for deaf adults; the 6.5 essay keeps every paragraph on why children should learn signing at school. Before you write a paragraph, check that its main idea answers 'why teach this to every primary pupil?'",
+        "5.5 to 6.5: one main idea per paragraph, and remove the errors that repeat. Split the long body paragraph, then proofread for the slips that appear in almost every line: agreement ('the banks do not', 'some people say'), plurals after 'many' ('many problems') and singular nouns after 'every' ('every child').",
+        "6.5 to 8: develop every idea you raise, including the opposing ones. The 6.5 essay dismisses two drawbacks in two short sentences; the band 8 essay answers three objections with a practical plan ('morning registration or songs in music lessons') and a reason ('share streets, workplaces and families').",
+        "6.5 to 8: link with meaning, not with labels. Replace the chain 'Firstly / Moreover / However / In addition' with reference words that pick up the previous idea ('none of these points', 'in this way'), and keep linkers for real turns in the argument.",
+        "6.5 to 8: choose the exact word and keep the position exact. Write 'a crowded timetable', not 'a lot of subjects', and 'outweigh', not 'are more than'. End by repeating your condition ('so long as it remains light, practical and well supported'), not with a wider claim such as 'start it immediately'."
+      ]
+    },
+    {
+      "id": "bs-01-2",
+      "task": "task2",
+      "topic": "environment",
+      "title": "Governments or individuals: who should protect the environment?",
+      "prompt": "Some people argue that looking after the environment is the duty of governments, as only they have the power to make laws and fund large projects. Others believe that it is individuals who must take responsibility through the way they live.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "Environment problem is one of the most serious problem in the world today. Some people think government should responsible for it, but other people think individuals should do it. This essay will discuss both views and give my opinion.\n\nOn the one hand, government has a lot of power and money. They can make the laws to stop factories which make polution in the air and the rivers. For example, in my city the government closed two old factories last year and after that the air become more clean. Government can also build the public transport, like metro and buses, then people don't need to drive their cars every day. Without government, the normal people cannot do these big things because it cost too much money.\n\nOn the other hand, individuals are also important. If everybody throw rubbish on the street, the city will be dirty and government cannot clean everything. People should recycle and save the water and electricty at home. Nowadays many people buy too many clothes and plastic things which they don't really need it, this is bad for environment. Also young people like to use the mobile phone all day and they change it every year. In my opinion the education is the best way, children must learn in school how to protect the nature.\n\nIn conclusion, both government and individuals have responsibility for environment. Every coin has two sides. I think government is more important but people should help too, if we work together the world will be better place for our children.",
+          "comments": {
+            "task": "Both views are presented and an opinion is given, so all three parts of the task are attempted. The government view is supported by a relevant local example (the two factories). The individual view is weaker: it turns into a list of things people 'should' do, and the sentence about young people using mobile phones all day is not clearly linked to the environment. The writer's own opinion appears only in the last sentence, with no reason why government is 'more important', and an earlier 'In my opinion' about education blurs the position.",
+            "coherence": "The four-paragraph plan is clear, and 'On the one hand' and 'On the other hand' show the reader where each view begins. Inside the paragraphs, however, ideas are added one after another with 'also', 'then' and commas, so the second body paragraph has no central topic and ends on a new idea (education). Several sentences are joined with a comma where a full stop or a linking word is needed. 'Every coin has two sides' is a memorised phrase that adds nothing to the conclusion.",
+            "lexical": "The range is limited to basic topic words, with heavy repetition: 'government' appears eight times with no alternative such as 'the state' or 'the authorities', and 'people' does most of the work for individuals. Choices are simple and sometimes imprecise ('big things', 'plastic things', 'the normal people', 'make polution'). There are spelling errors in common topic words ('polution', 'electricty'). The meaning is clear, but there is little evidence of less common vocabulary or collocation.",
+            "grammar": "Simple sentences are mostly successful and there are attempts at complex ones ('factories which ...', 'If everybody ...', 'because ...'). Errors are frequent: articles are added or missed ('the education', 'the nature', 'for environment', 'better place'), third person and past forms slip ('it cost', 'everybody throw', 'the air become'), 'should responsible' lacks 'be', and 'which they don't really need it' repeats the object. Comma splices are common. The errors rarely hide the meaning, but they occur in most sentences."
+          },
+          "annotations": [
+            {
+              "quote": "Environment problem is one of the most serious problem in the world today.",
+              "type": "weakness",
+              "note": "After 'one of the' the noun must be plural, and 'environment' needs its adjective form before a noun. The sentence is also very general; it is better to move straight to the two views in the question.",
+              "fix": "Environmental damage is one of the most serious problems facing the world today."
+            },
+            {
+              "quote": "government should responsible for it",
+              "type": "weakness",
+              "note": "'Responsible' is an adjective, so it needs 'be' after the modal verb. This error is on the key word of the question, so an examiner will notice it immediately.",
+              "fix": "governments should be responsible for it"
+            },
+            {
+              "quote": "in my city the government closed two old factories last year",
+              "type": "strength",
+              "note": "A specific, relevant example: it names an action that only a government could take, and the next clause gives its result. This is the best-supported point in the essay."
+            },
+            {
+              "quote": "after that the air become more clean",
+              "type": "weakness",
+              "note": "Tense and comparative form: the event is finished, so use the past simple, and the short adjective 'clean' takes -er.",
+              "fix": "after that the air became cleaner"
+            },
+            {
+              "quote": "plastic things which they don't really need it, this is bad for environment",
+              "type": "weakness",
+              "note": "Three problems: 'which' already stands for the object, so 'it' must go; two full sentences are joined with only a comma; and 'environment' needs 'the'.",
+              "fix": "plastic goods which they do not really need. This is bad for the environment."
+            },
+            {
+              "quote": "Also young people like to use the mobile phone all day and they change it every year.",
+              "type": "weakness",
+              "note": "It is not clear how using a phone all day harms the environment, so the sentence reads as off-topic. The useful idea (replacing a phone every year creates waste) is hidden at the end.",
+              "fix": "Many young people also replace their mobile phone every year, which creates electronic waste that is difficult to recycle."
+            },
+            {
+              "quote": "In my opinion the education is the best way, children must learn in school how to protect the nature.",
+              "type": "weakness",
+              "note": "'In my opinion' signals the writer's answer, but education is a new topic that belongs to neither view, and it differs from the opinion in the conclusion. Keep one opinion and put it where the reader expects it. Note also that 'education' and 'nature' take no article when you speak in general.",
+              "fix": "Leave the opinion for the conclusion and link the idea to the paragraph's topic: 'Individuals also learn these habits young, so schools should teach children how to protect nature.'"
+            },
+            {
+              "quote": "I think government is more important but people should help too, if we work together the world will be better place for our children.",
+              "type": "weakness",
+              "note": "The opinion finally appears, but without a reason: why is government more important? The sentence then slides into a slogan. In a discussion essay your opinion must be justified, ideally in the introduction and again here.",
+              "fix": "I think governments have the greater responsibility, because only they can control large polluters, but individuals should support them through their daily habits."
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Environmental damage has become a concern for almost every country, and there is a debate about who should be responsible for dealing with it. Some people put this duty on governments, while others think ordinary people should change their own behaviour. I believe that both have a role, but governments have the bigger one.\n\nThose who think the state should lead argue that only it has the authority to control big polluters. A single family can reduce its rubbish, but it cannot force a power station to cut its emissions. Laws and taxes can change the behaviour of millions of people at once. For example, when several countries introduced a small charge for plastic bags in supermarkets, the number of bags used was dropped dramatically within a few months, which no campaign had managed to do it before. Moreover, governments can afford to invest in clean energy and railways, which are too expensive for private citizens.\n\nOn the other hand, some people say that individuals are the ones who must act, because pollution is made by our daily habits. If people would buy less, eat less meat and use public transport, the effect would be big. Moreover, politicians usually follow what voters want, so nothing will change if people do not care.\n\nIn my view, although personal choices matter, they are not enough without rules. Most people want to protect nature, but they will not choose the green option when it is more expensive or less comfortable. Therefore, the government must make this option easier and cheaper, and then individuals will do their part.\n\nIn conclusion, both sides are responsible, but I think governments should carry the main responsibility because of their power to change the whole system.",
+          "comments": {
+            "task": "Both views are discussed, and the writer's opinion is clear from the introduction and consistent to the end: both are responsible, governments more so. The government view is well developed, with reasoning and the plastic bag example. The treatment is uneven, though: the individual view gets three short sentences, a list of actions and no example, so it reads as a formality. The opinion paragraph makes a fair point (people avoid the more expensive option) but ends with an unsupported prediction that 'individuals will do their part'.",
+            "coherence": "Paragraphing is logical: one paragraph for each view, one for the opinion and a short conclusion, with clear progression from one to the next. Topic sentences tell the reader what each paragraph is for. Cohesive devices are used correctly but with some overuse: 'Moreover' appears in two consecutive paragraphs simply to add a point, and 'Therefore' and 'In conclusion' are rather mechanical. Reference is mostly well handled ('this duty', 'this option'), although 'both sides' in the conclusion is loose.",
+            "lexical": "The vocabulary is adequate for the task and sometimes good: 'the authority to control big polluters', 'cut its emissions', 'private citizens', 'personal choices'. Elsewhere the word choice is imprecise or slightly unnatural: 'put this duty on governments', 'pollution is made by our daily habits', 'the effect would be big', 'less comfortable' (for 'less convenient') and 'the bigger one'. 'Responsible' and 'responsibility' both appear in the one-sentence conclusion. There are no spelling errors.",
+            "grammar": "There is a good mix of simple and complex sentences, with relative clauses and 'although', 'when' and 'if' clauses carrying the argument, and many sentences are accurate. Errors come in the more complex structures: an intransitive verb put into the passive ('was dropped dramatically'), an extra object pronoun in a relative clause ('had managed to do it before') and 'would' in an if-clause ('If people would buy less'). The switch between 'governments' and 'the government' is inconsistent. The meaning is never in doubt."
+          },
+          "annotations": [
+            {
+              "quote": "Some people put this duty on governments",
+              "type": "weakness",
+              "note": "'Put a duty on' is not a natural collocation. Use 'place the responsibility on' or 'hold someone responsible'.",
+              "fix": "Some people hold governments responsible"
+            },
+            {
+              "quote": "I believe that both have a role, but governments have the bigger one.",
+              "type": "strength",
+              "note": "The opinion is given in the introduction, so the reader knows the writer's position before the two views are discussed. 'Greater' would be more precise than 'bigger', but the position itself is clear."
+            },
+            {
+              "quote": "A single family can reduce its rubbish, but it cannot force a power station to cut its emissions.",
+              "type": "strength",
+              "note": "A concrete contrast that explains the argument about scale without needing statistics. Clear reasoning like this is why the government paragraph is the strongest part of the essay."
+            },
+            {
+              "quote": "the number of bags used was dropped dramatically within a few months, which no campaign had managed to do it before",
+              "type": "weakness",
+              "note": "Two slips in an otherwise effective example. 'Drop' in the sense of 'fall' has no passive, and 'which' already stands for the object of 'do', so 'it' must be removed. It is also unclear what 'which' refers to.",
+              "fix": "the number of bags used dropped dramatically within a few months, a result that no campaign had managed to achieve before"
+            },
+            {
+              "quote": "pollution is made by our daily habits",
+              "type": "weakness",
+              "note": "Collocation: pollution is 'caused by' something or 'results from' it; it is not 'made by' it.",
+              "fix": "pollution is caused by our daily habits"
+            },
+            {
+              "quote": "If people would buy less, eat less meat and use public transport, the effect would be big.",
+              "type": "weakness",
+              "note": "The individual view is reduced to a list with no example, and the result is described only as 'big'. Grammar: the if-clause of a second conditional takes the past simple, not 'would'.",
+              "fix": "If people bought less, ate less meat and used public transport, household emissions would fall considerably; in my own family, giving up our second car cut our fuel use by about half."
+            },
+            {
+              "quote": "although personal choices matter, they are not enough without rules",
+              "type": "strength",
+              "note": "A concession ('although ...') followed by the writer's own judgement. The sentence weighs the two views against each other instead of repeating them, which is what 'give your own opinion' requires."
+            },
+            {
+              "quote": "Therefore, the government must make this option easier and cheaper, and then individuals will do their part.",
+              "type": "weakness",
+              "note": "'Therefore' introduces a conclusion that goes further than the evidence: the essay has not shown that people will act once the green option is cheaper. A claim like this needs hedging.",
+              "fix": "Governments therefore need to make this option easier and cheaper, after which individuals are far more likely to do their part."
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Few people now dispute that the natural world needs protecting; the disagreement is over who should bear the burden. While some hold governments accountable, others insist that responsibility begins at home. My own view is that the state must lead, but that it will only do so when citizens demand it.\n\nThe case for government responsibility rests on scale. The most damaging activities, such as burning coal for electricity or clearing forests for farmland, are carried out by industries that no household can influence directly. Only legislation can cap emissions, and only public budgets can pay for rail networks or flood defences. Regulation also solves a problem of fairness: a factory owner who cuts pollution voluntarily faces higher costs than competitors who do not, whereas a law binds everyone equally.\n\nSupporters of individual responsibility point out, quite reasonably, that industries pollute on our behalf. Every flight taken and every shirt discarded after a season creates demand that somebody will meet. If enough consumers chose differently, they argue, companies would have to follow. There is some truth in this: small habits such as repairing goods do add up across a population. Yet experience suggests that most people recycle or cycle to work only when it is convenient, which usually means when the authorities have provided the bins and the cycle lanes.\n\nFor this reason, I regard the two views as less opposed than they appear. Individuals do have a duty, but its most effective form is political rather than domestic: voting for, and putting up with, policies that make greener living the easier choice. Governments, for their part, are answerable for delivering them.\n\nIn conclusion, individual effort is not enough: lasting environmental protection depends on rules and investment that only governments can provide, and on citizens willing to ask for both.",
+          "comments": {
+            "task": "Both views are discussed in depth before the writer judges between them, and the opinion (the state must lead, but only does so when citizens demand it) is stated in the introduction, argued in the fourth paragraph and echoed in the final line. Each view is given in its strongest form: scale and fairness for governments, consumer demand for individuals. The idea that an individual's main duty is political is an original, well-reasoned answer, not a simple 'both are important'. It gets only one short paragraph and no illustration, though, and that thin patch is what keeps the essay at band 8.",
+            "coherence": "The argument moves in clear steps: the first view, the second view and its limits, the writer's own synthesis, the conclusion. Every paragraph opens with a sentence that states its purpose ('The case for government responsibility rests on scale'). Linking words are few and exact ('whereas', 'Yet', 'For this reason'), and cohesion comes mainly from reference and substitution ('do so', 'There is some truth in this', 'delivering them', 'ask for both'). Paragraphing is appropriate and the essay is effortless to follow.",
+            "lexical": "The writer uses a wide resource fluently and with precision: 'bear the burden', 'hold governments accountable', 'cap emissions', 'flood defences', 'binds everyone equally', 'pollute on our behalf', 'answerable for delivering them'. Words are chosen for exact meaning, as in the contrast 'political rather than domestic'. The only lapse is one of register: the phrasal verb 'putting up with' is conversational, where 'tolerating' would suit an academic essay. Spelling and word formation are accurate throughout.",
+            "grammar": "A wide range of structures is used with full control: a semicolon balancing two clauses, 'While some ..., others ...', reduced relative clauses ('Every flight taken'), a second conditional with a reporting clause inserted ('If enough consumers chose differently, they argue, companies would have to follow') and emphatic 'do' ('do add up', 'do have a duty'). Punctuation, including colons and paired commas, is accurate. The sentences are error-free."
+          },
+          "annotations": [
+            {
+              "quote": "My own view is that the state must lead, but that it will only do so when citizens demand it.",
+              "type": "strength",
+              "note": "The opinion is stated before the discussion and already connects the two views, so everything that follows has a direction. 'Do so' avoids repeating 'lead': this is substitution, a cohesion feature named in the band 7 descriptor."
+            },
+            {
+              "quote": "a factory owner who cuts pollution voluntarily faces higher costs than competitors who do not, whereas a law binds everyone equally",
+              "type": "strength",
+              "note": "The fairness argument is explained through a small, concrete case instead of an abstract claim. 'Whereas' sets up a precise contrast, and 'binds everyone equally' is exact, economical wording."
+            },
+            {
+              "quote": "If enough consumers chose differently, they argue, companies would have to follow.",
+              "type": "strength",
+              "note": "An accurate second conditional, with 'they argue' inserted to show that this is the other side's view and not the writer's. Attributing opinions clearly is essential in a discussion essay."
+            },
+            {
+              "quote": "Yet experience suggests that most people recycle or cycle to work only when it is convenient",
+              "type": "strength",
+              "note": "The writer evaluates the individual view instead of only reporting it. 'Experience suggests' and 'most people' hedge the claim, so it does not over-generalise."
+            },
+            {
+              "quote": "its most effective form is political rather than domestic",
+              "type": "strength",
+              "note": "This is the essay's original idea: it does not choose between the two views but shows how one works through the other. A position that goes beyond 'both are important' is what lifts Task Response to band 8."
+            },
+            {
+              "quote": "voting for, and putting up with, policies",
+              "type": "weakness",
+              "note": "A rare slip in register. 'Put up with' is conversational. The single verb 'tolerate' has the same meaning (accepting something you find inconvenient) and suits the style of an academic essay.",
+              "fix": "voting for, and tolerating, policies"
+            },
+            {
+              "quote": "Governments, for their part, are answerable for delivering them.",
+              "type": "weakness",
+              "note": "The paragraph that carries the writer's own opinion stops here, after only three sentences. Its original idea, that an individual's duty is mainly political, is asserted but never shown in action, so this is the least developed part of the essay. A band 9 answer would develop its central idea as fully as its supporting ones.",
+              "fix": "Before this sentence, add an illustration: 'A charge for driving into a city centre, for example, lasts only where residents are prepared to accept it at the next election.'"
+            },
+            {
+              "quote": "lasting environmental protection depends on rules and investment that only governments can provide, and on citizens willing to ask for both",
+              "type": "strength",
+              "note": "The conclusion sums up the whole argument in one sentence and matches the introduction exactly. There are no new ideas and no recycled wording from earlier paragraphs."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: put your opinion where the examiner can find it. The 5.5 essay hides its view in the last sentence and gives no reason for it; the 6.5 essay states it in the introduction, gives it a paragraph of its own and repeats it in the conclusion.",
+        "5.5 to 6.5: turn lists of 'should' into reasons. 'People should recycle and save water' is advice, not discussion. Explain why each side holds its view, as the 6.5 essay does with 'only it has the authority to control big polluters'.",
+        "5.5 to 6.5: fix the errors that repeat. Check every 'the' before a general noun (nature, education, but 'the environment'), every third person verb ('it costs', 'everybody throws') and every comma that joins two full sentences.",
+        "6.5 to 8: give both views the same depth. The 6.5 essay develops the government view over five sentences and the individual view over three; the band 8 essay gives each side a reason, an illustration and an evaluation before judging between them.",
+        "6.5 to 8: make your opinion an argument of its own, in exact words. 'Both are responsible, but governments more' is clear; 'its most effective form is political rather than domestic' adds something new. Precision works the same way at word level: 'caused by', not 'made by'; 'fall considerably', not 'be big'."
+      ]
+    },
+    {
+      "id": "bs-01-3",
+      "task": "letter",
+      "topic": "business",
+      "title": "Complaint letter: late and damaged furniture delivery",
+      "prompt": "You ordered some furniture from a shop for your new home. It was delivered much later than the shop had promised, and part of the order was damaged when it arrived.\n\nWrite a letter to the manager of the shop. In your letter\n\n- give details of your order\n- describe the problems with the delivery\n- say what you would like the manager to do\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "Dear Sir or Madam,\n\nMy name is Karim and I am your customer. I am writing this letter because I am very angry about your service. I buy a sofa and a table from your shop in last month and I paid already all the money, 620 pounds.\n\nYour worker told me the delivery will come in three days, but it didn't come. I called your shop many times and nobody could explain me what happen. I waited two weeks for it! It was very bad for me because I had to take two days off from my job for wait at home. When the furnitures finally arrived, I saw the table have a big scratch on the top and one leg of the sofa was broke. The delivery men just left it and went away, they didn't say sorry.\n\nI want you solve this problem as soon as possible. Please send me new one or give my money back. If not, I will tell all my friends don't buy from you.\n\nBest wishes,\nKarim Haddad",
+          "comments": {
+            "task": "The purpose (a complaint) is clear and all three bullet points are present, but they are not equally covered. The order is described in a single sentence that gives the items and the price but no date or order number, so a manager could not easily find it. The delivery problems are the best-developed part. The request is unclear ('new one or give my money back': for which item?). The tone is variable: 'I am very angry', the exclamation mark and the threat about telling friends are too emotional, and 'Best wishes' is a closing for a friend.",
+            "coherence": "The letter follows a sensible order (who I am, what happened, what I want) and its three paragraphs roughly match the bullet points. Inside the paragraphs, short sentences are placed side by side or joined with 'and', 'but' and 'because', and there is little else to guide the reader. 'It' is used loosely: in 'it didn't come', 'I waited two weeks for it' and 'just left it' the reader has to work out what is meant each time. The comma before 'they didn't say sorry' joins two sentences that should be separate.",
+            "lexical": "The vocabulary is simple and enough to tell the story, but it is the language of speech, not of a formal letter: 'very angry', 'very bad for me', 'your worker', 'say sorry', 'solve this problem'. There is no complaint vocabulary such as 'dissatisfied', 'refund', 'replacement' or 'inconvenience'. Errors in word form and countability are noticeable ('the furnitures', 'was broke'). 'A big scratch on the top' is a clear, useful detail.",
+            "grammar": "The writer manages simple past narration in places ('I called', 'I waited', 'finally arrived') and tries complex sentences with 'because' and 'When'. Errors are frequent, though: tense ('I buy', 'what happen', 'the table have'), reported speech ('told me the delivery will come'), verb patterns ('for wait', 'want you solve', 'explain me', 'tell all my friends don't buy') and articles ('send me new one'). Contractions such as 'didn't' do not belong in a formal letter. The message is still understood."
+          },
+          "annotations": [
+            {
+              "quote": "My name is Karim and I am your customer.",
+              "type": "weakness",
+              "note": "A formal letter does not begin by giving your name (it goes under the closing). The first sentence should state why you are writing; a clearly stated purpose is one of the things examiners look for at band 7.",
+              "fix": "I am writing to complain about a sofa and a table that I recently ordered from your shop."
+            },
+            {
+              "quote": "I am very angry about your service",
+              "type": "weakness",
+              "note": "Too emotional for a formal complaint. Formal letters express strong feelings in calm, measured words, which makes the writer sound more serious, not less.",
+              "fix": "I am extremely dissatisfied with your service"
+            },
+            {
+              "quote": "I buy a sofa and a table from your shop in last month and I paid already all the money",
+              "type": "weakness",
+              "note": "This is the whole answer to the first bullet point, and it gives the manager little to search for: no date and no order number. Grammar: a finished past action needs the past simple, and 'last month' takes no preposition.",
+              "fix": "On 14 April I bought a three-seat sofa and a coffee table from your shop (order number 4471) and paid the full price of £620."
+            },
+            {
+              "quote": "Your worker told me the delivery will come in three days, but it didn't come.",
+              "type": "weakness",
+              "note": "After a past reporting verb ('told'), 'will' moves back to 'would'. 'Your worker' sounds disrespectful ('a member of your staff' is neutral), and the contraction 'didn't' is informal.",
+              "fix": "A member of your staff told me that the furniture would be delivered within three days, but it did not arrive."
+            },
+            {
+              "quote": "a big scratch on the top",
+              "type": "strength",
+              "note": "A precise detail. Saying exactly what the damage is and where it is makes the complaint believable and tells the shop what to check."
+            },
+            {
+              "quote": "Please send me new one or give my money back.",
+              "type": "weakness",
+              "note": "The request does not say which item is meant or which solution the writer prefers, so the manager cannot act on it. In a formal letter, requests are also softened with 'I would like' or 'I would be grateful if'.",
+              "fix": "I would like you to replace both damaged items or, if that is not possible, to refund the full amount."
+            },
+            {
+              "quote": "If not, I will tell all my friends don't buy from you.",
+              "type": "weakness",
+              "note": "A threat damages the tone, and the grammar is wrong (the pattern is 'tell someone not to do something'). A formal letter ends by saying what response is expected.",
+              "fix": "I look forward to hearing from you within the next seven days."
+            },
+            {
+              "quote": "Best wishes,",
+              "type": "weakness",
+              "note": "'Dear Sir or Madam' is paired with 'Yours faithfully'. 'Best wishes' is for friends, so the ending clashes with the formal opening and adds to the uneven tone.",
+              "fix": "Yours faithfully,"
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Dear Sir or Madam,\n\nI am writing to complain about the delivery of a wardrobe and a double bed which I ordered from your Riverside branch on 2 September. The order number is FB-20417 and the total price was £780.\n\nFirstly, when I paid, the sales assistant promised me that the furniture will be delivered within seven days. However, it arrived on 28 September, almost three weeks late, and nobody contacted me to explain the reason of the delay. Because of this, I had to sleep on the floor of my new flat, which was really annoying.\n\nMoreover, when I opened the boxes I found that one of the wardrobe doors was cracked and the mirror on it was broken into pieces. I am sure this happened during the transport, as the packaging was also damaged.\n\nTherefore, I would like you to replace the wardrobe door as soon as possible. I also think I should get some compensation for the late delivery, for example to give back the delivery fee of £45.\n\nI look forward to hearing from you soon.\n\nYours faithfully,\nLucia Fernandes",
+          "comments": {
+            "task": "The purpose is stated in the first sentence and all three bullet points are covered with relevant detail: the branch, date, order number and price; the long delay, the cracked door and the broken mirror; a replacement door and a refund of the delivery fee. The format, opening and closing are correct. The tone is mostly formal and polite but slips in places: 'which was really annoying' is conversational, and 'I also think I should get some compensation' sounds hesitant where a formal request is needed.",
+            "coherence": "The letter is clearly organised: the order details, the delay, the damage and the request each have a paragraph of their own, followed by a closing line, so it is easy to follow. The linking is rather mechanical, however: 'Firstly', 'Moreover' and 'Therefore' open three paragraphs in a row. These are essay markers and read stiffly in a letter, and 'Firstly' is never followed by a second point of the same kind. Reference is handled well inside paragraphs ('it arrived', 'Because of this', 'the mirror on it', 'this happened').",
+            "lexical": "The vocabulary is adequate and often appropriate for a complaint: 'sales assistant', 'packaging', 'compensation', 'delivery fee', 'cracked'. Some choices are imprecise or not quite natural: 'the reason of the delay' (wrong preposition), 'during the transport' (better: 'in transit' or 'during delivery'), 'give back the delivery fee' (for 'refund') and 'get some compensation' (for 'receive'). 'Really annoying' belongs to spoken English. Spelling is accurate.",
+            "grammar": "Sentence forms are varied, with relative clauses, time clauses and 'as' for reason, and most simple and compound sentences are correct. Errors occur in the more complex ones: there is no backshift after a past reporting verb ('promised me that the furniture will be delivered'), and the final request breaks down ('for example to give back the delivery fee'), leaving it unclear who should do what. Articles and prepositions slip occasionally ('during the transport', 'the reason of'). Punctuation is good."
+          },
+          "annotations": [
+            {
+              "quote": "I am writing to complain about the delivery of a wardrobe and a double bed which I ordered from your Riverside branch on 2 September.",
+              "type": "strength",
+              "note": "The purpose, the items, the branch and the date all arrive in the first sentence, so a manager could find the order at once. This is the clear purpose that a band 7 letter needs."
+            },
+            {
+              "quote": "Firstly, when I paid, the sales assistant promised me that the furniture will be delivered within seven days.",
+              "type": "weakness",
+              "note": "After 'promised' (past), the future 'will' becomes 'would'. The same slip appears in the 5.5 letter: it is one of the last to disappear. 'Firstly' is an essay marker and no 'Secondly' follows it; in a letter, the time phrase 'When I paid' is enough to move the story on.",
+              "fix": "When I paid, the sales assistant promised me that the furniture would be delivered within seven days."
+            },
+            {
+              "quote": "it arrived on 28 September, almost three weeks late, and nobody contacted me",
+              "type": "strength",
+              "note": "An exact date and the length of the delay make the complaint factual instead of emotional. The extra point, that nobody made contact, extends the second bullet point."
+            },
+            {
+              "quote": "the reason of the delay",
+              "type": "weakness",
+              "note": "Preposition: the noun 'reason' is followed by 'for'.",
+              "fix": "the reason for the delay"
+            },
+            {
+              "quote": "which was really annoying",
+              "type": "weakness",
+              "note": "A slip in tone. 'Really annoying' is how you would describe the problem to a friend. In a formal letter, name the effect in neutral words.",
+              "fix": "which caused me considerable inconvenience"
+            },
+            {
+              "quote": "Moreover, when I opened the boxes",
+              "type": "weakness",
+              "note": "'Moreover' at the head of a paragraph, straight after 'Firstly' and just before 'Therefore', makes the letter read like an essay. A phrase that belongs to the story links more naturally.",
+              "fix": "To make matters worse, when I opened the boxes"
+            },
+            {
+              "quote": "I also think I should get some compensation for the late delivery, for example to give back the delivery fee of £45.",
+              "type": "weakness",
+              "note": "The request sounds unsure ('I also think I should get'), and the grammar breaks down after 'for example', so it is not clear who gives what back. Use a polite, direct request with a clear noun or verb.",
+              "fix": "I would also like to request compensation for the late delivery, such as a refund of the £45 delivery fee."
+            },
+            {
+              "quote": "Yours faithfully,",
+              "type": "strength",
+              "note": "The correct formal closing for a letter that begins 'Dear Sir or Madam'. Together with the standard closing line before it, this keeps the format fully appropriate."
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Dear Sir or Madam,\n\nI am writing to express my dissatisfaction with an order placed at your Hillgate showroom, which arrived late and in poor condition.\n\nOn 12 May I bought an oak dining table and six matching chairs (order reference HG-30476) and paid £1,150 in full. I was assured in writing that delivery would take place on 20 May.\n\nIn the event, the furniture did not arrive until 4 June, more than two weeks after the agreed date. I telephoned your helpline three times in the meantime and was told on each occassion that someone would call me back, which never happened. When the items were finally unpacked, I discovered a deep scratch across the table top, and one chair had a split leg that makes it unsafe to sit on.\n\nI would therefore be grateful if you could arrange for the table and the damaged chair to be exchanged within the next fourteen days, at a time agreed with me in advance. In view of the delay and the inconvenience caused, I also feel that a refund of the £60 delivery charge would be reasonable.\n\nI trust this matter will receive your prompt attention.\n\nYours faithfully,\nPriya Nair",
+          "comments": {
+            "task": "The purpose is clear from the first sentence and all three bullet points are fully covered and well extended. The order is identified by date, items, reference number and price. The problems are set out precisely: delivery on 4 June against a promised 20 May, three telephone calls that brought no call back, a scratched table top and a chair with a split leg. The request is specific and reasonable (an exchange within fourteen days plus a refund of the £60 delivery charge). The tone is firm but courteous throughout, and the format is correct.",
+            "coherence": "The letter moves logically from purpose to order details, problems, requested action and closing, with one clear topic in each paragraph. Cohesion is natural and unobtrusive: time references carry the story ('On 12 May', 'In the event', 'in the meantime', 'finally'), 'therefore' links the request to the problems, and 'In view of the delay and the inconvenience caused' ties the refund to its reason. Nothing is repeated and nothing has to be re-read.",
+            "lexical": "The vocabulary is precise and consistently formal: 'express my dissatisfaction', 'order reference', 'assured in writing', 'a split leg', 'at a time agreed with me in advance', 'delivery charge'. Typical complaint collocations are used accurately, and the damage is described in exact terms instead of simply as 'broken'. The single slip is a spelling error: 'occassion' for 'occasion'. There are no informal words.",
+            "grammar": "A wide range of structures is handled accurately: passives used for a formal, impersonal effect ('I was assured', 'was told', 'to be exchanged'), correct backshift in reported speech ('would take place', 'would call me back'), relative clauses and the polite request frame 'I would therefore be grateful if you could arrange for ...'. Tenses are well controlled, including the deliberate present in 'makes it unsafe'. The sentences are error-free, and punctuation is accurate."
+          },
+          "annotations": [
+            {
+              "quote": "I am writing to express my dissatisfaction with an order placed at your Hillgate showroom",
+              "type": "strength",
+              "note": "Purpose and subject in the opening line, in calm formal language. 'Express my dissatisfaction' is firm without being rude, and it sets the tone that the rest of the letter keeps."
+            },
+            {
+              "quote": "I was assured in writing that delivery would take place on 20 May.",
+              "type": "strength",
+              "note": "A passive plus accurate reported speech ('would take place'). 'In writing' is a small detail that strengthens the complaint, because it shows the promise can be proved."
+            },
+            {
+              "quote": "the furniture did not arrive until 4 June, more than two weeks after the agreed date",
+              "type": "strength",
+              "note": "'Did not arrive until' stresses the lateness, and the writer does the arithmetic for the reader. Facts and dates, not strong adjectives, carry the complaint."
+            },
+            {
+              "quote": "on each occassion",
+              "type": "weakness",
+              "note": "A rare slip. 'Occasion' has a double c and a single s. One spelling error does not affect the band, but there is no spellcheck in the test, so keep a minute at the end to check the words you know you tend to misspell.",
+              "fix": "on each occasion"
+            },
+            {
+              "quote": "that someone would call me back, which never happened",
+              "type": "strength",
+              "note": "This extends the second bullet point with what the writer did about the problem and how the shop responded. The passive 'was told' just before it keeps the focus on events and avoids blaming a named person."
+            },
+            {
+              "quote": "one chair had a split leg that makes it unsafe to sit on",
+              "type": "strength",
+              "note": "An exact description of the damage and its consequence. 'Split' is far more informative than 'broken', and the present tense 'makes' correctly shows that the problem still exists."
+            },
+            {
+              "quote": "I would therefore be grateful if you could arrange for the table and the damaged chair to be exchanged within the next fourteen days",
+              "type": "strength",
+              "note": "A polite formal request frame with a specific action and a deadline. 'Therefore' sits in mid-position, which reads more naturally in a letter than at the start of the sentence."
+            },
+            {
+              "quote": "In view of the delay and the inconvenience caused, I also feel that a refund of the £60 delivery charge would be reasonable.",
+              "type": "strength",
+              "note": "The second request is justified before it is made, and it is in proportion to the problem. 'Would be reasonable' is assertive but courteous; a demand or a threat would weaken the letter."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: open with your purpose and give facts the reader can use. 'I am very angry about your service' becomes 'I am writing to complain about the delivery of a wardrobe and a double bed', followed by a date, an order number and a price. Every bullet point needs details, not one vague sentence.",
+        "5.5 to 6.5: choose the register before you write and keep it. 'Dear Sir or Madam' means no contractions, no exclamation marks, no threats, and 'Yours faithfully' at the end. Strong feelings are expressed in measured words ('extremely dissatisfied').",
+        "5.5 to 6.5: get the past right. A complaint is a story about finished events, so check every verb: 'I bought', 'it did not arrive', 'the table had a scratch', 'one leg was broken'. Learn the patterns after common verbs too: 'explain to me', 'want you to solve', 'tell my friends not to buy'.",
+        "6.5 to 8: remove the last tone slips and essay linkers. 'Really annoying' becomes 'the inconvenience caused', and 'Firstly / Moreover / Therefore' give way to time phrases such as 'In the event' and 'in the meantime', which link the events naturally.",
+        "6.5 to 8: control the complex sentences and make the request exact. A reported promise needs 'would' ('assured in writing that delivery would take place'), and the request should say what, which items and by when in a polite frame: 'I would be grateful if you could arrange for ... to be exchanged within the next fourteen days'."
+      ]
+    }
+  ]
+}

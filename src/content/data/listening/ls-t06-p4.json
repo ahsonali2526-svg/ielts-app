@@ -1,0 +1,148 @@
+{
+  "kind": "listening",
+  "id": "ls-t06-p4",
+  "test": 6,
+  "part": 4,
+  "title": "Sleep across the animal kingdom",
+  "blurb": "A zoology lecturer explains how biologists recognise sleep in animals and how some species manage to rest in dangerous conditions.",
+  "topic": "nature",
+  "scenario": "You will hear part of a lecture on sleep in animals, given to students on a zoology course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Harriet Lowe",
+      "role": "Lecturer in zoology",
+      "gender": "female",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone. We've spent the last few weeks on how animals find food and avoid danger, and today I'm turning to something that takes up a large part of many animals' lives: sleep. I'll begin with a basic question, which is how we can tell that an animal is asleep at all. Then we'll look at how much sleep different species get, and finally at some rather remarkable ways of sleeping when conditions are dangerous."
+    },
+    {
+      "speaker": "A",
+      "text": "So, how do we know? In mammals and birds, we can record electrical activity in the brain, and sleep produces very distinctive patterns. But you can't easily do that with an insect or a fish. So for most species, biologists rely on behaviour, and they look for four signs. The first is the obvious one: the animal stops moving, and it usually settles into a particular posture. A horse dozing on its feet, for instance, will rest one of its back legs."
+    },
+    {
+      "speaker": "A",
+      "text": "The second sign is that a sleeping animal is harder to disturb. Researchers working on fruit flies tested this and, interestingly, they didn't use sound or light. Instead, they gently shook the tubes the flies were kept in. A fly that had been completely still for five minutes or more needed a much stronger vibration before it reacted. In fact, those five minutes of stillness are now the standard working definition of sleep in flies."
+    },
+    {
+      "speaker": "A",
+      "text": "Third, sleep must be quick to reverse. Make enough noise, and a sleeping animal is awake within seconds. That's what separates sleep from hibernation. A hibernating animal has let its body temperature drop, sometimes to just a few degrees above freezing, and it may need several hours to warm up before it can move normally."
+    },
+    {
+      "speaker": "A",
+      "text": "And the fourth sign, probably the most convincing, is what we call rebound. If you keep an animal awake when it would normally be sleeping, it'll sleep longer, or more deeply, afterwards, as if it's paying back a debt. What's remarkable is that these signs have been found in a kind of jellyfish. It has a simple network of nerves, but no brain at all, which suggests that sleep may have appeared very early in the history of animal life."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, let's move on to the amount of sleep, because the differences between species are enormous. Some bats sleep for around twenty hours a day, while a giraffe in a zoo manages only four or five. As a general rule, large plant-eaters sleep less than meat-eaters. They need many hours to gather enough food, and an animal lying asleep in open country is an easy target."
+    },
+    {
+      "speaker": "A",
+      "text": "But there's a catch: until quite recently, almost all these figures came from zoos. To see what happens in the wild, one team studied two female elephants in southern Africa. Each wore a collar that tracked where it went, but the key device was a tiny activity monitor placed under the skin of the trunk. The reasoning was that an awake elephant hardly ever keeps its trunk still. The result was striking: about two hours of sleep a day, far less than elephants get in captivity."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the last part of today's lecture is about animals that have to sleep in risky situations. Take dolphins. A dolphin can't simply switch off because, unlike us, it doesn't breathe without thinking. Every time it needs air, it has to make a deliberate trip up to the surface. So it sleeps with one half of the brain while the other half stays awake, and after a while the two halves swap over."
+    },
+    {
+      "speaker": "A",
+      "text": "Fur seals use the same trick, but only some of the time. On land they sleep much as we do, with the whole brain. In the water, though, they switch to sleeping with one half. A seal floats on its side at the surface and keeps one front flipper paddling, which holds it steady, while the others are held up out of the water, probably to save heat. Interestingly, the stage of sleep linked to dreaming almost disappears while they're at sea."
+    },
+    {
+      "speaker": "A",
+      "text": "Birds face an even bigger problem on long journeys over the ocean. People had long suspected that some birds sleep in the air, but nobody could prove it. Then researchers attached tiny recorders to the heads of frigatebirds, which can stay airborne for days at a time. The birds did sleep in flight, often with half the brain, but only in bursts lasting seconds, adding up to less than an hour a day. Back on land, the same birds slept for more than twelve hours a day."
+    },
+    {
+      "speaker": "A",
+      "text": "Penguins have found a different solution. Chinstrap penguins breed in noisy, crowded colonies in the Antarctic, and a recent study found that nesting birds hardly ever slept for more than a few seconds at a time. Each one took over ten thousand of these micro-naps a day, which added up to around eleven hours. The penguins being recorded were sitting on eggs, and that's the point. Large seabirds called skuas are always nearby, ready to take any egg left unguarded, even briefly."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, let's go under the sea. At night, some species of parrotfish, which live on coral reefs, wrap themselves in a cocoon of mucus that covers the whole body. Making it costs the fish energy every night, so it must be doing something useful. For many years, people assumed it protected the fish from predators such as moray eels, perhaps by hiding its smell. But experiments suggest that what it really keeps out is parasites: tiny relatives of woodlice that feed on the blood of sleeping fish."
+    },
+    {
+      "speaker": "A",
+      "text": "So, from jellyfish to penguins, animals seem to go to extraordinary lengths to get some sleep, even when it puts them at risk. That brings us to the obvious question: what is sleep actually for? And that's where we'll pick up next week."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Sleep in animals",
+        "text": "# How biologists recognise sleep\nAs brain activity cannot easily be measured in every species, sleep is generally identified from behaviour. A sleeping animal is inactive and normally adopts a characteristic [[1]]. It is also less responsive: fruit flies that have stayed motionless for five minutes respond only to a more intense [[2]]. In addition, sleep is easily reversed, unlike [[3]]. Lost sleep is made up for later, and these signs have even been observed in a jellyfish, which has no [[4]]. A study of wild elephants, which detected sleep by noting when each animal stopped moving its [[5]], found that they sleep for only about two hours a day.\n# Sleeping in risky conditions\nDolphins do not [[6]] automatically in the way that humans do, so they rest one half of the brain at a time. In the sea, fur seals do the same, using a single [[7]] to stay in position. Frigatebirds manage under sixty minutes of sleep daily when flying, compared with more than half the day on [[8]]. Chinstrap penguins, which have to stop predatory seabirds from stealing [[9]], have thousands of very brief naps every day. Some parrotfish sleep inside a cocoon which, according to experiments, protects them from [[10]]."
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["posture"],
+          "explanation": "This is the first of the four signs of sleep. The lecturer says the animal 'stops moving' (the summary's 'inactive') and 'settles into a particular posture', which the summary paraphrases as 'adopts a characteristic' posture. The horse resting a back leg is just an example of a posture, so 'leg' would not make sense in the gap.",
+          "evidence": "the animal stops moving, and it usually settles into a particular posture"
+        },
+        {
+          "n": 2,
+          "answer": ["vibration"],
+          "explanation": "The second sign is that a sleeping animal is 'harder to disturb' ('less responsive'). In the fruit fly research, a fly that had been still for five minutes 'needed a much stronger vibration before it reacted', which the summary rephrases as responding 'only to a more intense' vibration. 'Sound' and 'light' are traps: the lecturer mentions them only to say the researchers did not use them.",
+          "evidence": "needed a much stronger vibration before it reacted"
+        },
+        {
+          "n": 3,
+          "answer": ["hibernation"],
+          "explanation": "The third sign is that sleep is 'quick to reverse', which the summary gives as 'easily reversed'. The lecturer then says 'That's what separates sleep from hibernation', because a hibernating animal may need several hours to warm up. 'Unlike' in the summary matches the idea of something that is separated from sleep.",
+          "evidence": "That's what separates sleep from hibernation."
+        },
+        {
+          "n": 4,
+          "answer": ["brain"],
+          "explanation": "After explaining rebound ('Lost sleep is made up for later'), the lecturer says the signs have been found in a jellyfish that has 'no brain at all'. Be careful with 'nerves': the jellyfish does have a simple network of nerves, so writing 'nerves' would contradict what you hear.",
+          "evidence": "It has a simple network of nerves, but no brain at all"
+        },
+        {
+          "n": 5,
+          "answer": ["trunk"],
+          "explanation": "The elephants' activity monitor was placed under the skin of the trunk, because 'an awake elephant hardly ever keeps its trunk still'; so a still trunk was taken as a sign of sleep. The collar is the distractor: it only 'tracked where it went', and an elephant does not move its collar.",
+          "evidence": "The reasoning was that an awake elephant hardly ever keeps its trunk still."
+        },
+        {
+          "n": 6,
+          "answer": ["breathe"],
+          "explanation": "The lecturer says that, 'unlike us', a dolphin 'doesn't breathe without thinking': the summary turns 'without thinking' into 'automatically' and 'unlike us' into 'in the way that humans do'. The gap needs a verb after 'do not', so write 'breathe', not the noun 'breath'. 'Surface' is a trap: dolphins do make a deliberate trip to the surface, but humans do not surface automatically, so it does not fit the comparison.",
+          "evidence": "unlike us, it doesn't breathe without thinking"
+        },
+        {
+          "n": 7,
+          "answer": ["flipper"],
+          "explanation": "In the water, a fur seal 'keeps one front flipper paddling, which holds it steady'. 'Holds it steady' is paraphrased as 'to stay in position', and 'a single' matches 'one'. The other flippers are held out of the water to save heat, so they do not keep the seal in position.",
+          "evidence": "keeps one front flipper paddling, which holds it steady"
+        },
+        {
+          "n": 8,
+          "answer": ["land"],
+          "explanation": "In flight, the frigatebirds slept for 'less than an hour a day' ('under sixty minutes'). The lecturer then contrasts this: 'Back on land, the same birds slept for more than twelve hours a day', which the summary expresses as 'more than half the day'. 'Ocean' is mentioned, but that is where the birds fly, not where they sleep for long periods.",
+          "evidence": "Back on land, the same birds slept for more than twelve hours a day."
+        },
+        {
+          "n": 9,
+          "answer": ["eggs"],
+          "explanation": "The penguins studied 'were sitting on eggs', and skuas (the summary's 'predatory seabirds') are 'ready to take any egg left unguarded'. 'Take' is paraphrased as 'stealing'. There is no 'a' or 'their' before the gap, so only the plural 'eggs' is grammatical; 'colonies' is where the penguins breed, not what the skuas steal.",
+          "evidence": "The penguins being recorded were sitting on eggs"
+        },
+        {
+          "n": 10,
+          "answer": ["parasites"],
+          "explanation": "The lecturer first gives the old idea that the cocoon protected the fish from predators such as moray eels, then corrects it with 'But experiments suggest that what it really keeps out is parasites'. The summary's 'according to experiments' points you to this second idea, so 'predators' is the trap. 'Woodlice' is also wrong: the parasites are only relatives of woodlice.",
+          "evidence": "But experiments suggest that what it really keeps out is parasites"
+        }
+      ]
+    }
+  ]
+}

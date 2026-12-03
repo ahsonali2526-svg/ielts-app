@@ -1,0 +1,305 @@
+{
+  "kind": "grammar-lesson",
+  "id": "reported-speech",
+  "title": "Reported speech and reporting verbs",
+  "category": "passive-reporting",
+  "level": "intermediate",
+  "summary": "Report what people said, asked and argued accurately, with sensible tense changes, statement word order in questions and the right pattern after reporting verbs such as claim, suggest and urge.",
+  "whyItMatters": "Grammatical Range and Accuracy rewards complex structures used without errors. Reporting views is central to Task 2 discussion essays, to letters that recount a phone call or a conversation, and to Speaking Part 2 stories. Errors such as 'she asked me where was the office', 'he suggested me to apply' or 'they explained us the rules' are frequent and easy for an examiner to notice, while accurate, varied reporting verbs (insist, warn, admit, urge) show the flexible control expected at Band 7 and above.",
+  "sections": [
+    {
+      "heading": "Statements: say, tell and the tense shift",
+      "body": "When the reporting verb is in the past (*said, told, explained*), the tense in the reported words usually moves **one step back** into the past. This is called **backshift**.\n\n| Direct speech | Reported speech |\n| --- | --- |\n| present simple: 'I **live** in Accra.' | past simple: She said she **lived** in Accra. |\n| present continuous: 'I **am looking** for a flat.' | past continuous: He said he **was looking** for a flat. |\n| present perfect: 'We **have sold** the car.' | past perfect: They said they **had sold** the car. |\n| past simple: 'I **missed** the bus.' | past perfect, or no change: She said she **had missed** the bus. |\n| will: 'I **will** help.' | would: He said he **would** help. |\n| can / may / must: 'You **can** stay.' | could / might / had to: She said we **could** stay. |\n\n**Say or tell?** *Tell* needs a person directly after it: *He told **me** (that) he was leaving.* *Say* does not take a person directly: *He said (that) he was leaving* or *He said **to me** that ...*, never *He said me*. *That* is often left out in speech but is usually kept in formal writing.\n\n**Pronouns and possessives** change to fit the new speaker: 'I love **my** job' becomes *She said **she** loved **her** job.*",
+      "examples": [
+        {
+          "en": "The tutor told us that the deadline had been moved to Friday.",
+          "note": "tell + person; 'has been moved' becomes 'had been moved'."
+        },
+        {
+          "en": "My neighbour said she was looking for someone to water her plants.",
+          "note": "say with no person; the present continuous becomes the past continuous, and 'that' is left out, as in speech."
+        },
+        {
+          "en": "The hotel manager said that the pool would reopen after the repairs.",
+          "note": "will becomes would."
+        },
+        {
+          "en": "Kenji told me he couldn't come to the meeting because his train was delayed.",
+          "note": "'I can't come because my train is delayed': can't becomes couldn't, is becomes was, my becomes his."
+        }
+      ]
+    },
+    {
+      "heading": "When the tense stays the same, and other changes",
+      "body": "Backshift is not automatic. Keep the original tense when:\n\n- the reporting verb is in the **present** or **present perfect**: *The manager **says** the shop **opens** at nine. Scientists **have warned** that the ice **is** melting.*\n- the information is **still true** or is a general fact (the shift is optional): *She told me she **works** for an engineering firm* (she still does).\n- the original verb is already **would, could, should, might, ought to** or **had better**, or is in the past perfect: 'You should rest.' becomes *The doctor said I **should** rest.*\n\nWhen words are reported later or in a different place, **time and place words** usually change too:\n\n| Direct | Reported |\n| --- | --- |\n| now | then, at that time |\n| today / tonight | that day / that night |\n| yesterday | the day before, the previous day |\n| tomorrow | the next day, the following day |\n| next week | the following week |\n| last month | the month before, the previous month |\n| ago | before, earlier |\n| here / this | there / that |\n\nUse common sense: if you report something on the same day and in the same place, *today* and *here* can stay as they are.",
+      "examples": [
+        {
+          "en": "The forecast says it will be windy on the coast tomorrow.",
+          "note": "A present reporting verb: no backshift."
+        },
+        {
+          "en": "Scientists have warned that coral reefs are under serious threat.",
+          "note": "A present perfect reporting verb, and the situation is still true: no backshift."
+        },
+        {
+          "en": "'I'll call you tomorrow.' On Monday, Ravi said he would call me the next day.",
+          "note": "Reported later, so 'tomorrow' becomes 'the next day'."
+        },
+        {
+          "en": "'You should take a break.' My manager said I should take a break.",
+          "note": "Should does not change."
+        }
+      ]
+    },
+    {
+      "heading": "Reporting questions and requests",
+      "body": "A reported question is **no longer a question**, so it uses **statement word order** (subject before verb), no *do / does / did*, and no question mark.\n\n**Yes/no questions:** ask / wonder / want to know + **if** or **whether** + subject + verb.\n\n- 'Are you a student?' becomes *She asked me **if I was** a student.*\n- 'Did you enjoy the course?' becomes *He wanted to know **whether I had enjoyed** the course.*\n\n**Wh- questions:** keep the question word, then use statement order.\n\n- 'Where is the library?' becomes *I asked **where the library was**.*\n- 'How long have you lived here?' becomes *The examiner asked **how long I had lived** there.*\n\nWhen the question word is itself the subject, the order does not change: 'Who sent the email?' becomes *She asked **who had sent** the email.*\n\n**Requests, orders and advice** use ask / tell / advise + person + (not) **to** infinitive:\n\n- 'Please sign here.' becomes *The clerk asked me **to sign** there.*\n- 'Don't touch the exhibits.' becomes *The guard told the children **not to touch** the exhibits.*",
+      "examples": [
+        {
+          "en": "The examiner asked me whether I preferred living in a city or in the countryside.",
+          "note": "whether + statement order, with no 'did'."
+        },
+        {
+          "en": "A customer wanted to know how much the delivery would cost.",
+          "note": "Question word + statement order; will becomes would."
+        },
+        {
+          "en": "The receptionist asked us to wait in the lounge.",
+          "note": "A request: ask + person + to infinitive."
+        },
+        {
+          "en": "The coach told the players not to argue with the referee.",
+          "note": "A negative instruction: tell + person + not + to infinitive."
+        }
+      ]
+    },
+    {
+      "heading": "Reporting verbs and their patterns",
+      "body": "Instead of repeating *said*, choose a verb that shows **what the speaker was doing**: claiming, admitting, warning, advising. Each verb has its own pattern, and using the wrong one is a very common error.\n\n| Pattern | Verbs | Example |\n| --- | --- | --- |\n| verb + that clause | admit, argue, claim, deny, explain, insist, point out, state, warn | The company **claimed that** its prices were the lowest. |\n| verb + to infinitive | agree, claim, offer, promise, refuse, threaten | The landlord **refused to return** the deposit. |\n| verb + person + to infinitive | advise, encourage, invite, persuade, remind, tell, urge, warn | Doctors **urge** parents **to vaccinate** their children. |\n| verb + -ing | admit, deny, recommend, suggest | The driver **denied using** his phone. |\n| verb (+ person) + preposition + -ing | accuse someone of, apologise for, blame someone for, insist on, thank someone for | She **apologised for arriving** late. |\n\n**Three verbs to watch:**\n\n- **suggest** + -ing, or **suggest that** + person + (should) + verb. Never *suggest someone to do*.\n- **explain** something **to** someone, or **explain (to someone) that** ... Never *explain me*.\n- **claim that** + clause, or **claim to** + verb when the subject is the same (*He claims to be an expert*). Never *claim someone to do*.",
+      "examples": [
+        {
+          "en": "The landlord refused to return our deposit.",
+          "note": "refuse + to infinitive."
+        },
+        {
+          "en": "Health campaigners are urging the government to ban junk food adverts near schools.",
+          "note": "urge + person + to infinitive."
+        },
+        {
+          "en": "The driver denied using his phone at the wheel.",
+          "note": "deny + -ing."
+        },
+        {
+          "en": "My friend suggested sharing a taxi to the airport.",
+          "note": "suggest + -ing, never 'suggested me to share'."
+        },
+        {
+          "en": "The manager explained to the new staff that the booking system would change in June.",
+          "note": "explain to + person + that clause."
+        }
+      ]
+    },
+    {
+      "heading": "Choosing a reporting verb for opinions in essays",
+      "body": "In Task 2 you often report what other people think. Use the **present simple** for views that people still hold, and choose the verb with care, because a reporting verb also shows **your attitude** to the view.\n\n| Verb | What it signals | Example |\n| --- | --- | --- |\n| argue, believe, maintain | neutral: this is their position | Some economists argue that tourism creates more jobs than it destroys. |\n| claim | you are not sure it is true | Advertisers claim that their products make people happier. |\n| point out | you accept it as a fact | Critics point out that the scheme has already cost millions. |\n| admit, acknowledge | someone accepts a point against their own view | Even supporters of the plan acknowledge that it will take years. |\n| warn | a possible danger | Health experts warn that poor sleep affects concentration. |\n| insist | a strong view held despite opposition | Many parents insist that homework builds discipline. |\n\nDo not invent precise sources (*A recent study proved that ...*). General groups such as *some educators, critics* or *many parents* are safer and more natural in an IELTS essay.",
+      "examples": [
+        {
+          "en": "Some educators argue that exams encourage memorisation rather than understanding.",
+          "note": "Neutral: reports a position without judging it."
+        },
+        {
+          "en": "Advertisers claim that their products improve people's lives, but there is little evidence for this.",
+          "note": "claim signals that the writer doubts the view."
+        },
+        {
+          "en": "Opponents of the airport expansion point out that the region already has two international airports.",
+          "note": "point out presents the information as a fact."
+        },
+        {
+          "en": "Even supporters of the policy acknowledge that it will take years to show results.",
+          "note": "acknowledge: supporters accept a weakness in their own position."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "My manager said me that the meeting was cancelled.",
+      "right": "My manager told me that the meeting was cancelled.",
+      "why": "Say cannot be followed directly by a person. Use tell + person (told me that ...) or say to + person (said to me that ...)."
+    },
+    {
+      "wrong": "She asked me where was the station.",
+      "right": "She asked me where the station was.",
+      "why": "A reported question is not a real question, so it uses statement word order: subject (the station) before verb (was)."
+    },
+    {
+      "wrong": "The doctor suggested me to take more exercise.",
+      "right": "The doctor suggested that I take more exercise.",
+      "why": "Suggest is never followed by person + to infinitive. Use suggest that + person + (should) + verb, or suggest + -ing: The doctor suggested taking more exercise."
+    },
+    {
+      "wrong": "He asked me did I want a lift to the station.",
+      "right": "He asked me if I wanted a lift to the station.",
+      "why": "Reported yes/no questions need if or whether, statement word order and no did. The verb moves back in time: want becomes wanted."
+    },
+    {
+      "wrong": "The tutor explained us the marking criteria.",
+      "right": "The tutor explained the marking criteria to us.",
+      "why": "Explain does not take a person directly after it. Use explain + thing + to + person, or explain to + person + that ..."
+    },
+    {
+      "wrong": "My teacher told me don't worry about the exam.",
+      "right": "My teacher told me not to worry about the exam.",
+      "why": "Reported negative instructions and advice use tell / ask / advise + person + not + to infinitive, not a direct command."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "When a chart shows survey results, report the responses with said that, stated that or reported + -ing. After a past reporting verb, move the verb back in time.",
+      "example": "Almost half of the respondents said that they cycled to work at least once a week, while only 12% reported taking the bus."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "Introduce other people's views with present-tense reporting verbs and vary them. Choose argue for a neutral view, claim when you doubt it, and warn for a possible danger.",
+      "example": "Supporters of the scheme argue that it reduces congestion, whereas opponents warn that it could drive shoppers away from the city centre."
+    },
+    {
+      "where": "letter",
+      "tip": "In a complaint, report what staff told you with verbs that show what they did (assure, promise, insist) and backshift the verbs, which makes your account precise and persuasive.",
+      "example": "When I phoned on 3 May, your assistant assured me that the parcel had been sent and promised to email me a tracking number. I have received nothing since."
+    },
+    {
+      "where": "speaking",
+      "tip": "In Part 2 stories, report advice and conversations with advise, warn and tell + person + (not) to infinitive instead of long direct quotations.",
+      "example": "My uncle advised me to choose a subject I really enjoyed, and he told me not to worry too much about salaries at first."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "The receptionist ____ us that breakfast was served until ten.",
+      "options": ["said", "told", "spoke", "explained"],
+      "answer": 1,
+      "explanation": "Tell is followed directly by a person: told us that ... Say, speak and explain cannot be followed directly by a person (said to us, explained to us)."
+    },
+    {
+      "kind": "match",
+      "id": "ex-02",
+      "prompt": "Match each direct statement with its reported form.",
+      "pairs": [
+        ["'I work at the clinic.'", "She said she worked at the clinic."],
+        ["'I am working at the clinic.'", "She said she was working at the clinic."],
+        ["'I have worked at the clinic.'", "She said she had worked at the clinic."],
+        ["'I will work at the clinic.'", "She said she would work at the clinic."],
+        ["'I can work at the clinic.'", "She said she could work at the clinic."]
+      ],
+      "explanation": "After a past reporting verb, each tense moves one step back: the present simple becomes the past simple, the present continuous becomes the past continuous, the present perfect becomes the past perfect, will becomes would and can becomes could."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-03",
+      "prompt": "'I will send the contract tomorrow.' The agent promised that he ____ send the contract the following day.",
+      "hint": "(will)",
+      "answers": ["would", "'d"],
+      "explanation": "After a past reporting verb (promised), will becomes would. The time phrase also changes: tomorrow becomes the following day."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-04",
+      "prompt": "'Do you need any help?' The shop assistant asked me ____.",
+      "options": ["if I needed any help", "did I need any help", "if did I need any help", "that I needed any help"],
+      "answer": 0,
+      "explanation": "A reported yes/no question uses if or whether + statement word order, with no did: asked me if I needed any help. That is used for statements, not questions."
+    },
+    {
+      "kind": "order",
+      "id": "ex-05",
+      "prompt": "Put the words in order to report the question 'Where is the nearest pharmacy?'",
+      "tokens": ["The tourist", "asked", "me", "where", "the nearest", "pharmacy", "was."],
+      "explanation": "In a reported wh- question, the question word is followed by statement word order: where + subject (the nearest pharmacy) + verb (was). Is becomes was after the past reporting verb asked."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-06",
+      "segments": ["Last week", "my landlord", "said me", "that the rent", "would go up", "in March."],
+      "errorIndex": 2,
+      "correction": "told me",
+      "explanation": "Say cannot be followed directly by a person, so 'said me' must be 'told me' (or 'said to me'). 'Would go up' is correct: will becomes would after a past reporting verb."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-07",
+      "prompt": "'Do not leave your bags unattended.' The announcement warned passengers ____ their bags unattended.",
+      "hint": "(leave)",
+      "answers": ["not to leave"],
+      "explanation": "A negative warning or instruction is reported with warn / tell + person + not + to infinitive: warned passengers not to leave."
+    },
+    {
+      "kind": "match",
+      "id": "ex-08",
+      "prompt": "Match each sentence beginning with its correct ending.",
+      "pairs": [
+        ["The minister refused", "to answer any more questions."],
+        ["The lawyer accused the company", "of hiding the true costs."],
+        ["The tour guide apologised", "for the late start."],
+        ["My grandfather insisted", "on paying for everyone's meal."],
+        ["The coach suggested", "taking a short break before the final."]
+      ],
+      "explanation": "Each reporting verb has its own pattern: refuse + to infinitive, accuse someone of + -ing, apologise for + noun or -ing, insist on + -ing, and suggest + -ing."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-09",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        "My tutor suggested me to read more widely.",
+        "My tutor suggested to read more widely.",
+        "My tutor suggested that I read more widely.",
+        "My tutor suggested me reading more widely."
+      ],
+      "answer": 2,
+      "explanation": "Suggest is followed by a that clause (suggested that I read) or by -ing with no person (suggested reading). It never takes person + to infinitive, the to infinitive alone, or an object pronoun + -ing."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-10",
+      "segments": ["At the interview,", "the manager asked me", "whether", "had I ever worked", "in a team before."],
+      "errorIndex": 3,
+      "correction": "I had ever worked",
+      "explanation": "After if or whether, a reported question uses statement word order: subject + verb (I had ever worked), not question order (had I ever worked)."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-11",
+      "prompt": "'Yes, it was me. I broke the printer,' said Daniel. Daniel ____ the printer.",
+      "options": ["denied breaking", "refused to break", "offered to break", "admitted breaking"],
+      "answer": 3,
+      "explanation": "Admit + -ing reports a confession: admitted breaking the printer. Deny has the opposite meaning, and refuse to and offer to describe future actions, not something that has already happened."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-12",
+      "segments": ["Several experts", "have warned", "that rising sea levels", "could threaten", "coastal cities", "by the end of the century."],
+      "errorIndex": -1,
+      "explanation": "There is no error. The reporting verb is in the present perfect (have warned) and the danger is still real, so no backshift is needed. Could does not change in reported speech."
+    },
+    {
+      "kind": "order",
+      "id": "ex-13",
+      "prompt": "Put the words in order to report the doctor's advice: 'Please don't go back to work so soon.'",
+      "tokens": ["The doctor", "urged", "my father", "not", "to go back", "to work", "so soon."],
+      "explanation": "Urge follows the pattern verb + person + to infinitive. For negative advice, not goes directly before the to infinitive: urged my father not to go back."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-14",
+      "segments": ["The manufacturer", "claims its new battery to last", "twice as long", "as rival models", "on a single charge."],
+      "errorIndex": 1,
+      "correction": "claims (that) its new battery lasts",
+      "explanation": "Claim cannot be followed by an object + to infinitive. Claim + to infinitive is only possible when the subject is the same (The manufacturer claims to make the best batteries). To report a claim about something else, use claim (that) + clause: claims (that) its new battery lasts twice as long. 'Twice as long as' is correct, so do not change it to 'twice longer than'."
+    }
+  ]
+}

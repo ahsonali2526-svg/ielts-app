@@ -1,0 +1,369 @@
+{
+  "kind": "reading",
+  "id": "gt-t04-s1",
+  "module": "general",
+  "test": 4,
+  "part": 1,
+  "title": "Library membership, recycling and lost property",
+  "blurb": "Find the practical details in a library membership leaflet, a town council recycling guide and a sports centre notice about lost property.",
+  "topic": "cities",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Kestow Libraries: Membership and Services",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "text": "Your library card can be used at any of our six branches across the borough."
+        },
+        {
+          "style": "heading",
+          "text": "Joining the library"
+        },
+        {
+          "text": "Membership is free for anyone who lives, works or studies in Kestow. Bring photo identification and proof of address, such as a recent bank statement, to any branch. If you live elsewhere but work or study here, a letter from your employer or college can replace proof of address."
+        },
+        {
+          "text": "Visitors who do not live, work or study in Kestow can join for £12 a year."
+        },
+        {
+          "text": "Children under 16 can join free of charge, but a parent or carer must sign their application form."
+        },
+        {
+          "style": "heading",
+          "text": "Borrowing"
+        },
+        {
+          "style": "bullet",
+          "text": "Adults can borrow up to 15 items at a time; children up to 8."
+        },
+        {
+          "style": "bullet",
+          "text": "Books and audiobooks are lent for three weeks. DVDs are lent for one week, at a charge of £1.50 each."
+        },
+        {
+          "style": "bullet",
+          "text": "You can renew items up to three times online, by phone or at any branch, unless another member has reserved them."
+        },
+        {
+          "style": "bullet",
+          "text": "If an item is out on loan, you can reserve it for 80p. We will email or text you when it is ready."
+        },
+        {
+          "style": "heading",
+          "text": "Late returns and lost cards"
+        },
+        {
+          "text": "Late adult items are charged at 20p a day, up to £5 per item. There are no late charges on children's cards. Replacement cards cost £2."
+        },
+        {
+          "style": "heading",
+          "text": "Other services"
+        },
+        {
+          "style": "bullet",
+          "text": "Computers: free for members for up to two hours a day. Printing costs 10p per page (50p in colour)."
+        },
+        {
+          "style": "bullet",
+          "text": "Study rooms: book at the counter or by phone up to seven days in advance, for a maximum of three hours."
+        },
+        {
+          "style": "bullet",
+          "text": "Home Library Service: if illness or disability stops you visiting a branch, volunteers will bring books to your home every four weeks."
+        },
+        {
+          "style": "heading",
+          "text": "Opening hours (all branches)"
+        },
+        {
+          "text": "Monday to Friday 9:00 am to 7:00 pm (Wednesdays from 10:00 am); Saturday 9:00 am to 4:00 pm; closed on Sundays and public holidays."
+        }
+      ]
+    },
+    {
+      "title": "Kestow Town Council: Your Household Recycling Guide",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "style": "heading",
+          "text": "Your two-week collection cycle"
+        },
+        {
+          "style": "bullet",
+          "text": "Every week: food waste caddy."
+        },
+        {
+          "style": "bullet",
+          "text": "Week 1: blue bin (paper and card) and green box (glass, cans and plastic)."
+        },
+        {
+          "style": "bullet",
+          "text": "Week 2: grey bin (general waste)."
+        },
+        {
+          "text": "Check the council website to find out which week is which in your street. Put bins out by 6:30 am on collection day, but not before 6:00 pm the evening before."
+        },
+        {
+          "style": "heading",
+          "text": "Blue bin: paper and card"
+        },
+        {
+          "style": "bullet",
+          "text": "Yes please: newspapers, magazines, envelopes (including those with windows) and cardboard boxes, flattened."
+        },
+        {
+          "style": "bullet",
+          "text": "No thank you: greasy pizza boxes, wallpaper and paper cups (put these in your grey bin). Shredded paper can only be accepted if it is put into a paper bag first."
+        },
+        {
+          "text": "Extra cardboard can be flattened and left beside your blue bin."
+        },
+        {
+          "style": "heading",
+          "text": "Green box: glass, cans and plastic"
+        },
+        {
+          "style": "bullet",
+          "text": "Yes please: glass bottles and jars, food and drink cans, empty aerosols and plastic bottles. Please rinse everything and remove the lids."
+        },
+        {
+          "style": "bullet",
+          "text": "No thank you: drinking glasses, window glass, plastic bags or cling film."
+        },
+        {
+          "style": "heading",
+          "text": "Food waste"
+        },
+        {
+          "text": "Bones, fruit peel and tea bags can all go in your food caddy. Free liners are available from the council offices on Market Street. Compostable bags from supermarkets may also be used, but ordinary plastic bags may not."
+        },
+        {
+          "style": "heading",
+          "text": "Garden waste"
+        },
+        {
+          "text": "Garden waste is collected only from households that subscribe. A yearly subscription costs £42 and includes a brown bin, which is emptied every two weeks from March to November and monthly in winter."
+        },
+        {
+          "style": "heading",
+          "text": "Batteries and small electrical items"
+        },
+        {
+          "text": "Batteries are collected from your home: put them in a clear, sealed bag on top of your grey bin lid on collection day. Small electrical items such as kettles and hairdryers cannot be collected, so please take them to the recycling centre on Fenmoor Lane (open daily, 8:00 am to 6:00 pm)."
+        },
+        {
+          "style": "heading",
+          "text": "Missed collections"
+        },
+        {
+          "text": "Report missed collections online within two working days. We cannot return for bins put out after 6:30 am, or collect extra bags left beside a grey bin."
+        }
+      ]
+    },
+    {
+      "title": "Pennbrook Sports Centre: Lost Property",
+      "format": "notice",
+      "paragraphs": [
+        {
+          "text": "Lost something? Please ask at the main reception desk, where all found items are handed in."
+        },
+        {
+          "style": "heading",
+          "text": "How long we keep items"
+        },
+        {
+          "style": "bullet",
+          "text": "Most items, including clothing and sports equipment, are kept for 14 days. Unclaimed clothing then goes to local charities; anything else is thrown away."
+        },
+        {
+          "style": "bullet",
+          "text": "Wet towels and swimwear are kept for 48 hours only, for hygiene reasons."
+        },
+        {
+          "style": "bullet",
+          "text": "Valuables (phones, wallets, keys and jewellery) are locked in the centre manager's safe for one month. If no one claims them, they are handed to the police."
+        },
+        {
+          "style": "bullet",
+          "text": "The centre closes at 9:30 pm, and all lockers are emptied at 10:00 pm. Anything left inside is treated as lost property."
+        },
+        {
+          "style": "heading",
+          "text": "Collecting your item"
+        },
+        {
+          "text": "Please be ready to describe the item and show photo identification. Valuables can only be returned between 9:00 am and 5:00 pm, when the centre manager is on site. Children under 12 must come with an adult."
+        },
+        {
+          "style": "heading",
+          "text": "Phone enquiries"
+        },
+        {
+          "text": "Call 01632 960418 between 10:00 am and 4:00 pm on weekdays. Staff cannot check lost property by phone at weekends, but you are welcome to visit."
+        },
+        {
+          "style": "note",
+          "text": "The centre cannot accept responsibility for items left unattended."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Look at the first text, the Kestow Libraries leaflet. Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "People who work in Kestow but live in another area have to pay to join the library.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The leaflet says membership is free for anyone who 'lives, works or studies in Kestow', so working there is enough to join without paying. People who live elsewhere just show a letter from their employer instead of proof of address. The £12 fee is only for visitors who do not live, work or study in the borough.",
+          "evidence": "Membership is free for anyone who lives, works or studies in Kestow."
+        },
+        {
+          "n": 2,
+          "prompt": "Members cannot extend the loan period of an item that another member is waiting for.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "'Extend the loan period' paraphrases 'renew', and 'another member is waiting for' paraphrases 'another member has reserved them'. Items can normally be renewed up to three times, but not once someone has reserved them, so the statement agrees with the leaflet.",
+          "evidence": "You can renew items up to three times online, by phone or at any branch, unless another member has reserved them."
+        },
+        {
+          "n": 3,
+          "prompt": "Members can choose which branch they collect a reserved item from.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The leaflet says your card works at any branch, that a reservation costs 80p and that you will be emailed or texted when the item is ready. It never says where a reserved item is collected or whether members can choose the branch, so there is no information on this."
+        },
+        {
+          "n": 4,
+          "prompt": "Children are not charged for returning items after the date they are due.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Under 'Late returns and lost cards', the leaflet says 'There are no late charges on children's cards'. The charge of 20p a day, up to £5 per item, applies only to adult items, so the statement agrees with the text.",
+          "evidence": "There are no late charges on children's cards."
+        },
+        {
+          "n": 5,
+          "prompt": "Study rooms can be booked up to two weeks ahead.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Study rooms can be booked 'up to seven days in advance', which is one week, not two, so the statement contradicts the leaflet. The other number in this bullet, three, is the maximum length of a booking in hours, not a number of weeks.",
+          "evidence": "Study rooms: book at the counter or by phone up to seven days in advance"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below, using information from the second text, the Kestow Town Council recycling guide. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Shredded paper is only accepted in the blue bin when it is inside a ____.",
+          "answer": [
+            "paper bag"
+          ],
+          "explanation": "In the blue bin section, the guide says shredded paper 'can only be accepted if it is put into a paper bag first'. 'Only accepted when it is inside' paraphrases this condition. Do not write 'sealed bag': a clear, sealed bag is how batteries are put out, which is a different instruction.",
+          "evidence": "Shredded paper can only be accepted if it is put into a paper bag first."
+        },
+        {
+          "n": 7,
+          "prompt": "Before items go in the green box, they should be rinsed and have their ____ taken off.",
+          "answer": [
+            "lids"
+          ],
+          "explanation": "The green box section asks residents to 'rinse everything and remove the lids'; 'taken off' paraphrases 'remove'. Write only 'lids': the word 'their' before the gap already does the job of 'the'. Cling film is also mentioned, but it must not go in the green box at all, so it does not fit the sentence.",
+          "evidence": "Please rinse everything and remove the lids."
+        },
+        {
+          "n": 8,
+          "prompt": "Free liners for the food waste caddy can be picked up from the ____ in Market Street.",
+          "answer": [
+            "council offices"
+          ],
+          "explanation": "The food waste section says 'Free liners are available from the council offices on Market Street'; 'can be picked up from' paraphrases 'are available from'. Supermarkets are mentioned too, but they are where residents can get compostable bags, not the free liners.",
+          "evidence": "Free liners are available from the council offices on Market Street."
+        },
+        {
+          "n": 9,
+          "prompt": "Households that pay the yearly charge for garden waste collection are given a ____.",
+          "answer": [
+            "brown bin"
+          ],
+          "explanation": "The guide says 'A yearly subscription costs £42 and includes a brown bin'; 'pay the yearly charge' paraphrases 'yearly subscription'. The grey bin is for general waste, and the blue bin is for paper and card, so neither is the answer.",
+          "evidence": "A yearly subscription costs £42 and includes a brown bin"
+        },
+        {
+          "n": 10,
+          "prompt": "Residents must deliver unwanted kettles and hairdryers to the ____ themselves.",
+          "answer": [
+            "recycling centre",
+            "recycling center"
+          ],
+          "explanation": "Kettles and hairdryers are the examples of small electrical items, which 'cannot be collected', so residents must 'take them to the recycling centre on Fenmoor Lane'. Do not confuse them with batteries, which can be left on top of the grey bin lid and are collected from the home.",
+          "evidence": "Small electrical items such as kettles and hairdryers cannot be collected, so please take them to the recycling centre on Fenmoor Lane"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "short-answer",
+      "instructions": "Answer the questions below, using information from the third text, the Pennbrook Sports Centre notice. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "For how many hours are wet towels and swimming costumes kept?",
+          "answer": [
+            "48",
+            "48 hours",
+            "forty-eight"
+          ],
+          "explanation": "The notice says 'Wet towels and swimwear are kept for 48 hours only'; 'swimming costumes' paraphrases 'swimwear'. The 14 days mentioned just before applies to most other items, such as clothing and sports equipment.",
+          "evidence": "Wet towels and swimwear are kept for 48 hours only, for hygiene reasons."
+        },
+        {
+          "n": 12,
+          "prompt": "Who are valuables given to if nobody claims them within a month?",
+          "answer": [
+            "the police",
+            "police"
+          ],
+          "explanation": "Valuables stay in the centre manager's safe for one month, and 'If no one claims them, they are handed to the police.' The centre manager only keeps them during that month, and local charities receive unclaimed clothing, not valuables.",
+          "evidence": "If no one claims them, they are handed to the police."
+        },
+        {
+          "n": 13,
+          "prompt": "At what time are the lockers emptied each night?",
+          "answer": [
+            "10:00 pm",
+            "10 pm",
+            "22:00"
+          ],
+          "explanation": "The notice says 'all lockers are emptied at 10:00 pm'. Be careful not to give 9:30 pm: that is when the centre closes, half an hour before the lockers are emptied.",
+          "evidence": "The centre closes at 9:30 pm, and all lockers are emptied at 10:00 pm."
+        },
+        {
+          "n": 14,
+          "prompt": "On which days can people phone the centre to ask about lost property?",
+          "answer": [
+            "weekdays",
+            "on weekdays"
+          ],
+          "explanation": "Phone enquiries are answered 'between 10:00 am and 4:00 pm on weekdays', and staff 'cannot check lost property by phone at weekends'. The question asks about days, not times, so the answer is weekdays rather than the opening times of the phone line.",
+          "evidence": "Call 01632 960418 between 10:00 am and 4:00 pm on weekdays."
+        }
+      ]
+    }
+  ]
+}

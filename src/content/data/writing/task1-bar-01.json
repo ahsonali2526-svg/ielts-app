@@ -1,0 +1,628 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-bar-01",
+  "items": [
+    {
+      "id": "t1-bar-1",
+      "visualType": "bar",
+      "topic": "technology",
+      "title": "Weekly screen time by age group and device",
+      "prompt": "The chart below shows the average number of hours per week that people in five age groups in one country spent using three types of device in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Average weekly screen time by age group and device, 2023",
+          "xLabel": "Age group",
+          "yLabel": "Average hours per week",
+          "unit": "hours",
+          "categories": [
+            "16-24",
+            "25-34",
+            "35-49",
+            "50-64",
+            "65+"
+          ],
+          "series": [
+            {
+              "name": "Smartphone",
+              "values": [
+                28,
+                24,
+                18,
+                11,
+                6
+              ]
+            },
+            {
+              "name": "Television",
+              "values": [
+                9,
+                12,
+                17,
+                24,
+                31
+              ]
+            },
+            {
+              "name": "Computer",
+              "values": [
+                14,
+                18,
+                16,
+                10,
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Smartphone time falls with age while television time rises. Computers are never the most used device and peak in the 25-34 group.",
+        "keyFeatures": [
+          "16-24: smartphones lead at 28 hours, double the computer figure (14) and about three times television (9).",
+          "25-34: smartphones still first at 24 hours; computers reach their peak of 18.",
+          "35-49: the near tie, with all three devices within two hours of each other (18, 17 and 16); television overtakes smartphones in the next group.",
+          "50-64 and 65+: television dominates (24, then 31, the tallest bar), while the oldest group spends only 6 hours on smartphones and 4 on computers."
+        ],
+        "grouping": "Divide by age rather than by device. Put the two youngest groups, where smartphones lead, in the first detail paragraph; start the second with the 35-49 near tie and follow television's rise through the two oldest groups."
+      },
+      "modelAnswer": "The bar chart compares the average time that people in five age groups in one country spent each week on smartphones, televisions and computers in 2023.\n\nOverall, the older the group, the less time its members spent on smartphones and the more they devoted to television. Computers were never the most heavily used device in any group, and their use peaked among people aged 25 to 34.\n\nAmong 16-24-year-olds, smartphones accounted for 28 hours a week, exactly twice the figure for computers (14) and roughly three times that for television (9). The ranking was the same in the 25-34 bracket, but phone use was somewhat lower, at 24 hours, and time on computers reached its highest level, at 18 hours.\n\nThe 35-49 group marked the turning point, with smartphones, television and computers almost level at 18, 17 and 16 hours respectively. Beyond this age, television took over: viewing climbed to 24 hours among 50-64-year-olds and to 31 hours among those aged 65 and over, the highest single figure on the chart. By contrast, the oldest group spent a mere 6 hours on smartphones and 4 on computers.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "the older the group, the less time its members spent on smartphones and the more they devoted to television",
+          "why": "A double comparative ('the older ..., the less ... and the more ...') captures two opposite patterns in a single overview sentence, with no figures needed."
+        },
+        {
+          "phrase": "exactly twice the figure for computers (14) and roughly three times that for television (9)",
+          "why": "Multiples turn three separate numbers into one comparison. 'Exactly' and 'roughly' show that the writer has checked how precise each multiple is."
+        },
+        {
+          "phrase": "reached its highest level, at 18 hours",
+          "why": "Points out the computer peak in a new way, so the detail supports the overview's 'peaked among people aged 25 to 34' without repeating the verb."
+        },
+        {
+          "phrase": "marked the turning point",
+          "why": "Labels the near tie as the hinge of the chart: smartphones' lead has almost gone and television takes over in the next group. It also tells the reader why a new paragraph begins here."
+        },
+        {
+          "phrase": "almost level at 18, 17 and 16 hours respectively",
+          "why": "'Respectively' lets you list three figures in the same order as the three devices just named, saving a whole sentence."
+        },
+        {
+          "phrase": "the highest single figure on the chart",
+          "why": "Pointing out the tallest bar proves you have scanned the whole chart, not just one group."
+        },
+        {
+          "phrase": "a mere 6 hours",
+          "why": "'A mere' stresses how small a number is without adding opinion; it is a factual way to highlight a contrast."
+        }
+      ],
+      "tips": [
+        "Age groups are not points in time, so nothing here 'increased over the period'. Say that a figure was higher in older groups or 'rose with age', and keep to the past simple because the data are for 2023.",
+        "Fifteen bars are too many to walk through one by one. Build each sentence around a comparison (a multiple, a peak, a near tie) and let the figures support it; minor values such as 11 and 10 for the 50-64 group can be left out.",
+        "Look for the group in which the bars are closest together. A near tie such as 18, 17 and 16 is often the hinge of the chart and a natural place to start your second detail paragraph.",
+        "Vary the way you refer to the groups: '16-24-year-olds', 'the 25-34 bracket', 'those aged 65 and over'. Check each one for hyphens and plural forms."
+      ]
+    },
+    {
+      "id": "t1-bar-2",
+      "visualType": "bar",
+      "topic": "economy",
+      "title": "Household spending in 2013 and 2023",
+      "prompt": "The chart below shows average weekly household spending on five categories in one country in 2013 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Average weekly household spending by category, 2013 and 2023",
+          "xLabel": "Category",
+          "yLabel": "Average weekly spending per household",
+          "unit": "$",
+          "categories": [
+            "Housing",
+            "Food and drink",
+            "Transport",
+            "Leisure",
+            "Clothing"
+          ],
+          "series": [
+            {
+              "name": "2013",
+              "values": [
+                160,
+                110,
+                90,
+                60,
+                40
+              ]
+            },
+            {
+              "name": "2023",
+              "values": [
+                240,
+                130,
+                100,
+                110,
+                30
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Housing was the biggest cost in both years and rose the most. Clothing was the only category to fall, and leisure climbed from fourth to third place.",
+        "keyFeatures": [
+          "Housing: $160 to $240, a rise of exactly half.",
+          "Food and drink: second in both years but up only from $110 to $130, so the gap to housing widened from $50 to $110.",
+          "Leisure: $60 to $110, a rise of more than 80% and the fastest in relative terms, overtaking transport ($90 to $100).",
+          "Clothing: the smallest category and the only fall, from $40 to $30. Housing went from four times to eight times the clothing figure."
+        ],
+        "grouping": "Group by size. The two largest categories (housing, food and drink) go in the first detail paragraph; the three smaller ones (leisure, transport, clothing) go in the second, where the change in ranking and the single fall can be set against each other."
+      },
+      "modelAnswer": "The chart sets out how much the average household in one country spent per week on five types of expense in 2013 and again in 2023.\n\nIt is clear that housing was by far the largest outlay in both years and also rose by the greatest amount, whereas clothing was the only category on which spending fell. Leisure, meanwhile, moved up from fourth to third place.\n\nIn 2013, households paid $160 a week for housing, and by 2023 this figure had risen by half, to $240. Food and drink remained the second biggest expense but increased far more modestly, from $110 to $130. As a result, the gap between the top two categories more than doubled, from $50 to $110.\n\nLeisure recorded the fastest growth in relative terms, climbing by more than 80%, from $60 to $110. This was enough for it to overtake transport, which only edged up from $90 to $100, and become the third largest item. Clothing, by contrast, dropped from $40 to $30. The average household was thus spending eight times as much on housing as on clothing at the end of the period, compared with four times as much ten years earlier.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "by far the largest outlay",
+          "why": "'By far' signals a wide margin, and 'outlay' is a precise synonym that avoids repeating 'spending' and 'expense'."
+        },
+        {
+          "phrase": "the only category on which spending fell",
+          "why": "Singles out the exception in the overview. The relative clause with 'on which' is accurate and suitably formal."
+        },
+        {
+          "phrase": "by 2023 this figure had risen by half, to $240",
+          "why": "'By' plus a date with the past perfect is the accurate way to report a change completed before a later point, and the fraction gives the size of the rise at a glance."
+        },
+        {
+          "phrase": "increased far more modestly",
+          "why": "Contrasts the size of the two rises in words before the figures confirm it, so the numbers support a point instead of standing alone."
+        },
+        {
+          "phrase": "the gap between the top two categories more than doubled",
+          "why": "A calculated comparison (from $50 to $110) shows the examiner you can interpret the data, not just copy it."
+        },
+        {
+          "phrase": "the fastest growth in relative terms",
+          "why": "Separates proportional growth from growth in dollars: housing gained the most money, but leisure grew at the highest rate."
+        },
+        {
+          "phrase": "only edged up from $90 to $100",
+          "why": "'Edged up' fits a small rise exactly, and placing it in a relative clause keeps the focus on the change in ranking."
+        },
+        {
+          "phrase": "eight times as much on housing as on clothing",
+          "why": "The 'as much ... as' structure with a multiple links the largest and smallest categories in a memorable closing comparison."
+        }
+      ],
+      "tips": [
+        "Only two years are shown, so you cannot know what happened in between. Avoid 'fluctuated', 'steadily' and 'peaked'; simply say that a figure rose or fell from one amount to another.",
+        "Measure change in two ways. Housing gained the most in dollars ($80), but leisure grew fastest in proportion (by more than 80%, against 50% for housing). Pointing out that the biggest rise and the fastest rise belong to different categories shows real analysis rather than copying.",
+        "Check whether the rank order changes between the two years. Leisure overtaking transport is easy to miss, yet it is one of the main features.",
+        "Write the currency symbol before the figure ($160) and do not add the word 'dollars' as well."
+      ]
+    },
+    {
+      "id": "t1-bar-3",
+      "visualType": "bar",
+      "topic": "sport",
+      "title": "Sports participation by men and women",
+      "prompt": "The chart below shows the percentage of men and women in one country who took part in six sporting activities at least once a month in 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Adults taking part in six sporting activities at least once a month, 2022",
+          "xLabel": "Activity",
+          "yLabel": "Percentage of each group taking part",
+          "unit": "%",
+          "categories": [
+            "Football",
+            "Cycling",
+            "Running",
+            "Swimming",
+            "Tennis",
+            "Yoga"
+          ],
+          "series": [
+            {
+              "name": "Men",
+              "values": [
+                24,
+                19,
+                16,
+                13,
+                7,
+                3
+              ]
+            },
+            {
+              "name": "Women",
+              "values": [
+                6,
+                11,
+                14,
+                18,
+                7,
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Men led in football, cycling and running; women led in swimming and yoga; tennis was equal. Football and yoga had the widest gaps, in opposite directions.",
+        "keyFeatures": [
+          "Football: 24% of men against 6% of women (four times as high), the largest gap on the chart.",
+          "Cycling: 19% against 11%. Running: almost level at 16% and 14%.",
+          "Swimming: the top activity for women at 18%, five points above men (13%).",
+          "Yoga: 17% of women but only 3% of men, the lowest male figure.",
+          "Tennis: exactly 7% for both sexes, the second lowest figure for each."
+        ],
+        "grouping": "Organise by who leads, not by the order of the bars. First detail paragraph: the three activities in which men are ahead. Second: the two in which women are ahead, then tennis as the exception."
+      },
+      "modelAnswer": "The bar chart gives a breakdown by gender of the proportion of adults in one country who did six kinds of sport or exercise at least once a month in 2022.\n\nIn general, men were more likely than women to play football, cycle and run, while women were better represented in swimming and yoga. Football and yoga showed by far the widest gaps between the sexes, in opposite directions, whereas tennis attracted both equally.\n\nFootball was the most popular choice among men, at 24%, exactly four times the figure for women (6%). Cycling followed the same pattern, with 19% of men taking part against 11% of women. In running, however, the difference was marginal, at 16% for men and 14% for women.\n\nThe picture was reversed for two of the remaining activities. Swimming was the favourite pursuit of women, at 18%, five percentage points ahead of men (13%), and 17% of women practised yoga compared with just 3% of men, the lowest male figure on the chart. Tennis was the one exception to the gender divide: it drew exactly 7% of each group and ranked as the second least popular option for men and women alike.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "gives a breakdown by gender",
+          "why": "A compact way to say that the data are divided into men and women; it paraphrases the task wording instead of copying it."
+        },
+        {
+          "phrase": "men were more likely than women to play football, cycle and run",
+          "why": "'More likely than ... to' is the natural structure for comparing participation rates, and three verbs cover three activities economically."
+        },
+        {
+          "phrase": "in opposite directions",
+          "why": "Three words make it clear that one gap favours men and the other favours women, which sharpens the overview."
+        },
+        {
+          "phrase": "exactly four times the figure for women (6%)",
+          "why": "States the ratio and supplies the supporting figure in brackets, so the comparison is both clear and verifiable."
+        },
+        {
+          "phrase": "the difference was marginal",
+          "why": "Precise vocabulary for a gap of only two points; a good contrast with the large gaps described just before."
+        },
+        {
+          "phrase": "The picture was reversed",
+          "why": "A topic sentence that signals the switch from activities led by men to activities led by women."
+        },
+        {
+          "phrase": "the one exception to the gender divide",
+          "why": "Flags the anomaly explicitly. Examiners look for evidence that you have noticed what does not fit the general pattern."
+        },
+        {
+          "phrase": "for men and women alike",
+          "why": "'X and Y alike' says that the statement holds for both groups, and it avoids repeating 'both' straight after 'each group'."
+        }
+      ],
+      "tips": [
+        "This chart covers a single year, so there are no trends to describe. Your task is comparison: use comparatives, multiples ('four times'), 'against' and 'compared with' rather than verbs of change.",
+        "Do not walk through the six activities in the order they are printed. Sort them into those led by men, those led by women and the one that is equal.",
+        "Be careful about what each percentage means. The chart says 24% of men played football; it does not say that 24% of footballers were men.",
+        "Collocations change with the activity: people 'play' football and tennis, 'go' swimming, cycling and running, and 'do' or 'practise' yoga."
+      ]
+    },
+    {
+      "id": "t1-bar-4",
+      "visualType": "bar",
+      "topic": "education",
+      "title": "International students in five countries",
+      "prompt": "The chart below shows the number of international students enrolled at universities in five countries in 2012 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "International students enrolled at universities, 2012 and 2022",
+          "yLabel": "International students (thousands)",
+          "unit": "thousand",
+          "categories": [
+            "Country A",
+            "Country B",
+            "Country C",
+            "Country D",
+            "Country E"
+          ],
+          "series": [
+            {
+              "name": "2012",
+              "values": [
+                620,
+                410,
+                230,
+                180,
+                60
+              ]
+            },
+            {
+              "name": "2022",
+              "values": [
+                640,
+                430,
+                460,
+                250,
+                150
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Numbers rose in all five countries, but hardly at all in A and B, the two biggest hosts in 2012, and much faster in C, D and E. Country A stayed first in both years, while C overtook B for second place.",
+        "keyFeatures": [
+          "Countries A and B: each up by only 20,000 (620,000 to 640,000 and 410,000 to 430,000).",
+          "Country C: doubled from 230,000 to 460,000 and took second place from Country B.",
+          "Country D: up from 180,000 to 250,000.",
+          "Country E: the smallest in both years but the fastest growth, from 60,000 to 150,000 (two and a half times).",
+          "Country A had more than ten times as many students as Country E in 2012, but only just over four times as many in 2022."
+        ],
+        "grouping": "First detail paragraph: the three largest hosts (A, B and C), including the change in second place. Second: the two smallest hosts (D and E), ending with how far E caught up with A in relative terms."
+      },
+      "modelAnswer": "The chart records how many students from abroad were attending university in five countries, labelled A to E, in 2012 and 2022.\n\nThe most noticeable feature is that, although overseas enrolment increased in all five countries, growth was minimal in the two countries that had hosted the most students in 2012 and much faster in the other three. Country A nonetheless remained the leading host in both years.\n\nIn 2012, Country A hosted 620,000 foreign students and Country B 410,000, far more than any of the others. Ten years later, each of these totals had risen by only 20,000, to 640,000 and 430,000. Country C, meanwhile, doubled its intake from 230,000 to 460,000 and thereby replaced B in second place.\n\nThe two smallest hosts also recorded substantial gains. Numbers in Country D went up from 180,000 to 250,000, while Country E expanded more rapidly than any other, from 60,000 to 150,000, two and a half times its earlier total. Although E still attracted the fewest students in 2022, it had narrowed the gap in relative terms: Country A had more than ten times as many as E in 2012, but only just over four times as many a decade later.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "labelled A to E",
+          "why": "Explains the labels once in the introduction, so the countries can be referred to briefly afterwards."
+        },
+        {
+          "phrase": "growth was minimal in the two countries that had hosted the most students in 2012 and much faster in the other three",
+          "why": "When every bar rises, the overview has to say how the rises differ. The past perfect 'had hosted' correctly places the ranking at the earlier date."
+        },
+        {
+          "phrase": "Country A nonetheless remained the leading host in both years",
+          "why": "'Nonetheless' signals that A's very slow growth did not cost it first place. What stays the same can be a main feature too, especially when every bar rises."
+        },
+        {
+          "phrase": "each of these totals had risen by only 20,000",
+          "why": "Reports two identical changes in one clause instead of describing Countries A and B separately."
+        },
+        {
+          "phrase": "thereby replaced B in second place",
+          "why": "'Thereby' links the doubling to its consequence, a change in the rank order, in a single formal word."
+        },
+        {
+          "phrase": "expanded more rapidly than any other",
+          "why": "A comparative with 'than any other' is a neat alternative to a superlative, and 'rapidly' makes it clear that the claim is about rate, not size."
+        },
+        {
+          "phrase": "two and a half times its earlier total",
+          "why": "Multiples do not have to be whole numbers. This one is exact: 60,000 multiplied by 2.5 is 150,000."
+        },
+        {
+          "phrase": "only just over four times as many a decade later",
+          "why": "Sets one ratio against another (ten times, then four times) to show how far the smallest country had caught up."
+        }
+      ],
+      "tips": [
+        "Read the axis label before you write a single number. The scale is in thousands, so the first bar means 620,000 students, not 620.",
+        "When every bar goes up, 'all figures increased' is too thin for an overview. Add the contrast: here, very slow growth in the two biggest hosts and fast growth in the three smaller ones.",
+        "Use the language of ranking to connect the countries: 'the leading host', 'replaced B in second place', 'the fewest'. It lets you compare without quoting every figure twice.",
+        "Write 'Country A' in full the first time in each paragraph; after that 'A' alone is acceptable and saves words."
+      ]
+    },
+    {
+      "id": "t1-bar-5",
+      "visualType": "bar",
+      "topic": "education",
+      "title": "How adults learned a new practical skill, by age group",
+      "prompt": "The chart below shows the results of a 2024 survey in which adults in three age groups in one country were asked how they had learned the most recent practical skill they had acquired, such as cooking a new dish or carrying out a household repair.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Main method used to learn a new practical skill, by age group (2024 survey)",
+          "yLabel": "Percentage of respondents in each age group",
+          "unit": "%",
+          "horizontal": true,
+          "categories": [
+            "Online videos",
+            "Trial and error",
+            "Friend or family member",
+            "Class or course",
+            "Books or printed guides",
+            "Mobile app"
+          ],
+          "series": [
+            {
+              "name": "18-34",
+              "values": [
+                47,
+                18,
+                15,
+                8,
+                4,
+                8
+              ]
+            },
+            {
+              "name": "35-54",
+              "values": [
+                34,
+                20,
+                18,
+                14,
+                9,
+                5
+              ]
+            },
+            {
+              "name": "55 and over",
+              "values": [
+                16,
+                13,
+                27,
+                24,
+                17,
+                3
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Online videos were the leading method for the two younger groups, while the 55 and over group learned mainly from other people. Video use fell with age, and learning from a friend or relative, a class or a book all rose.",
+        "keyFeatures": [
+          "Online videos: 47% (18-34), 34% (35-54), only 16% (55 and over).",
+          "Trial and error: second in both younger groups (18% and 20%), lower at 13% for the oldest group.",
+          "Friend or family member: 15%, 18%, 27%, the top method for the 55 and over group.",
+          "Class or course: 8%, 14%, 24%; books or printed guides: 4%, 9%, 17%.",
+          "Mobile app: small and falling, from 8% to 5% and 3%."
+        ],
+        "grouping": "Organise by method rather than by age group, because each method shows a clear trend across the three ages. First detail paragraph: the methods that fall or stay near the top for younger people (online videos, trial and error). Second: the methods that rise with age (friend or family, class, books), ending with apps as the minor category."
+      },
+      "modelAnswer": "The horizontal bar chart presents a 2024 survey in which adults from three age bands said how they had picked up their most recent practical skill.\n\nOverall, online videos were the main method for the two younger groups, whereas respondents aged 55 and over more often learned from other people, whether a relative, friend or teacher. Reliance on videos fell steadily with age, while every person-based or printed method became more common.\n\nVideos were by far the most popular source among 18-34-year-olds, chosen by 47%, but this fell to 34% in the middle group and only 16% among the oldest respondents. Trial and error came second in both younger groups, at 18% and 20% respectively, and was rarer among those aged 55 and over (13%).\n\nThe pattern for learning from others was almost the reverse. Being shown by a friend or family member rose from 15% to 18% and then 27% across the three age bands, making it the top method for the oldest group, while attending a class or course climbed from 8% to 14% and 24%. Books and printed guides followed a similar upward path, from 4% to 17%, whereas mobile apps declined from 8% to 3%.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "picked up their most recent practical skill",
+          "why": "Paraphrases 'learned' from the task with the natural phrasal verb 'picked up', so the introduction does not copy the rubric."
+        },
+        {
+          "phrase": "Reliance on videos fell steadily with age, while every person-based or printed method became more common",
+          "why": "Summarises four of the six bars in one sentence with no figures, which is exactly the job of an overview."
+        },
+        {
+          "phrase": "by far the most popular source among 18-34-year-olds, chosen by 47%",
+          "why": "'By far' signals the size of the lead, and 'chosen by' is a suitable reporting verb for survey answers."
+        },
+        {
+          "phrase": "at 18% and 20% respectively",
+          "why": "'Respectively' links two figures to two groups in the order they were mentioned, saving a whole clause."
+        },
+        {
+          "phrase": "The pattern for learning from others was almost the reverse",
+          "why": "A topic sentence that sets up the contrast with the previous paragraph before any numbers appear."
+        },
+        {
+          "phrase": "rose from 15% to 18% and then 27% across the three age bands",
+          "why": "Treats the age groups as a sequence, so verbs of change such as 'rose' and 'climbed' can be used accurately for one-year survey data."
+        },
+        {
+          "phrase": "followed a similar upward path, from 4% to 17%",
+          "why": "Groups a third rising category with the previous two and gives only the end points, which keeps the paragraph concise."
+        }
+      ],
+      "tips": [
+        "With one survey year, there is no change over time, but you can still use 'rose', 'fell' or 'climbed' if you make it clear that you are moving across the age groups ('across the three age bands', 'with age').",
+        "Decide whether to organise by group or by category. Here each method has a clear trend across the ages, so paragraphs built around methods give cleaner comparisons than three paragraphs about age groups.",
+        "For survey data, call the people 'respondents' and use reporting verbs such as 'chose', 'cited' and 'mentioned'.",
+        "Check the overview against every bar before you write it: a claim like 'apps were the least popular method in every group' would be wrong here, because books scored lower than apps among 18-34-year-olds."
+      ]
+    },
+    {
+      "id": "t1-bar-6",
+      "visualType": "bar",
+      "topic": "environment",
+      "title": "Sources of household waste in three cities",
+      "prompt": "The chart below shows the proportion of household waste, by weight, that came from five different sources in three cities in 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Sources of household waste in three cities, 2022 (percentage of total weight)",
+          "yLabel": "Share of household waste",
+          "unit": "%",
+          "stacked": true,
+          "categories": [
+            "City A",
+            "City B",
+            "City C"
+          ],
+          "series": [
+            {
+              "name": "Food",
+              "values": [
+                42,
+                27,
+                24
+              ]
+            },
+            {
+              "name": "Paper and cardboard",
+              "values": [
+                18,
+                26,
+                15
+              ]
+            },
+            {
+              "name": "Plastic",
+              "values": [
+                13,
+                21,
+                11
+              ]
+            },
+            {
+              "name": "Garden waste",
+              "values": [
+                9,
+                10,
+                33
+              ]
+            },
+            {
+              "name": "Other",
+              "values": [
+                18,
+                16,
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Food was the biggest source in Cities A and B, but garden waste came first in City C. City B's waste was the most evenly spread; City A's was dominated by food.",
+        "keyFeatures": [
+          "City A: food 42%, more than twice paper and cardboard (18%).",
+          "City B: food (27%) only one point ahead of paper and cardboard (26%); the highest plastic share, 21% against 13% and 11%.",
+          "City C: garden waste 33%, more than three times the share in City A (9%) or City B (10%).",
+          "City C: food just under a quarter (24%), paper and cardboard 15%.",
+          "'Other' almost constant at 16% to 18%."
+        ],
+        "grouping": "First detail paragraph: Cities A and B, which share the same leading source, with plastic as the point of difference. Second: City C as the exception, followed by the one category that hardly varies."
+      },
+      "modelAnswer": "The stacked bar chart divides the household waste produced in three cities in 2022 into five sources, with each one expressed as a percentage of total weight.\n\nTaken as a whole, the chart shows that food was the largest single source of waste in Cities A and B, but in City C it was outweighed by garden waste. City B had the most even distribution, while City A's waste was dominated by one category.\n\nIn City A, food made up 42% of all household waste, more than twice the share of paper and cardboard (18%). Food also led in City B, although at 27% it was only one percentage point ahead of paper and cardboard. Plastic was more prominent there than elsewhere, at 21%, compared with 13% in City A and 11% in City C.\n\nCity C stood apart because almost exactly a third of its waste (33%) came from gardens, more than three times the proportion in City A (9%) or City B (10%). Food, by comparison, accounted for just under a quarter (24%), and paper and cardboard for 15%. The 'other' category varied very little, ranging from 16% to 18% across the three cities.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "expressed as a percentage of total weight",
+          "why": "Tells the reader in the introduction how the waste is measured, a detail that many candidates leave out."
+        },
+        {
+          "phrase": "the largest single source of waste",
+          "why": "'Single' makes it clear that food is the biggest of the individual sources, even though it never makes up half of the total (its highest share is 42% in City A)."
+        },
+        {
+          "phrase": "it was outweighed by garden waste",
+          "why": "A precise verb for 'was smaller than', and an apt one when the data are measured by weight."
+        },
+        {
+          "phrase": "had the most even distribution",
+          "why": "Comments on the overall shape of a bar instead of a single segment, which is what an overview needs."
+        },
+        {
+          "phrase": "more than twice the share of paper and cardboard (18%)",
+          "why": "Compares two segments inside the same bar by using a multiple, with the supporting figure in brackets."
+        },
+        {
+          "phrase": "only one percentage point ahead of",
+          "why": "The correct term for the difference between 27% and 26%; writing '1% ahead' would be inaccurate."
+        },
+        {
+          "phrase": "almost exactly a third of its waste (33%)",
+          "why": "Pairs a fraction with the exact percentage, which adds variety while keeping the data precise."
+        },
+        {
+          "phrase": "ranging from 16% to 18% across the three cities",
+          "why": "Summarises three similar figures as a range instead of listing each one."
+        }
+      ],
+      "tips": [
+        "In a stacked bar only the bottom segment starts at zero. For every other segment, report its own height (top minus bottom), not the level its top reaches on the axis.",
+        "Every bar totals 100%, so the chart shows shares, not amounts. Write 'made up' or 'accounted for', and never claim that one city produced more waste than another.",
+        "Make two kinds of comparison: the same source across the three cities (garden waste: 9%, 10% and 33%) and different sources within one city (food against paper in City B).",
+        "Mix fractions with percentages for variety, as in 'a third (33%)' or 'just under a quarter (24%)', but make sure the fraction really matches the figure."
+      ]
+    }
+  ]
+}

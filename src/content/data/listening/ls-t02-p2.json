@@ -1,0 +1,201 @@
+{
+  "kind": "listening",
+  "id": "ls-t02-p2",
+  "test": 2,
+  "part": 2,
+  "title": "The opening of Tannersfield Leisure Centre",
+  "blurb": "On local radio, the manager of a new leisure centre explains why it is opening late, what will happen on the big day and what listeners should know about each facility.",
+  "topic": "sport",
+  "scenario": "You will hear the manager of a new leisure centre talking on a local radio programme about the centre's opening.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dominic Hale",
+      "role": "Presenter on a local radio station",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Jacinta Morrow",
+      "role": "Manager of the leisure centre",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, this is Tannersfield Community Radio. Now, after almost three years of building work, the town's new leisure centre finally opens this weekend, and its manager, Jacinta Morrow, is with me in the studio to tell us what to expect. Jacinta, over to you."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks, Dominic, and good morning, everyone. Well, it's been a long time coming, hasn't it? When I moved over from Brisbane to take this job, I honestly thought I'd be showing people round within six months. So let me begin by explaining what went wrong, and then I'll tell you about the opening itself and what you'll find inside."
+    },
+    {
+      "speaker": "B",
+      "text": "We were originally due to open in March. Now, I know a lot of people put the delay down to that very wet winter, and it's true the builders lost a week or two to the rain. But what really held us up was the glass roof over the pool. The panels are made by a specialist firm overseas, and they turned up three months later than we'd been promised. The one thing we never had to worry about, I'm glad to say, was the budget."
+    },
+    {
+      "speaker": "B",
+      "text": "Anyway, that's all behind us now. The big day is this Saturday, the fourteenth of June, with a short ceremony at half past eight, before the doors open at nine. We'd hoped the ribbon would be cut by Nell Okoro, the wheelchair racer who grew up here, but she'll be away at a training camp. Usually the mayor steps in on these occasions. Instead, we've given the job to ten-year-old Samir, a pupil at Hartside Primary, who won our competition to design the mural in the entrance hall."
+    },
+    {
+      "speaker": "B",
+      "text": "Right, moving on to membership, because I know that's what most of you want to hear about. Adult membership is £32 a month, and that price is the same whether you sign up this week or next year. What you will save, if you join before the end of June, is the joining fee, which is normally £25. A few people have asked whether the free fitness assessment is part of that offer. It isn't, actually. Every new member gets one of those, whenever they join."
+    },
+    {
+      "speaker": "B",
+      "text": "Now, a word about getting to us on Saturday. We do have a car park, but half of it's going to be taken up by food stalls and a bouncy castle, so please don't count on finding a space. The number nine bus stops right outside, though on Saturdays it only comes once an hour. Honestly, your best bet is to cycle. The new canal path brings you from the town centre to our front door in ten minutes."
+    },
+    {
+      "speaker": "B",
+      "text": "So, what will you actually find inside? Let me take you through the main facilities one by one, because there's something you ought to know about each of them."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll start with the swimming pool, since that's what caused all the trouble. It's twenty-five metres long with eight lanes, and that matters, because it means the pool meets the standard for county championships. Tannersfield Swimming Club will finally be able to hold races at home, instead of travelling forty minutes to borrow someone else's pool. And in spite of what you may have read in the local paper, it won't be kept closed for extra safety checks. It'll be ready for swimmers the moment the doors open on Saturday."
+    },
+    {
+      "speaker": "B",
+      "text": "Next, the fitness suite, which is up on the first floor with a view over the canal. We've put in sixty machines, so you shouldn't have to queue, and there's no need to reserve a time. Just swipe your membership card and walk in. The one restriction is that you have to be sixteen or over to use it. I know that'll disappoint some of our younger listeners, but the machines simply aren't designed for children."
+    },
+    {
+      "speaker": "B",
+      "text": "Then there's the climbing wall, which is the thing I'm proudest of. It's twelve metres high, and it wasn't in the original plans at all. It's only there because the whole cost was covered by Fellmark, the outdoor clothing company based here in Tannersfield, which is why you'll see their name across the top. They won't be running it, mind you. Every session will be led by our own instructors."
+    },
+    {
+      "speaker": "B",
+      "text": "Moving on to the sports hall. It's marked out for badminton, basketball and five-a-side football. There's no seating for spectators, so it's not somewhere we could hold tournaments, but for a friendly game it's ideal. One thing to bear in mind, though. On weekday mornings in term time you won't be able to get in, because the children from Hartside Primary, next door, will be having their PE lessons there. Their own hall is far too small."
+    },
+    {
+      "speaker": "B",
+      "text": "Outside, behind the main building, is the all-weather pitch. It has floodlights, so it can be used until ten at night. Several football coaches have asked me whether junior teams could have it for nothing on Saturday mornings. I'd love to say yes, but for now everybody pays the same rate. What you do need to remember is that you can't simply turn up and play. The pitch has to be booked on our website at least two days ahead."
+    },
+    {
+      "speaker": "B",
+      "text": "And finally, the café, on the ground floor, looking out over the pool. I'm afraid this is my one piece of bad news. Some of the kitchen equipment was damaged on its way to us and has had to be replaced, so the café won't be serving until the middle of July. In the meantime, there'll be drinks machines in reception, and you're very welcome to bring your own snacks."
+    },
+    {
+      "speaker": "B",
+      "text": "So that's the new Tannersfield Leisure Centre. If you'd like a timetable or a price list, you'll find both on our website. Otherwise, I look forward to seeing lots of you on Saturday morning. Thanks for having me, Dominic."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What was the main cause of the delay in opening the centre?",
+          "choices": [
+            "a shortage of money",
+            "a period of bad weather",
+            "the late delivery of materials"
+          ],
+          "answer": ["C"],
+          "explanation": "Jacinta says 'what really held us up was the glass roof', whose panels 'turned up three months later than we'd been promised'. In other words, building materials were delivered late, so C is correct. The wet winter (B) is tempting because it did cost the builders 'a week or two', but the 'main cause' is what 'really' held them up, not the rain. A is the opposite of what she says: the budget was the one thing they 'never had to worry about'.",
+          "evidence": "what really held us up was the glass roof over the pool. The panels are made by a specialist firm overseas, and they turned up three months later than we'd been promised."
+        },
+        {
+          "n": 2,
+          "prompt": "Who will perform the opening ceremony on Saturday?",
+          "choices": [
+            "a schoolchild",
+            "a local official",
+            "a well-known athlete"
+          ],
+          "answer": ["A"],
+          "explanation": "The ribbon will be cut by 'ten-year-old Samir, a pupil at Hartside Primary', and a pupil is a schoolchild. The athlete, Nell Okoro, was the first choice, but 'she'll be away at a training camp', and the mayor is only what 'usually' happens. Listen for 'Instead', which signals the real answer after two possibilities have been rejected.",
+          "evidence": "Instead, we've given the job to ten-year-old Samir, a pupil at Hartside Primary"
+        },
+        {
+          "n": 3,
+          "prompt": "What special offer is available to people who join before the end of June?",
+          "choices": [
+            "a lower monthly charge",
+            "no joining fee",
+            "a free fitness assessment"
+          ],
+          "answer": ["B"],
+          "explanation": "What early joiners 'will save' is 'the joining fee, which is normally £25', so the offer is that they pay no joining fee. A is wrong because the monthly price 'is the same whether you sign up this week or next year'. C is the trap: the assessment really is free, but Jacinta says it is not part of the offer, because 'every new member gets one of those, whenever they join'.",
+          "evidence": "What you will save, if you join before the end of June, is the joining fee, which is normally £25."
+        },
+        {
+          "n": 4,
+          "prompt": "How does the manager advise listeners to travel to the centre on Saturday?",
+          "choices": [
+            "by bicycle",
+            "by bus",
+            "by car"
+          ],
+          "answer": ["A"],
+          "explanation": "After dealing with the car and the bus, Jacinta gives her recommendation: 'your best bet is to cycle', an informal way of saying that it is the best choice. Half the car park will be 'taken up by food stalls and a bouncy castle', and on Saturdays the bus 'only comes once an hour', so both are mentioned only to be played down.",
+          "evidence": "Honestly, your best bet is to cycle."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What does the manager say about each of the following facilities? Choose SIX answers from the box and write the correct letter, A-H, next to each facility.",
+      "optionsTitle": "Features",
+      "options": [
+        { "key": "A", "text": "is free to use at certain times" },
+        { "key": "B", "text": "is suitable for official competitions" },
+        { "key": "C", "text": "has a minimum age for users" },
+        { "key": "D", "text": "must be reserved in advance" },
+        { "key": "E", "text": "was paid for by a local business" },
+        { "key": "F", "text": "is run by an outside organisation" },
+        { "key": "G", "text": "is shared with a school" },
+        { "key": "H", "text": "will open later than the rest of the centre" }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Swimming pool",
+          "answer": ["B"],
+          "explanation": "The pool 'meets the standard for county championships', and the swimming club will be able to 'hold races at home': together these mean it is suitable for official competitions. H is tempting because the pool's roof caused the delay and the local paper reported that it would be 'kept closed for extra safety checks', but Jacinta denies this: it will be 'ready for swimmers the moment the doors open on Saturday'.",
+          "evidence": "it means the pool meets the standard for county championships"
+        },
+        {
+          "n": 6,
+          "prompt": "Fitness suite",
+          "answer": ["C"],
+          "explanation": "The key sentence is 'you have to be sixteen or over to use it', which describes a minimum age for users. Do not choose D: Jacinta says 'there's no need to reserve a time', so booking is mentioned only to be ruled out.",
+          "evidence": "The one restriction is that you have to be sixteen or over to use it."
+        },
+        {
+          "n": 7,
+          "prompt": "Climbing wall",
+          "answer": ["E"],
+          "explanation": "'The whole cost was covered by Fellmark', a company 'based here in Tannersfield', so the wall was paid for by a local business. F is the trap: the company's name is on the wall, but 'they won't be running it', because every session is led by the centre's 'own instructors'. Paying for something and running it are not the same thing.",
+          "evidence": "the whole cost was covered by Fellmark, the outdoor clothing company based here in Tannersfield"
+        },
+        {
+          "n": 8,
+          "prompt": "Sports hall",
+          "answer": ["G"],
+          "explanation": "On weekday mornings in term time the hall is used by 'the children from Hartside Primary, next door' for their PE lessons, so the centre shares it with a school. B does not fit here: with 'no seating for spectators', the hall is 'not somewhere we could hold tournaments'.",
+          "evidence": "the children from Hartside Primary, next door, will be having their PE lessons there"
+        },
+        {
+          "n": 9,
+          "prompt": "All-weather pitch",
+          "answer": ["D"],
+          "explanation": "'Has to be booked on our website at least two days ahead' means the same as 'must be reserved in advance', and Jacinta adds that 'you can't simply turn up and play'. A is mentioned but rejected: coaches asked whether junior teams could have the pitch 'for nothing' on Saturday mornings, yet 'for now everybody pays the same rate'.",
+          "evidence": "The pitch has to be booked on our website at least two days ahead."
+        },
+        {
+          "n": 10,
+          "prompt": "Café",
+          "answer": ["H"],
+          "explanation": "The café 'won't be serving until the middle of July', about a month after everything else opens on the fourteenth of June, so it will open later than the rest of the centre. The drinks machines in reception are only a temporary replacement. If you chose H for the pool earlier, remember that the pool will be ready 'the moment the doors open on Saturday'.",
+          "evidence": "the café won't be serving until the middle of July"
+        }
+      ]
+    }
+  ]
+}

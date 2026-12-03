@@ -1,0 +1,490 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-mixed-01",
+  "items": [
+    {
+      "id": "t1-mixed-1",
+      "visualType": "mixed",
+      "topic": "transport",
+      "title": "Cycling in one city and why people cycle",
+      "prompt": "The line graph below shows the number of bicycle journeys made per year in one city between 2008 and 2024. The pie chart shows the main reasons that cyclists in the city gave for cycling in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Bicycle journeys per year in one city, 2008-2024",
+          "xLabel": "Year",
+          "yLabel": "Journeys (millions)",
+          "unit": "million",
+          "categories": ["2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024"],
+          "series": [
+            { "name": "Bicycle journeys", "values": [3.1, 2.9, 3.4, 4.8, 6.9, 8.2, 11.6, 10.4, 12.5] }
+          ]
+        },
+        {
+          "kind": "pie",
+          "title": "Main reason for cycling given by cyclists, 2024",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "Cyclists' main reason for cycling",
+              "slices": [
+                { "label": "Travel to work or study", "value": 38 },
+                { "label": "Health and fitness", "value": 24 },
+                { "label": "Shopping and errands", "value": 14 },
+                { "label": "Leisure and sightseeing", "value": 11 },
+                { "label": "Lower cost than other transport", "value": 9 },
+                { "label": "Other", "value": 4 }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Journeys roughly quadrupled between 2008 and 2024, with most of the growth between 2012 and 2020. Travel to work or study was the main reason for cycling, while saving money was a minor one.",
+        "keyFeatures": [
+          "A flat start: 3.1 million journeys in 2008, 2.9 million in 2010 and 3.4 million in 2012.",
+          "Rapid growth: 8.2 million by 2018 (more than double the 2012 figure) and 11.6 million in 2020.",
+          "The exception: a dip to 10.4 million in 2022, followed by a peak of 12.5 million in 2024.",
+          "Pie chart: travel to work or study 38% and health and fitness 24% (together 62%); shopping 14%, leisure 11%, lower cost 9%, other 4%."
+        ],
+        "grouping": "One detail paragraph per visual. Describe the line graph in phases (flat, rapid growth, dip, new peak), then the pie chart from the largest slice to the smallest, combining the two biggest slices."
+      },
+      "modelAnswer": "The line graph tracks the annual number of bicycle journeys in one city from 2008 to 2024, while the pie chart breaks down cyclists' main reasons for riding in 2024.\n\nOverall, cycling became roughly four times as common over the period, with most of the growth occurring between 2012 and 2020. Travel to work or study was clearly the most common motive, whereas relatively few people cycled mainly to save money.\n\nAnnual journeys hardly changed at first, dipping from 3.1 million in 2008 to 2.9 million in 2010 before edging up to 3.4 million in 2012. A period of rapid growth followed: the total more than doubled to 8.2 million by 2018 and then jumped to 11.6 million in 2020. After a temporary fall to 10.4 million in 2022, cycling peaked at 12.5 million journeys in the final year.\n\nTurning to motives, travel to work or study accounted for 38% of cyclists and health and fitness for a further 24%, so these two reasons together made up 62% of the total. Shopping and errands came third at 14%, slightly ahead of leisure and sightseeing at 11%. Only 9% named lower cost as their main reason, and 4% gave other reasons.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "cycling became roughly four times as common over the period",
+          "why": "The overview sums up the whole line (3.1 to 12.5 million) with a multiple instead of figures, which is exactly what an overview should do."
+        },
+        {
+          "phrase": "dipping from 3.1 million in 2008 to 2.9 million in 2010 before edging up to 3.4 million in 2012",
+          "why": "'Dipping' and 'edging up' are precise verbs for very small movements, so the writer does not exaggerate a flat stretch of the line."
+        },
+        {
+          "phrase": "A period of rapid growth followed:",
+          "why": "A short signpost with a colon marks the start of a new phase and lets the figures that follow explain it."
+        },
+        {
+          "phrase": "the total more than doubled to 8.2 million by 2018",
+          "why": "The multiple is checked against the 2012 figure (3.4 million), and 'by 2018' marks the point reached without listing every year in between."
+        },
+        {
+          "phrase": "After a temporary fall to 10.4 million in 2022",
+          "why": "The one exception to the upward trend is placed in an opening prepositional phrase, so the main clause can focus on the final peak, and no reason for the fall is guessed."
+        },
+        {
+          "phrase": "so these two reasons together made up 62% of the total",
+          "why": "Adding two slices produces a new, accurate comparison point and shows the examiner that the writer is selecting, not just listing."
+        },
+        {
+          "phrase": "slightly ahead of leisure and sightseeing at 11%",
+          "why": "'Slightly ahead of' compares two close values (14% and 11%) in a short phrase, so a minor slice does not need a sentence of its own."
+        }
+      ],
+      "tips": [
+        "With two visuals, the overview needs one main point from each: here the fourfold growth in journeys and the dominance of travel to work or study. Do not link them with a cause, because the pie chart covers 2024 only and does not explain the rise.",
+        "Nine points on one line are not equally important. Group them into phases (flat to 2012, rapid growth to 2020, a dip, then a new peak) and give figures at the turning points.",
+        "The pie chart shows a single year, so use comparison language (the largest share, a further 24%, came third) rather than trend verbs such as 'rose' or 'fell'.",
+        "Keep the units apart: the line graph counts journeys in millions, while the pie chart gives percentages of cyclists. Writing '38 million cyclists' is a costly accuracy slip."
+      ]
+    },
+    {
+      "id": "t1-mixed-2",
+      "visualType": "mixed",
+      "topic": "travel",
+      "title": "National park visitors and their satisfaction",
+      "prompt": "The bar chart below shows the number of visitors to a national park in each season in 2014 and 2024. The table shows the percentage of visitors who were satisfied with different aspects of the park in the same two years.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Visitors to a national park by season, 2014 and 2024",
+          "xLabel": "Season",
+          "yLabel": "Visitors (thousands)",
+          "unit": "thousand",
+          "categories": ["Spring", "Summer", "Autumn", "Winter"],
+          "series": [
+            { "name": "2014", "values": [85, 210, 96, 22] },
+            { "name": "2024", "values": [118, 245, 152, 31] }
+          ]
+        },
+        {
+          "kind": "table",
+          "title": "Percentage of visitors satisfied with aspects of the park",
+          "columns": ["Aspect of the park", "2014 (%)", "2024 (%)"],
+          "rows": [
+            ["Walking trails", 88, 91],
+            ["Signposting", 75, 79],
+            ["Visitor centre", 72, 85],
+            ["Campsites", 69, 74],
+            ["Car parking", 64, 41],
+            ["Toilet facilities", 58, 63]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Visitor numbers rose in all four seasons, with summer always the busiest and winter the quietest. Satisfaction rose for five of the six aspects but fell sharply for car parking.",
+        "keyFeatures": [
+          "Summer: 210,000 visitors in 2014 and 245,000 in 2024, the busiest season in both years.",
+          "Autumn showed the biggest growth (96,000 to 152,000); spring rose from 85,000 to 118,000 and winter from 22,000 to 31,000.",
+          "Walking trails were rated highest in both years (88% to 91%); the visitor centre improved most (72% to 85%).",
+          "Signposting, campsites and toilet facilities gained only four or five points each.",
+          "Car parking was the only aspect to fall, from 64% to 41%, replacing toilet facilities (58% in 2014) as the lowest-rated aspect."
+        ],
+        "grouping": "Paragraph 3 covers the bar chart, comparing the seasons in 2014 and then the changes by 2024. Paragraph 4 covers the table, moving from the top-rated aspect through the small gains to the one decline."
+      },
+      "modelAnswer": "The two visuals concern a national park: the bar chart gives its visitor numbers in each season of 2014 and 2024, and the table records the proportion of visitors satisfied with six aspects of the park in those years.\n\nIt is clear that the park became busier in every season, with summer remaining by far the most popular time to visit and winter the quietest. Satisfaction also improved for almost every aspect, the one marked exception being car parking.\n\nIn 2014, the park welcomed 210,000 visitors in summer, more than double the figures for autumn (96,000) and spring (85,000), while only 22,000 came in winter. By 2024, summer numbers had risen to 245,000, but the most dramatic growth was in autumn, where attendance climbed by more than half to 152,000. Spring numbers also rose, to 118,000, and winter numbers to 31,000.\n\nWalking trails received the highest rating in both years (88% and 91%). The visitor centre improved most, rising by 13 percentage points to 85%, while signposting, campsites and toilet facilities each gained four or five points. Car parking alone moved in the opposite direction: satisfaction with it fell from 64% to 41%, so it replaced toilet facilities as the lowest-rated aspect.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "with summer remaining by far the most popular time to visit and winter the quietest",
+          "why": "One 'with' clause gives both extremes of the bar chart, and the ellipsis in 'winter the quietest' avoids repeating the verb."
+        },
+        {
+          "phrase": "the one marked exception being car parking",
+          "why": "This absolute phrase ('the one exception being ...') flags the key feature of the table in the overview without needing any figures."
+        },
+        {
+          "phrase": "more than double the figures for autumn (96,000) and spring (85,000)",
+          "why": "A comparison of size does the work, while the figures in brackets prove it."
+        },
+        {
+          "phrase": "the most dramatic growth was in autumn, where attendance climbed by more than half to 152,000",
+          "why": "The writer identifies the largest change instead of reporting every season in the same way, and 'by more than half' is accurate (96,000 to 152,000)."
+        },
+        {
+          "phrase": "signposting, campsites and toilet facilities each gained four or five points",
+          "why": "Three similar, minor changes (75% to 79%, 69% to 74%, 58% to 63%) are summarised by their size instead of being listed pair by pair, which shows selection."
+        },
+        {
+          "phrase": "so it replaced toilet facilities as the lowest-rated aspect",
+          "why": "Reporting the change at the bottom of the ranking shows how far car parking fell, not just that it fell."
+        }
+      ],
+      "tips": [
+        "The bar chart has two years, so compare in two directions: the seasons within each year (summer first, winter last in both) and the change in each season over time (autumn grew most, by 56,000).",
+        "The y-axis is in thousands, so a bar at 210 means 210,000 visitors. Write the full figure or '210 thousand', never '210 visitors'.",
+        "When most rows in a table rise, the row that falls is the main feature. Put car parking in the overview and give it its own sentence in the details.",
+        "Group small, similar changes (signposting, campsites, toilet facilities) and give their size once ('each gained four or five points') rather than writing three sentences with the same pattern. Changes in percentages are measured in percentage points."
+      ]
+    },
+    {
+      "id": "t1-mixed-3",
+      "visualType": "mixed",
+      "topic": "business",
+      "title": "A kitchen appliance company's sales",
+      "prompt": "The pie chart below shows the share of a kitchen appliance company's sales that came from each of its products in 2024. The line graph shows the company's total annual sales between 2015 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "Share of the company's total sales value by product, 2024",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "Sales by product, 2024",
+              "slices": [
+                { "label": "Coffee machines", "value": 47 },
+                { "label": "Air fryers", "value": 15 },
+                { "label": "Blenders", "value": 13 },
+                { "label": "Kettles", "value": 11 },
+                { "label": "Toasters", "value": 9 },
+                { "label": "Other products", "value": 5 }
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "line",
+          "title": "Total annual sales of a kitchen appliance company, 2015-2024",
+          "xLabel": "Year",
+          "yLabel": "Sales ($ million)",
+          "unit": "$ million",
+          "categories": ["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024"],
+          "series": [
+            { "name": "Total sales", "values": [45, 49, 54, 60, 65, 72, 66, 57, 51, 56] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Coffee machines dominated 2024 sales with almost half of the total. Total sales rose every year to a peak in 2020, fell for three years and recovered only partly in 2024.",
+        "keyFeatures": [
+          "Pie chart: coffee machines 47%, more than air fryers (15%), blenders (13%) and kettles (11%) put together (39%).",
+          "The other shares were close to one another: air fryers 15%, blenders 13%, kettles 11%, toasters 9%; other products 5%.",
+          "Line graph: growth every year from $45 million in 2015 to a peak of $72 million in 2020, a rise of 60%.",
+          "Three years of decline: $66 million (2021), $57 million (2022) and a low of $51 million (2023), only $6 million above the 2015 level.",
+          "A partial recovery to $56 million in 2024, still $16 million below the peak."
+        ],
+        "grouping": "Follow the order of the task. Detail paragraph 1 covers the pie chart: the dominant slice first, compared with the next three combined, then the cluster of smaller shares. Detail paragraph 2 follows the line graph in three phases: growth to the 2020 peak, decline to the 2023 low and the partial recovery."
+      },
+      "modelAnswer": "Both charts relate to a kitchen appliance company: the pie chart divides its 2024 sales among its product lines, and the line graph records its total annual sales from 2015 to 2024.\n\nThe most striking feature is the dominance of a single product: coffee machines brought in almost half of all revenue in the final year. Total sales climbed to a peak in 2020 and then fell for three years, ending well below that high point despite a partial recovery.\n\nCoffee machines alone accounted for 47% of sales, more than the next three products combined. The remaining shares were far more evenly spread: air fryers contributed 15%, blenders 13% and kettles 11%, with toasters close behind at 9% and other products making up the final 5%.\n\nTotal sales stood at $45 million in 2015 and rose every year until 2020, when they peaked at $72 million, 60% higher than at the start. The trend then went into reverse, with sales dropping to $66 million in 2021 and $57 million in 2022 before sinking to $51 million in 2023, only $6 million above the 2015 figure. In the final year, they picked up to $56 million, still $16 million short of the peak.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "the dominance of a single product",
+          "why": "A noun phrase names the key feature of the pie chart before the colon, and the rest of the sentence supplies the evidence without exact figures."
+        },
+        {
+          "phrase": "more than the next three products combined",
+          "why": "Comparing the largest slice with the sum of the next three (15% + 13% + 11% = 39%) shows its dominance more vividly than simply listing it first."
+        },
+        {
+          "phrase": "The remaining shares were far more evenly spread",
+          "why": "Instead of treating each small slice separately, the writer describes the pattern they form, which is what selecting the main features means."
+        },
+        {
+          "phrase": "rose every year until 2020, when they peaked at $72 million, 60% higher than at the start",
+          "why": "The relative clause with 'when' marks the turning point, and the percentage is checked against the data ($45 million to $72 million is a 60% rise)."
+        },
+        {
+          "phrase": "The trend then went into reverse",
+          "why": "A short, clear signal of the change of direction comes before the falling figures, so the reader can follow the shape of the line."
+        },
+        {
+          "phrase": "only $6 million above the 2015 figure",
+          "why": "Measuring the lowest point against the starting level shows how much of the earlier growth was lost, which is a comparison rather than another bare number."
+        },
+        {
+          "phrase": "still $16 million short of the peak",
+          "why": "'Short of' compares the final figure with the 2020 high, so the partial recovery is not overstated."
+        }
+      ],
+      "tips": [
+        "A line that rises and then falls needs both halves in the overview. Writing only that sales 'increased from $45 million to $56 million' hides the 2020 peak and the three-year decline, which are the main features.",
+        "When one slice dominates a pie chart, compare it with several others combined ('more than the next three products combined') instead of describing every slice with the same sentence pattern.",
+        "Measure later figures against reference points on the line: the 2023 low against the 2015 start, and the 2024 figure against the peak. This turns a list of numbers into real comparisons.",
+        "The pie chart covers 2024 only, so describe it with comparison language (accounted for, close behind, the final 5%) and do not claim that any product's share grew or shrank."
+      ]
+    },
+    {
+      "id": "t1-mixed-4",
+      "visualType": "mixed",
+      "topic": "work",
+      "title": "Pay and working hours in six professions",
+      "prompt": "The table below shows the average annual salaries in six professions in one country in 2024, both at the start of a career and after ten years. The bar chart shows the average number of hours that people in these professions worked per week.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "Average annual salary by profession, 2024",
+          "columns": ["Profession", "Starting salary", "Salary after 10 years"],
+          "rows": [
+            ["Doctor", "$58,000", "$124,000"],
+            ["Lawyer", "$52,000", "$118,000"],
+            ["Software developer", "$55,000", "$96,000"],
+            ["Teacher", "$36,000", "$54,000"],
+            ["Nurse", "$34,000", "$51,000"],
+            ["Chef", "$26,000", "$42,000"]
+          ]
+        },
+        {
+          "kind": "bar",
+          "title": "Average hours worked per week by profession, 2024",
+          "xLabel": "Profession",
+          "yLabel": "Hours per week",
+          "unit": "hours",
+          "categories": ["Doctor", "Lawyer", "Software developer", "Teacher", "Nurse", "Chef"],
+          "series": [
+            { "name": "Average hours per week", "values": [52, 49, 41, 46, 39, 55] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Doctors earned most and chefs least at both career stages. Hours did not follow pay: chefs worked the longest week, while software developers earned well for relatively short hours.",
+        "keyFeatures": [
+          "Starting pay: doctors $58,000, software developers $55,000, lawyers $52,000; chefs lowest at $26,000.",
+          "After ten years: doctors $124,000; lawyers ($118,000) moved ahead of software developers ($96,000).",
+          "Teachers and nurses: similar pay, $36,000 and $34,000 at the start, rising to $54,000 and $51,000; chefs $42,000.",
+          "Hours: chefs 55, doctors 52, lawyers 49, teachers 46, software developers 41, nurses 39."
+        ],
+        "grouping": "Paragraph 3 describes the table from the best-paid profession down, including the change in ranking between lawyers and developers. Paragraph 4 ranks the working hours from longest to shortest, noting that chefs, the lowest earners, had the longest week."
+      },
+      "modelAnswer": "Six professions in one country are compared in terms of pay and working time in 2024: the table lists average annual salaries at the start of a career and after ten years, while the bar chart gives the average length of the working week.\n\nIn general, doctors were the highest earners at both career stages and chefs the lowest. However, longer hours did not necessarily bring higher pay: chefs worked the longest week of all, whereas software developers combined good salaries with comparatively short hours.\n\nStarting salaries ranged from $58,000 for doctors to just $26,000 for chefs, with software developers ($55,000) and lawyers ($52,000) not far behind doctors. After ten years, however, lawyers had overtaken developers, earning $118,000 compared with $96,000, while doctors remained ahead at $124,000. Teachers and nurses began on similar pay ($36,000 and $34,000) and saw more modest increases, to $54,000 and $51,000 respectively; chefs reached only $42,000 after a decade.\n\nWorking hours followed a different order. Chefs, the lowest earners, put in the longest week at 55 hours, three more than doctors, while lawyers averaged 49 hours and teachers 46. At the other extreme, software developers worked 41 hours and nurses the fewest, at 39.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "longer hours did not necessarily bring higher pay",
+          "why": "This overview sentence links the two visuals through the data itself, without offering an opinion or a cause."
+        },
+        {
+          "phrase": "combined good salaries with comparatively short hours",
+          "why": "'Combine X with Y' is a compact way to report one profession's position on both visuals at once."
+        },
+        {
+          "phrase": "Starting salaries ranged from $58,000 for doctors to just $26,000 for chefs",
+          "why": "'Range from ... to ...' gives the highest and lowest values in a single structure; 'just' signals how low the bottom figure is."
+        },
+        {
+          "phrase": "lawyers had overtaken developers, earning $118,000 compared with $96,000",
+          "why": "The change in ranking between the two columns is the most interesting detail in the table, and the past perfect fits 'after ten years'."
+        },
+        {
+          "phrase": "began on similar pay ($36,000 and $34,000)",
+          "why": "Grouping two professions with close figures avoids repetition and shows selection."
+        },
+        {
+          "phrase": "Chefs, the lowest earners, put in the longest week",
+          "why": "The appositive 'the lowest earners' links the two visuals inside one clause, and 'put in' is a natural collocation for working hours."
+        }
+      ],
+      "tips": [
+        "The table and the bar chart cover the same six professions, so the strongest overview links them: who works long hours for little pay, and who earns well for a shorter week.",
+        "With two salary columns, look for a change in ranking. Software developers are second at the start but third after ten years, and a crossover like this is always worth reporting.",
+        "The table compares career stages, not years, so do not write that salaries 'rose from 2014 to 2024'. Phrases such as 'at the start of a career' and 'after ten years' are accurate.",
+        "Compare like with like: write 'doctors earned more than chefs' or 'doctors' salaries were higher than those of chefs', not 'the salary of doctors was higher than chefs'."
+      ]
+    },
+    {
+      "id": "t1-mixed-5",
+      "visualType": "mixed",
+      "topic": "environment",
+      "title": "Recycling rates and landfill waste",
+      "prompt": "The bar chart below shows the percentage of household waste that was recycled in four countries in 2005 and 2020. The line graph shows the amount of waste sent to landfill in one of these countries, Country D, over the same period.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Household waste recycled in four countries, 2005 and 2020",
+          "xLabel": "Country",
+          "yLabel": "% of household waste recycled",
+          "unit": "%",
+          "categories": ["Country A", "Country B", "Country C", "Country D"],
+          "series": [
+            { "name": "2005", "values": [18, 31, 9, 24] },
+            { "name": "2020", "values": [52, 44, 27, 61] }
+          ]
+        },
+        {
+          "kind": "line",
+          "title": "Waste sent to landfill in Country D, 2005-2020",
+          "xLabel": "Year",
+          "yLabel": "Waste (million tonnes)",
+          "unit": "million tonnes",
+          "categories": ["2005", "2008", "2011", "2014", "2017", "2020"],
+          "series": [
+            { "name": "Landfill waste", "values": [21, 20.6, 18.2, 14.5, 11.3, 9.4] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Recycling rose in every country and Country D overtook Country B to take first place. Country D's landfill waste fell by more than half.",
+        "keyFeatures": [
+          "2005: Country B 31%, Country D 24%, Country A 18%, Country C 9%.",
+          "2020: Country D 61% (the highest), Country A 52% (almost tripled), Country B 44% (smallest gain, down to third), Country C 27% (tripled).",
+          "Landfill in Country D was almost flat at first: 21 million tonnes in 2005 and 20.6 million in 2008.",
+          "Then a steady fall: 18.2 million (2011), 14.5 million (2014), 11.3 million (2017) and 9.4 million tonnes (2020)."
+        ],
+        "grouping": "One detail paragraph per visual: the bar chart compared year by year with attention to the change in rankings, then the line graph in chronological order."
+      },
+      "modelAnswer": "The bar chart sets out the proportion of household waste recycled in four countries in 2005 and 2020, and the line graph follows landfill waste in one of them, Country D, over the same period.\n\nWhat stands out is that recycling rates rose in all four countries, with Country D moving from second place to first. At the same time, Country D's landfill waste fell by more than half.\n\nIn 2005, Country B had the highest recycling rate, at 31%, followed by Country D (24%) and Country A (18%), while Country C recycled only 9%. By 2020, Country D's rate had reached 61%, the highest on the chart, and Country A had almost tripled its rate to 52%. Country B, the leader in 2005, made the smallest gain, reaching 44%, and slipped to third place. Country C recorded a threefold increase, to 27%, but remained last.\n\nMeanwhile, the amount of waste that Country D sent to landfill was fairly stable at first, edging down from 21 million tonnes in 2005 to 20.6 million in 2008. From then on, however, it fell steadily, to 18.2 million in 2011 and 14.5 million in 2014, before reaching a low of 9.4 million in 2020.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "What stands out is that",
+          "why": "A cleft opening gives the overview emphasis and is a welcome change from 'Overall'."
+        },
+        {
+          "phrase": "with Country D moving from second place to first",
+          "why": "Reporting a change in rank, not just in figures, is an efficient way to capture the key comparison in the bar chart."
+        },
+        {
+          "phrase": "fell by more than half",
+          "why": "An accurate proportional description of the line (21 to 9.4 million tonnes) that keeps exact figures out of the overview."
+        },
+        {
+          "phrase": "Country A had almost tripled its rate to 52%",
+          "why": "'Almost tripled' is checked against the data (18% to 52%) and avoids the common error of saying the rate rose 'by 34%'."
+        },
+        {
+          "phrase": "Country B, the leader in 2005, made the smallest gain, reaching 44%, and slipped to third place",
+          "why": "An appositive ('the leader in 2005') sets up the contrast, and the sentence reports the gain, the figure and the new rank together."
+        },
+        {
+          "phrase": "edging down from 21 million tonnes in 2005 to 20.6 million in 2008",
+          "why": "'Edging down' describes a very small fall precisely, so the stable start of the line is not exaggerated."
+        }
+      ],
+      "tips": [
+        "The line graph is about only one of the four countries. Name it (Country D) in your introduction and again at the start of the line-graph paragraph, so the reader always knows whose landfill figures you are giving.",
+        "The bar chart gives only two years, so compare 2005 with 2020 for each country and do not describe a steady rise in between: the chart cannot show whether a rate climbed gradually or jumped. Save words such as 'steadily' for the line graph, which has six points.",
+        "Percentages and percentage points are different. Country A's rate rose by 34 percentage points (from 18% to 52%), not by 34%. If in doubt, give both figures and use 'almost tripled'.",
+        "Link the visuals only with facts that both show: Country D's recycling rate rose while its landfill waste fell. Do not claim that one caused the other."
+      ]
+    },
+    {
+      "id": "t1-mixed-6",
+      "visualType": "mixed",
+      "topic": "technology",
+      "title": "Smartphone ownership and daily uses",
+      "prompt": "The line graph below shows the percentage of people in four age groups in one country who owned a smartphone between 2012 and 2024. The bar chart shows the main activities for which smartphone owners used their phones every day in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Smartphone ownership by age group, 2012-2024",
+          "xLabel": "Year",
+          "yLabel": "% of people owning a smartphone",
+          "unit": "%",
+          "categories": ["2012", "2014", "2016", "2018", "2020", "2022", "2024"],
+          "series": [
+            { "name": "16-24", "values": [66, 79, 88, 93, 96, 97, 98] },
+            { "name": "25-44", "values": [54, 70, 82, 89, 92, 94, 95] },
+            { "name": "45-64", "values": [28, 41, 56, 69, 78, 84, 88] },
+            { "name": "65+", "values": [9, 15, 24, 36, 49, 61, 72] }
+          ]
+        },
+        {
+          "kind": "bar",
+          "title": "Main daily uses of smartphones, 2024",
+          "xLabel": "Activity",
+          "yLabel": "% of smartphone owners",
+          "unit": "%",
+          "horizontal": true,
+          "categories": ["Messaging", "Social media", "Voice calls", "Email", "Reading news", "Online banking"],
+          "series": [
+            { "name": "Owners doing this daily", "values": [91, 72, 57, 49, 38, 26] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Ownership rose in all four age groups and the gap between young and old narrowed. Messaging was the most common daily use and online banking the least common.",
+        "keyFeatures": [
+          "2012: 16-24 66%, 25-44 54%, 45-64 28%, 65+ 9%.",
+          "The two younger groups rose quickly, then levelled off at 98% and 95% in 2024.",
+          "45-64 grew steadily to 88%; 65+ rose eightfold, from 9% to 72%.",
+          "Daily uses: messaging 91%, social media 72%, voice calls 57%, email 49%, reading news 38%, online banking 26%."
+        ],
+        "grouping": "Paragraph 3 compares the age groups at the start and end of the period, treating the two younger lines together. Paragraph 4 ranks the daily uses from most to least common."
+      },
+      "modelAnswer": "Smartphone ownership among four age groups in one country between 2012 and 2024 is illustrated in the line graph, while the bar chart identifies the activities for which owners used their phones every day in 2024.\n\nBroadly speaking, ownership increased in every age group, and the gap between younger and older adults narrowed considerably. Of the daily uses shown, messaging was easily the most common and online banking the least.\n\nIn 2012, two thirds of 16-24-year-olds (66%) owned a smartphone, compared with 54% of those aged 25-44, 28% of 45-64-year-olds and just 9% of people aged 65 and over. Ownership in the two younger groups rose quickly at first and then levelled off, reaching 98% and 95% respectively by 2024. Among 45-64-year-olds, the figure grew more steadily, to 88%, but the most remarkable change was in the oldest group, where ownership increased eightfold to 72%.\n\nMessaging was a daily habit for 91% of owners, well ahead of social media at 72%. More than half made voice calls every day (57%), and just under half used email (49%). Reading the news (38%) and banking online (26%) were the two least common daily uses.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "the gap between younger and older adults narrowed considerably",
+          "why": "Describing the convergence of the lines is a strong overview point for a graph with several series."
+        },
+        {
+          "phrase": "compared with 54% of those aged 25-44, 28% of 45-64-year-olds and just 9% of people aged 65 and over",
+          "why": "Three starting figures are packed into one 'compared with' phrase, and each age group is named in a different way."
+        },
+        {
+          "phrase": "rose quickly at first and then levelled off",
+          "why": "Describes the shape of two lines in a few words, instead of listing every value between 2012 and 2024."
+        },
+        {
+          "phrase": "ownership increased eightfold to 72%",
+          "why": "'Eightfold' is exact here (9% to 72%) and highlights the largest change on the graph."
+        },
+        {
+          "phrase": "messaging was easily the most common and online banking the least",
+          "why": "'Easily' intensifies the superlative to show how far messaging led (91% against 72%), and leaving out the repeated words in 'online banking the least' keeps the sentence tight."
+        },
+        {
+          "phrase": "More than half made voice calls every day (57%), and just under half used email (49%)",
+          "why": "Approximate fractions with exact figures in brackets make the middle bars easy to compare."
+        }
+      ],
+      "tips": [
+        "Four lines of seven points each give 28 figures, far too many to report. Compare the groups at the start and the end, and describe the shape of each line (a fast rise then levelling off, steady growth) rather than every value.",
+        "Owners could do several activities every day, so the bars do not add up to 100%. Do not call them 'shares'; write '91% of owners used their phones for messaging'.",
+        "When lines converge, the narrowing gap is an overview point. Here the difference between the youngest and oldest groups fell from 57 percentage points in 2012 to 26 in 2024.",
+        "Vary how you name the age groups ('16-24-year-olds', 'those aged 25-44', 'people aged 65 and over') and check the hyphens and plural forms."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "kind": "listening",
+  "id": "ls-t05-p3",
+  "test": 5,
+  "part": 3,
+  "title": "Planning an experiment on music and reaction time",
+  "blurb": "Two psychology students and their tutor work out how to test whether background music changes how quickly people react, dropping several first ideas on the way.",
+  "topic": "psychology",
+  "scenario": "You will hear two psychology students, Tom and Kayla, discussing a planned experiment on background music and reaction time with their tutor, Dr Pearce.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Joanna Pearce",
+      "role": "Tutor",
+      "gender": "female",
+      "accent": "australian"
+    },
+    {
+      "id": "B",
+      "name": "Tom Ashworth",
+      "role": "Student",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "C",
+      "name": "Kayla Brooks",
+      "role": "Student",
+      "gender": "female",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Come in, both of you. So, Tom, Kayla, you emailed me about your project on background music and reaction times. Talk me through how a single session would actually run."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, so the participant comes in, sits down at the computer, and we play the music through the speakers on the desk. We thought that would feel more natural, like music in a cafe."
+    },
+    {
+      "speaker": "A",
+      "text": "I can see the appeal, but the walls in that lab are thin, and the sound bounces around differently depending on where someone sits. You'd have no real idea what each person actually heard."
+    },
+    {
+      "speaker": "C",
+      "text": "So headphones, then? The department has a set of decent ones we could borrow."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. Everyone hears the same thing, and nobody in the next room complains."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. I was also going to let people adjust the volume themselves, just so they're comfortable."
+    },
+    {
+      "speaker": "C",
+      "text": "Hmm, but then the people who like it loud and the people who like it quiet aren't really in the same condition, are they?"
+    },
+    {
+      "speaker": "A",
+      "text": "Kayla's right. Fix it at one level, a moderate one, and write that level down."
+    },
+    {
+      "speaker": "B",
+      "text": "Fair enough. Then, before the real thing starts, we were going to get them to sign the consent form."
+    },
+    {
+      "speaker": "A",
+      "text": "That should happen the moment they arrive, before anything else, so it's not really the part I'm worried about. What comes next?"
+    },
+    {
+      "speaker": "C",
+      "text": "A practice round. Just ten or so trials, so they understand what to do. Otherwise the first condition they try will look slow simply because they're still working out which key to press."
+    },
+    {
+      "speaker": "A",
+      "text": "Good, I'm glad one of you thought of that. Now, the conditions themselves."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, originally we had four: songs with lyrics, the same songs without lyrics, fast music and slow music."
+    },
+    {
+      "speaker": "A",
+      "text": "That's really two different questions mixed together. Lyrics are about language competing for your attention; tempo is more about how alert or excited you feel. You need to pick one."
+    },
+    {
+      "speaker": "C",
+      "text": "I'd honestly rather do the lyrics one."
+    },
+    {
+      "speaker": "B",
+      "text": "But we agreed tempo was the one we could actually connect to reaction times. Lyrics probably matter more for something like reading or memorising."
+    },
+    {
+      "speaker": "C",
+      "text": "Yeah, OK, you're right. So fast music, slow music, and then..."
+    },
+    {
+      "speaker": "A",
+      "text": "You'll need a baseline, something to compare both kinds of music against."
+    },
+    {
+      "speaker": "C",
+      "text": "Of course. So three conditions: fast music, slow music and silence."
+    },
+    {
+      "speaker": "A",
+      "text": "That works. And will everyone do them in the same sequence?"
+    },
+    {
+      "speaker": "B",
+      "text": "That was the plan. Fast, then slow, then silence."
+    },
+    {
+      "speaker": "A",
+      "text": "Then by the third block people will either be bored and slower, or well practised and faster, and you won't know whether it's the music or simply where that condition came in the session."
+    },
+    {
+      "speaker": "C",
+      "text": "So we mix up the order. Different people get a different sequence, and those effects should more or less cancel out."
+    },
+    {
+      "speaker": "A",
+      "text": "That's it. With three conditions there are six possible sequences, so you can rotate through them."
+    },
+    {
+      "speaker": "B",
+      "text": "And right at the end, they answer a few questions about how often they listen to music while they're studying."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. Now, how are you planning to measure the reaction itself?"
+    },
+    {
+      "speaker": "C",
+      "text": "We went back and forth on that. My favourite was the ruler test, where you drop a ruler and the person catches it, and the distance it falls tells you how quick they are. It's fun, too. Nobody gets stressed catching a ruler."
+    },
+    {
+      "speaker": "B",
+      "text": "I thought it would take far too long, though, resetting the ruler every single time."
+    },
+    {
+      "speaker": "A",
+      "text": "Actually, it's quicker than you'd think. The real problem is that you're reading the result off the ruler by eye, and a centimetre either way makes a big difference. The effect you're looking for might only be a few milliseconds."
+    },
+    {
+      "speaker": "C",
+      "text": "Whereas a computer records it exactly."
+    },
+    {
+      "speaker": "A",
+      "text": "Precisely. I'll send you a link to the program the department uses."
+    },
+    {
+      "speaker": "B",
+      "text": "For participants, we thought we'd just ask people on our own course."
+    },
+    {
+      "speaker": "A",
+      "text": "Psychology students are a bit of a problem, I'm afraid. Half of them will guess what you're testing, and some will try to be helpful by reacting faster when the music's on."
+    },
+    {
+      "speaker": "C",
+      "text": "What about friends and family, then? My parents and my grandparents have already said they'd do it."
+    },
+    {
+      "speaker": "A",
+      "text": "Same problem, really. People who know you want you to succeed. And bringing in your grandparents adds age, which has a huge effect on reaction time. That's a separate study."
+    },
+    {
+      "speaker": "B",
+      "text": "So students from other departments? Engineering is in the next building, and they're always keen on free coffee."
+    },
+    {
+      "speaker": "A",
+      "text": "A coffee voucher is perfectly acceptable. Yes, go for that."
+    },
+    {
+      "speaker": "C",
+      "text": "And how many do we need? We'd said twenty."
+    },
+    {
+      "speaker": "B",
+      "text": "I did wonder whether, with three conditions, we'd need three separate groups. So sixty people."
+    },
+    {
+      "speaker": "A",
+      "text": "No, each person does all three conditions, so there's no need for separate groups. But twenty is on the thin side. I'd aim for thirty at the very least. Have you looked at what's already been published?"
+    },
+    {
+      "speaker": "C",
+      "text": "I read a review article last week. I went in expecting every study to use classical music, you know, the whole Mozart thing, but they used all sorts: pop, jazz, even video game soundtracks."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd assumed most of the studies would be tiny, and quite a few were, so that was no surprise."
+    },
+    {
+      "speaker": "C",
+      "text": "What really threw me was that they don't agree. Some found music speeds people up, some found it slows them down, and a few found no difference at all."
+    },
+    {
+      "speaker": "A",
+      "text": "That's actually good news for you. There's a genuine question still worth asking."
+    },
+    {
+      "speaker": "B",
+      "text": "So what should we do first? I was going to spend the weekend choosing the tracks."
+    },
+    {
+      "speaker": "C",
+      "text": "And we still need to book the lab."
+    },
+    {
+      "speaker": "A",
+      "text": "Leave the lab to me; I'll arrange it with the technician. And please don't choose any music yet. First, write down exactly what you expect to happen, in other words your hypothesis, and email it to me by Friday. The tracks should follow from that, not the other way round."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. The hypothesis first, then."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose FIVE answers from the box and write the correct letter, A-H, next to each question.",
+      "optionsTitle": "Options",
+      "options": [
+        {
+          "key": "A",
+          "text": "consent form"
+        },
+        {
+          "key": "B",
+          "text": "headphones"
+        },
+        {
+          "key": "C",
+          "text": "lyrics"
+        },
+        {
+          "key": "D",
+          "text": "order"
+        },
+        {
+          "key": "E",
+          "text": "practice round"
+        },
+        {
+          "key": "F",
+          "text": "silence"
+        },
+        {
+          "key": "G",
+          "text": "speakers"
+        },
+        {
+          "key": "H",
+          "text": "volume"
+        }
+      ],
+      "body": {
+        "kind": "flow",
+        "title": "Planned procedure for each session",
+        "steps": [
+          "Each participant listens to the sound through [[1]].",
+          "The [[2]] is kept at the same level for everybody.",
+          "The participant completes a [[3]] in order to learn the task.",
+          "Reactions are tested in three conditions: fast music, slow music and [[4]].",
+          "The [[5]] of the three conditions is varied between participants.",
+          "Participants answer questions about their music listening habits."
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Tom first suggests the speakers on the desk, but the tutor objects that the sound would bounce around and nobody would know what each person heard. Kayla then proposes headphones and the tutor agrees ('Exactly'), so G (speakers) is the trap here.",
+          "evidence": "So headphones, then? The department has a set of decent ones we could borrow."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "H"
+          ],
+          "explanation": "Tom wanted people to adjust the volume themselves, but Kayla and the tutor reject this: the tutor says to 'fix it at one level'. 'Kept at the same level for everybody' paraphrases this, and the thing being fixed is the volume.",
+          "evidence": "Fix it at one level, a moderate one, and write that level down"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Kayla describes 'a practice round' of about ten trials 'so they understand what to do', which matches 'learn the task'. The consent form (A) is mentioned just before, but the tutor says it is signed the moment participants arrive and it has nothing to do with learning the task.",
+          "evidence": "A practice round. Just ten or so trials, so they understand what to do."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "F"
+          ],
+          "explanation": "The students drop lyrics (C) after the tutor says they are mixing two questions, and the tutor asks for a baseline. Kayla settles on 'fast music, slow music and silence'.",
+          "evidence": "So three conditions: fast music, slow music and silence."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Tom planned the same sequence for everyone, but the tutor warns that boredom or practice would affect the last block. Kayla's solution is to 'mix up the order' so that different people get a different sequence, which is what 'varied between participants' means.",
+          "evidence": "So we mix up the order. Different people get a different sequence"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Why does the tutor advise against using the ruler test?",
+          "choices": [
+            "It would take too long to carry out.",
+            "It is not precise enough for very small differences.",
+            "Participants might find it stressful."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The tutor says the 'real problem' is that the result is read off the ruler by eye, and a centimetre either way matters when the effect may be 'only a few milliseconds'. A is Tom's worry, but the tutor says it is 'quicker than you'd think'. C is the opposite of Kayla's point that 'nobody gets stressed catching a ruler'.",
+          "evidence": "The real problem is that you're reading the result off the ruler by eye, and a centimetre either way makes a big difference."
+        },
+        {
+          "n": 7,
+          "prompt": "Who do the students decide to recruit as participants?",
+          "choices": [
+            "Students on their own psychology course",
+            "Members of their families",
+            "Students studying other subjects"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The tutor rejects psychology students because they may guess the aim, and family members because they want the students to succeed and would add age as a factor. Tom then suggests 'students from other departments' such as engineering, and the tutor says 'go for that'.",
+          "evidence": "So students from other departments? Engineering is in the next building"
+        },
+        {
+          "n": 8,
+          "prompt": "What does the tutor say about the number of participants?",
+          "choices": [
+            "They should test at least thirty people.",
+            "Twenty people would be enough for this design.",
+            "They will need three groups of twenty."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The tutor says twenty is 'on the thin side' and that she would 'aim for thirty at the very least', so B is wrong. C is Tom's idea of sixty people in three groups, which the tutor rejects because everyone does all three conditions.",
+          "evidence": "I'd aim for thirty at the very least."
+        },
+        {
+          "n": 9,
+          "prompt": "What surprised Kayla about the earlier studies she read about?",
+          "choices": [
+            "Most of them used only classical music.",
+            "Many of them had very few participants.",
+            "Their results did not agree with each other."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Kayla says 'what really threw me' (surprised her) was that the studies 'don't agree': some found faster reactions, some slower, some no difference. She expected classical music (A) but found the opposite, and it is Tom who mentions small studies (B), which he says were 'no surprise'.",
+          "evidence": "What really threw me was that they don't agree."
+        },
+        {
+          "n": 10,
+          "prompt": "What will the students do first?",
+          "choices": [
+            "Choose the pieces of music",
+            "Write down their prediction",
+            "Book the laboratory"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The tutor tells them to write down 'exactly what you expect to happen', their hypothesis, and send it by Friday, and Tom confirms 'The hypothesis first'. She tells them not to choose music yet (A), and she will book the lab herself (C).",
+          "evidence": "First, write down exactly what you expect to happen, in other words your hypothesis, and email it to me by Friday."
+        }
+      ]
+    }
+  ]
+}

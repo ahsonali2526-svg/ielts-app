@@ -1,0 +1,180 @@
+{
+  "kind": "listening",
+  "id": "ls-t03-p4",
+  "test": 3,
+  "part": 4,
+  "title": "Choice overload: when more is less",
+  "blurb": "A psychology lecturer examines the evidence that having more options can lead people to put off decisions or make poorer ones.",
+  "topic": "psychology",
+  "scenario": "You will hear part of a lecture on the psychology of decision-making, given to students on an introductory psychology course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Lauren Castillo",
+      "role": "Lecturer in psychology",
+      "gender": "female",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone. Last week we looked at the mental shortcuts people use when they make judgements. Today I'm staying with decision-making, but asking a question that sounds almost too simple: is it always good to have more options? I'll begin with the traditional answer, then turn to the evidence against it, some possible explanations, and what it means in practice."
+    },
+    {
+      "speaker": "A",
+      "text": "So, the traditional view. For most of the twentieth century, economists took it for granted that more choice could only make us better off. If a store stocks fifty kinds of breakfast cereal instead of five, you're more likely to find one that suits you exactly, and whatever you don't want, you can just ignore."
+    },
+    {
+      "speaker": "A",
+      "text": "Psychologists, on the whole, supported this. In a well-known study from the nineteen seventies, residents of a nursing home who were encouraged to make small decisions for themselves became more active and more cheerful than those who had everything decided for them. The conclusion wasn't simply that choosing is a source of pleasure. It was that choosing gives people a feeling of control, and that this is something we all need."
+    },
+    {
+      "speaker": "A",
+      "text": "The first serious challenge came around the year two thousand. Many of you will have heard of the experiment with a jam-tasting stall in a supermarket, where shoppers shown twenty-four flavours were far less likely to buy than those shown six. I won't go over it again today. What interests me more is that the same pattern later turned up in decisions with much higher stakes."
+    },
+    {
+      "speaker": "A",
+      "text": "Take retirement savings. One large study looked at hundreds of workplace pension schemes in the United States. In each one, employees decided how to invest their money, and the number of funds on offer ranged from two to almost sixty. You might expect people facing a long list to save a little less, or to invest more cautiously. What changed most, though, was whether they would join at all."
+    },
+    {
+      "speaker": "A",
+      "text": "For every ten extra funds, the proportion of employees who signed up fell by roughly two percentage points. And that was costly. In many of these schemes, whatever an employee paid in was matched, at least in part, by their employer. So quite apart from any tax advantage, people who couldn't face choosing were turning down extra money that would have cost them nothing."
+    },
+    {
+      "speaker": "A",
+      "text": "So why would more options leave us worse off? Three main explanations have been put forward. The first is simply the work involved. Every extra option has to be weighed against all the others, and our working memory can only hold a handful of items at a time. When the comparison gets too demanding, people look for a way out. In a store, they either walk away with nothing, or they just reach for a brand they already recognise."
+    },
+    {
+      "speaker": "A",
+      "text": "The second explanation is about reasons. Most of us like to feel we can defend a choice, to other people and to ourselves. With three options, one usually stands out: it's the cheapest, say, or the most reliable. With thirty, several look equally good, and none of them gives us a convincing reason to pick it over the rest. Without that, committing to anything feels uncomfortable."
+    },
+    {
+      "speaker": "A",
+      "text": "The third explanation is that when a choice involves conflict, we tend to avoid it, and stick with whatever was going to happen anyway. One study shows this even among experts. Doctors were asked about a patient with a painful hip who was already being referred to a specialist, with a view to an operation. Some doctors were told there was one medicine the patient hadn't yet tried; others were told there were two."
+    },
+    {
+      "speaker": "A",
+      "text": "You'd expect the extra option to make prescribing something more likely. In fact, the reverse happened. Given two medicines to choose between, more of the doctors prescribed neither of them, and simply left the patient to wait for the operation."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, I should be honest about the evidence. When other researchers ran similar experiments, some found the same effect and some found none at all. A review published in twenty ten pooled fifty experiments and concluded that, on average, the effect of adding options was close to zero. So overload is real, but it only shows up under certain conditions."
+    },
+    {
+      "speaker": "A",
+      "text": "What are those conditions? Well, overload is more likely when the options are hard to compare, and when we're in a hurry. On the other hand, it isn't really about how much money people have to spend. What protects them is arriving with a firm preference. If you walk into a shop knowing exactly what you want, a bigger range simply makes it more likely that your favourite is there."
+    },
+    {
+      "speaker": "A",
+      "text": "It also depends on the person in another way. By that I don't mean their intelligence. What counts is how much knowledge they already have of that kind of product. Put fifty cameras in front of a beginner and they're lost. Put the same fifty in front of a professional photographer and she's delighted."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's finish with the practical side. One large manufacturer, whose products range from soap to toothpaste, took a hard look at one of its lines of shampoo. It cut the number of varieties from twenty-six to fifteen, and sales rose by ten per cent."
+    },
+    {
+      "speaker": "A",
+      "text": "But removing options isn't the only solution. In a study of magazine displays, what made people happier with their choice wasn't how many titles were on offer. It was how many categories they were divided into: the more categories, the more satisfied people felt, at least among those who didn't know the magazines well. A clear structure, it seems, makes a big selection feel manageable."
+    },
+    {
+      "speaker": "A",
+      "text": "And for us as individuals? The advice is fairly simple. Decide what really matters to you before you start looking, cut the list down to a few serious candidates, and give yourself a deadline for making up your mind. Next week, we'll turn to the role of emotion in the choices we make. Thank you."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Choice overload",
+        "text": "# The traditional view\n- Economists: a wider selection makes it easier to find exactly what you want\n- Psychologists (nursing home study, 1970s): making your own decisions provides a sense of [[1]], a universal human need\n# Evidence of overload\n- Jam-tasting experiment (around 2000): far fewer sales when 24 flavours were shown rather than 6\n- Pension schemes: workers offered a longer list of funds were less likely to [[2]]\n- Those who stayed out missed extra contributions from their [[3]]\n# Three explanations\n- Comparing many options is hard work: shoppers may buy nothing, or simply pick a [[4]] they know\n- When many options look equally good, none provides a convincing [[5]] for choosing it\n- Doctors given two untried medicines (rather than one) more often prescribed nothing and relied on the planned [[6]]\n# Limits of the theory\n- 2010 review of 50 experiments: average effect almost nil\n- Overload is more likely if options are difficult to compare or time is short\n- A larger range can actually help people who already have a firm [[7]]\n- Overload also depends on how much [[8]] a person has of the type of product\n# Practical uses\n- One manufacturer reduced its varieties of [[9]] from 26 to 15: sales grew by 10%\n- Magazine displays: buyers were happier when the titles were sorted into more [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "control"
+          ],
+          "explanation": "The answer comes at the end of the part about the nursing home study. The lecturer says choosing 'gives people a feeling of control, and that this is something we all need', which the notes paraphrase as 'a sense of ..., a universal human need'. 'Pleasure' is the trap: it is mentioned first, but only to say that the conclusion 'wasn't simply' about that.",
+          "evidence": "It was that choosing gives people a feeling of control, and that this is something we all need."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "join"
+          ],
+          "explanation": "The pension study is introduced with two things you 'might expect': that people would 'save a little less' or 'invest more cautiously'. Both are distractors. The lecturer says 'What changed most, though, was whether they would join at all', which matches 'less likely to ...' in the notes, and 'a long list' of funds becomes 'a longer list of funds'.",
+          "evidence": "What changed most, though, was whether they would join at all."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "employer"
+          ],
+          "explanation": "The notes ask where the 'extra contributions' would have come from. The lecturer explains that whatever employees paid in 'was matched, at least in part, by their employer', so those who did not sign up ('stayed out') were 'turning down extra money'. A 'tax advantage' is mentioned too, but she sets it aside with 'quite apart from', and it is not a contribution from a person or organisation.",
+          "evidence": "whatever an employee paid in was matched, at least in part, by their employer"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "brand"
+          ],
+          "explanation": "This is the end of the first explanation, about 'the work involved' in comparing options. The lecturer gives two ways out: people 'walk away with nothing' (buy nothing) or 'reach for a brand they already recognise'. 'Already recognise' is paraphrased in the notes as 'they know', so the missing word is 'brand'.",
+          "evidence": "they either walk away with nothing, or they just reach for a brand they already recognise"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "reason"
+          ],
+          "explanation": "The second explanation is about 'reasons': we like to be able to 'defend a choice'. With thirty options 'several look equally good' (the notes' 'many options look equally good'), and 'none of them gives us a convincing reason to pick it over the rest', which the notes express with 'provides' for 'gives'. Words such as 'cheapest' and 'reliable' are only examples of what can make one option stand out when there are few.",
+          "evidence": "none of them gives us a convincing reason to pick it over the rest"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "operation"
+          ],
+          "explanation": "In the study of doctors, the patient was 'already being referred to a specialist, with a view to an operation'. When there were two medicines to choose from, 'more of the doctors prescribed neither of them' (the notes' 'prescribed nothing') and 'left the patient to wait for the operation', so the doctors relied on the planned operation. 'Specialist' is the distractor: the referral was to a specialist, but what was planned for the patient was an operation.",
+          "evidence": "more of the doctors prescribed neither of them, and simply left the patient to wait for the operation"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "preference"
+          ],
+          "explanation": "After the two conditions that make overload more likely, the lecturer turns to what protects people: 'arriving with a firm preference'. The notes paraphrase this as people who 'already have a firm ...', and 'a bigger range simply makes it more likely that your favourite is there' explains why a larger range can help. Money is the distractor: she says it 'isn't really about how much money people have to spend'.",
+          "evidence": "What protects them is arriving with a firm preference."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "knowledge"
+          ],
+          "explanation": "The lecturer says overload 'also depends on the person in another way', and then: 'What counts is how much knowledge they already have of that kind of product'. The notes paraphrase 'that kind of product' as 'the type of product'. 'Intelligence' is mentioned just before, but only for her to say that it is not what she means; the beginner and the professional photographer illustrate the point.",
+          "evidence": "What counts is how much knowledge they already have of that kind of product."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "shampoo"
+          ],
+          "explanation": "The figures in the notes (26 to 15, and 10%) tell you where to listen. The company 'took a hard look at one of its lines of shampoo' and 'cut the number of varieties from twenty-six to fifteen'. 'Soap' and 'toothpaste' are other things the manufacturer sells; they are not the product whose range was reduced.",
+          "evidence": "took a hard look at one of its lines of shampoo"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "categories"
+          ],
+          "explanation": "In the magazine study, what mattered was not 'how many titles were on offer' but 'how many categories they were divided into': 'the more categories, the more satisfied people felt'. The notes paraphrase 'divided into' as 'sorted into' and 'more satisfied' as 'happier'. 'Titles' cannot be the answer: it is already in the notes, and the lecturer says their number was not what made the difference.",
+          "evidence": "It was how many categories they were divided into: the more categories, the more satisfied people felt"
+        }
+      ]
+    }
+  ]
+}

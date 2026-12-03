@@ -1,0 +1,203 @@
+{
+  "kind": "listening",
+  "id": "ls-t02-p3",
+  "test": 2,
+  "part": 3,
+  "title": "A tutor's comments on a marketing case study",
+  "blurb": "Two business students go through the written feedback on their case study of a drinks company's relaunch, argue over which criticisms are fair and work out how to revise it.",
+  "topic": "business",
+  "scenario": "You will hear two business students, Naomi and Dev, discussing the feedback they have received from their tutor on a marketing case study.",
+  "speakers": [
+    { "id": "A", "name": "Naomi Tremblay", "role": "Business student", "gender": "female", "accent": "canadian" },
+    { "id": "B", "name": "Dev Mistry", "role": "Business student", "gender": "male", "accent": "british" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Hi, Dev. Have you read Professor Moreno's feedback on our Brambledown case study?" },
+    { "speaker": "B", "text": "I read it on the bus. To be honest, it's kinder than I'd feared." },
+    { "speaker": "A", "text": "True. Mind you, I was sure she'd say something nice about my charts of the sales figures. I spent a whole weekend on those, and she doesn't mention them once." },
+    { "speaker": "B", "text": "No, sorry. What she really liked was the section where we compare Brambledown with the other soft drinks companies. 'Thorough and well organised', she calls it." },
+    { "speaker": "A", "text": "Which is funny, because that's the part we wrote in a rush. She's less keen on the introduction, though. Apparently it takes too long to get to the point." },
+    { "speaker": "B", "text": "Yeah, and she wants the history of the company cut to half its length. But look at her last paragraph. She says the interviews we did with shop owners lifted the whole report, because second-year students hardly ever go out and collect material of their own." },
+    { "speaker": "A", "text": "Oh, I'm glad those paid off. They took us three afternoons." },
+    { "speaker": "B", "text": "Now for the less cheerful part. Her main complaint is that we tell the story of the relaunch without really analysing it. 'Too descriptive' is how she puts it." },
+    { "speaker": "A", "text": "I don't think that's fair, actually. We had a whole section on why sales fell afterwards." },
+    { "speaker": "B", "text": "Hmm. I'd say she's got a point. There are three pages of 'then they did this, then they did that'." },
+    { "speaker": "A", "text": "Well, we'll have to agree to differ on that one. What I can't argue with is the comment about theory. We mention the marketing mix in the introduction, and then it never appears again." },
+    { "speaker": "B", "text": "No, she's right about that. I kept meaning to bring in ideas from the lectures and never got round to it." },
+    { "speaker": "A", "text": "Then she says we ignored Brambledown's online marketing." },
+    { "speaker": "B", "text": "But the assignment brief told us to concentrate on what happened in the shops! I think she's forgotten her own instructions." },
+    { "speaker": "A", "text": "So do I. That one's just unfair." },
+    { "speaker": "B", "text": "At least she doesn't complain that we were vague about who the new cans were aimed at. I was half expecting that." },
+    { "speaker": "A", "text": "Me too. The last one is about the sales figures. She says some of them are out of date." },
+    { "speaker": "B", "text": "Are they? I used the most recent annual report I could find." },
+    { "speaker": "A", "text": "You used the one from two years ago, Dev. Last year's came out in March. I checked." },
+    { "speaker": "B", "text": "Oh no, did it? OK, I can't blame her for that one, then." },
+    { "speaker": "A", "text": "So, where do we start? With the theory, I suppose." },
+    { "speaker": "B", "text": "The simplest thing would be to organise the analysis around the marketing mix: product, price, place and promotion. It's in our introduction already." },
+    { "speaker": "A", "text": "It is, but half the class will have done exactly that. I'd rather not." },
+    { "speaker": "B", "text": "OK. What about brand positioning, then? We only had the one lecture on it, and I expect other pairs will pick it too, but the whole relaunch was an attempt to change the way people saw Brambledown." },
+    { "speaker": "A", "text": "True, it was all about image. Yes, let's build the analysis around that." },
+    { "speaker": "B", "text": "Good. Now, she has a suggestion about the interviews. She'd like us to quote what the shop owners actually said, instead of summarising it." },
+    { "speaker": "A", "text": "Hmm. I'm not sure about that." },
+    { "speaker": "B", "text": "Why not? If it's the word limit, we'll have plenty of room once the history's been cut." },
+    { "speaker": "A", "text": "It isn't that. And I recorded every interview on my phone, so getting their words right isn't a problem either. It's that we promised them nobody would be able to tell who had said what." },
+    { "speaker": "B", "text": "Then we leave the names out." },
+    { "speaker": "A", "text": "I guess that would work. Actually, listening to those recordings again last night, I realised we'd got something wrong. We said regular customers stopped buying because of the price." },
+    { "speaker": "B", "text": "Well, it did go up by twenty per cent." },
+    { "speaker": "A", "text": "I know, but hardly any of the shop owners brought that up. What they kept saying was that people walked straight past the new cans, because they didn't look like Brambledown any more." },
+    { "speaker": "B", "text": "So they simply didn't spot them on the shelf. Hmm. I'd wondered whether the advertising put older customers off, but nobody actually said that, did they?" },
+    { "speaker": "A", "text": "No, not one." },
+    { "speaker": "B", "text": "Then that's what we should argue: the new design did the damage." },
+    { "speaker": "A", "text": "Agreed. Now, my poor charts. Do you think there were too many? I could take a few out." },
+    { "speaker": "B", "text": "Eight isn't too many. And they're beautifully drawn, so don't go changing how they look. The trouble is that they're all in a block at the back." },
+    { "speaker": "A", "text": "So put each one next to the paragraph it supports?" },
+    { "speaker": "B", "text": "Exactly. Then she can't miss them." },
+    { "speaker": "A", "text": "OK, I'll do that." },
+    { "speaker": "B", "text": "There's one more comment. She says you can tell exactly where one writer stops and the other starts." },
+    { "speaker": "A", "text": "Ouch. Well, my half is pretty formal, I guess. I could go through the whole report and put it all into one style." },
+    { "speaker": "B", "text": "That's hardly fair on you. Why don't we sit down and write every section together this time?" },
+    { "speaker": "A", "text": "With our timetables? We'd never find the hours. How about we each redraft our own half, then swap, so I edit yours and you edit mine?" },
+    { "speaker": "B", "text": "That should even things out. Yes, let's do that." },
+    { "speaker": "A", "text": "Great. So, what's the first job?" },
+    { "speaker": "B", "text": "Well, I'm going to email Professor Moreno about the online marketing, because she's got that wrong." },
+    { "speaker": "A", "text": "I'd hold off, Dev. That kind of thing always sounds defensive in an email. Her office hour is on Thursday, so let's raise it face to face, and take her a one-page outline of the new version at the same time." },
+    { "speaker": "B", "text": "OK, that makes sense. Shall I go and track down those new sales figures, then?" },
+    { "speaker": "A", "text": "That'll only take five minutes, so it can wait. I'm free until two. Let's find an empty room and plan the outline now." },
+    { "speaker": "B", "text": "Fine. Lead the way." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO parts of the students' case study did the tutor praise?",
+      "options": [
+        { "key": "A", "text": "the introduction" },
+        { "key": "B", "text": "the comparison with rival firms" },
+        { "key": "C", "text": "the charts showing sales figures" },
+        { "key": "D", "text": "the interviews with shop owners" },
+        { "key": "E", "text": "the account of the company's history" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "answer": ["B"],
+          "explanation": "Dev reports that what the tutor 'really liked' was the section comparing Brambledown 'with the other soft drinks companies', in other words with rival firms, and she calls it 'thorough and well organised'. Do not be tempted by the charts (C): Naomi was hoping for a kind word about them, but the tutor 'doesn't mention them once'.",
+          "evidence": "What she really liked was the section where we compare Brambledown with the other soft drinks companies."
+        },
+        {
+          "n": 2,
+          "answer": ["D"],
+          "explanation": "The second piece of praise is in the tutor's last paragraph: the interviews with shop owners 'lifted the whole report', because students rarely 'collect material of their own'. The introduction (A) and the company history (E) come up just before this, but only to be criticised: one 'takes too long to get to the point' and the other should be 'cut to half its length'.",
+          "evidence": "She says the interviews we did with shop owners lifted the whole report"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO of the tutor's criticisms do both students accept?",
+      "options": [
+        { "key": "A", "text": "It uses sales figures that are out of date." },
+        { "key": "B", "text": "It describes events without analysing them." },
+        { "key": "C", "text": "It is unclear about the target customers." },
+        { "key": "D", "text": "It makes too little use of marketing theory." },
+        { "key": "E", "text": "It says nothing about online marketing." }
+      ],
+      "items": [
+        {
+          "n": 3,
+          "answer": ["D"],
+          "explanation": "Naomi says she 'can't argue with' the comment about theory, because the marketing mix is mentioned once and 'never appears again', and Dev replies 'No, she's right about that'. Option B is the trap. Dev thinks the tutor has 'got a point' about the report being too descriptive, but Naomi says that isn't fair and they 'agree to differ', so only one of them accepts it.",
+          "evidence": "What I can't argue with is the comment about theory."
+        },
+        {
+          "n": 4,
+          "answer": ["A"],
+          "explanation": "Dev doubts this criticism at first ('Are they?'), but Naomi has checked: he used the annual report from two years ago. He then gives in with 'I can't blame her for that one', so both accept it. They both reject the point about online marketing (E), which Naomi calls 'just unfair', and C was never a criticism: the tutor 'doesn't complain' that they were vague about who the cans were aimed at.",
+          "evidence": "You used the one from two years ago, Dev. Last year's came out in March."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "The students decide to base their analysis on brand positioning because",
+          "choices": [
+            "it was covered thoroughly in their lectures.",
+            "it matches what the company was trying to achieve.",
+            "it is unlikely to be chosen by other students."
+          ],
+          "answer": ["B"],
+          "explanation": "Dev's real reason comes after 'but': the relaunch was 'an attempt to change the way people saw Brambledown', and Naomi agrees that 'it was all about image'. A is wrong because they 'only had the one lecture on it'. C is tempting because Naomi turns down the marketing mix as something half the class will have used, but Dev expects 'other pairs will pick' positioning too.",
+          "evidence": "the whole relaunch was an attempt to change the way people saw Brambledown"
+        },
+        {
+          "n": 6,
+          "prompt": "Why is Naomi reluctant to quote the shop owners' exact words?",
+          "choices": [
+            "It would take the report over the word limit.",
+            "She did not keep an accurate record of what they said.",
+            "The shop owners were told they would not be identified."
+          ],
+          "answer": ["C"],
+          "explanation": "Naomi explains that 'we promised them nobody would be able to tell who had said what', so the owners expected not to be identified. The word limit (A) is Dev's guess, and she answers 'It isn't that'. B is the opposite of what she says: she recorded every interview on her phone, so 'getting their words right isn't a problem'.",
+          "evidence": "It's that we promised them nobody would be able to tell who had said what."
+        },
+        {
+          "n": 7,
+          "prompt": "According to most of the shop owners, why did regular customers stop buying Brambledown drinks?",
+          "choices": [
+            "The product no longer looked familiar to them.",
+            "They were unwilling to pay the higher price.",
+            "They disliked the new advertising."
+          ],
+          "answer": ["A"],
+          "explanation": "The shop owners 'kept saying' that people walked past the new cans 'because they didn't look like Brambledown any more', and Dev sums up that 'the new design did the damage'. The price rise (B) is what the students wrote in their report, but 'hardly any of the shop owners brought that up'. The advertising (C) is only something Dev had 'wondered' about, and nobody actually said it.",
+          "evidence": "people walked straight past the new cans, because they didn't look like Brambledown any more"
+        },
+        {
+          "n": 8,
+          "prompt": "What will Naomi do about the charts?",
+          "choices": [
+            "reduce the number of them",
+            "put them closer to the relevant text",
+            "change the way they are designed"
+          ],
+          "answer": ["B"],
+          "explanation": "Dev says the problem is that the charts are 'all in a block at the back', so Naomi suggests putting each one 'next to the paragraph it supports' and then confirms 'OK, I'll do that'. Her own idea of taking a few out (A) is dismissed, because Dev says 'Eight isn't too many'. He also tells her not to 'go changing how they look', which rules out C.",
+          "evidence": "So put each one next to the paragraph it supports?"
+        },
+        {
+          "n": 9,
+          "prompt": "How will the students deal with the difference in their writing styles?",
+          "choices": [
+            "Each will revise the half written by the other.",
+            "Naomi will rewrite the report in a single style.",
+            "They will write every section together."
+          ],
+          "answer": ["A"],
+          "explanation": "The plan they settle on is Naomi's last suggestion: each redrafts their own half, 'then swap, so I edit yours and you edit mine', and Dev says 'Yes, let's do that'. Her earlier offer to put the whole report 'into one style' herself (B) is turned down by Dev as unfair on her. Writing every section together (C) is Dev's idea, but with their timetables they would 'never find the hours'.",
+          "evidence": "How about we each redraft our own half, then swap, so I edit yours and you edit mine?"
+        },
+        {
+          "n": 10,
+          "prompt": "What are the students going to do next?",
+          "choices": [
+            "write an email to their tutor",
+            "look for more recent sales data",
+            "draw up a plan for the revised report"
+          ],
+          "answer": ["C"],
+          "explanation": "Listen for the word 'now' at the very end: they are going to 'find an empty room and plan the outline'. Dev wants to email the tutor (A), but Naomi persuades him to 'hold off' and raise the matter at Thursday's office hour instead. Finding the new sales figures (B) 'can wait', as it will only take five minutes.",
+          "evidence": "Let's find an empty room and plan the outline now."
+        }
+      ]
+    }
+  ]
+}

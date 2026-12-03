@@ -1,0 +1,212 @@
+/*
+ * Chart tokens. Every chart root carries the class `c9-chart`, which defines the series palette and the map
+ * colours as CSS variables, so both themes (and any future theme) can tune them in one place.
+ *
+ * Series palette: eight hues in a FIXED order (slots 1-6 are the working palette; 7-8 only appear in pies with
+ * seven or eight slices). The order is what keeps neighbours distinguishable for colour-blind readers. It was
+ * checked for both themes against the app surfaces (#ffffff and #141b36): adjacent CVD delta E >= 10, normal
+ * vision >= 20. To re-theme globally, set --chart-1 ... --chart-8 on :root / [data-theme="dark"].
+ *
+ * --c9-on-N is the ink for a label printed inside a fill of slot N: whichever of white or near-black reads better,
+ * every pairing is at least 4.5:1 (lowest: slot 6 in light with white, 4.5:1; slot 1 in light with dark ink, 4.7:1).
+ * In the dark theme the fills are all mid-tones, so every slot takes the dark ink.
+ */
+.c9-chart {
+  --c9-s1: var(--chart-1, #257de0);
+  --c9-s2: var(--chart-2, #f47230);
+  --c9-s3: var(--chart-3, #00b894);
+  --c9-s4: var(--chart-4, #f2a600);
+  --c9-s5: var(--chart-5, #ee7fac);
+  --c9-s6: var(--chart-6, #008a17);
+  --c9-s7: var(--chart-7, #6a4ce2);
+  --c9-s8: var(--chart-8, #ec4647);
+  --c9-on-1: #0b0b12;
+  --c9-on-2: #0b0b12;
+  --c9-on-3: #0b0b12;
+  --c9-on-4: #0b0b12;
+  --c9-on-5: #0b0b12;
+  --c9-on-6: #ffffff;
+  --c9-on-7: #ffffff;
+  --c9-on-8: #0b0b12;
+  /* Ink on the gold of a selected map letter. */
+  --c9-on-gold: #2a1c00;
+  /* Process step numbers: a deeper shade of the accent so white numerals pass 4.5:1 in both themes. */
+  --c9-step: color-mix(in oklab, var(--c9-s1) 80%, #000);
+  --c9-on-step: #ffffff;
+
+  --c9-grid: var(--line);
+  --c9-axis: var(--line-strong);
+  --c9-plot: var(--surface);
+
+  /* map diagram: a calm cartographic palette */
+  --c9-map-land: #f3f1ea;
+  --c9-map-frame: #d9d6ca;
+  --c9-map-road: #ffffff;
+  --c9-map-road-edge: #c4c1b6;
+  --c9-map-path: #b3875a;
+  --c9-map-rail: #5d6278;
+  --c9-map-water: #cfe5fa;
+  --c9-map-water-edge: #9fcaf2;
+  --c9-map-water-ink: #2b6aa3;
+  --c9-map-park: #d8eecf;
+  --c9-map-park-mark: #a6d397;
+  --c9-map-forest: #c2e2bd;
+  --c9-map-forest-mark: #7fbd78;
+  --c9-map-garden: #e3f2cf;
+  --c9-map-garden-mark: #e58fb1;
+  --c9-map-field: #e8f0cf;
+  --c9-map-field-mark: #c3d596;
+  --c9-map-farm: #f1e9c4;
+  --c9-map-farm-mark: #dccd90;
+  --c9-map-sand: #f5e8c6;
+  --c9-map-sand-mark: #d9c18a;
+  --c9-map-carpark: #e3e5ec;
+  --c9-map-carpark-mark: #c3c7d6;
+  --c9-map-plaza: #ebe7df;
+  --c9-map-plaza-mark: #d6d0c3;
+  --c9-map-residential: #f6e4da;
+  --c9-map-residential-mark: #e4bfa9;
+  --c9-map-industrial: #e4e0ef;
+  --c9-map-industrial-mark: #c5bedd;
+  --c9-map-area-edge: rgb(23 26 46 / 0.12);
+  --c9-map-area-ink: #3f4a42;
+  --c9-map-building: #ffffff;
+  --c9-map-building-edge: #b4b8cc;
+  --c9-map-shadow: rgb(40 44 100 / 0.22);
+  --c9-map-halo: #f3f1ea;
+  --c9-map-ink: #23263a;
+  --c9-map-muted: #5a5f78;
+  --c9-map-icon-bg: #ffffff;
+}
+
+[data-theme="dark"] .c9-chart {
+  --c9-s1: var(--chart-1, #338ced);
+  --c9-s2: var(--chart-2, #e76624);
+  --c9-s3: var(--chart-3, #00a888);
+  --c9-s4: var(--chart-4, #d28e05);
+  --c9-s5: var(--chart-5, #e24d8b);
+  --c9-s6: var(--chart-6, #0aac23);
+  --c9-s7: var(--chart-7, #9887ef);
+  --c9-s8: var(--chart-8, #eb6263);
+  --c9-on-6: #0b0b12;
+  --c9-on-7: #0b0b12;
+
+  --c9-map-land: #1b2241;
+  --c9-map-frame: #2c3663;
+  --c9-map-road: #47527f;
+  --c9-map-road-edge: #10162f;
+  --c9-map-path: #c9a377;
+  --c9-map-rail: #aab0d2;
+  --c9-map-water: #183b66;
+  --c9-map-water-edge: #27598f;
+  --c9-map-water-ink: #9fcdf7;
+  --c9-map-park: #1d4034;
+  --c9-map-park-mark: #2f6350;
+  --c9-map-forest: #173a2b;
+  --c9-map-forest-mark: #2f7350;
+  --c9-map-garden: #263f2a;
+  --c9-map-garden-mark: #c96f95;
+  --c9-map-field: #2b3a2a;
+  --c9-map-field-mark: #4a6040;
+  --c9-map-farm: #3b3622;
+  --c9-map-farm-mark: #5e5633;
+  --c9-map-sand: #433a22;
+  --c9-map-sand-mark: #6b5c36;
+  --c9-map-carpark: #2a3254;
+  --c9-map-carpark-mark: #3f4973;
+  --c9-map-plaza: #2c2f47;
+  --c9-map-plaza-mark: #40445f;
+  --c9-map-residential: #3d2e39;
+  --c9-map-residential-mark: #63475a;
+  --c9-map-industrial: #2f2c50;
+  --c9-map-industrial-mark: #4a4578;
+  --c9-map-area-edge: rgb(255 255 255 / 0.1);
+  --c9-map-area-ink: #d5e2d8;
+  --c9-map-building: #2d3763;
+  --c9-map-building-edge: #55629c;
+  --c9-map-shadow: rgb(0 0 0 / 0.5);
+  --c9-map-halo: #1b2241;
+  --c9-map-ink: #eef0ff;
+  --c9-map-muted: #b3b9d8;
+  --c9-map-icon-bg: #2d3763;
+}
+
+/* Text inside SVG: inherit the UI font, and let halo strokes sit behind the glyphs. */
+.c9-chart svg { display: block; overflow: visible; font-family: var(--font-sans); }
+.c9-chart svg text { paint-order: stroke fill; stroke-linejoin: round; }
+.c9-chart .c9-num { font-variant-numeric: tabular-nums; }
+
+/* "You are here": a soft ring that pulses outwards. The global reduced-motion switch stops it. */
+@keyframes c9-ping {
+  0% { transform: scale(0.6); opacity: 0.75; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+.c9-chart .c9-ping { transform-box: fill-box; transform-origin: center; animation: c9-ping 1.8s cubic-bezier(0.2, 0.6, 0.4, 1) infinite; }
+
+/* Map letter buttons (HTML overlay on the SVG). */
+.c9-letter {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  border-radius: 9999px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--on-brand);
+  background: var(--brand);
+  box-shadow: 0 0 0 2.5px var(--c9-map-halo), 0 4px 10px -2px var(--c9-map-shadow);
+  transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+  user-select: none;
+  -webkit-user-select: none;
+}
+button.c9-letter { border: 0; padding: 0; touch-action: manipulation; }
+/* Generous invisible hit area so a 28px badge is still a 44px touch target. */
+button.c9-letter::before { content: ""; position: absolute; inset: -9px; border-radius: 9999px; }
+button.c9-letter:hover { transform: translate(-50%, -50%) scale(1.12); background: var(--brand-strong); }
+button.c9-letter:active { transform: translate(-50%, -50%) scale(0.96); }
+button.c9-letter:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; border-radius: 9999px; }
+.c9-letter[data-selected="true"] {
+  background: var(--gold);
+  color: var(--c9-on-gold, #2a1c00);
+  transform: translate(-50%, -50%) scale(1.18);
+  box-shadow: 0 0 0 2.5px var(--c9-map-halo), 0 0 0 5.5px color-mix(in oklab, var(--gold) 55%, transparent), 0 6px 14px -2px var(--c9-map-shadow);
+}
+button.c9-letter[data-selected="true"]:hover { transform: translate(-50%, -50%) scale(1.24); background: var(--gold); }
+
+/* Draw-in for dashboard strokes (pathLength="1" on the element). */
+@keyframes c9-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.c9-chart .c9-draw { stroke-dasharray: 1; animation: c9-draw 0.9s cubic-bezier(0.3, 0.7, 0.2, 1) both; }
+@keyframes c9-fade { from { opacity: 0; } to { opacity: 1; } }
+.c9-chart .c9-fade { animation: c9-fade 0.6s ease-out 0.25s both; }
+@keyframes c9-grow-x { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.c9-chart .c9-grow-x { transform-origin: left center; animation: c9-grow-x 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes c9-cell { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
+.c9-chart .c9-cell { transform-box: fill-box; transform-origin: center; animation: c9-cell 0.35s ease-out both; }
+
+/* Less motion: the global switch shortens animations but keeps their delays, so staggered marks would still pop in
+   one by one. Here they are switched off outright and every chart appears finished; the "you are here" ring rests. */
+@media (prefers-reduced-motion: reduce) {
+  html:not([data-motion="full"]) .c9-chart :is(.c9-draw, .c9-fade, .c9-grow-x, .c9-cell) { animation: none; }
+  html:not([data-motion="full"]) .c9-chart .c9-ping { display: none; }
+}
+html[data-motion="reduce"] .c9-chart :is(.c9-draw, .c9-fade, .c9-grow-x, .c9-cell) { animation: none; }
+html[data-motion="reduce"] .c9-chart .c9-ping { display: none; }
+
+/* Exam data table. */
+.c9-table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 0.9375rem; }
+.c9-table th, .c9-table td { padding: 0.6rem 0.9rem; white-space: nowrap; border-bottom: 1px solid var(--line); }
+.c9-table thead th {
+  position: sticky; top: 0; z-index: 2;
+  background: var(--surface-2); color: var(--ink);
+  font-weight: 700; font-size: 0.8125rem; letter-spacing: 0.01em;
+  border-bottom: 1.5px solid var(--line-strong);
+  vertical-align: bottom; white-space: normal; min-width: 5.5rem;
+}
+.c9-table tbody tr:nth-child(even) > * { background: var(--surface-2); }
+.c9-table tbody tr:nth-child(odd) > * { background: var(--surface); }
+.c9-table tbody tr:last-child > * { border-bottom: 0; }
+.c9-table tbody th { text-align: left; font-weight: 600; color: var(--ink); position: sticky; left: 0; z-index: 1; white-space: normal; min-width: 7rem; max-width: 12rem; }
+.c9-table thead th:first-child { left: 0; z-index: 3; text-align: left; }
+.c9-table .c9-td-num { text-align: right; font-variant-numeric: tabular-nums; }
+.c9-table .c9-td-text { text-align: left; }

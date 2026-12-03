@@ -1,0 +1,56 @@
+/*
+ * Audio engine styles that utilities cannot express: the equaliser keyframes and the native <audio> skin.
+ * Colours come from the design tokens only. The global reduced-motion kill switch (styles/index.css) stops the
+ * equaliser; each bar then rests on its own height from the inline `--rest` value, so it still reads as audio.
+ */
+
+@keyframes c9-eq {
+  0% { transform: scaleY(var(--rest, 0.4)); }
+  50% { transform: scaleY(var(--peak, 1)); }
+  100% { transform: scaleY(calc(var(--rest, 0.4) * 0.6)); }
+}
+
+.c9-eq-bar {
+  transform: scaleY(var(--rest, 0.4));
+  transform-origin: 50% 50%;
+  transition: transform 260ms ease-out;
+  will-change: transform;
+}
+.c9-eq[data-playing="true"] .c9-eq-bar {
+  animation: c9-eq var(--dur, 1s) ease-in-out var(--delay, 0s) infinite alternate;
+}
+.c9-eq[data-playing="false"] .c9-eq-bar {
+  transform: scaleY(calc(var(--rest, 0.4) * 0.45));
+}
+
+/* The live microphone level drives this halo through a CSS variable written straight to the element (no React
+   re-render per sample). Hidden unless recording: this file is unlayered, so utilities such as opacity-0 cannot
+   override it, hence the data attribute. */
+.c9-level-halo {
+  transform: scale(calc(1 + var(--level, 0) * 0.42));
+  opacity: calc(0.35 + var(--level, 0) * 0.65);
+  transition: transform 90ms linear, opacity 90ms linear;
+}
+.c9-level-halo[data-live="false"] {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+/* Native audio controls, tuned to the theme. Chrome and Safari draw the panel; Firefox follows color-scheme. */
+.c9-audio {
+  color-scheme: light;
+  width: 100%;
+  height: 44px;
+  border-radius: 9999px;
+  background: var(--surface-2);
+}
+[data-theme="dark"] .c9-audio {
+  color-scheme: dark;
+}
+.c9-audio::-webkit-media-controls-panel {
+  background: var(--surface-2);
+}
+.c9-audio::-webkit-media-controls-enclosure {
+  border-radius: 9999px;
+  background: var(--surface-2);
+}

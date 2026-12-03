@@ -1,0 +1,210 @@
+{
+  "kind": "listening",
+  "id": "ls-t01-p2",
+  "test": 1,
+  "part": 2,
+  "title": "A briefing at Ashgrove Wildlife Park",
+  "blurb": "A guide explains the rules and the day's events, then talks visitors through the park map before they set off on their own.",
+  "topic": "nature",
+  "scenario": "You will hear a guide talking to a group of visitors at the entrance to a wildlife park before they begin a self-guided visit.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Orla Brennan",
+      "role": "Visitor guide at the wildlife park",
+      "gender": "female",
+      "accent": "irish"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone, and welcome to Ashgrove Wildlife Park. My name's Orla, and I'm one of the visitor guides here. As you know, today's visit is self-guided, so you'll be finding your own way around. Before you head off, though, I'd like to explain how things work and point out a few places on the map you were given at the gate."
+    },
+    {
+      "speaker": "A",
+      "text": "First, a word about what's different this year, as some of you have been before. A few people asked at the gate whether our lynx have arrived. I'm afraid they haven't: that's planned for next year. What we do have is a walk-through enclosure for our red squirrels. They've lived here for years, but always behind wire, and now there's nothing at all between you and them. Opening hours, by the way, haven't changed. We're still open from ten until half past five."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, a couple of rules. The first is to stay on the gravel paths, please. You'll notice the grass is fairly wet after last night's rain, but that isn't why I'm asking. In summer it's about protecting the wild flowers, but they're not out yet. No, at this time of year the reason is the lapwings. They're birds that nest on the ground, and several pairs have chosen spots only a few metres from the paths. Too much disturbance and they'll leave their eggs."
+    },
+    {
+      "speaker": "A",
+      "text": "Moving on to feeding. Those of you who came here as children may remember buying a bag of feed at the ticket desk and handing it to the goats. We stopped selling those last year on our vet's advice. If you'd like to feed something, come to the children's farm at two o'clock, when one of our keepers runs a session and gives out the right food. That's the only time it's allowed, so please don't offer the animals anything else, not even the leftovers from your picnic."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the keeper talks. The one everybody asks about is the otters, and there are two of those a day, at eleven and at three. Both last twenty minutes and the keeper says much the same thing, so you won't miss anything whichever you choose. My advice, though, is to wait for the three o'clock one. We've got three school groups in this morning and they'll all be at the eleven o'clock talk. They leave after lunch, so in the afternoon you'll actually get a place at the glass."
+    },
+    {
+      "speaker": "A",
+      "text": "One last practical point before we look at the map, and that's your ticket. Do hang on to it. It won't get you back in on another day, I'm afraid; that's only for annual members. But if you show it in the gift shop, you'll get ten per cent off whatever you buy. People do sometimes try the same thing in the café, but the staff there will just smile and charge you the full price."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, so, if you'd all look at your maps now. We're standing here at the bottom, just inside the entrance, with the gift shop on our left. The main path runs straight ahead of us, north, as far as the fountain, where four paths meet, and then carries on to the lake. Almost everything you'll want to see is reached from that fountain, so use it as your landmark."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start with the children's farm, since that's where the two o'clock feeding is. Walk up to the fountain and turn left onto Meadow Walk. The first field you pass on your right is only our hay meadow, so don't stop there. Keep going, all the way to the far end of the path, and the farm is the last enclosure on the right-hand side, that's the north side."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the bird hide, which is the best place to watch the lapwings without upsetting them. For that, come back to the fountain and follow the main path north until it stops at the water's edge. Then turn left and walk round the bank. The hide is tucked into the reeds on the western shore of the lake. Please don't go round to the right: the eastern bank, near where the stream flows out, is closed for the nesting season."
+    },
+    {
+      "speaker": "A",
+      "text": "Then there are the otters. People assume they must be up in the lake, and they spend ages looking for them there, but they're not. From the fountain, take the path that heads east, towards the footbridge. Before you reach the bridge, you'll see the café on your right. The otter pool is directly opposite the café, on the other side of the path."
+    },
+    {
+      "speaker": "A",
+      "text": "Now for the new squirrel enclosure, which we've named Squirrel Wood. Carry on over the footbridge, and on the far side of the stream you'll find an enclosure on each side of the path. The one on your right, to the south, is the deer paddock. Squirrel Wood is the bigger one on your left, running north from the path. There's a double gate, so please make sure the first one's shut behind you before you open the second."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, somewhere to eat your sandwiches. You might expect the picnic area to be beside the café, or up by the lake, but it's neither. It's back on Meadow Walk. Go past the playground, which is on your left just after the fountain, and continue to the end of the path. The picnic area is the last field on that same side, the south side, facing the children's farm, so the little ones can watch the goats while they eat."
+    },
+    {
+      "speaker": "A",
+      "text": "So, that's everything from me. We close at half past five, so do keep an eye on the time. If you need help at any point, look for a member of staff in a green jacket, or come back here to the ticket desk. Have a lovely day, and I hope the squirrels come out to say hello."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What is new at the park this year?",
+          "choices": [
+            "a species that has not been kept there before",
+            "longer opening hours than in previous years",
+            "an enclosure that visitors are able to enter"
+          ],
+          "answer": ["C"],
+          "explanation": "Orla says 'What we do have is a walk-through enclosure for our red squirrels', and a walk-through enclosure is one that visitors can go inside. The lynx are tempting for A, but they have not arrived yet ('that's planned for next year'), and the squirrels have 'lived here for years'. B is wrong because the opening hours 'haven't changed'.",
+          "evidence": "What we do have is a walk-through enclosure for our red squirrels."
+        },
+        {
+          "n": 2,
+          "prompt": "Why are visitors asked to keep to the paths at this time of year?",
+          "choices": [
+            "Birds have made their nests close by.",
+            "The grass is too wet to walk on.",
+            "Wild flowers have started to appear."
+          ],
+          "answer": ["A"],
+          "explanation": "The answer comes after the signal 'No, at this time of year the reason is the lapwings', which are birds nesting 'only a few metres from the paths'. The wet grass and the wild flowers are both mentioned, but each is rejected: the rain 'isn't why I'm asking' and the flowers are 'not out yet'. When a speaker lists several possible reasons, wait for the one she finally settles on.",
+          "evidence": "They're birds that nest on the ground, and several pairs have chosen spots only a few metres from the paths."
+        },
+        {
+          "n": 3,
+          "prompt": "Visitors who would like to feed the animals should",
+          "choices": [
+            "buy a bag of feed at the ticket desk.",
+            "go to a session run by a member of staff.",
+            "keep some food back from their picnic."
+          ],
+          "answer": ["B"],
+          "explanation": "Feeding is only allowed at the children's farm at two o'clock, 'when one of our keepers runs a session': a keeper is a member of staff, so B is correct. A describes what used to happen, but the park 'stopped selling those last year'. C is the opposite of what Orla says, because visitors must not give the animals anything, 'not even the leftovers from your picnic'.",
+          "evidence": "come to the children's farm at two o'clock, when one of our keepers runs a session and gives out the right food"
+        },
+        {
+          "n": 4,
+          "prompt": "Why does the guide recommend the three o'clock otter talk?",
+          "choices": [
+            "It lasts longer than the morning talk.",
+            "The keeper gives more information.",
+            "There will be fewer people watching."
+          ],
+          "answer": ["C"],
+          "explanation": "Orla's reason is about crowds: the school groups will all be at the eleven o'clock talk and 'leave after lunch', so in the afternoon 'you'll actually get a place at the glass'. A and B are ruled out just before this, when she says both talks 'last twenty minutes' and the keeper 'says much the same thing'.",
+          "evidence": "They leave after lunch, so in the afternoon you'll actually get a place at the glass."
+        },
+        {
+          "n": 5,
+          "prompt": "What can visitors get by showing their ticket?",
+          "choices": [
+            "free entry to the park on another day",
+            "a reduction on things bought in the gift shop",
+            "cheaper food and drink in the café"
+          ],
+          "answer": ["B"],
+          "explanation": "'Ten per cent off whatever you buy' in the gift shop is paraphrased as 'a reduction on things bought'. Coming back on another day is 'only for annual members', so A is wrong. The café is a classic distractor: people 'try the same thing' there, but the staff 'will just smile and charge you the full price', so no discount is given.",
+          "evidence": "But if you show it in the gift shop, you'll get ten per cent off whatever you buy."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the map below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 80,
+        "compass": true,
+        "features": [
+          { "kind": "area", "fill": "water", "shape": "ellipse", "x": 36, "y": 6, "w": 28, "h": 18, "label": "Lake" },
+          { "kind": "river", "points": [[61, 20], [71, 30], [74, 44], [74, 60], [77, 80]], "width": 3, "label": "Stream" },
+          { "kind": "path", "points": [[50, 68], [50, 24]] },
+          { "kind": "path", "points": [[50, 44], [9, 44]], "label": "Meadow Walk" },
+          { "kind": "path", "points": [[50, 44], [92, 44]] },
+          { "kind": "point", "icon": "fountain", "x": 50, "y": 44, "label": "Fountain" },
+          { "kind": "point", "icon": "bridge", "x": 74, "y": 44, "label": "Footbridge" },
+          { "kind": "building", "x": 25, "y": 11, "w": 9, "h": 8, "letter": "A" },
+          { "kind": "building", "x": 66, "y": 11, "w": 9, "h": 8, "letter": "B" },
+          { "kind": "area", "fill": "park", "x": 78, "y": 10, "w": 14, "h": 27, "letter": "C" },
+          { "kind": "area", "fill": "park", "x": 9, "y": 28, "w": 14, "h": 9, "letter": "D" },
+          { "kind": "area", "fill": "park", "x": 28, "y": 28, "w": 13, "h": 9, "letter": "E" },
+          { "kind": "area", "fill": "park", "x": 56, "y": 28, "w": 10, "h": 9, "letter": "F" },
+          { "kind": "area", "fill": "park", "x": 9, "y": 49, "w": 14, "h": 9, "letter": "G" },
+          { "kind": "area", "fill": "park", "x": 78, "y": 49, "w": 14, "h": 12, "letter": "H" },
+          { "kind": "building", "x": 56, "y": 49, "w": 11, "h": 8, "label": "Café" },
+          { "kind": "point", "icon": "playground", "x": 37.5, "y": 52, "label": "Playground" },
+          { "kind": "building", "x": 27, "y": 63, "w": 14, "h": 8, "label": "Gift shop" },
+          { "kind": "point", "icon": "entrance", "x": 50, "y": 68, "label": "Entrance" },
+          { "kind": "you-are-here", "x": 50, "y": 62 }
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Children's farm",
+          "answer": ["D"],
+          "explanation": "From the entrance you walk north to the fountain and turn left, which takes you west along Meadow Walk. The first field on the right, E, is 'only our hay meadow', so you keep going 'to the far end of the path'. The farm is the last enclosure on the right-hand, north side, which is D. G is also at the far end, but it is on the south side.",
+          "evidence": "the farm is the last enclosure on the right-hand side, that's the north side"
+        },
+        {
+          "n": 7,
+          "prompt": "Bird hide",
+          "answer": ["A"],
+          "explanation": "You follow the main path north until it reaches the lake, then 'turn left and walk round the bank'. Facing north, left is west, and Orla confirms that the hide is 'on the western shore', so the answer is A. B is the trap: it stands on the eastern bank, which she says is closed for the nesting season.",
+          "evidence": "The hide is tucked into the reeds on the western shore of the lake."
+        },
+        {
+          "n": 8,
+          "prompt": "Otter pool",
+          "answer": ["F"],
+          "explanation": "Take the path that runs east from the fountain towards the footbridge. Before the bridge, the café is on your right (the south side), and the otter pool is 'directly opposite the café, on the other side of the path', which is F. Do not be drawn to A or B by the lake: Orla says people look for the otters there, 'but they're not'.",
+          "evidence": "The otter pool is directly opposite the café, on the other side of the path"
+        },
+        {
+          "n": 9,
+          "prompt": "Squirrel Wood",
+          "answer": ["C"],
+          "explanation": "Once you have crossed the footbridge there is an enclosure on each side of the path. The one on your right, to the south, is the deer paddock (H). Squirrel Wood is 'the bigger one on your left, running north from the path', so the answer is C.",
+          "evidence": "Squirrel Wood is the bigger one on your left, running north from the path."
+        },
+        {
+          "n": 10,
+          "prompt": "Picnic area",
+          "answer": ["G"],
+          "explanation": "The picnic area is 'back on Meadow Walk'. You pass the playground on your left and continue to the end of the path, where it is 'the last field on that same side, the south side': that is G, facing the children's farm at D. The café and the lake are mentioned only to be rejected ('it's neither').",
+          "evidence": "The picnic area is the last field on that same side, the south side, facing the children's farm"
+        }
+      ]
+    }
+  ]
+}

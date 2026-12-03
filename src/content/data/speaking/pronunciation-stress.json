@@ -1,0 +1,1946 @@
+{
+  "kind": "pronunciation",
+  "id": "pronunciation-stress",
+  "title": "Word stress and rhythm",
+  "wordStress": [
+    {
+      "id": "ws-interesting",
+      "word": "interesting",
+      "syllables": [
+        "in",
+        "teres",
+        "ting"
+      ],
+      "stress": 0,
+      "note": "Three beats in natural speech: IN-truh-sting. The first 'e' is usually silent, and 'rest' is never stressed."
+    },
+    {
+      "id": "ws-comfortable",
+      "word": "comfortable",
+      "syllables": [
+        "comfor",
+        "ta",
+        "ble"
+      ],
+      "stress": 0,
+      "note": "Usually three beats: KUMF-tuh-bl. The 'or' almost disappears, so do not say 'for' or 'table'."
+    },
+    {
+      "id": "ws-vegetable",
+      "word": "vegetable",
+      "syllables": [
+        "vege",
+        "ta",
+        "ble"
+      ],
+      "stress": 0,
+      "note": "Three beats: VEJ-tuh-bl. The second 'e' is silent and the ending is weak, not 'table'."
+    },
+    {
+      "id": "ws-different",
+      "word": "different",
+      "syllables": [
+        "dif",
+        "ferent"
+      ],
+      "stress": 0,
+      "note": "Usually two beats: DIF-runt. The same happens in 'difference' (DIF-runce)."
+    },
+    {
+      "id": "ws-business",
+      "word": "business",
+      "syllables": [
+        "busi",
+        "ness"
+      ],
+      "stress": 0,
+      "note": "Two beats only: BIZ-nuss. The 'i' is silent."
+    },
+    {
+      "id": "ws-restaurant",
+      "word": "restaurant",
+      "syllables": [
+        "res",
+        "taurant"
+      ],
+      "stress": 0,
+      "note": "Usually two beats in British English: RES-tront. Keep the ending short."
+    },
+    {
+      "id": "ws-temperature",
+      "word": "temperature",
+      "syllables": [
+        "tem",
+        "pera",
+        "ture"
+      ],
+      "stress": 0,
+      "note": "Three beats: TEM-pruh-chuh. Do not stress 'ra' or 'ture'."
+    },
+    {
+      "id": "ws-favourite",
+      "word": "favourite",
+      "syllables": [
+        "fa",
+        "vourite"
+      ],
+      "stress": 0,
+      "note": "Usually two beats: FAY-vrit. The ending rhymes with 'bit', not 'bite'."
+    },
+    {
+      "id": "ws-category",
+      "word": "category",
+      "syllables": [
+        "cat",
+        "e",
+        "go",
+        "ry"
+      ],
+      "stress": 0,
+      "note": "Stress the first syllable and keep the rest light. British speakers often shorten it to three beats: KAT-uh-gree."
+    },
+    {
+      "id": "ws-necessary",
+      "word": "necessary",
+      "syllables": [
+        "nec",
+        "es",
+        "sa",
+        "ry"
+      ],
+      "stress": 0,
+      "note": "Stress the first syllable. British speakers often shorten it to NESS-uh-sree. The noun moves the stress: ne-CES-si-ty."
+    },
+    {
+      "id": "ws-character",
+      "word": "character",
+      "syllables": [
+        "char",
+        "ac",
+        "ter"
+      ],
+      "stress": 0,
+      "note": "The 'ch' is a /k/ sound. The stress moves in the longer form: char-ac-ter-IS-tic."
+    },
+    {
+      "id": "ws-colleague",
+      "word": "colleague",
+      "syllables": [
+        "col",
+        "league"
+      ],
+      "stress": 0,
+      "note": "Say KOL-eeg. A common slip is to stress the second syllable."
+    },
+    {
+      "id": "ws-access",
+      "word": "access",
+      "syllables": [
+        "ac",
+        "cess"
+      ],
+      "stress": 0,
+      "note": "First-syllable stress for both the noun and the verb. Compare 'success', which is stressed at the end."
+    },
+    {
+      "id": "ws-detail",
+      "word": "detail",
+      "syllables": [
+        "de",
+        "tail"
+      ],
+      "stress": 0,
+      "note": "British English stresses the first syllable, DEE-tail, for the noun and the verb."
+    },
+    {
+      "id": "ws-atmosphere",
+      "word": "atmosphere",
+      "syllables": [
+        "at",
+        "mos",
+        "phere"
+      ],
+      "stress": 0,
+      "note": "The adjective follows the -ic rule and moves the stress: at-mos-PHER-ic."
+    },
+    {
+      "id": "ws-architecture",
+      "word": "architecture",
+      "syllables": [
+        "ar",
+        "chi",
+        "tec",
+        "ture"
+      ],
+      "stress": 0,
+      "note": "Like AR-chi-tect, with a /k/ sound for 'ch'. The adjective moves the stress: ar-chi-TEC-tur-al."
+    },
+    {
+      "id": "ws-agriculture",
+      "word": "agriculture",
+      "syllables": [
+        "ag",
+        "ri",
+        "cul",
+        "ture"
+      ],
+      "stress": 0,
+      "note": "The adjective moves the stress: ag-ri-CUL-tur-al."
+    },
+    {
+      "id": "ws-consequence",
+      "word": "consequence",
+      "syllables": [
+        "con",
+        "se",
+        "quence"
+      ],
+      "stress": 0,
+      "note": "The middle syllable is weak. Keep the stress at the front in 'consequently' too."
+    },
+    {
+      "id": "ws-circumstances",
+      "word": "circumstances",
+      "syllables": [
+        "cir",
+        "cum",
+        "stan",
+        "ces"
+      ],
+      "stress": 0,
+      "note": "Stress the first syllable only. Useful in phrases such as 'in certain circumstances'."
+    },
+    {
+      "id": "ws-government",
+      "word": "government",
+      "syllables": [
+        "gov",
+        "ern",
+        "ment"
+      ],
+      "stress": 0,
+      "note": "Say GUV-un-munt. The middle syllable is very weak and is never stressed."
+    },
+    {
+      "id": "ws-management",
+      "word": "management",
+      "syllables": [
+        "man",
+        "age",
+        "ment"
+      ],
+      "stress": 0,
+      "note": "The suffix -ment normally leaves the stress where it is: MAN-age, MAN-age-ment. The middle syllable sounds like 'ij'."
+    },
+    {
+      "id": "ws-infrastructure",
+      "word": "infrastructure",
+      "syllables": [
+        "in",
+        "fra",
+        "struc",
+        "ture"
+      ],
+      "stress": 0,
+      "note": "The main stress is on the prefix and the ending is weak: IN-fruh-struk-chuh."
+    },
+    {
+      "id": "ws-definitely",
+      "word": "definitely",
+      "syllables": [
+        "def",
+        "i",
+        "nite",
+        "ly"
+      ],
+      "stress": 0,
+      "note": "Stress the first syllable only. The third syllable is weak ('nut') and does not rhyme with 'night'."
+    },
+    {
+      "id": "ws-recognise",
+      "word": "recognise",
+      "syllables": [
+        "rec",
+        "og",
+        "nise"
+      ],
+      "stress": 0,
+      "note": "Three-syllable verbs ending in -ise usually stress the first syllable: REC-og-nise, OR-gan-ise, AD-ver-tise."
+    },
+    {
+      "id": "ws-television",
+      "word": "television",
+      "syllables": [
+        "tel",
+        "e",
+        "vi",
+        "sion"
+      ],
+      "stress": 0,
+      "note": "Words ending in -sion usually stress the syllable before the ending (de-CI-sion, con-CLU-sion), but British speakers usually say TEL-e-vi-sion. You will also hear tel-e-VI-sion."
+    },
+    {
+      "id": "ws-interview",
+      "word": "interview",
+      "syllables": [
+        "in",
+        "ter",
+        "view"
+      ],
+      "stress": 0,
+      "note": "First-syllable stress for the noun and the verb, as in IN-ter-net and IN-ter-val."
+    },
+    {
+      "id": "ws-calendar",
+      "word": "calendar",
+      "syllables": [
+        "cal",
+        "en",
+        "dar"
+      ],
+      "stress": 0,
+      "note": "Both of the last two syllables are weak: KAL-un-duh."
+    },
+    {
+      "id": "ws-hotel",
+      "word": "hotel",
+      "syllables": [
+        "ho",
+        "tel"
+      ],
+      "stress": 1,
+      "note": "Stress the second syllable. Compare 'hostel', which is HOS-tel."
+    },
+    {
+      "id": "ws-per-cent",
+      "word": "per cent",
+      "syllables": [
+        "per",
+        "cent"
+      ],
+      "stress": 1,
+      "note": "Usually written as two words in British English. The stress is on 'cent', and 'percentage' keeps it there."
+    },
+    {
+      "id": "ws-percentage",
+      "word": "percentage",
+      "syllables": [
+        "per",
+        "cent",
+        "age"
+      ],
+      "stress": 1,
+      "note": "Stress 'cent', as in 'per cent'. The ending is weak: it sounds like 'ij', not like the word 'age'."
+    },
+    {
+      "id": "ws-police",
+      "word": "police",
+      "syllables": [
+        "po",
+        "lice"
+      ],
+      "stress": 1,
+      "note": "The first syllable is very weak: puh-LEECE."
+    },
+    {
+      "id": "ws-machine",
+      "word": "machine",
+      "syllables": [
+        "ma",
+        "chine"
+      ],
+      "stress": 1,
+      "note": "Say muh-SHEEN. The stress stays in the same place in ma-CHIN-er-y."
+    },
+    {
+      "id": "ws-event",
+      "word": "event",
+      "syllables": [
+        "e",
+        "vent"
+      ],
+      "stress": 1,
+      "note": "The first syllable is a short, weak 'i' sound. The stress stays on 'ven' in e-VEN-tu-al-ly."
+    },
+    {
+      "id": "ws-idea",
+      "word": "idea",
+      "syllables": [
+        "i",
+        "de",
+        "a"
+      ],
+      "stress": 1,
+      "note": "Stress the middle: eye-DEE-uh, never EYE-dee-uh. In fast British speech the last two parts run together."
+    },
+    {
+      "id": "ws-career",
+      "word": "career",
+      "syllables": [
+        "ca",
+        "reer"
+      ],
+      "stress": 1,
+      "note": "Words ending in -eer are stressed on the ending: ca-REER, en-gi-NEER, vol-un-TEER. Do not confuse it with 'carrier' (KA-ri-er)."
+    },
+    {
+      "id": "ws-success",
+      "word": "success",
+      "syllables": [
+        "suc",
+        "cess"
+      ],
+      "stress": 1,
+      "note": "The whole family is stressed on the second syllable: suc-CESS, suc-CESS-ful, suc-CEED."
+    },
+    {
+      "id": "ws-weekend",
+      "word": "weekend",
+      "syllables": [
+        "week",
+        "end"
+      ],
+      "stress": 1,
+      "note": "British speakers usually stress 'end'. WEEK-end is the American pattern."
+    },
+    {
+      "id": "ws-magazine",
+      "word": "magazine",
+      "syllables": [
+        "mag",
+        "a",
+        "zine"
+      ],
+      "stress": 2,
+      "note": "British English stresses the last syllable: mag-uh-ZEEN. MAG-a-zine is the usual American pattern."
+    },
+    {
+      "id": "ws-address",
+      "word": "address",
+      "syllables": [
+        "ad",
+        "dress"
+      ],
+      "stress": 1,
+      "note": "In British English both the noun and the verb are stressed on the second syllable."
+    },
+    {
+      "id": "ws-routine",
+      "word": "routine",
+      "syllables": [
+        "rou",
+        "tine"
+      ],
+      "stress": 1,
+      "note": "Many words borrowed from French keep the stress at the end: rou-TINE, ma-CHINE, tech-NIQUE, cui-SINE."
+    },
+    {
+      "id": "ws-technique",
+      "word": "technique",
+      "syllables": [
+        "tech",
+        "nique"
+      ],
+      "stress": 1,
+      "note": "Say tek-NEEK. Compare 'technical', which is stressed at the front: TECH-ni-cal."
+    },
+    {
+      "id": "ws-cuisine",
+      "word": "cuisine",
+      "syllables": [
+        "cui",
+        "sine"
+      ],
+      "stress": 1,
+      "note": "Say kwi-ZEEN. Handy for food topics: 'local cuisine'."
+    },
+    {
+      "id": "ws-museum",
+      "word": "museum",
+      "syllables": [
+        "mu",
+        "se",
+        "um"
+      ],
+      "stress": 1,
+      "note": "The middle syllable is the strong one: myoo-ZEE-um."
+    },
+    {
+      "id": "ws-committee",
+      "word": "committee",
+      "syllables": [
+        "com",
+        "mit",
+        "tee"
+      ],
+      "stress": 1,
+      "note": "Stress the middle syllable. The ending is not stressed, unlike the -ee in 'trainee'."
+    },
+    {
+      "id": "ws-develop",
+      "word": "develop",
+      "syllables": [
+        "de",
+        "vel",
+        "op"
+      ],
+      "stress": 1,
+      "note": "Stress the middle syllable, never the first or the last. The whole family keeps it: de-VEL-oped, de-VEL-op-ing, de-VEL-op-ment."
+    },
+    {
+      "id": "ws-development",
+      "word": "development",
+      "syllables": [
+        "de",
+        "vel",
+        "op",
+        "ment"
+      ],
+      "stress": 1,
+      "note": "Adding -ment leaves the stress on 'vel'. Both syllables after it are weak."
+    },
+    {
+      "id": "ws-determine",
+      "word": "determine",
+      "syllables": [
+        "de",
+        "ter",
+        "mine"
+      ],
+      "stress": 1,
+      "note": "The ending is weak and sounds like 'min', not 'mine'. The same is true of ex-AM-ine and i-MAG-ine."
+    },
+    {
+      "id": "ws-interpret",
+      "word": "interpret",
+      "syllables": [
+        "in",
+        "ter",
+        "pret"
+      ],
+      "stress": 1,
+      "note": "Unlike 'interview' and 'internet', the stress is on 'ter'. With -ation it moves: in-ter-pre-TA-tion."
+    },
+    {
+      "id": "ws-consider",
+      "word": "consider",
+      "syllables": [
+        "con",
+        "sid",
+        "er"
+      ],
+      "stress": 1,
+      "note": "With -ation the main stress moves: con-sid-er-A-tion."
+    },
+    {
+      "id": "ws-imagine",
+      "word": "imagine",
+      "syllables": [
+        "i",
+        "mag",
+        "ine"
+      ],
+      "stress": 1,
+      "note": "The ending sounds like 'in'. In the family, i-MAG-in-a-tive keeps the stress, but i-mag-i-NA-tion follows the -tion rule."
+    },
+    {
+      "id": "ws-contribute",
+      "word": "contribute",
+      "syllables": [
+        "con",
+        "trib",
+        "ute"
+      ],
+      "stress": 1,
+      "note": "con-TRIB-ute is the traditional British pattern (CON-trib-ute is also heard). The noun follows the -tion rule: con-tri-BU-tion."
+    },
+    {
+      "id": "ws-appropriate",
+      "word": "appropriate",
+      "syllables": [
+        "ap",
+        "pro",
+        "pri",
+        "ate"
+      ],
+      "stress": 1,
+      "note": "Stress 'pro'. In the adjective the ending is weak: it sounds like 'ut', not 'ate'."
+    },
+    {
+      "id": "ws-alternative",
+      "word": "alternative",
+      "syllables": [
+        "al",
+        "ter",
+        "na",
+        "tive"
+      ],
+      "stress": 1,
+      "note": "Stress 'ter'. Compare the verb AL-ter-nate, which is stressed at the front."
+    },
+    {
+      "id": "ws-significant",
+      "word": "significant",
+      "syllables": [
+        "sig",
+        "nif",
+        "i",
+        "cant"
+      ],
+      "stress": 1,
+      "note": "Very useful for describing data: 'a significant rise'. The noun keeps the pattern: sig-NIF-i-cance."
+    },
+    {
+      "id": "ws-experience",
+      "word": "experience",
+      "syllables": [
+        "ex",
+        "pe",
+        "ri",
+        "ence"
+      ],
+      "stress": 1,
+      "note": "Stress the second syllable: ik-SPEER-i-unce. The pattern is the same in ex-PE-ri-enced."
+    },
+    {
+      "id": "ws-volunteer",
+      "word": "volunteer",
+      "syllables": [
+        "vol",
+        "un",
+        "teer"
+      ],
+      "stress": 2,
+      "note": "End stress for both the noun and the verb, because of the -eer ending."
+    },
+    {
+      "id": "ws-engineer",
+      "word": "engineer",
+      "syllables": [
+        "en",
+        "gi",
+        "neer"
+      ],
+      "stress": 2,
+      "note": "Compare EN-gine: adding -eer pulls the stress to the end. The same in en-gi-NEER-ing."
+    },
+    {
+      "id": "ws-guarantee",
+      "word": "guarantee",
+      "syllables": [
+        "guar",
+        "an",
+        "tee"
+      ],
+      "stress": 2,
+      "note": "The endings -ee and -eer are usually stressed: guar-an-TEE, train-EE, ref-er-EE."
+    },
+    {
+      "id": "ws-japanese",
+      "word": "Japanese",
+      "syllables": [
+        "Jap",
+        "a",
+        "nese"
+      ],
+      "stress": 2,
+      "note": "Nationality words in -ese stress the ending: Jap-a-NESE, Chi-NESE, Por-tu-GUESE. Compare the country: Ja-PAN."
+    },
+    {
+      "id": "ws-understand",
+      "word": "understand",
+      "syllables": [
+        "un",
+        "der",
+        "stand"
+      ],
+      "stress": 2,
+      "note": "Many verbs that begin with under-, over- or inter- stress the last part: un-der-STAND, o-ver-COME, in-ter-RUPT. IN-ter-view and in-TER-pret are exceptions."
+    },
+    {
+      "id": "ws-recommend",
+      "word": "recommend",
+      "syllables": [
+        "rec",
+        "om",
+        "mend"
+      ],
+      "stress": 2,
+      "note": "The noun follows the -tion rule: rec-om-men-DA-tion."
+    },
+    {
+      "id": "ws-record-noun",
+      "word": "record",
+      "syllables": [
+        "rec",
+        "ord"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: REC-ord, as in 'a world record' or 'keep a record'. The verb is stressed on the second syllable."
+    },
+    {
+      "id": "ws-record-verb",
+      "word": "record",
+      "syllables": [
+        "re",
+        "cord"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: re-CORD, as in 'I recorded my answer'. Two-syllable words that are both noun and verb often stress the noun at the front and the verb at the end."
+    },
+    {
+      "id": "ws-present-noun",
+      "word": "present",
+      "syllables": [
+        "pres",
+        "ent"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun or adjective: PRES-ent, as in 'a birthday present' or 'the present situation'."
+    },
+    {
+      "id": "ws-present-verb",
+      "word": "present",
+      "syllables": [
+        "pre",
+        "sent"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: pre-SENT, as in 'The chart presents data on three cities'. The noun 'presentation' follows the -tion rule: pres-en-TA-tion."
+    },
+    {
+      "id": "ws-increase-noun",
+      "word": "increase",
+      "syllables": [
+        "in",
+        "crease"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: IN-crease, as in 'a sharp increase in sales'."
+    },
+    {
+      "id": "ws-increase-verb",
+      "word": "increase",
+      "syllables": [
+        "in",
+        "crease"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: in-CREASE, as in 'Prices increased steadily'. Both forms appear all the time in Writing Task 1, so practise them as a pair."
+    },
+    {
+      "id": "ws-decrease-noun",
+      "word": "decrease",
+      "syllables": [
+        "de",
+        "crease"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: DE-crease, as in 'a slight decrease in rainfall'. The first syllable has a long 'ee'."
+    },
+    {
+      "id": "ws-decrease-verb",
+      "word": "decrease",
+      "syllables": [
+        "de",
+        "crease"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: de-CREASE, as in 'The figure decreased to 12 per cent'. The first syllable becomes short and weak."
+    },
+    {
+      "id": "ws-import-noun",
+      "word": "import",
+      "syllables": [
+        "im",
+        "port"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: IM-port, as in 'food imports'."
+    },
+    {
+      "id": "ws-import-verb",
+      "word": "import",
+      "syllables": [
+        "im",
+        "port"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: im-PORT, as in 'The country imports most of its oil'."
+    },
+    {
+      "id": "ws-export-noun",
+      "word": "export",
+      "syllables": [
+        "ex",
+        "port"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: EX-port, as in 'Coffee is the main export'."
+    },
+    {
+      "id": "ws-export-verb",
+      "word": "export",
+      "syllables": [
+        "ex",
+        "port"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: ex-PORT, as in 'They export cars to Asia'."
+    },
+    {
+      "id": "ws-produce-noun",
+      "word": "produce",
+      "syllables": [
+        "prod",
+        "uce"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: PROD-uce, meaning fruit, vegetables and other farm goods, as in 'fresh local produce'."
+    },
+    {
+      "id": "ws-produce-verb",
+      "word": "produce",
+      "syllables": [
+        "pro",
+        "duce"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: pro-DUCE, as in 'The factory produces steel'. Related nouns go different ways: PROD-uct but pro-DUC-tion."
+    },
+    {
+      "id": "ws-progress-noun",
+      "word": "progress",
+      "syllables": [
+        "pro",
+        "gress"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: PRO-gress, as in 'make good progress'."
+    },
+    {
+      "id": "ws-progress-verb",
+      "word": "progress",
+      "syllables": [
+        "pro",
+        "gress"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: pro-GRESS, as in 'as the course progressed'. The first vowel becomes weak."
+    },
+    {
+      "id": "ws-project-noun",
+      "word": "project",
+      "syllables": [
+        "proj",
+        "ect"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: PROJ-ect, as in 'a group project'."
+    },
+    {
+      "id": "ws-project-verb",
+      "word": "project",
+      "syllables": [
+        "pro",
+        "ject"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: pro-JECT, as in 'Sales are projected to rise', which is common when describing future trends."
+    },
+    {
+      "id": "ws-object-noun",
+      "word": "object",
+      "syllables": [
+        "ob",
+        "ject"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: OB-ject, as in 'an everyday object'."
+    },
+    {
+      "id": "ws-object-verb",
+      "word": "object",
+      "syllables": [
+        "ob",
+        "ject"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: ob-JECT, as in 'Local residents objected to the plan'."
+    },
+    {
+      "id": "ws-contrast-noun",
+      "word": "contrast",
+      "syllables": [
+        "con",
+        "trast"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: CON-trast, as in the linking phrases 'in contrast' and 'by contrast'."
+    },
+    {
+      "id": "ws-contrast-verb",
+      "word": "contrast",
+      "syllables": [
+        "con",
+        "trast"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: con-TRAST, as in 'The writer contrasts two approaches'."
+    },
+    {
+      "id": "ws-transport-noun",
+      "word": "transport",
+      "syllables": [
+        "trans",
+        "port"
+      ],
+      "stress": 0,
+      "pos": "noun",
+      "note": "Noun: TRANS-port, as in 'public transport'."
+    },
+    {
+      "id": "ws-transport-verb",
+      "word": "transport",
+      "syllables": [
+        "trans",
+        "port"
+      ],
+      "stress": 1,
+      "pos": "verb",
+      "note": "Verb: trans-PORT, as in 'Goods are transported by rail'."
+    },
+    {
+      "id": "ws-research",
+      "word": "research",
+      "syllables": [
+        "re",
+        "search"
+      ],
+      "stress": 1,
+      "note": "In British English re-SEARCH is the traditional pattern for both the noun and the verb. RE-search is also common for the noun, so either is fine if you are consistent."
+    },
+    {
+      "id": "ws-comment",
+      "word": "comment",
+      "syllables": [
+        "com",
+        "ment"
+      ],
+      "stress": 0,
+      "note": "Not every noun and verb pair shifts. COM-ment, AN-swer, VIS-it and FO-cus keep first-syllable stress in both uses."
+    },
+    {
+      "id": "ws-control",
+      "word": "control",
+      "syllables": [
+        "con",
+        "trol"
+      ],
+      "stress": 1,
+      "note": "End stress for both the noun and the verb, like re-PORT, re-SULT and sup-PORT."
+    },
+    {
+      "id": "ws-educate",
+      "word": "educate",
+      "syllables": [
+        "ed",
+        "u",
+        "cate"
+      ],
+      "stress": 0,
+      "note": "Verbs of three or more syllables ending in -ate stress the third syllable from the end: ED-u-cate, com-MU-ni-cate, par-TIC-i-pate."
+    },
+    {
+      "id": "ws-education",
+      "word": "education",
+      "syllables": [
+        "ed",
+        "u",
+        "ca",
+        "tion"
+      ],
+      "stress": 2,
+      "note": "The -tion rule: stress the syllable just before -tion. So ED-u-cate becomes ed-u-CA-tion."
+    },
+    {
+      "id": "ws-communicate",
+      "word": "communicate",
+      "syllables": [
+        "com",
+        "mu",
+        "ni",
+        "cate"
+      ],
+      "stress": 1,
+      "note": "Third syllable from the end, as with other verbs ending in -ate."
+    },
+    {
+      "id": "ws-communication",
+      "word": "communication",
+      "syllables": [
+        "com",
+        "mu",
+        "ni",
+        "ca",
+        "tion"
+      ],
+      "stress": 3,
+      "note": "The main stress jumps to the syllable before -tion: com-MU-ni-cate, com-mu-ni-CA-tion."
+    },
+    {
+      "id": "ws-pronounce",
+      "word": "pronounce",
+      "syllables": [
+        "pro",
+        "nounce"
+      ],
+      "stress": 1,
+      "note": "The first syllable is weak: pruh-NOWNCE. The noun changes the vowel and moves the stress: pro-nun-ci-A-tion."
+    },
+    {
+      "id": "ws-pronunciation",
+      "word": "pronunciation",
+      "syllables": [
+        "pro",
+        "nun",
+        "ci",
+        "a",
+        "tion"
+      ],
+      "stress": 3,
+      "note": "The -tion rule. Watch the spelling and the sound: the second syllable is 'nun', so there is no 'noun' in pronunciation."
+    },
+    {
+      "id": "ws-compete",
+      "word": "compete",
+      "syllables": [
+        "com",
+        "pete"
+      ],
+      "stress": 1,
+      "note": "Watch the family: com-PETE, com-pe-TI-tion, com-PET-i-tive."
+    },
+    {
+      "id": "ws-competition",
+      "word": "competition",
+      "syllables": [
+        "com",
+        "pe",
+        "ti",
+        "tion"
+      ],
+      "stress": 2,
+      "note": "The -tion rule: stress the syllable before the ending."
+    },
+    {
+      "id": "ws-competitive",
+      "word": "competitive",
+      "syllables": [
+        "com",
+        "pet",
+        "i",
+        "tive"
+      ],
+      "stress": 1,
+      "note": "The stressed vowel is short here, as in 'pet', unlike the long 'ee' in com-PETE."
+    },
+    {
+      "id": "ws-organise",
+      "word": "organise",
+      "syllables": [
+        "or",
+        "gan",
+        "ise"
+      ],
+      "stress": 0,
+      "note": "First-syllable stress, like REC-og-nise. British spelling uses -ise. The noun moves the stress: or-gan-i-SA-tion."
+    },
+    {
+      "id": "ws-organisation",
+      "word": "organisation",
+      "syllables": [
+        "or",
+        "gan",
+        "i",
+        "sa",
+        "tion"
+      ],
+      "stress": 3,
+      "note": "The -tion rule again: OR-gan-ise becomes or-gan-i-SA-tion."
+    },
+    {
+      "id": "ws-participate",
+      "word": "participate",
+      "syllables": [
+        "par",
+        "tic",
+        "i",
+        "pate"
+      ],
+      "stress": 1,
+      "note": "In the family, par-TIC-i-pant keeps the stress, but par-tic-i-PA-tion follows the -tion rule."
+    },
+    {
+      "id": "ws-population",
+      "word": "population",
+      "syllables": [
+        "pop",
+        "u",
+        "la",
+        "tion"
+      ],
+      "stress": 2,
+      "note": "The -tion rule. Compare POP-u-lar and pop-u-LAR-i-ty in the same family."
+    },
+    {
+      "id": "ws-economy",
+      "word": "economy",
+      "syllables": [
+        "e",
+        "con",
+        "o",
+        "my"
+      ],
+      "stress": 1,
+      "note": "Stress 'con'. The -ic forms in the family move the stress: e-co-NOM-ic."
+    },
+    {
+      "id": "ws-economic",
+      "word": "economic",
+      "syllables": [
+        "e",
+        "co",
+        "nom",
+        "ic"
+      ],
+      "stress": 2,
+      "note": "The -ic rule: stress the syllable just before -ic. The same in e-co-NOM-ics and e-co-NOM-i-cal."
+    },
+    {
+      "id": "ws-economist",
+      "word": "economist",
+      "syllables": [
+        "e",
+        "con",
+        "o",
+        "mist"
+      ],
+      "stress": 1,
+      "note": "Like e-CON-o-my. Only the -ic forms move the stress."
+    },
+    {
+      "id": "ws-academy",
+      "word": "academy",
+      "syllables": [
+        "a",
+        "cad",
+        "e",
+        "my"
+      ],
+      "stress": 1,
+      "note": "Stress 'cad'. Compare ac-a-DEM-ic."
+    },
+    {
+      "id": "ws-academic",
+      "word": "academic",
+      "syllables": [
+        "ac",
+        "a",
+        "dem",
+        "ic"
+      ],
+      "stress": 2,
+      "note": "The -ic rule moves the stress from a-CAD-e-my to ac-a-DEM-ic."
+    },
+    {
+      "id": "ws-photograph",
+      "word": "photograph",
+      "syllables": [
+        "pho",
+        "to",
+        "graph"
+      ],
+      "stress": 0,
+      "note": "A classic family with three patterns: PHO-to-graph, pho-TOG-ra-phy, pho-to-GRAPH-ic."
+    },
+    {
+      "id": "ws-photography",
+      "word": "photography",
+      "syllables": [
+        "pho",
+        "tog",
+        "ra",
+        "phy"
+      ],
+      "stress": 1,
+      "note": "Words ending in -graphy and -logy stress the syllable before the ending: ge-OG-ra-phy, bi-OL-o-gy. The person is a pho-TOG-ra-pher."
+    },
+    {
+      "id": "ws-photographic",
+      "word": "photographic",
+      "syllables": [
+        "pho",
+        "to",
+        "graph",
+        "ic"
+      ],
+      "stress": 2,
+      "note": "The -ic rule: stress the syllable just before -ic."
+    },
+    {
+      "id": "ws-scientific",
+      "word": "scientific",
+      "syllables": [
+        "sci",
+        "en",
+        "tif",
+        "ic"
+      ],
+      "stress": 2,
+      "note": "The -ic rule. Compare SCI-ence and SCI-en-tist, which are stressed at the front."
+    },
+    {
+      "id": "ws-democracy",
+      "word": "democracy",
+      "syllables": [
+        "de",
+        "moc",
+        "ra",
+        "cy"
+      ],
+      "stress": 1,
+      "note": "Stress 'moc'. Compare dem-o-CRAT-ic."
+    },
+    {
+      "id": "ws-democratic",
+      "word": "democratic",
+      "syllables": [
+        "dem",
+        "o",
+        "crat",
+        "ic"
+      ],
+      "stress": 2,
+      "note": "The -ic rule moves the stress from de-MOC-ra-cy to dem-o-CRAT-ic."
+    },
+    {
+      "id": "ws-politics",
+      "word": "politics",
+      "syllables": [
+        "pol",
+        "i",
+        "tics"
+      ],
+      "stress": 0,
+      "note": "An exception to the -ic rule, like AR-a-bic. The family shifts twice: POL-i-tics, po-LIT-i-cal, pol-i-TI-cian."
+    },
+    {
+      "id": "ws-political",
+      "word": "political",
+      "syllables": [
+        "po",
+        "lit",
+        "i",
+        "cal"
+      ],
+      "stress": 1,
+      "note": "Words ending in -ical stress the syllable before the ending."
+    },
+    {
+      "id": "ws-politician",
+      "word": "politician",
+      "syllables": [
+        "pol",
+        "i",
+        "ti",
+        "cian"
+      ],
+      "stress": 2,
+      "note": "The ending -cian works like -tion: pol-i-TI-cian, mu-SI-cian, e-lec-TRI-cian."
+    },
+    {
+      "id": "ws-history",
+      "word": "history",
+      "syllables": [
+        "his",
+        "to",
+        "ry"
+      ],
+      "stress": 0,
+      "note": "Often shortened to two beats in fast speech: HIS-tree. The stress moves in his-TOR-ic and his-TOR-i-cal."
+    },
+    {
+      "id": "ws-historical",
+      "word": "historical",
+      "syllables": [
+        "his",
+        "tor",
+        "i",
+        "cal"
+      ],
+      "stress": 1,
+      "note": "The stress moves from HIS-to-ry. The same shift happens in his-TOR-ic and his-TOR-i-an."
+    },
+    {
+      "id": "ws-technology",
+      "word": "technology",
+      "syllables": [
+        "tech",
+        "nol",
+        "o",
+        "gy"
+      ],
+      "stress": 1,
+      "note": "The -logy rule: tech-NOL-o-gy, psy-CHOL-o-gy, bi-OL-o-gy, so-ci-OL-o-gy."
+    },
+    {
+      "id": "ws-technological",
+      "word": "technological",
+      "syllables": [
+        "tech",
+        "no",
+        "log",
+        "i",
+        "cal"
+      ],
+      "stress": 2,
+      "note": "Adding -ical moves the stress again: tech-NOL-o-gy becomes tech-no-LOG-i-cal."
+    },
+    {
+      "id": "ws-analyse",
+      "word": "analyse",
+      "syllables": [
+        "an",
+        "a",
+        "lyse"
+      ],
+      "stress": 0,
+      "note": "First-syllable stress, like AN-a-lyst. British spelling uses -yse. The noun moves the stress: a-NAL-y-sis."
+    },
+    {
+      "id": "ws-analysis",
+      "word": "analysis",
+      "syllables": [
+        "a",
+        "nal",
+        "y",
+        "sis"
+      ],
+      "stress": 1,
+      "note": "The noun moves the stress to 'nal'. The plural 'analyses' keeps it there, but a person who does it is an AN-a-lyst."
+    },
+    {
+      "id": "ws-energetic",
+      "word": "energetic",
+      "syllables": [
+        "en",
+        "er",
+        "get",
+        "ic"
+      ],
+      "stress": 2,
+      "note": "From EN-er-gy, by the -ic rule."
+    },
+    {
+      "id": "ws-activity",
+      "word": "activity",
+      "syllables": [
+        "ac",
+        "tiv",
+        "i",
+        "ty"
+      ],
+      "stress": 1,
+      "note": "The -ity rule: stress the syllable just before -ity. So AC-tive becomes ac-TIV-i-ty."
+    },
+    {
+      "id": "ws-community",
+      "word": "community",
+      "syllables": [
+        "com",
+        "mu",
+        "ni",
+        "ty"
+      ],
+      "stress": 1,
+      "note": "The -ity rule. The first syllable is weak: kuh-MYOO-nuh-tee."
+    },
+    {
+      "id": "ws-opportunity",
+      "word": "opportunity",
+      "syllables": [
+        "op",
+        "por",
+        "tu",
+        "ni",
+        "ty"
+      ],
+      "stress": 2,
+      "note": "Five syllables with the stress on the third, just before -ity."
+    },
+    {
+      "id": "ws-university",
+      "word": "university",
+      "syllables": [
+        "u",
+        "ni",
+        "ver",
+        "si",
+        "ty"
+      ],
+      "stress": 2,
+      "note": "The -ity rule: the stress is on 'ver', not on the first syllable."
+    },
+    {
+      "id": "ws-responsible",
+      "word": "responsible",
+      "syllables": [
+        "re",
+        "spon",
+        "si",
+        "ble"
+      ],
+      "stress": 1,
+      "note": "Stress 'spon'. The noun moves the stress: re-spon-si-BIL-i-ty."
+    },
+    {
+      "id": "ws-responsibility",
+      "word": "responsibility",
+      "syllables": [
+        "re",
+        "spon",
+        "si",
+        "bil",
+        "i",
+        "ty"
+      ],
+      "stress": 3,
+      "note": "All words ending in -ability or -ibility stress 'bil': pos-si-BIL-i-ty, a-vail-a-BIL-i-ty."
+    },
+    {
+      "id": "ws-personal",
+      "word": "personal",
+      "syllables": [
+        "per",
+        "son",
+        "al"
+      ],
+      "stress": 0,
+      "note": "First-syllable stress, like PER-son. Compare per-son-AL-i-ty."
+    },
+    {
+      "id": "ws-personality",
+      "word": "personality",
+      "syllables": [
+        "per",
+        "son",
+        "al",
+        "i",
+        "ty"
+      ],
+      "stress": 2,
+      "note": "The -ity rule moves the stress from PER-son-al to the syllable before the ending."
+    },
+    {
+      "id": "ws-nationality",
+      "word": "nationality",
+      "syllables": [
+        "na",
+        "tion",
+        "al",
+        "i",
+        "ty"
+      ],
+      "stress": 2,
+      "note": "The -ity rule. Compare NA-tion and NA-tion-al, which are stressed at the front."
+    },
+    {
+      "id": "ws-popularity",
+      "word": "popularity",
+      "syllables": [
+        "pop",
+        "u",
+        "lar",
+        "i",
+        "ty"
+      ],
+      "stress": 2,
+      "note": "From POP-u-lar, with the stress moved to the syllable before -ity."
+    },
+    {
+      "id": "ws-electricity",
+      "word": "electricity",
+      "syllables": [
+        "e",
+        "lec",
+        "tric",
+        "i",
+        "ty"
+      ],
+      "stress": 2,
+      "note": "The -ity rule. Compare e-LEC-tric and e-LEC-tri-cal."
+    },
+    {
+      "id": "ws-variety",
+      "word": "variety",
+      "syllables": [
+        "va",
+        "ri",
+        "e",
+        "ty"
+      ],
+      "stress": 1,
+      "note": "The family shifts: VAR-y, VAR-i-ous, va-RI-e-ty. The stressed syllable sounds like 'rye'."
+    },
+    {
+      "id": "ws-sustainable",
+      "word": "sustainable",
+      "syllables": [
+        "sus",
+        "tain",
+        "a",
+        "ble"
+      ],
+      "stress": 1,
+      "note": "From the verb sus-TAIN. Here the ending -able leaves the stress where it is."
+    },
+    {
+      "id": "ws-sustainability",
+      "word": "sustainability",
+      "syllables": [
+        "sus",
+        "tain",
+        "a",
+        "bil",
+        "i",
+        "ty"
+      ],
+      "stress": 3,
+      "note": "Six syllables. The main stress moves to 'bil', as in every word ending in -ability."
+    },
+    {
+      "id": "ws-industry",
+      "word": "industry",
+      "syllables": [
+        "in",
+        "dus",
+        "try"
+      ],
+      "stress": 0,
+      "note": "Stress the first syllable, not 'dus'. The adjective is different: in-DUS-tri-al."
+    },
+    {
+      "id": "ws-industrial",
+      "word": "industrial",
+      "syllables": [
+        "in",
+        "dus",
+        "tri",
+        "al"
+      ],
+      "stress": 1,
+      "note": "Endings such as -ial, -ian and -ious pull the stress to the syllable before them."
+    },
+    {
+      "id": "ws-environment",
+      "word": "environment",
+      "syllables": [
+        "en",
+        "vi",
+        "ron",
+        "ment"
+      ],
+      "stress": 1,
+      "note": "Stress 'vi', which sounds like 'vy'. The third syllable is weak: in-VY-run-munt. The adjective moves the main stress: en-vi-ron-MEN-tal."
+    },
+    {
+      "id": "ws-environmental",
+      "word": "environmental",
+      "syllables": [
+        "en",
+        "vi",
+        "ron",
+        "men",
+        "tal"
+      ],
+      "stress": 3,
+      "note": "The main stress moves to 'men', with a lighter beat on 'vi'."
+    },
+    {
+      "id": "ws-financial",
+      "word": "financial",
+      "syllables": [
+        "fi",
+        "nan",
+        "cial"
+      ],
+      "stress": 1,
+      "note": "The -ial ending puts the stress on 'nan'. The noun is usually FI-nance in British English."
+    },
+    {
+      "id": "ws-benefit",
+      "word": "benefit",
+      "syllables": [
+        "ben",
+        "e",
+        "fit"
+      ],
+      "stress": 0,
+      "note": "First-syllable stress for both the noun and the verb. The adjective moves it: ben-e-FI-cial."
+    },
+    {
+      "id": "ws-beneficial",
+      "word": "beneficial",
+      "syllables": [
+        "ben",
+        "e",
+        "fi",
+        "cial"
+      ],
+      "stress": 2,
+      "note": "The -ial ending moves the stress from BEN-e-fit to ben-e-FI-cial."
+    },
+    {
+      "id": "ws-advertise",
+      "word": "advertise",
+      "syllables": [
+        "ad",
+        "ver",
+        "tise"
+      ],
+      "stress": 0,
+      "note": "First-syllable stress, with a long final syllable that sounds like 'ties'. Compare the British noun: ad-VER-tise-ment."
+    },
+    {
+      "id": "ws-advertisement",
+      "word": "advertisement",
+      "syllables": [
+        "ad",
+        "ver",
+        "tise",
+        "ment"
+      ],
+      "stress": 1,
+      "note": "Unusually, -ment shifts the stress here: British English stresses 'ver' and shortens the third syllable (ud-VUR-tiss-munt). The short forms 'advert' (AD-vert) and 'ad' are common in speech."
+    },
+    {
+      "id": "ws-prefer",
+      "word": "prefer",
+      "syllables": [
+        "pre",
+        "fer"
+      ],
+      "stress": 1,
+      "note": "Stress the second syllable, and keep it there in pre-FERRED. The noun moves it to the front: PREF-er-ence."
+    },
+    {
+      "id": "ws-preference",
+      "word": "preference",
+      "syllables": [
+        "pref",
+        "er",
+        "ence"
+      ],
+      "stress": 0,
+      "note": "The stress moves to the front, and the word is often said in two beats: PREF-runce. 'Preferable' follows it: PREF-ruh-bl."
+    },
+    {
+      "id": "ws-compare",
+      "word": "compare",
+      "syllables": [
+        "com",
+        "pare"
+      ],
+      "stress": 1,
+      "note": "Stress the second syllable. The noun keeps it: com-PAR-i-son."
+    },
+    {
+      "id": "ws-comparable",
+      "word": "comparable",
+      "syllables": [
+        "com",
+        "pa",
+        "ra",
+        "ble"
+      ],
+      "stress": 0,
+      "note": "A surprise in the family: com-PARE and com-PAR-i-son, but traditionally COM-pa-ra-ble, often said as KOM-pruh-bl."
+    },
+    {
+      "id": "ws-maintenance",
+      "word": "maintenance",
+      "syllables": [
+        "main",
+        "te",
+        "nance"
+      ],
+      "stress": 0,
+      "note": "From the verb main-TAIN: the stress moves to the front and the spelling changes too."
+    }
+  ],
+  "shadowing": [
+    {
+      "id": "shadow-01",
+      "text": "I usually get up at about seven, have a quick breakfast and catch the bus to work.",
+      "marked": "I USUALLY get UP at about SEVEN, / have a QUICK BREAKFAST / and CATCH the BUS to WORK.",
+      "focus": "Sentence stress: the beat falls on the words that carry the meaning; 'at about', 'have a', 'and', 'the' and 'to' stay light"
+    },
+    {
+      "id": "shadow-02",
+      "text": "My flat is on the third floor of a modern block near the river.",
+      "marked": "My FLAT is on the THIRD FLOOR / of a MODERN BLOCK / near the RIVER.",
+      "focus": "Sentence stress: say 'is on the' and 'of a' quickly and lightly"
+    },
+    {
+      "id": "shadow-03",
+      "text": "The best thing about my job is that I meet new people every single day.",
+      "marked": "The BEST thing about my JOB / is that I MEET NEW PEOPLE / EVERY SINGLE DAY.",
+      "focus": "Sentence stress: three even beats on 'every single day'"
+    },
+    {
+      "id": "shadow-04",
+      "text": "I started learning English at primary school, when I was about eight.",
+      "marked": "I STARTED LEARNING ENGLISH at PRIMARY SCHOOL, / when I was about EIGHT.",
+      "focus": "Sentence stress: stress the facts and glide over 'when I was about'"
+    },
+    {
+      "id": "shadow-05",
+      "text": "Lots of people my age spend far too much time staring at their phones.",
+      "marked": "LOTS of PEOPLE my AGE / spend FAR too MUCH TIME / STARING at their PHONES.",
+      "focus": "Sentence stress: lean on 'far' and 'much' to show how strongly you feel"
+    },
+    {
+      "id": "shadow-06",
+      "text": "It rained almost every day, but we still had a wonderful holiday.",
+      "marked": "It RAINED ALMOST EVERY DAY, / but we STILL had a WONDERFUL HOLIDAY.",
+      "focus": "Sentence stress: 'still' and 'wonderful' carry the feeling"
+    },
+    {
+      "id": "shadow-07",
+      "text": "I think children learn more from playing outside than from watching screens.",
+      "marked": "I THINK CHILDREN LEARN MORE / from PLAYING OUTSIDE / than from WATCHING SCREENS.",
+      "focus": "Sentence stress: weak 'from' and 'than' between the strong beats"
+    },
+    {
+      "id": "shadow-08",
+      "text": "She taught me how to bake bread, repair a bicycle and grow tomatoes.",
+      "marked": "She TAUGHT me how to BAKE BREAD, / REPAIR a BICYCLE / and GROW TOMATOES.",
+      "focus": "Sentence stress: two beats in each pair, verb then noun"
+    },
+    {
+      "id": "shadow-09",
+      "text": "I'd like to go to Japan for a couple of weeks.",
+      "marked": "I'd LIKE to GO to JAPAN / for a COUPLE of WEEKS.",
+      "focus": "Weak forms: the vowels in 'to', 'for', 'a' and 'of' shrink to a quick 'uh' sound"
+    },
+    {
+      "id": "shadow-10",
+      "text": "There are a lot of parks in my city, and some of them are huge.",
+      "marked": "There are a LOT of PARKS in my CITY, / and SOME of them are HUGE.",
+      "focus": "Weak forms: 'there are a', 'of', 'and' and 'them are' stay small"
+    },
+    {
+      "id": "shadow-11",
+      "text": "I was going to study medicine, but I changed my mind at the last minute.",
+      "marked": "I was GOING to STUDY MEDICINE, / but I CHANGED my MIND / at the LAST MINUTE.",
+      "focus": "Weak forms: 'was', 'to', 'but' and 'at the' are quick and quiet"
+    },
+    {
+      "id": "shadow-12",
+      "text": "We can walk from our house to the beach in about ten minutes.",
+      "marked": "We can WALK from our HOUSE to the BEACH / in about TEN MINUTES.",
+      "focus": "Weak forms: 'can' sounds like 'kun'; 'from our' and 'to the' are light"
+    },
+    {
+      "id": "shadow-13",
+      "text": "I should have started earlier, but for the last month I've been practising for an hour a day.",
+      "marked": "I SHOULD have STARTED EARLIER, / but for the LAST MONTH / I've been PRACTISING for an HOUR a DAY.",
+      "focus": "Weak forms: 'should have' sounds like 'should've'; 'for the', 'been', 'for an' and 'a' are weak"
+    },
+    {
+      "id": "shadow-14",
+      "text": "It was one of the best days of my life.",
+      "marked": "It was ONE of the BEST DAYS of my LIFE.",
+      "focus": "Weak forms: 'was' and both examples of 'of' are reduced"
+    },
+    {
+      "id": "shadow-15",
+      "text": "First of all, I think it's a great idea.",
+      "marked": "FIRST of ALL, / I THINK it's a GREAT IDEA.",
+      "focus": "Linking: 'first_of_all', 'think_it's_a', 'great_idea'"
+    },
+    {
+      "id": "shadow-16",
+      "text": "It's an hour and a half away, so I only go once a month.",
+      "marked": "It's an HOUR and a HALF AWAY, / so I ONLY GO ONCE a MONTH.",
+      "focus": "Linking: 'it's_an_hour_and_a_half_away', 'once_a'"
+    },
+    {
+      "id": "shadow-17",
+      "text": "We ended up eating outside in the garden.",
+      "marked": "We ENDED UP EATING OUTSIDE / in the GARDEN.",
+      "focus": "Linking: 'ended_up_eating_outside' flows as one phrase"
+    },
+    {
+      "id": "shadow-18",
+      "text": "I'm not at all keen on it, I'm afraid.",
+      "marked": "I'm NOT at ALL KEEN on it, / I'm AFRAID.",
+      "focus": "Linking: 'not_at_all', 'keen_on_it', 'I'm_afraid'"
+    },
+    {
+      "id": "shadow-19",
+      "text": "As a matter of fact, I've just taken up yoga.",
+      "marked": "As a MATTER of FACT, / I've JUST TAKEN UP YOGA.",
+      "focus": "Linking: 'as_a', 'matter_of', 'taken_up'"
+    },
+    {
+      "id": "shadow-20",
+      "text": "I go out with a few of my old friends every other weekend.",
+      "marked": "I GO OUT with a FEW of my OLD FRIENDS / EVERY OTHER WEEKEND.",
+      "focus": "Linking: 'go_out', 'few_of', 'my_old', 'every_other'"
+    },
+    {
+      "id": "shadow-21",
+      "text": "The town where I grew up is quite small, but it has a lovely old market in the centre.",
+      "marked": "The TOWN where I GREW UP / is QUITE SMALL, / but it has a LOVELY OLD MARKET / in the CENTRE.",
+      "focus": "Chunking: one idea per chunk, with a slight pause at each slash"
+    },
+    {
+      "id": "shadow-22",
+      "text": "When I was a child, we used to spend every summer at my grandparents' farm.",
+      "marked": "When I was a CHILD, / we USED to SPEND EVERY SUMMER / at my GRANDPARENTS' FARM.",
+      "focus": "Chunking: pause after the time clause, then once more before the place phrase"
+    },
+    {
+      "id": "shadow-23",
+      "text": "The person I'd like to describe is my uncle, who runs a small bakery in the old part of the city.",
+      "marked": "The PERSON I'd LIKE to DESCRIBE / is my UNCLE, / who RUNS a SMALL BAKERY / in the OLD PART of the CITY.",
+      "focus": "Chunking: pause before 'who' and before 'in', never inside a phrase such as 'a small bakery'"
+    },
+    {
+      "id": "shadow-24",
+      "text": "As far as I know, most people in my country still prefer to shop at local markets.",
+      "marked": "As FAR as I KNOW, / MOST PEOPLE in my COUNTRY / STILL PREFER to SHOP / at LOCAL MARKETS.",
+      "focus": "Chunking: a pause after the opening phrase buys you thinking time"
+    },
+    {
+      "id": "shadow-25",
+      "text": "One reason is that flats in the city centre are expensive, so young families tend to move to the suburbs.",
+      "marked": "ONE REASON / is that FLATS in the CITY CENTRE are EXPENSIVE, / so YOUNG FAMILIES / TEND to MOVE to the SUBURBS.",
+      "focus": "Chunking: split a long Part 3 answer into reason, then result"
+    },
+    {
+      "id": "shadow-26",
+      "text": "What surprised me most, to be honest, was how friendly everyone was.",
+      "marked": "What SURPRISED me MOST, / to be HONEST, / was how FRIENDLY EVERYONE was.",
+      "focus": "Chunking: set off 'to be honest' with a short pause on each side"
+    },
+    {
+      "id": "shadow-27",
+      "text": "After I finish my degree, I'm hoping to work abroad for a year or two before I settle down.",
+      "marked": "After I FINISH my DEGREE, / I'm HOPING to WORK ABROAD / for a YEAR or TWO / before I SETTLE DOWN.",
+      "focus": "Chunking: four short groups are easier to say than one long rush"
+    },
+    {
+      "id": "shadow-28",
+      "text": "I enjoy reading in the morning, not in the evening, because by then I'm too tired.",
+      "marked": "I enjoy reading in the MORNING, / not in the EVENING, / because by THEN I'm too TIRED.",
+      "focus": "Contrastive stress: 'morning' against 'evening' (capitals here mark only the words you push hardest)"
+    },
+    {
+      "id": "shadow-29",
+      "text": "My sister loves team sports, whereas I'd rather exercise on my own.",
+      "marked": "My SISTER loves TEAM sports, / whereas I'D rather exercise on my OWN.",
+      "focus": "Contrastive stress: 'sister' against 'I', and 'team' against 'own'"
+    },
+    {
+      "id": "shadow-30",
+      "text": "It's not that I dislike my job, it's just that the hours are too long.",
+      "marked": "It's NOT that I DISLIKE my job, / it's just that the HOURS are too LONG.",
+      "focus": "Contrastive stress: 'not' and 'dislike' against 'hours' and 'long'"
+    },
+    {
+      "id": "shadow-31",
+      "text": "People used to write letters, but now they just send a quick message.",
+      "marked": "People USED to write LETTERS, / but NOW they just send a quick MESSAGE.",
+      "focus": "Contrastive stress: 'used' against 'now', and 'letters' against 'message'"
+    },
+    {
+      "id": "shadow-32",
+      "text": "Actually, it was my grandmother who taught me to swim, not my parents.",
+      "marked": "ACTUALLY, / it was my GRANDMOTHER who taught me to swim, / not my PARENTS.",
+      "focus": "Contrastive stress: 'grandmother' corrects the idea of 'parents'"
+    },
+    {
+      "id": "shadow-33",
+      "text": "Some people think money is the main motivation, but I'd say job satisfaction matters more.",
+      "marked": "SOME people think MONEY is the main motivation, / but I'D say JOB SATISFACTION matters MORE.",
+      "focus": "Contrastive stress: 'some' against 'I', and 'money' against 'job satisfaction'"
+    },
+    {
+      "id": "shadow-34",
+      "text": "In my free time I like hiking, swimming, cooking and playing chess.",
+      "marked": "In my FREE TIME / I like HIKING, / SWIMMING, / COOKING / and PLAYING CHESS.",
+      "focus": "Rising intonation: rise on each item in the list, then fall on the last one"
+    },
+    {
+      "id": "shadow-35",
+      "text": "Sorry, could you say that again, please?",
+      "marked": "SORRY, / could you SAY that AGAIN, please?",
+      "focus": "Rising intonation: the voice goes up at the end of a polite request"
+    },
+    {
+      "id": "shadow-36",
+      "text": "Do you mean in my country, or in general?",
+      "marked": "Do you MEAN in MY COUNTRY, / or in GENERAL?",
+      "focus": "Rising intonation: rise on the first choice, then fall on the second"
+    },
+    {
+      "id": "shadow-37",
+      "text": "If I had the chance, I'd definitely learn another language.",
+      "marked": "If I had the CHANCE, / I'd DEFINITELY LEARN ANOTHER LANGUAGE.",
+      "focus": "Rising intonation: rise on 'chance' to show that more is coming, then fall on 'language'"
+    },
+    {
+      "id": "shadow-38",
+      "text": "That's a difficult question, but on the whole I think it's a positive change.",
+      "marked": "THAT'S a DIFFICULT QUESTION, / but on the WHOLE / I THINK it's a POSITIVE CHANGE.",
+      "focus": "Falling intonation: drop firmly on 'change' to sound sure of your view"
+    },
+    {
+      "id": "shadow-39",
+      "text": "No, not really. I've never been very interested in fashion.",
+      "marked": "NO, / NOT REALLY. / I've NEVER been VERY INTERESTED in FASHION.",
+      "focus": "Falling intonation: fall on 'really' and again on 'fashion'"
+    },
+    {
+      "id": "shadow-40",
+      "text": "So overall, I'd say it was the most memorable journey I've ever made.",
+      "marked": "So OVERALL, / I'd SAY it was the MOST MEMORABLE JOURNEY / I've EVER MADE.",
+      "focus": "Falling intonation: a clear fall on 'made' tells the examiner you have finished"
+    }
+  ]
+}

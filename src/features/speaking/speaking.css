@@ -1,0 +1,45 @@
+/*
+ * Speaking feature styles that utilities cannot express: the examiner's talking bars, the cue card's paper edge,
+ * the beat bounce on word-stress chips and the mic level halo. Tokens only; the global reduced-motion switch
+ * freezes every animation on its resting shape.
+ */
+@keyframes c9-sp-bounce {
+  0%, 100% { transform: scaleY(0.45); }
+  50% { transform: scaleY(1); }
+}
+.c9-sp-bar {
+  transform-origin: bottom;
+  animation: c9-sp-bounce 0.7s ease-in-out infinite;
+}
+
+/* Mic level: a soft halo that grows with --level (0..1), set from JS on the element. */
+.c9-sp-level {
+  --level: 0;
+  box-shadow: 0 0 0 calc(var(--level) * 22px) color-mix(in oklab, var(--skill) 22%, transparent);
+  transition: box-shadow 90ms linear;
+}
+.c9-sp-meter {
+  --level: 0;
+  transform-origin: left;
+  transform: scaleX(max(0.04, var(--level)));
+  transition: transform 90ms linear;
+}
+
+/* Paper task card: faint ruled lines and a folded corner. */
+.c9-sp-paper {
+  background-image: repeating-linear-gradient(180deg, transparent 0 31px, color-mix(in oklab, var(--line) 70%, transparent) 31px 32px);
+  background-position: 0 14px;
+}
+.c9-sp-fold {
+  background: linear-gradient(225deg, var(--bg) 0 50%, var(--surface-3) 50% 100%);
+  box-shadow: -2px 2px 4px rgb(0 0 0 / 0.06);
+}
+
+@keyframes c9-sp-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(3px); }
+}
+.c9-sp-shake { animation: c9-sp-shake 0.4s ease-in-out; }

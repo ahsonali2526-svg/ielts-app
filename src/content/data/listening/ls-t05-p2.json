@@ -1,0 +1,212 @@
+{
+  "kind": "listening",
+  "id": "ls-t05-p2",
+  "test": 5,
+  "part": 2,
+  "title": "Finding your way round Kestlemouth Maritime Museum",
+  "blurb": "A volunteer guide talks visitors through the ground floor of a harbourside museum, then explains the building's past, its lifeboat, the tickets and a request for help.",
+  "topic": "history",
+  "scenario": "You will hear a volunteer guide welcoming a group of visitors to a maritime museum and explaining the layout of the ground floor.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Owen Penhallow",
+      "role": "Volunteer guide at the maritime museum",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone, and welcome to Kestlemouth Maritime Museum. My name's Owen, and I'm one of the volunteer guides here. Before you set off, I'm going to take a few minutes to explain how the ground floor is laid out, because people do tend to get a bit lost, and then I'll finish with some practical information. So, if you look at the plan in your leaflet, you'll see that we're standing in the entrance hall, just inside the main doors from Quay Street."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, bags first. We ask you to leave anything bigger than a handbag in a locker, and most visitors expect to find the lockers next to reception, here on our right. In fact, they're on the other side of the hall. If you walk past the shop on your left and keep going to the end, the small room in the corner is where they are. They take a one-pound coin, which you get back. The room in the opposite corner, beyond reception, is the toilets."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, straight ahead of us is the Main Hall, with our lifeboat in the middle, which I'll come back to. Two long corridors lead off the hall, one on each side. If you go into the hall and turn left, you'll be in the Ropewalk, and I'll explain that name in a minute too. The first door on your right along there, on the harbour side, takes you into the Navigation Gallery, which is full of compasses, telescopes and beautiful hand-drawn sea charts."
+    },
+    {
+      "speaker": "A",
+      "text": "The room directly opposite the gallery is closed at the moment while we repair the floor, so you'll find that door locked until the spring. Then, if you carry on to the very end of the Ropewalk, you'll come to two corner rooms. People tend to assume the one on the right, overlooking the water, is the boatbuilding workshop, because of the view, but that's actually our archive store, and it's staff only."
+    },
+    {
+      "speaker": "A",
+      "text": "The workshop is the other one, at the end on your left. Our volunteers are rebuilding an old wooden fishing boat in there, and you're very welcome to watch them from behind the rope. They're always happy to stop and chat, too."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, the other side of the building. Come back through the Main Hall and keep going straight across into the Customs Corridor. The first room on your left is the café. It has huge windows looking out over the harbour, so it's a lovely spot for lunch, and they do a very good fish soup, I'm told."
+    },
+    {
+      "speaker": "A",
+      "text": "Directly opposite the café, across the corridor, is the children's play area, with a climbing frame shaped like the deck of a ship and a big box of dressing-up clothes. It used to be right at the far end on that side, but parents told us it was too far from the coffee, so we moved it, and that end room is now our first-aid room."
+    },
+    {
+      "speaker": "A",
+      "text": "And at the very end of the Customs Corridor, in the corner on the harbour side, you'll find our cinema. It only seats about thirty people, but it shows a twelve-minute film about the history of the port every half an hour, and to be honest, it's a good place to start your visit."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, moving on to the history of the building itself. Most people assume it began life as a warehouse, since it's right on the quay, but in fact it was built in 1824 as a rope works. Sailing ships needed huge quantities of rope, and the yarns were stretched out and twisted together along that long corridor on your left, which is why we call it the Ropewalk. The customs officers didn't arrive until the 1870s, when they took over the other wing as offices, hence the Customs Corridor."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the lifeboat. Until the nineteen-nineties, the Main Hall was an open yard, and when it was covered with a glass roof, the lifeboat was lowered in by crane just before the roof went on. So whenever visitors ask how we squeezed her through the doors, the honest answer is that we didn't. She was launched in 1908 and saved more than a hundred lives."
+    },
+    {
+      "speaker": "A",
+      "text": "A lot of people assume she had an engine, but she never did: she was rowed by a crew of twelve, or sailed when the wind was right. And although our volunteers in the workshop would have loved the job, she was restored long before the workshop existed, by a specialist boatyard further up the coast."
+    },
+    {
+      "speaker": "A",
+      "text": "Moving on to your tickets. Please don't throw them away when you leave, because each one is valid for twelve months from today, so you can come back as often as you like. What the ticket doesn't cover is the special exhibition on the first floor, which you reach by the stairs and lifts at the back of the Main Hall. That's an extra £4, payable at reception."
+    },
+    {
+      "speaker": "A",
+      "text": "Nobody will ask to see your ticket as you go round the galleries, but you will need it if you pop outside and want to come back in."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, a request. People very kindly offer us old photographs of the harbour all the time, but our stores are completely full, so we've had to stop accepting them for now. And last year a lot of visitors helped us put names to the faces in our photo archive, but that project has finished. What we'd really love at the moment is people's memories."
+    },
+    {
+      "speaker": "A",
+      "text": "If you, or anyone in your family, worked on the docks or on the fishing boats, our oral history team would like to record a conversation with you about it. Just leave your name and number at reception. Right, that's everything from me. Enjoy your visit, and do come and find me in the Main Hall if you have any questions."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-J, for each place.",
+      "map": {
+        "height": 76,
+        "features": [
+          { "kind": "river", "points": [[0, 3.5], [100, 3.5]], "width": 7, "label": "Harbour" },
+          { "kind": "road", "points": [[0, 72], [100, 72]], "label": "Quay Street" },
+          { "kind": "path", "points": [[37, 28.5], [6, 28.5]], "label": "Ropewalk" },
+          { "kind": "path", "points": [[63, 28.5], [94, 28.5]], "label": "Customs Corridor" },
+          { "kind": "area", "fill": "plaza", "x": 38, "y": 21, "w": 24, "h": 23, "label": "Main Hall" },
+          { "kind": "building", "x": 41, "y": 10.5, "w": 18, "h": 7, "label": "Stairs and lifts" },
+          { "kind": "building", "x": 6, "y": 10, "w": 13, "h": 12, "letter": "A" },
+          { "kind": "building", "x": 21, "y": 10, "w": 13, "h": 12, "letter": "B" },
+          { "kind": "building", "x": 66, "y": 10, "w": 13, "h": 12, "letter": "C" },
+          { "kind": "building", "x": 81, "y": 10, "w": 13, "h": 12, "letter": "D" },
+          { "kind": "building", "x": 6, "y": 34, "w": 13, "h": 10, "letter": "E" },
+          { "kind": "building", "x": 21, "y": 34, "w": 13, "h": 10, "letter": "F" },
+          { "kind": "building", "x": 66, "y": 34, "w": 13, "h": 10, "letter": "G" },
+          { "kind": "building", "x": 81, "y": 34, "w": 13, "h": 10, "letter": "H" },
+          { "kind": "building", "x": 6, "y": 47, "w": 13, "h": 10, "letter": "I" },
+          { "kind": "building", "x": 27, "y": 47, "w": 16, "h": 10, "label": "Shop" },
+          { "kind": "building", "x": 57, "y": 47, "w": 16, "h": 10, "label": "Reception" },
+          { "kind": "building", "x": 81, "y": 47, "w": 13, "h": 10, "letter": "J" },
+          { "kind": "point", "icon": "entrance", "x": 50, "y": 67, "label": "Main entrance" },
+          { "kind": "you-are-here", "x": 50, "y": 60.5 }
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Lockers",
+          "answer": ["I"],
+          "explanation": "Owen says most visitors expect the lockers 'next to reception', but they are 'on the other side of the hall'. Walking past the shop on your left to the end brings you to the small corner room, I. J is the trap: it is the room next to reception on the right, where people expect the lockers to be, but Owen says that corner room, 'beyond reception', is the toilets.",
+          "evidence": "If you walk past the shop on your left and keep going to the end, the small room in the corner is where they are."
+        },
+        {
+          "n": 2,
+          "prompt": "Navigation Gallery",
+          "answer": ["B"],
+          "explanation": "From the entrance you walk into the Main Hall and turn left, which puts you in the Ropewalk. The first door on your right, 'on the harbour side', is B. The room opposite it, F, is the distractor: Owen says it is closed while the floor is repaired.",
+          "evidence": "The first door on your right along there, on the harbour side, takes you into the Navigation Gallery"
+        },
+        {
+          "n": 3,
+          "prompt": "Boatbuilding workshop",
+          "answer": ["E"],
+          "explanation": "There are two corner rooms at the end of the Ropewalk. The one on the right, overlooking the water (A), is the trap: people assume it is the workshop because of the view, but it is the archive store. The workshop is 'the other one, at the end on your left', which is E.",
+          "evidence": "The workshop is the other one, at the end on your left."
+        },
+        {
+          "n": 4,
+          "prompt": "Café",
+          "answer": ["C"],
+          "explanation": "Going back across the Main Hall takes you into the Customs Corridor, and the first room on your left is the café, C. The 'huge windows looking out over the harbour' confirm that it is on the harbour side, not the street side where G is.",
+          "evidence": "The first room on your left is the café."
+        },
+        {
+          "n": 5,
+          "prompt": "Children's play area",
+          "answer": ["G"],
+          "explanation": "'Directly opposite the café, across the corridor' is the first room on the street side of the Customs Corridor, G. H is tempting because the play area 'used to be right at the far end on that side', but it has moved, and that end room is now the first-aid room.",
+          "evidence": "Directly opposite the café, across the corridor, is the children's play area"
+        },
+        {
+          "n": 6,
+          "prompt": "Cinema",
+          "answer": ["D"],
+          "explanation": "The cinema is 'at the very end of the Customs Corridor, in the corner on the harbour side', which is D. The other end room, H, has just been described as the first-aid room, so the words 'harbour side' are what separate the two corners.",
+          "evidence": "in the corner on the harbour side, you'll find our cinema"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "What was the museum building first used for?",
+          "choices": [
+            "offices for customs officers",
+            "a factory making rope for ships",
+            "a warehouse for goods arriving by sea"
+          ],
+          "answer": ["B"],
+          "explanation": "The words 'in fact' signal the real answer: the building 'was built in 1824 as a rope works', a factory making rope for sailing ships. A warehouse (C) is only what 'most people assume', and the customs officers (A) did not arrive until the 1870s, so offices were not its first use.",
+          "evidence": "in fact it was built in 1824 as a rope works"
+        },
+        {
+          "n": 8,
+          "prompt": "What does the guide say about the lifeboat in the Main Hall?",
+          "choices": [
+            "It was one of the first lifeboats to have an engine.",
+            "It was restored by volunteers in the museum's workshop.",
+            "It was placed in the hall before the roof was added."
+          ],
+          "answer": ["C"],
+          "explanation": "The hall was an open yard, and the lifeboat 'was lowered in by crane just before the roof went on', so it was in place before the hall had its roof. A is the opposite of what Owen says ('she never did' have an engine), and B is wrong because a specialist boatyard restored her 'long before the workshop existed'.",
+          "evidence": "the lifeboat was lowered in by crane just before the roof went on"
+        },
+        {
+          "n": 9,
+          "prompt": "What does the guide say about visitors' tickets?",
+          "choices": [
+            "They can be used again for a whole year.",
+            "They include entry to the special exhibition.",
+            "They must be shown at the door of each gallery."
+          ],
+          "answer": ["A"],
+          "explanation": "'Valid for twelve months' and 'come back as often as you like' are paraphrased as being usable again for a whole year. The special exhibition (B) is exactly what the ticket 'doesn't cover', and C contradicts 'Nobody will ask to see your ticket as you go round the galleries'.",
+          "evidence": "each one is valid for twelve months from today, so you can come back as often as you like"
+        },
+        {
+          "n": 10,
+          "prompt": "What would the museum like visitors to do at the moment?",
+          "choices": [
+            "donate old photographs of the harbour",
+            "be interviewed about work in the port",
+            "help to name people in old photographs"
+          ],
+          "answer": ["B"],
+          "explanation": "What the museum 'would really love at the moment' is memories: the oral history team wants to 'record a conversation' with anyone who worked on the docks or the fishing boats, in other words an interview about work in the port. Photographs (A) are no longer accepted because the stores are full, and the project to put names to faces (C) has finished.",
+          "evidence": "our oral history team would like to record a conversation with you about it"
+        }
+      ]
+    }
+  ]
+}

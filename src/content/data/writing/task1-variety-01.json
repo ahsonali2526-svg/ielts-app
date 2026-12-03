@@ -1,0 +1,305 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-variety-01",
+  "items": [
+    {
+      "id": "t1-variety-1",
+      "visualType": "bar",
+      "topic": "transport",
+      "title": "Average commuting time in six capital cities",
+      "prompt": "The chart below shows the average time that commuters in six capital cities took to travel from home to work in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Average one-way journey time to work in six capital cities, 2024",
+          "xLabel": "City",
+          "yLabel": "Average journey time (minutes)",
+          "unit": "minutes",
+          "categories": ["Brennor", "Doranth", "Ilvessa", "Marovia", "Pellandra", "Zorvik"],
+          "series": [
+            { "name": "Average one-way journey time", "values": [41, 58, 39, 47, 19, 26] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Doranth is a clear outlier at the top, three cities cluster between about 40 and 50 minutes, and two have much shorter commutes; the gap between the longest and shortest is well over half an hour.",
+        "keyFeatures": [
+          "Longest: Doranth at 58 minutes, close to an hour each way.",
+          "Middle group: Marovia 47, Brennor 41 and Ilvessa 39, only eight minutes apart.",
+          "Shortest: Zorvik 26 (a little over half of Marovia) and Pellandra 19 (roughly a third of Doranth)."
+        ],
+        "grouping": "Rank the cities instead of following the alphabetical order of the axis. Paragraph 3 covers the four cities with the longest journeys (Doranth and the middle cluster); paragraph 4 covers the two quickest, comparing each with a city from the first group."
+      },
+      "modelAnswer": "The bar chart indicates how long, on average, it took people in six national capitals to get from home to their place of work in 2024.\n\nAt first glance, the cities fell into three broad groups: Doranth on its own at the top, three capitals where the journey took roughly 40 to 50 minutes, and two where commuting was far quicker. The gap between the longest and the shortest average commute amounted to well over half an hour.\n\nCommuters in Doranth faced by far the longest trip, at 58 minutes, or close to an hour each way. Marovia came second with 47 minutes, 11 fewer than Doranth, while Brennor and Ilvessa were almost level at 41 and 39 minutes respectively. This meant that only eight minutes separated the three middle-ranking cities.\n\nAt the other end of the scale, the average commute in Zorvik took 26 minutes, only a little over half the Marovia figure. Pellandra recorded the shortest journeys of all: at just 19 minutes, its average was less than half that of Brennor and roughly a third of the time spent travelling in Doranth.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "the cities fell into three broad groups", "why": "With a single series there is no trend over time, so the overview groups the bars instead. This gives the big picture in rounded terms and saves the exact figures for the body." },
+        { "phrase": "Doranth on its own at the top", "why": "A compact way to signal an outlier. It tells the reader that Doranth is in a class of its own before any exact figures appear." },
+        { "phrase": "amounted to well over half an hour", "why": "The range (58 minus 19) is expressed as a natural time phrase rather than a bare number, and 'well over' is an accurate hedge for 39 minutes." },
+        { "phrase": "only eight minutes separated the three middle-ranking cities", "why": "Turns three close figures (47, 41 and 39) into one measured spread, which proves the 'middle group' claimed in the overview." },
+        { "phrase": "by far the longest trip, at 58 minutes, or close to an hour each way", "why": "'By far' marks the size of the lead, and the rephrasing with 'or' turns the figure into something the reader can picture while staying true to the one-way data." },
+        { "phrase": "almost level at 41 and 39 minutes respectively", "why": "'Almost level' compares two close bars, and 'respectively' matches the figures to the cities in order without repeating the names." },
+        { "phrase": "only a little over half the Marovia figure", "why": "A fraction comparison (26 against 47) varies the language after several plain figures. 'A little over' shows the writer has checked the arithmetic." },
+        { "phrase": "less than half that of Brennor and roughly a third of the time spent travelling in Doranth", "why": "Two different comparisons for the same city, each correctly hedged. 'That of' avoids repeating 'the average'." }
+      ],
+      "tips": [
+        "With only six figures and one series, the overview cannot describe change over time. Group the bars instead (the outlier at the top, the middle cluster, the two quick cities) and say how wide the range is.",
+        "Do not describe the cities in the order they appear on the axis, which is alphabetical here. Rank them, and mention every bar at least once: on a single-series chart, leaving one out looks careless.",
+        "Vary the way you compare: differences in minutes ('11 fewer'), fractions ('a little over half') and multiples ('roughly a third') stop the report from becoming a list of numbers.",
+        "Stick to what the chart measures, which is a one-way journey. Doubling the figures to estimate a daily total, or guessing why Doranth is slow, adds information that is not in the visual."
+      ]
+    },
+    {
+      "id": "t1-variety-2",
+      "visualType": "bar",
+      "topic": "energy",
+      "title": "Renewable energy share in five countries",
+      "prompt": "The chart below shows the percentage of total energy supply that came from renewable sources in five countries in 2005, 2015 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Renewable energy as a share of total energy supply, 2005, 2015 and 2025",
+          "xLabel": "Country",
+          "yLabel": "Share of total energy supply",
+          "unit": "%",
+          "categories": ["Country A", "Country B", "Country C", "Country D", "Country E"],
+          "series": [
+            { "name": "2005", "values": [31, 6, 12, 22, 3] },
+            { "name": "2015", "values": [38, 19, 15, 20, 9] },
+            { "name": "2025", "values": [44, 47, 17, 18, 26] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Renewable shares rose in four countries and fell only in D; B climbed from near the bottom to overtake A for first place.",
+        "keyFeatures": [
+          "2005: A leads with 31%, followed by D (22%), C (12%), B (6%) and E (3%).",
+          "A rises steadily to 44% but is overtaken by B, which goes from 6% to 19% and then 47%, growing fastest after 2015.",
+          "E climbs from 3% to 26%, passing both C and D.",
+          "C grows slowly (12% to 17%); D is the only country to decline (22%, 20%, 18%)."
+        ],
+        "grouping": "Organise by country, not by year. Paragraph 3 sets out the 2005 ranking and follows the two leaders, A and B, to the crossover; paragraph 4 covers E, C and D, ending with D as the exception."
+      },
+      "modelAnswer": "Presented in the bar chart is the share of total energy supply that five countries obtained from renewable sources at ten-year intervals between 2005 and 2025.\n\nOverall, renewables became more important in four of the five nations, Country D being the only exception. The most dramatic change took place in Country B, which went from one of the lowest shares to the highest, overtaking the long-standing leader, Country A.\n\nIn 2005, Country A was well ahead of the others, with almost a third of its energy (31%) coming from renewables, followed by Country D at 22%. The figures for Countries C, B and E were far lower, at 12%, 6% and 3% respectively. Country A then raised its share steadily to 44%, but by 2025 it had been overtaken by Country B, whose share had risen almost eightfold to 47%, with most of that growth occurring after 2015.\n\nCountry E also made rapid progress, climbing from 3% to 26% and moving above both C and D. Growth in Country C was modest, at five percentage points over twenty years. Meanwhile, Country D was alone in going against the trend: its share slipped from 22% to 20% and then to 18%.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "Presented in the bar chart is the share of total energy supply", "why": "An inverted opening (participle first, subject last) paraphrases the rubric without starting with the usual 'The chart shows'." },
+        { "phrase": "Country D being the only exception", "why": "An absolute phrase attaches the exception to the main trend in one sentence, which is exactly what a strong overview needs." },
+        { "phrase": "went from one of the lowest shares to the highest, overtaking the long-standing leader", "why": "Describes the crossover in words, with no figures, so the overview stays general and the numbers are saved for the body." },
+        { "phrase": "almost a third of its energy (31%)", "why": "A fraction followed by the exact figure in brackets gives the reader both the approximate picture and the precise data." },
+        { "phrase": "had risen almost eightfold to 47%", "why": "A multiple (6% to 47%) highlights the scale of growth more vividly than another 'increased to'. The past perfect fits 'by 2025'." },
+        { "phrase": "with most of that growth occurring after 2015", "why": "Uses the middle year to describe the shape of the change (13 points, then 28) without listing every figure." },
+        { "phrase": "at five percentage points over twenty years", "why": "'Percentage points' is the correct term for the difference between two percentages (12% to 17%); '5%' would be wrong." },
+        { "phrase": "was alone in going against the trend", "why": "Links back to the exception named in the overview without judging the fall as good or bad, and the colon then introduces the evidence." }
+      ],
+      "tips": [
+        "With three years for each country, decide early whether to organise by country or by year. Starting with the 2005 ranking and then following each country to 2025 makes the crossover between A and B easy to show.",
+        "Write 'percentage points' for the gap between two percentages: a rise from 12% to 17% is five percentage points, not 5%.",
+        "Name the exception in the overview. A country that goes against the general rise, like Country D here, is a main feature, not a minor detail.",
+        "Use the middle year to describe how a change happened (B grew faster after 2015), but do not feel obliged to quote all fifteen figures."
+      ]
+    },
+    {
+      "id": "t1-variety-3",
+      "visualType": "bar",
+      "topic": "work",
+      "title": "Employment by sector in four countries",
+      "prompt": "The chart below shows the percentage of workers employed in agriculture, industry and services in four countries in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Employment by sector in four countries, 2023",
+          "xLabel": "Country",
+          "yLabel": "Share of total employment",
+          "unit": "%",
+          "stacked": true,
+          "categories": ["Country A", "Country B", "Country C", "Country D"],
+          "series": [
+            { "name": "Agriculture", "values": [52, 24, 9, 2] },
+            { "name": "Industry", "values": [18, 31, 38, 19] },
+            { "name": "Services", "values": [30, 45, 53, 79] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "From A to D the agricultural share shrinks and the service share grows; services lead in B, C and D, agriculture leads only in A, and industry is never the largest sector.",
+        "keyFeatures": [
+          "Country A: agriculture 52%, services 30%, industry 18% (the lowest industrial share).",
+          "Country B: the most balanced mix, with services 45%, industry 31% and agriculture 24%.",
+          "Country C: services 53%, the highest industrial share (38%), agriculture 9%.",
+          "Country D: services 79%, industry 19%, agriculture only 2%."
+        ],
+        "grouping": "Pair the two countries with substantial farming (A and B) in paragraph 3 and the two service-dominated countries (C and D) in paragraph 4, contrasting the size of their industrial sectors."
+      },
+      "modelAnswer": "The chart illustrates how the workforce of four countries was distributed across three broad sectors, namely agriculture, industry and services, in 2023.\n\nIn general, the four countries formed a clear sequence: from A to D, the proportion of people working in agriculture fell at every step, while the share in services rose. Services were the largest employer everywhere except Country A, where farming provided over half of all jobs, and industry was never the biggest sector.\n\nCountry A stood apart from the rest. Agriculture employed 52% of its workers, while services accounted for 30% and industry for only 18%, the lowest industrial figure on the chart. The pattern in Country B was more balanced: services made up 45% of employment, industry 31% and agriculture the remaining 24%, making B the only country where no sector employed a majority.\n\nCountries C and D were both dominated by services (53% and 79% respectively), yet they differed sharply in the size of their industrial sectors. Industry provided 38% of jobs in Country C, the highest proportion of the four, against only 19% in Country D. Farming was a minor activity in both, at 9% in C and a mere 2% in D.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "namely agriculture, industry and services", "why": "'Namely' introduces the three categories neatly, so the introduction paraphrases the rubric while still naming what the chart covers." },
+        { "phrase": "the four countries formed a clear sequence: from A to D, the proportion of people working in agriculture fell at every step, while the share in services rose", "why": "Spots a pattern running across all four bars and states it in one sentence. 'At every step' is accurate because both sectors move the same way between each pair of neighbouring countries." },
+        { "phrase": "industry was never the biggest sector", "why": "A negative overview point is still a key feature: it tells the reader something true of every bar on the chart." },
+        { "phrase": "Country A stood apart from the rest", "why": "A short topic sentence that announces the contrast before the figures arrive, giving the paragraph a clear purpose." },
+        { "phrase": "the lowest industrial figure on the chart", "why": "Places one number in the context of the whole chart, which turns a description into a comparison (18% against 19%, 31% and 38%)." },
+        { "phrase": "the only country where no sector employed a majority", "why": "Backs up 'more balanced' with a fact that is true of this bar alone: in A, C and D one sector always passes 50%." },
+        { "phrase": "they differed sharply in the size of their industrial sectors", "why": "Signals a contrast between two countries that look similar at first, which keeps the paragraph analytical rather than a list." },
+        { "phrase": "a mere 2%", "why": "'A mere' stresses how small a figure is without any opinion about whether that is good or bad." }
+      ],
+      "tips": [
+        "In a stacked percentage chart every bar totals 100%, so there is nothing to say about bar height. Compare the segments instead: which sector is largest in each country, and how one sector changes across the countries.",
+        "Choose one way of organising each paragraph. A country that stands out (A here) is clearest with its three figures together, largest first; two countries with a similar profile (C and D) are better compared sector by sector.",
+        "Look for a pattern running across the bars. Here agriculture shrinks and services grow from A to D, which gives you a ready-made overview sentence.",
+        "Do not explain the figures in terms of wealth or development: the chart gives no such information, and speculation earns nothing in Task 1."
+      ]
+    },
+    {
+      "id": "t1-variety-4",
+      "visualType": "bar",
+      "topic": "culture",
+      "title": "Library loans by genre, 2014 and 2024",
+      "prompt": "The chart below shows the number of books in six genres that were borrowed from a city's central library in 2014 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Books borrowed from a city's central library by genre, 2014 and 2024",
+          "xLabel": "Genre",
+          "yLabel": "Books borrowed (thousands)",
+          "unit": "thousand",
+          "horizontal": true,
+          "categories": ["Children's books", "Crime and thrillers", "Romance", "Science fiction and fantasy", "Biography", "Travel"],
+          "series": [
+            { "name": "2014", "values": [64, 52, 30, 18, 21, 15] },
+            { "name": "2024", "values": [78, 41, 21, 34, 19, 6] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "The total number of loans hardly changed (200,000 and 199,000), but the mix shifted; children's books lead in both years and grow, while travel is the lowest throughout.",
+        "keyFeatures": [
+          "Children's books up from 64,000 to 78,000; crime and thrillers down from 52,000 to 41,000 but still second.",
+          "Science fiction and fantasy nearly doubles (18,000 to 34,000), rising from fifth place to third.",
+          "Romance (30,000 to 21,000) and biography (21,000 to 19,000) fall.",
+          "Travel drops from 15,000 to 6,000, a 60% fall and the steepest in relative terms."
+        ],
+        "grouping": "Paragraph 3 covers the two most popular genres and the biggest riser; paragraph 4 groups the three genres that declined, ending with travel as the sharpest fall."
+      },
+      "modelAnswer": "The horizontal bar chart gives figures, in thousands, for how many books in six genres were lent out by one city's central library, comparing 2014 with 2024.\n\nThe most noticeable feature is that, although the total number of loans barely changed over the decade, the popularity of individual genres shifted considerably. Children's books were the most borrowed category in both years and became even more dominant, while travel books were the least popular throughout.\n\nLoans of children's titles rose from 64,000 to 78,000, widening their lead over crime and thrillers, the second most popular genre, which fell from 52,000 to 41,000. Science fiction and fantasy recorded the strongest growth of all, nearly doubling from 18,000 to 34,000. As a result, it climbed from fifth place to third, overtaking both romance and biography.\n\nThe remaining genres all declined. Borrowing of romance novels dropped from 30,000 to 21,000, and biography slipped marginally, from 21,000 to 19,000. The steepest fall in relative terms was in travel books: their loans shrank by 60%, from 15,000 in 2014 to just 6,000 in 2024.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "gives figures, in thousands, for", "why": "Mentions the unit in the introduction, which reminds the writer (and the reader) that 64 on the axis means 64,000 loans." },
+        { "phrase": "although the total number of loans barely changed over the decade, the popularity of individual genres shifted considerably", "why": "A concessive overview that contrasts the whole with its parts. Adding up the bars (200,000 and 199,000) produced an insight that no single bar shows." },
+        { "phrase": "became even more dominant", "why": "Combines the ranking (first in both years) with the direction of change in three words." },
+        { "phrase": "widening their lead over crime and thrillers", "why": "Links two genres moving in opposite directions, so the paragraph compares rather than lists." },
+        { "phrase": "nearly doubling from 18,000 to 34,000", "why": "A participle clause adds the figures without a new sentence, and 'nearly doubling' is accurate: 34,000 is just 2,000 short of twice 18,000." },
+        { "phrase": "climbed from fifth place to third", "why": "Rankings add a second layer of comparison and show how the genre changed position among the others." },
+        { "phrase": "slipped marginally", "why": "Precise verb and adverb for a small fall (21,000 to 19,000), contrasting with the stronger 'dropped' and 'shrank' around it." },
+        { "phrase": "The steepest fall in relative terms", "why": "Distinguishes proportional change (travel fell 60%) from absolute change (crime lost more loans), a mark of careful data reading." }
+      ],
+      "tips": [
+        "Check the unit: the axis is in thousands, so 64 means 64,000 loans. Write '64,000' or '64,000 loans', never '64 books'.",
+        "If you can add up the bars quickly, do. Here the two totals are almost identical (200,000 and 199,000), which turns a list of rises and falls into a clear overview about a change in taste rather than in demand.",
+        "Distinguish absolute and relative change: crime and thrillers lost the most loans (11,000), but travel fell furthest in proportion (60%).",
+        "With six categories and two years, rankings help: 'climbed from fifth place to third' says more than two numbers alone."
+      ]
+    },
+    {
+      "id": "t1-variety-5",
+      "visualType": "bar",
+      "topic": "health",
+      "title": "Dental check-ups by age group and gender",
+      "prompt": "The chart below shows the percentage of men and women in six age groups in one country who had a routine dental check-up in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Adults who had a routine dental check-up, by age group and gender, 2023",
+          "xLabel": "Age group",
+          "yLabel": "Percentage of each group",
+          "unit": "%",
+          "categories": ["18-24", "25-34", "35-44", "45-54", "55-64", "65+"],
+          "series": [
+            { "name": "Men", "values": [48, 41, 52, 58, 63, 60] },
+            { "name": "Women", "values": [61, 64, 70, 72, 74, 67] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Women led men in every age group, with the gap widest at 25-34 and narrowing steadily after that; attendance for both sexes was generally higher in later life, peaking at 55-64 and dipping at 65+.",
+        "keyFeatures": [
+          "18-24 and 25-34: men 48% then a low of 41%; women 61% and 64%.",
+          "The widest gap is at 25-34 (23 percentage points).",
+          "35-64: men rise to 52%, 58% and 63%; women rise more gently to 70%, 72% and 74%.",
+          "65+: both fall back, to 60% for men and 67% for women, the narrowest gap (7 points)."
+        ],
+        "grouping": "Split the age range at 35. Paragraph 3 covers the two youngest groups, where men's attendance is lowest and the gap widest; paragraph 4 covers the four older groups, where both rates climb to a peak and then dip slightly."
+      },
+      "modelAnswer": "The chart compares the proportion of men and women in six age bands who visited a dentist for a routine examination in a single nation during 2023.\n\nOverall, women were more likely than men to see a dentist in every age group, although the gap narrowed considerably among older adults. For both sexes, attendance was generally higher in later life, peaking in the 55-64 bracket before falling back slightly.\n\nAt the younger end of the scale, just under half of men aged 18-24 (48%) went for a check-up, and the figure slipped to a low of 41% among 25-34-year-olds. Women in these groups were far more regular visitors, at 61% and 64% respectively, so the difference reached 23 percentage points in the 25-34 group, the widest on the chart.\n\nFrom the age of 35, rates climbed steadily for both genders. Male attendance rose to 52%, then 58%, and peaked at 63% for 55-64-year-olds, while the female figure increased more gently, from 70% to 72% and finally 74%. Among those aged 65 and over, both rates dipped, to 60% for men and 67% for women, leaving a gap of only seven points.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "compares the proportion of men and women in six age bands", "why": "The introduction paraphrases the rubric ('percentage' becomes 'proportion', 'age groups' becomes 'age bands') and keeps both ways the data is divided." },
+        { "phrase": "women were more likely than men to see a dentist in every age group", "why": "The overview states the one pattern that holds across all twelve bars, without a single figure." },
+        { "phrase": "although the gap narrowed considerably among older adults", "why": "A concession clause adds the second key feature, the changing size of the gender gap, in the same sentence." },
+        { "phrase": "peaking in the 55-64 bracket before falling back slightly", "why": "Naming the peak and the small final fall gives the overall shape of the data, which is exactly what an overview needs." },
+        { "phrase": "just under half of men aged 18-24 (48%)", "why": "'Just under half' is an accurate hedge for 48%, and the bracketed figure gives the exact value." },
+        { "phrase": "slipped to a low of 41%", "why": "'Slip' suits a small fall (48% to 41%), and 'a low of' marks this as the lowest figure on the chart." },
+        { "phrase": "the difference reached 23 percentage points in the 25-34 group, the widest on the chart", "why": "Calculating the gap (64 minus 41) and identifying it as the largest is the kind of comparison that lifts a report above a list of numbers." },
+        { "phrase": "the female figure increased more gently", "why": "Comparing the rate of change (men up 11 points from 52% to 63%, women up only 4) shows how the gap was closing." },
+        { "phrase": "leaving a gap of only seven points", "why": "A participle clause draws out the result of the two figures, and 'only' signals that this is the narrowest gap." }
+      ],
+      "tips": [
+        "With twelve bars, do not describe all the men's figures and then all the women's. Move through the age groups in order and compare the two bars in each, so the reader can see the gap widen and then narrow.",
+        "The bars are percentages of each group, not numbers of people. Write '48% of men aged 18-24', not '48 men'.",
+        "When one series is higher in every category, say so in the overview. Then use the detail paragraphs to show how the size of the gap changes.",
+        "Do not miss the small fall at 65 and over. A peak followed by a dip is a main feature, even when the change is only a few points.",
+        "Vary the way you name the age groups: '25-34-year-olds', 'the 55-64 bracket', 'those aged 65 and over'."
+      ]
+    },
+    {
+      "id": "t1-variety-6",
+      "visualType": "bar",
+      "topic": "food",
+      "title": "Monthly ice-cream sales by flavour",
+      "prompt": "The chart below shows the number of tubs of vanilla, chocolate and strawberry ice cream sold by a regional manufacturer each month from April to September 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Ice-cream sales by flavour, April to September 2025",
+          "xLabel": "Month",
+          "yLabel": "Tubs sold (thousands)",
+          "unit": "thousand",
+          "categories": ["April", "May", "June", "July", "August", "September"],
+          "series": [
+            { "name": "Vanilla", "values": [22, 28, 36, 44, 46, 30] },
+            { "name": "Chocolate", "values": [30, 33, 38, 41, 40, 32] },
+            { "name": "Strawberry", "values": [8, 14, 25, 37, 31, 12] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "All three flavours rise to a summer peak and fall back in September; chocolate is the steadiest, strawberry the most seasonal, and the lead passes between chocolate and vanilla twice.",
+        "keyFeatures": [
+          "Chocolate leads from April to June (30,000 to 38,000), then levels off at 41,000 and 40,000.",
+          "Vanilla rises from 22,000, overtakes chocolate in July (44,000) and peaks at 46,000 in August.",
+          "Strawberry soars from 8,000 to 37,000 in July, then falls to 31,000 and 12,000.",
+          "September: chocolate is back in front with 32,000, against 30,000 for vanilla."
+        ],
+        "grouping": "Paragraph 3 traces the contest between chocolate and vanilla through the summer; paragraph 4 gives strawberry's sharper curve and ends with September, when chocolate regains the lead."
+      },
+      "modelAnswer": "For a regional ice-cream manufacturer, the chart compares monthly sales of vanilla, chocolate and strawberry tubs over the six months from April to September 2025.\n\nSeen as a whole, sales of all three flavours climbed through the spring and early summer, peaked in July or August and then dropped back in September. Chocolate was the steadiest seller, strawberry was by far the most seasonal, and the lead changed hands between chocolate and vanilla twice.\n\nChocolate began as the best-selling flavour, with 30,000 tubs sold in April, and remained in first place until June, when it reached 38,000. Vanilla, which started at 22,000, gained ground quickly and overtook chocolate in July with 44,000 tubs, before rising to a peak of 46,000 in August. Over the same two months, chocolate levelled off at 41,000 and then 40,000.\n\nStrawberry followed the most dramatic curve. From only 8,000 tubs in April, its sales more than quadrupled to 37,000 in July, then fell back to 31,000 in August and slumped to 12,000 in September. In that final month, chocolate regained the lead with 32,000 tubs, narrowly ahead of vanilla at 30,000.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "For a regional ice-cream manufacturer, the chart compares", "why": "Putting the company first varies the sentence opening and lets the introduction paraphrase the rubric instead of copying its wording." },
+        { "phrase": "climbed through the spring and early summer, peaked in July or August and then dropped back in September", "why": "Three verbs in sequence sum up the shape of every series, so the overview describes the whole period in a single sentence." },
+        { "phrase": "the lead changed hands between chocolate and vanilla twice", "why": "Flags both crossovers in the overview without any figures; the detail paragraphs then show when they happened." },
+        { "phrase": "gained ground quickly and overtook chocolate in July", "why": "Natural verbs of competition describe a crossover between two series more vividly than 'became higher than'." },
+        { "phrase": "levelled off at 41,000 and then 40,000", "why": "'Level off' is the precise phrase for a series that stops rising, and it contrasts with vanilla's continued growth in the same months." },
+        { "phrase": "more than quadrupled to 37,000 in July", "why": "A multiple (8,000 to 37,000) expresses the scale of the rise more powerfully than the raw difference, and 'more than' keeps it accurate." },
+        { "phrase": "slumped to 12,000 in September", "why": "'Slump' conveys a sudden, steep fall, varying the vocabulary after 'fell back' in the same sentence." },
+        { "phrase": "narrowly ahead of vanilla at 30,000", "why": "'Narrowly' fits a gap of only 2,000 tubs and closes the report with a final comparison rather than an opinion." }
+      ],
+      "tips": [
+        "When months run along the horizontal axis, a bar chart behaves like a line graph: use the language of change (climbed, peaked, levelled off, slumped) as well as the language of comparison.",
+        "Track the leader. First place passes from chocolate to vanilla in July and back to chocolate in September, and crossovers like these are main features.",
+        "Give one series its own paragraph when it behaves differently. Strawberry's steep rise and fall is the clearest example of seasonal sales on the chart.",
+        "Do not explain the pattern with the weather or the holidays: the chart gives no reasons, so any explanation is speculation."
+      ]
+    }
+  ]
+}

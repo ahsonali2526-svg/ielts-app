@@ -1,0 +1,287 @@
+{
+  "kind": "grammar-lesson",
+  "id": "complex-sentences",
+  "title": "Building complex sentences",
+  "category": "sentence-structure",
+  "level": "intermediate",
+  "summary": "Join ideas with subordinate clauses of time, reason and condition (when, once, until, because, since, if, unless, as long as), punctuate them correctly, and keep each sentence long enough to show range but short enough to follow.",
+  "whyItMatters": "Grammatical Range and Accuracy is a quarter of your Writing and Speaking score. Broadly, a Band 6 answer mixes simple and complex sentences, and a Band 7 answer uses a variety of complex structures with many error-free sentences. Subordinate clauses are the most common way to build complex sentences, so using them with the right tense, linking word and punctuation lifts range and accuracy at the same time. Fragments and overlong sentences that lose control pull the score down.",
+  "sections": [
+    {
+      "heading": "Main clauses and subordinate clauses",
+      "body": "A **main clause** has a subject and a verb and makes sense on its own: *Rents rose sharply.* A **subordinate clause** also has a subject and a verb, but it begins with a **subordinator** such as *when*, *because* or *if*, and it depends on a main clause: *when the new railway opened*. Put the two together and you have a **complex sentence**: *Rents rose sharply when the new railway opened.*\n\nThis lesson covers three families of subordinator:\n\n| Meaning | Subordinators | Example |\n| --- | --- | --- |\n| time | when, while, before, after, until, as soon as, once | *Once the dough has risen, it is shaped into loaves.* |\n| reason | because, since, as | *As the hall was full, the talk was moved online.* |\n| condition | if, unless, as long as, provided (that) | *Unless it rains, the match will go ahead.* |\n\n**Position and commas.** The subordinate clause can come first or second.\n\n- **First:** put a comma after it. *If the scheme succeeds, other cities will copy it.*\n- **Second:** you normally need no comma. *Other cities will copy the scheme if it succeeds.*\n\n**Never alone.** In writing, a subordinate clause cannot stand as a sentence by itself. Written with a full stop, *Because the rent was too high* is a fragment: it needs a main clause such as *we moved to the suburbs*.\n\n**One link, one word.** The subordinator already joins the two clauses, so do not add a second linker such as *so* or *but*: *Because it was late, we took a taxi* (not *Because it was late, so we took a taxi*).",
+      "examples": [
+        {
+          "en": "Many graduates move abroad because salaries at home are low.",
+          "note": "Reason clause second: no comma is needed."
+        },
+        {
+          "en": "When the factory closed, hundreds of families lost their main income.",
+          "note": "Time clause first: a comma separates it from the main clause."
+        },
+        {
+          "en": "Provided that the funding is approved, construction will begin in March.",
+          "note": "Condition clause first, followed by a comma."
+        }
+      ]
+    },
+    {
+      "heading": "Time clauses and the 'no will' rule",
+      "body": "Time clauses tell the reader **when** the main action happens.\n\n| Subordinator | Use | Example |\n| --- | --- | --- |\n| when | at that time, or straight after | *When the alarm sounded, everyone left the building.* |\n| while | during a longer action | *While she was studying in Seoul, she learnt Korean.* |\n| before / after | an earlier or later event | *After the rice is harvested, it is dried in the sun.* |\n| until | up to that moment, and then it stops | *Stay on the bus until it reaches the terminal.* |\n| as soon as | immediately after | *I'll call you as soon as I land.* |\n| once | after something is complete | *Once you have registered, you can book a room.* |\n\n**The key rule: no *will* in a time clause.** When a sentence is about the future, the main clause can use *will*, but the time clause takes the **present simple**, or the **present perfect** to stress that the first action will be finished:\n\n- *When the new bridge opens, journey times will fall.* (not *When the new bridge will open*)\n- *The meeting will start as soon as everyone has arrived.*\n\nThe rule is the same after *before, after, until, while* and *once*.\n\n**Careful:** the rule is for time clauses only. After a verb such as *know* or *ask*, *when* begins a question-type clause and can take *will*: *Nobody knows when the bridge will open.*",
+      "examples": [
+        {
+          "en": "Once the bottles have been washed, they are filled and sealed.",
+          "note": "A process stage: once + present perfect passive."
+        },
+        {
+          "en": "Unemployment in the region fell steadily until the steelworks closed.",
+          "note": "until: the fall continued up to that point and then stopped."
+        },
+        {
+          "en": "As soon as I finish my degree, I'm going to travel around South America.",
+          "note": "Future meaning, but the present simple (finish) after as soon as."
+        },
+        {
+          "en": "While I was living in Lagos, I joined a weekend hiking club.",
+          "note": "while + a longer background action."
+        }
+      ]
+    },
+    {
+      "heading": "Reason and condition clauses",
+      "body": "**Reason: because, since, as.** All three are followed by a full clause (subject + verb). *Because* usually follows the main clause and puts the focus on the reason; *since* and *as* often come first, for a reason the reader already knows. The lesson on cause, result and purpose linkers looks at the differences in detail.\n\n**Condition: if, unless, as long as, provided (that).** These clauses say what must be true for the main clause to happen.\n\n| Subordinator | Meaning | Example |\n| --- | --- | --- |\n| if | in the case that | *If the trial works, the service will expand.* |\n| unless | if ... not | *Unless the trial works, the service will close.* |\n| as long as | only on this condition | *You can borrow the laptop as long as you return it by Friday.* |\n| provided (that) / providing (that) | only on this condition (more formal) | *Provided that funding is available, the project will continue.* |\n\nTwo accuracy points:\n\n1. **No *will* after the subordinator.** As with time clauses, use the present simple for a future condition: *If the council builds more cycle lanes, more people will cycle to work.*\n2. ***Unless* already contains *not*.** Do not add a second negative: *Unless you book early, ...* (not *Unless you don't book early*). If you want a negative verb, use *if ... not*: *If you don't book early, ...*\n\nSentences with *would* (*If I had more time, I would ...*) follow their own tense pattern. This lesson keeps to real conditions that are likely to happen.",
+      "examples": [
+        {
+          "en": "Since most residents work in the city, the bus timetable is built around commuting hours.",
+          "note": "A known reason comes first with since, followed by a comma."
+        },
+        {
+          "en": "Unless more teachers are recruited, class sizes will continue to grow.",
+          "note": "unless = if ... not; the present simple passive (are recruited) refers to the future."
+        },
+        {
+          "en": "Children can use the pool on their own as long as they are over twelve.",
+          "note": "as long as: only on this condition."
+        }
+      ]
+    },
+    {
+      "heading": "Combining short sentences",
+      "body": "A string of short sentences sounds choppy and hides how your ideas are connected. Combining them shows the examiner that you can control complex structures. Work in three steps:\n\n1. **Find the relationship.** Does one idea happen at the time of the other, explain it, or depend on it?\n2. **Choose one subordinator** that expresses exactly that relationship.\n3. **Cut repetition.** Replace a repeated noun with a pronoun and keep only the words you need.\n\n**Choppy:** *Students asked for more quiet space. The library opened a new study room. The room stays open until midnight. It is very popular. Exams are coming.*\n\n**Combined:** *After students asked for more quiet space, the library opened a study room that stays open until midnight. It is especially popular when exams are approaching.*\n\nThe request and the response belong together, so they became one complex sentence. The last two short sentences became a separate sentence with its own time clause. Combining does not mean putting everything into one sentence.\n\n**Which idea goes in the main clause?** Put the point you most want the reader to notice in the main clause, and the background, the reason or the condition in the subordinate clause. A subordinate clause at the start sets the scene; at the end, it adds the explanation.",
+      "examples": [
+        {
+          "en": "As the museum was closed, we visited the botanical gardens instead.",
+          "note": "Combined from 'The museum was closed. We visited the botanical gardens instead.' The link is a reason."
+        },
+        {
+          "en": "Once the survey had been completed, the results were shared with every department.",
+          "note": "Combined from 'The survey was completed. Then the results were shared.' Once replaces then."
+        },
+        {
+          "en": "Many villagers will lose their farmland if the dam is built.",
+          "note": "Combined from 'The dam may be built. Many villagers will lose their farmland.' The link is a condition."
+        }
+      ]
+    },
+    {
+      "heading": "Avoiding overlong sentences",
+      "body": "Range does not mean length. Examiners reward complex sentences that are **under control**. A sentence that runs for four or five lines usually collects errors and loses the reader.\n\nWarning signs:\n\n- more than two subordinate clauses hanging from one main clause;\n- the reader has to go back to find the subject of the main verb;\n- ideas joined with commas alone (a comma splice), or with *and* again and again.\n\n**Overlong:** *When I was a teenager I wanted to be a pilot because my uncle worked for an airline and he often told me stories about the places he had visited and if my marks at school were good my parents promised that they would pay for flying lessons, but I never had them.*\n\n**Better:** *When I was a teenager, I wanted to be a pilot because my uncle worked for an airline and often told me about the places he had visited. My parents promised to pay for flying lessons if my marks were good. Sadly, I never had them.*\n\nA useful guide for exam writing is **one main idea per sentence**, with no more than one or two clauses attached to it. Then vary the length: after one or two complex sentences, a short simple sentence makes a point stand out.",
+      "examples": [
+        {
+          "en": "Tourism has brought new jobs to the coast. However, it has also pushed up house prices, so many young people can no longer afford to live where they grew up.",
+          "note": "Two sentences, each built around one main idea, instead of one long chain."
+        },
+        {
+          "en": "If the plan goes ahead, the park will lose half its trees. That is too high a price.",
+          "note": "A complex sentence followed by a short simple one for emphasis."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Many young people are leaving rural areas. Because there are very few jobs there.",
+      "right": "Many young people are leaving rural areas because there are very few jobs there.",
+      "why": "A subordinate clause cannot stand alone as a sentence in writing. Join it to the main clause that it explains."
+    },
+    {
+      "wrong": "Because the rent in the centre was too high, so we moved to the suburbs.",
+      "right": "Because the rent in the centre was too high, we moved to the suburbs.",
+      "why": "Use one linking word for one link. 'Because' already joins the clauses, so 'so' must go. (Or keep 'so' and drop 'because': 'The rent was too high, so we moved.')"
+    },
+    {
+      "wrong": "I will send you the documents as soon as I will receive them.",
+      "right": "I will send you the documents as soon as I receive them.",
+      "why": "After when, as soon as, until, before, after and once, use the present simple (or present perfect) for the future, not 'will'."
+    },
+    {
+      "wrong": "Unless the government doesn't act quickly, the problem will get worse.",
+      "right": "Unless the government acts quickly, the problem will get worse.",
+      "why": "'Unless' means 'if ... not', so adding 'doesn't' creates a double negative and reverses the meaning. The other correct option is 'If the government doesn't act quickly, ...'"
+    },
+    {
+      "wrong": "When the factory closed the town lost almost a thousand jobs.",
+      "right": "When the factory closed, the town lost almost a thousand jobs.",
+      "why": "Put a comma after a subordinate clause that comes first. Without it, the reader first takes 'closed the town' as one phrase and has to start again."
+    },
+    {
+      "wrong": "Cities should invest in public transport because traffic is getting worse and pollution is harmful and if buses become cheaper more people will use them which will also help businesses since workers will arrive on time.",
+      "right": "Cities should invest in public transport because traffic and pollution are getting worse. If buses become cheaper, more people will use them. This will also help businesses, since staff will arrive at work on time.",
+      "why": "One sentence carried four ideas chained with 'and', 'if', 'which' and 'since', with no commas. Split it so that each sentence has one main idea and no more than one or two clauses."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "In a process diagram, time clauses with once, after and as soon as link the stages smoothly and save you from repeating 'then ... next ... then'. Keep both clauses in the present, and use the passive for the actions.",
+      "example": "After the cotton has been picked, it is cleaned, and once it is completely dry, it is spun into thread."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "Develop an argument by stating a claim and then adding the condition under which it holds or the reason behind it. A well-chosen unless or provided that shows precise thinking as well as range.",
+      "example": "Unless public transport becomes cheaper and more reliable, many commuters will keep driving, because for them the car is still the faster option."
+    },
+    {
+      "where": "letter",
+      "tip": "In a formal letter, as soon as, provided that and if make requests and conditions sound precise and polite. Use them to say exactly what you will accept and what you expect to happen next.",
+      "example": "I am happy to accept a replacement provided that it arrives before the end of the month. If this is not possible, I would be grateful for a full refund."
+    },
+    {
+      "where": "speaking",
+      "tip": "In Part 2, time clauses help you tell a story in a clear order; in Part 3, add a reason or a condition after your opinion. Keep spoken sentences shorter than written ones and pause briefly between the clauses.",
+      "example": "When I first moved to Toronto, I didn't know anyone at all. As soon as I'd found a flat, though, I joined a volunteer group, and that's where I met most of my friends."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "Which of these is a complete sentence?",
+      "options": [
+        "Because the library closes early on Sundays.",
+        "When the results of the survey were published.",
+        "Many students revise at home because the library closes early.",
+        "If the council approves the new parking scheme."
+      ],
+      "answer": 2,
+      "explanation": "Only 'Many students revise at home because the library closes early' contains a main clause ('Many students revise at home'). The other three are subordinate clauses on their own: a clause that begins with because, when or if needs a main clause to complete it."
+    },
+    {
+      "kind": "match",
+      "id": "ex-02",
+      "prompt": "Match each subordinator with its meaning.",
+      "pairs": [
+        ["until", "up to the time when"],
+        ["unless", "if ... not"],
+        ["as soon as", "immediately after"],
+        ["provided that", "only on the condition that"],
+        ["while", "during the time that"],
+        ["because", "for the reason that"]
+      ],
+      "explanation": "Until marks the end point of an action, as soon as means immediately after, and while means during the same time. Unless means 'if ... not', provided that sets a strict condition, and because gives a reason."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-03",
+      "prompt": "I'll email you the final report as soon as I ____ the last set of figures from the finance team.",
+      "hint": "get",
+      "answers": ["get", "have got", "have gotten"],
+      "explanation": "After a time subordinator such as 'as soon as', use the present simple (or the present perfect) to talk about the future, even though the main clause has 'will': 'as soon as I get'. 'As soon as I will get' is wrong."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-04",
+      "prompt": "Candidates will not be allowed into the exam room ____ they show a valid passport or identity card.",
+      "options": ["if", "unless", "as long as", "because"],
+      "answer": 1,
+      "explanation": "The meaning is 'if they do not show an ID, they will not be allowed in', so use 'unless' (= if ... not). With 'if' or 'as long as', showing an ID would become the condition for being refused, which makes no sense, and 'because' gives a reason, not a condition."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-05",
+      "segments": ["When the new metro line", "will open next year,", "commuters from the suburbs", "will save", "around twenty minutes a day."],
+      "errorIndex": 1,
+      "correction": "opens next year,",
+      "explanation": "In a time clause about the future, use the present simple, not 'will': 'When the new metro line opens next year, ...'. The main clause keeps 'will' ('commuters ... will save')."
+    },
+    {
+      "kind": "order",
+      "id": "ex-06",
+      "prompt": "Put the words in order to make one sentence.",
+      "tokens": ["If", "the price of", "public transport", "falls,", "fewer people", "will drive", "to work."],
+      "explanation": "'If the price of public transport falls, fewer people will drive to work.' The if-clause comes first and ends with a comma. It uses the present simple ('falls') for a future condition, while the main clause uses 'will'."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-07",
+      "prompt": "You can return any item within 30 days ____ you keep the original receipt.",
+      "hint": "unless / as long as / until",
+      "answers": ["as long as", "so long as", "provided that", "providing that", "provided", "providing"],
+      "explanation": "Returning the item is allowed on one condition only (keeping the receipt), so use 'as long as'. 'Unless' would mean you can return items only if you do not keep the receipt, and 'until' is about time, not a condition."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-08",
+      "prompt": "Which is the best way to combine these two sentences? 'The bridge was closed for a month. Engineers had found cracks in it.'",
+      "options": [
+        "The bridge was closed for a month, engineers had found cracks in it.",
+        "Because engineers had found cracks, so the bridge was closed for a month.",
+        "The bridge was closed for a month. Because engineers had found cracks in it.",
+        "The bridge was closed for a month because engineers had found cracks in it."
+      ],
+      "answer": 3,
+      "explanation": "The second sentence gives the reason, so join it with 'because' after the main clause. The first option joins two main clauses with only a comma (a comma splice), the second uses two linkers ('because ... so') for one link, and the third leaves the because-clause on its own as a fragment."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-09",
+      "segments": ["Unless the city doesn't invest", "in flood defences,", "homes near the river", "will remain", "at risk."],
+      "errorIndex": 0,
+      "correction": "Unless the city invests (or If the city doesn't invest)",
+      "explanation": "'Unless' already means 'if ... not', so the verb after it must be positive: 'Unless the city invests in flood defences, homes near the river will remain at risk.' You could also write 'If the city doesn't invest ...', but not 'unless' + a negative verb. 'Will remain' is correct, because 'will' is fine in the main clause."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-10",
+      "prompt": "Once the tea leaves ____, they are spread out on large trays to dry.",
+      "hint": "pick (passive)",
+      "answers": ["have been picked", "are picked"],
+      "explanation": "'Once' introduces a time clause, so it takes the present perfect (to stress that the picking is complete) or the present simple, never 'will'. Process descriptions normally use the passive because the action matters more than who does it: 'Once the tea leaves have been picked, ...'"
+    },
+    {
+      "kind": "spot",
+      "id": "ex-11",
+      "segments": ["As soon as", "the candidates", "had finished the invigilator", "collected", "all the answer sheets."],
+      "errorIndex": 2,
+      "correction": "had finished, the invigilator",
+      "explanation": "When a time clause comes first, put a comma after it. Without the comma, the reader first takes 'finished the invigilator' as a verb and its object and has to read the sentence again: 'As soon as the candidates had finished, the invigilator collected ...'"
+    },
+    {
+      "kind": "order",
+      "id": "ex-12",
+      "prompt": "Put the words in order to make one sentence.",
+      "tokens": ["Because", "flights were", "so expensive,", "many families", "stayed at home", "until", "prices fell", "in the autumn."],
+      "explanation": "'Because flights were so expensive, many families stayed at home until prices fell in the autumn.' The reason clause comes first, so it ends with a comma. The time clause with 'until' follows the main clause, so it needs no comma."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-13",
+      "segments": ["Provided that", "the samples", "are stored", "at a low temperature,", "they remain usable", "for several months."],
+      "errorIndex": -1,
+      "explanation": "This sentence is correct. 'Provided that' introduces a condition and is followed by the present simple ('are stored'). Because the condition comes first, it ends with a comma, and the main clause then gives the result."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-14",
+      "prompt": "Which version of this sentence is clearest and most accurate? 'Online shopping is convenient and it saves time but many small shops have closed because of it and if this continues town centres will become empty which will affect local jobs.'",
+      "options": [
+        "Online shopping is convenient, it saves time, many small shops have closed because of it, if this continues, town centres will become empty, this will affect local jobs.",
+        "Online shopping is convenient and saves time. Although many small shops have closed. If this continues. Town centres will become empty and local jobs will be affected.",
+        "Online shopping is convenient and saves time. However, it has forced many small shops to close. If this continues, town centres will become empty, which will affect local jobs.",
+        "Although online shopping is convenient and saves time, because many small shops have closed, if this continues, town centres will become empty, which will affect local jobs."
+      ],
+      "answer": 2,
+      "explanation": "The third version splits one overloaded sentence into three, each with one main idea and correct punctuation, and 'However' marks the contrast. The first joins clauses with commas alone, the second leaves fragments ('Although many small shops have closed.' and 'If this continues.') on their own, and the fourth piles three subordinate clauses in front of the main clause, so it is still hard to follow."
+    }
+  ]
+}

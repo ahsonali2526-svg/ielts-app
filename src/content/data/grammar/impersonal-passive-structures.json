@@ -1,0 +1,272 @@
+{
+  "kind": "grammar-lesson",
+  "id": "impersonal-passive-structures",
+  "title": "Impersonal reporting structures",
+  "category": "passive-reporting",
+  "level": "advanced",
+  "summary": "Report what people in general say, believe or estimate with It is said that ..., X is thought to be / have been ... and There is thought to be ..., choosing the infinitive that shows the right time.",
+  "whyItMatters": "Grammatical Range and Accuracy rewards complex structures used accurately, and impersonal reporting structures combine the passive with a that-clause or an infinitive in one pattern. They let you present common beliefs, reports and estimates without naming a source, which suits Task 2 essays and the forecasts in some Task 1 graphs. They are also easy to get wrong ('It is told that', 'is thought to started', 'There is estimated to be 300 languages'), so using them accurately, and only where they fit, shows real control of formal grammar.",
+  "sections": [
+    {
+      "heading": "Two patterns with the same meaning",
+      "body": "When the source of a belief or report is **people in general**, or is not important, you can use a passive reporting verb. There are two patterns.\n\n**Pattern 1: It + passive verb + that-clause**\n\n*People say that the old bridge is unsafe.* → ***It is said that** the old bridge is unsafe.*\n\n**Pattern 2: Subject + passive verb + to-infinitive**\n\n*People say that the old bridge is unsafe.* → *The old bridge **is said to be** unsafe.*\n\nIn Pattern 2, the subject of the that-clause (*the old bridge*) moves to the front, and its verb becomes an infinitive (*to be*).\n\n| Pattern | Form | Example |\n| --- | --- | --- |\n| 1 | It + is / was + past participle + that ... | It is believed that the glacier is shrinking. |\n| 2 | Subject + is / was + past participle + to ... | The glacier is believed to be shrinking. |\n\nCommon reporting verbs for both patterns: **say, think, believe, know, consider, estimate, expect, report, claim, understand**.\n\nPattern 2 often reads more smoothly, because the sentence starts with the real topic: *Honeybees **are known to** communicate through a 'waggle dance'.* Pattern 1 is useful when the that-clause is long, or when you want to present a whole idea: *It is widely believed that children learn languages more easily than adults.*\n\nThe form of the reporting verb shows **when** people held the belief: *It **is** thought* (now), *It **was** thought* (in the past), *It **has been** suggested* (recently, up to now).",
+      "examples": [
+        {
+          "en": "It is estimated that more than half of the world's population now lives in towns and cities.",
+          "note": "Pattern 1, a natural way to introduce a widely quoted figure."
+        },
+        {
+          "en": "Regular reading is thought to improve concentration as well as vocabulary.",
+          "note": "Pattern 2: is thought + to + base verb."
+        },
+        {
+          "en": "It was once believed that the Sun moved around the Earth.",
+          "note": "Was believed: the belief belongs to the past."
+        }
+      ]
+    },
+    {
+      "heading": "Choosing the right infinitive",
+      "body": "In Pattern 2, the infinitive shows how the reported situation relates in time to the reporting verb.\n\n| Time of the reported situation | Infinitive | Example |\n| --- | --- | --- |\n| same time (states, habits) | to + verb | The lake **is said to contain** several rare kinds of fish. |\n| in progress at that time | to be + -ing | The company **is thought to be planning** a new factory. |\n| earlier | to have + past participle | The fire **is believed to have started** in the kitchen. |\n| earlier, and passive | to have been + past participle | The painting **is thought to have been stolen** in the 1970s. |\n\nCompare the active versions:\n\n- *People think that the company **is planning** a new factory.* → *is thought **to be planning***\n- *People believe that the fire **started** in the kitchen.* → *is believed **to have started***\n\nThe same rule works when the reporting verb is in the past: *People believed that the ship **had sunk** in a storm* → *The ship **was believed to have sunk** in a storm.*\n\n**Future.** With *expect*, the infinitive already points to the future: *Prices **are expected to rise** next year.* With *say, think* and *believe*, Pattern 1 with *will* is often clearer for a future event: *It is thought that the factory **will close** in May.*",
+      "examples": [
+        {
+          "en": "The pyramids at Giza are now thought to have been built by organised teams of paid workers rather than by slaves.",
+          "note": "To have been + past participle: an earlier action, in the passive."
+        },
+        {
+          "en": "The council is understood to be reviewing its parking charges.",
+          "note": "To be + -ing: an action in progress at the time of reporting."
+        },
+        {
+          "en": "Global demand for electricity is expected to keep rising over the next decade.",
+          "note": "Expect + to-infinitive for a future projection."
+        }
+      ]
+    },
+    {
+      "heading": "There is thought to be",
+      "body": "When the reported idea is that something **exists**, use **there** + passive reporting verb + **to be** (or *to have been* for the past).\n\n| Active idea | Impersonal structure |\n| --- | --- |\n| People think that there is a link between noise and stress. | There **is thought to be** a link between noise and stress. |\n| Experts estimate that there are about 7,000 languages in the world. | There **are estimated to be** about 7,000 languages in the world. |\n| People believe that there was a harbour here. | There **is believed to have been** a harbour here. |\n\n**Agreement.** The first verb agrees with the noun that comes **after** *to be*: *There **is** thought to be **a link** ...*, but *There **are** estimated to be **about 7,000 languages** ...*\n\n**Time.** As in Pattern 2, *is believed* tells you that the belief is current, and *to have been* tells you that the situation was in the past: *There is believed to have been a harbour here* means 'people believe now that there was a harbour'.\n\n**Negatives.** Put *not* after the first verb: *There **is not thought to be** any risk to the public.*\n\nYou can say the same thing with Pattern 1: *It is thought that there **is** a link between noise and stress.* The *there* version is shorter and more formal.",
+      "examples": [
+        {
+          "en": "There are thought to be millions of species that scientists have not yet identified.",
+          "note": "Are, because the noun after to be (millions of species) is plural."
+        },
+        {
+          "en": "There is believed to have been a Roman fort on the hill above the town.",
+          "note": "Is believed (people believe it now) + to have been (the fort existed in the past)."
+        },
+        {
+          "en": "There is not thought to be any risk to the public.",
+          "note": "A typical phrase in news reports; not follows the first verb."
+        }
+      ]
+    },
+    {
+      "heading": "Which verbs work in which pattern?",
+      "body": "**Say, not tell.** *Tell* needs a person as its object (*tell someone something*), so it does not work in these impersonal patterns. Use *say*: ***It is said that** the castle is haunted* (not *It is told that*).\n\n**Some verbs work only with It + that.** *Hope, suggest, agree* and *decide* are used in Pattern 1 but not in Pattern 2:\n\n- ***It is hoped that** the new road **will** reduce traffic.* (not *The new road is hoped to reduce traffic.*)\n- ***It has been suggested that** the museum **should** charge an entry fee.*\n- ***It was decided that** the match **would** be postponed.*\n\n**Verbs that work in both patterns** include *say, think, believe, know, consider, estimate, expect* and *report*: *It is expected that prices will rise* / *Prices are expected to rise.*\n\n**Do not mix the patterns.** Choose one: *It is believed **that the painting was stolen*** or *The painting is believed **to have been stolen***, but never *The painting is believed that it was stolen.*\n\n**Do not drop *it*.** An English sentence needs a subject, so Pattern 1 always starts with *it*: ***It** is expected that unemployment will fall* (not *Is expected that ...*).",
+      "examples": [
+        {
+          "en": "It is hoped that the new library will attract more young people to the town centre.",
+          "note": "Hope works only in Pattern 1, with will in the that-clause."
+        },
+        {
+          "en": "It has been suggested that students should spend part of their final year on a work placement.",
+          "note": "Suggest + that-clause, often with should."
+        }
+      ]
+    },
+    {
+      "heading": "Style: using them with care",
+      "body": "Impersonal structures are **formal**. They belong in essays, reports, news articles and formal letters.\n\n- **Use them for general or unnamed sources**, not for your own opinion. *I believe that ...* or *In my view, ...* gives your own position; *It is believed that ...* tells the reader that *other people* think it.\n- **Use them sparingly.** One or two in an essay show range; five in a row make the writing sound distant and repetitive.\n- **Add an adverb when it helps**: *It is **widely** believed that ...*, *It is **often** said that ...*, *... is **generally** thought to be ...*. The adverb goes before the past participle.\n- **In speech, lighter forms sound more natural**: *It's often said that ...*, *They say that ...*, or *be supposed to be* (meaning 'people say that it is'): *The new museum **is supposed to be** really good.*",
+      "examples": [
+        {
+          "en": "It is often said that the first year at university is the hardest, but for many students the final year is far more demanding.",
+          "note": "A common view introduced impersonally, then challenged by the writer."
+        },
+        {
+          "en": "That new Lebanese restaurant is supposed to be excellent, so I'm hoping to try it this weekend.",
+          "note": "Spoken English: be supposed to be means 'people say that it is'."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "It is told that the old mill is haunted.",
+      "right": "It is said that the old mill is haunted.",
+      "why": "Tell needs a person as its object (tell someone something), so modern English does not use it in this impersonal pattern. Use say, think or believe."
+    },
+    {
+      "wrong": "The thieves are believed to escape through a back window.",
+      "right": "The thieves are believed to have escaped through a back window.",
+      "why": "The escape happened before the time of reporting, so use the perfect infinitive: to have + past participle."
+    },
+    {
+      "wrong": "The painting is believed that it was stolen in 1990.",
+      "right": "The painting is believed to have been stolen in 1990.",
+      "why": "This mixes the two patterns. Use either It + that-clause (It is believed that the painting was stolen in 1990) or subject + to-infinitive (The painting is believed to have been stolen in 1990)."
+    },
+    {
+      "wrong": "There is estimated to be over 300 languages spoken in the city.",
+      "right": "There are estimated to be over 300 languages spoken in the city.",
+      "why": "After there, the first verb agrees with the noun that follows to be. 'Over 300 languages' is plural, so use 'are'."
+    },
+    {
+      "wrong": "The new bridge is hoped to open next year.",
+      "right": "It is hoped that the new bridge will open next year.",
+      "why": "Hope (like suggest, agree and decide) works only in the pattern It + passive verb + that-clause, not with a personal subject + to-infinitive."
+    },
+    {
+      "wrong": "Is expected that unemployment will fall next year.",
+      "right": "It is expected that unemployment will fall next year.",
+      "why": "English sentences need a subject. In this pattern the empty subject 'it' is required, even though it does not refer to anything."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-2",
+      "tip": "Use one impersonal structure to introduce a common view, in the introduction or at the start of a body paragraph, then respond with your own position. This shows range and makes it clear which ideas are yours.",
+      "example": "It is often said that tourism destroys traditional cultures. In my view, however, visitors' interest in local crafts and festivals can just as easily help to keep those traditions alive."
+    },
+    {
+      "where": "writing-task-1",
+      "tip": "When a graph includes forecasts, report them with be expected / projected / predicted to + base verb, or with It is estimated that. Report the figures for past years as facts, without a reporting verb.",
+      "example": "Sales of electric cars are projected to reach 6 million by 2040, overtaking sales of petrol cars for the first time."
+    },
+    {
+      "where": "letter",
+      "tip": "In a formal letter, It has been reported that ... lets you refer to information you have heard without naming the source. It is a polite way to ask an organisation to confirm or explain something.",
+      "example": "It has been reported in the local press that the library will close on Sundays from next month, and I am writing to ask whether this is correct."
+    },
+    {
+      "where": "speaking",
+      "tip": "In Part 3, use the lighter spoken forms: It's often said that ..., They say ..., or be supposed to be. Then react with your own experience so that the answer sounds personal rather than memorised.",
+      "example": "It's often said that people in big cities are less friendly, but to be honest, my neighbours in the city have been far more welcoming than I expected."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "It ____ that the castle was built in the twelfth century, but there are no written records to prove it.",
+      "options": ["is told", "is saying", "is said", "has told"],
+      "answer": 2,
+      "explanation": "The impersonal pattern is It + passive reporting verb + that-clause: 'It is said that ...'. Tell needs a person as its object, so 'is told' and 'has told' do not work, and 'is saying' is active, so it would need a real subject such as 'the guidebook'."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-02",
+      "prompt": "It ____ that around a third of the food produced in the world is lost or wasted.",
+      "hint": "(estimate, present tense)",
+      "answers": ["is estimated", "has been estimated"],
+      "explanation": "Pattern 1 is It + passive reporting verb + that-clause, so use be + past participle: 'It is estimated that ...'. This is a natural way to introduce a figure without naming the organisation that calculated it. 'It has been estimated' is also correct."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-03",
+      "prompt": "The island ____ to be one of the oldest inhabited places in the region.",
+      "options": ["thinks", "is thought", "is thinking", "thought"],
+      "answer": 1,
+      "explanation": "Pattern 2 is subject + passive reporting verb + to-infinitive: 'The island is thought to be ...'. An island cannot think, so the active forms 'thinks' and 'is thinking' make no sense, and 'thought' alone has no form of be, so the sentence has no main verb."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-04",
+      "segments": ["It is told", "that the lake", "was once", "much larger", "than it is today."],
+      "errorIndex": 0,
+      "correction": "It is said",
+      "explanation": "Tell needs a person as its object (tell someone something), so modern English does not use it in this impersonal pattern. The correct pattern is 'It is said that ...'. The past tense 'was once' is right because the lake's size in the past is being reported."
+    },
+    {
+      "kind": "order",
+      "id": "ex-05",
+      "prompt": "Put the words in order to make a sentence.",
+      "tokens": ["The new hospital", "is", "expected", "to open", "in the spring."],
+      "explanation": "'The new hospital is expected to open in the spring.' The pattern is subject + be + expected + to-infinitive. With expect, the infinitive already refers to the future, so no will is needed."
+    },
+    {
+      "kind": "match",
+      "id": "ex-06",
+      "prompt": "Match each impersonal sentence with the active sentence that has the same meaning.",
+      "pairs": [
+        ["She is said to live in Lisbon.", "People say that she lives in Lisbon."],
+        ["She is said to be living in Lisbon.", "People say that she is living in Lisbon."],
+        ["She is said to have lived in Lisbon.", "People say that she lived in Lisbon."],
+        ["She was said to have lived in Lisbon.", "People said that she had lived in Lisbon."]
+      ],
+      "explanation": "The reporting verb shows when people say it (is said = now, was said = in the past), and the infinitive shows the time of the situation: to + verb for the same time, to be + -ing for something in progress, and to have + past participle for something earlier."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-07",
+      "prompt": "The storm that hit the coast last night ____ damage to more than 400 homes, according to the latest figures.",
+      "hint": "(report / cause)",
+      "answers": ["is reported to have caused", "has been reported to have caused", "was reported to have caused"],
+      "explanation": "The damage happened before the report, so use the perfect infinitive: be reported + to have + past participle. 'Is reported to have caused' is the most natural choice for the latest news; 'has been reported' is also correct, and so is 'was reported' if you mean that the report was made earlier."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-08",
+      "prompt": "There ____ to be more than 300 species of butterfly in the forest reserve.",
+      "options": ["is believed", "believe", "are believing", "are believed"],
+      "answer": 3,
+      "explanation": "The pattern is there + passive reporting verb + to be + noun, and the first verb agrees with the noun after 'to be'. 'More than 300 species' is plural, so use 'are believed'. 'Believe' and 'are believing' are active, and 'is believed' is singular."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-09",
+      "segments": ["The silver coins", "are thought", "that they were hidden", "during a war", "about 1,500 years ago."],
+      "errorIndex": 2,
+      "correction": "to have been hidden",
+      "explanation": "This sentence mixes the two patterns. After a personal subject (The silver coins are thought), use a to-infinitive: the hiding happened earlier and is passive, so 'to have been hidden'. The other option is Pattern 1: 'It is thought that the silver coins were hidden ...'."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-10",
+      "prompt": "There ____ a large Bronze Age settlement on this hill, although almost nothing of it survives today.",
+      "hint": "(think, present tense / be)",
+      "answers": ["is thought to have been"],
+      "explanation": "The belief is current (is thought), but the settlement existed in the past, so use the perfect infinitive 'to have been'. 'There is thought to be' would mean the settlement is still there, which contradicts 'almost nothing of it survives'."
+    },
+    {
+      "kind": "order",
+      "id": "ex-11",
+      "prompt": "Put the words in order to make a sentence.",
+      "tokens": ["The bridge", "is", "believed", "to have been", "designed", "by a 22-year-old engineer."],
+      "explanation": "'The bridge is believed to have been designed by a 22-year-old engineer.' The design happened earlier and is passive (the bridge did not design anything), so the infinitive is to have been + past participle. The agent (by ...) comes at the end."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-12",
+      "segments": ["The two companies", "are understood", "to be discussing", "a possible merger", "this week."],
+      "errorIndex": -1,
+      "explanation": "This sentence is correct. The talks are in progress at the time of reporting, so the continuous infinitive 'to be discussing' is right, and the plural verb 'are understood' agrees with 'the two companies'."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-13",
+      "prompt": "People believed that the ship had sunk in a storm. Which sentence has the same meaning?",
+      "options": [
+        "The ship was believed to have sunk in a storm.",
+        "The ship was believed to sink in a storm.",
+        "The ship is believed to have sunk in a storm.",
+        "It was believed that the ship has sunk in a storm."
+      ],
+      "answer": 0,
+      "explanation": "The belief is in the past (was believed) and the sinking happened earlier still, so use the perfect infinitive: 'to have sunk'. 'To sink' loses the earlier time, 'is believed' moves the belief to the present, and 'has sunk' does not fit after the past 'was believed'."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-14",
+      "prompt": "Which sentence is NOT correct?",
+      "options": [
+        "It is hoped that the scheme will succeed.",
+        "The scheme is expected to succeed.",
+        "The scheme is hoped to succeed.",
+        "It is expected that the scheme will succeed."
+      ],
+      "answer": 2,
+      "explanation": "Hope works only in the pattern It + passive verb + that-clause ('It is hoped that the scheme will succeed'), not with a personal subject + to-infinitive. Expect works in both patterns, so the other three sentences are all correct."
+    }
+  ]
+}

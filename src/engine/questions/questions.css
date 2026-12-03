@@ -1,0 +1,47 @@
+/* Question engine: the few styles Tailwind utilities cannot express (keyframes, highlight marks). Tokens only. */
+
+@keyframes q-pop-in {
+  from { opacity: 0; transform: translateY(-4px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+.q-pop { animation: q-pop-in 0.14s cubic-bezier(0.2, 0.8, 0.2, 1) both; transform-origin: top center; }
+
+/* Learner highlights in the passage (the computer-delivered test's yellow marker), readable in both themes. */
+.q-mark {
+  background: color-mix(in oklab, var(--gold) 34%, transparent);
+  color: inherit;
+  border-radius: 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  padding: 0.05em 0;
+}
+[data-theme="dark"] .q-mark { background: color-mix(in oklab, var(--gold) 30%, transparent); }
+
+/* "Show in text": the evidence glows, then settles into a soft skill tint that stays until the next quote. */
+@keyframes q-flash-glow {
+  0%, 100% { background-color: color-mix(in oklab, var(--skill) 18%, transparent); box-shadow: 0 0 0 0 transparent; }
+  20%, 60% { background-color: color-mix(in oklab, var(--skill) 42%, transparent); box-shadow: 0 0 0 3px color-mix(in oklab, var(--skill) 30%, transparent); }
+}
+.q-flash {
+  color: inherit;
+  border-radius: 0.25em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  background-color: color-mix(in oklab, var(--skill) 18%, transparent);
+  text-decoration: underline;
+  text-decoration-color: var(--skill);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  animation: q-flash-glow 1.6s ease-in-out 2;
+}
+.q-mark.q-flash { background-color: color-mix(in oklab, var(--gold) 34%, color-mix(in oklab, var(--skill) 22%, transparent)); }
+
+/* Faint drafting grid behind diagram-labelling questions. */
+.q-blueprint {
+  background-color: var(--surface-2);
+  background-image:
+    linear-gradient(color-mix(in oklab, var(--line-strong) 45%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in oklab, var(--line-strong) 45%, transparent) 1px, transparent 1px);
+  background-size: 22px 22px;
+  background-position: -1px -1px;
+}

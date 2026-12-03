@@ -1,0 +1,16 @@
+{
+  "name": "Cloud Nine IELTS",
+  "short_name": "Cloud Nine",
+  "description": "Free offline IELTS preparation: practice tests, vocabulary, grammar, writing, speaking, games and progress tracking.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6ff",
+  "theme_color": "#6d5ef5",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

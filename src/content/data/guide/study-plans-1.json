@@ -1,0 +1,519 @@
+{
+  "kind": "study-plans",
+  "id": "study-plans-1",
+  "items": [
+    {
+      "id": "plan-7-day-crash",
+      "title": "7-day crash plan",
+      "summary": "A one-week sprint for a test that is already booked. Seven days cannot raise your level of English, but they can stop you losing marks to the format: instructions, timing, spelling, word limits and nerves. You sit a short diagnostic and a second mock, write two timed essays and a timed Task 1 and check them against the marking criteria, record a full speaking mock and finish with a quiet day. If unfamiliarity with the test has been costing you marks, fixing that alone can be worth up to half a band.",
+      "days": 7,
+      "minutesPerDay": 120,
+      "forWhom": "Anyone whose test is about a week away, especially first-time candidates and people returning after a long break. Start seven days before your test so that Day 7 falls on the day before it. The plan works for Academic and General Training; where the two differ, the task title says so. Days 1 to 6 need two hours each; Day 7 needs under one.",
+      "schedule": [
+        {
+          "label": "Day 1",
+          "focus": "Find out where your marks are leaking. Take a short diagnostic in all four skills under exam timing, then pick the three fixes that will win back the most marks this week. While you are at it, check your test venue and start time, and make sure your ID has not expired.",
+          "tasks": [
+            { "skill": "mock", "title": "Diagnostic: one complete Listening test, then one Reading section, timed and back to back", "minutes": 55, "to": "/mock" },
+            { "skill": "writing", "title": "Diagnostic Task 2: one essay in 40 minutes, planning included", "minutes": 40, "to": "/writing" },
+            { "skill": "speaking", "title": "Record one Part 2 talk (one minute to prepare, up to two to speak) and play it back", "minutes": 10, "to": "/speaking" },
+            { "skill": "review", "title": "Mark Listening and Reading, convert the Listening score to a band and list your top three fixes for the week", "minutes": 15, "to": "/tools/band-calculator" }
+          ]
+        },
+        {
+          "label": "Day 2",
+          "focus": "Listening technique. On the computer test you type while you listen, the recording plays once, and there is no transfer time: just two minutes at the end to check. That means spelling, numbers and word limits have to be right as you type, and in the right gap. Part 2 may include a map or plan: find the starting point before the audio begins.",
+          "tasks": [
+            { "skill": "guide", "title": "Read the Listening guide: what each of the four parts tests", "minutes": 15, "to": "/guide" },
+            { "skill": "listening", "title": "Part 1 drill: names spelt aloud, phone numbers, dates, prices and speakers who correct themselves", "minutes": 30, "to": "/listening" },
+            { "skill": "listening", "title": "Parts 2, 3 and 4 under exam timing, then check every answer against the transcript", "minutes": 45, "to": "/listening" },
+            { "skill": "vocabulary", "title": "Spelling drill: words that are easy to misspell under pressure", "minutes": 15, "to": "/vocabulary" },
+            { "skill": "speaking", "title": "Speaking Part 1: record six answers on familiar topics and listen back for one-word replies", "minutes": 15, "to": "/speaking" }
+          ]
+        },
+        {
+          "label": "Day 3",
+          "focus": "Reading timing and True/False/Not Given logic. Spend no more than about 20 minutes on a section, and move faster through the easier first one to bank time for the hardest. NOT GIVEN means the text does not say; FALSE means it says the opposite. Prove every answer from the words on the page, never from what you already know about the topic.",
+          "tasks": [
+            { "skill": "review", "title": "Error log: re-test the Listening items you missed on Days 1 and 2", "minutes": 10, "to": "/progress" },
+            { "skill": "reading", "title": "True/False/Not Given clinic: one section untimed, finding the proof for every answer", "minutes": 35, "to": "/reading" },
+            { "skill": "reading", "title": "One mixed section against the clock (20 minutes), then review every wrong answer, including any over the word limit", "minutes": 45, "to": "/reading" },
+            { "skill": "vocabulary", "title": "Paraphrase spotting: match the wording of the questions to the wording of the text", "minutes": 15, "to": "/vocabulary" },
+            { "skill": "speaking", "title": "Speaking Part 3: record four answers that each give a view, a reason and an example", "minutes": 15, "to": "/speaking" }
+          ]
+        },
+        {
+          "label": "Day 4",
+          "focus": "Writing. Task 2 counts twice as much as Task 1 and deserves about 40 of your 60 minutes, so it gets most of today. Mark your Day 1 essay against the four criteria and drill its most frequent error, then write a fresh timed essay of at least 250 words. Finish with Task 1 in 20 minutes, built around what Band 7 asks for: a clear overview in an Academic report, or a clear purpose and all three bullets covered in a General Training letter. The computer test counts your words but has no spellcheck.",
+          "tasks": [
+            { "skill": "guide", "title": "Read the Writing guide on the four marking criteria, then use it to mark your Day 1 essay", "minutes": 20, "to": "/guide" },
+            { "skill": "grammar", "title": "Grammar repair: drill the error type that appeared most often in your Day 1 essay", "minutes": 15, "to": "/grammar" },
+            { "skill": "writing", "title": "Timed Task 2 in 40 minutes, then 10 minutes checking it against the criteria", "minutes": 50, "to": "/writing" },
+            { "skill": "writing", "title": "Task 1 in 20 minutes: lead with a clear overview (Academic) or state your purpose in the opening lines (General Training), then check it", "minutes": 25, "to": "/writing" },
+            { "skill": "vocabulary", "title": "Vocabulary review: the words from your spelling and paraphrase work", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 5",
+          "focus": "Second mock, three days before the test and the last long sitting of the week. Do it at the time of day your test starts, mark it straight away and log every mistake by its cause. If you can spare another hour, carry straight on into a timed Writing paper to feel the whole sitting without a break.",
+          "tasks": [
+            { "skill": "mock", "title": "Mock: a complete Listening test, then a complete Reading test, with no pause between them", "minutes": 95, "to": "/mock" },
+            { "skill": "review", "title": "Mark both papers, convert your scores to bands and log every mistake", "minutes": 25, "to": "/tools/band-calculator" }
+          ]
+        },
+        {
+          "label": "Day 6",
+          "focus": "Speaking and error-log repair. Record a speaking mock with all three parts, listen back the way an examiner would and fix what you hear. Then do your last timed section and clear as much of the error log as you can. No full Listening or Reading test today: the final 48 hours are for sharpening, not testing.",
+          "tasks": [
+            { "skill": "speaking", "title": "Speaking mock: Parts 1, 2 and 3 in one recording", "minutes": 20, "to": "/speaking" },
+            { "skill": "speaking", "title": "Listen back, note three fixes, then re-record Part 2 on a new topic", "minutes": 25, "to": "/speaking" },
+            { "skill": "reading", "title": "Last timed section: one Reading section in 20 minutes, then check it", "minutes": 30, "to": "/reading" },
+            { "skill": "review", "title": "Error-log repair: re-test every item still open from Days 1 to 5", "minutes": 35, "to": "/progress" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 7",
+          "focus": "The day before the test. No mocks and no new material; keep it under an hour. Pack the same ID you used to book (without it you cannot sit the test), check your start time and route, and aim for seven to nine hours' sleep.",
+          "tasks": [
+            { "skill": "review", "title": "Read through your error log and your top three fixes", "minutes": 15, "to": "/progress" },
+            { "skill": "speaking", "title": "Warm up your voice: answer five Part 1 questions aloud", "minutes": 10, "to": "/speaking" },
+            { "skill": "vocabulary", "title": "One short vocabulary review, nothing new", "minutes": 10, "to": "/vocabulary/review" },
+            { "skill": "guide", "title": "Test-day checklist: ID, timings, water in a clear bottle and what to leave at home", "minutes": 10, "to": "/guide" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan-14-day-focus",
+      "title": "14-day focus plan",
+      "summary": "Two weeks to sharpen technique and remove avoidable losses. Week 1 builds a full baseline over two days, then works through each skill by question type, with two essays checked against the marking criteria. Week 2 moves to timed sections, speaking mocks and a taper. Mock checkpoints on Days 1, 7 and 11 show whether your fixes are holding. A fortnight will not change your underlying level, but it can make your performance steadier and close the gaps that the format causes.",
+      "days": 14,
+      "minutesPerDay": 90,
+      "forWhom": "Candidates with a test about a fortnight away and 90 minutes a day. Start 14 days before the test so that Day 14 is the day before. Suits Academic and General Training; Task 1 tasks say where the two differ. The three mock days run about five minutes over, because a Listening test followed by a full Reading paper takes around 95 minutes.",
+      "schedule": [
+        {
+          "label": "Day 1",
+          "focus": "Baseline, part one. Sit a full Listening test and a full Reading test with no break between them, as in the real test. Don't look at the answers yet: you will mark them at the start of tomorrow's session.",
+          "tasks": [
+            { "skill": "mock", "title": "Diagnostic Listening: one complete test under exam conditions", "minutes": 35, "to": "/mock" },
+            { "skill": "mock", "title": "Diagnostic Reading: three sections in 60 minutes, straight after Listening", "minutes": 60, "to": "/mock" }
+          ]
+        },
+        {
+          "label": "Day 2",
+          "focus": "Baseline, part two. Mark yesterday's papers, then complete the picture with a full Writing paper and a recorded speaking test. Write without a dictionary or translation tool: the aim is an honest starting point, not a good-looking one.",
+          "tasks": [
+            { "skill": "review", "title": "Mark Day 1's papers and convert both scores to bands", "minutes": 15, "to": "/tools/band-calculator" },
+            { "skill": "writing", "title": "Diagnostic Writing: Task 1 in 20 minutes, then Task 2 in 40", "minutes": 60, "to": "/writing" },
+            { "skill": "speaking", "title": "Diagnostic Speaking: record a full test, Parts 1 to 3", "minutes": 15, "to": "/speaking" }
+          ]
+        },
+        {
+          "label": "Day 3",
+          "focus": "Set priorities, then start on Listening technique. Compare each skill with your target, including any minimum per skill (when there is one, your weakest skill decides the outcome), and choose three fixes. From now on, review each practice set for at least as long as it took to do.",
+          "tasks": [
+            { "skill": "review", "title": "Compare your diagnostic with your target and write down your top three fixes", "minutes": 15, "to": "/progress" },
+            { "skill": "listening", "title": "Form and note completion: predict each gap's answer type, then check spelling against the transcript", "minutes": 25, "to": "/listening" },
+            { "skill": "listening", "title": "Multiple choice, matching and map labelling: catch options that are mentioned, then ruled out", "minutes": 25, "to": "/listening" },
+            { "skill": "speaking", "title": "Part 1: record answers to five questions, each with a reason or an example", "minutes": 10, "to": "/speaking" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 15, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 4",
+          "focus": "Reading technique by question type. Work untimed today and prove every answer from the text. Matching headings tests the main idea of a whole paragraph, not a detail that happens to share a word with one of the headings. In completion tasks, an answer that is misspelt or breaks the word limit is marked wrong.",
+          "tasks": [
+            { "skill": "review", "title": "Error log: re-test yesterday's Listening mistakes", "minutes": 10, "to": "/progress" },
+            { "skill": "reading", "title": "True/False/Not Given and Yes/No/Not Given: one set untimed, with proof for every answer", "minutes": 25, "to": "/reading" },
+            { "skill": "reading", "title": "Matching headings and matching information: main idea versus detail", "minutes": 25, "to": "/reading" },
+            { "skill": "reading", "title": "Sentence and summary completion: words copied exactly from the text, within the word limit", "minutes": 15, "to": "/reading" },
+            { "skill": "vocabulary", "title": "Paraphrase practice: pair the question wording with the text's wording", "minutes": 15, "to": "/vocabulary" }
+          ]
+        },
+        {
+          "label": "Day 5",
+          "focus": "Writing feedback loop. Task 2 counts twice as much as Task 1, so it comes first. Mark your diagnostic essay against the four criteria and rebuild its weakest paragraph, then write a fresh essay that carries the fixes forward.",
+          "tasks": [
+            { "skill": "guide", "title": "Read the Writing guide: the four marking criteria and the main Task 2 question types", "minutes": 10, "to": "/guide" },
+            { "skill": "writing", "title": "Mark your diagnostic essay against the criteria and rewrite its weakest paragraph", "minutes": 25, "to": "/writing" },
+            { "skill": "writing", "title": "Essay 2: a new Task 2 question in 40 minutes, planning included", "minutes": 40, "to": "/writing" },
+            { "skill": "grammar", "title": "Grammar: the error type that appeared most often in your diagnostic essay", "minutes": 15, "to": "/grammar" }
+          ]
+        },
+        {
+          "label": "Day 6",
+          "focus": "Speaking technique and Task 1. In Parts 1 and 3, answer, give a reason and add an example. In Part 2, use your minute of preparation for a few key words, not full sentences. For Task 1, an Academic report needs a clear overview and a General Training letter needs its purpose stated early.",
+          "tasks": [
+            { "skill": "writing", "title": "Check yesterday's essay against the criteria and note two fixes", "minutes": 15, "to": "/writing" },
+            { "skill": "speaking", "title": "Parts 1 and 3: record six answers, each with a reason and an example", "minutes": 20, "to": "/speaking" },
+            { "skill": "speaking", "title": "Part 2: one minute of notes and a two-minute talk, recorded twice on the same card", "minutes": 20, "to": "/speaking" },
+            { "skill": "writing", "title": "Task 1 in 20 minutes, then check the overview (Academic) or the purpose, bullets and tone (General Training)", "minutes": 25, "to": "/writing" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 7",
+          "focus": "Mid-point mock. Sit a fresh Listening and Reading pair at the time of day your test starts, with no break between them, and resist checking answers in between. You will mark them tomorrow and compare with Day 1.",
+          "tasks": [
+            { "skill": "mock", "title": "Mock Listening: one complete test, recording played once", "minutes": 35, "to": "/mock" },
+            { "skill": "mock", "title": "Mock Reading: three sections in 60 minutes, no extra time", "minutes": 60, "to": "/mock" }
+          ]
+        },
+        {
+          "label": "Day 8",
+          "focus": "One week to go. Mark the mock and sort every error by cause, then drill the question type that cost you most in each paper. Today, also check your venue, start time and route, and make sure your ID has not expired.",
+          "tasks": [
+            { "skill": "review", "title": "Mark Day 7's mock, compare it with Day 1 and log each error with its cause", "minutes": 30, "to": "/tools/band-calculator" },
+            { "skill": "listening", "title": "Drill the Listening question type you dropped the most marks on", "minutes": 25, "to": "/listening" },
+            { "skill": "reading", "title": "Drill the Reading question type you dropped the most marks on", "minutes": 25, "to": "/reading" },
+            { "skill": "vocabulary", "title": "Spaced vocabulary review", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 9",
+          "focus": "A full Writing paper under time, plus a speaking mock. Manage the hour yourself: about 20 minutes for Task 1 and 40 for Task 2, and don't polish Task 1 at the expense of Task 2. The computer counts your words but has no spellcheck, so keep the last three minutes for proofreading verb endings, articles and the spelling of your key words.",
+          "tasks": [
+            { "skill": "writing", "title": "Full Writing paper: Task 1 then Task 2 in 60 minutes", "minutes": 60, "to": "/writing" },
+            { "skill": "speaking", "title": "Speaking mock: all three parts, recorded", "minutes": 15, "to": "/speaking" },
+            { "skill": "review", "title": "Error log: re-test the items you logged yesterday", "minutes": 15, "to": "/progress" }
+          ]
+        },
+        {
+          "label": "Day 10",
+          "focus": "Feedback day. Improve yesterday's work before producing more: Writing and Speaking gain most from fixing and redoing, not from piling up new attempts. Finish with timed Listening.",
+          "tasks": [
+            { "skill": "writing", "title": "Check yesterday's paper against the criteria, then rewrite the Task 2 introduction and one body paragraph", "minutes": 25, "to": "/writing" },
+            { "skill": "speaking", "title": "Listen back to the speaking mock and re-record your two weakest answers", "minutes": 20, "to": "/speaking" },
+            { "skill": "listening", "title": "Listening Parts 2 and 4 under exam timing, then a transcript review", "minutes": 30, "to": "/listening" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 15, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 11",
+          "focus": "Final mock, four days before the test; after today there are no more full mocks. Sit it at your test's start time. If you can find another hour, carry straight on into a timed Writing paper to rehearse the whole sitting without a break.",
+          "tasks": [
+            { "skill": "mock", "title": "Final mock Listening: a complete test under exam conditions", "minutes": 35, "to": "/mock" },
+            { "skill": "mock", "title": "Final mock Reading: 60 minutes, straight after Listening", "minutes": 60, "to": "/mock" }
+          ]
+        },
+        {
+          "label": "Day 12",
+          "focus": "Repair day. Mark the final mock and compare all three results, looking for a pattern rather than one jump: a half-band change in a single skill can be chance. Then clear the error log: an item counts as fixed only when you get it right without looking at the answer.",
+          "tasks": [
+            { "skill": "review", "title": "Mark Day 11's mock and compare it with Days 1 and 7", "minutes": 20, "to": "/tools/band-calculator" },
+            { "skill": "review", "title": "Error-log repair: re-test every item still marked open", "minutes": 30, "to": "/progress" },
+            { "skill": "speaking", "title": "Speaking mock on fresh topics, recorded, with one fix noted for each part", "minutes": 25, "to": "/speaking" },
+            { "skill": "grammar", "title": "Grammar: quick review of the two error types you make most often", "minutes": 15, "to": "/grammar" }
+          ]
+        },
+        {
+          "label": "Day 13",
+          "focus": "Two days out: the last timed practice and the end of new material. Keep every task short and sharp, and stop when the time is up.",
+          "tasks": [
+            { "skill": "reading", "title": "Last timed section: one Reading section in 20 minutes, then check it", "minutes": 30, "to": "/reading" },
+            { "skill": "writing", "title": "Plan three Task 2 questions in five minutes each; no full essays", "minutes": 15, "to": "/writing" },
+            { "skill": "speaking", "title": "Two Part 2 talks, recorded, with one minute of notes each", "minutes": 15, "to": "/speaking" },
+            { "skill": "review", "title": "Error log: one last pass through the open items", "minutes": 15, "to": "/progress" },
+            { "skill": "vocabulary", "title": "Vocabulary review", "minutes": 15, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 14",
+          "focus": "The day before the test. Under an hour, nothing new and no mocks. Set out the same ID you booked with, and remember that phones and watches stay outside the test room; water is allowed only in a clear bottle. Then rest.",
+          "tasks": [
+            { "skill": "review", "title": "Read back over your three fixes and the notes from each mock", "minutes": 15, "to": "/progress" },
+            { "skill": "vocabulary", "title": "A light vocabulary game, just for confidence", "minutes": 10, "to": "/games" },
+            { "skill": "speaking", "title": "Say a few Part 1 answers aloud to warm up", "minutes": 10, "to": "/speaking" },
+            { "skill": "guide", "title": "Go through the test-day checklist and lay out everything you need", "minutes": 10, "to": "/guide" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan-30-day-steady",
+      "title": "30-day steady plan",
+      "summary": "A month of steady daily practice in four phases: untimed accuracy and format, timed sections with a write-check-rewrite loop, drilling your weakest question types alongside speaking mocks, and finally simulation and a taper. Mocks come at the start, at the end of week 2, at the start of the final phase and as a dress rehearsal four to five days out; an hour cannot hold a full test, so each checkpoint spreads its papers over two days. At an hour a day, half a band is plausible if format and timing are costing you marks; a full band usually takes three to six months of steady work.",
+      "days": 30,
+      "minutesPerDay": 60,
+      "forWhom": "Candidates with about a month to go who can give an hour a day and want steady habits rather than a last-minute cram. Start 30 days before your test so that Day 30 is the day before. Suits Academic and General Training; Task 1 tasks note where the two differ. The days with a full Reading or Writing mock run about five minutes over.",
+      "schedule": [
+        {
+          "label": "Day 1",
+          "focus": "Start with a baseline, not a lesson. Sit one complete Listening test and one Reading section under exam timing, with no pausing or replaying, so the scores show where you really are.",
+          "tasks": [
+            { "skill": "mock", "title": "Diagnostic Listening: a complete four-part test, recording played once", "minutes": 35, "to": "/mock" },
+            { "skill": "mock", "title": "Diagnostic Reading: one section and its questions in 20 minutes", "minutes": 20, "to": "/mock" },
+            { "skill": "review", "title": "Note your raw scores and the question types you got wrong", "minutes": 5, "to": "/progress" }
+          ]
+        },
+        {
+          "label": "Day 2",
+          "focus": "Complete the baseline with Writing and Speaking. Write without a dictionary or translation tool, and record your speaking so you can hear it the way an examiner does.",
+          "tasks": [
+            { "skill": "writing", "title": "Diagnostic Task 2: one essay in 40 minutes, planning included", "minutes": 40, "to": "/writing" },
+            { "skill": "speaking", "title": "Diagnostic Speaking: record a full practice test, Parts 1 to 3", "minutes": 15, "to": "/speaking" },
+            { "skill": "vocabulary", "title": "Pick a topic deck and learn its first few words", "minutes": 5, "to": "/vocabulary" }
+          ]
+        },
+        {
+          "label": "Day 3",
+          "focus": "Turn the diagnostic into a plan. Compare each skill with your target, including any minimum per skill, and give a little extra time to the skill furthest below it. Then learn how Listening works on computer: you type as you listen and get two minutes at the end to check.",
+          "tasks": [
+            { "skill": "review", "title": "Convert your Listening score to a band, compare every skill with your target and choose your top three fixes", "minutes": 15, "to": "/tools/band-calculator" },
+            { "skill": "guide", "title": "Read the Listening guide: the four parts and what each one tests", "minutes": 10, "to": "/guide" },
+            { "skill": "listening", "title": "Part 1, untimed: predict each gap's answer type, then check your spelling and numbers", "minutes": 25, "to": "/listening" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 4",
+          "focus": "Accuracy before speed. Work through a Reading section slowly and prove every answer from the exact words in the text. NOT GIVEN means the text does not say; FALSE means it says the opposite.",
+          "tasks": [
+            { "skill": "reading", "title": "True/False/Not Given, untimed: find and underline the proof for every answer", "minutes": 30, "to": "/reading" },
+            { "skill": "reading", "title": "Review: for each wrong answer, write one line on why the right answer is right", "minutes": 15, "to": "/reading" },
+            { "skill": "vocabulary", "title": "Paraphrase pairs: match question wording to the text's wording", "minutes": 15, "to": "/vocabulary" }
+          ]
+        },
+        {
+          "label": "Day 5",
+          "focus": "Task 2 counts twice as much as Task 1, so start Writing there. Learn what the four criteria reward, then rebuild your diagnostic essay instead of writing a new one.",
+          "tasks": [
+            { "skill": "guide", "title": "Read the Writing guide: the four criteria and the main Task 2 question types", "minutes": 15, "to": "/guide" },
+            { "skill": "writing", "title": "Plan two Task 2 questions in five minutes each: position, two main ideas, an example for each", "minutes": 15, "to": "/writing" },
+            { "skill": "writing", "title": "Rewrite your diagnostic essay, using the criteria as a checklist", "minutes": 30, "to": "/writing" }
+          ]
+        },
+        {
+          "label": "Day 6",
+          "focus": "Speaking format and fluency. A simple shape (answer, reason, example) keeps Part 1 and Part 3 answers developed without sounding memorised. In Part 2, the one-minute plan is for key words, not sentences.",
+          "tasks": [
+            { "skill": "speaking", "title": "Part 1: record answers to eight questions on two familiar topics", "minutes": 15, "to": "/speaking" },
+            { "skill": "speaking", "title": "Part 2: one minute of notes, then a two-minute talk; record and replay it", "minutes": 15, "to": "/speaking" },
+            { "skill": "speaking", "title": "Pronunciation: word stress in the words you stumbled over on Day 2", "minutes": 15, "to": "/speaking/pronunciation" },
+            { "skill": "grammar", "title": "Grammar: one lesson on the error that appeared most in your diagnostic essay", "minutes": 15, "to": "/grammar" }
+          ]
+        },
+        {
+          "label": "Day 7",
+          "focus": "First error-log day. Re-test everything you got wrong this week. Each mistake comes back for a re-test after 1, 3, 7, 14 and 30 days, and an item counts as fixed only when you get it right without looking.",
+          "tasks": [
+            { "skill": "review", "title": "Error log: re-test every Listening and Reading mistake from Days 1 to 4", "minutes": 25, "to": "/progress" },
+            { "skill": "listening", "title": "Listening Part 2, untimed, then use the transcript to locate each answer", "minutes": 20, "to": "/listening" },
+            { "skill": "vocabulary", "title": "Spaced vocabulary review", "minutes": 15, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 8",
+          "focus": "Week 2 brings in the clock. In Listening that means typing as you hear and letting a missed answer go: the recording will not wait, and chasing one gap costs you the next.",
+          "tasks": [
+            { "skill": "listening", "title": "Listening Parts 1 to 3 under exam timing", "minutes": 25, "to": "/listening" },
+            { "skill": "listening", "title": "Transcript review: find the words behind every answer, right or wrong", "minutes": 25, "to": "/listening" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 9",
+          "focus": "Timed Reading. Aim for about 20 minutes a section. If one question holds you up, guess, note its number and move on: there is no penalty for a wrong answer, and a blank earns nothing.",
+          "tasks": [
+            { "skill": "reading", "title": "One Reading section in 20 minutes, exam conditions", "minutes": 20, "to": "/reading" },
+            { "skill": "reading", "title": "Review every wrong answer and log its cause: missed paraphrase, distractor, timing or vocabulary", "minutes": 25, "to": "/reading" },
+            { "skill": "grammar", "title": "Grammar: complex sentences you can use in Task 2", "minutes": 15, "to": "/grammar" }
+          ]
+        },
+        {
+          "label": "Day 10",
+          "focus": "Task 1 in 20 minutes and at least 150 words. Academic: make the overview of the main trends, differences or stages unmistakable, because Band 7 needs a clear one. General Training: state your purpose early, cover all three bullet points and keep one tone from greeting to sign-off.",
+          "tasks": [
+            { "skill": "writing", "title": "Task 1 in 20 minutes", "minutes": 20, "to": "/writing" },
+            { "skill": "writing", "title": "Compare it with the model answer and check it against the criteria", "minutes": 20, "to": "/writing" },
+            { "skill": "writing", "title": "Rewrite your overview (Academic) or the letter's opening and closing (General Training)", "minutes": 10, "to": "/writing" },
+            { "skill": "vocabulary", "title": "Spaced vocabulary review", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 11",
+          "focus": "Task 2 against the clock: 40 minutes including the plan, and at least 250 words. Then mark it yourself with the criteria and choose exactly two things to fix tomorrow.",
+          "tasks": [
+            { "skill": "writing", "title": "Task 2 in 40 minutes, planning included", "minutes": 40, "to": "/writing" },
+            { "skill": "writing", "title": "Self-check against the four criteria and mark two fixes for tomorrow's rewrite", "minutes": 20, "to": "/writing" }
+          ]
+        },
+        {
+          "label": "Day 12",
+          "focus": "The rewrite is where Writing actually improves. Fix the two problems you marked yesterday, then move on to Speaking Part 3, where answers need to compare, speculate and evaluate rather than describe.",
+          "tasks": [
+            { "skill": "writing", "title": "Rewrite yesterday's essay, fixing the two problems you marked", "minutes": 25, "to": "/writing" },
+            { "skill": "speaking", "title": "Part 3: record six answers, each with a view, a reason and an example", "minutes": 20, "to": "/speaking" },
+            { "skill": "review", "title": "Error log: re-test the items you logged on Days 8 and 9", "minutes": 15, "to": "/progress" }
+          ]
+        },
+        {
+          "label": "Day 13",
+          "focus": "Two-week checkpoint, part one. Sit a full Listening test under strict conditions: one play, no pausing, two minutes to check at the end. Then compare the score with Day 1.",
+          "tasks": [
+            { "skill": "mock", "title": "Mock Listening: a complete test under exam conditions", "minutes": 35, "to": "/mock" },
+            { "skill": "review", "title": "Convert your score and compare it with your diagnostic", "minutes": 5, "to": "/tools/band-calculator" },
+            { "skill": "review", "title": "Log every Listening error with its cause", "minutes": 10, "to": "/progress" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 14",
+          "focus": "Two-week checkpoint, part two: a full Reading test in 60 minutes with no extra time. Note the score today and save the detailed review for tomorrow, when you will read your mistakes with fresh eyes.",
+          "tasks": [
+            { "skill": "mock", "title": "Mock Reading: three sections in 60 minutes", "minutes": 60, "to": "/mock" },
+            { "skill": "review", "title": "Note your raw score and which section ran over time", "minutes": 5, "to": "/progress" }
+          ]
+        },
+        {
+          "label": "Day 15",
+          "focus": "Re-plan from the checkpoint. Review the Reading paper, compare both checkpoint scores with your target and move extra time to the skill furthest below it for the coming week.",
+          "tasks": [
+            { "skill": "review", "title": "Review every Reading mistake, log its cause and rank your three weakest question types", "minutes": 30, "to": "/progress" },
+            { "skill": "reading", "title": "Drill your weakest Reading question type, untimed", "minutes": 20, "to": "/reading" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 16",
+          "focus": "Weak-type drill: Listening. Work only on the question type that cost you most at the checkpoint, and listen for the signposts and corrections ('actually', 'sorry, I mean') that come just before an answer changes.",
+          "tasks": [
+            { "skill": "listening", "title": "Two sets of your weakest Listening question type, under exam timing", "minutes": 30, "to": "/listening" },
+            { "skill": "listening", "title": "Transcript review: what did the speaker say just before each answer?", "minutes": 20, "to": "/listening" },
+            { "skill": "vocabulary", "title": "Spaced vocabulary review", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 17",
+          "focus": "First full speaking mock. Record all three parts in one go, as in the real test (11 to 14 minutes), then listen back as an examiner would: fluency and coherence, vocabulary, grammar and pronunciation.",
+          "tasks": [
+            { "skill": "speaking", "title": "Speaking mock: Parts 1, 2 and 3 in one recording", "minutes": 15, "to": "/speaking" },
+            { "skill": "speaking", "title": "Listen back and score yourself on each of the four criteria", "minutes": 20, "to": "/speaking" },
+            { "skill": "speaking", "title": "Pronunciation: chunking and sentence stress", "minutes": 15, "to": "/speaking/pronunciation" },
+            { "skill": "grammar", "title": "Grammar: past tenses for Part 2 stories", "minutes": 10, "to": "/grammar" }
+          ]
+        },
+        {
+          "label": "Day 18",
+          "focus": "Writing: your hardest essay type. Choose the Task 2 type you usually avoid (opinion, discussion, advantages and disadvantages, problem and solution, or a two-part question) and write it under time.",
+          "tasks": [
+            { "skill": "writing", "title": "Task 2 in 40 minutes on the essay type you find hardest", "minutes": 40, "to": "/writing" },
+            { "skill": "writing", "title": "Check it against the criteria and mark two fixes", "minutes": 20, "to": "/writing" }
+          ]
+        },
+        {
+          "label": "Day 19",
+          "focus": "Weak-type drill: Reading, now against the clock. Work on the question type you ranked weakest on Day 15, and review for at least as long as you practise.",
+          "tasks": [
+            { "skill": "reading", "title": "One timed section built around your weakest question type (20 minutes)", "minutes": 20, "to": "/reading" },
+            { "skill": "reading", "title": "Review each wrong answer: which words in the text did you miss?", "minutes": 25, "to": "/reading" },
+            { "skill": "vocabulary", "title": "Paraphrase practice: synonyms from today's section", "minutes": 15, "to": "/vocabulary" }
+          ]
+        },
+        {
+          "label": "Day 20",
+          "focus": "Feedback loop for both productive skills. Rewrite Day 18's essay, then record a second speaking mock and check whether the fixes from Day 17 have stuck.",
+          "tasks": [
+            { "skill": "writing", "title": "Rewrite Day 18's essay, fixing the two problems you marked", "minutes": 25, "to": "/writing" },
+            { "skill": "speaking", "title": "Speaking mock 2, recorded, on new topics", "minutes": 15, "to": "/speaking" },
+            { "skill": "speaking", "title": "Compare it with Day 17's recording: did your fixes hold?", "minutes": 10, "to": "/speaking" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 21",
+          "focus": "Error-log day, the last before the final phase. Re-test every open item and retire the ones you now get right without looking. Then give Task 1 its first outing since Day 10, on a type you have not tried yet, so that tomorrow's Writing mock holds no surprises.",
+          "tasks": [
+            { "skill": "review", "title": "Error-log repair: re-test every item still marked open", "minutes": 25, "to": "/progress" },
+            { "skill": "writing", "title": "Task 1 in 20 minutes on a new type (a map or process for Academic, a letter in a different tone for General Training), then compare it with the model answer", "minutes": 25, "to": "/writing" },
+            { "skill": "grammar", "title": "Grammar: redo the exercises from your Day 6 lesson", "minutes": 10, "to": "/grammar" }
+          ]
+        },
+        {
+          "label": "Day 22",
+          "focus": "Final phase. Begin with a full Writing paper: both tasks in 60 minutes, managing the split yourself. About 20 minutes on Task 1 leaves the 40 that Task 2 needs.",
+          "tasks": [
+            { "skill": "mock", "title": "Mock Writing: Task 1 and Task 2 in 60 minutes", "minutes": 60, "to": "/mock" },
+            { "skill": "review", "title": "Note when you finished each task and your two word counts", "minutes": 5, "to": "/progress" }
+          ]
+        },
+        {
+          "label": "Day 23",
+          "focus": "Mark the Writing mock honestly against the criteria, then sit a speaking mock on topics you have not practised. Unfamiliar topics are the real test of fluency.",
+          "tasks": [
+            { "skill": "writing", "title": "Check both mock tasks against the criteria and estimate a band for each", "minutes": 25, "to": "/writing" },
+            { "skill": "speaking", "title": "Speaking mock 3, recorded, on unfamiliar topics", "minutes": 15, "to": "/speaking" },
+            { "skill": "speaking", "title": "Listen back and note one fix for each part", "minutes": 10, "to": "/speaking" },
+            { "skill": "vocabulary", "title": "Vocabulary review", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 24",
+          "focus": "One week to go. Repair what the Writing and Speaking mocks showed, and keep Listening sharp. Today, also check your venue, start time and route, and make sure your ID is still valid.",
+          "tasks": [
+            { "skill": "writing", "title": "Rewrite the weaker of your two mock tasks", "minutes": 25, "to": "/writing" },
+            { "skill": "listening", "title": "Listening Part 4 under exam timing, then a transcript review", "minutes": 25, "to": "/listening" },
+            { "skill": "review", "title": "Error log: re-test the items due today", "minutes": 10, "to": "/progress" }
+          ]
+        },
+        {
+          "label": "Day 25",
+          "focus": "Sharpen Reading and Speaking before the dress rehearsal. In Reading, move quickly through an easier section to bank time for a harder one; in Part 3, push each answer past description into comparison or speculation.",
+          "tasks": [
+            { "skill": "reading", "title": "One Reading section in 20 minutes", "minutes": 20, "to": "/reading" },
+            { "skill": "reading", "title": "Review every wrong answer", "minutes": 15, "to": "/reading" },
+            { "skill": "speaking", "title": "Part 3: record four answers that compare or speculate", "minutes": 15, "to": "/speaking" },
+            { "skill": "vocabulary", "title": "Spaced vocabulary review", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 26",
+          "focus": "Dress rehearsal, part one, five days out. Sit it at the time of day your test starts, at a clear desk with your phone in another room. If you can free a three-hour slot, sit Listening, Reading and Writing back to back today instead, and use tomorrow to review.",
+          "tasks": [
+            { "skill": "mock", "title": "Dress rehearsal Listening: a complete test under exam conditions", "minutes": 35, "to": "/mock" },
+            { "skill": "review", "title": "Mark it and log every error", "minutes": 15, "to": "/progress" },
+            { "skill": "vocabulary", "title": "Vocabulary review: words due today", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 27",
+          "focus": "Dress rehearsal, part two, four days out: a full Reading test at your test's start time. This is your last full paper before the real thing. When you compare it with Day 14, remember that a half-band change in one skill can be chance; the question types you now get right tell you more.",
+          "tasks": [
+            { "skill": "mock", "title": "Dress rehearsal Reading: three sections in 60 minutes", "minutes": 60, "to": "/mock" },
+            { "skill": "review", "title": "Convert your score and compare it with the Day 14 checkpoint", "minutes": 5, "to": "/tools/band-calculator" }
+          ]
+        },
+        {
+          "label": "Day 28",
+          "focus": "Three days out. Review the Reading rehearsal, then keep Writing and Speaking warm with short tasks rather than full papers.",
+          "tasks": [
+            { "skill": "review", "title": "Review every mistake from yesterday's Reading and log its cause", "minutes": 20, "to": "/progress" },
+            { "skill": "writing", "title": "Plan three Task 2 questions and write an introduction for each", "minutes": 20, "to": "/writing" },
+            { "skill": "speaking", "title": "Two Part 2 talks, recorded", "minutes": 10, "to": "/speaking" },
+            { "skill": "vocabulary", "title": "Vocabulary review", "minutes": 10, "to": "/vocabulary/review" }
+          ]
+        },
+        {
+          "label": "Day 29",
+          "focus": "Two days out: the last timed practice and the end of new material. From here on you are revising, not learning.",
+          "tasks": [
+            { "skill": "reading", "title": "Last timed section: one Reading section in 20 minutes, then check it", "minutes": 30, "to": "/reading" },
+            { "skill": "review", "title": "Error log: a final pass through every open item", "minutes": 20, "to": "/progress" },
+            { "skill": "speaking", "title": "Answer a few Part 1 questions aloud", "minutes": 10, "to": "/speaking" }
+          ]
+        },
+        {
+          "label": "Day 30",
+          "focus": "The day before. Keep it short and easy: no mocks, nothing new. Pack the same ID you used to book (without it you cannot sit the test), check your start time and route, and plan to arrive by the time on your confirmation.",
+          "tasks": [
+            { "skill": "review", "title": "Re-read your top three fixes and the notes from each mock", "minutes": 10, "to": "/progress" },
+            { "skill": "vocabulary", "title": "A short, easy word game", "minutes": 10, "to": "/games" },
+            { "skill": "guide", "title": "Test-day checklist: ID, timings, water in a clear bottle and what stays outside the room", "minutes": 10, "to": "/guide" },
+            { "skill": "speaking", "title": "Say five Part 1 answers aloud to warm up", "minutes": 5, "to": "/speaking" }
+          ]
+        }
+      ]
+    }
+  ]
+}

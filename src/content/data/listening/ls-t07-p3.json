@@ -1,0 +1,408 @@
+{
+  "kind": "listening",
+  "id": "ls-t07-p3",
+  "test": 7,
+  "part": 3,
+  "title": "Critiquing a study of chess and maths",
+  "blurb": "Two education students and their tutor weigh up a journal article claiming that weekly chess lessons raise primary pupils' maths scores, from its participants and its test to the advice it gives schools.",
+  "topic": "education",
+  "scenario": "You will hear two education students, Felix and Leah, discussing a journal article about chess lessons in primary schools with their tutor, Dr Calloway.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Ruth Calloway",
+      "role": "Education tutor",
+      "gender": "female",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Felix Adebayo",
+      "role": "Education student",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "C",
+      "name": "Leah Nakamura",
+      "role": "Education student",
+      "gender": "female",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Come in, both of you. So, you've read the Brandt and Okoro article on chess lessons and maths. Before we get to the problems, I'd like to hear what you think the authors did well. Leah?"
+    },
+    {
+      "speaker": "C",
+      "text": "Honestly, I thought the opening section was the strongest part. They go through about forty years of earlier research on chess in schools and explain really clearly how the debate has developed."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I'd go along with that. I was also going to say the size of the study. Ninety-six pupils sounded like quite a lot at first."
+    },
+    {
+      "speaker": "A",
+      "text": "And now?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, split into two groups, it's only forty-eight in each, which isn't much to base big claims on. What I would still praise is how they describe what they actually did. They give every detail: what the coaches covered each week, how long each lesson lasted, even the order of the puzzles in the test."
+    },
+    {
+      "speaker": "C",
+      "text": "Right, so another team could repeat it exactly. I nearly said the results section too, because the charts look so professional, but I couldn't work out what the scale on the side meant."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, the labelling's poor there. And the section on limitations?"
+    },
+    {
+      "speaker": "C",
+      "text": "Hmm, two sentences at the very end? I wouldn't call that a strength."
+    },
+    {
+      "speaker": "A",
+      "text": "Fair enough. What about the participants?"
+    },
+    {
+      "speaker": "B",
+      "text": "My first thought was that the chess group were older."
+    },
+    {
+      "speaker": "C",
+      "text": "I checked that, actually. The average ages are only a month apart, so that's not an issue. What bothered me much more was how the chess group was formed. Nobody was placed in it. The pupils signed up for the lessons themselves."
+    },
+    {
+      "speaker": "A",
+      "text": "And why does that matter?"
+    },
+    {
+      "speaker": "C",
+      "text": "Because a child who chooses to spend a lunchtime on chess probably enjoys puzzles and numbers already. So the difference might have nothing to do with the lessons."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. And the maths test was given and marked by the pupils' own class teachers, who knew perfectly well which children had been going to chess."
+    },
+    {
+      "speaker": "A",
+      "text": "That's not unusual in school-based research."
+    },
+    {
+      "speaker": "B",
+      "text": "Maybe not, but they'd hardly be neutral, would they? I did wonder whether one group had more girls, but they've balanced that carefully."
+    },
+    {
+      "speaker": "C",
+      "text": "And I assumed they'd all come from one school, but it was six primary schools across the region."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. The sign-up and the marking are both serious points. Now, the test. It's a timed set of number puzzles, and the chess group scored higher after a year, which is the basis of the paper's claim. What did you make of it?"
+    },
+    {
+      "speaker": "B",
+      "text": "To be honest, it looked far too hard for nine-year-olds. Maybe some of them just gave up."
+    },
+    {
+      "speaker": "A",
+      "text": "Actually, it's a standard test that's been used with children that age in dozens of studies, so I wouldn't criticise the choice."
+    },
+    {
+      "speaker": "C",
+      "text": "What about doing it on a computer instead of on paper, though? Couldn't that change the results?"
+    },
+    {
+      "speaker": "A",
+      "text": "They ran a pilot comparing the two versions and the scores were almost identical. My real concern is that it was the only test they gave. One measure, on one morning, and they're making claims about children's mathematical ability."
+    },
+    {
+      "speaker": "C",
+      "text": "As for the conclusion, my first reaction was that they ignore the recent studies that found no effect at all."
+    },
+    {
+      "speaker": "B",
+      "text": "But they don't. That's in the opening review we were just praising."
+    },
+    {
+      "speaker": "C",
+      "text": "Oh, you're right, scrap that. Then it's really the final paragraph, where they say every primary school should make chess a compulsory part of the timetable to raise maths standards."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, that's a massive leap. Every pupil in the chess group was there because they wanted to be. None of them was made to play."
+    },
+    {
+      "speaker": "A",
+      "text": "I agree, it's the weakest point in the paper. A pity, because elsewhere they're cautious. They don't suggest the gains last into secondary school, for instance."
+    },
+    {
+      "speaker": "A",
+      "text": "There's a wider issue too. Early studies mostly seemed to find that chess helped, but many larger studies since then haven't. Why might that be?"
+    },
+    {
+      "speaker": "C",
+      "text": "Were the tests different back then?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not really, a lot of the same tests are still used. And I don't think the early researchers were careless. One common explanation is about what gets into print. If a study finds a difference, it's exciting and a journal publishes it. If it finds nothing, it often just sits in a drawer."
+    },
+    {
+      "speaker": "B",
+      "text": "So the published research makes the effect look bigger than it is."
+    },
+    {
+      "speaker": "A",
+      "text": "Possibly. It's worth a sentence in your critique."
+    },
+    {
+      "speaker": "B",
+      "text": "Speaking of which, should the critique focus mainly on the weaknesses? There are far more of them."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd keep it balanced. Markers want to see that you can recognise good practice too."
+    },
+    {
+      "speaker": "C",
+      "text": "Would it help to compare the article with one of those bigger studies?"
+    },
+    {
+      "speaker": "A",
+      "text": "In fifteen hundred words, I'd steer clear of that. What really lifts a critique from good to excellent is the last section, where you propose a better design. Show how you would run the study differently."
+    },
+    {
+      "speaker": "C",
+      "text": "Well, my dream version would follow the same children for years, testing them at eight, twelve and sixteen."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant, but that's a ten-year project. What about three or four different maths tests rather than one?"
+    },
+    {
+      "speaker": "C",
+      "text": "Dr Calloway's already made that point, so it would just repeat our earlier section. I think we should deal with the sign-up problem directly: take all the pupils who want lessons and draw names to decide which of them actually get a place."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, I like that. Then both groups are keen on chess, so any difference really comes from the lessons. Let's build the proposal around that."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. So, what's your next step?"
+    },
+    {
+      "speaker": "B",
+      "text": "Could we email the authors and ask for each school's test scores?"
+    },
+    {
+      "speaker": "A",
+      "text": "I wouldn't bother. You're unlikely to hear back before the deadline."
+    },
+    {
+      "speaker": "C",
+      "text": "Then shall we meet on Thursday and draw up a plan?"
+    },
+    {
+      "speaker": "A",
+      "text": "Before you do that, there's a review of recent research on chess and learning I'd like you both to read. I'll put it on the course page this afternoon."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, so we'll get through that first and plan afterwards. Could we make it Friday instead, Leah?"
+    },
+    {
+      "speaker": "C",
+      "text": "Friday's fine."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO features of the article do the students praise?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the overview of previous studies"
+        },
+        {
+          "key": "B",
+          "text": "the number of children who took part"
+        },
+        {
+          "key": "C",
+          "text": "the presentation of the results"
+        },
+        {
+          "key": "D",
+          "text": "the discussion of the study's limitations"
+        },
+        {
+          "key": "E",
+          "text": "the description of the procedure"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Leah calls the opening section 'the strongest part' because it goes through forty years of 'earlier research', and Felix agrees ('I'd go along with that'), so the overview of previous studies is praised ('earlier research' becomes 'previous studies'). Felix starts to praise the sample size (B) but changes his mind, because forty-eight pupils in each group 'isn't much to base big claims on'.",
+          "evidence": "They go through about forty years of earlier research on chess in schools and explain really clearly how the debate has developed."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Felix would 'still praise' how the authors 'describe what they actually did', with every detail of the lessons, their length and the order of the puzzles: that is the procedure. Leah nearly adds the results (C), but she could not understand the charts, and she rejects the limitations section (D) as only 'two sentences at the very end'.",
+          "evidence": "They give every detail: what the coaches covered each week, how long each lesson lasted, even the order of the puzzles in the test."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO weaknesses relating to the participants do the students identify?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The two groups were not the same age."
+        },
+        {
+          "key": "B",
+          "text": "The pupils in the chess group had volunteered for it."
+        },
+        {
+          "key": "C",
+          "text": "There were more girls in one group than the other."
+        },
+        {
+          "key": "D",
+          "text": "The people marking the test knew which pupils played chess."
+        },
+        {
+          "key": "E",
+          "text": "All the pupils attended a single school."
+        }
+      ],
+      "items": [
+        {
+          "n": 3,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Leah points out that 'nobody was placed' in the chess group: the pupils 'signed up for the lessons themselves', so they volunteered, and children who choose chess may already enjoy puzzles and numbers. Felix suspects the chess group were older (A), but Leah has checked: the average ages are 'only a month apart'.",
+          "evidence": "Nobody was placed in it. The pupils signed up for the lessons themselves."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Felix complains that the test was marked by the pupils' own class teachers, who 'knew perfectly well' which children went to chess, so they were not neutral. The tutor later calls this and the sign-up point 'both serious points'. Two other options are raised and then dismissed: Felix admits the researchers 'balanced that carefully' for girls (C), and the pupils came from 'six primary schools' (E).",
+          "evidence": "the maths test was given and marked by the pupils' own class teachers, who knew perfectly well which children had been going to chess."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "What is the tutor's view of the maths test used in the study?",
+          "choices": [
+            "It was too difficult for children of that age.",
+            "It was a reasonable choice but should not have been used alone.",
+            "It became less reliable when it was moved onto a computer."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Dr Calloway 'wouldn't criticise the choice' of test, but her 'real concern' is that it was 'the only test they gave'. She rejects Felix's worry that it was too hard (A) because it has been used with children that age in dozens of studies, and the computer version (C) is not a problem because the pilot found 'almost identical' scores.",
+          "evidence": "My real concern is that it was the only test they gave."
+        },
+        {
+          "n": 6,
+          "prompt": "According to the students, what is the main weakness of the article's conclusion?",
+          "choices": [
+            "It overlooks studies that found no effect from chess.",
+            "It suggests that the gains continue into secondary school.",
+            "It makes a recommendation that the data cannot support."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Leah criticises the advice that every primary school should make chess compulsory, and Felix calls it 'a massive leap' because every pupil in the chess group had chosen to be there and none was made to play. Leah's first idea (A) is wrong, as Felix reminds her the review covers those studies, and the tutor says the authors 'don't suggest the gains last into secondary school' (B).",
+          "evidence": "that's a massive leap. Every pupil in the chess group was there because they wanted to be. None of them was made to play."
+        },
+        {
+          "n": 7,
+          "prompt": "What explanation does the tutor give for the gap between early and later research findings?",
+          "choices": [
+            "Studies that found no difference were less likely to be published.",
+            "The early studies used different tests from those used today.",
+            "The early researchers collected their data carelessly."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The explanation is 'about what gets into print': a study that finds a difference gets published, while one that finds nothing often 'just sits in a drawer'. The tutor answers Leah's question about the tests (B) with 'Not really', as many of the same tests are still used, and she says she doesn't think the early researchers were careless (C).",
+          "evidence": "If it finds nothing, it often just sits in a drawer."
+        },
+        {
+          "n": 8,
+          "prompt": "What does the tutor say would most improve the students' critique?",
+          "choices": [
+            "concentrating mainly on the article's weaknesses",
+            "suggesting an improved version of the study",
+            "comparing the article with a larger study"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "'What really lifts a critique from good to excellent' means what would most improve it, and that is a final section showing 'how you would run the study differently'. Felix suggests focusing on weaknesses (A), but the tutor wants the critique 'balanced', and she tells Leah to 'steer clear' of a comparison (C) because of the word limit.",
+          "evidence": "What really lifts a critique from good to excellent is the last section, where you propose a better design."
+        },
+        {
+          "n": 9,
+          "prompt": "Which change to the study do the students decide to focus on?",
+          "choices": [
+            "choosing by chance which willing pupils receive lessons",
+            "testing the same children at several different ages",
+            "giving the children a wider range of tests"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Leah suggests taking all the pupils who want lessons and drawing 'names to decide which of them actually get a place', which is choosing by chance, and Felix agrees to 'build the proposal around that'. Testing the children at eight, twelve and sixteen (B) is dismissed as 'a ten-year project', and extra tests (C) would only repeat a point the tutor has already made.",
+          "evidence": "take all the pupils who want lessons and draw names to decide which of them actually get a place"
+        },
+        {
+          "n": 10,
+          "prompt": "What will the students do first?",
+          "choices": [
+            "contact the authors of the article",
+            "meet to plan their critique",
+            "read a review recommended by the tutor"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The tutor wants them to read a review of recent research 'before you do that', and Felix confirms they will 'get through that first and plan afterwards'. So the planning meeting (B) comes later, on Friday, and the tutor advises against emailing the authors (A) with 'I wouldn't bother'.",
+          "evidence": "Before you do that, there's a review of recent research on chess and learning I'd like you both to read."
+        }
+      ]
+    }
+  ]
+}

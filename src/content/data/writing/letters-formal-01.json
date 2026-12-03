@@ -1,0 +1,246 @@
+{
+  "kind": "writing-letter",
+  "id": "letters-formal-01",
+  "items": [
+    {
+      "id": "lt-formal-1-1",
+      "tone": "formal",
+      "purpose": "complaint",
+      "topic": "technology",
+      "title": "A laptop that arrived damaged",
+      "situation": "You recently ordered a laptop from an online retailer. When the parcel was delivered, you found that the laptop was damaged.",
+      "task": "Write a letter to the retailer. In your letter:",
+      "bullets": [
+        "give details of what you ordered and when it arrived",
+        "describe the damage to the laptop",
+        "explain what action you expect the company to take"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        { "label": "Opening: purpose", "notes": "Say at once that this is a complaint about a laptop bought from the website that arrived damaged. One sentence is enough." },
+        { "label": "Bullet 1: the order", "notes": "Date of the order, order number, model, colour and price, then when and how it was delivered. Invent precise details." },
+        { "label": "Bullet 2: the damage", "notes": "Three specific faults (screen, hinge, casing) and a comment on the lack of padding to show that the damage was not caused by you." },
+        { "label": "Bullet 3: action expected", "notes": "Why a working laptop matters to you, then the remedy: free collection and a replacement within seven days, with a full refund as the fallback." },
+        { "label": "Closing and sign-off", "notes": "Mention the photographs, ask for a quick reply, then 'Yours faithfully,' and your full name." }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing to complain about a laptop which I ordered from your website and which arrived in an unacceptable condition.\n\nI placed the order on 3 March (order number TK-58214) for a Corvan S14 laptop in silver, at a cost of £649. It was delivered by courier five days later.\n\nAlthough the outer box appeared intact, I discovered on opening it that the screen was cracked from one corner to the other. In addition, the left-hand hinge is so loose that the lid will not stay upright, and there is a deep dent in the casing beside the keyboard. The machine had clearly been dropped at some stage, and there was very little protective padding inside the box.\n\nAs I rely on a computer for my work as a freelance translator, I would like you to collect the damaged laptop at your own expense and send a replacement of the same model within seven days. If you are unable to do so, I would expect a full refund, including the delivery charge.\n\nI have enclosed photographs of the damage and look forward to your prompt reply.\n\nYours faithfully,\n\nNgozi Adeyemi",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "I am writing to complain about a laptop", "why": "The purpose is stated in the very first words, so the reader knows immediately what kind of letter this is." },
+        { "phrase": "arrived in an unacceptable condition", "why": "Firm but controlled. 'Unacceptable' shows dissatisfaction without the emotional language that would spoil a formal tone." },
+        { "phrase": "(order number TK-58214)", "why": "An invented reference number makes the letter realistic and is exactly what a real customer service team would need." },
+        { "phrase": "Although the outer box appeared intact", "why": "A concession clause opens a complex sentence and anticipates the retailer's likely question about the packaging." },
+        { "phrase": "so loose that the lid will not stay upright", "why": "A 'so ... that' result clause describes the fault precisely instead of simply calling the hinge 'broken'. Note the full form 'will not': contractions such as 'won't' do not belong in a formal letter." },
+        { "phrase": "I would like you to collect the damaged laptop at your own expense", "why": "A clear, specific request. 'I would like you to' is polite, yet leaves no doubt about what is expected." },
+        { "phrase": "If you are unable to do so, I would expect a full refund", "why": "A fallback option gives the retailer two clear ways to put things right. 'I would expect' is firmer than 'I would like', yet it is still courteous." },
+        { "phrase": "look forward to your prompt reply", "why": "A standard formal closing line; 'prompt' quietly signals that the writer expects action soon." }
+      ],
+      "tips": [
+        "Let the facts do the complaining. Invented but realistic details (a date, an order number, a price, an exact description of each fault) take seconds to make up and are far more persuasive than words such as 'terrible' or 'disgusting', which weaken a formal tone.",
+        "Match the ending to the greeting. A letter that opens with 'Dear Sir or Madam,' closes with 'Yours faithfully,' and your full name; keep 'Yours sincerely,' for letters that open with the reader's name, such as 'Dear Ms Chen,'.",
+        "Finish a complaint by saying exactly what you want and by when. 'Please do something about this' is too vague to count as a clear request.",
+        "Do not write a postal address or a date at the top of the letter. The task tells you addresses are not needed, so they only cost you time."
+      ]
+    },
+    {
+      "id": "lt-formal-1-2",
+      "tone": "formal",
+      "purpose": "request",
+      "topic": "education",
+      "title": "Enquiring about an evening course",
+      "situation": "You would like to take an evening course at a college in your town. You have seen a course that interests you, but you need more information before you enrol.",
+      "task": "Write a letter to the college. In your letter:",
+      "bullets": [
+        "say which course you are interested in and why",
+        "describe any relevant knowledge or experience you have",
+        "ask for the information you need about the course"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        { "label": "Opening: purpose", "notes": "Name the course exactly and say where you saw it (the autumn prospectus) so the college can identify it." },
+        { "label": "Bullet 1: why this course", "notes": "A personal, concrete reason: running a small workshop and struggling with the accounts; what you hope to be able to do afterwards." },
+        { "label": "Bullet 2: your background", "notes": "Be honest about your level: no formal training, but practical experience of recording sales and expenses on a spreadsheet. Link it to a question about whether beginners are accepted." },
+        { "label": "Bullet 3: your questions", "notes": "Group the practical points: days and times, fees, certificate, paying in instalments. Vary the request structures." },
+        { "label": "Closing and sign-off", "notes": "A short line looking forward to a reply, then 'Yours faithfully,' and your full name." }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing to enquire about the evening course in Bookkeeping for Small Businesses which, according to your autumn prospectus, begins in September.\n\nI opened a bicycle repair workshop eighteen months ago and, as the business has grown, I have found it increasingly difficult to manage the accounts myself. I am therefore keen to learn how to keep accurate records and prepare my own tax returns rather than relying on an accountant for every task.\n\nI should mention that I have no formal training in finance. I have recorded my sales and expenses on a simple spreadsheet since the workshop opened, but I have never studied accounting, so I would be grateful if you could confirm whether the course is suitable for beginners.\n\nI would also appreciate some practical details. Could you please let me know on which evenings the classes are held, what time they finish and how much the course costs? It would be helpful to know, too, whether the course leads to a recognised certificate and whether the fees can be paid in instalments.\n\nI look forward to hearing from you.\n\nYours faithfully,\n\nTomasz Kowalski",
+      "modelBand": 8.5,
+      "highlights": [
+        { "phrase": "I am writing to enquire about the evening course in Bookkeeping for Small Businesses", "why": "A precise purpose statement: the verb 'enquire' announces a request for information and the course is named in full." },
+        { "phrase": "according to your autumn prospectus", "why": "Saying where you found the information is a natural, formal way to give context to an organisation you do not know." },
+        { "phrase": "I am therefore keen to learn", "why": "'Therefore' links the problem to the reason for writing, and 'keen to' shows motivation without sounding informal." },
+        { "phrase": "I should mention that I have no formal training in finance", "why": "'I should mention that' introduces background information politely and moves the letter on to the second bullet." },
+        { "phrase": "I would be grateful if you could confirm whether", "why": "The classic formal request, followed by an indirect question with 'whether' instead of a blunt direct question." },
+        { "phrase": "Could you please let me know on which evenings the classes are held", "why": "A polite request with correct indirect word order: 'the classes are held', not 'are the classes held'." },
+        { "phrase": "It would be helpful to know, too, whether", "why": "A third way of asking, which avoids a second 'Could you ...?' and shows range." },
+        { "phrase": "I look forward to hearing from you.", "why": "The expected closing for a letter of enquiry: short, courteous and neutral." }
+      ],
+      "tips": [
+        "In a request letter, use two or three different request structures (I would be grateful if ..., Could you please let me know ..., It would be helpful to know ...) instead of repeating one.",
+        "Indirect questions keep statement word order: write 'let me know what time the classes finish', not 'let me know what time do the classes finish'.",
+        "Give the reader what they need in order to answer you well. Your reason for studying and your current level help the college to advise you, and they are also the first two bullets. Even modest experience is worth describing: the writer has no training, but he still says what he already does with a spreadsheet.",
+        "Put your questions in a logical order (suitability first, then timetable, cost and qualification) so that the paragraph reads as an organised enquiry and not as a random list."
+      ]
+    },
+    {
+      "id": "lt-formal-1-3",
+      "tone": "formal",
+      "purpose": "application",
+      "topic": "work",
+      "title": "Applying for a part-time museum job",
+      "situation": "You have seen an advertisement for a part-time job at a museum in your town and you would like to apply for it.",
+      "task": "Write a letter to the museum. In your letter:",
+      "bullets": [
+        "explain why you would like to work at the museum",
+        "describe the skills and experience you have",
+        "say when you are available to work"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        { "label": "Opening: purpose", "notes": "Name the post and say where it was advertised. 'I wish to apply for the position of ...' is the standard formula." },
+        { "label": "Bullet 1: your interest", "notes": "A genuine link with this museum (visits since childhood, its collection) plus your history degree." },
+        { "label": "Bullet 2: skills and experience", "notes": "Customer service and handling payments at a hotel reception desk, languages, volunteer guiding. Choose experience that matches what a visitor assistant does." },
+        { "label": "Bullet 3: availability", "notes": "Exact days, a start date and extra hours in the holidays. Be specific; do not just say you are flexible." },
+        { "label": "Closing and sign-off", "notes": "Mention the enclosed CV and offer to attend an interview, then 'Yours faithfully,' and your full name." }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI wish to apply for the position of part-time Visitor Assistant at Fenwick Maritime Museum, as advertised on your website this week.\n\nHaving grown up in this town, I have visited the museum regularly since childhood, and its collection of fishing boats and navigation instruments first sparked my interest in local history. I am now in the second year of a history degree and would welcome the chance to share that enthusiasm with the public.\n\nI spent the last two summers working at the reception desk of a busy hotel, where I dealt with enquiries from guests of many nationalities and handled cash and card payments. I also speak Japanese and Spanish, which may be useful when overseas visitors require assistance, and last year I volunteered as a guide at my university's open days.\n\nWith regard to availability, I have no lectures on Thursdays or Fridays and am free every weekend. I could begin immediately and would be able to work additional hours during the university holidays.\n\nI enclose my curriculum vitae and would be pleased to attend an interview at any time convenient to you.\n\nYours faithfully,\n\nHana Yoshida",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "I wish to apply for the position of part-time Visitor Assistant", "why": "The standard opening for a formal application. Naming the exact post matters because an employer may have several vacancies." },
+        { "phrase": "as advertised on your website this week", "why": "A compact, formal way to say where you saw the job; 'as advertised' avoids a longer clause." },
+        { "phrase": "Having grown up in this town", "why": "A participle clause gives the reason for the writer's interest economically and adds grammatical range." },
+        { "phrase": "would welcome the chance to share that enthusiasm with the public", "why": "Shows motivation in a confident but modest way, and focuses on what the applicant can give the museum." },
+        { "phrase": "where I dealt with enquiries from guests of many nationalities", "why": "Experience is described through what the writer actually did, which is far more convincing than a list of adjectives." },
+        { "phrase": "With regard to availability", "why": "A formal signpost that tells the reader the letter is moving on to the third bullet." },
+        { "phrase": "I enclose my curriculum vitae", "why": "The conventional formal phrase for a document sent with a letter; no 'please find' padding is needed." },
+        { "phrase": "would be pleased to attend an interview at any time convenient to you", "why": "A polite closing that says what should happen next and leaves the choice of time to the employer." }
+      ],
+      "tips": [
+        "Name the exact job and where you saw it advertised in your first sentence. It shows the purpose clearly and is what a real employer would look for first.",
+        "Match every skill to something the job needs. 'I worked in a hotel' says little; explaining that you answered enquiries from international guests shows why that experience is relevant to a museum.",
+        "Answer the availability bullet with facts: which days, from what date, and whether you can do extra hours. 'I am very flexible' on its own does not fully cover the bullet.",
+        "Aim to sound confident and courteous, neither boastful nor apologetic. Phrases such as 'I would welcome the chance to' and 'I would be pleased to' strike the right balance."
+      ]
+    },
+    {
+      "id": "lt-formal-1-4",
+      "tone": "formal",
+      "purpose": "complaint",
+      "topic": "housing",
+      "title": "Noise from building work",
+      "situation": "A large building project started near your home several weeks ago. The noise from the site is causing serious problems for you and the people you live with.",
+      "task": "Write a letter to your local council. In your letter:",
+      "bullets": [
+        "say where the building work is taking place and describe the noise",
+        "explain how the noise is affecting you",
+        "say what you want the council to do about it"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        { "label": "Opening: purpose and place", "notes": "State the problem (excessive noise) and identify the site exactly: street names and what is being built." },
+        { "label": "Bullet 1: the noise", "notes": "How long it has lasted, what causes it (machinery, drilling, lorries) and at what times, including Sundays." },
+        { "label": "Bullet 2: the effect", "notes": "Real consequences for the household: a night-shift worker who cannot sleep, children woken early, windows kept shut." },
+        { "label": "Bullet 3: action wanted", "notes": "Acknowledge the need for housing, then ask for an inspection and for reasonable working hours to be enforced, with no work on Sundays." },
+        { "label": "Closing and sign-off", "notes": "One firm sentence asking for urgent attention, then 'Yours faithfully,' and your full name." }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing to draw your attention to the excessive noise from the construction site on the corner of Alder Street and Canal Road, where a block of flats is being built directly opposite my home.\n\nSince work began six weeks ago, heavy machinery has been operating from as early as 6.15 in the morning, and drilling frequently continues until after eight in the evening. Lorries delivering materials also queue in the street with their engines running, and work has taken place on the last three Sundays.\n\nThis is having a serious effect on my household. I am a nurse working night shifts and find it almost impossible to sleep during the day, while my two children are woken long before they need to get up for school. We can no longer open our windows, even in warm weather.\n\nI fully accept that new housing is needed. However, I would ask the council to send an officer to inspect the site and to ensure that the contractor keeps to reasonable working hours, with no work on Sundays.\n\nI trust you will give this matter your urgent attention.\n\nYours faithfully,\n\nRafael Moreno",
+      "modelBand": 8.5,
+      "highlights": [
+        { "phrase": "I am writing to draw your attention to the excessive noise", "why": "A measured way to open a complaint to a public body: it states the purpose and names the problem without sounding aggressive." },
+        { "phrase": "on the corner of Alder Street and Canal Road", "why": "The exact location answers the first bullet and gives the council what it needs in order to act." },
+        { "phrase": "Since work began six weeks ago, heavy machinery has been operating", "why": "'Since' with the present perfect continuous shows that the problem started in the past and is still going on." },
+        { "phrase": "from as early as 6.15 in the morning", "why": "A precise time is stronger evidence than 'very early' and makes the complaint easy to check." },
+        { "phrase": "This is having a serious effect on my household.", "why": "A short topic sentence that clearly introduces the second bullet before the details follow." },
+        { "phrase": "I fully accept that new housing is needed.", "why": "A concession shows that the writer is reasonable, which makes the request that follows more persuasive." },
+        { "phrase": "I would ask the council to send an officer to inspect the site", "why": "'I would ask ... to' is a formal, polite way to request specific action from an authority." },
+        { "phrase": "I trust you will give this matter your urgent attention.", "why": "A firm formal closing: 'I trust' expects action while remaining courteous, and 'urgent' reminds the reader that the problem is continuing every day." }
+      ],
+      "tips": [
+        "When you write to an authority, show that you are a reasonable resident. One sentence of concession (I fully accept that ...) before your request makes the whole letter more convincing.",
+        "Explain the effect through everyday details such as lost sleep, children woken early or closed windows. This develops the second bullet far better than repeating that the noise is 'very annoying'.",
+        "Ask for something the reader can actually do, such as an inspection, sensible working hours or an end to Sunday work. Demanding that the building work stop completely would sound unrealistic.",
+        "Use the present perfect or present perfect continuous for a problem that began in the past and is still happening: 'heavy machinery has been operating', 'work has taken place on the last three Sundays'."
+      ]
+    },
+    {
+      "id": "lt-formal-1-5",
+      "tone": "formal",
+      "purpose": "information",
+      "topic": "travel",
+      "title": "Reporting an item lost on a flight",
+      "situation": "You recently travelled by plane. After you left the airport, you realised that you had left a personal item on the aircraft.",
+      "task": "Write a letter to the airline. In your letter:",
+      "bullets": [
+        "give details of the flight you were on",
+        "describe the item and say where you think you left it",
+        "say how the item could be returned to you if it is found"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        { "label": "Opening: purpose", "notes": "Say that you are reporting a lost item, name it and say you think it was left on one of the airline's aircraft. Keep it neutral: this is a report, not a complaint." },
+        { "label": "Bullet 1: the flight", "notes": "Route, date, flight number, arrival time, seat number and booking reference, all in one paragraph so staff can trace the aircraft." },
+        { "label": "Bullet 2: the item", "notes": "Describe it precisely (frames, case, colour, initials on a label) and say where you put it and how sure you are." },
+        { "label": "Bullet 3: getting it back", "notes": "How to contact you, two ways it could be returned (collection or post at your cost) and briefly why it matters." },
+        { "label": "Closing and sign-off", "notes": "Thank the airline in advance, then 'Yours faithfully,' and your full name." }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI would like to report the loss of a pair of prescription glasses, which I believe I left on one of your aircraft last week.\n\nI travelled from Singapore to Melbourne on the evening of 14 June on flight RN 208, which landed shortly after six the following morning. I was sitting in seat 31A, by the window, and my booking reference is KX7TPL.\n\nThe glasses have tortoiseshell frames and were in a hard, dark green case with my initials, P.N., on a label inside the lid. I remember placing the case in the seat pocket in front of me before going to sleep, and I am almost certain that it was still there when I left the aircraft.\n\nShould the glasses be found, I would be most grateful if you could contact me using the email address on my booking. I would be happy to collect them from your desk at Melbourne Airport or, alternatively, to pay for them to be posted to my home. As I depend on them for driving, their safe return would be a great relief.\n\nThank you in advance for your assistance.\n\nYours faithfully,\n\nPriya Nair",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "I would like to report the loss of a pair of prescription glasses", "why": "The purpose and the item are both clear from the first line, and 'report the loss of' is suitably formal for an official report." },
+        { "phrase": "which I believe I left on one of your aircraft", "why": "'I believe' is honest about the writer's uncertainty and avoids blaming the airline for the loss." },
+        { "phrase": "my booking reference is KX7TPL", "why": "An invented but realistic reference gives the reader a practical way to check the facts." },
+        { "phrase": "with my initials, P.N., on a label inside the lid", "why": "One identifying detail that only the owner would know is the quickest way for staff to confirm whose glasses they are." },
+        { "phrase": "I am almost certain that it was still there", "why": "Expresses a precise degree of certainty, which is useful information for the person searching." },
+        { "phrase": "Should the glasses be found, I would be most grateful if you could contact me", "why": "Formal inversion with 'should' combined with a very polite request: ideal language for asking a favour of an organisation." },
+        { "phrase": "or, alternatively, to pay for them to be posted to my home", "why": "Offering a second option, at the writer's own cost, makes the letter cooperative and easy to act on." },
+        { "phrase": "Thank you in advance for your assistance.", "why": "An appropriate closing when you are asking for help; 'assistance' keeps the register formal." }
+      ],
+      "tips": [
+        "Ask yourself what the reader needs in order to help you. For a lost item, that means the route, the date, the flight number and your seat, grouped in one clear paragraph.",
+        "The second bullet has two parts, and both need an answer. Describe the object so that a stranger could recognise it (what it is, its colour and material, one identifying mark such as initials on a label), then say exactly where you left it.",
+        "Keep the tone cooperative. You are reporting your own mistake, so language of complaint (I am very disappointed ...) would not fit the situation.",
+        "Make it easy for the reader to act: say how you can be contacted and suggest a practical way for the item to be returned."
+      ]
+    },
+    {
+      "id": "lt-formal-1-6",
+      "tone": "formal",
+      "purpose": "suggestion",
+      "topic": "sport",
+      "title": "Suggesting improvements to a sports centre",
+      "situation": "You have been a member of a sports centre in your area for several years. You are generally happy with it, but you think that some things could be improved.",
+      "task": "Write a letter to the manager of the sports centre. In your letter:",
+      "bullets": [
+        "say what you think the centre does well",
+        "describe the problems you have experienced there",
+        "suggest how these problems could be solved"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        { "label": "Opening: who you are and why you are writing", "notes": "Establish yourself as a long-standing member and state that you are writing with suggestions." },
+        { "label": "Bullet 1: what the centre does well", "notes": "Three genuine positives (clean pool, helpful reception staff, range of classes) so the criticism that follows is balanced." },
+        { "label": "Bullet 2: the problems", "notes": "Limit yourself to two: broken lockers in the changing room and court bookings by telephone only. Give the consequence of each." },
+        { "label": "Bullet 3: your suggestions", "notes": "One solution per problem: repair or replace the lockers; introduce online booking like the system already used for classes." },
+        { "label": "Closing and sign-off", "notes": "Hope the comments are useful and offer to discuss them, then 'Yours faithfully,' and your full name." }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nAs a member of Larchfield Sports Centre for the past four years, I would like to put forward some suggestions which I believe would benefit everyone who uses it.\n\nMay I begin by saying how much I value the centre. The pool is always spotlessly clean, the reception staff are unfailingly helpful, and the range of fitness classes is far wider than at any other facility in the area.\n\nThere are, however, two matters which have become a source of frustration. Firstly, several lockers in the men's changing room have had broken doors for months, so on busy evenings there is nowhere secure to leave belongings. Secondly, badminton courts can only be reserved by telephone, and the line is frequently engaged for long periods.\n\nI would therefore suggest that the damaged lockers be repaired or replaced as a priority. As for bookings, an online system, such as the one already used for fitness classes, would allow members to reserve courts at any time and would reduce the pressure on your staff.\n\nI hope you will find these comments constructive, and I would be glad to discuss them further.\n\nYours faithfully,\n\nOliver Grant",
+      "modelBand": 8.5,
+      "highlights": [
+        { "phrase": "I would like to put forward some suggestions", "why": "States the purpose in the opening sentence; 'put forward' is a natural formal collocation with 'suggestions'." },
+        { "phrase": "May I begin by saying how much I value the centre.", "why": "A courteous formal opener for the positive comments, which makes the manager more willing to read the criticism." },
+        { "phrase": "unfailingly helpful", "why": "A precise adverb and adjective combination that gives sincere, specific praise instead of 'very good'." },
+        { "phrase": "There are, however, two matters which have become a source of frustration.", "why": "A tactful turn from praise to problems: 'matters' and 'a source of frustration' are firm but not rude, and 'two' prepares the reader." },
+        { "phrase": "so on busy evenings there is nowhere secure to leave belongings", "why": "Gives the practical consequence of the problem, which shows why it deserves the manager's attention." },
+        { "phrase": "I would therefore suggest that the damaged lockers be repaired or replaced", "why": "After 'suggest that', the formal pattern is the subject plus a base verb ('be repaired'), a structure typical of high-band formal writing." },
+        { "phrase": "such as the one already used for fitness classes", "why": "Pointing to a system the centre already has shows that the suggestion is realistic and cheap to carry out." },
+        { "phrase": "I hope you will find these comments constructive", "why": "A positive closing that presents the letter as helpful feedback and not as a complaint." }
+      ],
+      "tips": [
+        "Begin with sincere, specific praise. Here it is one of the bullets, and it also sets a cooperative tone that separates a suggestion letter from a complaint.",
+        "After 'suggest' or 'recommend', use 'that' plus a subject and a base verb (I suggest that the lockers be repaired) or an -ing form (I suggest repairing the lockers). 'I suggest you to repair' is a common error.",
+        "Give each problem its own solution, and explain how the solution would help. Two developed suggestions are worth more than a list of five undeveloped ones.",
+        "Signpost the structure for a busy reader with words such as 'Firstly', 'Secondly' and 'As for bookings', so that each point is easy to find."
+      ]
+    }
+  ]
+}

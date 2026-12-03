@@ -1,0 +1,280 @@
+{
+  "kind": "grammar-lesson",
+  "id": "passive-voice",
+  "title": "The passive voice",
+  "category": "passive-reporting",
+  "level": "intermediate",
+  "summary": "Form the passive in every tense and after modals, decide when it works better than the active, use by + agent only when it adds information, and describe processes and maps clearly in Writing Task 1.",
+  "whyItMatters": "Grammatical Range and Accuracy rewards a mix of structures used accurately. The passive is essential for Task 1 process diagrams and maps, gives Task 2 essays an objective tone and helps letters sound formal and polite. Examiners quickly notice errors such as 'the accident was happened', a missing be ('the results announced yesterday') or 'cans can recycled', while accurate passives across different tenses and with modals show the range and control that examiners look for at Band 7 and above.",
+  "sections": [
+    {
+      "heading": "Form: be + past participle",
+      "body": "The passive is made with a form of **be** + the **past participle** (*built, written, chosen, recycled*). The object of the active sentence becomes the subject of the passive one.\n\n- Active: *The council **repairs** the roads every spring.*\n- Passive: *The roads **are repaired** (by the council) every spring.*\n\nTo change the tense, you change **only the form of be**. The past participle stays the same.\n\n| Tense | Passive form | Example |\n| --- | --- | --- |\n| present simple | am / is / are + pp | Most of the rice **is exported**. |\n| present continuous | am / is / are being + pp | A new stadium **is being built**. |\n| past simple | was / were + pp | The tower **was completed** in 1998. |\n| past continuous | was / were being + pp | The road **was being widened** when I visited. |\n| present perfect | has / have been + pp | Two village schools **have been closed**. |\n| past perfect | had been + pp | The tickets **had been sold** before noon. |\n| will future | will be + pp | The results **will be announced** in May. |\n| going to | am / is / are going to be + pp | The park **is going to be extended**. |\n\n**Be agrees with the new subject**: *The bridge **was** built*, but *The bridges **were** built*.\n\nNegatives and questions work through *be* or the first auxiliary: *Breakfast **is not included**. **Has** the parcel **been sent**?*\n\n**Only verbs with an object can be passive.** Verbs with no object, such as *happen, occur, take place, arrive, die, rise, fall* and *remain*, have no passive form: *The meeting **took place** on Monday* (not *was taken place*).",
+      "examples": [
+        {
+          "en": "According to the chart, around 70% of the electricity is generated from wind and solar power.",
+          "note": "Present simple passive for a general fact in a Task 1 report."
+        },
+        {
+          "en": "The town hall is currently being renovated, so council meetings are being held in the library.",
+          "note": "Present continuous passive (is being renovated, are being held) for work and temporary arrangements in progress now."
+        },
+        {
+          "en": "By the time we arrived, all the cheaper seats had been taken.",
+          "note": "Past perfect passive: had been + past participle."
+        },
+        {
+          "en": "Unemployment rose sharply in 2009 and remained high for several years.",
+          "note": "Rise and remain have no object, so they stay active."
+        }
+      ]
+    },
+    {
+      "heading": "When to choose the passive",
+      "body": "Use the passive when **the action, or the thing affected by it, matters more than who does it**. It is very common in reports, academic writing and formal letters.\n\n1. **The doer is unknown**: *My bike **was stolen** from outside the station.*\n2. **The doer is obvious**: *The thief **was arrested** two days later.* (by the police, clearly)\n3. **The doer is unimportant** or is 'people in general': *Portuguese **is spoken** on four continents.*\n4. **To keep the topic at the start of the sentence.** English likes to begin a sentence with something the reader already knows. *Our town has a beautiful old market hall. **It was built** in 1760.* Starting the second sentence with *It* links it smoothly to the first.\n5. **To sound impersonal and objective**, for example when you do not want to blame anyone directly: *A mistake **was made** with my booking* sounds more diplomatic than *Your receptionist made a mistake*.\n\n**Do not overuse it.** When the doer is known and important, the active is usually shorter and clearer. *Many teenagers use social media every day* is better than *Social media is used by many teenagers every day*, unless your paragraph is about social media rather than teenagers.",
+      "examples": [
+        {
+          "en": "Thousands of tonnes of food are wasted every year because of poor storage.",
+          "note": "The doers (shops, farms, families) are general; the focus is on the waste."
+        },
+        {
+          "en": "The old cinema closed in 2015. It was later turned into a community arts centre.",
+          "note": "The passive keeps 'the cinema' (It) as the topic of both sentences."
+        },
+        {
+          "en": "Several complaints have been received about the noise from the building site.",
+          "note": "Impersonal and formal, typical of letters and official notices."
+        }
+      ]
+    },
+    {
+      "heading": "By + agent: when to name the doer",
+      "body": "Add **by + agent** only when the doer is **new or important information**:\n\n- *The bridge was designed **by a 24-year-old engineer**.* (the designer is the interesting point)\n- *The festival was started **by a group of students** in the 1970s.*\n\nLeave the agent out when it adds nothing: *Rubbish is collected every Tuesday* (not *by people* or *by workers*). Vague agents such as *by people, by someone* and *by them* are a sign that the agent is unnecessary.\n\n**By or with?** *By* introduces the doer. *With* introduces the tool or material that the doer uses.\n\n| Use | Example |\n| --- | --- |\n| by + person or force | The roof was damaged **by** the storm. |\n| with + tool or material | The jars are sealed **with** wax. |\n| by + method | Information was collected **by** interviewing 200 shoppers. / The goods are sent **by** sea. |\n\nThe agent normally comes straight after the verb phrase: *was designed by ..., is used by ..., will be opened by ...*",
+      "examples": [
+        {
+          "en": "The new sports centre will be opened by a former Olympic swimmer next month.",
+          "note": "The agent is new information that the reader will find interesting."
+        },
+        {
+          "en": "The windows are cleaned once a month.",
+          "note": "No agent: who cleans them does not matter."
+        },
+        {
+          "en": "The bottles are filled with juice and sealed with metal caps.",
+          "note": "With + material: the caps are what is used, not who does the sealing."
+        }
+      ]
+    },
+    {
+      "heading": "Passives with modals",
+      "body": "After a modal verb (*can, could, must, should, may, might, will, would*), use **be + past participle**. Semi-modals such as *have to, need to* and *ought to* work in the same way.\n\n| Meaning | Pattern | Example |\n| --- | --- | --- |\n| possibility | can / could / may / might + be + pp | Glass **can be recycled** many times. |\n| obligation | must / have to + be + pp | Passports **must be shown** at the gate. |\n| advice or opinion | should / ought to + be + pp | More cycle lanes **should be built**. |\n| necessity | need to + be + pp | The roof **needs to be replaced**. |\n| past (criticism, regret, guesses) | should / could / might have + been + pp | The problem **could have been avoided**. |\n\nThe negative goes straight after the modal: ***must not be** left, **should not be** allowed, **cannot be** exchanged*.\n\nFor the past, use **modal + have been + past participle**: *The passengers **should have been informed** about the delay* (they were not informed, and that was wrong).\n\nModal passives are very useful in Task 2, where you recommend action without having to say exactly who should take it: *Tax breaks **should be offered** to companies that let staff work from home.*",
+      "examples": [
+        {
+          "en": "Children should be taught basic cooking skills at primary school.",
+          "note": "Should + be + past participle to recommend an action."
+        },
+        {
+          "en": "Medicines must be kept out of the reach of children.",
+          "note": "Must + be + past participle for a rule or obligation."
+        },
+        {
+          "en": "The delay might have been caused by the heavy snow.",
+          "note": "Might have been + past participle: a guess about the past."
+        },
+        {
+          "en": "Sale items cannot be exchanged or refunded.",
+          "note": "A negative modal passive, typical of notices and terms and conditions."
+        }
+      ]
+    },
+    {
+      "heading": "Describing a process",
+      "body": "Task 1 process diagrams are usually described in the **present simple passive**, because the focus is on what happens to the material, not on who does the work. Link the stages with sequencing words and vary them.\n\n**Useful sequencers**: *first, to begin with, next, then, after that, once ..., when ..., after being + pp, before being + pp, finally, at the last stage*.\n\nA short model paragraph (making dried apricots):\n\n*First, the ripe apricots **are picked** by hand and **taken** to a packing shed, where they **are washed** in cold water. Next, each fruit **is cut** in half and the stone **is removed**. The halves **are** then **laid** on wooden trays and **left** in the sun for several days. Once they **have been dried**, they **are sorted** by size and **packed** into bags before **being sent** to shops.*\n\nNotice three things:\n\n- When two passive verbs share the same subject, you do not need to repeat *are*: *are picked and taken*.\n- *Once they have been dried* uses the present perfect passive to show that one stage is complete before the next begins.\n- Some steps are described with **active** verbs because nothing is done to the subject: *the water **boils**, the liquid **flows** into a tank, the seeds **germinate***. Do not force these verbs into the passive.",
+      "examples": [
+        {
+          "en": "After being harvested, the cotton is cleaned and spun into thread.",
+          "note": "After being + past participle joins two stages without repeating the subject."
+        },
+        {
+          "en": "The water is heated until it boils.",
+          "note": "Is heated is passive (someone heats it), but boils is active because boil has no object here."
+        },
+        {
+          "en": "Finally, the finished bottles are labelled and loaded onto lorries.",
+          "note": "Present simple passive with a sequencer; the second verb shares 'are'."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "A serious accident was happened near my house last week.",
+      "right": "A serious accident happened near my house last week.",
+      "why": "Happen has no object, so it cannot be passive. The same is true of occur, take place, arrive, die, rise and fall."
+    },
+    {
+      "wrong": "The exam results announced on the university website yesterday.",
+      "right": "The exam results were announced on the university website yesterday.",
+      "why": "The passive needs a form of be before the past participle. Without were, the sentence says that the results did the announcing."
+    },
+    {
+      "wrong": "The castle was build in the twelfth century.",
+      "right": "The castle was built in the twelfth century.",
+      "why": "The passive uses the past participle, not the base form. Learn irregular participles carefully: was built, was written (not was wrote), was chosen (not was chose)."
+    },
+    {
+      "wrong": "In the last ten years, a lot of new houses has been built on the edge of the town.",
+      "right": "In the last ten years, a lot of new houses have been built on the edge of the town.",
+      "why": "Be agrees with the subject of the passive sentence. A lot of new houses is plural, so the verb is have been built, not has been built."
+    },
+    {
+      "wrong": "Rubbish is collected by people every Monday morning.",
+      "right": "Rubbish is collected every Monday morning.",
+      "why": "Leave out the agent when it adds no information. By people, by someone and by them are almost always unnecessary."
+    },
+    {
+      "wrong": "Aluminium cans can recycled again and again.",
+      "right": "Aluminium cans can be recycled again and again.",
+      "why": "After a modal verb, the passive is modal + be + past participle. Do not leave out be."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "For a process, use the present simple passive with sequencers. For a map, describe the changes with the past simple or present perfect passive (was demolished, has been replaced, were cut down) and keep intransitive verbs such as remain active.",
+      "example": "Over the period, the woodland to the north of the village was cleared to make way for a car park, and the old railway station was converted into a museum, while the church remained unchanged."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "Use modal passives to recommend solutions in a neutral, objective tone. Name the agent with by only when who takes responsibility is the point of your argument.",
+      "example": "If public transport were made cheaper and more reliable, far fewer people would need to drive, so I believe bus fares should be subsidised by the government."
+    },
+    {
+      "where": "letter",
+      "tip": "In a complaint or formal request, the passive lets you describe a problem firmly but politely, without accusing a named person. Keep intransitive verbs such as arrive in the active.",
+      "example": "I was assured that the sofa would be delivered by 12 March, yet it has still not arrived and no explanation has been given."
+    },
+    {
+      "where": "speaking",
+      "tip": "In Parts 1 and 2, passives help you describe places, objects and traditions naturally: is known for, was built, is made from, is usually served.",
+      "example": "My hometown's known for its pottery. Most of it's still made by hand, and it's sold at a big market that's held every autumn."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "Every year, thousands of trees ____ in the city's parks.",
+      "options": ["plant", "are planted", "are planting", "planted"],
+      "answer": 1,
+      "explanation": "The trees do not do the planting; something is done to them, so the passive is needed: are (present simple of be, plural to agree with trees) + the past participle planted. Plant and are planting are active, and planted alone has no form of be."
+    },
+    {
+      "kind": "match",
+      "id": "ex-02",
+      "prompt": "Match each tense with the passive form of 'check'.",
+      "pairs": [
+        ["present simple", "is checked"],
+        ["present continuous", "is being checked"],
+        ["past simple", "was checked"],
+        ["past continuous", "was being checked"],
+        ["present perfect", "has been checked"],
+        ["will future", "will be checked"]
+      ],
+      "explanation": "In every passive, only be changes to show the tense; the past participle (checked) stays the same. Continuous forms add being, and perfect forms use been."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-03",
+      "prompt": "The old lighthouse ____ in 1887 and is still in use today.",
+      "hint": "(build)",
+      "answers": ["was built"],
+      "explanation": "A finished past action with a past time (in 1887) takes the past simple passive: was + past participle. Build is irregular (build, built, built), so 'was build' is wrong."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-04",
+      "prompt": "Which of these verbs cannot be used in the passive?",
+      "options": ["arrive", "deliver", "send", "collect"],
+      "answer": 0,
+      "explanation": "Only verbs that take an object can be passive. You arrive somewhere, but you cannot arrive something, so 'was arrived' is impossible. A parcel can be delivered, sent or collected."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-05",
+      "segments": ["The accident", "was happened", "on a quiet road", "just outside the village", "late on Friday evening."],
+      "errorIndex": 1,
+      "correction": "happened",
+      "explanation": "Happen has no object, so it has no passive form. Use the active past simple: The accident happened ... The same rule applies to occur and take place."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-06",
+      "prompt": "You'll have to use the stairs, I'm afraid. The lift ____ at the moment.",
+      "hint": "(repair)",
+      "answers": ["is being repaired", "'s being repaired"],
+      "explanation": "For an action in progress now (at the moment), use the present continuous passive: is being + past participle. Has been repaired would mean the work is finished, which does not fit the need to use the stairs."
+    },
+    {
+      "kind": "order",
+      "id": "ex-07",
+      "prompt": "Put the words in order to make a passive sentence.",
+      "tokens": ["The new library", "was", "designed", "by", "a team", "of", "local architects."],
+      "explanation": "Past simple passive (was designed) followed by by + agent. The agent is included because who designed the library is new and interesting information."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-08",
+      "prompt": "Used batteries ____ in the general waste bin. Please take them to the collection point by the main entrance.",
+      "hint": "(must not / throw)",
+      "answers": ["must not be thrown", "mustn't be thrown", "must not be thrown away", "mustn't be thrown away"],
+      "explanation": "After a modal, the passive is modal + be + past participle, and the negative goes straight after the modal: must not be thrown. Throw is irregular: throw, threw, thrown."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-09",
+      "segments": ["Over the past decade,", "several new cycle lanes", "has been built", "across the city centre", "to encourage people to leave their cars at home."],
+      "errorIndex": 2,
+      "correction": "have been built",
+      "explanation": "In the passive, be agrees with the subject. The subject is several new cycle lanes (plural), so the present perfect passive is have been built, not has been built."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-10",
+      "prompt": "The chart shows that more money ____ on healthcare in 2020 than in 2010.",
+      "options": ["spent", "has spent", "was spent", "was spending"],
+      "answer": 2,
+      "explanation": "Money does not spend anything; it is spent by someone, so the passive is needed, and a finished year (2020) takes the past simple: was spent. Spent alone has no be, has spent is the active present perfect, and was spending is the active past continuous."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-11",
+      "prompt": "The flooding could ____ if the drains had been cleared regularly.",
+      "hint": "(avoid)",
+      "answers": ["have been avoided", "'ve been avoided"],
+      "explanation": "For a past possibility that did not happen, use the perfect modal passive: could + have been + past participle. The flooding was not avoided because the drains were not cleared."
+    },
+    {
+      "kind": "order",
+      "id": "ex-12",
+      "prompt": "Put the words in order to describe a change shown on a map.",
+      "tokens": ["Since 2010,", "the old factory", "has", "been", "converted", "into", "luxury flats."],
+      "explanation": "Since 2010 signals the present perfect, and the factory is affected by the action, so the present perfect passive is used: has been + past participle. Map tasks often use this form for changes (has been converted, have been demolished)."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-13",
+      "segments": ["Once the herbs", "have been chopped,", "they are spread out", "on large trays", "and left to dry."],
+      "errorIndex": -1,
+      "explanation": "There is no error. Once + present perfect passive (have been chopped) shows that one stage is complete before the next. The second passive verb (left) shares the subject and the auxiliary of are spread out, so are does not need to be repeated."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-14",
+      "segments": ["The number of visitors", "to the national park", "is predicted", "to be risen", "by around 20%", "over the next decade."],
+      "errorIndex": 3,
+      "correction": "to rise",
+      "explanation": "Rise has no object, so it has no passive form, even after a passive verb such as is predicted. The pattern is be predicted / be expected + active to infinitive: is predicted to rise. Compare: Ticket prices are expected to be raised, which is correct because raise does take an object."
+    }
+  ]
+}

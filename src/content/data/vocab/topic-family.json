@@ -1,0 +1,1624 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-family",
+  "title": "Family and relationships",
+  "description": "Seventy band-raising words and expressions for discussing parenting, childhood, family structures, marriage, friendship and the care of older relatives in Writing Task 2 and Speaking Part 3, with the collocations, word families and usage traps that turn a vague answer into a precise one.",
+  "category": "topic",
+  "topic": "family",
+  "items": [
+    {
+      "id": "relative",
+      "term": "relative",
+      "pos": "noun",
+      "ipa": "/ˈrelətɪv/",
+      "definition": "a person who belongs to the same family as you, either by birth or by marriage",
+      "example": "Every summer we have a huge get-together, and relatives fly in from as far away as Brazil and Canada.",
+      "synonyms": [
+        "relation",
+        "family member"
+      ],
+      "collocations": [
+        "a close relative",
+        "a distant relative",
+        "elderly relatives"
+      ],
+      "family": [
+        "relation (n)",
+        "related (adj)",
+        "relationship (n)"
+      ],
+      "band": 5,
+      "note": "Use 'relatives' or 'relations' for the wider family. In several languages the word that looks like 'parents' covers all relatives, but in English 'my parents' means only your mother and father. Ask 'Are you related to her?' to check a family link.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "generation",
+      "term": "generation",
+      "pos": "noun",
+      "ipa": "/ˌdʒenəˈreɪʃn/",
+      "definition": "all the people born and living at about the same time, or one stage in the history of a family",
+      "example": "Each generation tends to believe that young people today have an easier life than they did.",
+      "collocations": [
+        "the younger generation",
+        "future generations",
+        "three generations of"
+      ],
+      "family": [
+        "generational (adj)",
+        "intergenerational (adj)"
+      ],
+      "band": 5,
+      "note": "Use 'future generations' (plural, no 'the') for people not yet born: 'protect the planet for future generations'. With 'the younger generation' British English allows a singular or plural verb, but stay consistent within one essay.",
+      "tags": [
+        "generations"
+      ]
+    },
+    {
+      "id": "childhood",
+      "term": "childhood",
+      "pos": "noun",
+      "ipa": "/ˈtʃaɪldhʊd/",
+      "definition": "the early years of a person's life, before they become an adult",
+      "example": "I had a pretty carefree childhood, really; we spent most weekends cycling round the village until it got dark.",
+      "collocations": [
+        "a happy childhood",
+        "in early childhood",
+        "childhood memories"
+      ],
+      "family": [
+        "child (n)",
+        "childish (adj)",
+        "childlike (adj)"
+      ],
+      "band": 5,
+      "note": "Say 'in my childhood' or 'as a child', not 'in my child time' or 'when I was child'. 'Childish' is negative (silly and immature), whereas 'childlike' is positive (innocent and full of wonder).",
+      "tags": [
+        "childhood"
+      ]
+    },
+    {
+      "id": "divorce",
+      "term": "divorce",
+      "pos": "noun",
+      "ipa": "/dɪˈvɔːs/",
+      "definition": "the legal ending of a marriage",
+      "example": "Some sociologists argue that rising divorce rates reflect women's greater financial independence rather than a decline in family values.",
+      "collocations": [
+        "the divorce rate",
+        "end in divorce",
+        "get a divorce"
+      ],
+      "family": [
+        "divorce (v)",
+        "divorced (adj)",
+        "divorcee (n)"
+      ],
+      "band": 5,
+      "note": "In conversation the usual pattern is 'get divorced': 'My parents got divorced when I was ten'. As a verb, 'divorce' takes a direct object with no preposition: 'She divorced him', not 'divorced with him'.",
+      "tags": [
+        "marriage"
+      ]
+    },
+    {
+      "id": "raise",
+      "term": "raise",
+      "pos": "verb",
+      "ipa": "/reɪz/",
+      "definition": "to care for a child and help them develop until they are an adult",
+      "example": "My grandparents raised six children on a farmer's income, so they never wasted a thing.",
+      "synonyms": [
+        "bring up",
+        "rear"
+      ],
+      "collocations": [
+        "raise children",
+        "raise a family",
+        "be raised by"
+      ],
+      "band": 5,
+      "note": "Do not confuse 'raise' (regular, needs an object: raised, raised) with 'rise' (irregular, no object: rose, risen). 'I was raised in Lagos' is correct; 'I was risen in Lagos' is not.",
+      "tags": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "grow-up",
+      "term": "grow up",
+      "pos": "phrasal verb",
+      "ipa": "/ˌɡrəʊ ˈʌp/",
+      "definition": "to change gradually from a child into an adult",
+      "example": "Growing up in a flat above my parents' restaurant meant I was serving customers by the age of twelve.",
+      "collocations": [
+        "grow up in the countryside",
+        "grow up with siblings",
+        "grow up too fast"
+      ],
+      "family": [
+        "grown-up (n, adj)"
+      ],
+      "band": 5,
+      "note": "It has no object: children grow up, but parents 'bring up' or 'raise' children. 'My parents grew me up' is a very common error. Said to an adult, 'Grow up!' is a rude way of telling them to act more maturely.",
+      "tags": [
+        "childhood"
+      ]
+    },
+    {
+      "id": "look-after",
+      "term": "look after",
+      "pos": "phrasal verb",
+      "ipa": "/ˌlʊk ˈɑːftə(r)/",
+      "definition": "to take care of someone, making sure they are safe, fed and well",
+      "example": "In many countries, grandparents look after young children while both parents are at work, an arrangement that can benefit all three generations.",
+      "synonyms": [
+        "take care of",
+        "care for"
+      ],
+      "collocations": [
+        "look after children",
+        "look after an elderly parent",
+        "be well looked after"
+      ],
+      "band": 5,
+      "note": "The object always goes after the whole verb: 'look after her', never 'look her after'. Do not confuse it with 'look for' (search): 'I look for my little brother' does not mean you take care of him.",
+      "tags": [
+        "parenting",
+        "elderly-care"
+      ]
+    },
+    {
+      "id": "get-on-with",
+      "term": "get on with",
+      "pos": "phrasal verb",
+      "definition": "to have a friendly relationship with someone",
+      "example": "I get on really well with my older sister now, although we argued constantly when we were teenagers.",
+      "synonyms": [
+        "get along with"
+      ],
+      "collocations": [
+        "get on well with",
+        "get on with your in-laws",
+        "get on better with"
+      ],
+      "band": 5,
+      "note": "Put 'well' or 'badly' in the middle: 'get on well with'. Without a person, 'get on with something' means to continue working on it ('I need to get on with my essay'). 'Get along with' means the same and is common in American English.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "close",
+      "term": "close",
+      "pos": "adjective",
+      "ipa": "/kləʊs/",
+      "definition": "(of people) knowing each other very well and caring about each other a lot",
+      "example": "We're not just cousins, we're really close; she's the first person I call when something good happens.",
+      "collocations": [
+        "a close friend",
+        "close to my mother",
+        "close family ties"
+      ],
+      "family": [
+        "closeness (n)",
+        "closely (adv)"
+      ],
+      "band": 5,
+      "note": "The adjective ends in an /s/ sound, unlike the verb 'close' /kləʊz/. Use 'close to' for the person: 'I'm very close to my grandfather'. 'Near' cannot replace it here: 'a near friend' is wrong.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "elderly",
+      "term": "elderly",
+      "pos": "adjective",
+      "ipa": "/ˈeldəli/",
+      "definition": "a polite way of saying old, used about people",
+      "example": "The proportion of elderly people living alone rose steadily over the period, from 18% to 27%.",
+      "synonyms": [
+        "older"
+      ],
+      "collocations": [
+        "elderly parents",
+        "elderly relatives",
+        "care for the elderly"
+      ],
+      "band": 5,
+      "note": "'The elderly' means elderly people as a group and takes a plural verb: 'The elderly are ...', never 'the elderlies'. Many writers now prefer 'older people', which sounds more respectful in an essay.",
+      "tags": [
+        "elderly-care"
+      ]
+    },
+    {
+      "id": "upbringing",
+      "term": "upbringing",
+      "pos": "noun",
+      "ipa": "/ˈʌpbrɪŋɪŋ/",
+      "definition": "the way a child is cared for and taught how to behave while they are growing up",
+      "example": "A child's upbringing shapes not only their manners but also the values they carry into adult life.",
+      "collocations": [
+        "a strict upbringing",
+        "a sheltered upbringing",
+        "a privileged upbringing"
+      ],
+      "family": [
+        "bring up (v)"
+      ],
+      "band": 6,
+      "note": "In some languages one word covers both manners and schooling, but in English 'education' means schooling; use 'upbringing' for what happens at home. It is not a verb: parents 'bring up' their children.",
+      "tags": [
+        "upbringing"
+      ]
+    },
+    {
+      "id": "parenting",
+      "term": "parenting",
+      "pos": "noun",
+      "ipa": "/ˈpeərəntɪŋ/",
+      "definition": "the work of bringing up a child, or the methods a mother or father uses to do it",
+      "example": "Looking back, my parents' approach to parenting was quite relaxed: as long as we were home for dinner, we could more or less do as we liked.",
+      "collocations": [
+        "parenting style",
+        "parenting skills",
+        "good parenting"
+      ],
+      "family": [
+        "parent (n, v)",
+        "parental (adj)",
+        "parenthood (n)"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'good parenting', not 'a good parenting'. Use 'parental' as the adjective ('parental leave', 'parental guidance') and 'parenthood' for the state of being a parent ('the challenges of parenthood').",
+      "tags": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "sibling",
+      "term": "sibling",
+      "pos": "noun",
+      "ipa": "/ˈsɪblɪŋ/",
+      "definition": "a brother or sister",
+      "example": "Children who grow up without siblings are sometimes said to be lonely, yet many only children develop strong social skills through friendships instead.",
+      "collocations": [
+        "older siblings",
+        "have no siblings",
+        "sibling relationships"
+      ],
+      "band": 6,
+      "note": "It is fairly formal, so in conversation 'brothers and sisters' is more natural: 'Have you got any brothers or sisters?' In an essay it saves you repeating both words. A child with no siblings is 'an only child'.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "extended-family",
+      "term": "extended family",
+      "pos": "noun",
+      "ipa": "/ɪkˌstendɪd ˈfæməli/",
+      "definition": "a family group that includes grandparents, aunts, uncles and cousins as well as parents and children",
+      "example": "In cultures where the extended family lives under one roof, the work of caring for young children is shared among several adults.",
+      "antonyms": [
+        "nuclear family"
+      ],
+      "collocations": [
+        "members of the extended family",
+        "a large extended family",
+        "support from the extended family"
+      ],
+      "band": 6,
+      "note": "Use 'the' or a possessive for a particular group: 'my extended family'. In British English it can take a singular or plural verb. Pair it with 'nuclear family' when you compare family structures in Task 2.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "nuclear-family",
+      "term": "nuclear family",
+      "pos": "noun",
+      "ipa": "/ˌnjuːkliə ˈfæməli/",
+      "definition": "a family made up of two parents and their children only, without other relatives",
+      "example": "The rise of the nuclear family has given couples more privacy, but it has also left many young parents without practical help.",
+      "antonyms": [
+        "extended family"
+      ],
+      "collocations": [
+        "the traditional nuclear family",
+        "the decline of the nuclear family",
+        "a typical nuclear family"
+      ],
+      "band": 6,
+      "note": "'Nuclear' here comes from 'nucleus', the core of something; it has nothing to do with energy or weapons. It is a sociology term that suits essays; in conversation people tend to say 'my immediate family' or 'my parents and my brother'.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "single-parent",
+      "term": "single parent",
+      "pos": "noun",
+      "ipa": "/ˌsɪŋɡl ˈpeərənt/",
+      "definition": "a mother or father who brings up a child or children without a partner",
+      "example": "By the end of the period, single-parent households accounted for roughly one in five of all households with children.",
+      "synonyms": [
+        "lone parent"
+      ],
+      "collocations": [
+        "a single-parent family",
+        "raised by a single parent",
+        "single parents on low incomes"
+      ],
+      "family": [
+        "single-parent (adj)"
+      ],
+      "band": 6,
+      "note": "Hyphenate it before a noun: 'single-parent families'. 'Lone parent' is common in British official reports. Avoid using 'single mother' as a general term unless you really mean only mothers.",
+      "tags": [
+        "family-structure",
+        "parenting"
+      ]
+    },
+    {
+      "id": "household",
+      "term": "household",
+      "pos": "noun",
+      "ipa": "/ˈhaʊshəʊld/",
+      "definition": "all the people who live together in one house or flat, considered as a unit",
+      "example": "The chart shows that the number of one-person households almost doubled between 1990 and 2020.",
+      "collocations": [
+        "a one-person household",
+        "household income",
+        "household chores"
+      ],
+      "family": [
+        "householder (n)"
+      ],
+      "band": 6,
+      "note": "A household is not always a family: flatmates sharing a home form a household but not a family. The word is ideal for Task 1 reports ('average household size'). For cleaning and cooking, say 'household chores' or 'housework' (uncountable), not 'house works'.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "childcare",
+      "term": "childcare",
+      "pos": "noun",
+      "ipa": "/ˈtʃaɪldkeə(r)/",
+      "definition": "the job or service of looking after children, especially while their parents are at work",
+      "example": "If governments want more parents to return to work, they must make childcare both affordable and easy to find.",
+      "collocations": [
+        "affordable childcare",
+        "childcare costs",
+        "childcare provision"
+      ],
+      "band": 6,
+      "note": "Uncountable and usually written as one word in British English: 'Childcare is expensive', not 'childcares'. For the place itself, British English normally says 'a nursery'.",
+      "tags": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "generation-gap",
+      "term": "generation gap",
+      "pos": "noun",
+      "ipa": "/ˌdʒenəˈreɪʃn ɡæp/",
+      "definition": "the differences in attitudes, values and behaviour between younger and older people, which can make it hard for them to understand each other",
+      "example": "There's definitely a generation gap in my family when it comes to technology; my dad still prints out his emails to read them.",
+      "collocations": [
+        "bridge the generation gap",
+        "a widening generation gap",
+        "the generation gap between parents and teenagers"
+      ],
+      "band": 6,
+      "note": "Write 'generation gap', not 'generations gap'. The best verbs are 'bridge' or 'close' the gap, and useful adjectives are 'widening' and 'growing'.",
+      "tags": [
+        "generations"
+      ]
+    },
+    {
+      "id": "bond",
+      "term": "bond",
+      "pos": "noun",
+      "ipa": "/bɒnd/",
+      "definition": "a close connection or feeling of love and trust that unites people",
+      "example": "Shared routines such as eating together every evening help to strengthen the bond between parents and children.",
+      "synonyms": [
+        "tie",
+        "connection"
+      ],
+      "collocations": [
+        "a strong bond",
+        "strengthen the bond",
+        "form a bond with"
+      ],
+      "family": [
+        "bond (v)",
+        "bonding (n)"
+      ],
+      "band": 6,
+      "note": "Use 'between' for both sides ('the bond between siblings') and 'with' after 'form' or 'have' ('He formed a close bond with his grandmother'). The verb is common too: 'Fathers who take parental leave often bond more closely with their babies'.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "arranged-marriage",
+      "term": "arranged marriage",
+      "pos": "noun",
+      "ipa": "/əˌreɪndʒd ˈmærɪdʒ/",
+      "definition": "a marriage in which the families choose the partners, usually with the agreement of the couple",
+      "example": "My parents had an arranged marriage, and they always joke that they only got to know each other properly after the wedding.",
+      "collocations": [
+        "have an arranged marriage",
+        "the tradition of arranged marriage",
+        "agree to an arranged marriage"
+      ],
+      "band": 6,
+      "note": "Do not confuse it with 'forced marriage', in which one or both partners do not agree; in an arranged marriage the couple consent. In essays, discuss it neutrally as a custom with benefits and drawbacks, without generalising about any one culture.",
+      "tags": [
+        "marriage"
+      ]
+    },
+    {
+      "id": "care-home",
+      "term": "care home",
+      "pos": "noun",
+      "ipa": "/ˈkeə həʊm/",
+      "definition": "a place where elderly or ill people live and are looked after by trained staff",
+      "example": "Moving a parent into a care home is sometimes seen as abandoning them, yet it may offer a level of medical support that few families could provide.",
+      "synonyms": [
+        "residential home"
+      ],
+      "collocations": [
+        "move into a care home",
+        "care home staff",
+        "live in a care home"
+      ],
+      "band": 6,
+      "note": "'Care home' is the usual British term; strictly, a 'nursing home' offers more medical care. 'Old people's home' is still heard but sounds dated and less respectful, so avoid it in essays.",
+      "tags": [
+        "elderly-care"
+      ]
+    },
+    {
+      "id": "quality-time",
+      "term": "quality time",
+      "pos": "noun",
+      "definition": "time that you spend giving your full attention to someone you love, doing things together",
+      "example": "Weekdays are chaotic, so on Sundays we switch our phones off and try to spend some quality time together as a family.",
+      "collocations": [
+        "spend quality time with",
+        "quality time together",
+        "a lack of quality time"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'spend quality time', not 'spend a quality time' or 'quality times'. The idea is about attention rather than quantity, so it suits essays arguing that busy parents can still be good parents.",
+      "tags": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "acquaintance",
+      "term": "acquaintance",
+      "pos": "noun",
+      "ipa": "/əˈkweɪntəns/",
+      "definition": "a person you know slightly but who is not a close friend",
+      "example": "Social media has given me hundreds of acquaintances, but honestly I'd only call about four of them real friends.",
+      "collocations": [
+        "a casual acquaintance",
+        "a mutual acquaintance",
+        "an old acquaintance"
+      ],
+      "family": [
+        "acquainted (adj)",
+        "acquaint (v)"
+      ],
+      "band": 6,
+      "note": "Watch the spelling: 'cq' in the middle and '-ance' at the end. It is much weaker than 'friend', which makes it a useful contrast when you discuss online friendships. 'Be acquainted with' can also mean to know facts about something: 'I'm not acquainted with the details'.",
+      "tags": [
+        "friendship"
+      ]
+    },
+    {
+      "id": "bring-up",
+      "term": "bring up",
+      "pos": "phrasal verb",
+      "ipa": "/ˌbrɪŋ ˈʌp/",
+      "definition": "to care for a child until they are an adult, teaching them how to behave and what to value",
+      "example": "Bringing up children in a large city is expensive, which partly explains why urban couples tend to have fewer of them.",
+      "synonyms": [
+        "raise"
+      ],
+      "collocations": [
+        "bring up children",
+        "be brought up by",
+        "be brought up to respect"
+      ],
+      "family": [
+        "upbringing (n)"
+      ],
+      "band": 6,
+      "note": "Separable: 'bring up three children' or 'bring them up' (a pronoun must go in the middle). Parents bring up children; children grow up. 'Bring up' also means to mention a subject: 'She brought up the question of money'.",
+      "tags": [
+        "upbringing"
+      ]
+    },
+    {
+      "id": "take-after",
+      "term": "take after",
+      "pos": "phrasal verb",
+      "ipa": "/ˌteɪk ˈɑːftə(r)/",
+      "definition": "to look or behave like an older member of your family, especially a parent",
+      "example": "Everyone says I take after my mother; we've got the same laugh and absolutely no sense of direction.",
+      "synonyms": [
+        "resemble"
+      ],
+      "collocations": [
+        "take after your father",
+        "take after a grandparent",
+        "really take after"
+      ],
+      "band": 6,
+      "note": "It is not used in continuous forms: 'I take after my dad', not 'I am taking after my dad'. It is only for older relatives, so you cannot take after a friend or a younger brother. 'Resemble' is the more formal choice for essays.",
+      "tags": [
+        "generations"
+      ]
+    },
+    {
+      "id": "look-up-to",
+      "term": "look up to",
+      "pos": "phrasal verb",
+      "definition": "to admire and respect someone, often someone older or more experienced",
+      "example": "Because younger children tend to look up to their older siblings, the eldest child's behaviour can set the tone for the whole family.",
+      "synonyms": [
+        "admire",
+        "respect"
+      ],
+      "antonyms": [
+        "look down on"
+      ],
+      "collocations": [
+        "look up to your parents",
+        "someone to look up to",
+        "look up to older siblings"
+      ],
+      "band": 6,
+      "note": "All three parts stay together and the person comes at the end: 'I look up to my aunt', never 'I look my aunt up to'. Without 'to', 'look up' means to search for information, for example in a dictionary.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "settle-down",
+      "term": "settle down",
+      "pos": "phrasal verb",
+      "ipa": "/ˌsetl ˈdaʊn/",
+      "definition": "to start living a quieter, more stable life in one place, especially by getting married or buying a home",
+      "example": "Most of my friends are in no hurry to settle down; they'd rather travel and build their careers first.",
+      "collocations": [
+        "settle down and have children",
+        "ready to settle down",
+        "settle down with someone"
+      ],
+      "band": 6,
+      "note": "There is no object: you 'settle down', not 'settle down your life'. It suggests a change from a less stable lifestyle, so it fits Part 3 questions about why people now marry later than in the past.",
+      "tags": [
+        "marriage"
+      ]
+    },
+    {
+      "id": "fall-out",
+      "term": "fall out",
+      "pos": "phrasal verb",
+      "ipa": "/ˌfɔːl ˈaʊt/",
+      "definition": "to argue with someone and stop being friendly with them",
+      "example": "My brother and I fall out over the silliest things, but we never stay angry for more than a day.",
+      "synonyms": [
+        "quarrel",
+        "have a row"
+      ],
+      "collocations": [
+        "fall out with a friend",
+        "fall out over money",
+        "have a falling-out"
+      ],
+      "family": [
+        "falling-out (n)"
+      ],
+      "band": 6,
+      "note": "Use 'with' for the person and 'over' or 'about' for the cause: 'She fell out with her cousin over the wedding'. It is conversational; in an essay 'conflict' or 'a dispute' may suit better. Do not confuse it with the noun 'fallout', meaning the bad effects of an event.",
+      "tags": [
+        "friendship"
+      ]
+    },
+    {
+      "id": "pass-down",
+      "term": "pass down",
+      "pos": "phrasal verb",
+      "ipa": "/ˌpɑːs ˈdaʊn/",
+      "definition": "to give knowledge, possessions or customs to younger people in a family or community",
+      "example": "Recipes, songs and stories that are passed down within families form an important part of a community's identity.",
+      "synonyms": [
+        "hand down",
+        "pass on"
+      ],
+      "collocations": [
+        "pass down traditions",
+        "pass down values",
+        "be passed down from parents to children"
+      ],
+      "band": 6,
+      "note": "It is very often passive: 'This ring was passed down from my great-grandmother'. 'Hand down' means the same, so alternate the two to avoid repetition.",
+      "tags": [
+        "generations"
+      ]
+    },
+    {
+      "id": "spoil",
+      "term": "spoil",
+      "pos": "verb",
+      "ipa": "/spɔɪl/",
+      "definition": "to give a child everything they want or let them do whatever they like, so that they behave badly",
+      "example": "Grandparents are often accused of spoiling their grandchildren, but occasional treats are unlikely to do any lasting harm.",
+      "collocations": [
+        "spoil a child",
+        "a spoilt child",
+        "spoil someone rotten"
+      ],
+      "family": [
+        "spoilt (adj)",
+        "spoiled (adj)"
+      ],
+      "band": 6,
+      "note": "The British adjective is usually 'spoilt' ('a spoilt child'); 'spoiled' is also used, especially in American English. 'Spoil' also means to damage or ruin, so make the context clear: 'spoil a child' versus 'spoil the view'.",
+      "tags": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "overprotective",
+      "term": "overprotective",
+      "pos": "adjective",
+      "ipa": "/ˌəʊvəprəˈtektɪv/",
+      "definition": "too keen to keep a child away from risk, so that they cannot learn to do things on their own",
+      "example": "My parents were a bit overprotective; I wasn't allowed to take the bus into town on my own until I was sixteen.",
+      "collocations": [
+        "overprotective parents",
+        "be overprotective of",
+        "overprotective parenting"
+      ],
+      "family": [
+        "overprotect (v)"
+      ],
+      "band": 6,
+      "note": "Write it as one word, followed by 'of': 'overprotective of their children'. A related informal expression is 'helicopter parents', meaning parents who watch and control every part of their child's life.",
+      "tags": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "supportive",
+      "term": "supportive",
+      "pos": "adjective",
+      "ipa": "/səˈpɔːtɪv/",
+      "definition": "giving help, encouragement and sympathy to someone, especially when they are having problems",
+      "example": "Teenagers from supportive families are often bolder about taking on difficult challenges, because they know that failure will not be treated as a disaster at home.",
+      "synonyms": [
+        "encouraging",
+        "caring"
+      ],
+      "antonyms": [
+        "unsupportive"
+      ],
+      "collocations": [
+        "supportive parents",
+        "be supportive of",
+        "emotionally supportive"
+      ],
+      "family": [
+        "support (n, v)",
+        "supporter (n)"
+      ],
+      "band": 6,
+      "note": "The preposition is 'of': 'They were very supportive of my decision', not 'supportive to' or 'supportive for'. It describes an attitude, so it pairs naturally with 'emotionally'.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "loyal",
+      "term": "loyal",
+      "pos": "adjective",
+      "ipa": "/ˈlɔɪəl/",
+      "definition": "always supporting a friend or family member and never letting them down",
+      "example": "A true friend is someone who stays loyal even when you're going through a rough patch and you're not much fun to be around.",
+      "synonyms": [
+        "faithful",
+        "devoted"
+      ],
+      "antonyms": [
+        "disloyal"
+      ],
+      "collocations": [
+        "a loyal friend",
+        "remain loyal to",
+        "fiercely loyal"
+      ],
+      "family": [
+        "loyalty (n)",
+        "loyally (adv)"
+      ],
+      "band": 6,
+      "note": "The preposition is 'to': 'loyal to her friends'. The noun 'loyalty' is usually uncountable ('a sense of loyalty') and works well with 'show', 'earn' and 'betray'.",
+      "tags": [
+        "friendship"
+      ]
+    },
+    {
+      "id": "rebellious",
+      "term": "rebellious",
+      "pos": "adjective",
+      "ipa": "/rɪˈbeljəs/",
+      "definition": "refusing to obey rules or people in authority, and behaving in ways they disapprove of",
+      "example": "A rebellious phase in adolescence is a normal part of developing an independent identity, rather than a sign of poor parenting.",
+      "synonyms": [
+        "defiant",
+        "disobedient"
+      ],
+      "antonyms": [
+        "obedient"
+      ],
+      "collocations": [
+        "a rebellious teenager",
+        "go through a rebellious phase",
+        "rebellious behaviour"
+      ],
+      "family": [
+        "rebel (n, v)",
+        "rebellion (n)"
+      ],
+      "band": 6,
+      "note": "Watch the stress: the noun 'rebel' is /ˈrebl/ but the verb is /rɪˈbel/, and the verb takes 'against': 'Teenagers rebel against their parents'. Spell the adjective with a double 'l'.",
+      "tags": [
+        "childhood"
+      ]
+    },
+    {
+      "id": "isolated",
+      "term": "isolated",
+      "pos": "adjective",
+      "ipa": "/ˈaɪsəleɪtɪd/",
+      "definition": "alone and without much contact with other people, often in a way that makes you unhappy",
+      "example": "Older people who live alone can easily become socially isolated, especially once they stop driving or lose a partner.",
+      "synonyms": [
+        "cut off"
+      ],
+      "collocations": [
+        "socially isolated",
+        "feel isolated",
+        "become increasingly isolated"
+      ],
+      "family": [
+        "isolation (n)",
+        "isolate (v)"
+      ],
+      "band": 6,
+      "note": "'Isolated' describes the situation (little contact with others), while 'lonely' describes the feeling: someone can be isolated without feeling lonely, or lonely in a busy house. 'Social isolation' is the standard noun phrase for essays and reports.",
+      "tags": [
+        "elderly-care"
+      ]
+    },
+    {
+      "id": "dependent",
+      "term": "dependent",
+      "pos": "adjective",
+      "ipa": "/dɪˈpendənt/",
+      "definition": "needing someone else, especially a family member, for money, care or support",
+      "example": "Compared with a century ago, children now remain dependent on their parents for much longer, largely because they spend more years in education.",
+      "antonyms": [
+        "independent",
+        "self-sufficient"
+      ],
+      "collocations": [
+        "dependent on",
+        "financially dependent",
+        "dependent children"
+      ],
+      "family": [
+        "depend (v)",
+        "dependence (n)",
+        "dependant (n)"
+      ],
+      "band": 6,
+      "note": "The preposition is 'on', as with the verb: 'dependent on', never 'dependent of' (an error copied from 'independent of'). In British English the noun for a person you support is often spelt 'dependant': 'Do you have any dependants?'",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "start-a-family",
+      "term": "start a family",
+      "pos": "phrase",
+      "definition": "to have your first child",
+      "example": "A lot of couples I know want to buy a place of their own before they start a family.",
+      "synonyms": [
+        "have children"
+      ],
+      "collocations": [
+        "plan to start a family",
+        "start a family later in life",
+        "decide to start a family"
+      ],
+      "band": 6,
+      "note": "It means having a first child, not getting married. Keep the fixed form: 'start a family', not 'begin a family' or 'build a family life'. It is useful in Part 3 answers about why people are having children later: 'Many couples now start a family in their thirties'.",
+      "tags": [
+        "marriage",
+        "parenting"
+      ]
+    },
+    {
+      "id": "financially",
+      "term": "financially",
+      "pos": "adverb",
+      "ipa": "/faɪˈnænʃəli/",
+      "definition": "in a way that is connected with money",
+      "example": "I moved out at nineteen, but to be honest I wasn't financially independent until I was about twenty-five.",
+      "collocations": [
+        "financially independent",
+        "support someone financially",
+        "financially secure"
+      ],
+      "family": [
+        "finance (n, v)",
+        "financial (adj)",
+        "finances (n)"
+      ],
+      "band": 6,
+      "note": "It goes before an adjective ('financially independent') or after a verb and its object ('support them financially'). Spell the ending '-ally': 'financialy' is a common slip.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "from-generation-to-generation",
+      "term": "from generation to generation",
+      "pos": "phrase",
+      "definition": "over a long period, as older people in a family or society are followed by younger ones; used about things that are handed on or that change over time",
+      "example": "Attitudes to marriage can shift dramatically from generation to generation, which helps to explain why grandparents and grandchildren sometimes struggle to understand each other's choices.",
+      "synonyms": [
+        "down the generations",
+        "through the generations"
+      ],
+      "collocations": [
+        "passed down from generation to generation",
+        "handed down from generation to generation",
+        "vary from generation to generation"
+      ],
+      "band": 6,
+      "note": "No articles: 'from generation to generation', not 'from a generation to another generation'. It often follows 'pass down' or 'hand down' ('recipes handed down from generation to generation'), but it also works with verbs of change such as 'vary' and 'shift'.",
+      "tags": [
+        "generations"
+      ]
+    },
+    {
+      "id": "adolescence",
+      "term": "adolescence",
+      "pos": "noun",
+      "ipa": "/ˌædəˈlesns/",
+      "definition": "the period of life when a child is developing into an adult, roughly the teenage years",
+      "example": "Adolescence is a time when friends often begin to matter more than family, which can be painful for parents to accept.",
+      "synonyms": [
+        "the teenage years"
+      ],
+      "collocations": [
+        "in early adolescence",
+        "during adolescence",
+        "the transition from adolescence to adulthood"
+      ],
+      "family": [
+        "adolescent (n, adj)"
+      ],
+      "band": 7,
+      "note": "Usually no article: 'during adolescence'. 'An adolescent' sounds more formal and scientific than 'a teenager', so it suits essays better than conversation. Note the 'sc' in the spelling.",
+      "tags": [
+        "childhood"
+      ]
+    },
+    {
+      "id": "breadwinner",
+      "term": "breadwinner",
+      "pos": "noun",
+      "ipa": "/ˈbredwɪnə(r)/",
+      "definition": "the person in a family who earns the money that the family needs",
+      "example": "The idea of the father as the sole breadwinner has faded in many countries, as households with two working parents have become the norm.",
+      "synonyms": [
+        "wage earner"
+      ],
+      "collocations": [
+        "the main breadwinner",
+        "the sole breadwinner",
+        "the family breadwinner"
+      ],
+      "band": 7,
+      "note": "One word, usually with 'main', 'sole' or 'primary'. It is ideal for discussing changing gender roles: 'In many couples, the woman is now the main breadwinner'.",
+      "tags": [
+        "family-structure",
+        "marriage"
+      ]
+    },
+    {
+      "id": "sibling-rivalry",
+      "term": "sibling rivalry",
+      "pos": "noun",
+      "definition": "competition and jealousy between brothers and sisters, often for their parents' attention",
+      "example": "There was a fair bit of sibling rivalry between my twin and me, especially when it came to exam results.",
+      "collocations": [
+        "intense sibling rivalry",
+        "fuel sibling rivalry",
+        "reduce sibling rivalry"
+      ],
+      "family": [
+        "rival (n, v)",
+        "rivalry (n)"
+      ],
+      "band": 7,
+      "note": "Uncountable in general statements: 'a lot of sibling rivalry', not 'many sibling rivalries'. Parents can 'fuel' it by comparing their children, a useful example for Part 3 questions about fairness at home.",
+      "tags": [
+        "childhood",
+        "relationships"
+      ]
+    },
+    {
+      "id": "companionship",
+      "term": "companionship",
+      "pos": "noun",
+      "ipa": "/kəmˈpæniənʃɪp/",
+      "definition": "the pleasant feeling of having a friend or other people with you, so that you are not alone",
+      "example": "For many widowed pensioners, a weekly lunch club offers companionship that matters just as much as the meal itself.",
+      "synonyms": [
+        "company"
+      ],
+      "collocations": [
+        "offer companionship",
+        "seek companionship",
+        "a need for companionship"
+      ],
+      "family": [
+        "companion (n)",
+        "companionable (adj)"
+      ],
+      "band": 7,
+      "note": "Uncountable: never 'a companionship'. 'Company' is the everyday equivalent ('She enjoys his company'), but 'companionship' is more precise in essays about loneliness, pets or care of the elderly.",
+      "tags": [
+        "elderly-care",
+        "friendship"
+      ]
+    },
+    {
+      "id": "sense-of-belonging",
+      "term": "sense of belonging",
+      "pos": "noun",
+      "definition": "the feeling of being accepted and valued as part of a family, group or community",
+      "example": "Joining the local football club gave me a real sense of belonging when we first moved to a new country and I didn't know anyone.",
+      "collocations": [
+        "a strong sense of belonging",
+        "give someone a sense of belonging",
+        "lack a sense of belonging"
+      ],
+      "band": 7,
+      "note": "Keep the fixed form 'a sense of belonging', with 'a' and 'of', not 'a belonging sense' or 'the sense to belong'. Use 'to' for the group: 'a sense of belonging to the community'.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "carer",
+      "term": "carer",
+      "pos": "noun",
+      "ipa": "/ˈkeərə(r)/",
+      "definition": "a person who looks after someone who is ill, disabled or elderly, often a member of their own family",
+      "example": "Unpaid carers, many of whom look after a parent while holding down a job, save the health system enormous sums each year.",
+      "synonyms": [
+        "caregiver"
+      ],
+      "collocations": [
+        "a full-time carer",
+        "an unpaid carer",
+        "support for carers"
+      ],
+      "family": [
+        "care (n, v)",
+        "caring (adj)"
+      ],
+      "band": 7,
+      "note": "'Carer' is British; American English says 'caregiver'. It is not used for a nanny or babysitter, who looks after healthy children as a job. 'Caring' alone means kind ('a caring father'), but 'caring responsibilities' means a carer's duties.",
+      "tags": [
+        "elderly-care"
+      ]
+    },
+    {
+      "id": "formative-years",
+      "term": "formative years",
+      "pos": "noun",
+      "definition": "the period of someone's life, usually childhood and the teenage years, that has the greatest influence on the kind of person they become",
+      "example": "What children experience in their formative years can influence their attitudes to money, work and relationships for decades.",
+      "collocations": [
+        "during the formative years",
+        "a child's formative years",
+        "spend your formative years in"
+      ],
+      "family": [
+        "form (v)",
+        "formation (n)"
+      ],
+      "band": 7,
+      "note": "Almost always plural with 'the' or a possessive: 'during her formative years'. 'Formative' also describes experiences and influences: 'a formative experience', 'a formative influence'.",
+      "tags": [
+        "childhood",
+        "upbringing"
+      ]
+    },
+    {
+      "id": "burden",
+      "term": "burden",
+      "pos": "noun",
+      "ipa": "/ˈbɜːdn/",
+      "definition": "a duty or responsibility that is hard or worrying to deal with",
+      "example": "Even though we've got a spare room, Gran won't move in with us; she's terrified of being a burden on the family.",
+      "synonyms": [
+        "strain",
+        "load"
+      ],
+      "collocations": [
+        "be a burden on",
+        "share the burden",
+        "the financial burden of"
+      ],
+      "family": [
+        "burden (v)",
+        "burdensome (adj)"
+      ],
+      "band": 7,
+      "note": "Use 'on' or 'to' for the people affected: 'a burden on younger workers'. It is common in essays on ageing populations ('the financial burden of caring for elderly relatives'). The verb is often passive: 'families burdened with debt'.",
+      "tags": [
+        "elderly-care"
+      ]
+    },
+    {
+      "id": "nurture",
+      "term": "nurture",
+      "pos": "verb",
+      "ipa": "/ˈnɜːtʃə(r)/",
+      "definition": "to care for and encourage a child, a talent or a relationship so that it can grow and develop",
+      "example": "Parents who nurture their children's curiosity, rather than simply rewarding good marks, tend to produce more independent learners.",
+      "synonyms": [
+        "foster",
+        "cultivate"
+      ],
+      "collocations": [
+        "nurture a child",
+        "nurture talent",
+        "a nurturing environment"
+      ],
+      "family": [
+        "nurture (n)",
+        "nurturing (adj)"
+      ],
+      "band": 7,
+      "note": "As a noun it appears in the classic debate 'nature versus nurture': whether character comes mainly from genes (nature) or from upbringing and surroundings (nurture). 'A nurturing environment' is a strong phrase for Task 2.",
+      "tags": [
+        "parenting",
+        "upbringing"
+      ]
+    },
+    {
+      "id": "neglect",
+      "term": "neglect",
+      "pos": "verb",
+      "ipa": "/nɪˈɡlekt/",
+      "definition": "to fail to give a person, especially a child or a vulnerable adult, the care and attention they need",
+      "example": "Long working hours do not mean that parents neglect their children, but they can make it harder to notice when something is wrong.",
+      "collocations": [
+        "neglect a child",
+        "feel neglected",
+        "neglect your responsibilities"
+      ],
+      "family": [
+        "neglect (n)",
+        "neglected (adj)",
+        "neglectful (adj)"
+      ],
+      "band": 7,
+      "note": "It is a serious word: neglecting a child means failing in a basic duty, so if you mean something milder, write 'spend less time with'. The noun is uncountable: 'child neglect', 'years of neglect'.",
+      "tags": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "confide-in",
+      "term": "confide in",
+      "pos": "phrasal verb",
+      "ipa": "/kənˈfaɪd ɪn/",
+      "definition": "to tell someone your secrets or private feelings because you trust them",
+      "example": "When I was a teenager I found it easier to confide in my aunt than in my parents, because she never overreacted.",
+      "synonyms": [
+        "open up to"
+      ],
+      "collocations": [
+        "confide in a friend",
+        "someone to confide in",
+        "confide in each other"
+      ],
+      "family": [
+        "confidant (n)",
+        "confidential (adj)",
+        "confidence (n)"
+      ],
+      "band": 7,
+      "note": "The person follows 'in': 'confide in your sister'. With 'to' plus a clause, the verb means to tell a secret: 'She confided to me that she was leaving'. A 'confidant' is the person you confide in.",
+      "tags": [
+        "friendship"
+      ]
+    },
+    {
+      "id": "cherish",
+      "term": "cherish",
+      "pos": "verb",
+      "ipa": "/ˈtʃerɪʃ/",
+      "definition": "to love and care for someone or something very much, and value them highly",
+      "example": "I still cherish the letters my grandfather sent me when I first moved abroad to study.",
+      "synonyms": [
+        "treasure",
+        "value"
+      ],
+      "collocations": [
+        "cherish memories",
+        "cherish a friendship",
+        "a cherished tradition"
+      ],
+      "family": [
+        "cherished (adj)"
+      ],
+      "band": 7,
+      "note": "It is much warmer and stronger than 'like' or 'value', so use it for people, memories and relationships rather than everyday things. The adjective 'cherished' is common in writing: 'a cherished family tradition'.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "provide-for",
+      "term": "provide for",
+      "pos": "phrasal verb",
+      "definition": "to give someone, especially your family, the money, food and other things they need to live",
+      "example": "In the past, a father's main role was often seen as providing for his family, whereas many fathers today also expect to share the daily care of their children.",
+      "synonyms": [
+        "support"
+      ],
+      "collocations": [
+        "provide for a family",
+        "struggle to provide for",
+        "be well provided for"
+      ],
+      "band": 7,
+      "note": "Do not confuse it with 'provide someone with something' ('The council provides residents with free bins'). 'Provide for' takes the people as its object and means supporting them financially: 'She provides for three children on a nurse's salary'.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "drift-apart",
+      "term": "drift apart",
+      "pos": "phrasal verb",
+      "ipa": "/ˌdrɪft əˈpɑːt/",
+      "definition": "(of friends, partners or relatives) to become gradually less close, often without any argument",
+      "example": "We were inseparable at school, but we drifted apart after she moved to Melbourne for university.",
+      "synonyms": [
+        "grow apart",
+        "lose touch"
+      ],
+      "collocations": [
+        "gradually drift apart",
+        "start to drift apart",
+        "drift apart over the years"
+      ],
+      "band": 7,
+      "note": "It has no object and involves no argument, which is the difference from 'fall out'. Add 'from' to name the person: 'He drifted apart from his old friends'.",
+      "tags": [
+        "friendship"
+      ]
+    },
+    {
+      "id": "reconcile",
+      "term": "reconcile",
+      "pos": "verb",
+      "ipa": "/ˈrekənsaɪl/",
+      "definition": "to make two people become friendly again after an argument or a long period of not speaking",
+      "example": "After years of not speaking, my uncle and my dad were finally reconciled at my grandmother's eightieth birthday.",
+      "synonyms": [
+        "make up",
+        "make peace"
+      ],
+      "collocations": [
+        "be reconciled with",
+        "reconcile work and family life",
+        "try to reconcile"
+      ],
+      "family": [
+        "reconciliation (n)",
+        "irreconcilable (adj)"
+      ],
+      "band": 7,
+      "note": "With people it is usually passive: 'They were reconciled with each other'. It also means finding a way for two different needs to exist together: 'reconcile a demanding career with family life'. 'Irreconcilable differences' is a fixed phrase for why a marriage ends.",
+      "tags": [
+        "relationships",
+        "marriage"
+      ]
+    },
+    {
+      "id": "close-knit",
+      "term": "close-knit",
+      "pos": "adjective",
+      "ipa": "/ˌkləʊs ˈnɪt/",
+      "definition": "(of a family or community) whose members know each other well, spend time together and support each other",
+      "example": "Ours is a really close-knit family; we all live on the same street, so someone's always popping round for a cup of tea.",
+      "synonyms": [
+        "tight-knit",
+        "united"
+      ],
+      "collocations": [
+        "a close-knit family",
+        "a close-knit community",
+        "a close-knit group of friends"
+      ],
+      "band": 7,
+      "note": "Hyphenate it before a noun ('a close-knit family'). It describes groups, not individuals: a family can be close-knit, but a person cannot.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "dysfunctional",
+      "term": "dysfunctional",
+      "pos": "adjective",
+      "ipa": "/dɪsˈfʌŋkʃənl/",
+      "definition": "(of a family or relationship) not working in a normal, healthy way, with a lot of conflict or poor communication",
+      "example": "Children from dysfunctional homes may struggle at school, not through a lack of ability but because of instability at home.",
+      "antonyms": [
+        "stable",
+        "healthy"
+      ],
+      "collocations": [
+        "a dysfunctional family",
+        "dysfunctional relationships",
+        "a dysfunctional home"
+      ],
+      "family": [
+        "dysfunction (n)"
+      ],
+      "band": 7,
+      "note": "It is a strong, semi-technical word, so keep it for serious problems rather than ordinary arguments. Spell the prefix 'dys-' (meaning 'bad' or 'abnormal'), not 'dis-'.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "permissive",
+      "term": "permissive",
+      "pos": "adjective",
+      "ipa": "/pəˈmɪsɪv/",
+      "definition": "allowing children a lot of freedom and setting few rules, often more than is wise",
+      "example": "Critics argue that permissive parenting leaves children unprepared for the rules and deadlines of school and work.",
+      "synonyms": [
+        "lenient",
+        "indulgent"
+      ],
+      "antonyms": [
+        "strict",
+        "authoritarian"
+      ],
+      "collocations": [
+        "permissive parenting",
+        "permissive parents",
+        "an overly permissive approach"
+      ],
+      "family": [
+        "permit (v)",
+        "permission (n)",
+        "permissiveness (n)"
+      ],
+      "band": 7,
+      "note": "It usually carries mild disapproval. When describing parenting styles, contrast it with 'authoritarian' (very strict, with little discussion) and 'authoritative' (firm rules combined with warmth); mixing up these two words is a common error.",
+      "tags": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "intergenerational",
+      "term": "intergenerational",
+      "pos": "adjective",
+      "definition": "involving or connecting people of different age groups, such as grandparents and grandchildren",
+      "example": "Intergenerational programmes, in which students regularly visit residents of care homes, can reduce loneliness on both sides.",
+      "synonyms": [
+        "cross-generational"
+      ],
+      "collocations": [
+        "intergenerational living",
+        "intergenerational conflict",
+        "intergenerational programmes"
+      ],
+      "family": [
+        "generation (n)",
+        "generational (adj)",
+        "multigenerational (adj)"
+      ],
+      "band": 7,
+      "note": "Written as one word. 'Intergenerational' stresses the link between age groups, whereas 'multigenerational' describes a group that contains several generations: 'a multigenerational household'.",
+      "tags": [
+        "generations",
+        "elderly-care"
+      ]
+    },
+    {
+      "id": "self-reliant",
+      "term": "self-reliant",
+      "pos": "adjective",
+      "ipa": "/ˌself rɪˈlaɪənt/",
+      "definition": "able to do things and make decisions yourself, without needing help from other people",
+      "example": "Doing part-time work as a teenager made me far more self-reliant; I learnt to budget and sort out my own problems.",
+      "synonyms": [
+        "independent",
+        "self-sufficient"
+      ],
+      "antonyms": [
+        "dependent"
+      ],
+      "collocations": [
+        "become more self-reliant",
+        "teach children to be self-reliant",
+        "a sense of self-reliance"
+      ],
+      "family": [
+        "self-reliance (n)"
+      ],
+      "band": 7,
+      "note": "Always hyphenated. It focuses on character and practical ability, while 'financially independent' is only about money. The noun 'self-reliance' is useful in essays about what children should learn at home.",
+      "tags": [
+        "upbringing"
+      ]
+    },
+    {
+      "id": "affectionate",
+      "term": "affectionate",
+      "pos": "adjective",
+      "ipa": "/əˈfekʃənət/",
+      "definition": "showing love and caring feelings, for example through kind words or hugs",
+      "example": "He's not very affectionate in public, my dad, but he shows he cares by fixing everything that breaks in our house.",
+      "synonyms": [
+        "loving",
+        "warm",
+        "tender"
+      ],
+      "antonyms": [
+        "cold",
+        "distant"
+      ],
+      "collocations": [
+        "openly affectionate",
+        "affectionate towards",
+        "an affectionate relationship"
+      ],
+      "family": [
+        "affection (n)",
+        "affectionately (adv)"
+      ],
+      "band": 7,
+      "note": "Use 'towards' or 'with' for the person: 'affectionate towards his grandchildren'. The noun is normally uncountable: 'show affection', not 'show an affection'.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "on-good-terms",
+      "term": "on good terms",
+      "pos": "phrase",
+      "definition": "having a friendly and polite relationship with someone",
+      "example": "Even after a divorce, parents who remain on good terms can make the change far less distressing for their children.",
+      "synonyms": [
+        "on friendly terms"
+      ],
+      "antonyms": [
+        "on bad terms"
+      ],
+      "collocations": [
+        "be on good terms with",
+        "remain on good terms",
+        "stay on good terms"
+      ],
+      "band": 7,
+      "note": "Always plural 'terms', with 'on' and then 'with' for the person: 'on good terms with my former colleagues'. 'Not be on speaking terms' means people are so angry they refuse to talk. Do not confuse it with 'come to terms with', which means to accept something painful.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "follow-in-someones-footsteps",
+      "term": "follow in someone's footsteps",
+      "pos": "idiom",
+      "definition": "to do the same job or lead the same kind of life as a family member did before you",
+      "example": "Since both my grandfather and my mum were doctors, there was a bit of pressure on me to follow in their footsteps.",
+      "collocations": [
+        "follow in your father's footsteps",
+        "follow in her mother's footsteps",
+        "be expected to follow in their footsteps"
+      ],
+      "band": 7,
+      "note": "Use 'in' and the plural 'footsteps': not 'follow his footstep' or 'follow on his footsteps'. It fits Part 3 questions about whether children should choose the same careers as their parents.",
+      "tags": [
+        "generations"
+      ]
+    },
+    {
+      "id": "unconditionally",
+      "term": "unconditionally",
+      "pos": "adverb",
+      "ipa": "/ˌʌnkənˈdɪʃənəli/",
+      "definition": "completely, without expecting anything in return and whatever the other person does",
+      "example": "Feeling loved unconditionally gives children the confidence to try new things, because they are not afraid of losing their parents' approval.",
+      "collocations": [
+        "love someone unconditionally",
+        "support someone unconditionally",
+        "unconditional love"
+      ],
+      "family": [
+        "unconditional (adj)",
+        "condition (n)"
+      ],
+      "band": 7,
+      "note": "It normally follows the verb and its object: 'love them unconditionally', 'support her unconditionally'. The adjective is even more frequent in essays: 'unconditional love', 'unconditional support'. For the opposite idea, say that approval is 'conditional on' something: 'love that feels conditional on good exam results'.",
+      "tags": [
+        "parenting"
+      ]
+    },
+    {
+      "id": "filial-piety",
+      "term": "filial piety",
+      "pos": "noun",
+      "ipa": "/ˌfɪliəl ˈpaɪəti/",
+      "definition": "the duty of children to respect and obey their parents and to care for them in old age",
+      "example": "A strong sense of filial piety leads many adult children to invite their ageing parents to live with them, even when space and money are limited.",
+      "synonyms": [
+        "filial duty"
+      ],
+      "collocations": [
+        "a sense of filial piety",
+        "the tradition of filial piety",
+        "the value of filial piety"
+      ],
+      "family": [
+        "filial (adj)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A formal term most closely linked with Confucian ethics in East Asia, but useful in any essay on caring for older parents. Explain it briefly the first time you use it, and avoid suggesting that everyone in a culture thinks the same way. 'Filial' means 'of a son or daughter'.",
+      "tags": [
+        "elderly-care",
+        "generations"
+      ]
+    },
+    {
+      "id": "cohabitation",
+      "term": "cohabitation",
+      "pos": "noun",
+      "ipa": "/ˌkəʊhæbɪˈteɪʃn/",
+      "definition": "the situation in which two people live together as a couple without being married",
+      "example": "The table indicates that, by the final year, cohabitation had become more common than marriage among couples aged 25 to 34.",
+      "collocations": [
+        "rates of cohabitation",
+        "cohabitation before marriage",
+        "long-term cohabitation"
+      ],
+      "family": [
+        "cohabit (v)",
+        "cohabiting (adj)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A formal word found mainly in reports and essays; in conversation people say 'living together'. The adjective 'cohabiting' is common in data descriptions: 'the proportion of cohabiting couples'.",
+      "tags": [
+        "marriage"
+      ]
+    },
+    {
+      "id": "kinship",
+      "term": "kinship",
+      "pos": "noun",
+      "ipa": "/ˈkɪnʃɪp/",
+      "definition": "the relationship between members of the same family, or a feeling of closeness to people who are like you",
+      "example": "Where kinship networks are strong, relatives often step in to raise children whose parents have died or moved away for work.",
+      "synonyms": [
+        "family ties"
+      ],
+      "collocations": [
+        "kinship ties",
+        "kinship networks",
+        "a sense of kinship"
+      ],
+      "family": [
+        "kin (n)",
+        "next of kin (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal and common in sociology. 'Kin' is a plural noun meaning relatives, and 'next of kin' is your closest relative, a phrase used on official forms. 'A sense of kinship' can also describe closeness between unrelated people who share an experience.",
+      "tags": [
+        "family-structure"
+      ]
+    },
+    {
+      "id": "sandwich-generation",
+      "term": "sandwich generation",
+      "pos": "noun",
+      "definition": "middle-aged people who are caring for their own children and their elderly parents at the same time",
+      "example": "Members of the so-called sandwich generation often end up exhausted as they juggle their teenagers' needs with a parent's hospital appointments.",
+      "collocations": [
+        "the so-called sandwich generation",
+        "members of the sandwich generation",
+        "part of the sandwich generation"
+      ],
+      "band": 8,
+      "note": "Use it with 'the'. It is a fairly informal label, so in a formal essay introduce it with 'the so-called' or add a short explanation. It links neatly to Task 2 questions on ageing populations and working parents.",
+      "tags": [
+        "elderly-care",
+        "generations"
+      ]
+    },
+    {
+      "id": "estranged",
+      "term": "estranged",
+      "pos": "adjective",
+      "ipa": "/ɪˈstreɪndʒd/",
+      "definition": "no longer in contact with a family member or partner, usually after a serious or long disagreement",
+      "example": "Family counselling can help estranged siblings rebuild contact, although reconciliation is rarely quick.",
+      "antonyms": [
+        "reconciled"
+      ],
+      "collocations": [
+        "estranged from her family",
+        "become estranged",
+        "an estranged father"
+      ],
+      "family": [
+        "estrangement (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Use 'from' for the person: 'estranged from his son'. In news reports, 'his estranged wife' means they are still legally married but no longer live together.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "familial",
+      "term": "familial",
+      "pos": "adjective",
+      "ipa": "/fəˈmɪliəl/",
+      "definition": "relating to parents, children and other relatives, or to the relationships between them",
+      "example": "Familial expectations can weigh heavily on young people choosing a university course, particularly when their parents have made sacrifices for their education.",
+      "collocations": [
+        "familial obligations",
+        "familial expectations",
+        "familial ties"
+      ],
+      "family": [
+        "family (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A formal alternative to 'family' used before a noun ('family ties' becomes 'familial ties'). Use it sparingly, as 'family' is perfectly correct and often more natural. Do not confuse it with 'familiar', which means well known to you.",
+      "tags": [
+        "family-structure"
+      ]
+    }
+  ]
+}

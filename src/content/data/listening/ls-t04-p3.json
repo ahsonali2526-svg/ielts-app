@@ -1,0 +1,194 @@
+{
+  "kind": "listening",
+  "id": "ls-t04-p3",
+  "test": 4,
+  "part": 3,
+  "title": "Research methods for dissertations on remote working",
+  "blurb": "Two students compare how they are collecting and analysing data for their dissertations on working from home, and talk each other out of a few weak ideas along the way.",
+  "topic": "work",
+  "scenario": "You will hear two students, Joel and Georgia, comparing the research methods they are using for their dissertations on remote working.",
+  "speakers": [
+    { "id": "A", "name": "Joel Adeyemi", "role": "Student", "gender": "male", "accent": "british" },
+    { "id": "B", "name": "Georgia Walsh", "role": "Student", "gender": "female", "accent": "new-zealand" }
+  ],
+  "script": [
+    { "speaker": "B", "text": "Hi, Joel. I haven't seen you since the dissertation briefing. Are you still writing about remote working, like me?" },
+    { "speaker": "A", "text": "I am, but the focus has changed. My first plan was to find out whether people get more done at home than in the office." },
+    { "speaker": "B", "text": "That sounds reasonable enough. Did your supervisor not like it?" },
+    { "speaker": "A", "text": "No, he was quite happy with it, and there's no shortage of studies to draw on. It was me. I just couldn't see how I'd measure it fairly, because getting a lot done means something different in every job." },
+    { "speaker": "B", "text": "So what are you doing instead?" },
+    { "speaker": "A", "text": "I'm looking at how new staff learn their job when they've hardly ever met their colleagues in person, especially the things nobody teaches you, like who to ask when you're stuck. What about you?" },
+    { "speaker": "B", "text": "Mine's about people who've moved out to small towns and kept their city jobs. I started with an online questionnaire." },
+    { "speaker": "A", "text": "And did anyone fill it in? My flatmate only got about fifteen replies to hers." },
+    { "speaker": "B", "text": "Oh, that wasn't the issue. I had over two hundred within a week, and hardly anyone left questions blank. The trouble is, I posted the link on a forum for remote workers, so the people who answered are the ones who love working from home. They're hardly typical, are they?" },
+    { "speaker": "A", "text": "Hmm, probably not. I've gone for interviews: twelve of them, with people who joined an insurance company in the last year." },
+    { "speaker": "B", "text": "Why interviews? A questionnaire would tell you what far more people think." },
+    { "speaker": "A", "text": "Because I don't know yet what the right questions are. With a questionnaire, you've decided in advance what matters, haven't you? I'd rather let people tell me." },
+    { "speaker": "B", "text": "I suppose so. But twelve! Won't setting those up be a nightmare?" },
+    { "speaker": "A", "text": "Not really. They're all happy to talk on a video call in their lunch break. What I'm dreading is typing everything up afterwards. Apparently, an hour of conversation takes about five hours to transcribe." },
+    { "speaker": "B", "text": "Yeah, all that typing is exactly what put me off interviews. And you do hear that interviewees just tell you what they think you want to hear." },
+    { "speaker": "A", "text": "I don't really buy that, not if you ask decent questions. No, it's the hours at the keyboard that worry me." },
+    { "speaker": "B", "text": "Fair enough. Anyway, my questionnaire only tells me what people think in general, not what an ordinary Tuesday looks like. So I thought I'd get ten people to keep a diary for a month, noting when they start and stop work and how they're feeling." },
+    { "speaker": "A", "text": "A whole month? They'll have given up by the second week. I'd drop it, honestly." },
+    { "speaker": "B", "text": "Well, my supervisor wasn't that negative, but she did suggest cutting it down to a fortnight. Personally, I reckon the real obstacle is the writing, not the length. So it's still a month, but all they have to do is record a one-minute voice message on their phone each evening." },
+    { "speaker": "A", "text": "Oh, that's clever." },
+    { "speaker": "B", "text": "Thanks. So, how's the insurance company been? Helpful?" },
+    { "speaker": "A", "text": "Mostly, yes. The HR manager's let me pick anyone I like from the staff list, and she's not bothered whether I name the firm, though I won't. But she's asked to read my conclusions before I hand the thing in, and I'm not comfortable with that. What if she wants something changed?" },
+    { "speaker": "B", "text": "Mm, that's awkward. Talk to your supervisor before you agree to anything." },
+    { "speaker": "A", "text": "Yeah, I will." },
+    { "speaker": "B", "text": "And how are you going to analyse twelve interviews?" },
+    { "speaker": "A", "text": "Well, I've signed up for the library's workshop on that coding software everyone uses." },
+    { "speaker": "B", "text": "Honestly? For twelve interviews, I wouldn't bother. I lost two days learning it last year and barely used it. A friend of mine put all her quotes into a spreadsheet, which worked, but it took her forever. With that few, I'd just print them out and go through them with coloured highlighters. You get to know the material much better that way." },
+    { "speaker": "A", "text": "It sounds a bit old-fashioned. But OK, you've convinced me. Paper and highlighters it is, and I'll cancel the workshop. So, is the diary your only other method?" },
+    { "speaker": "B", "text": "No, I'm running a focus group online as well. Six people, for an hour. I want to see where they disagree with each other." },
+    { "speaker": "A", "text": "Brave. Aren't you worried they just won't turn up?" },
+    { "speaker": "B", "text": "Not really. They've all confirmed, and I'm sending each of them a coffee voucher afterwards. What bothers me is the recording. When six people are talking over each other, I won't be able to tell who said what when I listen back." },
+    { "speaker": "A", "text": "Get them to say their name each time they speak. What about the technology? Connections freezing, that sort of thing?" },
+    { "speaker": "B", "text": "These people are on video calls all day, Joel. They're better at it than I am. No, my other worry is that there's always one person who takes over. In a seminar last term, one guy talked for half the session and everybody else just nodded." },
+    { "speaker": "A", "text": "You'll have to be firm, then. And will they be honest about their employers, with other people listening?" },
+    { "speaker": "B", "text": "They all work for different organisations, so I can't see that being a problem." },
+    { "speaker": "A", "text": "Good point. Listen, could I try my interview questions out on you? You worked from home all last summer, didn't you?" },
+    { "speaker": "B", "text": "I did. Sure, a practice run would be fun. Thursday afternoon?" },
+    { "speaker": "A", "text": "Perfect, thanks. And shall I look over your consent form while we're at it?" },
+    { "speaker": "B", "text": "No need. The ethics committee approved it weeks ago. There's a statistics workshop on Friday, though. Do you fancy coming along with me?" },
+    { "speaker": "A", "text": "I'd be wasting a seat, to be honest. My data's all words and no numbers. I could send you my reading list, if you like." },
+    { "speaker": "B", "text": "That's kind, but our topics are too far apart for it to help. What I'd really like is for someone to read my methodology chapter before my supervisor sees it. Could we swap?" },
+    { "speaker": "A", "text": "Mine's only half written. But go on, then. Send me yours, and I'll send you what I've got by Monday." },
+    { "speaker": "B", "text": "Deal. See you on Thursday." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why did Joel give up his original idea for his dissertation?",
+          "choices": [
+            "His supervisor had doubts about it.",
+            "He saw no reliable way of assessing people's output.",
+            "Very little research had been published on it."
+          ],
+          "answer": ["B"],
+          "explanation": "Joel says the decision was his own ('It was me'): he 'couldn't see how I'd measure it fairly', because 'getting a lot done', in other words people's output, means something different in every job. A is tempting because Georgia asks whether his supervisor disliked the plan, but Joel replies that he was 'quite happy with it'. C is the opposite of 'no shortage of studies to draw on'.",
+          "evidence": "I just couldn't see how I'd measure it fairly"
+        },
+        {
+          "n": 2,
+          "prompt": "What problem does Georgia identify with her questionnaire?",
+          "choices": [
+            "The number of responses was disappointing.",
+            "A lot of the forms were only partly completed.",
+            "The respondents were not a representative group."
+          ],
+          "answer": ["C"],
+          "explanation": "Georgia clears away two wrong ideas first: she had 'over two hundred' replies and 'hardly anyone left questions blank', so A and B are out. Her real concern comes after 'The trouble is'. Because the link went on a forum for remote workers, the people who answered were the enthusiasts, and 'hardly typical' means not representative.",
+          "evidence": "the people who answered are the ones who love working from home. They're hardly typical, are they?"
+        },
+        {
+          "n": 3,
+          "prompt": "Joel and Georgia agree that one disadvantage of interviews is",
+          "choices": [
+            "the time needed to produce a written record of them.",
+            "the difficulty of fitting them into people's working day.",
+            "the tendency of people to give the answers they think are expected."
+          ],
+          "answer": ["A"],
+          "explanation": "Joel is 'dreading' typing the interviews up, since an hour of talk takes about five hours to transcribe, and Georgia agrees that 'all that typing' is what put her off, so both accept A. Georgia expects arranging twelve interviews to be 'a nightmare', but Joel answers 'Not really', so B is not shared. She also raises C, and Joel rejects it with 'I don't really buy that'.",
+          "evidence": "Yeah, all that typing is exactly what put me off interviews."
+        },
+        {
+          "n": 4,
+          "prompt": "What has Georgia decided to do about her diary study?",
+          "choices": [
+            "reduce the length of time that it covers",
+            "change the way in which entries are made",
+            "leave it out of her research completely"
+          ],
+          "answer": ["B"],
+          "explanation": "Three possibilities are discussed, so wait for Georgia's own decision. Joel would 'drop it' (C) and her supervisor suggested 'cutting it down to a fortnight' (A), but Georgia says 'it's still a month'. What changes is the form of the entries: a one-minute voice message each evening in place of written notes, because she thinks 'the real obstacle is the writing'.",
+          "evidence": "all they have to do is record a one-minute voice message on their phone each evening"
+        },
+        {
+          "n": 5,
+          "prompt": "What is Joel unhappy about in his dealings with the insurance company?",
+          "choices": [
+            "It expects to see his findings before he submits them.",
+            "It wants to decide which members of staff he talks to.",
+            "It is unwilling to be identified in his dissertation."
+          ],
+          "answer": ["A"],
+          "explanation": "The complaint follows 'But': the HR manager has 'asked to read my conclusions before I hand the thing in', and Joel is 'not comfortable with that'. His conclusions are his findings, and handing in is submitting. B and C contradict what he says just before: she let him 'pick anyone I like from the staff list' and is 'not bothered' whether the firm is named.",
+          "evidence": "she's asked to read my conclusions before I hand the thing in, and I'm not comfortable with that"
+        },
+        {
+          "n": 6,
+          "prompt": "How does Joel finally decide to analyse his interviews?",
+          "choices": [
+            "by learning to use specialist software",
+            "by entering extracts into a spreadsheet",
+            "by working through hard copies by hand"
+          ],
+          "answer": ["C"],
+          "explanation": "Joel begins by planning to use coding software and has even booked a workshop, which makes A tempting. Georgia talks him out of it, and she mentions a friend's spreadsheet only to add that 'it took her forever'. Her advice is to print the interviews out, and Joel's last words settle it: 'Paper and highlighters it is', which means going through hard copies by hand.",
+          "evidence": "Paper and highlighters it is, and I'll cancel the workshop."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO aspects of her focus group is Georgia worried about?",
+      "options": [
+        { "key": "A", "text": "one participant dominating the discussion" },
+        { "key": "B", "text": "participants failing to attend" },
+        { "key": "C", "text": "not being able to identify the speakers afterwards" },
+        { "key": "D", "text": "participants being unwilling to talk openly about their employers" },
+        { "key": "E", "text": "the technology letting people down" }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "answer": ["C"],
+          "explanation": "Georgia signals her first real worry with 'What bothers me is the recording': when six people talk over each other, she 'won't be able to tell who said what' when she listens back, which is option C. Joel's suggestion that people might not turn up (B) is brushed aside with 'Not really', because everyone has confirmed and will get a voucher.",
+          "evidence": "I won't be able to tell who said what when I listen back"
+        },
+        {
+          "n": 8,
+          "answer": ["A"],
+          "explanation": "Listen for 'my other worry': 'there's always one person who takes over', like the student who talked for half a seminar while the others nodded. That is one participant dominating. The technology (E) and honesty about employers (D) are Joel's ideas, not hers, and she dismisses both: her participants are 'on video calls all day' and work for different organisations.",
+          "evidence": "my other worry is that there's always one person who takes over"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO things do Joel and Georgia agree to do?",
+      "options": [
+        { "key": "A", "text": "carry out a trial interview" },
+        { "key": "B", "text": "go to a workshop together" },
+        { "key": "C", "text": "look over a consent form" },
+        { "key": "D", "text": "pass on a reading list" },
+        { "key": "E", "text": "exchange drafts of a chapter" }
+      ],
+      "items": [
+        {
+          "n": 9,
+          "answer": ["A"],
+          "explanation": "Joel asks to try his interview questions out on Georgia, and she accepts at once: 'a practice run would be fun', and they fix Thursday afternoon. A practice run of interview questions is a trial interview. His next offer, to look over her consent form (C), is turned down with 'No need', as it was approved weeks ago.",
+          "evidence": "Sure, a practice run would be fun."
+        },
+        {
+          "n": 10,
+          "answer": ["E"],
+          "explanation": "Georgia asks whether they could swap methodology chapters. Joel hesitates because his is 'only half written', but then agrees to send what he has by Monday, and Georgia says 'Deal'. Compare the two offers that are refused: Joel would be 'wasting a seat' at the statistics workshop (B), and Georgia thinks their topics are 'too far apart' for his reading list (D) to help.",
+          "evidence": "Send me yours, and I'll send you what I've got by Monday."
+        }
+      ]
+    }
+  ]
+}

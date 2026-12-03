@@ -1,0 +1,388 @@
+{
+  "kind": "grammar-lesson",
+  "id": "punctuation-essentials",
+  "title": "Punctuation essentials",
+  "category": "punctuation",
+  "level": "foundation",
+  "summary": "Use full stops, commas, apostrophes and capital letters accurately, and leave exclamation marks out of your essays, reports and formal letters.",
+  "whyItMatters": "Punctuation is assessed as part of Grammatical Range and Accuracy in both Writing tasks, and it appears in the descriptors at every band from 3 to 9: at Band 6 errors in grammar and punctuation occur but rarely get in the way, while Band 7 needs them to be generally well controlled. Small, repeated slips (no comma after 'However', an apostrophe in a plural, a country without a capital) make a script look less accurate even when the grammar is good, and a misplaced decimal point in Task 1 changes your data. These are also the easiest errors to fix when you check your work.",
+  "sections": [
+    {
+      "heading": "Full stops: sentences, abbreviations and numbers",
+      "body": "A **full stop** (.) ends every complete statement. Each sentence should carry one main idea, or two closely linked ones. If a sentence runs on for four or five lines, look for a place to end it and start a new one: long sentences are where most punctuation errors hide.\n\nRemember that a comma cannot do the job of a full stop. If the words before the comma and the words after it could each stand alone as a sentence, you need a full stop, or a conjunction such as *and*, *but* or *so*: *The plan is cheap. It is unpopular.* or *The plan is cheap, but it is unpopular.*\n\n**Abbreviations.** In British English, titles such as *Mr, Mrs, Ms* and *Dr* usually have no full stop. Latin abbreviations such as *e.g.* (for example) and *i.e.* (that is) are usually written with full stops. In an essay it is better to write *for example* in full, and to avoid *etc.*: give two or three clear examples instead.\n\n**Numbers.** English uses a full stop as the **decimal point** and a comma to separate **thousands**:\n\n| Correct in English | Not used in English |\n| --- | --- |\n| 3.5 million | 3,5 million |\n| 12,500 visitors | 12.500 visitors |\n| 0.75 | 0,75 |\n\nThis matters in Writing Task 1, where one wrong mark can change a figure completely.",
+      "examples": [
+        {
+          "en": "The museum opened in 2012. Since then, it has attracted more than two million visitors.",
+          "note": "Two clear sentences instead of one long one."
+        },
+        {
+          "en": "The average price rose from £3.20 to £4.75.",
+          "note": "A full stop is the decimal point in English."
+        },
+        {
+          "en": "In total, 14,600 people took part in the survey.",
+          "note": "A comma separates thousands."
+        },
+        {
+          "en": "Dr Mensah has worked at the clinic for twenty years.",
+          "note": "No full stop after Dr, Mr, Mrs or Ms in British English."
+        }
+      ]
+    },
+    {
+      "heading": "Commas in lists",
+      "body": "Use commas to separate three or more items in a list. In British English, the last two items are usually joined with **and** or **or**, with no comma before it:\n\n- *The survey covered housing, transport and healthcare.*\n- *Applicants can pay by card, by bank transfer or in cash.*\n\nA comma before the final *and* (sometimes called the *Oxford comma*) is not wrong, and it can prevent confusion in a long list. Whichever style you choose, use it consistently.\n\n**Where list commas go wrong:**\n\n| Problem | Wrong | Right |\n| --- | --- | --- |\n| a comma after *and* | housing, transport and, healthcare | housing, transport and healthcare |\n| a comma before the first item | The survey covered, housing ... | The survey covered housing ... |\n| no commas at all | housing transport and healthcare | housing, transport and healthcare |\n| *and* between every item | housing and transport and healthcare | housing, transport and healthcare |\n\nTwo items need no comma: *Rents and fares have both risen.*\n\nLists of longer items work in the same way: *Residents complained about the noise from the building site, the lack of parking and the closure of the post office.*",
+      "examples": [
+        {
+          "en": "The report focuses on housing, transport and access to healthcare.",
+          "note": "Commas between the items, 'and' before the last one."
+        },
+        {
+          "en": "Visitors can buy tickets online, at the station or on the bus.",
+          "note": "A list can end with 'or' as well as 'and'."
+        },
+        {
+          "en": "Smartphones, tablets and laptops all became cheaper over the decade.",
+          "note": "A list can be the subject of the sentence. There is no comma before the verb."
+        }
+      ]
+    },
+    {
+      "heading": "Commas after linkers and introductory clauses",
+      "body": "When a sentence begins with a **linking word or phrase**, put a comma after it: *However, Moreover, In addition, For example, On the other hand, As a result, Overall, In conclusion,*\n\n- *Overall, the number of visitors doubled over the period.*\n- *On the other hand, smaller towns offer a slower pace of life.*\n\nWhen a sentence begins with a **dependent clause** (starting with *if, when, although, because, while, as soon as*), put a comma at the end of that clause:\n\n- *If the price of petrol rises, more people may switch to public transport.*\n- *Although the course was expensive, it was worth every penny.*\n\nWhen the main clause comes first, *if, when* and *because* clauses usually need no comma: *More people may switch to public transport if the price of petrol rises.*\n\nAfter a short phrase of time or place (*In 2010, In many countries*) the comma is optional, but it is common and always a safe choice.\n\n**Where commas do not go:**\n\n- **between a subject and its verb**: *The number of people who cycle to work, has risen* is wrong.\n- **before a *that* clause** after verbs such as *think, believe, argue* and *show*: write *Many people believe that ...*, never *believe, that ...*\n- **between two complete sentences**. If *however* comes between them, put a full stop or a semicolon before it: *The plan is cheap; however, it is unpopular.*",
+      "examples": [
+        {
+          "en": "In addition, many employers now offer flexible working hours.",
+          "note": "A comma after an introductory linker."
+        },
+        {
+          "en": "When the factory closed, many young people left the town.",
+          "note": "A comma at the end of an introductory 'when' clause."
+        },
+        {
+          "en": "Many young people left the town when the factory closed.",
+          "note": "Main clause first: no comma needed."
+        },
+        {
+          "en": "Some teachers argue that homework has little value for young children.",
+          "note": "No comma before a 'that' clause."
+        }
+      ]
+    },
+    {
+      "heading": "Apostrophes: missing letters and possession",
+      "body": "An **apostrophe** (') has two jobs.\n\n**1. It shows missing letters in a contraction:** *it's (it is / it has), don't (do not), they're (they are), I've (I have)*. Contractions are natural in informal letters and in speech, but in Task 1, Task 2 and formal letters, write the full forms: *it is, do not, cannot*.\n\n**2. It shows possession (belonging):**\n\n| Owner | Rule | Example |\n| --- | --- | --- |\n| one person or thing | add **'s** | the company's profits, my sister's flat |\n| a regular plural ending in -s | add **'** only | the students' results, my parents' house |\n| an irregular plural | add **'s** | children's health, women's sport, people's lives |\n\nA quick test: write the owner word first (*student, students, children*), put the apostrophe straight after it, then add *s* unless the word is a plural that already ends in -s: *student's, students', children's*.\n\n**Where apostrophes do not go:**\n\n- **ordinary plurals**: *two hotels, many students, the 1990s, several CEOs*. Never write *student's* when you simply mean more than one student.\n- **its** (belonging to it): *The city is proud of its harbour.* *It's* only ever means *it is* or *it has*.\n- **possessive pronouns**: *yours, ours, theirs* and *hers* have no apostrophe.\n\nThe pairs *whose / who's*, *your / you're* and *their / they're* follow the same pattern: the form with the apostrophe is always a contraction.",
+      "examples": [
+        {
+          "en": "The company's profits fell for the third year in a row.",
+          "note": "One company: 's."
+        },
+        {
+          "en": "Most of the residents' complaints were about noise.",
+          "note": "Several residents: s'."
+        },
+        {
+          "en": "Children's diets have changed a great deal since the 1980s.",
+          "note": "Irregular plural: 's. The decade has no apostrophe."
+        },
+        {
+          "en": "The town is famous for its annual music festival.",
+          "note": "'Its' (belonging to it) has no apostrophe."
+        }
+      ]
+    },
+    {
+      "heading": "Capital letters and exclamation marks",
+      "body": "Use a **capital letter** for:\n\n- the first word of every sentence, and the pronoun **I**\n- names of people, and titles before names: *Dr Okafor, Ms Lindqvist*\n- countries, cities, nationalities and languages: *Brazil, Lagos, Japanese, Arabic*\n- days, months and festivals: *Monday, September, Diwali*\n- the names of organisations, institutions and named buildings: *the City Museum, Lakeside College*\n\nDo **not** use a capital letter for:\n\n- seasons: *in spring, last winter*\n- school and university subjects, except languages: *maths, history, engineering*, but *English, French*\n- ordinary nouns, even important ones: *the government, education, the environment, a university*\n\nSo: *I studied at a university in Ghana*, but *I studied at Lakeside University*.\n\n**Exclamation marks** (!) show surprise or strong feeling. In Task 1, Task 2 and formal letters, leave them out completely: they make your writing sound emotional rather than reasoned. Show emphasis with words instead: *This is a serious problem* or *a remarkably sharp rise*. In an informal letter, one exclamation mark to sound friendly is fine (*It was great to hear from you!*), but never use two or three together.",
+      "examples": [
+        {
+          "en": "I grew up in Morocco, so I speak Arabic and French.",
+          "note": "Countries and languages take capital letters."
+        },
+        {
+          "en": "My favourite subject at school was geography.",
+          "note": "School subjects (except languages) are lower case."
+        },
+        {
+          "en": "The festival takes place every summer, usually in late July.",
+          "note": "Seasons are lower case; months take a capital."
+        },
+        {
+          "en": "Thank you so much for the lovely present!",
+          "note": "One exclamation mark is fine in an informal letter, but not in an essay or a formal letter."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Its clear that the government needs to do more.",
+      "right": "It is clear that the government needs to do more.",
+      "why": "'Its' means 'belonging to it'. The writer means 'it is', which is written 'it's' in informal writing; in an essay, use the full form 'it is'."
+    },
+    {
+      "wrong": "The number of student's living at home has increased.",
+      "right": "The number of students living at home has increased.",
+      "why": "This is a plain plural, not possession, so there is no apostrophe. Apostrophes never make a noun plural."
+    },
+    {
+      "wrong": "However the plan would be very expensive.",
+      "right": "However, the plan would be very expensive.",
+      "why": "Put a comma after a linking word or phrase that begins a sentence, such as However, In addition or For example."
+    },
+    {
+      "wrong": "Many people argue, that the city centre should be closed to cars.",
+      "right": "Many people argue that the city centre should be closed to cars.",
+      "why": "Do not put a comma between a verb such as argue, think or believe and the 'that' clause that follows it."
+    },
+    {
+      "wrong": "In the Summer, the museum is open on sundays as well.",
+      "right": "In the summer, the museum is open on Sundays as well.",
+      "why": "Days of the week and months take capital letters, but seasons do not."
+    },
+    {
+      "wrong": "The population of the region reached 1,5 million in 2020.",
+      "right": "The population of the region reached 1.5 million in 2020.",
+      "why": "English uses a full stop as the decimal point. A comma is used only to separate thousands, as in 1,500."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "Check every figure: a full stop for decimals and a comma for thousands. Put a comma after 'Overall', and use list commas when you group several categories together.",
+      "example": "Overall, spending on housing, transport and food increased, while the share spent on clothing fell from 8.5% to 6.2%."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "Write full forms instead of contractions, put a comma after each introductory linker, and let your words, not exclamation marks, carry the emphasis.",
+      "example": "On the other hand, it is clear that many people's jobs depend on tourism, so a sudden ban would cause serious hardship."
+    },
+    {
+      "where": "letter",
+      "tip": "In an informal letter, contractions and a single exclamation mark sound friendly. In a formal letter, use full forms, no exclamation marks, and capital letters for names and titles, as in 'Dear Ms Novak'.",
+      "example": "I'm so glad you're coming to visit in May! You'll love the old town, and there's a great market near my flat."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "options": [
+        "My cousin moved to canada last September.",
+        "I study Engineering at a college in Lisbon.",
+        "On Mondays I have a French class after work.",
+        "We usually visit my grandparents in the Spring."
+      ],
+      "answer": 2,
+      "explanation": "Days of the week (Mondays), languages (French) and the pronoun I always take capital letters. The other sentences break a rule: countries need a capital (Canada), school and university subjects that are not languages do not (engineering), and neither do seasons (spring)."
+    },
+    {
+      "kind": "match",
+      "id": "ex-02",
+      "prompt": "Match each mark or feature with one of its jobs.",
+      "pairs": [
+        [
+          "full stop",
+          "ends a complete statement"
+        ],
+        [
+          "comma",
+          "separates the items in a list"
+        ],
+        [
+          "apostrophe",
+          "shows possession or missing letters"
+        ],
+        [
+          "capital letter",
+          "begins a sentence or a name"
+        ],
+        [
+          "exclamation mark",
+          "shows strong feeling, so it is rarely needed in IELTS writing"
+        ]
+      ],
+      "explanation": "A full stop ends a sentence, commas separate list items, apostrophes show possession (the company's) or missing letters (don't), and capital letters begin sentences and names. Exclamation marks show strong feeling, which is why they do not belong in an essay, a report or a formal letter."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-03",
+      "prompt": "Which sentence is punctuated correctly?",
+      "options": [
+        "The town has a museum a theatre and two cinemas.",
+        "The town has, a museum, a theatre and two cinemas.",
+        "The town has a museum, a theatre and, two cinemas.",
+        "The town has a museum, a theatre and two cinemas."
+      ],
+      "answer": 3,
+      "explanation": "In a list, commas separate the items and 'and' joins the last two, with no comma after 'and' and no comma between the verb and the first item. A comma before 'and' (the Oxford comma) would also be accepted if used consistently."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-04",
+      "segments": [
+        "However",
+        "the new airport",
+        "has created",
+        "thousands of",
+        "local jobs."
+      ],
+      "errorIndex": 0,
+      "correction": "However,",
+      "explanation": "When a sentence begins with a linking word such as However, Moreover or In addition, put a comma after it: However, the new airport has created thousands of local jobs."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-05",
+      "prompt": "The city is famous for ____ old harbour.",
+      "options": [
+        "it's",
+        "its",
+        "its'",
+        "it is"
+      ],
+      "answer": 1,
+      "explanation": "'Its', with no apostrophe, means 'belonging to it'. 'It's' always means 'it is' or 'it has', 'it is' makes no sense before 'old harbour', and the form 'its'' does not exist."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-06",
+      "segments": [
+        "Most of",
+        "the students'",
+        "complained about",
+        "the new",
+        "timetable."
+      ],
+      "errorIndex": 1,
+      "correction": "the students",
+      "explanation": "Here 'students' is a simple plural (they complained), not a possessive, so it has no apostrophe. Apostrophes show possession or missing letters; they never make a noun plural."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-07",
+      "prompt": "Which sentence is most suitable for a formal letter of complaint?",
+      "options": [
+        "I was extremely disappointed by the condition of the room.",
+        "I was shocked by the state of the room!",
+        "I'm really fed up with the room, to be honest.",
+        "I was extremely disappointed by the condition of the room!!!"
+      ],
+      "answer": 0,
+      "explanation": "Formal letters avoid exclamation marks (one or several) and contractions such as I'm. Strong feeling should come from the words themselves, as in 'extremely disappointed', not from punctuation."
+    },
+    {
+      "kind": "order",
+      "id": "ex-08",
+      "prompt": "Put the words in order to make a sentence.",
+      "tokens": [
+        "Although",
+        "the museum",
+        "is free,",
+        "few",
+        "local people",
+        "visit it."
+      ],
+      "explanation": "When a sentence begins with a dependent clause (Although ..., If ..., When ...), a comma marks the end of that clause before the main clause begins: Although the museum is free, few local people visit it."
+    },
+    {
+      "kind": "match",
+      "id": "ex-09",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "the student's books",
+          "the books of one student"
+        ],
+        [
+          "the students' books",
+          "the books of several students"
+        ],
+        [
+          "the children's books",
+          "the books of several children"
+        ],
+        [
+          "it's",
+          "it is or it has"
+        ],
+        [
+          "its",
+          "belonging to it"
+        ]
+      ],
+      "explanation": "For one owner, add 's (the student's). For a plural ending in -s, add only an apostrophe (the students'). Irregular plurals such as children add 's (the children's). 'It's' is a contraction, while the possessive 'its' has no apostrophe."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-10",
+      "prompt": "Which sentence from a Task 1 report is punctuated correctly?",
+      "options": [
+        "Sales rose from 2,5 million to 3,75 million units.",
+        "Sales rose from 2.5 million to 3.75 million units.",
+        "Sales rose from 2.500.000 to 3.750.000 units.",
+        "Sales rose from 2'5 million to 3'75 million units."
+      ],
+      "answer": 1,
+      "explanation": "English uses a full stop as the decimal point (2.5 million) and a comma, not a full stop, to separate thousands (2,500,000). Writing 2,5 or 2.500.000 can make the examiner misread your figures."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-11",
+      "segments": [
+        "Many people",
+        "in my country",
+        "believe,",
+        "that working from home",
+        "improves their quality of life."
+      ],
+      "errorIndex": 2,
+      "correction": "believe",
+      "explanation": "Do not put a comma between a verb such as believe, think or argue and the 'that' clause that follows it: Many people in my country believe that working from home improves their quality of life."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-12",
+      "segments": [
+        "Overall,",
+        "the proportion of",
+        "people's income",
+        "spent on housing",
+        "rose sharply."
+      ],
+      "errorIndex": -1,
+      "explanation": "There is no error. 'Overall' is followed by a comma, and 'people' is an irregular plural, so its possessive is 'people's' (not peoples' or peoples)."
+    },
+    {
+      "kind": "order",
+      "id": "ex-13",
+      "prompt": "Put the words in order to make a sentence.",
+      "tokens": [
+        "For example,",
+        "the council",
+        "could provide",
+        "free buses,",
+        "cheaper parking",
+        "and",
+        "safer cycle lanes."
+      ],
+      "explanation": "A sentence that starts with a linker such as 'For example' needs a comma after it. In the list, a comma separates the first two items and 'and' joins the last two: free buses, cheaper parking and safer cycle lanes."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-14",
+      "segments": [
+        "In the 1990s,",
+        "the city's population",
+        "grew rapidly,",
+        "and it's",
+        "schools became",
+        "badly overcrowded."
+      ],
+      "errorIndex": 3,
+      "correction": "and its",
+      "explanation": "The schools belong to the city, so the possessive 'its' is needed, with no apostrophe; 'it's' means 'it is'. The rest is correct: decades such as the 1990s take no apostrophe, 'the city's population' is a singular possessive, and a comma comes before 'and' because it joins two complete clauses."
+    }
+  ]
+}

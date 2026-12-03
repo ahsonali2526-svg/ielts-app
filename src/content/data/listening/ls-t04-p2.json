@@ -1,0 +1,198 @@
+{
+  "kind": "listening",
+  "id": "ls-t04-p2",
+  "test": 4,
+  "part": 2,
+  "title": "Recycling and local services in Wrenfield",
+  "blurb": "A council officer welcomes people who have just moved to the town, introduces two useful services and explains how the rubbish and recycling collections work.",
+  "topic": "cities",
+  "scenario": "You will hear a council officer giving a talk to a group of new residents about local services and the town's recycling scheme.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Bethan Price",
+      "role": "Neighbourhood services officer at the town council",
+      "gender": "female",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good evening, everyone, and thank you for coming. My name's Bethan Price, and I work in the neighbourhood services team at Wrenfield Town Council. As you've all moved here in the last few months, I'll begin with a couple of local services you may not have discovered yet, and then spend most of our time on the recycling scheme, which is what new residents ask about most."
+    },
+    {
+      "speaker": "A",
+      "text": "So, first of all, the residents' card. It's well worth having, because it gets you money off at the swimming pool and the town museum. Now, a neighbour may have told you that to apply, you need to queue up at the town hall with proof of your address. That was the system until last year, but these days you do the whole thing on the council's website. The card itself is then posted to you, usually within a week."
+    },
+    {
+      "speaker": "A",
+      "text": "The other service I'd like to mention is upstairs in the library on Station Road: what we call the Library of Things. Instead of books, it lends out equipment: a drill, a ladder, a carpet cleaner, that kind of thing. It isn't free, I should say, and a residents' card makes no difference: everyone pays two or three pounds a day for each thing they take home. People sometimes bring in old tools to give us, which is kind, but we simply haven't the space for any more."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, moving on to the recycling scheme. It may be a little different from what you're used to, because we changed the system in April. Until then, all your bins were emptied weekly. Your recycling is still picked up every week, but the black bin, the one for general rubbish, is now emptied only once a fortnight. Some people were worried that their collection day would move as well, but it hasn't: every street has kept the day it had before."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, why did we do that? At the time, the local paper said we were just trying to save money. Actually, the new arrangement costs slightly more to run. And it wasn't something the government told us to do, either. No, what happened was that we checked a sample of black bins and found that nearly half of what was inside could have been recycled. Now that there's less room in the black bin, people sort their rubbish far more carefully, and that was the whole idea."
+    },
+    {
+      "speaker": "A",
+      "text": "To help you keep track of all this, there's a free app called Wrenfield Waste. It sends you a reminder the evening before each collection, although most people know the routine within a month. You can also use it to report a bin that's been missed, but to be honest it's quicker to ring us. The part I'd really recommend is the search box. Type in anything, a pizza box, a light bulb, an empty paint tin, and it tells you straight away what to do with it."
+    },
+    {
+      "speaker": "A",
+      "text": "For anything that won't fit in your bins, there's the recycling centre on Kiln Lane. We used to ask to see your residents' card at the gate, but we stopped doing that last year. And we don't charge residents anything, though businesses do have to pay. What you do have to do, ever since the queues we had last summer, is reserve a time slot before you set off. If you turn up without one, I'm afraid you'll be turned away."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, so that's the general picture. Now I'd like to go through four kinds of waste that people often get wrong, and tell you exactly what's expected of you."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start with glass bottles and jars. Where you lived before, you may have had to carry them to a bottle bank in a car park. We took ours away two years ago, so glass simply goes in your blue box with the tins and plastic. There's no need to peel off the labels, but we do insist that you rinse everything out first. A jar with food left in it can spoil a whole load."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, food waste. That goes in the small brown bin, the caddy, as we call it, which is emptied every week. The caddy needs a liner, and the only ones we accept are the compostable bags that the council gives out. You can pick up a free roll at the library. Please don't be tempted to use ordinary carrier bags instead, even the ones labelled biodegradable. The plant that processes the food can't break them down, so the crew will leave your caddy unemptied."
+    },
+    {
+      "speaker": "A",
+      "text": "Then there's garden waste: grass cuttings, hedge trimmings, dead leaves and so on. This is the one collection that isn't included in your council tax. If you want it taken away, you have to join our garden waste service, which costs £48 a year, and we'll deliver a green bin to you once you've signed up. And please don't hide garden waste in the black bin: the crews do check."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, electrical items. For something large, a fridge or a washing machine, say, you'll need to phone us and we'll arrange a special collection. Small things are much simpler. I mean kettles, toasters, electric toothbrushes and so on. They mustn't go inside any of your bins, because a battery left in one of them can start a fire in the lorry. Just put them in a carrier bag, any ordinary one will do, and leave it on the lid of your black bin on collection day."
+    },
+    {
+      "speaker": "A",
+      "text": "So, that's everything I wanted to cover. There are leaflets by the door with all of this written down, together with a collection calendar for the year. I'll be around for another half an hour if you have any questions. Thank you very much for listening, and welcome to Wrenfield."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "How do people now apply for a residents' card?",
+          "choices": [
+            "by taking documents to the town hall",
+            "by filling in their details online",
+            "by sending a form through the post"
+          ],
+          "answer": ["B"],
+          "explanation": "Bethan says 'these days you do the whole thing on the council's website', so the application is made online (B). Queuing at the town hall with proof of address (A) 'was the system until last year', so it is out of date. The post (C) is mentioned too, but only as the way the finished card reaches you, not as a way of applying.",
+          "evidence": "these days you do the whole thing on the council's website"
+        },
+        {
+          "n": 2,
+          "prompt": "What does the speaker say about the Library of Things?",
+          "choices": [
+            "It would like more tools to be donated.",
+            "It is free for people with a residents' card.",
+            "Users are charged for the items they borrow."
+          ],
+          "answer": ["C"],
+          "explanation": "The key sentence is 'everyone pays two or three pounds a day for each thing they take home': borrowers are charged, which is C. B is the opposite of what she says, because 'a residents' card makes no difference' to the price. A is wrong as well: people do bring in old tools, but the library hasn't 'the space for any more'.",
+          "evidence": "everyone pays two or three pounds a day for each thing they take home"
+        },
+        {
+          "n": 3,
+          "prompt": "What changed about the town's waste collections in April?",
+          "choices": [
+            "General rubbish began to be collected less often.",
+            "Recycling began to be collected every week.",
+            "Each street was given a new collection day."
+          ],
+          "answer": ["A"],
+          "explanation": "Before April 'all your bins were emptied weekly'; now the black bin for general rubbish is emptied 'only once a fortnight', which is less often. B is tempting because weekly recycling is mentioned, but it is 'still' weekly, so nothing changed there. C was only something people worried about: 'every street has kept the day it had before'.",
+          "evidence": "the black bin, the one for general rubbish, is now emptied only once a fortnight"
+        },
+        {
+          "n": 4,
+          "prompt": "Why did the council introduce the new system?",
+          "choices": [
+            "to lower the cost of collecting waste",
+            "to follow an instruction from the government",
+            "to get residents to recycle more"
+          ],
+          "answer": ["C"],
+          "explanation": "Bethan rejects two explanations before giving the real one. Saving money (A) was the local paper's idea, but the scheme 'costs slightly more to run', and it 'wasn't something the government told us to do' (B). The real aim comes last: a check had shown that nearly half of what was in the black bins 'could have been recycled', and now, with less room there, 'people sort their rubbish far more carefully, and that was the whole idea'. Sorting rubbish carefully means recycling more of it.",
+          "evidence": "people sort their rubbish far more carefully, and that was the whole idea"
+        },
+        {
+          "n": 5,
+          "prompt": "Which feature of the council's app does the speaker particularly recommend?",
+          "choices": [
+            "the tool for finding out how to dispose of an item",
+            "the reminder sent out before each collection",
+            "the form for reporting a bin that was missed"
+          ],
+          "answer": ["A"],
+          "explanation": "All three features are described, so listen for the speaker's own preference: 'The part I'd really recommend is the search box', which tells you 'what to do with' any item, in other words how to dispose of it. She plays down the reminder (B), because most people soon 'know the routine', and she says a missed bin (C) is 'quicker' to report by phone.",
+          "evidence": "The part I'd really recommend is the search box. Type in anything, a pizza box, a light bulb, an empty paint tin, and it tells you straight away what to do with it."
+        },
+        {
+          "n": 6,
+          "prompt": "What do residents have to do in order to use the recycling centre?",
+          "choices": [
+            "pay a small charge",
+            "book a time in advance",
+            "show a residents' card"
+          ],
+          "answer": ["B"],
+          "explanation": "The words 'What you do have to do' signal that the real requirement is coming: 'reserve a time slot before you set off', which means booking a time in advance. Showing the card (C) is something the staff 'stopped doing' last year. Paying (A) applies only to businesses: 'we don't charge residents anything'.",
+          "evidence": "What you do have to do, ever since the queues we had last summer, is reserve a time slot before you set off."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What must residents do with each of the following types of waste? Choose FOUR answers from the box and write the correct letter, A-F, next to each type of waste.",
+      "optionsTitle": "What residents must do",
+      "options": [
+        { "key": "A", "text": "pay an annual fee to have it collected" },
+        { "key": "B", "text": "take it to a recycling point in the town" },
+        { "key": "C", "text": "wash it before putting it out" },
+        { "key": "D", "text": "telephone the council to arrange a collection" },
+        { "key": "E", "text": "use only the bags that the council provides" },
+        { "key": "F", "text": "leave it in a bag on top of a bin" }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Glass bottles and jars",
+          "answer": ["C"],
+          "explanation": "Glass goes in the blue box, but 'we do insist that you rinse everything out first': 'insist' shows this is compulsory and 'rinse' means wash, so the answer is C. B is the trap here. Bethan talks about carrying glass to a bottle bank, but that is what you may have done where you lived before; Wrenfield's bottle banks were taken away two years ago.",
+          "evidence": "we do insist that you rinse everything out first"
+        },
+        {
+          "n": 8,
+          "prompt": "Food waste",
+          "answer": ["E"],
+          "explanation": "For food waste, 'the only ones we accept are the compostable bags that the council gives out', which matches E: 'gives out' is paraphrased as 'provides'. Do not confuse this with F. Ordinary carrier bags are mentioned here only as something you must not use, and the food goes inside the caddy, not on top of a bin.",
+          "evidence": "the only ones we accept are the compostable bags that the council gives out"
+        },
+        {
+          "n": 9,
+          "prompt": "Garden waste",
+          "answer": ["A"],
+          "explanation": "Garden waste is 'the one collection that isn't included in your council tax': to have it taken away you must join a service 'which costs £48 a year'. An amount paid every year is an annual fee, so the answer is A. The council delivers a green bin and the service takes the waste away, so you do not have to carry it to a recycling point yourself (B).",
+          "evidence": "you have to join our garden waste service, which costs £48 a year"
+        },
+        {
+          "n": 10,
+          "prompt": "Small electrical items",
+          "answer": ["F"],
+          "explanation": "The prompt says small electrical items, so ignore the first instruction you hear: phoning for a special collection (D) is only for 'something large', such as a fridge. Small items go 'in a carrier bag', which you leave 'on the lid of your black bin', and that is F. E does not fit, because 'any ordinary one will do': the council does not supply these bags.",
+          "evidence": "Just put them in a carrier bag, any ordinary one will do, and leave it on the lid of your black bin on collection day."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "kind": "reading",
+  "id": "ac-t02-p3",
+  "module": "academic",
+  "test": 2,
+  "part": 3,
+  "title": "The Myth of the Digital Native",
+  "blurb": "Children who grow up with screens are said to think in a new way. The evidence suggests the label tells us more about adult assumptions than about how anyone learns.",
+  "topic": "education",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "The Myth of the Digital Native",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few ideas in education have spread as quickly, or on as little evidence, as the notion of the 'digital native'. The term was popularised in 2001 by the American writer Marc Prensky, who argued that students who had grown up surrounded by computers, video games and the internet thought and processed information in a fundamentally different way from their predecessors. Their teachers, by contrast, were 'digital immigrants': however hard they tried to adapt, they would always speak the new language with an accent. The conclusion Prensky drew was a radical one. Since the young could hardly be expected to go backwards, it was the methods and content of teaching that would have to change."
+        },
+        {
+          "label": "B",
+          "text": "The appeal of the idea is not hard to understand. Any parent who has watched a three-year-old swipe confidently through the photographs on a phone has felt its force, and it gave a simple shape to the unease of adults in a world that seemed to be changing faster than they could follow. It was also commercially convenient: companies with tablets and software to sell to schools were happy to repeat that a new kind of learner required a new kind of classroom. What the claim lacked was support. Prensky's article relied largely on anecdote and analogy rather than data, and when researchers eventually put the idea to the test, the picture that emerged was considerably less dramatic."
+        },
+        {
+          "label": "C",
+          "text": "The first difficulty is that fluent use is easily mistaken for understanding. In 2017 a team led by the Dutch educational researcher Annelies de Graaf set practical tasks, such as judging the reliability of a website or organising figures in a spreadsheet, for some 9,500 fifteen-year-olds in eight countries. Only 4 per cent reached the highest of the five levels of performance, while nearly a fifth failed to reach even the lowest. Teenagers who spent hours a day on their phones turned out, in many cases, to be unable to attach a file to an email. This should not surprise us. Scrolling through videos and sending messages are skills of consumption, and they no more produce technical or critical competence than years of travelling by car turn a passenger into a mechanic."
+        },
+        {
+          "label": "D",
+          "text": "A second difficulty is that the label treats an entire generation as though it were a single person. When the sociologist Mateus Carvalho surveyed 2,400 first-year students at three Brazilian universities in 2016, he found that almost all of them used search engines and messaging services every day, but that fewer than one in five had ever written a blog, edited a video or contributed to a shared online document. More strikingly, the differences among the students were far greater than the difference between the students as a group and the staff who taught them. How much experience they had depended heavily on family income, on the school they had attended and on the subject they were studying. Age, in other words, is a poor guide to digital skill, and I would argue that it is a worse guide than social background."
+        },
+        {
+          "label": "E",
+          "text": "The claim made most confidently on behalf of the digital native is that young people can do several things at once: follow a lecture, answer messages and browse the web, all without loss. Here the evidence is firmly against the myth. What looks like multitasking is in fact rapid switching between tasks, and every switch has a price in time and accuracy. In one experiment, the psychologist Naomi Fukuda asked 160 undergraduates in Osaka to study a textbook chapter, half of them with their phones on the desk and free to reply to messages as they arrived. The interrupted group took about a third longer to finish and scored lower on a test the following day. Tellingly, those who had described themselves as skilled multitaskers did no better than the rest; if anything, they were slightly more easily distracted. Nothing suggests that the brain's limited capacity for attention has been enlarged by a childhood spent in front of screens."
+        },
+        {
+          "label": "F",
+          "text": "It might be objected that a mistaken label does little harm. I do not think this is so. If pupils are assumed to arrive at school already expert, nobody feels obliged to teach them how to search efficiently, how to check a source or how to protect their privacy, and those from homes where such matters are never discussed fall further behind. Teachers, meanwhile, are led to believe that they have nothing to offer in a field where their pupils supposedly know more than they do. And institutions are tempted to spend heavily on equipment because the young are thought to demand it, although surveys repeatedly show that most students would like technology to be used in moderation and still value being taught face to face."
+        },
+        {
+          "label": "G",
+          "text": "None of this means that nothing has changed. Young people's habits have undoubtedly altered: many read less in long, uninterrupted stretches, expect information to be available at once and will often turn to a video before a book. These are differences in what they do, however, not in how learning happens. Understanding still depends on attention, on practice and on connecting new ideas with what is already known, just as it did for their grandparents. Nor is this an argument against technology in the classroom, which can be valuable when it is chosen for a clear purpose. It is an argument against choosing it to suit an imaginary learner. The digital native was never observed, only assumed. Schools would do better to treat digital competence as they treat literacy: not as a gift that one generation happens to be born with, but as something that has to be taught."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Hardly any other idea in education has gained ground so fast with so little to support it.",
+          "answer": ["YES"],
+          "explanation": "The opening sentence gives the writer's judgement: 'Few ideas in education have spread as quickly, or on as little evidence'. 'Hardly any other idea' paraphrases 'few ideas', 'gained ground so fast' matches 'spread as quickly', and 'so little to support it' matches 'as little evidence'. The statement and the sentence make the same claim, so the answer is YES.",
+          "evidence": "Few ideas in education have spread as quickly, or on as little evidence, as the notion of the 'digital native'."
+        },
+        {
+          "n": 2,
+          "prompt": "It is difficult to account for the popularity of the digital native idea.",
+          "answer": ["NO"],
+          "explanation": "Paragraph B begins 'The appeal of the idea is not hard to understand', and the writer goes on to list reasons: small children who handle phones with ease, the unease of adults and the interests of companies. 'Not hard to understand' is the opposite of 'difficult to account for'. Do not be misled by 'What the claim lacked was support': that sentence is about evidence for the idea, not about why people liked it.",
+          "evidence": "The appeal of the idea is not hard to understand."
+        },
+        {
+          "n": 3,
+          "prompt": "Prensky later accepted that the argument of his 2001 article had been exaggerated.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph B says that Prensky's article 'relied largely on anecdote and analogy rather than data' and that later research produced a 'less dramatic' picture. Those are the judgements of the writer and of other researchers. Nothing in the passage tells us how Prensky himself reacted or whether he ever changed his mind, so the answer is NOT GIVEN rather than YES."
+        },
+        {
+          "n": 4,
+          "prompt": "Teenagers in some of the countries in de Graaf's study performed far better than those in others.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph C tells us that the study covered eight countries, but it reports results only for the group as a whole: 4 per cent at the top level and nearly a fifth below the lowest. The figures are never broken down by country. The statement may well be true in real life, but because the passage gives no information on it, you cannot choose YES or NO."
+        },
+        {
+          "n": 5,
+          "prompt": "The weak performance of many teenagers in de Graaf's assessment was only to be expected.",
+          "answer": ["YES"],
+          "explanation": "Straight after the results, the writer comments 'This should not surprise us' and explains why: scrolling and messaging are 'skills of consumption' that do not build real competence. 'Should not surprise us' is paraphrased by 'was only to be expected'. NOT GIVEN is tempting if you look only at the figures, but this short sentence states the writer's attitude directly.",
+          "evidence": "This should not surprise us. Scrolling through videos and sending messages are skills of consumption"
+        },
+        {
+          "n": 6,
+          "prompt": "Age is a more dependable indicator of digital skill than social background.",
+          "answer": ["NO"],
+          "explanation": "The last sentence of paragraph D says that age 'is a poor guide to digital skill, and I would argue that it is a worse guide than social background'. 'Guide' is paraphrased as 'indicator', but the statement turns the comparison round. For the writer, a person's background (family income, school, subject) tells us more than their age does, so the statement contradicts the writer's claim.",
+          "evidence": "Age, in other words, is a poor guide to digital skill, and I would argue that it is a worse guide than social background."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "What did Carvalho's survey reveal about the first-year students?",
+          "choices": [
+            "They differed from their lecturers more than from one another.",
+            "Their experience was unrelated to the course they had chosen.",
+            "Only a minority had ever used technology to produce content.",
+            "Few of them regularly looked for information on the internet."
+          ],
+          "answer": ["C"],
+          "explanation": "Paragraph D reports that 'fewer than one in five had ever written a blog, edited a video or contributed to a shared online document', so only a minority had made anything themselves. A reverses the finding: the differences among the students were 'far greater' than the difference between students and staff. B is contradicted because experience 'depended heavily' on the subject studied, and D because almost all of the students used search engines every day.",
+          "evidence": "fewer than one in five had ever written a blog, edited a video or contributed to a shared online document"
+        },
+        {
+          "n": 8,
+          "prompt": "According to the writer, how are pupils affected when they are assumed to be digital experts?",
+          "choices": [
+            "They develop an exaggerated idea of their own abilities.",
+            "They miss out on instruction in important digital skills.",
+            "They spend too much of the school day in front of screens.",
+            "They stop listening to teachers who seem less skilled."
+          ],
+          "answer": ["B"],
+          "explanation": "The key words in paragraph F are 'nobody feels obliged to teach them how to search efficiently, how to check a source or how to protect their privacy'. If nobody teaches these things, pupils 'miss out on instruction'. A and D sound plausible, but the writer never says that pupils overrate themselves or ignore their teachers: the sentence about teachers describes what teachers come to believe, not how pupils behave.",
+          "evidence": "nobody feels obliged to teach them how to search efficiently, how to check a source or how to protect their privacy"
+        },
+        {
+          "n": 9,
+          "prompt": "What does the writer say about students' attitudes to technology in education?",
+          "choices": [
+            "They object to the amount that institutions spend on it.",
+            "They expect to be supplied with the latest equipment.",
+            "They think it makes face-to-face teaching unnecessary.",
+            "They are less eager for it than is generally supposed."
+          ],
+          "answer": ["D"],
+          "explanation": "At the end of paragraph F, the young 'are thought to demand' equipment, 'although surveys repeatedly show that most students would like technology to be used in moderation'. 'Although' marks a contrast between the assumption and what students really want, so they are less eager than people suppose. B states the assumption that the writer rejects, and C is the opposite of 'still value being taught face to face'.",
+          "evidence": "although surveys repeatedly show that most students would like technology to be used in moderation and still value being taught face to face"
+        },
+        {
+          "n": 10,
+          "prompt": "Which of the following best summarises the writer's conclusion?",
+          "choices": [
+            "Digital skills need to be taught, not simply presumed to exist.",
+            "Schools would be wise to cut back on technology in lessons.",
+            "Teaching should be redesigned to suit young people's habits.",
+            "Growing up with screens has not altered how the young behave."
+          ],
+          "answer": ["A"],
+          "explanation": "The final sentence gives the recommendation: digital competence should be treated like literacy, 'not as a gift that one generation happens to be born with, but as something that has to be taught'. 'Presumed to exist' paraphrases the rejected idea of a gift people are born with. B goes too far, since the writer says this is not 'an argument against technology in the classroom', and D contradicts 'Young people's habits have undoubtedly altered'. C is Prensky's position in paragraph A, not the writer's.",
+          "evidence": "Schools would do better to treat digital competence as they treat literacy: not as a gift that one generation happens to be born with, but as something that has to be taught."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-H, below.",
+      "options": [
+        { "key": "A", "text": "benefit" },
+        { "key": "B", "text": "concentration" },
+        { "key": "C", "text": "cost" },
+        { "key": "D", "text": "experience" },
+        { "key": "E", "text": "help" },
+        { "key": "F", "text": "opinion" },
+        { "key": "G", "text": "practice" },
+        { "key": "H", "text": "time" }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "Can the young really multitask?",
+        "text": "Believers in the digital native are especially sure that the young can carry out several activities together with no ill effects. Research indicates, however, that people in this situation are simply moving quickly from one activity to another, and that each move carries a [[11]] in terms of speed and correctness. In Fukuda's experiment, undergraduates who were permitted to answer messages while studying needed more [[12]] to get through the chapter and did less well when tested a day later. Those with a high [[13]] of their own multitasking ability gained no advantage and, if anything, found [[14]] slightly harder than the other students did. The writer sees no sign that growing up with screens has increased the amount of attention the brain has available."
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": ["C"],
+          "explanation": "Paragraph E says that 'every switch has a price in time and accuracy'. In the summary, 'each move' stands for 'every switch', 'speed and correctness' for 'time and accuracy', and 'price' becomes 'cost'. 'Benefit' fits the grammar but gives the opposite meaning: switching makes people slower and less accurate, which is a loss, not a gain.",
+          "evidence": "every switch has a price in time and accuracy"
+        },
+        {
+          "n": 12,
+          "answer": ["H"],
+          "explanation": "The passage reports that 'The interrupted group took about a third longer to finish'. Taking longer means needing more time, and 'the interrupted group' is the group 'permitted to answer messages'. 'Concentration', 'help' and 'practice' would all be grammatical here, but the passage measures only how long these students took, not how hard they had to concentrate or what support they had, so the missing idea is time.",
+          "evidence": "The interrupted group took about a third longer to finish"
+        },
+        {
+          "n": 13,
+          "answer": ["F"],
+          "explanation": "The students in question 'had described themselves as skilled multitaskers', which means they had a high opinion of their own ability. The summary's 'gained no advantage' paraphrases 'did no better than the rest'. 'Experience' may look tempting, but the passage is about how these students rated themselves, not how much multitasking they had done, and 'a high experience of' is not natural English.",
+          "evidence": "those who had described themselves as skilled multitaskers did no better than the rest"
+        },
+        {
+          "n": 14,
+          "answer": ["B"],
+          "explanation": "The passage adds that these students were, 'if anything, ... slightly more easily distracted'. Someone who is easily distracted finds it hard to concentrate, so 'found concentration slightly harder' expresses the same idea in different words. 'Practice' fits the grammar, but it is not something Fukuda's experiment measured.",
+          "evidence": "if anything, they were slightly more easily distracted"
+        }
+      ]
+    }
+  ]
+}

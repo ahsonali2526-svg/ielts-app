@@ -1,0 +1,132 @@
+{
+  "kind": "listening",
+  "id": "ls-t08-p1",
+  "test": 8,
+  "part": 1,
+  "title": "Hiring a van to move house",
+  "blurb": "A man who is moving out of his flat phones a hire company to book a van, and the agent helps him choose the right size and sort out the details.",
+  "topic": "transport",
+  "scenario": "You will hear a man who is moving house talking on the phone to an agent at a van hire company.",
+  "speakers": [
+    { "id": "A", "name": "Joanna", "role": "Booking agent at Redwing Van Hire", "gender": "female", "accent": "british" },
+    { "id": "B", "name": "Nikau", "role": "Customer who is moving house", "gender": "male", "accent": "new-zealand" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Good morning, Redwing Van Hire, Joanna speaking. How can I help?" },
+    { "speaker": "B", "text": "Oh, hi there. I'm moving house next month, and I'd like to book a van for the move. I've never actually hired one before, so I'm not really sure how it all works." },
+    { "speaker": "A", "text": "That's no problem, I can talk you through it. First of all, have you got an idea of the size you need? We do small, medium and large vans." },
+    { "speaker": "B", "text": "I was thinking large, just to be on the safe side. We seem to have a lot of stuff." },
+    { "speaker": "A", "text": "Can I ask how big the place you're moving out of is?" },
+    { "speaker": "B", "text": "It's a one-bedroom flat. Although, now I think about it, most of the furniture belongs to the landlord, so that's staying. It's really just our bed, a desk, a tall bookcase and a whole lot of boxes." },
+    { "speaker": "A", "text": "Then honestly, a large van would be more than you need. They're harder to park, and they use more fuel, too. A medium one would take all of that quite easily." },
+    { "speaker": "B", "text": "Okay, fair enough. Let's go for medium, then." },
+    { "speaker": "A", "text": "Lovely. And when would you like to collect it?" },
+    { "speaker": "B", "text": "Saturday the 21st of June, if that's possible." },
+    { "speaker": "A", "text": "Let me have a look. Oh, I'm sorry, the medium vans are all booked out that Saturday. It's always a busy weekend, because the university term finishes and the students are all moving out. I have still got a large one, though." },
+    { "speaker": "B", "text": "Hmm, I'd rather not go back to a large one. What about the Friday? We're picking up the keys to the new house on Friday anyway, so we could just start moving a day earlier." },
+    { "speaker": "A", "text": "Yes, I can do Friday the 20th of June for you. I'll put you down for that. And what time would you like to pick it up? We open at half past seven." },
+    { "speaker": "B", "text": "I'd say about nine. Oh, actually, no, wait. The estate agent said the keys won't be ready till eleven, and there's no point having a van parked outside if we can't get in. Could we make it 11:30 instead?" },
+    { "speaker": "A", "text": "Of course, 11:30 it is. And how long would you like it for?" },
+    { "speaker": "B", "text": "Until Sunday morning, if that's okay. That way we won't have to rush." },
+    { "speaker": "A", "text": "That's fine. Each day of hire runs from the time you collect, so as long as it's back by 11:30 on Sunday, that's two days. The medium van is £49 a day, which makes it £98 altogether." },
+    { "speaker": "A", "text": "Oh, no, hang on, I've forgotten the weekend rate. Fridays and Saturdays are £10 a day more, so it actually comes to £118. That includes basic insurance." },
+    { "speaker": "B", "text": "Right, £118. That's still less than I was expecting. Do you provide anything to protect the furniture? Blankets, or something like that?" },
+    { "speaker": "A", "text": "Yes, every van comes with six furniture blankets, and those are free. We also sell cardboard boxes, in packs of ten for £12, if you need any." },
+    { "speaker": "B", "text": "No, thanks. My work's given me loads of boxes. But is there anything to hold things in place? I'm a bit worried that bookcase might fall over on the way." },
+    { "speaker": "A", "text": "In that case, I'd recommend some straps. They clip onto rails inside the van, and you can tie anything tall or heavy to the side. They're £5 for a set of four, and you get to keep them." },
+    { "speaker": "B", "text": "Perfect. Put me down for a set of straps, then." },
+    { "speaker": "A", "text": "Will do. Now, can I take your name, please?" },
+    { "speaker": "B", "text": "It's Nikau Halvorsen. The first name's N-I-K-A-U. It's a Māori name, from New Zealand. And the surname is H-A-L-V-O-R-S-E-N." },
+    { "speaker": "A", "text": "So that's S-O-N at the end?" },
+    { "speaker": "B", "text": "No, S-E-N. Everyone puts an O, but my great-grandfather came over from Norway, and that's how it's spelt there." },
+    { "speaker": "A", "text": "Sorry about that. H-A-L-V-O-R-S-E-N. And what's the best number to get hold of you on?" },
+    { "speaker": "B", "text": "My mobile. It's oh seven seven double oh, nine double oh, six one four." },
+    { "speaker": "A", "text": "Six one four. Thank you. Now, when you come in on the Friday, there are two things the driver will need to bring. The first one is a driving licence, obviously." },
+    { "speaker": "B", "text": "That's fine. I swapped my New Zealand licence for a British one last year, so it's all up to date." },
+    { "speaker": "A", "text": "Great. The second is proof of your address. Most people bring a gas or electricity bill from the last three months." },
+    { "speaker": "B", "text": "Ah, that might be tricky. All the bills at the flat are in my partner's name, not mine." },
+    { "speaker": "A", "text": "Don't worry. A bank statement will do just as well, as long as it shows your current address." },
+    { "speaker": "B", "text": "I can print one of those off, no problem. And is there a deposit? I think your website said it was £150." },
+    { "speaker": "A", "text": "It used to be, but it went up in April. It's now £200 for medium and large vans, although it's still £150 for the small ones. We take it from your card when you collect, and it goes back on about five days after you return the van, as long as there's no damage." },
+    { "speaker": "B", "text": "That's fair. One more thing. If we finish early on Sunday, could I drop the van off before you open?" },
+    { "speaker": "A", "text": "Yes, you can. Just lock it and leave it in one of the spaces marked 'Returns'. But please don't push the keys through the letterbox in the office door. They land on the floor, and we've lost a few that way." },
+    { "speaker": "A", "text": "There's a metal drop box on the wall beside the main gate. Put them in there instead." },
+    { "speaker": "B", "text": "Got it, the drop box by the gate. Thanks so much, Joanna. You've been really helpful." },
+    { "speaker": "A", "text": "You're welcome, Nikau. I'll text you a confirmation in the next few minutes. Good luck with the move!" }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Redwing Van Hire: Booking Form",
+        "text": "# Hire details\nSize of van: [[1]]\nCollection date: [[2]]\nCollection time: [[3]]\nLength of hire: 2 days\nHire charge: £[[4]] (basic insurance included)\nExtras: [[5]] (£5 for four)\n# Customer details\nName: Nikau [[6]]\nMobile: [[7]]\nDriving licence: British\n# Collection and return\nProof of address to bring: [[8]]\nDeposit: £[[9]], refunded around five days after return\nEarly return: leave keys in the [[10]] by the entrance gate"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["medium", "medium van"],
+          "explanation": "Nikau first asks for a large van 'to be on the safe side', so 'large' is the trap. When he realises most of the furniture belongs to the landlord, Joanna says a large van would be more than he needs, and he changes his mind: 'Let's go for medium, then.' Small vans are mentioned only as one of the three sizes.",
+          "evidence": "Let's go for medium, then."
+        },
+        {
+          "n": 2,
+          "answer": ["20 June", "20th June", "Friday 20 June", "Friday 20th June"],
+          "explanation": "Nikau asks for Saturday the 21st of June, but the medium vans are all booked that day because the students are moving out. He suggests the Friday instead, since he is picking up the keys then anyway, and Joanna confirms 'Friday the 20th of June'. Always wait for the date the other speaker agrees to.",
+          "evidence": "Yes, I can do Friday the 20th of June for you."
+        },
+        {
+          "n": 3,
+          "answer": ["11:30"],
+          "explanation": "Three other times are mentioned. Half past seven is when the office opens, Nikau first says 'about nine' and then corrects himself with 'Oh, actually, no, wait', and eleven is when the keys to the new house will be ready. He asks to collect the van at 11:30, which Joanna confirms.",
+          "evidence": "Could we make it 11:30 instead?"
+        },
+        {
+          "n": 4,
+          "answer": ["118"],
+          "explanation": "Joanna first works out £98 (two days at £49), but 'Oh, no, hang on' signals a correction: she has forgotten the weekend rate. Fridays and Saturdays cost £10 a day more, 'so it actually comes to £118', and Nikau repeats the figure. The form's 'basic insurance included' matches 'That includes basic insurance'.",
+          "evidence": "so it actually comes to £118"
+        },
+        {
+          "n": 5,
+          "answer": ["straps"],
+          "explanation": "The furniture blankets are free and come with every van, and Nikau turns down the cardboard boxes (£12 for ten) because his work has given him plenty. Worried that his bookcase might fall over, he takes Joanna's advice and orders straps, which cost '£5 for a set of four'.",
+          "evidence": "Put me down for a set of straps, then."
+        },
+        {
+          "n": 6,
+          "answer": ["Halvorsen"],
+          "explanation": "Joanna reads the ending back as S-O-N, but Nikau corrects her: it ends in S-E-N, the Norwegian spelling. She then spells the whole surname correctly, H-A-L-V-O-R-S-E-N. When a name is spelt twice, check your letters against the final, agreed version.",
+          "evidence": "Sorry about that. H-A-L-V-O-R-S-E-N."
+        },
+        {
+          "n": 7,
+          "answer": ["07700 900614", "07700900614", "07700 900 614"],
+          "explanation": "Nikau gives his mobile number in three groups. 'Oh' means zero and 'double oh' means two zeros, so the groups are 07700, 900 and 614. Joanna repeats 'Six one four', which lets you check the last three digits.",
+          "evidence": "It's oh seven seven double oh, nine double oh, six one four."
+        },
+        {
+          "n": 8,
+          "answer": ["bank statement"],
+          "explanation": "Most customers bring a gas or electricity bill, but Nikau cannot, because all the bills at the flat are in his partner's name. Joanna says 'a bank statement will do just as well', so that is what he will bring. 'Will do just as well' signals that the statement replaces the bill, and Nikau confirms it when he says he can print one off.",
+          "evidence": "A bank statement will do just as well, as long as it shows your current address."
+        },
+        {
+          "n": 9,
+          "answer": ["200"],
+          "explanation": "Nikau remembers £150 from the website, but Joanna explains that the deposit 'went up in April'. It is now £200 for medium and large vans, and £150 is only for small vans, so it does not apply to his medium van. 'Goes back on' your card is paraphrased as 'refunded' on the form.",
+          "evidence": "It's now £200 for medium and large vans"
+        },
+        {
+          "n": 10,
+          "answer": ["drop box", "dropbox"],
+          "explanation": "Joanna mentions the letterbox in the office door only to tell Nikau not to use it, because keys have been lost that way. The keys go in the metal drop box 'beside the main gate', which the form paraphrases as 'by the entrance gate'. Nikau repeats 'the drop box by the gate' to confirm.",
+          "evidence": "There's a metal drop box on the wall beside the main gate."
+        }
+      ]
+    }
+  ]
+}

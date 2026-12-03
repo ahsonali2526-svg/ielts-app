@@ -1,0 +1,1482 @@
+{
+  "kind": "study-plans",
+  "id": "study-plans-2",
+  "items": [
+    {
+      "id": "plan-8-week-builder",
+      "title": "Eight-week builder",
+      "summary": "Eight weeks at about an hour a day, moving from a baseline mock through skill foundations and timed practice to a dress rehearsal. Each week lists its sessions and their length: do roughly one a day, pair the shorter ones, and save the long mock sittings for a free morning. At this pace half a band is a realistic aim. A full band is possible if you start at 5.5 or below, and more likely if you add English you enjoy, such as reading or podcasts, outside the plan.",
+      "days": 56,
+      "minutesPerDay": 60,
+      "forWhom": "Learners with a test about two months away who can protect an hour on most days, especially anyone who has never sat a full IELTS paper or who loses marks to timing and unfamiliar question types. If your target sets a minimum for each skill, give the extra time to the skill furthest below it.",
+      "schedule": [
+        {
+          "label": "Week 1",
+          "focus": "Baseline: sit a full mock under exam conditions and find out exactly where each mark went before you change anything.",
+          "tasks": [
+            {
+              "skill": "mock",
+              "title": "Diagnostic mock: Listening, Reading and Writing in one sitting, with no breaks, as in the real test",
+              "minutes": 160,
+              "to": "/mock"
+            },
+            {
+              "skill": "speaking",
+              "title": "Diagnostic Speaking test, all three parts, recorded; listen back and note three habits to fix",
+              "minutes": 30,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Turn your raw scores into bands and write down the gap to your target in each skill",
+              "minutes": 15,
+              "to": "/tools/band-calculator"
+            },
+            {
+              "skill": "review",
+              "title": "Start your error log: every lost mark with its question type and cause (spelling, distractor, missed paraphrase, timing)",
+              "minutes": 60,
+              "to": "/progress"
+            },
+            {
+              "skill": "reading",
+              "title": "Redo the mock passage you found hardest, untimed, and find the line that proves each answer",
+              "minutes": 50,
+              "to": "/reading"
+            },
+            {
+              "skill": "grammar",
+              "title": "One grammar lesson on the error that appeared most often in your mock writing",
+              "minutes": 40,
+              "to": "/grammar"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Choose a topic deck and start daily flashcard review",
+              "minutes": 30,
+              "to": "/vocabulary"
+            },
+            {
+              "skill": "guide",
+              "title": "Read the format guide for the skill furthest below your target",
+              "minutes": 35,
+              "to": "/guide"
+            }
+          ]
+        },
+        {
+          "label": "Week 2",
+          "focus": "Foundations I: gap-fill and True/False/Not Given questions done slowly and accurately, plus a clear Task 2 structure you can reuse.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Listening Parts 1 and 2, form and note completion: play each part once, then replay it with the transcript to check spelling, numbers and word limits",
+              "minutes": 70,
+              "to": "/listening"
+            },
+            {
+              "skill": "reading",
+              "title": "True/False/Not Given on two passages, untimed, proving every answer with a line from the text",
+              "minutes": 70,
+              "to": "/reading"
+            },
+            {
+              "skill": "writing",
+              "title": "Task 2 structure: outline a model essay paragraph by paragraph, then plan two new questions",
+              "minutes": 50,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Write one Task 2 essay without a timer and check it against the four marking criteria",
+              "minutes": 60,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking Part 1: answer twelve questions aloud, each with a reason and an example, and record them",
+              "minutes": 50,
+              "to": "/speaking"
+            },
+            {
+              "skill": "grammar",
+              "title": "Grammar for range: complex sentences with although, whereas and relative clauses",
+              "minutes": 40,
+              "to": "/grammar"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Learn one new topic deck and clear the flashcards due",
+              "minutes": 40,
+              "to": "/vocabulary"
+            },
+            {
+              "skill": "review",
+              "title": "Error log: re-test the Week 1 mistakes that are due",
+              "minutes": 40,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Week 3",
+          "focus": "Foundations II: map, multiple-choice and matching questions, a Task 1 approach you can rely on, and your first Speaking Part 2 long turns.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Listening Parts 2 to 4: map labelling, multiple choice and matching, then find each distractor in the transcript",
+              "minutes": 70,
+              "to": "/listening"
+            },
+            {
+              "skill": "reading",
+              "title": "Matching headings, matching information and summary completion, untimed, with evidence for each answer",
+              "minutes": 70,
+              "to": "/reading"
+            },
+            {
+              "skill": "writing",
+              "title": "Task 1 foundations: an overview for an Academic report or full coverage of the three bullet points in a General Training letter, then one untimed attempt",
+              "minutes": 60,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Rewrite last week's Task 2 essay, fixing the criterion you scored lowest on",
+              "minutes": 60,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking Part 2: three cue cards, one minute of notes and a two-minute talk each, recorded twice",
+              "minutes": 60,
+              "to": "/speaking"
+            },
+            {
+              "skill": "grammar",
+              "title": "Grammar for comparing: comparatives, superlatives and the language of change",
+              "minutes": 40,
+              "to": "/grammar"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Paraphrase practice: reword five question lines the way a passage would, then clear due flashcards",
+              "minutes": 40,
+              "to": "/vocabulary"
+            },
+            {
+              "skill": "review",
+              "title": "Error log: re-test due mistakes and note which question types keep costing marks",
+              "minutes": 20,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Week 4",
+          "focus": "Checkpoint: a second full mock, then re-plan. Move 10 to 15 per cent of your time to the skill furthest below target; a half-band swing in one skill can be chance, so read the question types as well as the bands.",
+          "tasks": [
+            {
+              "skill": "mock",
+              "title": "Second full mock in one sitting, at the same time of day as your real test",
+              "minutes": 160,
+              "to": "/mock"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking mock, all three parts, recorded",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Mark the Listening and Reading papers, log every lost mark and compare the causes with Week 1",
+              "minutes": 60,
+              "to": "/progress"
+            },
+            {
+              "skill": "review",
+              "title": "Recalculate your bands and choose the skill that gets extra time for the next three weeks",
+              "minutes": 15,
+              "to": "/tools/band-calculator"
+            },
+            {
+              "skill": "writing",
+              "title": "Rewrite the mock Task 2 essay, starting with your weakest criterion",
+              "minutes": 60,
+              "to": "/writing"
+            },
+            {
+              "skill": "listening",
+              "title": "Drill the Listening question type that cost you most in the mock",
+              "minutes": 40,
+              "to": "/listening"
+            },
+            {
+              "skill": "reading",
+              "title": "Drill the Reading question type that cost you most in the mock",
+              "minutes": 40,
+              "to": "/reading"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Clear your due flashcards and add the words that tripped you up in the mock",
+              "minutes": 30,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Week 5",
+          "focus": "Timed performance I: Listening, Reading and Writing practice now runs against the clock, and every timed section is followed by a careful review of each lost mark.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Timed Listening: a full four-part test without pausing, typing answers as you hear them, then transcript review",
+              "minutes": 70,
+              "to": "/listening"
+            },
+            {
+              "skill": "reading",
+              "title": "Timed Reading: two passages in 40 minutes, then 30 minutes of error analysis",
+              "minutes": 70,
+              "to": "/reading"
+            },
+            {
+              "skill": "writing",
+              "title": "Timed Task 2: 40 minutes in all, about 5 of them for planning, then 20 minutes checking it against the criteria",
+              "minutes": 60,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Timed Task 1 in 20 minutes, then rewrite this week's essay from your feedback",
+              "minutes": 60,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking set: a Part 1 warm-up, a recorded Part 2 and a Part 3 discussion, then listen back",
+              "minutes": 50,
+              "to": "/speaking"
+            },
+            {
+              "skill": "grammar",
+              "title": "Grammar accuracy: one lesson on the slip your essays show most, such as articles or tenses",
+              "minutes": 40,
+              "to": "/grammar"
+            },
+            {
+              "skill": "review",
+              "title": "Error-log re-tests: everything due on its 1, 3, 7, 14 or 30-day review",
+              "minutes": 40,
+              "to": "/progress"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Flashcards due, plus ten useful words from this week's passages",
+              "minutes": 30,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Week 6",
+          "focus": "Timed performance II: full-length Reading and Writing papers, and Speaking Part 3 answers that go beyond a single sentence.",
+          "tasks": [
+            {
+              "skill": "reading",
+              "title": "Full Reading test in 60 minutes, then 30 minutes finding the proof for every answer you missed",
+              "minutes": 90,
+              "to": "/reading"
+            },
+            {
+              "skill": "listening",
+              "title": "Timed Listening test including the two-minute check at the end, then transcript review",
+              "minutes": 60,
+              "to": "/listening"
+            },
+            {
+              "skill": "writing",
+              "title": "Full Writing paper in 60 minutes: Task 1 in 20, Task 2 in 40",
+              "minutes": 60,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Rewrite this week's Task 2 essay from your feedback, paragraph by paragraph",
+              "minutes": 50,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking Part 3: compare, speculate and justify on four topics, recorded and played back",
+              "minutes": 60,
+              "to": "/speaking"
+            },
+            {
+              "skill": "grammar",
+              "title": "Grammar for range: the passive and noun phrases for a more formal style",
+              "minutes": 40,
+              "to": "/grammar"
+            },
+            {
+              "skill": "review",
+              "title": "Error-log re-tests due this week",
+              "minutes": 30,
+              "to": "/progress"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Flashcards due, with a focus on collocations from your essays",
+              "minutes": 30,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Week 7",
+          "focus": "Mock and targeted repair: a third full mock, then the rest of the week goes on the two or three causes that still cost the most marks.",
+          "tasks": [
+            {
+              "skill": "mock",
+              "title": "Third full mock in one sitting, under strict timing",
+              "minutes": 160,
+              "to": "/mock"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking mock on a fresh set of topics, recorded",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Mark the mock and compare it with Weeks 1 and 4: which causes have shrunk and which have not?",
+              "minutes": 50,
+              "to": "/progress"
+            },
+            {
+              "skill": "writing",
+              "title": "Repair writing: rewrite the mock Task 2 essay, aiming at your lowest criterion",
+              "minutes": 60,
+              "to": "/writing"
+            },
+            {
+              "skill": "listening",
+              "title": "Repair drill: the Listening question type with the most open error-log entries",
+              "minutes": 40,
+              "to": "/listening"
+            },
+            {
+              "skill": "reading",
+              "title": "Repair drill: the Reading question type with the most open error-log entries",
+              "minutes": 40,
+              "to": "/reading"
+            },
+            {
+              "skill": "speaking",
+              "title": "Pronunciation repair: word and sentence stress, using the words and phrases you stumbled over in the mock",
+              "minutes": 30,
+              "to": "/speaking/pronunciation"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Flashcards due, including the words behind your mock mistakes",
+              "minutes": 25,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Week 8",
+          "focus": "Dress rehearsal and taper: one final mock early in the week, then lighter sessions on purpose. No full mock in the last 48 hours and nothing new on the final day.",
+          "tasks": [
+            {
+              "skill": "mock",
+              "title": "Dress rehearsal early in the week, about a week before the test: a full mock at the same time of day as your real test",
+              "minutes": 160,
+              "to": "/mock"
+            },
+            {
+              "skill": "speaking",
+              "title": "Final Speaking mock, recorded, to hear how far you have come",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Mark the rehearsal and re-read only the error-log entries still open",
+              "minutes": 50,
+              "to": "/progress"
+            },
+            {
+              "skill": "writing",
+              "title": "Mid-week timed Task 2 essay, checked for your three most common slips",
+              "minutes": 45,
+              "to": "/writing"
+            },
+            {
+              "skill": "listening",
+              "title": "Last timed section, two days before the test: one Listening test, checking spelling and word limits",
+              "minutes": 40,
+              "to": "/listening"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking warm-up: Part 1 and Part 2 answers aloud so you stay fluent",
+              "minutes": 30,
+              "to": "/speaking"
+            },
+            {
+              "skill": "guide",
+              "title": "Test-day check: ID, route, start time and what you may bring into the room",
+              "minutes": 20,
+              "to": "/guide"
+            },
+            {
+              "skill": "review",
+              "title": "Day before the test: light review of flashcards and notes only, then pack your ID and sleep early",
+              "minutes": 30,
+              "to": "/vocabulary/review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan-12-week-climb",
+      "title": "Twelve-week band climb",
+      "summary": "Three months at 45 minutes a day for learners who need a whole band, not just sharper technique. Four weeks of language building and untimed accuracy come first, then four weeks of timed sections with weekly feedback, three weeks of full simulations and a final taper. Spread each week's sessions across your days. Be realistic: a full band usually takes three to six months, and 45 minutes a day is just over five hours a week. On the plan alone, half a band is the safer aim; a full band is most realistic from 5.5 or below, with about five more hours a week of English you enjoy.",
+      "days": 84,
+      "minutesPerDay": 45,
+      "forWhom": "Learners with about three months before their test who need to move up a full band, for example from 5.5 to 6.5, and can study for 45 minutes on most days, ideally with extra reading and listening in English on top. It suits people whose English level, not only their exam technique, is holding them back. If your goal sets a minimum per skill, your weakest skill sets the timeline, so give it the extra time.",
+      "schedule": [
+        {
+          "label": "Week 1",
+          "focus": "Phase 1 begins: a full diagnostic, an error log and a target for each skill, so the next eleven weeks aim at your real gaps.",
+          "tasks": [
+            {
+              "skill": "mock",
+              "title": "Starting mock: the full Listening, Reading and Writing papers back to back, as on test day",
+              "minutes": 160,
+              "to": "/mock"
+            },
+            {
+              "skill": "speaking",
+              "title": "Diagnostic Speaking test, all three parts, recorded",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Convert your raw scores into bands and note the gap to your target in each skill",
+              "minutes": 15,
+              "to": "/tools/band-calculator"
+            },
+            {
+              "skill": "review",
+              "title": "Begin your error log: every lost mark with its question type and cause",
+              "minutes": 45,
+              "to": "/progress"
+            },
+            {
+              "skill": "guide",
+              "title": "Read the guide to your weakest skill and list three things you did not know",
+              "minutes": 30,
+              "to": "/guide"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Pick two topic decks and begin daily flashcard review",
+              "minutes": 25,
+              "to": "/vocabulary"
+            },
+            {
+              "skill": "grammar",
+              "title": "A first grammar lesson on the mistake that appears most in your mock writing",
+              "minutes": 25,
+              "to": "/grammar"
+            }
+          ]
+        },
+        {
+          "label": "Week 2",
+          "focus": "Language building I: topic vocabulary and sentence grammar come first; take Listening and Reading slowly and aim for accuracy, not speed.",
+          "tasks": [
+            {
+              "skill": "vocabulary",
+              "title": "Learn one topic deck, such as education or work, and use ten new words in sentences of your own",
+              "minutes": 45,
+              "to": "/vocabulary"
+            },
+            {
+              "skill": "grammar",
+              "title": "Sentence grammar: linking ideas with relative clauses and contrast words such as whereas and although",
+              "minutes": 45,
+              "to": "/grammar"
+            },
+            {
+              "skill": "listening",
+              "title": "Listening Parts 1 and 2: play each part once, then replay it with the transcript to check names, numbers and spellings",
+              "minutes": 45,
+              "to": "/listening"
+            },
+            {
+              "skill": "reading",
+              "title": "One passage of True/False/Not Given, untimed, proving each answer with a line from the text",
+              "minutes": 45,
+              "to": "/reading"
+            },
+            {
+              "skill": "writing",
+              "title": "Task 2 foundations: break a model essay into its position, main ideas and examples",
+              "minutes": 45,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking Part 1: twelve everyday questions answered aloud with a reason each, recorded",
+              "minutes": 45,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Weekly review: error-log re-tests and the flashcards due",
+              "minutes": 45,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Week 3",
+          "focus": "Language building II: paraphrase and collocation, the skills behind both Reading answers and stronger Writing, plus your first Part 2 long turns.",
+          "tasks": [
+            {
+              "skill": "vocabulary",
+              "title": "Paraphrase practice: match question wording to passage wording, then learn the collocations you missed",
+              "minutes": 40,
+              "to": "/vocabulary"
+            },
+            {
+              "skill": "reading",
+              "title": "Matching headings and matching information, untimed: find each paragraph's main idea before you look at the options",
+              "minutes": 50,
+              "to": "/reading"
+            },
+            {
+              "skill": "listening",
+              "title": "Listening Parts 3 and 4, multiple choice and matching: play each part once, then replay it to note where an option is mentioned and then ruled out",
+              "minutes": 45,
+              "to": "/listening"
+            },
+            {
+              "skill": "writing",
+              "title": "Write your first full Task 2 essay without a timer, then check it against the four criteria",
+              "minutes": 50,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking Part 2: two cue cards, one minute of notes and a two-minute talk each, recorded",
+              "minutes": 40,
+              "to": "/speaking"
+            },
+            {
+              "skill": "speaking",
+              "title": "Pronunciation: word stress in common academic words",
+              "minutes": 30,
+              "to": "/speaking/pronunciation"
+            },
+            {
+              "skill": "grammar",
+              "title": "Grammar: conditionals for hypothetical examples and their likely results",
+              "minutes": 30,
+              "to": "/grammar"
+            },
+            {
+              "skill": "review",
+              "title": "Error log and flashcards: everything due this week",
+              "minutes": 30,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Week 4",
+          "focus": "First checkpoint: a mock to measure the month against Week 1, a first close look at Task 1, then a shift of 10 to 15 per cent of your time towards the skill furthest below target.",
+          "tasks": [
+            {
+              "skill": "mock",
+              "title": "Checkpoint mock in one sitting, under the same conditions as Week 1",
+              "minutes": 160,
+              "to": "/mock"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking mock on new topics, recorded",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Mark the mock, log every lost mark and set the causes beside Week 1's",
+              "minutes": 45,
+              "to": "/progress"
+            },
+            {
+              "skill": "review",
+              "title": "Update your bands and choose the skill that gets extra time from next week",
+              "minutes": 10,
+              "to": "/tools/band-calculator"
+            },
+            {
+              "skill": "writing",
+              "title": "Rewrite the mock Task 2 essay, focusing on your lowest criterion",
+              "minutes": 40,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Task 1 foundations: study a model report (Academic) or letter (General Training), then write one untimed and check its overview or its three bullet points",
+              "minutes": 30,
+              "to": "/writing"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Clear due flashcards and add ten words from the mock that you could not use or understand",
+              "minutes": 15,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Week 5",
+          "focus": "Phase 2, timed sections I: one section at a time against the clock, and one essay a week that you rewrite from feedback.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Timed Listening: two parts with no pausing, typing answers as you hear them, then transcript review",
+              "minutes": 45,
+              "to": "/listening"
+            },
+            {
+              "skill": "reading",
+              "title": "Timed Reading: one passage in 20 minutes, then 25 minutes on every wrong answer",
+              "minutes": 45,
+              "to": "/reading"
+            },
+            {
+              "skill": "writing",
+              "title": "Timed Task 2: 40 minutes in all, about 5 of them for planning, then 5 minutes noting your slips",
+              "minutes": 45,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Feedback and rewrite: mark this week's essay against the criteria and rewrite its weakest paragraph",
+              "minutes": 45,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking Part 3: answer discussion questions by comparing and giving examples, recorded",
+              "minutes": 45,
+              "to": "/speaking"
+            },
+            {
+              "skill": "grammar",
+              "title": "Grammar accuracy: one lesson on the slip your essays show most",
+              "minutes": 30,
+              "to": "/grammar"
+            },
+            {
+              "skill": "review",
+              "title": "Error-log re-tests on their 1, 3, 7, 14 and 30-day schedule",
+              "minutes": 30,
+              "to": "/progress"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Flashcards due, plus new words from this week's passages",
+              "minutes": 30,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Week 6",
+          "focus": "Timed sections II: longer stretches against the clock, with Task 1 joining Task 2 in the weekly feedback loop.",
+          "tasks": [
+            {
+              "skill": "reading",
+              "title": "Timed Reading: two passages in 40 minutes, then error analysis",
+              "minutes": 60,
+              "to": "/reading"
+            },
+            {
+              "skill": "listening",
+              "title": "Timed Listening Parts 3 and 4, then find the distractor behind each wrong answer",
+              "minutes": 45,
+              "to": "/listening"
+            },
+            {
+              "skill": "writing",
+              "title": "Timed Task 1 in 20 minutes, making sure it has a clear overview (report) or a clear purpose (letter)",
+              "minutes": 30,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Timed Task 2 in 40 minutes on a question type you have not tried yet",
+              "minutes": 45,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Feedback: check both tasks against the criteria and correct every grammar slip",
+              "minutes": 30,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Full Speaking practice test, recorded, then listen back for fillers and repetition",
+              "minutes": 45,
+              "to": "/speaking"
+            },
+            {
+              "skill": "grammar",
+              "title": "Grammar: describing change and making comparisons accurately",
+              "minutes": 30,
+              "to": "/grammar"
+            },
+            {
+              "skill": "review",
+              "title": "Error log and flashcards due",
+              "minutes": 30,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Week 7",
+          "focus": "Productive skills push: Writing is usually the slowest skill to improve, so this week gives more time to essays rewritten from feedback and to recorded speaking.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Timed Task 2 on an opinion question: 40 minutes in all, planning included, then 5 minutes listing what to fix",
+              "minutes": 45,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Rewrite that essay from feedback, then compare the two versions sentence by sentence",
+              "minutes": 45,
+              "to": "/writing"
+            },
+            {
+              "skill": "writing",
+              "title": "Timed Task 1 on a format you have not tried, such as a process, a map or a different letter type",
+              "minutes": 30,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking Parts 2 and 3 on one topic, recorded twice: the second time with fewer pauses and more precise words",
+              "minutes": 45,
+              "to": "/speaking"
+            },
+            {
+              "skill": "speaking",
+              "title": "Pronunciation: sentence stress and chunking through shadowing",
+              "minutes": 30,
+              "to": "/speaking/pronunciation"
+            },
+            {
+              "skill": "listening",
+              "title": "Timed Listening: Parts 1 to 4 without pausing, then transcript review",
+              "minutes": 45,
+              "to": "/listening"
+            },
+            {
+              "skill": "reading",
+              "title": "Timed Reading: one passage in 20 minutes, then 25 minutes of error analysis",
+              "minutes": 45,
+              "to": "/reading"
+            },
+            {
+              "skill": "review",
+              "title": "Error-log re-tests and the flashcards due",
+              "minutes": 30,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Week 8",
+          "focus": "Second checkpoint: compare this mock with Weeks 1 and 4. A half-band change in one skill can be chance; a cause disappearing from your error log is real progress.",
+          "tasks": [
+            {
+              "skill": "mock",
+              "title": "Mid-plan mock in one sitting, starting at the time of day your real test begins",
+              "minutes": 160,
+              "to": "/mock"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking mock on topics you have not practised",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Mark the mock and set its error log beside Weeks 1 and 4: which causes are shrinking?",
+              "minutes": 45,
+              "to": "/progress"
+            },
+            {
+              "skill": "review",
+              "title": "Update your bands and pick the skill that leads the final phase",
+              "minutes": 10,
+              "to": "/tools/band-calculator"
+            },
+            {
+              "skill": "writing",
+              "title": "Rewrite the mock essay's conclusion and one body paragraph, aiming at your lowest criterion",
+              "minutes": 40,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Re-record your mock Part 2 answer after listening back to the first attempt",
+              "minutes": 25,
+              "to": "/speaking"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Flashcards due, plus words you reached for in the mock and could not find",
+              "minutes": 20,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Week 9",
+          "focus": "Phase 3, full simulations I: each section in full under real timing, as a step up to next week's complete sitting of about 2 hours 40 minutes with no breaks.",
+          "tasks": [
+            {
+              "skill": "reading",
+              "title": "Full Reading test: three passages in 60 minutes with no extra time",
+              "minutes": 60,
+              "to": "/reading"
+            },
+            {
+              "skill": "listening",
+              "title": "Full Listening test with the two-minute check at the end, then transcript review",
+              "minutes": 45,
+              "to": "/listening"
+            },
+            {
+              "skill": "writing",
+              "title": "Full Writing paper: Task 1 in 20 minutes, Task 2 in 40",
+              "minutes": 60,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Full Speaking test, recorded, then rate yourself on fluency, vocabulary, grammar and pronunciation",
+              "minutes": 30,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Log every lost mark from this week's sections and re-test whatever is due",
+              "minutes": 45,
+              "to": "/progress"
+            },
+            {
+              "skill": "writing",
+              "title": "Rewrite the weakest paragraph of this week's essay from feedback",
+              "minutes": 30,
+              "to": "/writing"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Flashcards due, keeping the daily habit going",
+              "minutes": 20,
+              "to": "/vocabulary/review"
+            },
+            {
+              "skill": "grammar",
+              "title": "Grammar repair: one lesson on a slip from this week's essay",
+              "minutes": 25,
+              "to": "/grammar"
+            }
+          ]
+        },
+        {
+          "label": "Week 10",
+          "focus": "Full simulations II: a complete mock for stamina, then repair work on the causes that still cost the most marks.",
+          "tasks": [
+            {
+              "skill": "mock",
+              "title": "Full mock in one sitting, keeping strictly to every section's time limit",
+              "minutes": 160,
+              "to": "/mock"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking mock, recorded",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Mark the mock, pick the two or three causes that still cost the most, and clear the flashcards due",
+              "minutes": 45,
+              "to": "/progress"
+            },
+            {
+              "skill": "listening",
+              "title": "Targeted Listening drill on the question type your error log flags most",
+              "minutes": 30,
+              "to": "/listening"
+            },
+            {
+              "skill": "reading",
+              "title": "Targeted Reading drill on the question type your error log flags most",
+              "minutes": 30,
+              "to": "/reading"
+            },
+            {
+              "skill": "writing",
+              "title": "Writing repair: correct every grammar slip in the mock essay, then rewrite its weakest paragraph",
+              "minutes": 35,
+              "to": "/writing"
+            }
+          ]
+        },
+        {
+          "label": "Week 11",
+          "focus": "Dress rehearsal: sit the last full mock at the end of this week, about a week before your test and at the same time of day, and close your final gaps.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Timed Task 2 early in the week on the question type you find hardest",
+              "minutes": 40,
+              "to": "/writing"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking Part 3 practice: longer answers with a reason, an example and a contrast",
+              "minutes": 30,
+              "to": "/speaking"
+            },
+            {
+              "skill": "reading",
+              "title": "Timed Reading passage: hold the 20-minute pace",
+              "minutes": 30,
+              "to": "/reading"
+            },
+            {
+              "skill": "mock",
+              "title": "Dress rehearsal at the end of the week: a full mock at the same time of day as your real test",
+              "minutes": 160,
+              "to": "/mock"
+            },
+            {
+              "skill": "speaking",
+              "title": "Final Speaking mock, recorded, on unfamiliar topics",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Mark the rehearsal and close any error-log entries you have now fixed",
+              "minutes": 40,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Week 12",
+          "focus": "Taper: shorter sessions to stay sharp, a last timed section two days before the test and nothing new on the final day. There is no full mock this week.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Early in the week: two Listening parts, then a final check on how you spell names and numbers",
+              "minutes": 40,
+              "to": "/listening"
+            },
+            {
+              "skill": "writing",
+              "title": "One timed Task 2 essay early in the week, checked for your three most frequent slips",
+              "minutes": 45,
+              "to": "/writing"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Flashcards due, with no new decks from now on",
+              "minutes": 25,
+              "to": "/vocabulary/review"
+            },
+            {
+              "skill": "speaking",
+              "title": "Speaking warm-up: Part 1 and Part 2 answers aloud to keep your fluency",
+              "minutes": 30,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Read through your error log and write down the three habits to remember on the day",
+              "minutes": 30,
+              "to": "/progress"
+            },
+            {
+              "skill": "reading",
+              "title": "Last timed section, two days before the test: one Reading passage in 20 minutes",
+              "minutes": 30,
+              "to": "/reading"
+            },
+            {
+              "skill": "guide",
+              "title": "Test-day check: the same ID you booked with, original and in date, plus your route, arrival time and what to bring or leave behind",
+              "minutes": 20,
+              "to": "/guide"
+            },
+            {
+              "skill": "review",
+              "title": "The day before: under an hour of light review, then pack your ID and aim for seven to nine hours' sleep",
+              "minutes": 30,
+              "to": "/vocabulary/review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan-busy-20-minutes",
+      "title": "Busy schedule: 20 minutes a day",
+      "summary": "Four weeks of 20-minute sessions with one or two tasks a day: three quick diagnostics and a speaking recording, the test format, the main question types, timed practice, then a mini-mock spread over four days. In a month, 20 minutes a day will not lift your level of English much. What it can do is make the test familiar, so fewer marks go on misread instructions, slow pacing, misspelt answers and broken word limits.",
+      "days": 28,
+      "minutesPerDay": 20,
+      "forWhom": "Working adults, parents and students with full timetables who can find 20 minutes most days, perhaps in a lunch break, and want to walk into the test knowing exactly what to expect. If you can free one longer morning about a week before the test, a full mock in one sitting is the most useful extra you can add.",
+      "schedule": [
+        {
+          "label": "Day 1",
+          "focus": "Start with a quick Listening check to see where you stand.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Mini-diagnostic 1 of 3: one Listening part under test conditions, with the audio played only once",
+              "minutes": 15,
+              "to": "/listening"
+            },
+            {
+              "skill": "review",
+              "title": "Open your error log: note each lost mark and its cause",
+              "minutes": 5,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Day 2",
+          "focus": "A Reading check at real exam pace.",
+          "tasks": [
+            {
+              "skill": "reading",
+              "title": "Mini-diagnostic 2 of 3: one Reading passage against a 20-minute clock",
+              "minutes": 20,
+              "to": "/reading"
+            }
+          ]
+        },
+        {
+          "label": "Day 3",
+          "focus": "A Writing check, timed like the real Task 1.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Mini-diagnostic 3 of 3: one Writing Task 1 (report or letter) in 20 minutes",
+              "minutes": 20,
+              "to": "/writing"
+            }
+          ]
+        },
+        {
+          "label": "Day 4",
+          "focus": "Hear how you sound, then decide where your time should go.",
+          "tasks": [
+            {
+              "skill": "speaking",
+              "title": "Record four Part 1 answers and one Part 2 talk, then listen back once",
+              "minutes": 12,
+              "to": "/speaking"
+            },
+            {
+              "skill": "review",
+              "title": "Set your four checks against your target and pick the skill furthest below it: any spare minutes this month go there",
+              "minutes": 8,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Day 5",
+          "focus": "Learn the rules that cost careless marks.",
+          "tasks": [
+            {
+              "skill": "guide",
+              "title": "Read the test format guide: timings, word limits and why you should never leave an answer blank",
+              "minutes": 15,
+              "to": "/guide"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Start daily flashcards with one topic deck",
+              "minutes": 5,
+              "to": "/vocabulary"
+            }
+          ]
+        },
+        {
+          "label": "Day 6",
+          "focus": "Listening Part 1: names, numbers and spellings.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Listening Part 1 practice: read the form first and predict the kind of word each gap needs",
+              "minutes": 15,
+              "to": "/listening"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Five minutes on the flashcards due",
+              "minutes": 5,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Day 7",
+          "focus": "Your first weekly review.",
+          "tasks": [
+            {
+              "skill": "review",
+              "title": "Re-test every error-log entry from this week and circle any cause that repeats",
+              "minutes": 15,
+              "to": "/progress"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "A five-minute vocabulary game to finish the week",
+              "minutes": 5,
+              "to": "/games"
+            }
+          ]
+        },
+        {
+          "label": "Day 8",
+          "focus": "True/False/Not Given without guesswork.",
+          "tasks": [
+            {
+              "skill": "reading",
+              "title": "One True/False/Not Given set: find the line that proves each TRUE or FALSE, and make sure no line answers a NOT GIVEN",
+              "minutes": 20,
+              "to": "/reading"
+            }
+          ]
+        },
+        {
+          "label": "Day 9",
+          "focus": "Task 2 essay, first half: understand the question and plan.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Task 2, part 1: highlight exactly what the question asks, plan your position, then write the introduction and first body paragraph",
+              "minutes": 20,
+              "to": "/writing"
+            }
+          ]
+        },
+        {
+          "label": "Day 10",
+          "focus": "Task 2 essay, second half: finish and check.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Task 2, part 2: write the second body paragraph and a conclusion, then check you have at least 250 words",
+              "minutes": 20,
+              "to": "/writing"
+            }
+          ]
+        },
+        {
+          "label": "Day 11",
+          "focus": "Speaking Part 2: keep going for the full two minutes.",
+          "tasks": [
+            {
+              "skill": "speaking",
+              "title": "Speaking Part 2: one minute of notes, then a two-minute talk, recorded twice",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "speaking",
+              "title": "Pronunciation: five minutes of word-stress practice",
+              "minutes": 5,
+              "to": "/speaking/pronunciation"
+            }
+          ]
+        },
+        {
+          "label": "Day 12",
+          "focus": "Listening Part 3: hear the distractor coming.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Listening Part 3 practice: multiple choice where speakers mention an option and then reject it",
+              "minutes": 15,
+              "to": "/listening"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Flashcards due today",
+              "minutes": 5,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Day 13",
+          "focus": "Matching headings: read for the main idea.",
+          "tasks": [
+            {
+              "skill": "reading",
+              "title": "Matching headings: one passage, choosing each heading for the paragraph's main idea rather than a matching word",
+              "minutes": 20,
+              "to": "/reading"
+            }
+          ]
+        },
+        {
+          "label": "Day 14",
+          "focus": "Task 1 technique, plus a quick review.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Task 1 technique: study one model answer (report or letter), then write your own overview or opening for a new task",
+              "minutes": 15,
+              "to": "/writing"
+            },
+            {
+              "skill": "review",
+              "title": "Error-log re-tests due today",
+              "minutes": 5,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Day 15",
+          "focus": "Timed practice begins: Listening with no pause button.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Timed Listening: two parts back to back, typing answers as you hear them, then mark them",
+              "minutes": 20,
+              "to": "/listening"
+            }
+          ]
+        },
+        {
+          "label": "Day 16",
+          "focus": "Task 1 inside 20 minutes.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Timed Task 1: finish a complete report or letter in 20 minutes",
+              "minutes": 20,
+              "to": "/writing"
+            }
+          ]
+        },
+        {
+          "label": "Day 17",
+          "focus": "Hold the Reading pace a full test demands.",
+          "tasks": [
+            {
+              "skill": "reading",
+              "title": "Timed Reading: one passage in 20 minutes, the pace you need for three passages in an hour",
+              "minutes": 20,
+              "to": "/reading"
+            }
+          ]
+        },
+        {
+          "label": "Day 18",
+          "focus": "Speaking Part 3: longer, reasoned answers.",
+          "tasks": [
+            {
+              "skill": "speaking",
+              "title": "Speaking Part 3: four discussion questions, each answered with a reason and an example, recorded",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "vocabulary",
+              "title": "Clear today's flashcards",
+              "minutes": 5,
+              "to": "/vocabulary/review"
+            }
+          ]
+        },
+        {
+          "label": "Day 19",
+          "focus": "Timed Task 2, first half.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Timed Task 2, part 1: 5 minutes to plan and 15 minutes to write",
+              "minutes": 20,
+              "to": "/writing"
+            }
+          ]
+        },
+        {
+          "label": "Day 20",
+          "focus": "Timed Task 2, second half.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Timed Task 2, part 2: 20 minutes to finish, including a quick check of the word count",
+              "minutes": 20,
+              "to": "/writing"
+            }
+          ]
+        },
+        {
+          "label": "Day 21",
+          "focus": "Weekly review: what still costs you marks?",
+          "tasks": [
+            {
+              "skill": "review",
+              "title": "Error-log re-tests, then list the three causes that still cost you most",
+              "minutes": 10,
+              "to": "/progress"
+            },
+            {
+              "skill": "grammar",
+              "title": "One short grammar lesson on the slip that appears most in your essays",
+              "minutes": 10,
+              "to": "/grammar"
+            }
+          ]
+        },
+        {
+          "label": "Day 22",
+          "focus": "Mini-mock, day 1 of 4. The full test takes about 2 hours 45 minutes, so this week spreads a shorter version across four days.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Mini-mock Listening: two parts under exam conditions, with no pausing and no replay",
+              "minutes": 20,
+              "to": "/listening"
+            }
+          ]
+        },
+        {
+          "label": "Day 23",
+          "focus": "Mini-mock, day 2 of 4: Reading.",
+          "tasks": [
+            {
+              "skill": "reading",
+              "title": "Mini-mock Reading: a passage you have not seen, in 20 minutes",
+              "minutes": 20,
+              "to": "/reading"
+            }
+          ]
+        },
+        {
+          "label": "Day 24",
+          "focus": "Mini-mock, day 3 of 4: Writing.",
+          "tasks": [
+            {
+              "skill": "writing",
+              "title": "Mini-mock Writing: a new Task 1 in 20 minutes",
+              "minutes": 20,
+              "to": "/writing"
+            }
+          ]
+        },
+        {
+          "label": "Day 25",
+          "focus": "Mini-mock, day 4 of 4: Speaking.",
+          "tasks": [
+            {
+              "skill": "speaking",
+              "title": "Mini-mock Speaking: a full recorded test, Parts 1 to 3",
+              "minutes": 15,
+              "to": "/speaking"
+            },
+            {
+              "skill": "speaking",
+              "title": "Listen back to one answer and note the habit you most want to fix",
+              "minutes": 5,
+              "to": "/speaking"
+            }
+          ]
+        },
+        {
+          "label": "Day 26",
+          "focus": "Compare with your first week and fix what is left.",
+          "tasks": [
+            {
+              "skill": "review",
+              "title": "Compare the mini-mock with your Days 1 to 4 results, then re-test every open error-log entry",
+              "minutes": 20,
+              "to": "/progress"
+            }
+          ]
+        },
+        {
+          "label": "Day 27",
+          "focus": "Last timed practice, two days before your test.",
+          "tasks": [
+            {
+              "skill": "listening",
+              "title": "Last timed section: one Listening part, then check every spelling and word limit",
+              "minutes": 15,
+              "to": "/listening"
+            },
+            {
+              "skill": "guide",
+              "title": "Test-day check: confirm you have the same ID you booked with, then plan your route and arrival time",
+              "minutes": 5,
+              "to": "/guide"
+            }
+          ]
+        },
+        {
+          "label": "Day 28",
+          "focus": "The day before: rest, pack and sleep.",
+          "tasks": [
+            {
+              "skill": "review",
+              "title": "Light review only: flashcards and your error-log notes, nothing new",
+              "minutes": 15,
+              "to": "/vocabulary/review"
+            },
+            {
+              "skill": "guide",
+              "title": "Test-day checklist: pack your ID and water in a clear bottle, and note what must stay outside the room",
+              "minutes": 5,
+              "to": "/guide"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

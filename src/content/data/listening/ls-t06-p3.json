@@ -1,0 +1,219 @@
+{
+  "kind": "listening",
+  "id": "ls-t06-p3",
+  "test": 6,
+  "part": 3,
+  "title": "Comparing notes after a teaching placement",
+  "blurb": "Two trainee teachers look back on their first school placements, from mentor feedback and assessed lessons to the classroom activities they tried with their classes.",
+  "topic": "education",
+  "scenario": "You will hear two trainee teachers, Priya and Rafael, talking about the school placements they have just completed.",
+  "speakers": [
+    { "id": "A", "name": "Priya Sandhu", "role": "Trainee history teacher", "gender": "female", "accent": "british" },
+    { "id": "B", "name": "Rafael Ortiz", "role": "Trainee science teacher", "gender": "male", "accent": "american" }
+  ],
+  "script": [
+    { "speaker": "B", "text": "Hi, Priya. Have you got a few minutes? I thought we could make a start on that handout for Friday's seminar." },
+    { "speaker": "A", "text": "Sure, grab a chair. I can't believe the placement's over already. Six weeks just flew by." },
+    { "speaker": "B", "text": "Tell me about it. So how was it? You were at that huge school on the edge of town, right?" },
+    { "speaker": "A", "text": "That's the one. Everyone warned me I'd get lost, and I did, constantly, but I was ready for that. And my Year 8 class had thirty-two in it, which sounds like a lot, but that's fairly normal now." },
+    { "speaker": "A", "text": "What I really hadn't seen coming was the laptops. Every single student has one, and they use them in almost every lesson." },
+    { "speaker": "B", "text": "Wow. Mine was the complete opposite. There was one set of tablets for the whole science department." },
+    { "speaker": "A", "text": "And how did you get on with your mentor? You were nervous about her before you started." },
+    { "speaker": "B", "text": "Helen? She was great, actually. I figured she'd pick up on my voice, since I'm pretty quiet, but she said the class could hear me fine. And I ran out of time in nearly every lesson, but she said not to worry, that comes with practice." },
+    { "speaker": "B", "text": "Almost all of her notes were about my questioning. I'd ask the whole room something, and the same three kids would put their hands up every time, so the rest just switched off." },
+    { "speaker": "A", "text": "That happens to everyone, though. It makes me wonder whether the course really prepared us. I'd say the lectures on behaviour were the most useful thing we did." },
+    { "speaker": "B", "text": "Really? I found them kind of theoretical. There was nothing in there about what to do when a kid just gets up and walks out." },
+    { "speaker": "A", "text": "Hmm, fair point. What about the observation week, then? Sitting in on experienced teachers?" },
+    { "speaker": "B", "text": "I enjoyed it, but when you watch an expert, it all looks so easy. You don't see the decisions they're making." },
+    { "speaker": "A", "text": "That's true. So, thinking about it, it'd have to be those practice sessions where we each taught a ten-minute lesson to the rest of our seminar group." },
+    { "speaker": "B", "text": "Oh, definitely. Honest feedback from people on the course was exactly what got me through the first week. Anyway, how did your assessed lesson go?" },
+    { "speaker": "A", "text": "Oh, don't ask. I'd spent days worrying that the laptops would crash, and they worked perfectly. I also thought the class might play up with a university tutor sitting at the back, but they were as good as gold." },
+    { "speaker": "A", "text": "And then, twenty minutes in, the fire alarm went off. It was only a drill, but we all had to file out onto the field, and by the time we got back, half the lesson had gone." },
+    { "speaker": "B", "text": "No way! So what happens now?" },
+    { "speaker": "A", "text": "Luckily, my tutor was very understanding. She's coming back to watch another one next week. Have you chosen your target for the second placement yet?" },
+    { "speaker": "B", "text": "Not completely. I was going to ask for an exam class, the sixteen-year-olds, because I've only taught younger groups so far. But my tutor says I'll get plenty of that in my first job." },
+    { "speaker": "A", "text": "What about running a club? You'd be brilliant at the science club." },
+    { "speaker": "B", "text": "Maybe, but that's more of a bonus than a target. No, what I really need is experience with kids who are still learning English. There were four in my Year 9 group, and honestly, I had no idea how to help them." },
+    { "speaker": "A", "text": "Sensible choice. Right, the handout. We're meant to describe five activities we tried and how the students reacted. Shall I go first?" },
+    { "speaker": "B", "text": "Go for it." },
+    { "speaker": "A", "text": "OK. The first one has to be the role-play. I had my Year 8 class act out a town council meeting in the nineteenth century, arguing about whether to let the railway come through." },
+    { "speaker": "B", "text": "Sounds like fun. I bet they got completely out of hand." },
+    { "speaker": "A", "text": "Quite the opposite, actually. Nobody would volunteer for anything. They just stared at their desks, and I ended up giving out the roles myself. Once they got into it, it was fine, but it took a good ten minutes." },
+    { "speaker": "B", "text": "OK. Well, my favourite was the mini-whiteboard quiz. I read out a question, and everyone writes their answer on a little whiteboard and holds it up at the same time." },
+    { "speaker": "A", "text": "Didn't they find that confusing? Mine always got the rules muddled when I tried anything like that." },
+    { "speaker": "B", "text": "No, it was simple enough. I was worried they'd think it was childish, but when the bell went, they asked if we could have another round next lesson. That's never happened to me before." },
+    { "speaker": "A", "text": "Lucky you. My next one's peer marking. They swapped essays and marked each other's using a checklist I'd made." },
+    { "speaker": "A", "text": "I was expecting them to rush through it. But the interesting bit came before they swapped. They checked their own essays far more thoroughly than they normally would, because they knew a classmate was going to see them." },
+    { "speaker": "B", "text": "Huh. Mine's the cell models. The class built plant cells out of modelling clay, with a different colour for each part." },
+    { "speaker": "A", "text": "With fourteen-year-olds? I'd have thought they'd get bored." },
+    { "speaker": "B", "text": "That's what I was afraid of, but no, they loved it. The trouble was the noise. They got so excited that I couldn't make myself heard, and the teacher next door came in to complain." },
+    { "speaker": "A", "text": "Oh dear. My last one's the card sort. Each group got cards giving reasons why the railways spread so quickly, to rank in order of importance." },
+    { "speaker": "B", "text": "How long did that take?" },
+    { "speaker": "A", "text": "Well, I'd planned twenty minutes for it, and most groups had finished in about five." },
+    { "speaker": "B", "text": "Were the instructions not clear enough?" },
+    { "speaker": "A", "text": "No, they knew exactly what to do. It was just far too easy. Next time I'll add a few cards that don't fit neatly anywhere." },
+    { "speaker": "B", "text": "Good idea. Let's write all this up and send it to Dr Hale tonight." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What surprised Priya most about her placement school?",
+          "choices": [
+            "the size of the site",
+            "the number of students in each class",
+            "the amount of technology used in lessons"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Priya mentions three things. She did get lost on the huge site, but says 'I was ready for that' (not A), and a class of thirty-two is 'fairly normal now' (not B). 'What I really hadn't seen coming' means what surprised her, and that was the laptops used 'in almost every lesson', which is the amount of technology.",
+          "evidence": "What I really hadn't seen coming was the laptops. Every single student has one, and they use them in almost every lesson."
+        },
+        {
+          "n": 2,
+          "prompt": "The feedback from Rafael's mentor was mainly about",
+          "choices": [
+            "the way he asked questions.",
+            "the way he used his voice.",
+            "the way he managed his time."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Rafael expected Helen to 'pick up on' his voice, but she said the class could hear him, so B is wrong. He did run out of time, but she told him 'not to worry' because that comes with practice, so C was not her main concern. 'Almost all of her notes' paraphrases 'mainly', and they were about his questioning: the same three students always answered.",
+          "evidence": "Almost all of her notes were about my questioning."
+        },
+        {
+          "n": 3,
+          "prompt": "Which part of their university course do the trainees agree prepared them best for the placement?",
+          "choices": [
+            "the lectures on managing behaviour",
+            "the short lessons they taught to their own classmates",
+            "the week they spent observing experienced teachers"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Priya first suggests the behaviour lectures, but she accepts Rafael's objection with 'fair point', so A is not agreed. Rafael then says that watching an expert makes teaching 'look so easy', which rules out C. Priya settles on the sessions where they taught 'a ten-minute lesson to the rest of our seminar group' and Rafael replies 'Oh, definitely', so they agree on short lessons given to their classmates.",
+          "evidence": "it'd have to be those practice sessions where we each taught a ten-minute lesson to the rest of our seminar group"
+        },
+        {
+          "n": 4,
+          "prompt": "What went wrong during Priya's assessed lesson?",
+          "choices": [
+            "Some equipment stopped working.",
+            "The students behaved badly.",
+            "The lesson was interrupted."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Priya lists her worries first: the laptops 'worked perfectly' (not A) and the class were 'as good as gold' (not B). The real problem comes after 'And then': the fire alarm went off, everyone had to go out onto the field and half the lesson was lost. This is a typical pattern, where expected problems are mentioned and dismissed before the actual answer.",
+          "evidence": "And then, twenty minutes in, the fire alarm went off."
+        },
+        {
+          "n": 5,
+          "prompt": "What does Rafael want to focus on during his second placement?",
+          "choices": [
+            "teaching older students",
+            "helping students who are not yet fluent in English",
+            "running an after-school activity"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Rafael considers an exam class of sixteen-year-olds, but his tutor says he will get 'plenty of that' in his first job, so A is dropped. Priya's idea of a science club is only 'more of a bonus than a target' (not C). He decides with 'No, what I really need is', and 'kids who are still learning English' are students who are not yet fluent in the language.",
+          "evidence": "No, what I really need is experience with kids who are still learning English."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "How did the students react to each of the following teaching activities? Choose FIVE answers from the box and write the correct letter, A-G, next to each activity.",
+      "optionsTitle": "Students' reactions",
+      "options": [
+        {
+          "key": "A",
+          "text": "They became too loud."
+        },
+        {
+          "key": "B",
+          "text": "They were reluctant to join in at first."
+        },
+        {
+          "key": "C",
+          "text": "They wanted to repeat it."
+        },
+        {
+          "key": "D",
+          "text": "They completed it much faster than expected."
+        },
+        {
+          "key": "E",
+          "text": "They were confused about what to do."
+        },
+        {
+          "key": "F",
+          "text": "They were more careful than usual."
+        },
+        {
+          "key": "G",
+          "text": "They soon lost interest."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Role-play",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Rafael guesses that the class 'got completely out of hand', but Priya answers 'Quite the opposite', which rules out A. 'Nobody would volunteer for anything' and staring at their desks show that the students were reluctant to join in. 'Once they got into it, it was fine' confirms this was only at first.",
+          "evidence": "Nobody would volunteer for anything. They just stared at their desks, and I ended up giving out the roles myself."
+        },
+        {
+          "n": 7,
+          "prompt": "Mini-whiteboard quiz",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Priya asks whether the students found the quiz confusing, but Rafael says 'No, it was simple enough', so E is wrong. He was worried they would find it childish, yet when the bell went they 'asked if we could have another round next lesson', which means they wanted to repeat it.",
+          "evidence": "when the bell went, they asked if we could have another round next lesson"
+        },
+        {
+          "n": 8,
+          "prompt": "Peer marking",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Priya says she expected the students to 'rush through it', which might tempt you towards D, but she never says they finished early. What she found interesting was that they checked their own essays 'far more thoroughly than they normally would', which is a paraphrase of being more careful than usual. They did this because a classmate was going to read their work.",
+          "evidence": "They checked their own essays far more thoroughly than they normally would, because they knew a classmate was going to see them."
+        },
+        {
+          "n": 9,
+          "prompt": "Model-making",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Priya thinks fourteen-year-olds would 'get bored', and Rafael was afraid of the same thing, but he says 'no, they loved it', so G is wrong. The problem he names is the noise: he 'couldn't make myself heard' and the teacher next door came in to complain, so the students became too loud.",
+          "evidence": "The trouble was the noise. They got so excited that I couldn't make myself heard"
+        },
+        {
+          "n": 10,
+          "prompt": "Card-sorting task",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Priya planned twenty minutes, but most groups 'had finished in about five', so they completed it much faster than expected. Rafael wonders whether the instructions were unclear, but Priya says 'they knew exactly what to do', which rules out E. The task was simply too easy for them.",
+          "evidence": "Well, I'd planned twenty minutes for it, and most groups had finished in about five."
+        }
+      ]
+    }
+  ]
+}

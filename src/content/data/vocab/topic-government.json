@@ -1,0 +1,1680 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-government",
+  "title": "Government and public policy",
+  "description": "Seventy band-raising words and expressions for discussing taxation, public spending, regulation, welfare, public services and civic responsibility in Writing Task 2 and Speaking Part 3, from 'taxpayer' and 'public services' to 'means-tested' and 'the public purse', with the collocations, word families and usage traps you need to evaluate government policy precisely.",
+  "category": "topic",
+  "topic": "government",
+  "items": [
+    {
+      "id": "citizen",
+      "term": "citizen",
+      "pos": "noun",
+      "ipa": "/ˈsɪtɪzn/",
+      "definition": "a person who legally belongs to a country and has the rights and duties that come with this",
+      "example": "I think ordinary citizens should have more say in how local money is spent, maybe through public meetings or online surveys.",
+      "collocations": [
+        "ordinary citizens",
+        "a responsible citizen",
+        "fellow citizens",
+        "the rights and duties of citizens"
+      ],
+      "family": [
+        "citizenship (n)"
+      ],
+      "band": 5,
+      "note": "'Citizen' is about legally belonging to a country; a 'resident' is simply anyone who lives in a place. A 'senior citizen' is an older person, usually above retirement age. 'Citizenship' is the legal status: 'apply for citizenship'.",
+      "tags": [
+        "civic-responsibility"
+      ]
+    },
+    {
+      "id": "taxpayer",
+      "term": "taxpayer",
+      "pos": "noun",
+      "ipa": "/ˈtækspeɪə(r)/",
+      "definition": "a person or business that must pay part of their income, profits or spending to the government, as the law requires",
+      "example": "Taxpayers have a right to know whether their money is paying for better roads or simply for expensive consultants.",
+      "collocations": [
+        "ordinary taxpayers",
+        "cost taxpayers millions",
+        "a burden on taxpayers"
+      ],
+      "family": [
+        "tax (n, v)",
+        "taxation (n)",
+        "taxable (adj)"
+      ],
+      "band": 5,
+      "note": "One word, not 'tax payer'. In 'taxpayers' money' the apostrophe goes after the s, because the money comes from many taxpayers.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "public-services",
+      "term": "public services",
+      "pos": "noun",
+      "definition": "help and facilities, such as healthcare, schools, libraries and rubbish collection, that the government provides or pays for so that everyone can use them",
+      "example": "When taxes are cut too far, it is usually public services such as libraries and youth centres that suffer first.",
+      "collocations": [
+        "provide public services",
+        "invest in public services",
+        "cuts to public services"
+      ],
+      "band": 5,
+      "note": "Usually plural when you mean the whole range: 'public services are under pressure'. Use 'the public sector' for the part of the economy and the people who work in it, and 'public services' for what people actually receive.",
+      "tags": [
+        "public-services"
+      ]
+    },
+    {
+      "id": "pension",
+      "term": "pension",
+      "pos": "noun",
+      "ipa": "/ˈpenʃn/",
+      "definition": "money paid regularly by the government or a former employer to someone who has stopped working because of their age",
+      "example": "My grandmother lives on a small state pension, so free bus travel makes a real difference to her.",
+      "collocations": [
+        "a state pension",
+        "draw a pension",
+        "a pension scheme"
+      ],
+      "family": [
+        "pensioner (n)",
+        "pensionable (adj)"
+      ],
+      "band": 5,
+      "note": "You 'pay into' a pension while you work and 'draw' or 'receive' it after you retire. In several European languages a similar word means a guest house, but in English it almost always means retirement income.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "funding",
+      "term": "funding",
+      "pos": "noun",
+      "ipa": "/ˈfʌndɪŋ/",
+      "definition": "money that a government or organisation provides for a particular purpose",
+      "example": "The table shows that government funding for the arts fell by a third between 2010 and 2020, while funding for sport remained roughly stable.",
+      "synonyms": [
+        "finance",
+        "financial support"
+      ],
+      "collocations": [
+        "government funding",
+        "cut funding for",
+        "secure funding"
+      ],
+      "family": [
+        "fund (v, n)",
+        "funded (adj)",
+        "underfunded (adj)"
+      ],
+      "band": 5,
+      "note": "Uncountable: 'more funding', not 'more fundings'. Use 'funding for' a purpose ('funding for libraries') and 'funding from' a source ('funding from the government').",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "local-council",
+      "term": "local council",
+      "pos": "noun",
+      "definition": "the organisation, led by elected members, that runs a town, city or district and provides local services",
+      "example": "Our local council has just opened a new sports hall, and honestly it's made a huge difference to what teenagers do after school.",
+      "synonyms": [
+        "local authority"
+      ],
+      "collocations": [
+        "local council elections",
+        "run by the local council",
+        "council services"
+      ],
+      "family": [
+        "councillor (n)"
+      ],
+      "band": 5,
+      "note": "Do not confuse 'council' (a group that makes decisions) with 'counsel' (advice, or a lawyer) or 'consul' (a diplomat). A member of a council is a 'councillor' in British English.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "vote",
+      "term": "vote",
+      "pos": "verb",
+      "ipa": "/vəʊt/",
+      "definition": "to formally choose a person or option, for example in an election, by marking a paper or raising your hand",
+      "example": "In my view, people who never vote have little right to complain about the decisions their government makes.",
+      "collocations": [
+        "vote in an election",
+        "vote for / against",
+        "the right to vote"
+      ],
+      "family": [
+        "vote (n)",
+        "voter (n)",
+        "voting (n)"
+      ],
+      "band": 5,
+      "note": "You vote 'for' a person or option and 'in' an election; do not say 'vote an election'. It is also a noun: 'cast a vote', 'win the vote'.",
+      "tags": [
+        "civic-responsibility"
+      ]
+    },
+    {
+      "id": "generous",
+      "term": "generous",
+      "pos": "adjective",
+      "ipa": "/ˈdʒenərəs/",
+      "definition": "(of money, benefits or support) larger in amount than usual or than people expect",
+      "example": "Critics claim that overly generous unemployment benefits discourage people from looking for work, while supporters say they give people time to find the right job.",
+      "synonyms": [
+        "substantial"
+      ],
+      "antonyms": [
+        "meagre",
+        "modest"
+      ],
+      "collocations": [
+        "generous benefits",
+        "a generous pension",
+        "overly generous"
+      ],
+      "family": [
+        "generously (adv)",
+        "generosity (n)"
+      ],
+      "band": 5,
+      "note": "In policy discussions it describes amounts and systems, not only kind people: 'a generous welfare system'. Critics often add 'too' or 'overly' to suggest that public money is being spent too freely. 'Generously funded' is a useful adverb pattern.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "unpopular",
+      "term": "unpopular",
+      "pos": "adjective",
+      "ipa": "/ʌnˈpɒpjələ(r)/",
+      "definition": "disliked by many people",
+      "example": "Raising fuel taxes is always unpopular, so few politicians are brave enough to do it shortly before an election.",
+      "synonyms": [
+        "disliked"
+      ],
+      "antonyms": [
+        "popular"
+      ],
+      "collocations": [
+        "deeply unpopular",
+        "an unpopular decision",
+        "unpopular with voters"
+      ],
+      "family": [
+        "unpopularity (n)",
+        "popular (adj)"
+      ],
+      "band": 5,
+      "note": "Use 'unpopular with' a group ('unpopular with drivers'); 'unpopular for' introduces the reason ('unpopular for its high cost'). 'Deeply' and 'highly' are natural intensifiers that sound more precise than 'very'.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "free-of-charge",
+      "term": "free of charge",
+      "pos": "phrase",
+      "definition": "without any payment",
+      "example": "In my city, museums are free of charge on the first Sunday of every month, and they're always packed.",
+      "synonyms": [
+        "free",
+        "at no cost"
+      ],
+      "collocations": [
+        "provided free of charge",
+        "available free of charge",
+        "completely free of charge"
+      ],
+      "band": 5,
+      "note": "Say 'free of charge' or 'for free', but do not mix them ('for free of charge' is wrong). It usually comes at the end of the clause, after the verb or noun it describes: 'Treatment is provided free of charge.'",
+      "tags": [
+        "public-services"
+      ]
+    },
+    {
+      "id": "taxation",
+      "term": "taxation",
+      "pos": "noun",
+      "ipa": "/tækˈseɪʃn/",
+      "definition": "the system by which a government takes money from people and businesses to pay for public spending; also the money taken in this way",
+      "example": "A fair system of taxation should ask more of those who can afford it without discouraging people from working hard.",
+      "synonyms": [
+        "tax"
+      ],
+      "collocations": [
+        "high levels of taxation",
+        "progressive taxation",
+        "a system of taxation"
+      ],
+      "family": [
+        "tax (n, v)",
+        "taxable (adj)",
+        "taxpayer (n)"
+      ],
+      "band": 6,
+      "register": "formal",
+      "note": "Uncountable and more formal than 'tax'. Use 'taxation' for the system in general ('the level of taxation') and 'a tax' or 'taxes' for particular charges ('a tax on fuel').",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "income-tax",
+      "term": "income tax",
+      "pos": "noun",
+      "definition": "money that people must pay to the government as a share of what they earn from work or investments",
+      "example": "Cutting income tax may put more money in workers' pockets, but the government then has to find that revenue somewhere else.",
+      "collocations": [
+        "pay income tax",
+        "raise / cut income tax",
+        "income tax rates"
+      ],
+      "band": 6,
+      "note": "Usually used without an article: 'pay income tax', not 'pay an income tax'. It is taken from what you earn, whereas a sales tax or VAT is added to the price of things you buy.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "welfare-state",
+      "term": "welfare state",
+      "pos": "noun",
+      "definition": "a system in which the government takes responsibility for people's basic needs, for example by providing healthcare, pensions and money for those who are unemployed",
+      "example": "Defenders of the welfare state argue that no one should fall into poverty simply because they become ill or lose their job.",
+      "collocations": [
+        "build a welfare state",
+        "a generous welfare state",
+        "the cost of the welfare state"
+      ],
+      "band": 6,
+      "note": "Usually used with 'the', and it refers to the whole system. For the money individuals receive, say 'benefits' or 'welfare payments'. In American English, 'welfare' on its own often means money given to people on low incomes.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "benefits",
+      "term": "benefits",
+      "pos": "noun",
+      "ipa": "/ˈbenɪfɪts/",
+      "definition": "money that the government pays regularly to people who are unemployed, ill, disabled or on a low income",
+      "example": "Many people who are entitled to benefits never claim them, either because the forms are too complicated or because they feel embarrassed.",
+      "synonyms": [
+        "welfare payments",
+        "social security"
+      ],
+      "collocations": [
+        "claim benefits",
+        "be on benefits",
+        "housing benefit"
+      ],
+      "family": [
+        "beneficiary (n)",
+        "benefit (v)"
+      ],
+      "band": 6,
+      "note": "In this sense it is usually plural ('live on benefits'), but named types are often singular and uncountable: 'unemployment benefit', 'child benefit'. Do not confuse it with 'a benefit' meaning an advantage.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "public-sector",
+      "term": "public sector",
+      "pos": "noun",
+      "definition": "the part of a country's economy that is owned or run by the government, including state schools, public hospitals and government offices",
+      "example": "Nurses and teachers make up a large part of the public sector, so a freeze on public sector pay affects millions of households.",
+      "antonyms": [
+        "private sector"
+      ],
+      "collocations": [
+        "public sector workers",
+        "public sector pay",
+        "work in the public sector"
+      ],
+      "band": 6,
+      "note": "Used with 'the': 'jobs in the public sector'. Before another noun it works like an adjective: 'public sector pay', 'public sector reform'.",
+      "tags": [
+        "public-services"
+      ]
+    },
+    {
+      "id": "national-debt",
+      "term": "national debt",
+      "pos": "noun",
+      "definition": "the total amount of money that a country's government has borrowed and still owes",
+      "example": "Borrowing to build schools may be justified, but a rising national debt means future generations will be left paying the interest.",
+      "synonyms": [
+        "public debt",
+        "government debt"
+      ],
+      "collocations": [
+        "reduce the national debt",
+        "a soaring national debt",
+        "the national debt stands at"
+      ],
+      "band": 6,
+      "note": "Do not confuse it with a 'budget deficit': the deficit is the gap between what a government spends and what it receives in one year, while the national debt is the total built up over many years.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "spending-cuts",
+      "term": "spending cuts",
+      "pos": "noun",
+      "definition": "decisions to reduce the money that a government or organisation pays out for services and projects",
+      "example": "If spending cuts are unavoidable, they should fall on administration rather than on frontline services such as nursing.",
+      "synonyms": [
+        "budget cuts"
+      ],
+      "collocations": [
+        "make spending cuts",
+        "deep spending cuts",
+        "spending cuts to welfare"
+      ],
+      "band": 6,
+      "note": "Use 'cuts to' or 'cuts in' a service: 'cuts to libraries'. The verb 'cut' keeps the same form in the past: 'spending was cut by 5%', never 'cutted'.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "initiative",
+      "term": "initiative",
+      "pos": "noun",
+      "ipa": "/ɪˈnɪʃətɪv/",
+      "definition": "a new plan or action, often by a government or organisation, intended to solve a problem or improve a situation",
+      "example": "A recent government initiative offers free first-aid courses to anyone over sixteen, and I think it's a brilliant way to make communities safer.",
+      "synonyms": [
+        "scheme",
+        "programme"
+      ],
+      "collocations": [
+        "launch an initiative",
+        "a government initiative",
+        "a new initiative to"
+      ],
+      "family": [
+        "initiate (v)"
+      ],
+      "band": 6,
+      "note": "Followed by 'to' + verb ('an initiative to reduce waste') or 'on' a topic. 'Take the initiative' is a different meaning: to act before others do. Watch the spelling: initiative, not 'initative'.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "corruption",
+      "term": "corruption",
+      "pos": "noun",
+      "ipa": "/kəˈrʌpʃn/",
+      "definition": "dishonest or illegal behaviour by people in power, for example accepting money in return for favours",
+      "example": "Where corruption is widespread, tax revenue often ends up in private bank accounts instead of paying for roads and clinics.",
+      "collocations": [
+        "tackle corruption",
+        "widespread corruption",
+        "allegations of corruption"
+      ],
+      "family": [
+        "corrupt (adj, v)",
+        "corruptible (adj)"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'there is a lot of corruption', not 'many corruptions'. 'Corrupt' is both the adjective ('a corrupt official') and the verb ('power can corrupt people').",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "civil-servant",
+      "term": "civil servant",
+      "pos": "noun",
+      "definition": "a person who works for a government department, rather than being an elected politician",
+      "example": "Ministers come and go, but experienced civil servants provide continuity and expert advice whichever party is in power.",
+      "synonyms": [
+        "government official",
+        "public servant"
+      ],
+      "collocations": [
+        "a senior civil servant",
+        "work as a civil servant",
+        "ministers and civil servants"
+      ],
+      "family": [
+        "the civil service (n)"
+      ],
+      "band": 6,
+      "note": "Civil servants are employed, not elected, and are expected to stay politically neutral. 'The civil service' means all of them together. The word 'servant' here has no negative meaning.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "the-authorities",
+      "term": "the authorities",
+      "pos": "noun",
+      "definition": "the people or organisations that have official power to make decisions and enforce rules in a particular area",
+      "example": "When the river flooded last spring, the authorities were criticised for taking three days to open emergency shelters.",
+      "synonyms": [
+        "officials"
+      ],
+      "collocations": [
+        "report something to the authorities",
+        "the local authorities",
+        "health authorities"
+      ],
+      "family": [
+        "authority (n)",
+        "authorise (v)",
+        "authoritative (adj)"
+      ],
+      "band": 6,
+      "note": "In this meaning it is plural and used with 'the': 'the authorities have closed the road'. 'A local authority' is one council in British English, and uncountable 'authority' means power: 'have the authority to act'.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "value-for-money",
+      "term": "value for money",
+      "pos": "noun",
+      "definition": "the quality of being worth what it costs; used to judge whether money has been spent well",
+      "example": "I don't mind paying higher taxes as long as we get value for money, you know, decent public transport and parks that are actually looked after.",
+      "synonyms": [
+        "cost-effectiveness"
+      ],
+      "collocations": [
+        "good value for money",
+        "offer value for money",
+        "ensure value for money"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'good value for money', not 'a good value for money'. Something can also simply be 'good value': 'The new bus pass is good value.'",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "policymaker",
+      "term": "policymaker",
+      "pos": "noun",
+      "ipa": "/ˈpɒləsimeɪkə(r)/",
+      "definition": "a person, usually in government, who decides what plans and rules a country or organisation will follow",
+      "example": "Policymakers often focus on what will win votes next year rather than on problems that will take decades to solve.",
+      "synonyms": [
+        "decision-maker"
+      ],
+      "collocations": [
+        "advise policymakers",
+        "urge policymakers to",
+        "senior policymakers"
+      ],
+      "family": [
+        "policy (n)",
+        "policymaking (n)"
+      ],
+      "band": 6,
+      "note": "Written as one word or as 'policy-maker'; both are accepted, but be consistent. It is a useful way to avoid repeating 'the government' in a Task 2 essay.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "national-service",
+      "term": "national service",
+      "pos": "noun",
+      "definition": "a fixed period, often a year or more, that young adults are required by law to spend in the armed forces or, in some countries, doing community work",
+      "example": "Some people believe a year of national service would teach teenagers discipline, while others argue that forcing young adults into the army wastes their talents.",
+      "synonyms": [
+        "military service"
+      ],
+      "collocations": [
+        "do national service",
+        "compulsory national service",
+        "bring back national service"
+      ],
+      "band": 6,
+      "note": "Usually uncountable with 'do': 'He did his national service at eighteen.' 'Conscription' is the more formal word for the system of making people join the armed forces.",
+      "tags": [
+        "civic-responsibility"
+      ]
+    },
+    {
+      "id": "bring-in",
+      "term": "bring in",
+      "pos": "phrasal verb",
+      "definition": "to introduce a new law, rule or system",
+      "example": "Apparently the government is planning to bring in a ban on smoking in cars carrying children, and honestly, I can't see many people objecting.",
+      "synonyms": [
+        "introduce"
+      ],
+      "antonyms": [
+        "abolish",
+        "scrap"
+      ],
+      "collocations": [
+        "bring in a law",
+        "bring in new rules",
+        "bring in a tax on"
+      ],
+      "band": 6,
+      "note": "Separable: 'bring in a ban' or 'bring a ban in', but a pronoun must go in the middle: 'bring it in'. It is less formal than 'introduce', so it suits Speaking better than a formal essay.",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "tax",
+      "term": "tax",
+      "pos": "verb",
+      "ipa": "/tæks/",
+      "definition": "to make people or businesses pay money to the government, based on what they earn, buy or own",
+      "example": "Unhealthy foods could be taxed more heavily, with the money raised going straight into school sports programmes.",
+      "collocations": [
+        "tax something heavily",
+        "be taxed at 20%",
+        "tax the rich"
+      ],
+      "family": [
+        "tax (n)",
+        "taxation (n)",
+        "taxable (adj)"
+      ],
+      "band": 6,
+      "note": "Often passive: 'Petrol is taxed heavily.' Be careful with 'taxing': as an adjective it usually means 'difficult and tiring' ('a taxing job'). You 'pay tax on' something, not 'pay tax for' it.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "claim",
+      "term": "claim",
+      "pos": "verb",
+      "ipa": "/kleɪm/",
+      "definition": "to ask officially for money that you have a right to, for example from the government",
+      "example": "Anyone who loses their job can claim unemployment benefit, although the application process can take several weeks.",
+      "synonyms": [
+        "apply for"
+      ],
+      "collocations": [
+        "claim benefits",
+        "be entitled to claim",
+        "claim back tax"
+      ],
+      "family": [
+        "claim (n)",
+        "claimant (n)"
+      ],
+      "band": 6,
+      "note": "In this sense 'claim' means 'ask for something you are owed', not 'say that something is true'. A person who receives benefits is a 'claimant', and 'claim back' means to get money returned.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "step-in",
+      "term": "step in",
+      "pos": "phrasal verb",
+      "definition": "to become involved in a difficult situation in order to help solve it",
+      "example": "When food prices shot up, I think the government was right to step in and help families who were really struggling.",
+      "synonyms": [
+        "intervene"
+      ],
+      "collocations": [
+        "the state should step in",
+        "step in to help",
+        "be forced to step in"
+      ],
+      "band": 6,
+      "note": "It has no object: 'the government stepped in', not 'stepped in the problem'. Add 'to' + verb for the purpose: 'step in to protect workers'. 'Intervene' is the formal equivalent for essays.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "pass",
+      "term": "pass",
+      "pos": "verb",
+      "ipa": "/pɑːs/",
+      "definition": "(of a parliament or other law-making body) to officially approve a new law or proposal by voting for it",
+      "example": "Once the new accessibility law was passed, every public building had to provide ramps and lifts for wheelchair users.",
+      "synonyms": [
+        "approve",
+        "adopt"
+      ],
+      "antonyms": [
+        "reject",
+        "vote down"
+      ],
+      "collocations": [
+        "pass a law",
+        "pass legislation",
+        "be passed by parliament"
+      ],
+      "family": [
+        "passage (n)"
+      ],
+      "band": 6,
+      "note": "Learners know 'pass an exam', but this sense is about approving laws. A government 'proposes' or 'introduces' a law, parliament 'passes' it, and the police or courts 'enforce' it. The formal noun is 'the passage of a law'.",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "campaign-for",
+      "term": "campaign for",
+      "pos": "phrasal verb",
+      "definition": "to work in an organised way over a period of time to achieve a social or political change",
+      "example": "Local parents campaigned for a safe crossing outside the primary school, and after two years of petitions and meetings they finally got one.",
+      "synonyms": [
+        "push for",
+        "fight for"
+      ],
+      "antonyms": [
+        "campaign against"
+      ],
+      "collocations": [
+        "campaign for change",
+        "campaign for better conditions",
+        "campaign against cuts"
+      ],
+      "family": [
+        "campaign (n)",
+        "campaigner (n)"
+      ],
+      "band": 6,
+      "note": "You campaign 'for' what you want and 'against' what you oppose; it does not take a direct object ('campaign a new law' is wrong). The 'g' is silent: /kæmˈpeɪn/.",
+      "tags": [
+        "civic-responsibility"
+      ]
+    },
+    {
+      "id": "abolish",
+      "term": "abolish",
+      "pos": "verb",
+      "ipa": "/əˈbɒlɪʃ/",
+      "definition": "to officially end a law, system or practice",
+      "example": "Abolishing university tuition fees would be expensive, but supporters argue that a well-educated population benefits everyone, not just graduates.",
+      "synonyms": [
+        "do away with",
+        "scrap"
+      ],
+      "antonyms": [
+        "introduce",
+        "establish"
+      ],
+      "collocations": [
+        "abolish a tax",
+        "abolish tuition fees",
+        "be abolished altogether"
+      ],
+      "family": [
+        "abolition (n)"
+      ],
+      "band": 6,
+      "note": "Used for laws, systems and customs, not for single events: 'abolish a tax', but 'cancel a meeting'. The usual noun is 'abolition'; 'abolishment' is rare.",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "state-funded",
+      "term": "state-funded",
+      "pos": "adjective",
+      "definition": "paid for by the government, using money from taxes",
+      "example": "Even in countries with excellent state-funded hospitals, some wealthier patients still choose to pay for private treatment.",
+      "synonyms": [
+        "publicly funded",
+        "government-funded"
+      ],
+      "antonyms": [
+        "privately funded"
+      ],
+      "collocations": [
+        "state-funded schools",
+        "state-funded healthcare",
+        "fully state-funded"
+      ],
+      "band": 6,
+      "note": "Use a hyphen before a noun: 'a state-funded nursery'. Here 'the state' means the government as a whole, not one region of a country.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "low-income",
+      "term": "low-income",
+      "pos": "adjective",
+      "definition": "earning or receiving relatively little money",
+      "example": "According to the survey, low-income households spent almost twice as large a share of their budget on food as high-income households did.",
+      "synonyms": [
+        "poorer",
+        "less well-off"
+      ],
+      "antonyms": [
+        "high-income",
+        "well-off"
+      ],
+      "collocations": [
+        "low-income families",
+        "low-income households",
+        "people on low incomes"
+      ],
+      "band": 6,
+      "note": "Hyphenated before a noun ('low-income families'). After a verb, the phrase 'on a low income' sounds more natural: 'families on a low income'.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "inefficient",
+      "term": "inefficient",
+      "pos": "adjective",
+      "ipa": "/ˌɪnɪˈfɪʃnt/",
+      "definition": "wasting time, money or energy, and not producing good results for the effort or cost involved",
+      "example": "Opponents of state-run services claim they are slow and inefficient, but private companies can be just as wasteful when nobody checks their work.",
+      "synonyms": [
+        "wasteful"
+      ],
+      "antonyms": [
+        "efficient"
+      ],
+      "collocations": [
+        "highly inefficient",
+        "an inefficient system",
+        "bureaucratic and inefficient"
+      ],
+      "family": [
+        "inefficiency (n)",
+        "inefficiently (adv)"
+      ],
+      "band": 6,
+      "note": "Do not confuse it with 'ineffective': an inefficient service works but wastes resources, while an ineffective one does not achieve its aim at all.",
+      "tags": [
+        "public-services"
+      ]
+    },
+    {
+      "id": "universal",
+      "term": "universal",
+      "pos": "adjective",
+      "ipa": "/ˌjuːnɪˈvɜːsl/",
+      "definition": "available to or including everyone in a society, rather than only certain groups",
+      "example": "Universal healthcare means that a cleaner and a company director receive the same treatment for the same illness.",
+      "antonyms": [
+        "targeted",
+        "means-tested"
+      ],
+      "collocations": [
+        "universal healthcare",
+        "universal access to",
+        "universal free school meals"
+      ],
+      "family": [
+        "universally (adv)",
+        "universality (n)"
+      ],
+      "band": 6,
+      "note": "It begins with a /j/ sound, so use 'a', not 'an': 'a universal right'. In policy debates it is often contrasted with 'targeted' or 'means-tested' support, which goes only to those who qualify.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "elected",
+      "term": "elected",
+      "pos": "adjective",
+      "ipa": "/ɪˈlektɪd/",
+      "definition": "chosen by the votes of the people, for example to serve in a parliament or on a council",
+      "example": "Decisions about local schools should be made by elected representatives who can be voted out, not by officials whom nobody has ever heard of.",
+      "antonyms": [
+        "unelected",
+        "appointed"
+      ],
+      "collocations": [
+        "elected representatives",
+        "democratically elected",
+        "newly elected"
+      ],
+      "family": [
+        "elect (v)",
+        "election (n)",
+        "electorate (n)",
+        "electoral (adj)"
+      ],
+      "band": 6,
+      "note": "Usually placed before the noun ('elected officials'), often with an adverb: 'democratically elected', 'newly elected'. Its opposite 'unelected' is often used critically: 'unelected officials'.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "affordable",
+      "term": "affordable",
+      "pos": "adjective",
+      "ipa": "/əˈfɔːdəbl/",
+      "definition": "cheap enough for people on ordinary incomes to be able to pay for",
+      "example": "The government's priority should be making childcare affordable, since many parents spend more on nursery fees than on rent.",
+      "synonyms": [
+        "reasonably priced",
+        "inexpensive"
+      ],
+      "antonyms": [
+        "unaffordable"
+      ],
+      "collocations": [
+        "affordable childcare",
+        "affordable housing",
+        "make something more affordable"
+      ],
+      "family": [
+        "afford (v)",
+        "affordability (n)",
+        "unaffordable (adj)"
+      ],
+      "band": 6,
+      "note": "'Affordable' is positive and neutral, whereas 'cheap' can suggest low quality. The verb 'afford' usually comes with 'can' or 'be able to': 'many families cannot afford it'.",
+      "tags": [
+        "public-services"
+      ]
+    },
+    {
+      "id": "transparent",
+      "term": "transparent",
+      "pos": "adjective",
+      "ipa": "/trænsˈpærənt/",
+      "definition": "(of an organisation or process) open and honest, so that people can see how decisions are made and how money is spent",
+      "example": "Making public spending fully transparent would help citizens to spot waste and to hold politicians to account.",
+      "synonyms": [
+        "open"
+      ],
+      "antonyms": [
+        "secretive",
+        "opaque"
+      ],
+      "collocations": [
+        "fully transparent",
+        "a transparent process",
+        "transparent decision-making"
+      ],
+      "family": [
+        "transparency (n)",
+        "transparently (adv)"
+      ],
+      "band": 6,
+      "note": "Its literal meaning is 'see-through', as in transparent glass; in politics it means open about information. The noun is very useful in essays: 'greater transparency in government'.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "by-law",
+      "term": "by law",
+      "pos": "phrase",
+      "definition": "because a law says so",
+      "example": "If large companies were required by law to publish how much tax they pay, it would be much harder for them to hide their profits abroad.",
+      "synonyms": [
+        "legally"
+      ],
+      "collocations": [
+        "required by law",
+        "forbidden by law",
+        "protected by law"
+      ],
+      "band": 6,
+      "note": "No article: 'by law', not 'by the law'. It usually follows a passive verb: 'be required / forbidden / protected by law'. Do not confuse it with 'bylaw', a local rule made by a council.",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "pay-your-fair-share",
+      "term": "pay your fair share",
+      "pos": "phrase",
+      "definition": "to contribute the amount of money, usually tax, that is reasonable given what you earn or own",
+      "example": "Most people don't mind paying tax, but they get really annoyed when huge companies don't pay their fair share.",
+      "collocations": [
+        "pay their fair share of tax",
+        "make sure everyone pays their fair share",
+        "more than their fair share"
+      ],
+      "band": 6,
+      "note": "Change 'your' to match the subject: 'companies must pay their fair share', 'I pay my fair share'. 'More than your fair share' means more than is reasonable.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "red-tape",
+      "term": "red tape",
+      "pos": "noun",
+      "ipa": "/ˌred ˈteɪp/",
+      "definition": "official rules and paperwork that seem unnecessary and slow things down",
+      "example": "Small business owners frequently complain that red tape takes up hours they could be spending on their customers.",
+      "synonyms": [
+        "bureaucracy",
+        "paperwork"
+      ],
+      "collocations": [
+        "cut red tape",
+        "endless red tape",
+        "tied up in red tape"
+      ],
+      "band": 7,
+      "note": "Uncountable and always negative: 'too much red tape', not 'red tapes'. It is idiomatic but fine in Task 2; 'bureaucracy' is the more neutral alternative, and its adjective is 'bureaucratic'.",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "accountability",
+      "term": "accountability",
+      "pos": "noun",
+      "ipa": "/əˌkaʊntəˈbɪləti/",
+      "definition": "the fact of having to explain your decisions and actions to others and accept responsibility if things go wrong",
+      "example": "Without proper accountability, there is little to stop officials from wasting public money on projects that benefit only themselves.",
+      "collocations": [
+        "greater accountability",
+        "public accountability",
+        "a lack of accountability"
+      ],
+      "family": [
+        "accountable (adj)",
+        "account for (phrasal verb)"
+      ],
+      "band": 7,
+      "note": "Uncountable. With the adjective, use 'accountable to' a person and 'accountable for' an action: 'Politicians are accountable to voters for their decisions.' A related verb phrase is 'hold someone to account'.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "tax-evasion",
+      "term": "tax evasion",
+      "pos": "noun",
+      "definition": "the crime of illegally paying less to the government than the law requires, for example by hiding income",
+      "example": "Tax evasion costs governments billions every year, money that could otherwise pay for teachers and nurses.",
+      "collocations": [
+        "crack down on tax evasion",
+        "be accused of tax evasion",
+        "widespread tax evasion"
+      ],
+      "family": [
+        "evade (v)",
+        "tax evader (n)"
+      ],
+      "band": 7,
+      "note": "Tax evasion is illegal. 'Tax avoidance' means using legal methods, such as loopholes, to pay less; it may be seen as unfair, but it is not a crime. Mixing the two up changes your meaning completely.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "loophole",
+      "term": "loophole",
+      "pos": "noun",
+      "ipa": "/ˈluːphəʊl/",
+      "definition": "a small mistake or gap in a law or rule that lets people avoid doing what the law intends",
+      "example": "Wealthy individuals can afford advisers who exploit every loophole, which is why simpler tax rules are often fairer ones.",
+      "synonyms": [
+        "gap"
+      ],
+      "collocations": [
+        "close a loophole",
+        "exploit a loophole",
+        "a legal loophole"
+      ],
+      "band": 7,
+      "note": "Governments 'close' or 'plug' loopholes, and people 'exploit' or 'use' them. Say 'a loophole in the law', not 'a loophole of the law'.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "tax-break",
+      "term": "tax break",
+      "pos": "noun",
+      "definition": "a reduction in the amount someone must pay to the government, offered to encourage a particular activity",
+      "example": "Offering tax breaks to firms that train young apprentices could cut youth unemployment without much direct government spending.",
+      "synonyms": [
+        "tax relief",
+        "tax incentive"
+      ],
+      "collocations": [
+        "offer tax breaks",
+        "a tax break for",
+        "generous tax breaks"
+      ],
+      "band": 7,
+      "note": "Countable and slightly informal; 'tax relief' (uncountable) or 'tax incentive' sounds more formal in an essay. A tax break is a deliberate policy, unlike a loophole, which is a weakness in the rules.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "universal-basic-income",
+      "term": "universal basic income",
+      "pos": "noun",
+      "definition": "a regular sum of money paid by the government to every adult, whether or not they work, with no conditions attached",
+      "example": "Supporters of a universal basic income argue that it would protect workers whose jobs are taken over by machines.",
+      "synonyms": [
+        "basic income",
+        "citizen's income"
+      ],
+      "collocations": [
+        "introduce a universal basic income",
+        "trial a universal basic income",
+        "a universal basic income scheme"
+      ],
+      "band": 7,
+      "note": "Often shortened to UBI once you have written it in full. Do not confuse it with the 'minimum wage', which is the lowest hourly pay an employer is legally allowed to offer; a UBI is paid by the state, whether or not you work.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "state-intervention",
+      "term": "state intervention",
+      "pos": "noun",
+      "definition": "action taken by the government to influence or control what happens, for example in the economy or in a particular industry",
+      "example": "Free-market supporters warn that too much state intervention discourages businesses from investing and creating jobs.",
+      "synonyms": [
+        "government intervention"
+      ],
+      "antonyms": [
+        "non-intervention"
+      ],
+      "collocations": [
+        "call for state intervention",
+        "a degree of state intervention",
+        "state intervention in the economy"
+      ],
+      "family": [
+        "intervene (v)",
+        "interventionist (adj)"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Use 'intervention in' an area: 'intervention in the housing market'. In speaking, the phrasal verb 'step in' is a natural, less formal alternative.",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "voter-turnout",
+      "term": "voter turnout",
+      "pos": "noun",
+      "definition": "the percentage of people with the right to take part in an election who actually do so",
+      "example": "Voter turnout among 18- to 24-year-olds fell steadily over the period, from 61% in 2000 to just 43% in 2020.",
+      "synonyms": [
+        "turnout",
+        "participation"
+      ],
+      "collocations": [
+        "low voter turnout",
+        "boost voter turnout",
+        "a record voter turnout"
+      ],
+      "band": 7,
+      "note": "Often just 'turnout'. It is a single figure, so say 'turnout was low' (not 'few') and 'turnout fell to 43%'.",
+      "tags": [
+        "civic-responsibility"
+      ]
+    },
+    {
+      "id": "handout",
+      "term": "handout",
+      "pos": "noun",
+      "ipa": "/ˈhændaʊt/",
+      "definition": "money or goods given free, often used critically to suggest that this creates dependence rather than solving a problem",
+      "example": "Rather than relying on government handouts, struggling farmers need fair prices and better access to markets.",
+      "collocations": [
+        "government handouts",
+        "rely on handouts",
+        "cash handouts"
+      ],
+      "family": [
+        "hand out (phrasal verb)"
+      ],
+      "band": 7,
+      "note": "Often critical in tone; use the neutral 'grant', 'payment' or 'support' if you do not want to sound negative. In a classroom, a 'handout' is also a printed sheet given to students.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "slash",
+      "term": "slash",
+      "pos": "verb",
+      "ipa": "/slæʃ/",
+      "definition": "to reduce an amount of money, a price or a service by a large amount",
+      "example": "When the library budget was slashed, opening hours were cut from six days a week to just three.",
+      "synonyms": [
+        "cut drastically",
+        "reduce sharply"
+      ],
+      "collocations": [
+        "slash budgets",
+        "slash spending",
+        "slash something by half"
+      ],
+      "band": 7,
+      "note": "Stronger than 'cut': it suggests a sudden, dramatic reduction, so avoid it for small changes. It is common in journalism; in a Task 1 report, 'fell sharply' is usually more neutral.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "privatise",
+      "term": "privatise",
+      "pos": "verb",
+      "ipa": "/ˈpraɪvətaɪz/",
+      "definition": "to sell a business or service owned by the government to private companies",
+      "example": "Privatising the railways might improve efficiency, but opponents fear that fares would rise and quieter lines would close.",
+      "antonyms": [
+        "nationalise"
+      ],
+      "collocations": [
+        "privatise a service",
+        "fully privatised",
+        "plans to privatise"
+      ],
+      "family": [
+        "privatisation (n)",
+        "private (adj)"
+      ],
+      "band": 7,
+      "note": "This is the British spelling; American English uses a 'z'. Either is accepted in IELTS, but use one spelling consistently. The opposite process, when the state takes ownership, is 'nationalisation'.",
+      "tags": [
+        "public-services"
+      ]
+    },
+    {
+      "id": "lobby",
+      "term": "lobby",
+      "pos": "verb",
+      "ipa": "/ˈlɒbi/",
+      "definition": "to try to persuade politicians or officials to support or change a law or decision",
+      "example": "Large corporations can afford to lobby governments for lower taxes, which gives them far more influence than ordinary voters.",
+      "synonyms": [
+        "put pressure on"
+      ],
+      "collocations": [
+        "lobby the government",
+        "lobby for / against",
+        "lobby hard"
+      ],
+      "family": [
+        "lobby (n)",
+        "lobbyist (n)",
+        "lobbying (n)"
+      ],
+      "band": 7,
+      "note": "The people you try to persuade are the object ('lobby ministers'), then 'for' or 'against' the aim: 'lobby the council for a new park'. 'Lobbying' often suggests powerful business interests, while 'campaigning' suggests ordinary citizens.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "comply-with",
+      "term": "comply with",
+      "pos": "phrasal verb",
+      "definition": "to obey a rule, law or official request",
+      "example": "Restaurants that fail to comply with hygiene regulations can be fined or even closed down.",
+      "synonyms": [
+        "obey",
+        "abide by",
+        "adhere to"
+      ],
+      "antonyms": [
+        "breach",
+        "violate"
+      ],
+      "collocations": [
+        "comply with regulations",
+        "fail to comply with",
+        "fully comply with"
+      ],
+      "family": [
+        "compliance (n)",
+        "compliant (adj)"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Always 'comply with', not 'comply to' or 'comply the rules'. It is formal; in speaking, 'follow the rules' sounds more natural. The past form is 'complied'.",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "mismanage",
+      "term": "mismanage",
+      "pos": "verb",
+      "ipa": "/ˌmɪsˈmænɪdʒ/",
+      "definition": "to organise or control something badly, especially money or a project",
+      "example": "A few badly mismanaged projects can quickly destroy public faith in the government's ability to spend money wisely.",
+      "synonyms": [
+        "mishandle"
+      ],
+      "collocations": [
+        "mismanage public funds",
+        "badly mismanaged",
+        "be accused of mismanaging"
+      ],
+      "family": [
+        "mismanagement (n)"
+      ],
+      "band": 7,
+      "note": "Often passive: 'the project was mismanaged'. The noun is useful in essays: 'financial mismanagement', 'years of mismanagement'.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "opt-out",
+      "term": "opt out",
+      "pos": "phrasal verb",
+      "definition": "to choose not to take part in a system or arrangement",
+      "example": "Under the new scheme, all employees are automatically enrolled in a workplace pension, though they can opt out if they wish.",
+      "synonyms": [
+        "withdraw"
+      ],
+      "antonyms": [
+        "opt in"
+      ],
+      "collocations": [
+        "opt out of a scheme",
+        "the right to opt out",
+        "choose to opt out"
+      ],
+      "family": [
+        "opt-out (n, adj)",
+        "opt (v)"
+      ],
+      "band": 7,
+      "note": "Use 'opt out of' + noun: 'opt out of the scheme'. The noun and adjective are hyphenated: 'an opt-out system'. Opt-out systems tend to have high participation because most people keep the default.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "bail-out",
+      "term": "bail out",
+      "pos": "phrasal verb",
+      "definition": "to rescue a company, bank or organisation from financial failure by giving it money",
+      "example": "If the state bails out every struggling airline, companies may take bigger risks, knowing that taxpayers will rescue them.",
+      "synonyms": [
+        "rescue"
+      ],
+      "collocations": [
+        "bail out a failing company",
+        "be bailed out by taxpayers",
+        "refuse to bail out"
+      ],
+      "family": [
+        "bailout (n)"
+      ],
+      "band": 7,
+      "note": "Separable: 'bail the company out'. The noun is written 'bailout' or 'bail-out'. In a legal context, 'bail someone out' means paying money so that they can leave prison before their trial.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "scale-back",
+      "term": "scale back",
+      "pos": "phrasal verb",
+      "definition": "to reduce the size, amount or extent of something, such as a plan or a service",
+      "example": "Faced with falling tax revenue, ministers have had to scale back plans to extend free school meals to every primary pupil.",
+      "synonyms": [
+        "cut back",
+        "scale down"
+      ],
+      "antonyms": [
+        "expand",
+        "scale up"
+      ],
+      "collocations": [
+        "scale back plans",
+        "scale back spending",
+        "be scaled back significantly"
+      ],
+      "band": 7,
+      "note": "Separable: 'scale back the project' or 'scale it back'. It suggests a careful, partial reduction, so it is softer than 'slash'.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "mandatory",
+      "term": "mandatory",
+      "pos": "adjective",
+      "ipa": "/ˈmændətəri/",
+      "definition": "required by a law or rule, so that people have no choice",
+      "example": "The government is considering making cycle helmets mandatory for under-sixteens, although critics argue that this might put families off cycling altogether.",
+      "synonyms": [
+        "compulsory",
+        "obligatory"
+      ],
+      "antonyms": [
+        "optional",
+        "voluntary"
+      ],
+      "collocations": [
+        "make something mandatory",
+        "mandatory for",
+        "mandatory training"
+      ],
+      "family": [
+        "mandate (n, v)"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Rules and actions are mandatory; people are 'required' or 'obliged' to do them. So say 'Voting is mandatory', not 'Citizens are mandatory to vote'. It is slightly more formal than 'compulsory'.",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "progressive",
+      "term": "progressive",
+      "pos": "adjective",
+      "ipa": "/prəˈɡresɪv/",
+      "definition": "(of a tax) taking a larger percentage of income from people who earn more",
+      "example": "A progressive tax system asks top earners to contribute a larger share, on the principle that the same sum of money matters far less to a millionaire than to a shop assistant.",
+      "antonyms": [
+        "regressive",
+        "flat"
+      ],
+      "collocations": [
+        "progressive taxation",
+        "a progressive tax system",
+        "highly progressive"
+      ],
+      "family": [
+        "progressively (adv)",
+        "progress (n, v)"
+      ],
+      "band": 7,
+      "note": "In tax it is a technical term, not praise: the rate rises with income. In politics it can also mean 'supporting social change', so make the meaning clear. A tax that takes a bigger share from poorer people is 'regressive'.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "heavy-handed",
+      "term": "heavy-handed",
+      "pos": "adjective",
+      "ipa": "/ˌhevi ˈhændɪd/",
+      "definition": "using too much force or control, without enough care or sensitivity",
+      "example": "Fining people for every small mistake on their tax return would be heavy-handed; most errors are honest ones that a simple letter could put right.",
+      "synonyms": [
+        "overzealous"
+      ],
+      "antonyms": [
+        "light-touch"
+      ],
+      "collocations": [
+        "heavy-handed regulation",
+        "a heavy-handed approach",
+        "heavy-handed policing"
+      ],
+      "band": 7,
+      "note": "Always critical. 'Draconian' is stronger and suggests extremely harsh laws. The opposite for regulation is 'light-touch': 'light-touch regulation lets businesses decide for themselves'.",
+      "tags": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "short-sighted",
+      "term": "short-sighted",
+      "pos": "adjective",
+      "ipa": "/ˌʃɔːt ˈsaɪtɪd/",
+      "definition": "not considering what will happen in the future; focusing only on immediate results",
+      "example": "Cutting funding for preventive healthcare is short-sighted, because treating serious illnesses later costs far more.",
+      "synonyms": [
+        "myopic"
+      ],
+      "antonyms": [
+        "far-sighted",
+        "forward-looking"
+      ],
+      "collocations": [
+        "a short-sighted policy",
+        "a short-sighted decision",
+        "incredibly short-sighted"
+      ],
+      "family": [
+        "short-sightedness (n)"
+      ],
+      "band": 7,
+      "note": "It also has a literal meaning: unable to see distant things clearly. In essays it is a strong way to criticise a policy: 'It would be short-sighted to ...'.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "overstretched",
+      "term": "overstretched",
+      "pos": "adjective",
+      "ipa": "/ˌəʊvəˈstretʃt/",
+      "definition": "having too much work to do and not enough money, staff or equipment to do it well",
+      "example": "Emergency departments are so overstretched in winter that some patients wait for hours before a doctor can see them.",
+      "synonyms": [
+        "overburdened",
+        "stretched to the limit"
+      ],
+      "collocations": [
+        "overstretched public services",
+        "an overstretched health service",
+        "overstretched staff"
+      ],
+      "family": [
+        "overstretch (v)"
+      ],
+      "band": 7,
+      "note": "One word, with no hyphen. 'Stretched' on its own is a little milder: 'Our budget is quite stretched this year.'",
+      "tags": [
+        "public-services"
+      ]
+    },
+    {
+      "id": "in-the-public-interest",
+      "term": "in the public interest",
+      "pos": "phrase",
+      "definition": "helpful or good for people in general, rather than for one person or group",
+      "example": "Publishing the full safety report on the new bridge would clearly be in the public interest, even if it embarrassed a few officials.",
+      "synonyms": [
+        "for the common good",
+        "for the public good"
+      ],
+      "antonyms": [
+        "against the public interest"
+      ],
+      "collocations": [
+        "act in the public interest",
+        "be in the public interest",
+        "it is not in the public interest to"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Do not confuse it with 'of public interest' or 'of interest to the public', which mean that people want to know about something. A celebrity's private life may interest the public without being in the public interest.",
+      "tags": [
+        "governance"
+      ]
+    },
+    {
+      "id": "at-the-taxpayers-expense",
+      "term": "at the taxpayer's expense",
+      "pos": "phrase",
+      "definition": "paid for out of public money that the government has collected from people and businesses",
+      "example": "It is hard to justify officials flying first class at the taxpayer's expense while many schools cannot afford new textbooks.",
+      "synonyms": [
+        "with public money",
+        "at public expense"
+      ],
+      "collocations": [
+        "travel at the taxpayer's expense",
+        "entirely at the taxpayer's expense",
+        "enjoy perks at the taxpayer's expense"
+      ],
+      "band": 7,
+      "note": "The singular 'the taxpayer' stands for all taxpayers here; 'at taxpayers' expense' is also common. The phrase usually suggests criticism that public money is being wasted.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "the-public-purse",
+      "term": "the public purse",
+      "pos": "noun",
+      "definition": "the money that a government has available to spend, collected mainly through taxes",
+      "example": "An ageing population is putting growing pressure on the public purse, as pension and healthcare costs rise year after year.",
+      "synonyms": [
+        "public funds",
+        "public finances"
+      ],
+      "collocations": [
+        "a drain on the public purse",
+        "pressure on the public purse",
+        "cost the public purse"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Always singular and with 'the'. It is a formal, rather journalistic expression, so use it once in an essay for variety rather than repeating it.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "redistribute",
+      "term": "redistribute",
+      "pos": "verb",
+      "ipa": "/ˌriːdɪˈstrɪbjuːt/",
+      "definition": "to share out money, land or power differently, especially by taking it from richer people and giving it to poorer people",
+      "example": "Taxes on very large inheritances are one way of redistributing wealth, so that a child's chances do not depend entirely on their parents' bank balance.",
+      "synonyms": [
+        "reallocate",
+        "share out"
+      ],
+      "collocations": [
+        "redistribute wealth",
+        "redistribute income",
+        "redistribute resources more fairly"
+      ],
+      "family": [
+        "redistribution (n)",
+        "redistributive (adj)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "The pattern is 'redistribute something from one group to another'. The adjective 'redistributive' describes policies with this aim: 'redistributive taxation'.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "levy",
+      "term": "levy",
+      "pos": "verb",
+      "ipa": "/ˈlevi/",
+      "definition": "to officially demand and collect a tax or charge",
+      "example": "Some cities levy a small charge on every night spent in a hotel, using the money to maintain the parks and museums that tourists enjoy.",
+      "synonyms": [
+        "impose",
+        "charge"
+      ],
+      "collocations": [
+        "levy a tax on",
+        "levy a fine",
+        "levy charges"
+      ],
+      "family": [
+        "levy (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "The pattern is 'levy a tax on something or someone'; the past form is 'levied'. As a noun, 'a levy' is a particular tax, often for a special purpose: 'a levy on sugary drinks'.",
+      "tags": [
+        "taxation"
+      ]
+    },
+    {
+      "id": "fiscal",
+      "term": "fiscal",
+      "pos": "adjective",
+      "ipa": "/ˈfɪskl/",
+      "definition": "connected with government money, especially taxes and public spending",
+      "example": "Fiscal discipline matters, but a government that refuses to borrow even for essential infrastructure may simply be storing up problems for the future.",
+      "collocations": [
+        "fiscal policy",
+        "fiscal responsibility",
+        "the fiscal year"
+      ],
+      "family": [
+        "fiscally (adv)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Almost always used before a noun ('fiscal policy'), not after a verb. Do not confuse it with 'financial', which is more general, or 'monetary', which refers to interest rates and the money supply controlled by a central bank.",
+      "tags": [
+        "public-spending"
+      ]
+    },
+    {
+      "id": "means-tested",
+      "term": "means-tested",
+      "pos": "adjective",
+      "definition": "given only to people whose income and savings are below a certain level",
+      "example": "Making student grants means-tested would direct limited funds to those who need them most, although families just above the threshold may lose out.",
+      "antonyms": [
+        "universal"
+      ],
+      "collocations": [
+        "means-tested benefits",
+        "means-tested support",
+        "be means-tested"
+      ],
+      "family": [
+        "means test (n)",
+        "means-test (v)"
+      ],
+      "band": 8,
+      "note": "'Means' here is a plural noun meaning money and resources, as in 'live within your means'. The adjective is hyphenated: 'a means-tested grant'.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "free-at-the-point-of-use",
+      "term": "free at the point of use",
+      "pos": "phrase",
+      "definition": "(of a public service) paid for in advance through taxes, so that people are not charged anything when they actually receive the service",
+      "example": "Healthcare that's free at the point of use isn't really free, of course; we all pay for it through taxes, but nobody gets a bill when they're ill.",
+      "synonyms": [
+        "free at the point of delivery"
+      ],
+      "collocations": [
+        "remain free at the point of use",
+        "healthcare free at the point of use",
+        "keep services free at the point of use"
+      ],
+      "band": 8,
+      "note": "More precise than just calling a service 'free': it shows you understand that the service is still funded through taxes, which makes your argument sound more accurate in an essay.",
+      "tags": [
+        "public-services"
+      ]
+    }
+  ]
+}

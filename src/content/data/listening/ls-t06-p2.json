@@ -1,0 +1,190 @@
+{
+  "kind": "listening",
+  "id": "ls-t06-p2",
+  "test": 6,
+  "part": 2,
+  "title": "Welcome aboard the Silver Heron",
+  "blurb": "A guide welcomes passengers at the start of a five-day river cruise, describes what there is to do at each stop and explains how things work on board.",
+  "topic": "travel",
+  "scenario": "You will hear a tour guide giving a welcome talk to passengers at the start of a river cruise.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hemi Clarke",
+      "role": "Guide on the river cruise boat",
+      "gender": "male",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Kia ora, everyone, and welcome aboard the Silver Heron. My name's Hemi Clarke, and I'll be your guide for the next five days as we make our way down the Merrow River. I know most of you have had a long journey to get here, so I'll try to keep this fairly short. I'll start by running through the places we'll be stopping at, and then I'll go over a few practical things about life on board."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, so our first stop is late this afternoon, at a place called Pellham Mill. Some of you may have an older guidebook that describes a museum there, all about the history of the mill. Unfortunately, that closed a couple of years ago. But the building is now home to a family of basket makers, and they'll show you how they weave the willow that grows along the riverbanks into baskets and even garden chairs. It's well worth seeing, and it doesn't take long."
+    },
+    {
+      "speaker": "A",
+      "text": "Tomorrow morning we tie up at Ashwick, a pretty market town with a little sandy beach just below the bridge. You'll probably see local kids swimming there, but the current is much stronger than it looks, so I'm afraid swimming isn't allowed for our passengers. What I'd recommend instead is getting out of town on two wheels. There's a shop right next to the landing stage that rents out bikes by the hour, and there's a lovely flat track along the old railway line."
+    },
+    {
+      "speaker": "A",
+      "text": "In the afternoon we reach Lindell Island, which is a nature reserve. Hundreds of herons and other water birds nest there at this time of year, so small boats aren't allowed to go round the edge of the island. Sorry, I know a few of you were hoping to paddle round it in a canoe, but that's just not possible. Visitors can't wander about on their own, either. Instead, one of the reserve's wardens will meet us at the jetty and lead us along the trails."
+    },
+    {
+      "speaker": "A",
+      "text": "On Wednesday we spend most of the day at Torrin Falls. Below the falls, the river splits into two channels, and the quieter one is perfect for beginners. The outdoor centre there will give you a canoe and a lifejacket, and one of their instructors goes out with every group. People also ask me whether there's a guide who takes groups up to the top of the falls. There isn't, but the path is very clearly signposted, so you can easily do it on your own."
+    },
+    {
+      "speaker": "A",
+      "text": "Our last stop, on Thursday afternoon, is the old port of Dunmere. Thursday is market day there, and the main square fills up with stalls run by farmers from the surrounding valleys. The cheesemakers in particular are very generous: they're always happy to let you try a bit of everything before you buy. So don't eat too much at lunch that day! Now, Dunmere also has an excellent museum of river transport, but unfortunately it's closed on Thursdays, which is, of course, the day we're there."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, moving on to a few practical matters. First, booking the activities I've just mentioned, like the bike hire and the canoeing. Last season we tried doing this through the company's app, but to be honest, most people found it confusing, so we've gone back to the old way. There's a sheet on the noticeboard outside the dining room, and you just write your name and cabin number on it by six o'clock the evening before. Please don't book by telling me, because I'll almost certainly forget!"
+    },
+    {
+      "speaker": "A",
+      "text": "Now, meals. Breakfast, lunch and dinner are all served in the dining room on the lower deck. Our chef, Marta, is very proud of the fact that nearly everything she cooks is bought from farms and growers along the river, often on the same morning. You don't need to order anything in advance: there's a menu on each table and you choose on the night. And there's always at least one vegetarian main course, so there's no need to tell us about that."
+    },
+    {
+      "speaker": "A",
+      "text": "The upper deck is open from first thing in the morning until eleven at night, so it's a great spot for watching the stars. The floor has a special rubber surface, so it won't get slippery, even after heavy rain. The one thing I must ask is this. There are several low bridges on this river, and as we approach each one, a member of the crew will blow a whistle. When you hear it, everyone on the upper deck has to sit down until we're through."
+    },
+    {
+      "speaker": "A",
+      "text": "As for the internet, the wifi is free, and it works everywhere on the boat, cabins included. The only thing to be aware of is that between Lindell Island and Torrin Falls the river runs through a deep, narrow valley, and there's no signal at all for most of that stretch. So if you've got any important emails to send, try to do it before we set off on Wednesday morning."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, a word about Friday morning, when we arrive in Merrowmouth and say goodbye. On a lot of cruises you're asked to put your suitcases outside your cabin door the night before. Please don't do that here, because the corridors are very narrow and someone could easily trip over them. And there's no need to carry them up to reception yourselves, either. Just leave your bags in your cabin when you go to breakfast, and the crew will collect them and load them onto the coaches for you."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, I think that's everything for now. If you have any questions, I'll be in the lounge for the next half an hour or so. Otherwise, enjoy your first afternoon on the river, and I'll see you all at Pellham Mill."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching",
+      "instructions": "What can passengers do at each of the following stops on the cruise? Choose FIVE answers from the box and write the correct letter, A-G, next to each stop.",
+      "optionsTitle": "Activities",
+      "options": [
+        { "key": "A", "text": "go on a guided walk" },
+        { "key": "B", "text": "taste local produce" },
+        { "key": "C", "text": "hire a bicycle" },
+        { "key": "D", "text": "watch a craft demonstration" },
+        { "key": "E", "text": "go swimming" },
+        { "key": "F", "text": "go canoeing" },
+        { "key": "G", "text": "visit a museum" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Pellham Mill",
+          "answer": ["D"],
+          "explanation": "The basket makers who now use the mill 'will show you how they weave the willow' into baskets and chairs: watching skilled people show how they make something is a craft demonstration (D). The trap is G. Hemi does mention a museum at the mill, but he says 'that closed a couple of years ago', so passengers cannot visit it.",
+          "evidence": "they'll show you how they weave the willow that grows along the riverbanks into baskets and even garden chairs"
+        },
+        {
+          "n": 2,
+          "prompt": "Ashwick",
+          "answer": ["C"],
+          "explanation": "A shop by the landing stage 'rents out bikes by the hour', so passengers can hire a bicycle (C); 'getting out of town on two wheels' points the same way. Swimming (E) is the distractor: local children swim at the beach, but because of the strong current 'swimming isn't allowed for our passengers'.",
+          "evidence": "There's a shop right next to the landing stage that rents out bikes by the hour"
+        },
+        {
+          "n": 3,
+          "prompt": "Lindell Island",
+          "answer": ["A"],
+          "explanation": "Visitors cannot explore the island alone; instead a warden will 'lead us along the trails', which is a guided walk (A). Do not choose F: some passengers hoped to paddle round the island in a canoe, but Hemi says 'that's just not possible' because of the nesting birds.",
+          "evidence": "one of the reserve's wardens will meet us at the jetty and lead us along the trails"
+        },
+        {
+          "n": 4,
+          "prompt": "Torrin Falls",
+          "answer": ["F"],
+          "explanation": "The outdoor centre 'will give you a canoe and a lifejacket', and an instructor goes out with each group, so passengers can go canoeing (F). A guided walk (A) is the trap here: straight after the canoeing, Hemi mentions that people ask about a guide for the path to the top, and his answer is 'There isn't', so they walk up on their own.",
+          "evidence": "The outdoor centre there will give you a canoe and a lifejacket, and one of their instructors goes out with every group."
+        },
+        {
+          "n": 5,
+          "prompt": "Dunmere",
+          "answer": ["B"],
+          "explanation": "At the Thursday market the cheesemakers 'let you try a bit of everything before you buy': trying food made by farmers from the nearby valleys is tasting local produce (B). Keep listening after the answer: Hemi then mentions the museum of river transport, but G is wrong because it is 'closed on Thursdays', the day the boat is there.",
+          "evidence": "they're always happy to let you try a bit of everything before you buy"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "How should passengers book activities at the stops?",
+          "choices": [
+            "by speaking to the guide",
+            "by writing their names on a list",
+            "by using the company's app"
+          ],
+          "answer": ["B"],
+          "explanation": "Passengers write their name and cabin number on 'a sheet on the noticeboard', which is a list (B). The app (C) was tried 'last season', but people found it confusing, so it is no longer used. A is wrong too: Hemi asks people not to book 'by telling me' because he will forget.",
+          "evidence": "There's a sheet on the noticeboard outside the dining room, and you just write your name and cabin number on it"
+        },
+        {
+          "n": 7,
+          "prompt": "What does the guide say about the food on board?",
+          "choices": [
+            "Most of it is bought from producers along the river.",
+            "Dinner has to be ordered the day before.",
+            "Vegetarian dishes must be requested in advance."
+          ],
+          "answer": ["A"],
+          "explanation": "'Nearly everything' the chef cooks comes from 'farms and growers along the river', so most of the food is bought from local producers (A). B is the opposite of what Hemi says: 'You don't need to order anything in advance'. C is wrong because there is always a vegetarian main course, so 'there's no need to tell us'.",
+          "evidence": "nearly everything she cooks is bought from farms and growers along the river"
+        },
+        {
+          "n": 8,
+          "prompt": "What does the guide say about the upper deck?",
+          "choices": [
+            "It closes when it gets dark.",
+            "It can be slippery after rain.",
+            "Passengers must sit down there at certain points."
+          ],
+          "answer": ["C"],
+          "explanation": "When the crew blow a whistle before each low bridge, 'everyone on the upper deck has to sit down', so at certain points passengers must sit (C). A is wrong because the deck stays open 'until eleven at night', which is why it is good for watching the stars. B is the opposite of the truth: the rubber floor 'won't get slippery, even after heavy rain'.",
+          "evidence": "When you hear it, everyone on the upper deck has to sit down until we're through."
+        },
+        {
+          "n": 9,
+          "prompt": "What problem with the wifi does the guide mention?",
+          "choices": [
+            "It only works in some parts of the boat.",
+            "It does not work on one stretch of the river.",
+            "It costs extra to use it in the cabins."
+          ],
+          "answer": ["B"],
+          "explanation": "Between Lindell Island and Torrin Falls there is 'no signal at all for most of that stretch', so the wifi does not work on one section of the river (B). Both other options are ruled out in a single sentence: the wifi 'is free' (not C) and 'works everywhere on the boat, cabins included' (not A).",
+          "evidence": "there's no signal at all for most of that stretch"
+        },
+        {
+          "n": 10,
+          "prompt": "What should passengers do with their luggage on the final morning?",
+          "choices": [
+            "leave it in their cabins",
+            "put it outside their cabin doors",
+            "take it to the reception desk"
+          ],
+          "answer": ["A"],
+          "explanation": "Hemi says 'Just leave your bags in your cabin' and the crew will collect them during breakfast, which is A. Putting cases outside the door (B) is what happens 'on a lot of cruises', but he asks passengers not to do it because the corridors are narrow. There is also 'no need to carry them up to reception' (C).",
+          "evidence": "Just leave your bags in your cabin when you go to breakfast"
+        }
+      ]
+    }
+  ]
+}

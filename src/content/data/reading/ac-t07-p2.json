@@ -1,0 +1,191 @@
+{
+  "kind": "reading",
+  "id": "ac-t07-p2",
+  "module": "academic",
+  "test": 7,
+  "part": 2,
+  "title": "The Underground Majority",
+  "blurb": "From fungi that trade with tree roots to earthworms that damage forests, researchers are finding out how much goes on in the ground beneath our feet.",
+  "topic": "science",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "The Underground Majority",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Pick up a handful of earth from a garden and you are holding more living things than there are people on the planet. Most are far too small to see, and for a long time science paid them little attention. For much of the twentieth century, agricultural research treated soil chiefly as a chemical store: a mixture of minerals into which fertiliser could be poured and from which crops would take whatever they needed. Over the past three decades that view has been overturned, and soil is now regarded as one of the most crowded habitats on Earth."
+        },
+        {
+          "label": "B",
+          "text": "The main obstacle to studying these organisms had been practical. Until around 1990, microbes were usually studied by spreading a diluted sample on a dish of nutrients and counting the colonies that appeared. Yet an estimated 99 per cent of soil bacteria refuse to grow in such conditions. 'It was like taking a census of a city by counting only the people who answer the door,' says Dr Ingrid Solberg, a microbial ecologist in Norway. Reading the DNA in a sample directly transformed the picture, revealing thousands of bacterial species in a single gram, most of them unnamed. One recent estimate suggests that more than half of all species on Earth may live in soil, far above an earlier figure of about a quarter. Dr Kwame Asante, a soil geneticist in Ghana, urges caution: a fragment of DNA, he points out, proves only that an organism was there at some point, perhaps as a dormant cell or one that died months ago."
+        },
+        {
+          "label": "C",
+          "text": "Microbes form only the lowest level of a busy food web. They are eaten by protozoa and by nematodes, microscopic worms now thought to be the most numerous animals on the planet, and this grazing matters to plants. Bacteria contain more nitrogen than a nematode can use, so when a nematode eats them it releases the surplus in a form that roots can absorb. In laboratory trials, plants grown in soil without such grazers took up less nitrogen and grew more slowly, even though the soil held just as much of the nutrient."
+        },
+        {
+          "label": "D",
+          "text": "The most intimate relationships, though, are those between plants and fungi. Around 80 per cent of plant species form partnerships known as mycorrhizas, in which fungal threads grow into or around their roots. Fossils show that the arrangement is more than 400 million years old, and many biologists believe that the earliest plants could not have colonised dry land without it. The fungus, whose threads are far thinner than the finest root, can reach into tiny pores and collect phosphorus and water, which it passes to the plant. In return, the plant supplies sugars made by photosynthesis, sometimes as much as a fifth of all that it produces."
+        },
+        {
+          "label": "E",
+          "text": "Because one fungus can attach itself to several plants at once, neighbouring trees may be connected underground. These links, nicknamed the 'wood wide web' since the late 1990s, have inspired popular books in which old trees nurse their young through the network. Dr Rosa Almeida, a forest ecologist in Portugal, has traced chemically labelled carbon travelling from mature pines to seedlings in deep shade. Others think the story has run ahead of the evidence. Dr Arjun Mehta, a fungal biologist in India, notes that most such studies have involved only a handful of trees, and that the carbon may have passed through the soil rather than along fungal threads. Even where a transfer occurs, he argues, the fungus is not being generous: it moves resources in whatever direction best suits its own growth."
+        },
+        {
+          "label": "F",
+          "text": "Other soil organisms touch human life more directly. The familiar smell of freshly dug earth comes largely from geosmin, a compound made by bacteria called Streptomyces. Why the bacteria produce it was long a mystery, until researchers showed in 2020 that geosmin attracts springtails, tiny insect-like animals that feed on the bacteria and carry their spores to new ground. The same group of bacteria has supplied many of our antibiotics: streptomycin, isolated from a soil bacterium in 1943, became the first effective drug against tuberculosis. Dr Mei Lin Tan, a chemist in Singapore, believes the search has barely begun. 'If soil is a medicine cabinet,' she says, 'we have opened only the top drawer.'"
+        },
+        {
+          "label": "G",
+          "text": "Earthworms show how one creature can be a blessing in one place and a threat in another. Charles Darwin devoted his final book, published in 1881, to their habit of swallowing soil and depositing it on the surface, and farmers have long valued them for mixing and aerating their fields. In the forests of northern North America, however, native earthworms were wiped out by the glaciers of the last ice age. European species, which arrived with settlers in the soil around imported plants and are still spread by anglers who discard their bait, are now advancing through these woods. They consume the thick layer of fallen leaves that once covered the forest floor, removing the habitat of many small animals and leaving wildflowers and tree seedlings exposed."
+        },
+        {
+          "label": "H",
+          "text": "What this means for land management is still being worked out. Deep ploughing tears fungal networks apart, and heavy use of fertiliser can make crops less willing to feed their fungal partners, since they no longer need the phosphorus those partners supply. Some farmers have responded by ploughing less and keeping living roots in the ground all year. Yet researchers stress how much remains unknown. For most of the species recorded in DNA surveys, nobody can yet say what they eat, what eats them or what part they play in keeping soil fertile."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The passage has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H. NB You may use any letter more than once.",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Paragraph A" },
+        { "key": "B", "text": "Paragraph B" },
+        { "key": "C", "text": "Paragraph C" },
+        { "key": "D", "text": "Paragraph D" },
+        { "key": "E", "text": "Paragraph E" },
+        { "key": "F", "text": "Paragraph F" },
+        { "key": "G", "text": "Paragraph G" },
+        { "key": "H", "text": "Paragraph H" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a suggestion that plants could only have spread onto land with the help of another organism",
+          "answer": ["D"],
+          "explanation": "Paragraph D says that 'many biologists believe that the earliest plants could not have colonised dry land without' the partnership with fungi. 'Could only have spread onto land' paraphrases 'could not have colonised dry land without', and 'another organism' is the fungal partner. Paragraph E also describes fungi helping plants, but it is about trees sharing carbon today, not about how plants first reached land.",
+          "evidence": "many biologists believe that the earliest plants could not have colonised dry land without it"
+        },
+        {
+          "n": 2,
+          "prompt": "a reason why giving crops extra nutrients may weaken a relationship that benefits them",
+          "answer": ["H"],
+          "explanation": "In paragraph H, 'heavy use of fertiliser can make crops less willing to feed their fungal partners', because the crops 'no longer need the phosphorus' the fungi provide. 'Giving crops extra nutrients' paraphrases 'heavy use of fertiliser'. Paragraph D describes the same exchange of sugars for phosphorus, but it never says that anything weakens it.",
+          "evidence": "heavy use of fertiliser can make crops less willing to feed their fungal partners, since they no longer need the phosphorus those partners supply"
+        },
+        {
+          "n": 3,
+          "prompt": "a comparison between a recent and an older calculation of the proportion of the world's species found in soil",
+          "answer": ["B"],
+          "explanation": "Paragraph B gives 'one recent estimate' that 'more than half of all species on Earth may live in soil' and sets it against 'an earlier figure of about a quarter'. 'Calculation' paraphrases 'estimate' and 'older' paraphrases 'earlier'. Paragraph A also says that soil is full of life, but it gives no figures for the share of species.",
+          "evidence": "One recent estimate suggests that more than half of all species on Earth may live in soil, far above an earlier figure of about a quarter"
+        },
+        {
+          "n": 4,
+          "prompt": "an explanation of how a substance produced by microorganisms helps them to spread",
+          "answer": ["F"],
+          "explanation": "Paragraph F explains that geosmin, the compound made by Streptomyces bacteria, attracts springtails, which 'carry their spores to new ground'. This is how the substance helps the bacteria to spread. Do not be distracted by the antibiotics later in the same paragraph: streptomycin is useful to humans, but it is not described as a way for the bacteria to spread.",
+          "evidence": "geosmin attracts springtails, tiny insect-like animals that feed on the bacteria and carry their spores to new ground"
+        },
+        {
+          "n": 5,
+          "prompt": "a reference to an earlier view of soil as little more than a supply of chemicals for crops",
+          "answer": ["A"],
+          "explanation": "Paragraph A says that for much of the twentieth century 'agricultural research treated soil chiefly as a chemical store' from which crops took what they needed. 'Little more than a supply of chemicals' paraphrases 'chiefly as a chemical store'. Paragraph H also mentions fertiliser, but it describes how farming may change now, not an earlier way of thinking about soil.",
+          "evidence": "agricultural research treated soil chiefly as a chemical store"
+        },
+        {
+          "n": 6,
+          "prompt": "a description of research in which plants did less well because certain animals were missing",
+          "answer": ["C"],
+          "explanation": "Paragraph C reports laboratory trials in which 'plants grown in soil without such grazers took up less nitrogen and grew more slowly'. 'Did less well' paraphrases 'grew more slowly', and 'certain animals were missing' paraphrases 'without such grazers' (the protozoa and nematodes). Paragraph G also links soil animals with harm to plants, but there the problem is that earthworms are present, not absent.",
+          "evidence": "plants grown in soil without such grazers took up less nitrogen and grew more slowly"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A-E.",
+      "optionsTitle": "List of Researchers",
+      "options": [
+        { "key": "A", "text": "Ingrid Solberg" },
+        { "key": "B", "text": "Kwame Asante" },
+        { "key": "C", "text": "Rosa Almeida" },
+        { "key": "D", "text": "Arjun Mehta" },
+        { "key": "E", "text": "Mei Lin Tan" }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "prompt": "What looks like cooperation between organisms may in fact be driven by self-interest.",
+          "answer": ["D"],
+          "explanation": "In paragraph E, Arjun Mehta argues that even when carbon moves between trees, 'the fungus is not being generous: it moves resources in whatever direction best suits its own growth'. 'What looks like cooperation' refers to this apparent sharing, and 'self-interest' paraphrases 'best suits its own growth'. Rosa Almeida, in the same paragraph, describes carbon reaching seedlings but says nothing about the fungus's motives.",
+          "evidence": "Even where a transfer occurs, he argues, the fungus is not being generous: it moves resources in whatever direction best suits its own growth"
+        },
+        {
+          "n": 8,
+          "prompt": "Most of the medical value of soil organisms has yet to be discovered.",
+          "answer": ["E"],
+          "explanation": "In paragraph F, Mei Lin Tan 'believes the search has barely begun' and compares soil to a medicine cabinet of which only 'the top drawer' has been opened. In other words, most of its possible medicines are still unknown. Ingrid Solberg also suggests that a great deal of soil life was missed, but she is talking about counting organisms, not about finding medicines.",
+          "evidence": "believes the search has barely begun. 'If soil is a medicine cabinet,' she says, 'we have opened only the top drawer.'"
+        },
+        {
+          "n": 9,
+          "prompt": "Detecting genetic traces of an organism is not proof that it is currently active.",
+          "answer": ["B"],
+          "explanation": "In paragraph B, Kwame Asante points out that a fragment of DNA 'proves only that an organism was there at some point', because it may come from a dormant cell or a dead one. 'Genetic traces' paraphrases 'a fragment of DNA', and a dormant or dead cell is clearly not active. Ingrid Solberg, in the same paragraph, criticises the older method of growing colonies on a dish, not DNA evidence.",
+          "evidence": "a fragment of DNA, he points out, proves only that an organism was there at some point, perhaps as a dormant cell or one that died months ago"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Earthworms: helpful or harmful?",
+        "text": "Earthworms are valued by farmers because they turn the soil over and let air into it. In the northern forests of North America, by contrast, the original worm species disappeared thousands of years ago, and the worms found there today came from Europe. They were first introduced by [[10]], who carried them in the earth around plants they brought with them, and people who go fishing still spread them when they throw away their [[11]]. The newcomers eat the deep layer of [[12]] that used to lie on the ground, so that many small creatures lose their [[13]] and young trees and wildflowers are left unprotected."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": ["settlers"],
+          "explanation": "Paragraph G says that the European worms 'arrived with settlers in the soil around imported plants'. The summary's 'carried them in the earth around plants they brought with them' paraphrases this, so the people who first introduced the worms were settlers. 'Anglers' is wrong here: they still spread the worms today, but they did not bring them in the first place.",
+          "evidence": "arrived with settlers in the soil around imported plants"
+        },
+        {
+          "n": 11,
+          "answer": ["bait"],
+          "explanation": "Paragraph G says the worms 'are still spread by anglers who discard their bait'. 'People who go fishing' paraphrases 'anglers' and 'throw away' paraphrases 'discard', so the missing word is 'bait'.",
+          "evidence": "are still spread by anglers who discard their bait"
+        },
+        {
+          "n": 12,
+          "answer": ["leaves"],
+          "explanation": "The invading worms 'consume the thick layer of fallen leaves that once covered the forest floor'. 'Eat' paraphrases 'consume', 'deep' paraphrases 'thick' and 'used to lie on the ground' paraphrases 'once covered the forest floor'. Only one word is allowed, so write 'leaves', not 'fallen leaves'.",
+          "evidence": "They consume the thick layer of fallen leaves that once covered the forest floor"
+        },
+        {
+          "n": 13,
+          "answer": ["habitat"],
+          "explanation": "Paragraph G says the worms' feeding ends up 'removing the habitat of many small animals'. In the summary, 'small creatures' paraphrases 'small animals', and 'lose their habitat' expresses the same idea as 'removing the habitat'. 'Seedlings' and 'wildflowers' appear in the same sentence, but the summary has already covered them with 'young trees and wildflowers are left unprotected'.",
+          "evidence": "removing the habitat of many small animals"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "protozoa", "meaning": "tiny single-celled organisms, many of which feed on bacteria" },
+    { "term": "mycorrhizas", "meaning": "partnerships between fungi and plant roots in which the two exchange food and nutrients" },
+    { "term": "spores", "meaning": "very small cells that some bacteria, fungi and plants release, each able to grow into a new organism" },
+    { "term": "tuberculosis", "meaning": "a serious infectious disease that mainly affects the lungs" }
+  ]
+}

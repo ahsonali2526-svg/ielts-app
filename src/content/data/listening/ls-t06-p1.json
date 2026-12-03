@@ -1,0 +1,176 @@
+{
+  "kind": "listening",
+  "id": "ls-t06-p1",
+  "test": 6,
+  "part": 1,
+  "title": "Arranging a broadband installation",
+  "blurb": "A woman who has just moved into a new flat phones a broadband company to choose a package and book an engineer.",
+  "topic": "technology",
+  "scenario": "You will hear a telephone conversation between a woman who wants broadband installed in her new flat and an adviser at a broadband company.",
+  "speakers": [
+    {"id": "A", "name": "Owen", "role": "Adviser at the broadband company", "gender": "male", "accent": "british"},
+    {"id": "B", "name": "Tegan", "role": "Customer ordering broadband", "gender": "female", "accent": "australian"}
+  ],
+  "script": [
+    {"speaker": "A", "text": "Good afternoon, Fernway Broadband new orders, Owen speaking. How can I help?"},
+    {"speaker": "B", "text": "Oh, hi, Owen. I've just moved into a new flat and there's no internet there at all, so I'd like to get broadband put in as soon as I can. I work from home, so it's getting a bit desperate, to be honest."},
+    {"speaker": "A", "text": "Let's see what we can do. I'll take a few details first and then we can look at packages. Could I have your full name, please?"},
+    {"speaker": "B", "text": "Sure. It's Tegan Marchetti."},
+    {"speaker": "A", "text": "And how do you spell your surname?"},
+    {"speaker": "B", "text": "It's M-A-R-C-H-E, double T, I. It's Italian, from my dad's side, although I'm from Brisbane myself."},
+    {"speaker": "A", "text": "Thanks, Tegan. And what's the postcode of the property where you'd like the broadband?"},
+    {"speaker": "B", "text": "It's B-S-3... oh, hang on, no, sorry. That's my cousin's place, where I've been staying for the last month. The new flat is B-S-6, 9-D-Q."},
+    {"speaker": "A", "text": "So that's B-S-6, 9-D-Q. Was that D for delta?"},
+    {"speaker": "B", "text": "Yes, D for delta, and then Q."},
+    {"speaker": "A", "text": "Lovely, that brings up Flat 2, 14 Ashgrove Road, on the ground floor. And a contact number? A mobile is best, because the engineer will text you on the day."},
+    {"speaker": "B", "text": "Okay. It's oh seven seven double oh, nine double oh, two six four."},
+    {"speaker": "A", "text": "Two six four, thank you. Now, what will you mainly be using the internet for?"},
+    {"speaker": "B", "text": "Work, mostly. I'm a video editor, so I'm sending really big files to clients every day."},
+    {"speaker": "A", "text": "Right. We have three packages. Essential gives you average speeds of about 70 megabits per second, which is fine for browsing, but it would be slow for sending large files. Superfast is around 300, and then our top package, Gigabit, is roughly 900."},
+    {"speaker": "B", "text": "Gigabit sounds like the one for me, then. How much is that?"},
+    {"speaker": "A", "text": "Gigabit is £52 a month."},
+    {"speaker": "B", "text": "Ooh, that's quite a bit more than I was expecting. Would Superfast cope with the kind of work I do?"},
+    {"speaker": "A", "text": "Honestly, I think it would. Most people who work from home find it's plenty. And if it isn't, you can upgrade at any time without paying a fee."},
+    {"speaker": "B", "text": "In that case, I'll go for Superfast and see how I get on. What does that cost?"},
+    {"speaker": "A", "text": "That depends on the contract. On a 24-month contract it's £30 a month, or it's £34 if you'd prefer 18 months."},
+    {"speaker": "B", "text": "I'd rather not be tied in for two years. My job here is only guaranteed for a year and a half anyway, so let's do the shorter one."},
+    {"speaker": "A", "text": "No problem. So that's £34 a month on an 18-month contract. Normally there's a £45 set-up fee as well, but we're not charging that to new customers this month."},
+    {"speaker": "B", "text": "Oh, good timing, then."},
+    {"speaker": "A", "text": "We take payments by Direct Debit, and they usually go out on the 1st of each month. Is that okay for you?"},
+    {"speaker": "B", "text": "Could it be a bit later? I get paid on the 25th, so the day after that would be safest."},
+    {"speaker": "A", "text": "Of course. I'll set it for the 26th of each month, then. Right, let's book your installation. The earliest date I've got is Monday the 30th of November."},
+    {"speaker": "B", "text": "Oh, that's quick. Hmm, actually, no, I can't do that. I've got to be at a client's studio all day on Monday. What's the next one?"},
+    {"speaker": "A", "text": "The next available date is Wednesday the 2nd of December."},
+    {"speaker": "B", "text": "Wednesday's fine."},
+    {"speaker": "A", "text": "Great. There's a morning slot, from 8 am to 1 pm, or an afternoon slot, from 1 pm to 6 pm."},
+    {"speaker": "B", "text": "The morning, please, then I can get on with my work afterwards. Oh, wait, no. I've just remembered I've got a dentist appointment at 10:30 that day. It had better be the afternoon."},
+    {"speaker": "A", "text": "Okay, the afternoon. So the engineer will arrive at some point between 1 pm and 6 pm, and they'll text you when they're about half an hour away. Next, where would you like the router? The engineer brings a fibre cable in through an outside wall and fits a small box inside, and the router plugs in next to it."},
+    {"speaker": "B", "text": "Well, the old phone socket's in the hallway, so I suppose it should go there?"},
+    {"speaker": "A", "text": "Not necessarily. With fibre, it doesn't need to be anywhere near the old socket. The engineer can usually put it wherever you like, within reason."},
+    {"speaker": "B", "text": "Oh, in that case, can it go in the study? That's at the back of the flat, where my desk is, and I'd like to plug my computer straight into the router."},
+    {"speaker": "A", "text": "The study, no problem. Because it's at the back, the engineer will need to drill a small hole through the wall there. Do you own the flat, or are you renting?"},
+    {"speaker": "B", "text": "I'm renting. Is that a problem?"},
+    {"speaker": "A", "text": "Not at all, but before the visit you'll need written permission from your landlord. Our engineers won't drill without it, I'm afraid."},
+    {"speaker": "B", "text": "Fair enough. Do I need to ask the people in the flat upstairs as well?"},
+    {"speaker": "A", "text": "Only if the cable has to cross their part of the building, and on the ground floor it normally doesn't. So in your case, it's just the landlord."},
+    {"speaker": "B", "text": "Okay, I'll email him tonight."},
+    {"speaker": "A", "text": "One last thing. Someone needs to be at home for the whole visit, which usually takes two to three hours."},
+    {"speaker": "B", "text": "I'll be there. But just in case I have to pop out, could my cousin's son let the engineer in? He's sixteen and very sensible."},
+    {"speaker": "A", "text": "I'm sorry, but it has to be someone aged 18 or over, because they'll need to sign to say the work's been done."},
+    {"speaker": "B", "text": "No worries, I'll make sure I'm in."},
+    {"speaker": "A", "text": "Lovely. Your router will arrive by post a few days before the visit, and I'll email you a confirmation of everything we've arranged today."},
+    {"speaker": "B", "text": "Brilliant. Thanks so much, Owen, you've been really helpful."},
+    {"speaker": "A", "text": "My pleasure, Tegan. Enjoy the new flat."}
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Fernway Broadband: New Installation",
+        "text": "# Customer details\nName: Tegan [[1]]\nPostcode: [[2]]\nMobile: 07700 900264\n# Package and payment\nPackage: [[3]]\nContract length: 18 months\nMonthly cost: [[4]]\nSet-up fee: none (usually £45)\nMonthly payment taken on the [[5]]\n# Installation\nDate: [[6]]\nEngineer's earliest arrival time: [[7]]\nRouter to be fitted in the [[8]]\nAgreement in writing needed from the [[9]] (hole to be drilled)\nAdult at home for whole visit must be [[10]] or older"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Marchetti"
+          ],
+          "explanation": "Tegan gives her full name and then spells the surname: M-A-R-C-H-E, double T, I. 'Double T' means two Ts next to each other, so the name has nine letters. Her first name is already in the notes, so only the surname is needed.",
+          "evidence": "It's M-A-R-C-H-E, double T, I."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "BS6 9DQ",
+            "BS69DQ"
+          ],
+          "explanation": "Tegan starts to say 'B-S-3' but stops, because that is the postcode of her cousin's place, where she has been staying. The broadband is for the new flat, which is B-S-6, 9-D-Q, and Owen reads it back and checks the D. A postcode mixes letters and numbers, so it counts as one number in the word limit.",
+          "evidence": "So that's B-S-6, 9-D-Q."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "Superfast",
+            "super-fast"
+          ],
+          "explanation": "Tegan first says Gigabit 'sounds like the one for me', but she changes her mind when she hears it costs £52 a month. Owen says Superfast is plenty for most people who work from home, so she decides to 'go for Superfast'. Essential is never a real option, because it would be slow for sending large files.",
+          "evidence": "In that case, I'll go for Superfast and see how I get on."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "£34",
+            "34",
+            "34 pounds",
+            "£34.00"
+          ],
+          "explanation": "Superfast has two prices: £30 on a 24-month contract and £34 on an 18-month contract. Tegan does not want to be 'tied in for two years', and the notes show an 18-month contract, so the monthly cost is £34. £52 is the price of Gigabit and £45 is the usual set-up fee, which she will not pay.",
+          "evidence": "So that's £34 a month on an 18-month contract."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "26th",
+            "26",
+            "twenty-sixth"
+          ],
+          "explanation": "Payments usually go out on the 1st, but Tegan asks for a later date. She is paid on the 25th and wants 'the day after that', so Owen sets the payment for the 26th. Do not write 25th: that is her payday, not the day the money is taken.",
+          "evidence": "I'll set it for the 26th of each month, then."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "2 December",
+            "2nd December",
+            "December 2",
+            "December 2nd"
+          ],
+          "explanation": "The first date offered is Monday the 30th of November, but Tegan turns it down because she has to be at a client's studio all day. She accepts the next date, Wednesday the 2nd of December. Words such as 'actually, no' often warn you that the first piece of information is about to be rejected.",
+          "evidence": "The next available date is Wednesday the 2nd of December."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "1 pm",
+            "1:00 pm",
+            "1:00",
+            "1",
+            "13:00",
+            "one"
+          ],
+          "explanation": "Tegan first asks for the morning slot, which runs from 8 am, but then she remembers her dentist appointment and switches to the afternoon. Owen confirms that the engineer will arrive 'between 1 pm and 6 pm', so the earliest the engineer can come is 1 pm. Do not write 8 am, which is the start of the morning slot she rejected, or 10:30, which is the time of her dentist appointment.",
+          "evidence": "So the engineer will arrive at some point between 1 pm and 6 pm"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "study"
+          ],
+          "explanation": "Tegan first suggests the hallway, because the old phone socket is there. Owen explains that with fibre the router does not need to be near the old socket, so she asks for it to go in the study, where her desk is. 'Fitted in' in the notes paraphrases 'go in', and the hallway is the distractor.",
+          "evidence": "can it go in the study? That's at the back of the flat, where my desk is"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "landlord"
+          ],
+          "explanation": "Tegan is renting and the engineer will drill a hole, so Owen says she needs 'written permission from your landlord'; the notes paraphrase this as 'agreement in writing'. She asks about the people in the flat upstairs, but Owen says they only need to agree if the cable crosses their part of the building, which normally does not happen on the ground floor.",
+          "evidence": "before the visit you'll need written permission from your landlord"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "18",
+            "eighteen"
+          ],
+          "explanation": "Tegan asks whether her cousin's son could let the engineer in, but he is sixteen. Owen says the person at home must be 'aged 18 or over', which the notes express as '18 or older'. Sixteen is the distractor: it is the boy's age, not the minimum age.",
+          "evidence": "it has to be someone aged 18 or over"
+        }
+      ]
+    }
+  ]
+}

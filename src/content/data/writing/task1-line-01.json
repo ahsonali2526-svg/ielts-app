@@ -1,0 +1,329 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-line-01",
+  "items": [
+    {
+      "id": "t1-line-1",
+      "visualType": "line",
+      "topic": "technology",
+      "title": "Household internet access in four countries",
+      "prompt": "The graph below shows the percentage of households with internet access in four countries between 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Households with internet access, 2000-2020",
+          "xLabel": "Year",
+          "yLabel": "Households with internet access",
+          "unit": "%",
+          "categories": ["2000", "2005", "2010", "2015", "2020"],
+          "series": [
+            { "name": "South Korea", "values": [50, 93, 97, 99, 99] },
+            { "name": "Canada", "values": [42, 61, 79, 87, 94] },
+            { "name": "Italy", "values": [19, 39, 59, 75, 88] },
+            { "name": "Mexico", "values": [6, 9, 22, 39, 61] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Access rose in every country. South Korea was always highest and Mexico always lowest, but Mexico grew fastest after 2010.",
+        "keyFeatures": [
+          "South Korea: 50% in 2000, a leap to 93% by 2005, then a plateau at 99% from 2015.",
+          "Canada: a steady climb from 42% to 94%, ending five percentage points behind South Korea.",
+          "Italy: 19% to 88%, gaining 20 points in each of the first two five-year periods.",
+          "Mexico: almost flat at first (6% to 9%), then accelerating to 61%, the level Canada had reached in 2005."
+        ],
+        "grouping": "Put the two countries that started high (South Korea, Canada) in one detail paragraph and the two that started low (Italy, Mexico) in the other, so that each paragraph contains a built-in comparison."
+      },
+      "modelAnswer": "The line graph compares four countries in terms of the proportion of households that had an internet connection, at five-year intervals between 2000 and 2020.\n\nOverall, home internet access became far more widespread in all four nations, although the pace and timing of growth differed markedly. South Korea led throughout, while Mexico remained well behind the other three despite recording the fastest growth in the final decade.\n\nIn 2000, exactly half of South Korean households were online, and this figure leapt to 93% within five years before levelling off at 99% from 2015 onwards. Canada began at 42% and climbed more steadily, reaching 79% in 2010 and finishing at 94%, only five percentage points below the leader.\n\nItaly and Mexico started from a much lower base. The Italian figure stood at 19% in 2000 but rose by 20 points in each of the next two five-year periods and eventually reached 88%. By contrast, Mexico's rate barely moved at first, edging up from 6% to 9%. Thereafter it grew increasingly quickly, from 22% in 2010 to 61% in 2020, a level Canada had attained fifteen years earlier.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "at five-year intervals", "why": "Shows the examiner you have read the horizontal axis precisely: the graph plots five dates, not every year." },
+        { "phrase": "the pace and timing of growth differed markedly", "why": "The overview goes beyond 'all figures rose' and names the contrast that the detail paragraphs then develop." },
+        { "phrase": "leapt to 93% within five years before levelling off at 99%", "why": "Two contrasting trend verbs in one clause capture the whole shape of the line: a sudden jump followed by a plateau." },
+        { "phrase": "only five percentage points below the leader", "why": "'Percentage points' is the accurate term for the gap between two percentages, and 'the leader' avoids repeating 'South Korea'." },
+        { "phrase": "started from a much lower base", "why": "A clear topic sentence that tells the reader why these two countries have been grouped together." },
+        { "phrase": "edging up from 6% to 9%", "why": "A precise verb for a very small rise; choosing verbs that match the size of the change lifts Lexical Resource." },
+        { "phrase": "a level Canada had attained fifteen years earlier", "why": "A comparison across both countries and dates, with the past perfect used correctly for the earlier point in time." }
+      ],
+      "tips": [
+        "With four lines, do not describe each country year by year. Give the start and end figure for every line, then add only one or two turning points.",
+        "Use 'percentage points' for the gap between two percentages: 94% is five percentage points below 99%, not 5% below.",
+        "Look for a plateau. A line that cannot go much higher, such as South Korea near 100%, is a feature worth naming with 'levelled off' or 'plateaued'.",
+        "A comparison across time (Mexico in 2020 matched Canada in 2005) proves that you can read across the whole graph, not just along one line."
+      ]
+    },
+    {
+      "id": "t1-line-2",
+      "visualType": "line",
+      "topic": "culture",
+      "title": "Monthly visitors to three museums",
+      "prompt": "The graph below shows the number of visitors to three museums in one city each month in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Monthly visitors to three city museums, 2023",
+          "xLabel": "Month",
+          "yLabel": "Number of visitors",
+          "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+          "series": [
+            { "name": "Science Museum", "values": [50000, 52000, 55000, 63000, 57000, 62000, 85000, 90000, 56000, 60000, 52000, 58000] },
+            { "name": "Maritime Museum", "values": [12000, 14000, 20000, 28000, 33000, 48000, 62000, 66000, 40000, 24000, 15000, 13000] },
+            { "name": "Art Museum", "values": [46000, 44000, 40000, 38000, 35000, 32000, 30000, 31000, 36000, 42000, 47000, 49000] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "The Science Museum is first in every month. It and the Maritime Museum peak in July and August, while the Art Museum does the reverse, dipping in mid-year and peaking in December.",
+        "keyFeatures": [
+          "Science Museum: between 50,000 and 63,000 in most months, with a spike to 85,000 in July and 90,000 in August.",
+          "Maritime Museum: the widest swing, from 12,000 in January up to 66,000 in August and back down to 13,000 in December.",
+          "Art Museum: a gradual fall from 46,000 to a low of 30,000 in July, then a recovery to its high of 49,000 in December.",
+          "Crossover: the Maritime Museum has more visitors than the Art Museum from June to September only."
+        ],
+        "grouping": "Group by pattern, not by month. The first detail paragraph covers the two museums that peak in mid-year; the second covers the Art Museum, which moves the other way, and the months in which it drops to third place."
+      },
+      "modelAnswer": "The graph illustrates how many people visited three museums in one city during each month of 2023.\n\nIt is clear that the Science Museum was the most popular of the three all year round, and that both it and the Maritime Museum drew their largest crowds in July and August. The Art Museum, by contrast, followed the opposite pattern and was busiest at the beginning and end of the year.\n\nAttendance at the Science Museum fluctuated between 50,000 and 63,000 for most of the year, but surged to 85,000 in July and a peak of 90,000 in August before falling back sharply to 56,000 in September. The Maritime Museum was even more seasonal: from a mere 12,000 visitors in January, its monthly total rose without interruption to 66,000 in August, then tumbled to 13,000 by December.\n\nThe Art Museum welcomed 46,000 people in January, after which numbers declined gradually to a low of 30,000 in July. With the Maritime Museum climbing over the same months, the Art Museum slipped to third place from June to September. From August onwards, however, it recovered steadily and finished the year at its highest point, 49,000.",
+      "modelBand": 8.5,
+      "highlights": [
+        { "phrase": "the most popular of the three all year round", "why": "A superlative plus 'all year round' states the ranking for the whole period in a few words, which is exactly what an overview should do." },
+        { "phrase": "followed the opposite pattern", "why": "Signals the main contrast in the data without quoting a single figure; numbers are saved for the detail paragraphs." },
+        { "phrase": "fluctuated between 50,000 and 63,000 for most of the year", "why": "Ten unremarkable months are summarised as one range instead of being listed, which shows the ability to select." },
+        { "phrase": "surged to 85,000 in July and a peak of 90,000 in August", "why": "A strong verb and the noun 'peak' mark the most striking feature of the line, with both figures given accurately." },
+        { "phrase": "rose without interruption", "why": "A natural alternative to 'increased continuously' that describes seven consecutive monthly rises in three words." },
+        { "phrase": "slipped to third place from June to September", "why": "Reports the crossover as a change in ranking and gives its exact duration, which is clearer than simply saying that two lines crossed." },
+        { "phrase": "finished the year at its highest point", "why": "Identifies the maximum of the third line and contrasts neatly with the Maritime Museum, which ended the year close to its lowest." }
+      ],
+      "tips": [
+        "Twelve months and three lines give 36 figures. Aim to quote about ten of them: the highs, the lows and the points where lines cross.",
+        "Summarise quiet stretches with a range ('between 50,000 and 63,000') rather than naming every month.",
+        "The time frame is a single finished year, so stay in the past simple. Do not drift into the present perfect or 'will'.",
+        "Describe what the graph shows, not why. Do not guess that school holidays or the weather caused the mid-year peak."
+      ]
+    },
+    {
+      "id": "t1-line-3",
+      "visualType": "line",
+      "topic": "energy",
+      "title": "Electricity generation from four sources",
+      "prompt": "The graph below shows the amount of electricity generated from four sources in one country between 1995 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Electricity generated from four sources, 1995-2025",
+          "xLabel": "Year",
+          "yLabel": "Electricity generated",
+          "unit": "TWh",
+          "categories": ["1995", "2000", "2005", "2010", "2015", "2020", "2025"],
+          "series": [
+            { "name": "Coal", "values": [150, 145, 138, 120, 90, 48, 20] },
+            { "name": "Gas", "values": [40, 70, 95, 110, 105, 100, 85] },
+            { "name": "Wind", "values": [3, 6, 13, 27, 55, 92, 125] },
+            { "name": "Solar", "values": [0, 0, 1, 6, 20, 34, 52] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "A complete reversal: coal falls from clearly first to last, wind climbs from near zero to first, gas rises and then dips, and solar grows only after 2010.",
+        "keyFeatures": [
+          "Coal: 150 TWh in 1995, a slow decline to 120 TWh by 2010, then a collapse to 20 TWh.",
+          "Gas: 40 TWh rising to a peak of 110 TWh in 2010, above coal by 2015, then down to 85 TWh.",
+          "Wind: 3 TWh in 1995, roughly doubling every five years to 2015, overtaking coal and then gas to reach 125 TWh.",
+          "Solar: nothing in 1995 or 2000, a first 1 TWh in 2005, then 52 TWh in 2025, more than double coal's final figure."
+        ],
+        "grouping": "Fossil fuels (coal and gas) in the first detail paragraph, renewables (wind and solar) in the second. Mention each crossover once, in the sentence about the source that does the overtaking."
+      },
+      "modelAnswer": "The line graph plots how much electricity one country produced from coal, gas, wind and solar power from 1995 to 2025, measured in terawatt-hours (TWh).\n\nIt is evident that coal went from being by far the dominant source to the smallest of the four, whereas wind rose from almost nothing to first place. Gas generation grew and then eased back, while solar output expanded only in the second half of the period.\n\nCoal-fired plants generated 150 TWh in 1995, almost four times as much as gas (40 TWh). Coal output slipped only gradually to 120 TWh by 2010 but then collapsed, falling to just 20 TWh in 2025. Gas, meanwhile, climbed to a peak of 110 TWh in 2010, overtook coal within the following five years and subsequently declined to 85 TWh.\n\nThe two renewable sources were negligible at the outset, with wind supplying a mere 3 TWh and solar nothing at all. Wind generation then roughly doubled every five years until 2015 and reached 125 TWh in 2025, having overtaken first coal and then, after 2020, gas. Solar did not register until 2005 but stood at 52 TWh by 2025, more than twice the figure for coal.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "measured in terawatt-hours (TWh)", "why": "The unit is given in full once in the introduction, so the abbreviation can be used economically in the rest of the report." },
+        { "phrase": "from being by far the dominant source to the smallest of the four", "why": "Sums up thirty years of one line in a single 'from ... to ...' structure, with no figures needed in the overview." },
+        { "phrase": "almost four times as much as gas", "why": "A multiple (150 against 40) makes the comparison more vivid than simply quoting two numbers side by side." },
+        { "phrase": "slipped only gradually to 120 TWh by 2010 but then collapsed", "why": "Contrasts two phases of the same trend with verbs of very different strength, showing control of trend vocabulary." },
+        { "phrase": "roughly doubled every five years until 2015", "why": "Describes the rate of growth across four intervals in one phrase instead of listing 6, 13, 27 and 55 separately." },
+        { "phrase": "having overtaken first coal and then, after 2020, gas", "why": "A perfect participle clause reports two crossovers in the order they happened and adds grammatical range without starting a new sentence." },
+        { "phrase": "more than twice the figure for coal", "why": "Ends the report on a comparison between sources rather than on an isolated number." }
+      ],
+      "tips": [
+        "State the unit in full once (terawatt-hours), then use the abbreviation. Do not switch to percentages: this graph shows amounts, not shares.",
+        "The crossovers are the story here. Say which source overtook which and roughly when ('within the following five years'), without inventing an exact year that the graph does not show.",
+        "Group the lines logically (fossil fuels against renewables) instead of simply following the order of the legend.",
+        "When a line starts at or near zero, use words such as 'negligible' or 'almost nothing' rather than calculating a meaningless percentage increase."
+      ]
+    },
+    {
+      "id": "t1-line-4",
+      "visualType": "line",
+      "topic": "media",
+      "title": "Cinema visits per person by age group",
+      "prompt": "The graph below shows the average number of cinema visits per person per year for three age groups in one country between 2004 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Average cinema visits per person per year, by age group",
+          "xLabel": "Year",
+          "yLabel": "Visits per person per year",
+          "unit": "visits",
+          "categories": ["2004", "2007", "2010", "2013", "2016", "2019", "2022"],
+          "series": [
+            { "name": "Aged 15-24", "values": [5.2, 5.5, 5.0, 4.4, 4.0, 3.7, 2.6] },
+            { "name": "Aged 25-44", "values": [3.4, 3.3, 3.1, 2.8, 2.6, 2.5, 1.7] },
+            { "name": "Aged 45 and over", "values": [1.2, 1.4, 1.7, 2.1, 2.4, 2.7, 1.9] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Visits fall in the two younger groups and rise in the 45-and-over group until 2019, then drop sharply for everyone. The youngest group is always highest, but the gap between the groups narrows.",
+        "keyFeatures": [
+          "15-24: 5.2 visits a year in 2004, a peak of 5.5 in 2007, down to 3.7 by 2019 and 2.6 in 2022, half the starting figure.",
+          "25-44: a slow slide from 3.4 to 2.5, then a drop to 1.7.",
+          "45 and over: more than doubles from 1.2 to 2.7 by 2019, then falls to 1.9.",
+          "Crossover: the oldest group overtakes the 25-44 group by 2019 and is still just ahead in 2022 (1.9 against 1.7)."
+        ],
+        "grouping": "The two declining groups together, then the group that rises and overtakes. The shared fall after 2019 is flagged in the overview and given a figure in each detail paragraph."
+      },
+      "modelAnswer": "The graph tracks how frequently people in three age brackets in one country went to the cinema from 2004 to 2022, expressed as the average number of visits per head each year.\n\nIn general, cinema-going became less frequent in the two younger groups, whereas older adults went increasingly often until 2019, after which all three groups recorded a marked fall. Although people aged 15 to 24 remained the keenest audience throughout, the gap between the generations narrowed considerably.\n\nIn 2004, 15-24-year-olds made an average of 5.2 cinema visits a year, and the figure peaked at 5.5 three years later. It then decreased steadily to 3.7 in 2019 before plunging to 2.6 in 2022, exactly half its starting level. The 25-44 group followed a similar downward path, slipping gradually from 3.4 visits to 2.5 and then dropping to 1.7.\n\nThe oldest group showed the reverse trend for most of the period. People aged 45 and over went only 1.2 times a year in 2004, yet this average more than doubled to 2.7 by 2019, overtaking that of the 25-44 bracket. Despite falling back to 1.9 in the final year, it remained fractionally higher than the figure for the middle group.",
+      "modelBand": 8.5,
+      "highlights": [
+        { "phrase": "expressed as the average number of visits per head each year", "why": "Tells the reader exactly what the vertical axis measures, and 'per head' paraphrases 'per person' instead of copying the task." },
+        { "phrase": "after which all three groups recorded a marked fall", "why": "A relative clause adds the one change shared by every line, so the overview covers both the long trends and the final drop." },
+        { "phrase": "remained the keenest audience throughout", "why": "States which line is highest for the whole period without repeating 'had the highest figure'." },
+        { "phrase": "the gap between the generations narrowed considerably", "why": "Comments on the relationship between the lines, not just on each line separately: a mark of a high-band overview." },
+        { "phrase": "exactly half its starting level", "why": "Simple, correct arithmetic (2.6 against 5.2) turns two figures into a meaningful comparison." },
+        { "phrase": "followed a similar downward path", "why": "Links the second group to the first so its figures can be given briefly, which keeps the paragraph cohesive." },
+        { "phrase": "overtaking that of the 25-44 bracket", "why": "'That of' refers back to 'average' and avoids the illogical comparison of a number with a group of people." },
+        { "phrase": "Despite falling back to 1.9 in the final year", "why": "A concession with 'despite + -ing' packs the late decline and the final ranking into one sentence." }
+      ],
+      "tips": [
+        "Check what the vertical axis measures. These figures are average visits per person, not percentages, so writing '5.2%' or '5.2 people' would be a serious error.",
+        "Vary how you refer to the groups: '15-24-year-olds', 'people aged 45 and over', 'the middle group', 'the oldest group'.",
+        "Report the sudden change in the last interval for all three lines, but do not explain it. Reasons are not shown on the graph.",
+        "Simple arithmetic impresses when it is accurate: 2.6 is 'exactly half' of 5.2, and an average that goes from 1.2 to 2.7 has 'more than doubled'."
+      ]
+    },
+    {
+      "id": "t1-line-5",
+      "visualType": "line",
+      "topic": "housing",
+      "title": "Average house prices in three Australian cities",
+      "prompt": "The graph below shows the average price of a house in three Australian cities between 2010 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Average house prices in three Australian cities, 2010-2024",
+          "xLabel": "Year",
+          "yLabel": "Average house price",
+          "unit": "A$",
+          "categories": ["2010", "2012", "2014", "2016", "2018", "2020", "2022", "2024"],
+          "series": [
+            { "name": "Sydney", "values": [640000, 660000, 850000, 1100000, 1050000, 1200000, 1400000, 1600000] },
+            { "name": "Melbourne", "values": [560000, 550000, 640000, 780000, 830000, 920000, 1000000, 1020000] },
+            { "name": "Perth", "values": [520000, 540000, 600000, 570000, 530000, 580000, 660000, 880000] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Prices rise in all three cities. Sydney is always the most expensive and pulls away, while Perth is flat for most of the period before a late surge.",
+        "keyFeatures": [
+          "2010: a narrow spread, from A$520,000 in Perth to A$640,000 in Sydney.",
+          "Sydney: A$1.1 million by 2016, a dip to A$1.05 million in 2018, then A$1.6 million in 2024, which is 2.5 times the 2010 price.",
+          "Melbourne: a slight dip in 2012, then a less dramatic rise than Sydney's to A$1 million in 2022, and almost flat at A$1.02 million in 2024.",
+          "Perth: A$600,000 in 2014, back to A$530,000 in 2018, then a jump of a third in the last two years to A$880,000."
+        ],
+        "grouping": "After the 2010 starting figures, Sydney and Melbourne go together as the two markets that rose for most of the period. Perth gets its own paragraph because it is the exception."
+      },
+      "modelAnswer": "Changes in average house prices in Sydney, Melbourne and Perth from 2010 to 2024 are presented in the line graph.\n\nWhat stands out overall is that property became considerably more expensive in all three Australian cities, although the increases were far from uniform. Sydney remained the costliest market and pulled further ahead of the others, while Perth was the only city where prices stagnated for most of the period.\n\nIn 2010, the three markets were relatively close, with houses averaging A$640,000 in Sydney, A$560,000 in Melbourne and A$520,000 in Perth. Sydney prices then soared to A$1.1 million by 2016 and, after a brief dip to A$1.05 million two years later, resumed their climb to end at A$1.6 million, two and a half times the initial figure. Melbourne's rise was less dramatic: the average reached A$1 million in 2022 and then levelled off at A$1.02 million.\n\nPerth behaved quite differently. Having crept up to A$600,000 in 2014, its average fell back to A$530,000 in 2018, scarcely higher than at the start. Only after 2020 did values take off, jumping by exactly a third between 2022 and 2024 to reach A$880,000, which was still well below the Melbourne figure.",
+      "modelBand": 9,
+      "highlights": [
+        { "phrase": "are presented in the line graph", "why": "Putting the topic first and the graph last, in the passive, is a fresh alternative to the usual 'The graph shows ...' opening." },
+        { "phrase": "the increases were far from uniform", "why": "Tells the reader that the overall rise hides important differences, which the next sentence then spells out." },
+        { "phrase": "pulled further ahead of the others", "why": "Describes the widening gap between the lines, a key feature that many candidates overlook." },
+        { "phrase": "with houses averaging A$640,000 in Sydney", "why": "The 'with + noun + -ing' structure delivers three starting figures inside one sentence without a string of short clauses." },
+        { "phrase": "after a brief dip to A$1.05 million two years later", "why": "Acknowledges the exception to Sydney's upward trend in a compact phrase and keeps the sentence moving." },
+        { "phrase": "two and a half times the initial figure", "why": "Converts the start and end prices (A$640,000 and A$1.6 million) into a ratio the reader can grasp at once." },
+        { "phrase": "scarcely higher than at the start", "why": "Compares 2018 with 2010 to show eight years of stagnation, using a precise adverb instead of 'almost the same'." },
+        { "phrase": "Only after 2020 did values take off", "why": "Inversion after 'Only after' is an advanced structure that also emphasises how late the rise came." }
+      ],
+      "tips": [
+        "Write large sums clearly: 'A$640,000' or 'A$1.6 million', with the currency symbol before the number and no extra 'dollars' after it.",
+        "A widening or narrowing gap is a key feature. Compare the spread between the lines at the start with the spread at the end.",
+        "Do not ignore small reversals such as Sydney's dip in 2018 or Perth's fall after 2014. Exceptions to the main trend show that you can select key features.",
+        "Avoid judgement words such as 'unaffordable' or 'crisis'. Task 1 reports the figures; it does not evaluate them."
+      ]
+    },
+    {
+      "id": "t1-line-6",
+      "visualType": "line",
+      "topic": "travel",
+      "title": "How holidays were booked in one country",
+      "prompt": "The graph below shows the percentage of holidays booked through travel agents, by telephone, on websites and through mobile apps in one country between 1990 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Holiday bookings by method, 1990-2020",
+          "xLabel": "Year",
+          "yLabel": "Share of holiday bookings",
+          "unit": "%",
+          "categories": ["1990", "1995", "2000", "2005", "2010", "2015", "2020"],
+          "series": [
+            { "name": "Travel agent", "values": [62, 58, 49, 37, 26, 19, 15] },
+            { "name": "Telephone", "values": [24, 27, 28, 21, 13, 8, 5] },
+            { "name": "Website", "values": [0, 2, 11, 30, 44, 41, 33] },
+            { "name": "Mobile app", "values": [0, 0, 0, 0, 4, 19, 38] }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Travel agents and the telephone decline as digital channels take over; websites lead around 2010, but apps are the most used method by 2020.",
+        "keyFeatures": [
+          "Travel agent: 62% in 1990, the clear leader, falling in every period to 15% in 2020.",
+          "Telephone: a slight rise to a high of 28% in 2000, then a sharp fall to 5%.",
+          "Website: 2% in 1995, up to 30% in 2005 and a peak of 44% in 2010, then down to 33%.",
+          "Mobile app: first appears at 4% in 2010, then 19% in 2015 and 38% in 2020, overtaking websites in the final five years."
+        ],
+        "grouping": "The two traditional channels (travel agent and telephone) in one paragraph, the two digital channels (website and app) in the other, so that the shift from old to new is easy to follow."
+      },
+      "modelAnswer": "The line graph compares four ways in which people in one country arranged their holidays, showing the proportion of bookings made through each channel at five-year intervals between 1990 and 2020.\n\nOverall, the traditional methods, travel agents and telephone calls, lost ground to digital booking. Websites became the leading channel by 2010, but by the end of the period mobile apps had overtaken them as the most popular option of all.\n\nIn 1990, travel agents handled 62% of holiday bookings, well over twice the 24% arranged by phone. The agents' share contracted in every subsequent period, sinking to just 15% in 2020. Telephone booking edged up to a high of 28% in 2000 before tailing off sharply to a mere 5%.\n\nWebsite booking, by contrast, accounted for only 2% in 1995, yet it surged to 30% a decade later and peaked at 44% in 2010, by which time it had overtaken both older channels. Its share then slipped back to 33%. Apps, first recorded at 4% in 2010, spread remarkably quickly, climbing to 19% in 2015 and doubling to 38% in 2020, enough to push websites into second place.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "arranged their holidays",
+          "why": "Paraphrases 'booked' in the task instead of repeating the rubric word for word."
+        },
+        {
+          "phrase": "lost ground to digital booking",
+          "why": "Sums up two declining lines in one phrase in the overview, with no figures needed."
+        },
+        {
+          "phrase": "well over twice the 24% arranged by phone",
+          "why": "A ratio comparison (62% against 24%) is more analytical than listing the two figures side by side."
+        },
+        {
+          "phrase": "contracted in every subsequent period",
+          "why": "Accurately reports a line that falls at every plotted point, using a precise verb instead of 'went down'."
+        },
+        {
+          "phrase": "edged up to a high of 28% in 2000 before tailing off sharply",
+          "why": "Contrasts a small rise ('edged up') with a steep fall ('tailing off sharply') in a single sentence."
+        },
+        {
+          "phrase": "by which time it had overtaken both older channels",
+          "why": "The past perfect shows that the crossovers happened before 2010 without inventing an exact year the graph does not plot."
+        },
+        {
+          "phrase": "doubling to 38% in 2020",
+          "why": "Notices a relationship between two data points (19% to 38%) rather than just stating the new figure."
+        },
+        {
+          "phrase": "enough to push websites into second place",
+          "why": "Ends the report on a change in ranking, a key feature drawn directly from the data, not an opinion."
+        }
+      ],
+      "tips": [
+        "The four lines total less than 100% in every year, so some bookings were made in other ways. Write 'the share booked through travel agents', not 'the remaining holidays'.",
+        "Two lines start at zero. Report the first year a method appears ('first recorded at 4% in 2010') rather than describing years when it did not exist.",
+        "Points are plotted every five years, so describe a crossover as happening 'between 2010 and 2015' or 'by 2015', never in a year in between.",
+        "Pair the old and new channels in your body paragraphs; this grouping makes the overall shift obvious to the examiner."
+      ]
+    }
+  ]
+}

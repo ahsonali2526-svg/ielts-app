@@ -1,0 +1,169 @@
+{
+  "kind": "listening",
+  "id": "ls-t04-p4",
+  "test": 4,
+  "part": 4,
+  "title": "Lighting the city: a history of the street lamp",
+  "blurb": "A lecture on how street lighting developed from oil lamps and gas to arc lamps and LEDs, and how each stage changed city life after dark.",
+  "topic": "cities",
+  "scenario": "You will hear part of a lecture on the history of street lighting, given to students on an urban studies course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Fiona Hartwell",
+      "role": "Lecturer in urban history",
+      "gender": "female",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, everyone. As part of our module on the changing city, today I want to look at something most of us never notice: the street light. I'll trace its history in four stages, oil, gas, electric arc lamps and finally LEDs, and at each stage I'll ask what difference it made to the way people actually lived in cities after dark."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's begin before there was any public lighting at all. In medieval and early modern Europe, a town at night was genuinely dark. If you had to go out, you might pay a boy to walk ahead of you with a flaming torch. Gradually, though, authorities began to make rules. In many cities, householders were required to hang a lantern by their door on winter evenings."
+    },
+    {
+      "speaker": "A",
+      "text": "What's interesting is when these rules didn't apply. You might assume people were let off on wet or stormy nights, but no. The exception was for nights when there was a full moon. Even much later, when cities paid contractors to light the streets, the contracts often left out the moonlit nights altogether, simply to save money."
+    },
+    {
+      "speaker": "A",
+      "text": "By the eighteenth century, several capitals had proper oil lamps along their main streets, fixed to walls or posts and looked after by lamplighters. They were an improvement, but they were still fairly dim, and they were dirty. The oil itself wasn't the main problem; it was the soot. It blackened the glass so quickly that the lamplighter had to clean every lamp each day, or it would hardly give any light at all."
+    },
+    {
+      "speaker": "A",
+      "text": "The real turning point was gas. The gas was produced by heating coal in sealed containers, and inventors did experiment with wood and other materials, but coal was cheap and plentiful, so it won. Now, what many people don't realise is that gas lighting didn't start on the streets. Its first large-scale use was indoors, in the mills of northern England, where it allowed owners to run longer shifts through the winter."
+    },
+    {
+      "speaker": "A",
+      "text": "Streets followed soon after. London saw a public demonstration in 1807, and within twenty years or so most large British towns had gas lamps. The effect on city life was enormous. Shops could stay open into the evening, people began to walk out for pleasure after dark, and the night became something to enjoy rather than simply survive."
+    },
+    {
+      "speaker": "A",
+      "text": "Gas had its critics, of course. There were occasional explosions, and the smell was unpleasant. But the damage people noticed most was rather unexpected. Gas leaked from the pipes underground, and it wasn't the horses or the people who suffered most from it. It was the trees. In some cities, whole avenues of them died, and their roots were found to be soaked in gas."
+    },
+    {
+      "speaker": "A",
+      "text": "The next stage was electricity, and the first electric street lights were arc lamps, which appeared in the late eighteen seventies. These produced light by passing a current across a gap between two carbon rods, and they were dazzlingly bright, far too bright for a narrow residential street."
+    },
+    {
+      "speaker": "A",
+      "text": "So in some American cities, instead of fixing them on ordinary lamp posts, engineers mounted them on tall metal towers, high enough to light an entire district from above. One city in Texas still has several of these working today. The problem was maintenance. The glass globes lasted for years, but the rods burnt away, so a worker had to climb up and replace them every single day."
+    },
+    {
+      "speaker": "A",
+      "text": "In the early twentieth century, arc lamps gave way to filament bulbs, and then, from the nineteen thirties, to sodium lamps, which many of you will remember for their orange glow. They were very efficient and drivers could see shapes and movement perfectly well under them. What they couldn't see was colour. Under low-pressure sodium light, it's almost impossible to tell colours apart, which is why a red car and a blue car look much the same."
+    },
+    {
+      "speaker": "A",
+      "text": "That brings us to the present. Since around 2010, cities all over the world have been replacing older lamps with LEDs, which typically use about half the energy. But perhaps their most useful feature is control. When a street is quiet in the early hours, the lights don't need to be switched off completely, which people often find worrying; instead, they can be dimmed automatically and brightened again when sensors detect someone approaching."
+    },
+    {
+      "speaker": "A",
+      "text": "However, LEDs have raised new concerns. Early versions gave out a cold, bluish light, and there's evidence that light of this kind affects wildlife. Birds that migrate at night can be disoriented by the general glow over a city, but the clearest findings involve colour. Warmer, amber LEDs attract far fewer insects, and so a number of councils are now choosing them for parks and riverside streets."
+    },
+    {
+      "speaker": "A",
+      "text": "So, what I'd like you to take away is that each new technology solved one problem and created another. For next week, please read the chapter on light pollution and come ready to discuss how a city should decide how bright its streets ought to be."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "The history of street lighting",
+        "text": "# Before public lighting\n- People could pay a boy to carry a torch ahead of them\n- Householders had to hang a lantern outside on winter evenings, except when there was a full [[1]]\n# Oil lamps (18th century)\n- Lamplighters cleaned the lamps daily because the glass was blackened by [[2]]\n# Gas\n- Gas was made from [[3]]\n- First used on a large scale in [[4]], so that workers could do longer shifts\n- Effects: shops opened later; walking at night became a leisure activity\n- Problems: explosions, smell, and underground leaks that killed [[5]]\n# Electric arc lamps (late 1870s)\n- Too bright for narrow streets, so some US cities placed them on high [[6]]\n- Carbon [[7]] had to be replaced every day\n# Sodium lamps (from the 1930s)\n- Efficient, but it was very difficult to distinguish between different [[8]]\n# LEDs (since about 2010)\n- Use roughly 50% less energy\n- On empty streets at night, lights can be [[9]] instead of being turned off\n- Amber versions are less attractive to [[10]] than bluish ones"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "moon"
+          ],
+          "explanation": "The lecturer says the exception was 'for nights when there was a full moon'. She rejects the idea that people were excused on 'wet or stormy nights' ('but no'), so weather words are the trap here.",
+          "evidence": "The exception was for nights when there was a full moon."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "soot"
+          ],
+          "explanation": "'Blackened the glass' matches the notes exactly, and the cause is soot. 'Oil' is mentioned in the same sentence but explicitly ruled out: 'The oil itself wasn't the main problem'.",
+          "evidence": "The oil itself wasn't the main problem; it was the soot. It blackened the glass"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "coal"
+          ],
+          "explanation": "'Was produced by heating' is paraphrased as 'was made from'. Wood is mentioned as something inventors experimented with, but the lecturer says coal 'won' because it was cheap and plentiful.",
+          "evidence": "The gas was produced by heating coal in sealed containers"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "mills"
+          ],
+          "explanation": "The notes paraphrase 'first large-scale use' and 'run longer shifts'. The lecturer stresses that gas 'didn't start on the streets', so 'streets' is the distractor; the answer is 'mills'.",
+          "evidence": "Its first large-scale use was indoors, in the mills of northern England, where it allowed owners to run longer shifts"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "trees"
+          ],
+          "explanation": "Leaks 'from the pipes underground' killed whole avenues of trees. Horses and people are mentioned only to be rejected ('it wasn't the horses or the people'), and explosions and the smell are separate problems already listed in the notes.",
+          "evidence": "it wasn't the horses or the people who suffered most from it. It was the trees."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "towers"
+          ],
+          "explanation": "'Mounted them on tall metal towers' becomes 'placed them on high ...'. 'Lamp posts' is the distractor: the lecturer says this was 'instead of' using ordinary posts.",
+          "evidence": "instead of fixing them on ordinary lamp posts, engineers mounted them on tall metal towers"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "rods"
+          ],
+          "explanation": "'Every single day' is paraphrased as 'every day'. The globes are mentioned too, but they 'lasted for years'; it was the carbon rods that burnt away and needed replacing.",
+          "evidence": "The glass globes lasted for years, but the rods burnt away, so a worker had to climb up and replace them every single day."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "colours",
+            "colors"
+          ],
+          "explanation": "'Almost impossible to tell colours apart' is paraphrased as 'very difficult to distinguish between different ...'. Shapes and movement are the trap: drivers could see these 'perfectly well'.",
+          "evidence": "What they couldn't see was colour. Under low-pressure sodium light, it's almost impossible to tell colours apart"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "dimmed"
+          ],
+          "explanation": "The notes say 'instead of being turned off', which matches 'don't need to be switched off completely ... instead'. 'Brightened' comes later in the sentence, but that happens when someone approaches, not on an empty street.",
+          "evidence": "the lights don't need to be switched off completely, which people often find worrying; instead, they can be dimmed automatically"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "insects"
+          ],
+          "explanation": "'Attract far fewer' is paraphrased as 'less attractive to'. Birds are also mentioned, but they are affected by 'the general glow over a city', not by the colour of the lamps, so they do not fit this gap.",
+          "evidence": "Warmer, amber LEDs attract far fewer insects"
+        }
+      ]
+    }
+  ]
+}

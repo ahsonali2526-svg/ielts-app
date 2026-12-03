@@ -1,0 +1,179 @@
+{
+  "kind": "reading",
+  "id": "ac-t07-p1",
+  "module": "academic",
+  "test": 7,
+  "part": 1,
+  "title": "From Ski Slope to Rush Hour",
+  "blurb": "How a technology first built for mines and ski resorts became an everyday way to travel in steep cities such as Medellín and La Paz, and why it does not suit every place.",
+  "topic": "transport",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "From Ski Slope to Rush Hour",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Every working morning, thousands of people in El Alto, Bolivia, step into small cabins and glide down to La Paz, which lies in a valley several hundred metres below. The trip once meant a slow crawl along a congested, winding road; now it takes a fraction of the time and passes silently over the rooftops. A generation ago, cable cars were associated almost entirely with ski holidays and tourist viewpoints. Today, in a growing number of hillside cities, this mountain technology has become an everyday form of public transport."
+        },
+        {
+          "label": "B",
+          "text": "The name itself can be confusing. San Francisco's famous 'cable cars', first introduced in 1873, never leave the ground: they are street vehicles that move by gripping a cable running continuously in a channel beneath the road. Engineers use the term 'aerial ropeway' for systems in which cabins hang from cables high above the ground, and they distinguish two main kinds. An aerial tramway usually has two large cabins which shuttle back and forth between two stations: as one climbs, the other descends. A gondola lift, on the other hand, has many smaller cabins, typically seating eight to ten passengers each, attached to a single loop of cable that circulates constantly. It is the gondola that has proved most useful to cities."
+        },
+        {
+          "label": "C",
+          "text": "Modern ropeways began as a way of moving goods rather than people. In the nineteenth century, they carried ore down from mines and timber out of forests, where roads would have been impractical. Passenger lines appeared in the Alps in the early twentieth century, but the real expansion came after the Second World War, when skiing grew from a pastime for the wealthy into a mass leisure activity. Resorts needed to move crowds uphill quickly and in all weathers, and a small group of manufacturers, most of them based in Austria, Switzerland, Italy and France, steadily refined the technology."
+        },
+        {
+          "label": "D",
+          "text": "What made the gondola practical for cities was the detachable grip. On simpler fixed-grip lifts, each cabin is clamped permanently to the cable, so the whole line must move slowly enough for passengers to climb in and out. On a detachable system, however, the cable never slows down. As a cabin enters a station, the spring-loaded grip that holds it to the cable opens, and the cabin rolls onto a fixed rail. There, a row of rotating rubber tyres gradually brakes it until it is moving at roughly walking pace. Its doors slide open, passengers step off and on, and the doors close again, all without the cabin ever coming to a complete stop. A second set of tyres then accelerates it to the speed of the cable, usually five or six metres per second, before the grip closes once more. With cabins leaving every few seconds, there is no timetable to consult: passengers simply turn up and board."
+        },
+        {
+          "label": "E",
+          "text": "Medellín, Colombia's second-largest city, is widely regarded as the first to treat the gondola as genuine mass transit. Many of its poorest residents lived in informal neighbourhoods on the steep slopes above the valley floor, where the city's metro ran, and getting to work could involve a long climb on foot followed by a slow bus ride through narrow streets. In 2004 a gondola line opened, rising from a metro station into these districts, and a single ticket covered both the cabin and the train. The line was soon carrying tens of thousands of passengers a day. The city also improved the areas around the stations, adding parks, street lighting and, beside one station, a large public library."
+        },
+        {
+          "label": "F",
+          "text": "Nowhere has Medellín's example been followed more ambitiously than in Bolivia. El Alto, on a high plateau more than 4,000 metres above sea level, has grown into a large city in its own right, and many of its residents work in La Paz. In 2014 the first three lines of a new network opened, named red, yellow and green after the colours of the national flag. Further lines, given other colours such as blue, orange and silver, followed, and by 2019 there were ten, making it the largest urban cable car system in the world. For planners, the attractions were clear. A ropeway needs no continuous track, only a series of towers and a few stations, so it takes up little land and can be built more quickly and cheaply than a metro or tram line. Slopes that would defeat a bus are no obstacle, and the electrically driven system produces no exhaust fumes."
+        },
+        {
+          "label": "G",
+          "text": "Cable cars are not the answer for every city, however. Services must be suspended in strong winds, and even the busiest gondola lines carry only a few thousand passengers an hour in each direction, a fraction of a metro's capacity. They therefore work best as feeders to larger networks rather than as replacements for them. Some residents also object to cabins passing over their homes and gardens. Above all, a line must serve journeys people actually need to make. The cable car that opened across the River Thames in London in 2012 has carried far more tourists than commuters, while in Rio de Janeiro a hillside line that opened in 2011 stopped running in 2016 when its funding ran out."
+        },
+        {
+          "label": "H",
+          "text": "Even so, interest keeps growing. Planners now consider cable cars wherever a ridge, a river, a motorway or a railway yard makes ordinary routes long and indirect, and since 2010 urban lines have opened in places as different as Mexico City, Ankara and the French port of Brest. A technology built to carry skiers up mountains is increasingly judged by a more ordinary standard: whether it can get people to work on time."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "flow",
+        "title": "How a cabin passes through a station on a detachable gondola",
+        "steps": [
+          "The cabin approaches the station, held to the constantly moving cable by a spring-loaded grip.",
+          "The grip is released, and the cabin transfers from the cable to a fixed [[1]].",
+          "Turning rubber [[2]] gradually reduce the cabin's speed.",
+          "The cabin slows to approximately the speed of someone [[3]].",
+          "The cabin's [[4]] open to let passengers leave and board, although it never completely stops.",
+          "The cabin is brought back up to the speed of the cable, and the grip closes again."
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["rail"],
+          "explanation": "Paragraph D says that when the grip opens, 'the cabin rolls onto a fixed rail'. 'Transfers from the cable to' paraphrases 'rolls onto', and the word 'fixed' is kept in the flow-chart to help you find the place. Do not write 'station': the cabin is already inside the station, and the gap needs the thing it runs along.",
+          "evidence": "the spring-loaded grip that holds it to the cable opens, and the cabin rolls onto a fixed rail"
+        },
+        {
+          "n": 2,
+          "answer": ["tyres", "tires"],
+          "explanation": "The next sentence of paragraph D explains that 'a row of rotating rubber tyres gradually brakes it'. 'Turning' paraphrases 'rotating', and 'reduce the cabin's speed' paraphrases 'brakes it'. The American spelling 'tires' is also accepted.",
+          "evidence": "a row of rotating rubber tyres gradually brakes it"
+        },
+        {
+          "n": 3,
+          "answer": ["walking"],
+          "explanation": "The tyres slow the cabin 'until it is moving at roughly walking pace'. 'Approximately the speed of someone walking' is a paraphrase of 'roughly walking pace', so the missing word is 'walking'. 'Pace' cannot be the answer, because 'the speed of someone pace' is not grammatical.",
+          "evidence": "until it is moving at roughly walking pace"
+        },
+        {
+          "n": 4,
+          "answer": ["doors"],
+          "explanation": "Paragraph D continues: 'Its doors slide open, passengers step off and on', and this happens 'without the cabin ever coming to a complete stop'. 'Leave and board' paraphrases 'step off and on', and 'never completely stops' paraphrases 'without ... ever coming to a complete stop'. The grip has already opened at an earlier stage, and 'grip' would not fit the plural verb 'open' in any case.",
+          "evidence": "Its doors slide open, passengers step off and on, and the doors close again, all without the cabin ever coming to a complete stop."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "On an aerial tramway, the two cabins travel in opposite directions at the same time.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph B describes the two large cabins of an aerial tramway: 'as one climbs, the other descends'. Travelling 'in opposite directions at the same time' says the same thing in different words. Do not confuse the tramway with the gondola lift, whose many small cabins move round a single loop.",
+          "evidence": "An aerial tramway usually has two large cabins which shuttle back and forth between two stations: as one climbs, the other descends."
+        },
+        {
+          "n": 6,
+          "prompt": "Before the Second World War, skiing was already enjoyed by people of all income levels.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph C says that after the Second World War 'skiing grew from a pastime for the wealthy into a mass leisure activity'. This means that before the war it was mainly for rich people, which contradicts 'people of all income levels'. The word 'already' is the trap: the change happened after the war, not before it.",
+          "evidence": "the real expansion came after the Second World War, when skiing grew from a pastime for the wealthy into a mass leisure activity"
+        },
+        {
+          "n": 7,
+          "prompt": "Passengers on the Medellín gondola had to pay an extra fare to continue their journey by metro.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph E states that 'a single ticket covered both the cabin and the train'. Paying 'an extra fare' for the metro is the opposite of one ticket for both parts of the journey. The slow bus ride mentioned earlier in the paragraph describes life before the line opened and has nothing to do with the ticket.",
+          "evidence": "a single ticket covered both the cabin and the train"
+        },
+        {
+          "n": 8,
+          "prompt": "The Medellín gondola attracted more passengers than its planners had predicted.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph E tells us that the line 'was soon carrying tens of thousands of passengers a day', but it never mentions what the planners expected. Without a forecast to compare with, we cannot say whether the real numbers were higher or lower. A large figure on its own does not make the statement TRUE."
+        },
+        {
+          "n": 9,
+          "prompt": "The first lines of the network in Bolivia took their names from the colours of the country's flag.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph F says the first three lines, opened in 2014, were 'named red, yellow and green after the colours of the national flag'. 'Took their names from' paraphrases 'named ... after', and 'the country's flag' paraphrases 'the national flag'. Later lines were given other colours, such as blue and silver, but the statement is only about the first lines.",
+          "evidence": "In 2014 the first three lines of a new network opened, named red, yellow and green after the colours of the national flag."
+        },
+        {
+          "n": 10,
+          "prompt": "Objections from residents have prevented some cable car lines from being built.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph G mentions that 'some residents also object to cabins passing over their homes and gardens', but it never says that any line was cancelled or blocked because of these complaints. The two problem cases it describes, in London and Rio de Janeiro, were both built, so they cannot be used as evidence either way."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "short-answer",
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "What type of building was put up next to one of the Medellín stations?",
+          "answer": ["library", "public library"],
+          "explanation": "Paragraph E lists the improvements made around the stations: parks, street lighting 'and, beside one station, a large public library'. 'Next to' paraphrases 'beside'. Parks and street lighting are not buildings, so the answer is 'library' or 'public library'; 'large public library' is three words and breaks the word limit.",
+          "evidence": "adding parks, street lighting and, beside one station, a large public library"
+        },
+        {
+          "n": 12,
+          "prompt": "Apart from its stations, what structures does a ropeway need instead of a continuous track?",
+          "answer": ["towers"],
+          "explanation": "Paragraph F explains that a ropeway 'needs no continuous track, only a series of towers and a few stations'. The question leaves out the stations, so the answer is 'towers'. 'Track' is the tempting wrong answer, but the passage says that a ropeway does not need one.",
+          "evidence": "A ropeway needs no continuous track, only a series of towers and a few stations"
+        },
+        {
+          "n": 13,
+          "prompt": "Which group of passengers has greatly outnumbered commuters on the cable car across the Thames?",
+          "answer": ["tourists"],
+          "explanation": "Paragraph G says the London line 'has carried far more tourists than commuters'. 'Greatly outnumbered' paraphrases 'far more ... than'. Do not write 'residents', which appears earlier in the same paragraph: those residents are people who object to cabins passing over their homes, not passengers.",
+          "evidence": "has carried far more tourists than commuters"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "ore", "meaning": "rock or earth from which a metal such as iron or copper can be taken" },
+    { "term": "spring-loaded", "meaning": "held closed or pushed into place by a spring, so that it shuts again by itself" },
+    { "term": "plateau", "meaning": "a large area of high, fairly flat land" },
+    { "term": "feeders", "meaning": "smaller routes that carry passengers to and from a main transport line" }
+  ]
+}

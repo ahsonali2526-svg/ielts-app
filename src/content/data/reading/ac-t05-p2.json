@@ -1,0 +1,214 @@
+{
+  "kind": "reading",
+  "id": "ac-t05-p2",
+  "module": "academic",
+  "test": 5,
+  "part": 2,
+  "title": "Drinking the Sea",
+  "blurb": "Taking the salt out of seawater is now a global industry. Is it a lifeline for dry regions or an expensive last resort?",
+  "topic": "technology",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Drinking the Sea",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "The Earth is a watery planet, yet about 97 per cent of its water is too salty to drink or to use on crops. Removing the salt is hardly a new idea: the Greek philosopher Aristotle noted that seawater which evaporates and then condenses is no longer salty. What is new is the scale. More than 15,000 desalination plants now supply hundreds of millions of people, and nearly half of global capacity is concentrated in the Middle East and North Africa. Whether this is a lifeline or an expensive way of avoiding harder choices depends on whom you ask."
+        },
+        {
+          "label": "B",
+          "text": "The first large-scale plants relied on heat. In the 1950s Kuwait, rich in oil but without a permanent river, began distilling seawater for its growing towns. Most later plants in the region used multi-stage flash distillation: heated seawater passes through a series of chambers, each at a slightly lower pressure than the last, so that some of it boils instantly into vapour, which is condensed as fresh water. Usually built beside power stations to use the stations' waste heat, these plants were robust but energy-hungry. They made economic sense mainly where fuel was cheap, which is why they took such a firm hold around the Gulf."
+        },
+        {
+          "label": "C",
+          "text": "Today's dominant technology works differently. Osmosis is the natural tendency of water to pass through a thin membrane from a weak solution into a stronger one. Apply enough pressure to the salty side, however, and the flow reverses, squeezing out fresh water and leaving the salt behind. Although osmosis had been studied since the eighteenth century, exploiting its reverse required a membrane that let water through quickly while holding back almost all of the salt, and none existed until around 1960, when researchers in California produced one. Even then, the process required pressures about 60 times that of the atmosphere. Steady improvements followed, and reverse osmosis now accounts for well over half of the world's desalination capacity."
+        },
+        {
+          "label": "D",
+          "text": "In a modern plant, seawater enters through an intake pipe, often far offshore, and passes through screens and filters that remove sand, seaweed and microscopic algae; without this pretreatment, the membranes would quickly become clogged. High-pressure pumps then drive the water through the membranes, which are rolled into tight spirals inside fibreglass tubes so that a very large surface fits into a small space. Typically, 35 to 50 per cent of the seawater emerges as fresh water. The rest, up to twice as salty as the sea, leaves as brine, but only after a pressure exchanger has captured much of its energy and passed it to the incoming seawater. Finally, because water this pure would corrode pipes, minerals such as calcium are added back before it is disinfected and distributed."
+        },
+        {
+          "label": "E",
+          "text": "Energy is the biggest running cost, and here progress has been striking. Thanks largely to pressure exchangers and better membranes, the electricity needed to produce a cubic metre of fresh water from seawater has fallen from around 15 kilowatt-hours in the 1970s to roughly three today, not far above the theoretical minimum of about one. Dr Amira Haddad, a chemical engineer who designs plants in North Africa, therefore expects few further large savings from membranes. 'We are approaching a wall built by physics, not by poor engineering,' she says. The real gains, she believes, lie in powering plants with solar and wind energy, and in running them hardest when electricity is cheap."
+        },
+        {
+          "label": "F",
+          "text": "Marine ecologists worry more about either end of the pipe. Open-sea intakes can trap fish against their screens and suck in eggs and larvae; wells sunk beneath the beach avoid this, but rarely supply enough water for large plants. Brine is a bigger problem: by one global estimate, about one and a half litres are discharged for every litre of fresh water produced. Denser than seawater, it sinks and can harm rooted or slow-moving organisms on the seabed. One ecologist, Professor Tomás Echeverría, spent six years monitoring seagrass near a Mediterranean plant. Within 300 metres of the outfall, the seagrass grew noticeably more slowly, but after the operator fitted diffusers that mix the brine rapidly with surrounding water, it began to recover within two growing seasons. 'A badly designed outlet is a choice, not an inevitability,' he argues."
+        },
+        {
+          "label": "G",
+          "text": "Economists, meanwhile, argue over whether desalination is worth its cost. In Australia, Melbourne's plant, ordered during a long drought in the 2000s, was not completed until 2012, by which time the rains had returned. It was not asked for any water for more than three years, although households paid for it throughout, and critics called it a white elephant. Dr Ngozi Okafor, a water economist, disagrees. 'Nobody says their home insurance was wasted because the house did not burn down,' she observes. A plant whose output does not depend on rainfall, she argues, should be judged by the security it offers in the next drought, not by its output in a wet year. Others reply that fixing leaking pipes and recycling wastewater provide extra water far more cheaply."
+        },
+        {
+          "label": "H",
+          "text": "Researchers, for their part, are trying to turn weaknesses into opportunities. Brine contains magnesium, lithium and other valuable elements, and pilot projects are testing whether these can be recovered at a profit. Yet even enthusiasts tend to agree that desalination works best as one source among several. Singapore, for example, describes its supply as four 'national taps': rainwater collected in reservoirs, imported water, recycled wastewater and desalinated seawater. Turning the sea into drinking water is no longer the difficult part; deciding how far to depend on it is."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The passage has eight paragraphs, A-H. Which paragraph contains the following information? You may use any letter more than once.",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Paragraph A" },
+        { "key": "B", "text": "Paragraph B" },
+        { "key": "C", "text": "Paragraph C" },
+        { "key": "D", "text": "Paragraph D" },
+        { "key": "E", "text": "Paragraph E" },
+        { "key": "F", "text": "Paragraph F" },
+        { "key": "G", "text": "Paragraph G" },
+        { "key": "H", "text": "Paragraph H" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "the possibility of making money from a substance that is usually thrown away",
+          "answer": ["H"],
+          "explanation": "Paragraph H says that brine 'contains magnesium, lithium and other valuable elements' and that pilot projects are testing whether these 'can be recovered at a profit'. 'Making money' paraphrases 'at a profit', and brine is the substance that plants normally discard. Paragraph F is the trap: it also talks about brine being discharged, but only to describe the harm it can do, not any way of earning from it.",
+          "evidence": "pilot projects are testing whether these can be recovered at a profit"
+        },
+        {
+          "n": 2,
+          "prompt": "the reason why an early technology spread in one particular region",
+          "answer": ["B"],
+          "explanation": "Paragraph B explains that the thermal plants 'made economic sense mainly where fuel was cheap, which is why they took such a firm hold around the Gulf'. 'Spread in one particular region' paraphrases 'took such a firm hold around the Gulf', and cheap fuel is the reason. Paragraph A also names a region, the Middle East and North Africa, but it only says how much capacity is there, not why any technology took root.",
+          "evidence": "They made economic sense mainly where fuel was cheap, which is why they took such a firm hold around the Gulf."
+        },
+        {
+          "n": 3,
+          "prompt": "an example of a facility that went unused for some time after it was finished",
+          "answer": ["G"],
+          "explanation": "In paragraph G, Melbourne's plant 'was not completed until 2012', and then 'was not asked for any water for more than three years'. 'Went unused for some time' paraphrases the second point, and 'after it was finished' matches 'completed'. Paragraph F mentions a plant on a Mediterranean coast, but that plant was clearly working, since its brine was affecting the seagrass.",
+          "evidence": "It was not asked for any water for more than three years"
+        },
+        {
+          "n": 4,
+          "prompt": "a comparison between the amount of energy a process needed in the past and the amount it needs now",
+          "answer": ["E"],
+          "explanation": "Paragraph E gives two figures: the electricity needed for a cubic metre of fresh water 'has fallen from around 15 kilowatt-hours in the 1970s to roughly three today'. 'In the past' matches 'in the 1970s' and 'now' matches 'today'. Paragraph B calls thermal plants 'energy-hungry' and paragraph D mentions a device that captures energy, but neither gives any figures to compare.",
+          "evidence": "has fallen from around 15 kilowatt-hours in the 1970s to roughly three today"
+        },
+        {
+          "n": 5,
+          "prompt": "the proportion of the world's desalination capacity located in a single region",
+          "answer": ["A"],
+          "explanation": "Paragraph A states that 'nearly half of global capacity is concentrated in the Middle East and North Africa'. 'The proportion' is 'nearly half', and 'located in a single region' paraphrases 'concentrated in'. Paragraph C is tempting because it says reverse osmosis has 'well over half of the world's desalination capacity', but that is the share of one technology, not of one region.",
+          "evidence": "nearly half of global capacity is concentrated in the Middle East and North Africa"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "flow",
+        "title": "How a reverse osmosis plant produces drinking water",
+        "steps": [
+          "Seawater enters through a pipe that may begin some distance out to sea.",
+          "Screens and filters take out solid particles and living matter, which would otherwise leave the membranes [[6]].",
+          "Pumps force the water at high pressure through membranes wound into [[7]], allowing a large surface to occupy little space.",
+          "Fresh water passes through, and the salty [[8]] that remains is released once its energy has been recovered for reuse.",
+          "[[9]] are put back into the water so that it will not damage pipes, and the water is then disinfected before distribution."
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": ["clogged"],
+          "explanation": "Paragraph D says that without pretreatment 'the membranes would quickly become clogged'. In the flow-chart, 'solid particles and living matter' sums up 'sand, seaweed and microscopic algae', and 'would otherwise leave the membranes' paraphrases 'without this pretreatment, the membranes would'. 'Algae' is tempting, but algae are what the filters remove, not the state the membranes would be left in.",
+          "evidence": "without this pretreatment, the membranes would quickly become clogged"
+        },
+        {
+          "n": 7,
+          "answer": ["spirals"],
+          "explanation": "Paragraph D says the membranes 'are rolled into tight spirals inside fibreglass tubes so that a very large surface fits into a small space'. 'Wound into' paraphrases 'rolled into', and 'occupy little space' matches 'fits into a small space'. 'Tubes' is the trap: the tubes hold the membranes, but the shape the membranes are rolled into is a spiral.",
+          "evidence": "which are rolled into tight spirals inside fibreglass tubes so that a very large surface fits into a small space"
+        },
+        {
+          "n": 8,
+          "answer": ["brine"],
+          "explanation": "Paragraph D explains that 'The rest, up to twice as salty as the sea, leaves as brine', but only after a pressure exchanger 'has captured much of its energy'. 'That remains' paraphrases 'the rest', 'is released' matches 'leaves', and 'recovered for reuse' matches 'captured much of its energy and passed it to the incoming seawater'. Do not write 'seawater': the incoming seawater receives the energy; it is not what is released.",
+          "evidence": "The rest, up to twice as salty as the sea, leaves as brine"
+        },
+        {
+          "n": 9,
+          "answer": ["minerals"],
+          "explanation": "The last sentence of paragraph D says that because very pure water 'would corrode pipes, minerals such as calcium are added back'. 'Put back' paraphrases 'added back', and 'will not damage pipes' matches 'would corrode pipes'. 'Calcium' is only one example, and the plural verb 'are' after the gap needs the general plural word 'minerals'.",
+          "evidence": "would corrode pipes, minerals such as calcium are added back before it is disinfected and distributed"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 10,
+          "prompt": "According to the writer, what prevented reverse osmosis from being used until around 1960?",
+          "choices": [
+            "The process of osmosis had not yet been properly explained.",
+            "No available material had the right combination of properties.",
+            "Pumps were unable to generate the pressures the process required.",
+            "Thermal plants were cheaper to run in countries with plenty of oil."
+          ],
+          "answer": ["B"],
+          "explanation": "Paragraph C says the process needed 'a membrane that let water through quickly while holding back almost all of the salt', and that 'none existed until around 1960'. Option B sums this up: the 'right combination of properties' is letting water pass fast while stopping the salt. Option A is wrong because osmosis 'had been studied since the eighteenth century': the obstacle was the missing membrane, not a lack of understanding. Option C is tempting because very high pressures are mentioned, but the passage never says that pumps could not produce them, and option D refers to paragraph B, not to what held reverse osmosis back.",
+          "evidence": "exploiting its reverse required a membrane that let water through quickly while holding back almost all of the salt, and none existed until around 1960"
+        },
+        {
+          "n": 11,
+          "prompt": "What is Dr Haddad's view about future energy savings in desalination?",
+          "choices": [
+            "Improvements to membranes will still deliver major savings.",
+            "Engineers may eventually find a way past the theoretical limit.",
+            "The best opportunities now concern how and when plants are powered.",
+            "Plants should be shut down whenever electricity becomes expensive."
+          ],
+          "answer": ["C"],
+          "explanation": "Haddad believes the real gains 'lie in powering plants with solar and wind energy, and in running them hardest when electricity is cheap'. 'How' plants are powered matches solar and wind energy, and 'when' matches running them hardest at times of cheap electricity. Option A is the opposite of her view, since she 'expects few further large savings from membranes', and option B contradicts her 'wall built by physics'. Option D goes too far: she talks about running plants hardest when power is cheap, not about closing them.",
+          "evidence": "The real gains, she believes, lie in powering plants with solar and wind energy, and in running them hardest when electricity is cheap."
+        },
+        {
+          "n": 12,
+          "prompt": "What did Professor Echeverría's research show?",
+          "choices": [
+            "Seagrass recovered after a change was made to the way brine was released.",
+            "The harm to seagrass extended well beyond 300 metres from the outfall.",
+            "Wells beneath the beach did less damage to seagrass than open-sea intakes.",
+            "Seagrass was less affected by brine than slow-moving animals on the seabed."
+          ],
+          "answer": ["A"],
+          "explanation": "Paragraph F says that 'after the operator fitted diffusers that mix the brine rapidly with surrounding water', the seagrass 'began to recover within two growing seasons'. Fitting diffusers is the change to the way brine was released. Option B misreads the figure: slower growth was found 'within 300 metres', and nothing is said about further away. Option C borrows the writer's earlier point about intakes, which concerned fish, eggs and larvae, not seagrass, and option D is a comparison his study never makes.",
+          "evidence": "after the operator fitted diffusers that mix the brine rapidly with surrounding water, it began to recover within two growing seasons"
+        },
+        {
+          "n": 13,
+          "prompt": "Dr Okafor mentions home insurance in order to argue that a desalination plant",
+          "choices": [
+            "should be paid for mainly by the households that use the most water.",
+            "is a less sensible investment than repairing pipes and recycling wastewater.",
+            "will become cheaper to run as its technology continues to improve.",
+            "can be worth having even when it supplies little or no water."
+          ],
+          "answer": ["D"],
+          "explanation": "Okafor says a plant 'should be judged by the security it offers in the next drought, not by its output in a wet year', just as insurance is not wasted when the house does not burn down. Option D paraphrases this: a plant is worth having even in years when it supplies little or nothing. Option B is the view of the 'Others' who reply at the end of paragraph G, not her own, and option A only borrows the word 'households', which the writer uses about who paid for Melbourne's plant.",
+          "evidence": "should be judged by the security it offers in the next drought, not by its output in a wet year"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "larvae", "meaning": "the young of fish and many other sea creatures, before they develop their adult form" },
+    { "term": "outfall", "meaning": "the place where a pipe releases waste water into the sea or a river" },
+    { "term": "diffusers", "meaning": "devices that spread a liquid out so that it mixes quickly with the water around it" },
+    { "term": "white elephant", "meaning": "something that costs a lot of money to build or keep but turns out to be of little use" }
+  ]
+}

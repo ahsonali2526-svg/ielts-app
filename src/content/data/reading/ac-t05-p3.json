@@ -1,0 +1,278 @@
+{
+  "kind": "reading",
+  "id": "ac-t05-p3",
+  "module": "academic",
+  "test": 5,
+  "part": 3,
+  "title": "The Translator in Your Pocket",
+  "blurb": "Your phone can already translate a pharmacist's reply, so why spend years on a language? A writer weighs the familiar arguments and proposes a different one.",
+  "topic": "language",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "The Translator in Your Pocket",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Hold up a phone in a foreign pharmacy today and you will probably hear the pharmacist's reply in your own language a moment later. For decades that scene belonged to science fiction. If science fiction has now arrived, a question that once sounded philistine deserves a serious answer: why spend years learning a language that a free app already speaks?"
+        },
+        {
+          "label": "B",
+          "text": "I will not argue that the machines will stay poor. Since neural networks began learning from millions of pages of human translation, their quality has risen so sharply that professional translators have started to fear them. It would be foolish to assume that the weaknesses still visible today, with rare languages, specialist vocabulary and jokes, are permanent. I shall assume, then, that within a generation the machine will be as accurate as a competent human interpreter."
+        },
+        {
+          "label": "C",
+          "text": "On that assumption, much language teaching is in trouble, and I think its defenders have made matters worse for themselves. For years, the standard case presented to students, and to the governments that pay for their classes, has been economic: languages improve your job prospects and help your country to export. That may still be true, but it is precisely the argument a machine can answer. If the point of learning Korean is to read a supplier's contract, a tool that does the job adequately for almost nothing is a rational substitute for four years of evening classes. A school that sells languages as a practical skill has agreed to compete with software on price, a contest it will lose."
+        },
+        {
+          "label": "D",
+          "text": "Nor, I suspect, will the second line of defence hold. In the early 2000s, several studies reported that bilingual people were better than monolinguals at ignoring distractions and switching between tasks, and some suggested that bilingualism might delay the symptoms of dementia by several years. Larger and more carefully controlled studies, however, often failed to reproduce these findings, and any general mental advantage now seems likely to be small or inconsistent. I would not advise anyone to learn Portuguese to protect their memory; a daily walk is cheaper and, on current evidence, at least as likely to help."
+        },
+        {
+          "label": "E",
+          "text": "What, then, is left? The first answer concerns conversation. We tend to picture talk as a pipe carrying information, and on that picture an accurate translator is a perfectly good pipe. But much of what passes between people face to face is not information at all. The linguist Hana Mirković, who recorded neighbours in multilingual apartment blocks for several years, compared conversations conducted through translation apps with those in which one neighbour struggled along in the other's language. The app-assisted conversations were more accurate, but also shorter, and they rarely strayed beyond practical business such as parcels, repairs and noise. They contained far fewer jokes and almost none of the overlapping speech and gentle teasing that mark talk between people at ease. In the struggling conversations, a misused word often became a private joke that the neighbours returned to for months. Most strikingly, neighbours who had muddled through with a few hundred words were far more likely, a year later, to describe each other as friends."
+        },
+        {
+          "label": "F",
+          "text": "Part of the explanation, I believe, is that the machine removes not only the misunderstandings but also the effort, and the effort was itself a message. When I speak your language badly, I am telling you, before I say anything of substance, that you were worth the trouble. A translated sentence, however polished, delivers the words without the gift. Effort also has a way of spreading. A learner who runs out of words must ask for help, and the listener who supplies the missing word is no longer simply receiving a message but helping to build it. The conversation becomes a small piece of shared work, and people who have worked on something together, even for a minute, tend to feel differently about each other afterwards."
+        },
+        {
+          "label": "G",
+          "text": "The second answer concerns something no device can supply, because it consists of the learning itself. To study another language is to discover, often uncomfortably, that distinctions you took to be features of the world are conventions of your own speech. An English speaker learning Russian must decide whether something blue is goluboy or siniy, since Russian treats light and dark blue as separate basic colours; a learner of Japanese cannot finish even a simple sentence without choosing between plain and polite forms, and so must consider the relationship before the message. I am not reviving the largely discredited claim that our first language imprisons our thought. The point is more modest: the learner discovers from the inside that experience can reasonably be divided up in more than one way. There is a humbler lesson as well. Most adults arrange their lives so that they are rarely seen to be incompetent, but a beginner in a foreign language must ask for directions in the vocabulary of a small child. Those who persist discover how much patience strangers will show someone who is visibly trying, and often become more patient themselves with people struggling in their own language."
+        },
+        {
+          "label": "H",
+          "text": "None of this means that language learning will survive unchanged. I expect fewer people to study languages, and for different reasons. That may not be the disaster it is usually taken to be. Hardly anyone needs to walk twenty miles to market any more, yet hundreds of thousands of people a year choose to run marathons for no practical reason at all. A language learned because it is no longer necessary might even be learned better: not as a tool to be dropped once a cheaper one appears, but as a way of meeting other people, and one's own mind, on less familiar ground."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Machine translation is likely to go on struggling with the problems it still has today.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph B the writer says it 'would be foolish to assume' that today's weaknesses, such as rare languages, specialist vocabulary and jokes, 'are permanent', and then assumes the machine will be as accurate as a human interpreter within a generation. The statement claims the opposite, that the problems will last, so the answer is NO. Do not be misled by the list of current weaknesses: the writer mentions them only to say they will probably be overcome.",
+          "evidence": "It would be foolish to assume that the weaknesses still visible today, with rare languages, specialist vocabulary and jokes, are permanent."
+        },
+        {
+          "n": 2,
+          "prompt": "Supporters of language teaching have weakened their own case by stressing its economic value.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph C the writer says the defenders of language teaching 'have made matters worse for themselves' and explains that their usual case 'has been economic'. 'Supporters' paraphrases 'defenders', and 'weakened their own case' matches 'made matters worse for themselves'. The writer adds that this is 'precisely the argument a machine can answer', so the answer is YES.",
+          "evidence": "I think its defenders have made matters worse for themselves. For years, the standard case presented to students, and to the governments that pay for their classes, has been economic"
+        },
+        {
+          "n": 3,
+          "prompt": "Governments are now spending less on language teaching because of advances in machine translation.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Governments are mentioned only in paragraph C, where they are described as paying for language classes and being told that languages help the country to export. The writer says nothing about governments cutting their spending on language teaching, or about any effect machine translation has had on their budgets, so it is impossible to know the writer's view. The answer is NOT GIVEN."
+        },
+        {
+          "n": 4,
+          "prompt": "Taking up a foreign language is a good way to keep the mind healthy in later life.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "Paragraph D reviews claims that bilingualism protects the mind, including a possible delay in dementia, but reports that larger studies 'often failed to reproduce these findings'. The writer then says directly, 'I would not advise anyone to learn Portuguese to protect their memory', and suggests a daily walk instead. The statement recommends exactly what the writer advises against, so the answer is NO.",
+          "evidence": "I would not advise anyone to learn Portuguese to protect their memory"
+        },
+        {
+          "n": 5,
+          "prompt": "A fall in the number of people learning languages would not necessarily be a bad thing.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph H the writer predicts that 'fewer people' will study languages but adds, 'That may not be the disaster it is usually taken to be.' 'Would not necessarily be a bad thing' paraphrases this cautious view. The marathon comparison that follows supports it: an activity can thrive once people choose it rather than need it. The answer is YES.",
+          "evidence": "I expect fewer people to study languages, and for different reasons. That may not be the disaster it is usually taken to be."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-J, below.",
+      "options": [
+        {
+          "key": "A",
+          "text": "effort"
+        },
+        {
+          "key": "B",
+          "text": "error"
+        },
+        {
+          "key": "C",
+          "text": "expensive"
+        },
+        {
+          "key": "D",
+          "text": "frequent"
+        },
+        {
+          "key": "E",
+          "text": "grammar"
+        },
+        {
+          "key": "F",
+          "text": "joint"
+        },
+        {
+          "key": "G",
+          "text": "precise"
+        },
+        {
+          "key": "H",
+          "text": "relaxed"
+        },
+        {
+          "key": "I",
+          "text": "skill"
+        },
+        {
+          "key": "J",
+          "text": "vocabulary"
+        }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "Talking through an app",
+        "text": "Hana Mirković studied conversations between neighbours in apartment blocks where several languages were spoken. Exchanges that relied on translation apps proved more [[6]] than those in which one neighbour used the other's language imperfectly, but they were also shorter and far less [[7]], with hardly any joking or teasing. A year later, neighbours who had got by with a very small [[8]] were much more likely to regard each other as friends. The writer suggests that when people use someone else's language, however poorly, the [[9]] this requires makes the listener feel valued. Moreover, a learner who runs out of words must ask for help, and the listener's response turns the conversation into a [[10]] piece of work."
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": [
+            "G"
+          ],
+          "explanation": "Paragraph E reports that 'The app-assisted conversations were more accurate'. 'Precise' is a synonym of 'accurate', so the answer is G. 'Relaxed' fits the grammar but is wrong, because the app conversations were the less relaxed ones. 'Expensive' also fits the grammar, but Mirković compared how accurate the conversations were, not what they cost.",
+          "evidence": "The app-assisted conversations were more accurate"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "H"
+          ],
+          "explanation": "According to paragraph E, overlapping speech and gentle teasing 'mark talk between people at ease', and these were almost absent from the app conversations. Being less at ease means being less relaxed, so the answer is H. 'Precise' cannot fit here, because the app conversations were more accurate, not less.",
+          "evidence": "almost none of the overlapping speech and gentle teasing that mark talk between people at ease"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "J"
+          ],
+          "explanation": "The passage says these neighbours 'muddled through with a few hundred words', which means they knew very few words: a very small vocabulary (J). 'Grammar' is tempting because it is also part of knowing a language, but the passage only tells us how many words they had. 'Effort' does not fit either, since muddling through takes more effort, not less.",
+          "evidence": "neighbours who had muddled through with a few hundred words were far more likely, a year later, to describe each other as friends"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph F says the machine removes 'the effort, and the effort was itself a message': speaking someone's language badly tells them 'that you were worth the trouble'. The summary's 'makes the listener feel valued' paraphrases this, so the answer is A. 'Skill' is the tempting wrong choice, but the summary says 'however poorly' and the writer is describing someone who speaks the language badly, so skill is not what sends the message.",
+          "evidence": "the machine removes not only the misunderstandings but also the effort, and the effort was itself a message"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "F"
+          ],
+          "explanation": "Paragraph F says that the listener who supplies a missing word is 'helping to build' the message, so that 'The conversation becomes a small piece of shared work'. 'Joint' means shared by two or more people, so the answer is F. 'Precise' and 'relaxed' fit the grammar, but the passage describes the work as shared, not as accurate or easy-going, and 'frequent' makes no sense with 'piece of work'.",
+          "evidence": "The conversation becomes a small piece of shared work"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "What is the writer's view of schools that present languages as a practical skill?",
+          "choices": [
+            "They have chosen to compete with technology in a contest they cannot win.",
+            "They are charging students too much for their courses.",
+            "They have overlooked the economic benefits of speaking another language.",
+            "They will attract more students as translation software improves."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "At the end of paragraph C the writer says that a school selling languages 'as a practical skill' has agreed 'to compete with software on price, a contest it will lose', so A is correct. B is tempting because of the word 'price', but the writer is comparing a school with almost free software, not saying its fees are too high. C is wrong because the economic case is exactly what such schools stress. D is the opposite of the writer's view, since a cheap tool is called 'a rational substitute' for classes.",
+          "evidence": "A school that sells languages as a practical skill has agreed to compete with software on price, a contest it will lose."
+        },
+        {
+          "n": 12,
+          "prompt": "Why does the writer give the examples of Russian and Japanese?",
+          "choices": [
+            "to show that some languages are harder for English speakers than others",
+            "to suggest that a person's first language limits what they are able to think",
+            "to explain why machines find certain languages difficult to translate",
+            "to illustrate how learning a language reveals assumptions built into one's own"
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The examples follow the claim that learners discover that 'distinctions you took to be features of the world are conventions of your own speech'. Each one shows an English speaker forced to make a choice (light or dark blue, plain or polite) that English never demands, so D is correct. B is tempting, but the writer rejects the 'largely discredited claim that our first language imprisons our thought'. Difficulty for learners (A) and for machines (C) is not the point being made.",
+          "evidence": "distinctions you took to be features of the world are conventions of your own speech"
+        },
+        {
+          "n": 13,
+          "prompt": "What does the writer say about adults who start learning a foreign language?",
+          "choices": [
+            "They make faster progress if they avoid using translation apps.",
+            "They are usually less patient with their own mistakes than children are.",
+            "They have to accept appearing incompetent, which most adults avoid.",
+            "They tend to give up when strangers fail to understand them."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Near the end of paragraph G the writer says that most adults 'arrange their lives so that they are rarely seen to be incompetent', whereas a beginner 'must ask for directions in the vocabulary of a small child', so C is correct. B is tempting because patience is mentioned, but the writer says learners often become more patient with others, and makes no comparison with children's patience. D contradicts the passage, which says strangers show patience to someone who is trying. Translation apps and speed of progress (A) are not discussed here.",
+          "evidence": "Most adults arrange their lives so that they are rarely seen to be incompetent, but a beginner in a foreign language must ask for directions in the vocabulary of a small child."
+        },
+        {
+          "n": 14,
+          "prompt": "Which of the following best summarises the writer's argument in the passage?",
+          "choices": [
+            "Machine translation will never become reliable enough to replace human learners.",
+            "The best reasons for learning a language are ones that technology cannot satisfy.",
+            "Schools should stop teaching languages that machines already translate well.",
+            "Evidence of mental benefits offers the strongest case for learning a language."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The writer accepts that machines may soon handle practical tasks and sets aside the economic and brain-training arguments, then defends the shared effort of conversation and the lessons of learning itself, which 'no device can supply'. The final paragraph sums this up: a language may be learned best 'as a way of meeting other people, and one's own mind'. A contradicts paragraph B, C is never recommended, and D is the argument the writer rejects in paragraph D.",
+          "evidence": "not as a tool to be dropped once a cheaper one appears, but as a way of meeting other people, and one's own mind, on less familiar ground"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "philistine",
+      "meaning": "not valuing art, learning or culture (often used of a person with this attitude)"
+    },
+    {
+      "term": "neural networks",
+      "meaning": "computer systems, loosely modelled on the brain, that learn patterns from large numbers of examples"
+    },
+    {
+      "term": "dementia",
+      "meaning": "a medical condition, usually affecting older people, in which memory and thinking gradually get worse"
+    }
+  ]
+}

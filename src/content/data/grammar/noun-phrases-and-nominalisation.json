@@ -1,0 +1,282 @@
+{
+  "kind": "grammar-lesson",
+  "id": "noun-phrases-and-nominalisation",
+  "title": "Noun phrases and nominalisation",
+  "category": "nouns-articles",
+  "level": "advanced",
+  "summary": "Turn verbs and adjectives into nouns and build longer noun phrases with words before and after the head noun, so that your writing sounds concise and academic without becoming heavy or unclear.",
+  "whyItMatters": "Grammatical Range and Accuracy looks at the range of structures you use and how accurately you use them. Academic English relies on noun phrases: they turn a whole idea into the subject of a sentence (The rapid growth of online shopping has ...), link cause and effect in one clause and sum up an earlier point (This increase ...), which also helps cohesion. They bring their own traps: the right preposition (a rise in, demand for), adjectives rather than adverbs before the noun, and a verb that agrees with the head noun. Used with control, not overused, they mark a confident academic writer.",
+  "sections": [
+    {
+      "heading": "From clauses to noun phrases",
+      "body": "**Nominalisation** means expressing an action or a quality as a **noun** instead of a verb or an adjective. Formal and academic writing uses it constantly, because a noun phrase can be the subject or object of a sentence, packing a whole idea into a few words.\n\n| Verb or adjective style | Noun style |\n| --- | --- |\n| *Prices **rose sharply**, so fewer tourists came.* | *The **sharp rise in prices** led to a **fall in tourist numbers**.* |\n| *The factory **closed**, and this **affected** the town badly.* | *The **closure of the factory** had a **serious effect on** the town.* |\n| *People are **not aware** of the risks.* | *There is **little awareness of** the risks.* |\n\nWhen you nominalise, several other words change too:\n\n- the **verb or adjective** becomes a noun: *rise → a rise, close → closure, aware → awareness*\n- an **adverb** becomes an **adjective**: *rose **sharply** → a **sharp** rise*\n- the **subject or object** moves into a phrase after the noun, usually with *of* (*the factory closed → the closure **of** the factory*), or before it with *'s* (*the council decided → **the council's** decision*)\n- you need a new verb to connect the ideas, often a verb of cause or result: *lead to, result in, cause, contribute to*\n\nThe benefits: noun style is **concise**, it sounds **objective**, and it lets you **refer back** to an earlier idea in one phrase (*This increase ..., Such changes ...*).",
+      "examples": [
+        {
+          "en": "The rapid growth of online shopping has led to the closure of many high-street shops.",
+          "note": "grow rapidly → the rapid growth of; close → the closure of."
+        },
+        {
+          "en": "The government's decision to raise the retirement age has been widely criticised.",
+          "note": "The government decided to ... → the government's decision to ..."
+        },
+        {
+          "en": "This increase in demand has put enormous pressure on local hospitals.",
+          "note": "This + noun sums up the previous sentence and links the ideas."
+        }
+      ]
+    },
+    {
+      "heading": "Choosing the noun and its preposition",
+      "body": "Many useful nouns are **the same as the verb**: *increase, rise, fall, decline, drop, change, demand*. Others need a suffix such as *-tion, -ment, -ance, -ity* or *-ness* (see the lesson on word formation). Above all, learn each noun **with the preposition that follows it**, because this is where most mistakes happen.\n\n| Verb or adjective | Noun + preposition | Example |\n| --- | --- | --- |\n| increase, rise, fall, decline | an increase / rise / fall / decline **in** | *a rise **in** unemployment* |\n| reduce | a reduction **in** | *a reduction **in** emissions* |\n| demand, need | demand / the need **for** | *demand **for** housing* |\n| affect | an effect / impact **on** | *an impact **on** health* |\n| be able to reach or use | access **to** | *access **to** clean water* |\n| be aware | awareness **of** | *awareness **of** the risks* |\n| depend, rely | dependence / reliance **on** | *reliance **on** imported fuel* |\n| solve | a solution **to** | *a solution **to** the problem* |\n\n**Size or subject?** With a trend noun, *of* gives the **size** of the change and *in* tells you **what** changed: *a rise **of** 15%*, *a rise **in** prices*, *a rise **of** 15% **in** the price of rice*.\n\n**Showing who did it.** Use *'s* for people and organisations (*the council's decision*), or *by* after the noun (*the decision **by** the council to close the pool*).",
+      "examples": [
+        {
+          "en": "There has been a steady decline in the number of people who buy a daily newspaper.",
+          "note": "decline in + what changed."
+        },
+        {
+          "en": "The chart shows a rise of 8% in the cost of public transport over the five-year period.",
+          "note": "Writing Task 1: of + the amount, in + what changed."
+        },
+        {
+          "en": "Better access to public libraries could help to narrow the gap between richer and poorer students.",
+          "note": "access to + a place or service."
+        }
+      ]
+    },
+    {
+      "heading": "Pre-modification: words before the head noun",
+      "body": "A noun phrase is built around a **head noun**. Words placed **before** it (pre-modifiers) narrow down its meaning, in this order:\n\n**determiner + (adverb +) adjective + noun modifier + head noun**\n\n| Determiner | Adverb | Adjective | Noun modifier | Head noun |\n| --- | --- | --- | --- | --- |\n| a | | sharp | | rise |\n| a | | sharp | price | rise |\n| an | increasingly | serious | traffic | problem |\n| the | | rising | energy | costs |\n\nPoints to remember:\n\n- **Noun modifiers are usually singular**: *a **car** park, **job** opportunities, a **ticket** office* (a few fixed exceptions exist, such as *a sports centre*).\n- **Number + noun** before another noun becomes a hyphenated compound and stays **singular**: *a **ten-minute** walk, a **three-year** course, a **two-bedroom** flat*.\n- **Compound adjectives** pack information neatly: *low-income families, long-term effects, well-paid jobs, energy-saving lights*.\n- **Adverb + adjective**: *a **rapidly** ageing population, **highly** skilled workers*. The adverb describes the adjective, so it keeps its -ly ending.\n- **Keep it readable.** More than two or three words in front of the head noun quickly becomes hard to follow (*the city centre parking charge increase*). Move some of the information after the noun instead: *the increase in parking charges in the city centre*.",
+      "examples": [
+        {
+          "en": "Low-income families are often hit hardest by rising energy costs.",
+          "note": "Compound adjective + head noun; rising energy costs = adjective + noun modifier + head noun."
+        },
+        {
+          "en": "Students on the three-year course spend their final year on a work placement.",
+          "note": "three-year: number + singular noun, joined with a hyphen."
+        },
+        {
+          "en": "A rapidly ageing population will need many more highly trained care workers.",
+          "note": "Adverb + adjective before the noun; care is a singular noun modifier."
+        }
+      ]
+    },
+    {
+      "heading": "Post-modification: words after the head noun",
+      "body": "Information can also **follow** the head noun. This is often clearer than piling words in front of it.\n\n| Type | Example |\n| --- | --- |\n| prepositional phrase | *the impact **of tourism on coastal towns*** |\n| relative clause | *people **who live in rural areas*** |\n| -ing participle | *people **living in rural areas*** |\n| past participle | *the money **spent on advertising*** |\n| to-infinitive | *the decision **to close the library***, *the ability **to work in a team*** |\n| that-clause (after *fact, idea, belief, claim*) | *the belief **that hard work always pays off*** |\n\n**Agreement.** However long the noun phrase is, the verb agrees with the **head noun**, not with the nearest noun:\n\n- ***The cost** of the new stadiums **was** far higher than expected.*\n- ***The number** of students living at home **has** risen.* (Compare *A number of students **have** complained*, where *a number of* simply means *several*.)\n\n**Both sides together.** Strong academic noun phrases often combine pre- and post-modification: *the **growing** demand **for low-cost flights among young travellers***.",
+      "examples": [
+        {
+          "en": "The proportion of households owning more than one car has fallen steadily since 2005.",
+          "note": "Writing Task 1: head noun proportion + of-phrase + -ing participle; has agrees with proportion, not with households."
+        },
+        {
+          "en": "Children's ability to concentrate is affected by the amount of time they spend in front of screens.",
+          "note": "to-infinitive after ability; a relative clause (that omitted) after time."
+        },
+        {
+          "en": "The rising cost of renting a flat in the city centre is forcing many young workers to live with their parents.",
+          "note": "The verb is forcing agrees with the head noun cost."
+        }
+      ]
+    },
+    {
+      "heading": "Knowing when to stop: avoiding overuse",
+      "body": "Nominalisation is a tool, not a goal. Too many nouns make a sentence heavy, vague and slow to read, and an examiner will notice when the meaning gets lost.\n\nSigns of overuse:\n\n- **Chains of nouns linked by of**: *the improvement **of** the quality **of** the provision **of** healthcare*\n- **Empty verbs** that carry no meaning: *carry out an investigation into, make a decision about, give consideration to*, when *investigate, decide* or *consider* would do\n- **Hidden actors**: the reader can no longer tell who did what\n\n| Overloaded | Clearer |\n| --- | --- |\n| *The implementation of a reduction in car use by city residents is a necessity.* | *City residents need to use their cars less.* |\n| *The government should give consideration to the provision of support for carers.* | *The government should consider providing support for carers.* |\n\nA useful rule of thumb: **one or two nominalisations per clause**, joined by a **clear, meaningful verb** (*led to, reduced, threatens, depends on*). Choose a verb when the people or the action matter. In the Speaking test especially, a sentence full of abstract nouns sounds like a memorised essay.",
+      "examples": [
+        {
+          "en": "When the council cut bus fares, far more people started leaving their cars at home.",
+          "note": "Verbs keep the actor clear. Compare the heavy version: The reduction of bus fares by the council resulted in a decrease in the level of car use."
+        },
+        {
+          "en": "The closure of the factory hit the whole town hard.",
+          "note": "One nominalisation as the subject + a strong verb: concise and clear."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "There has been a significantly increase of the number of cars on the road.",
+      "right": "There has been a significant increase in the number of cars on the road.",
+      "why": "Before a noun, use an adjective, not an adverb (significant, not significantly). After increase, use in to show what changed; of is for the size of the change (an increase of 20%)."
+    },
+    {
+      "wrong": "The government should focus on the improve of rural schools.",
+      "right": "The government should focus on the improvement of rural schools.",
+      "why": "After the and before of you need a noun. Improve is a verb; the noun is improvement. Check each noun form: develop → development, arrive → arrival, fail → failure."
+    },
+    {
+      "wrong": "The rising cost of university courses are discouraging many students from applying.",
+      "right": "The rising cost of university courses is discouraging many students from applying.",
+      "why": "The verb agrees with the head noun of the subject (cost), not with the nearest noun (courses)."
+    },
+    {
+      "wrong": "Students can take a two-years course in nursing at the local college.",
+      "right": "Students can take a two-year course in nursing at the local college.",
+      "why": "A number + noun used before another noun works like an adjective, so the noun stays singular and is joined with a hyphen: a two-year course, a five-minute walk."
+    },
+    {
+      "wrong": "The demand of affordable housing has grown in most large cities.",
+      "right": "The demand for affordable housing has grown in most large cities.",
+      "why": "Demand and need are followed by for. Learn the preposition together with each noun: access to, impact on, reduction in, awareness of."
+    },
+    {
+      "wrong": "The implementation of a reduction of the consumption of sugar by children is a necessity.",
+      "right": "We need to cut the amount of sugar that children eat.",
+      "why": "A chain of nominalisations linked by of makes the sentence heavy and hides who does what. Keep one or two nouns per clause and use a clear verb."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "Alternate verb patterns (sales rose) with noun patterns (there was a rise in sales) so that your report does not repeat the same structure. The noun pattern also lets you add the size of the change with of.",
+      "example": "Sales of electric bikes rose steadily until 2018. The following year saw a dramatic increase of 40%, whereas there was a gradual decline in sales of conventional models."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "Use a noun phrase to sum up the previous sentence and make it the subject of the next one (This shift ..., Such a change ..., The loss of ...). It links your ideas and moves the argument forward in one step.",
+      "example": "Many employers now let staff work from home for part of the week. This shift has reduced commuting costs, but the loss of daily contact with colleagues can weaken team spirit."
+    },
+    {
+      "where": "letter",
+      "tip": "In a formal letter, nouns make requests and complaints sound measured and impersonal. They combine well with following, due to and regarding.",
+      "example": "I am writing to request a full refund following the cancellation of my evening course, as no explanation was given for the decision."
+    },
+    {
+      "where": "speaking",
+      "tip": "In Speaking, use verbs most of the time, because heavy nominalisation sounds written. One or two noun phrases are useful in Part 3 when you discuss abstract issues.",
+      "example": "I think the biggest problem is the lack of affordable housing. Young people just can't save enough for a deposit, so they end up renting for years."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "The ____ of the new motorway took almost six years.",
+      "options": ["construct", "constructive", "constructed", "construction"],
+      "answer": 3,
+      "explanation": "After the and before of you need a noun. Construct is a verb, constructive is an adjective and constructed is a past participle; the noun formed with -ion is construction."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-02",
+      "prompt": "There has been a sharp rise ____ the number of people cycling to work.",
+      "hint": "(preposition)",
+      "answers": ["in"],
+      "explanation": "Trend nouns such as rise, increase, fall and decline take in before the thing that changes: a rise in the number of ... Of is used for the size of the change, as in a rise of 10%."
+    },
+    {
+      "kind": "match",
+      "id": "ex-03",
+      "prompt": "Match each noun with the phrase that correctly completes it.",
+      "pairs": [
+        ["rising demand", "for school places"],
+        ["free access", "to museums and galleries"],
+        ["a harmful effect", "on children's sleep"],
+        ["a sharp reduction", "in carbon emissions"],
+        ["a serious lack", "of qualified teachers"]
+      ],
+      "explanation": "Each noun has its own preposition: demand for, access to, effect on, reduction in, lack of. Learning the noun and its preposition together prevents errors such as demand of or access for museums."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-04",
+      "prompt": "Unemployment fell dramatically in the final year. Complete the noun version: The final year saw ____ in unemployment.",
+      "options": ["a dramatically fall", "a dramatic fall", "a fall dramatic", "a dramatic falling"],
+      "answer": 1,
+      "explanation": "When a verb becomes a noun, the adverb that described it becomes an adjective placed before the noun: fell dramatically → a dramatic fall. Fall is already a noun, so falling is not needed, and in English the adjective goes before the noun."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-05",
+      "prompt": "Employers value staff who are flexible. → Employers value ____ in their staff.",
+      "hint": "(flexible)",
+      "answers": ["flexibility"],
+      "explanation": "The adjective flexible becomes the uncountable noun flexibility (-ible → -ibility). An abstract noun like this names the quality directly instead of describing people with a who-clause."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-06",
+      "segments": ["The growing number", "of tourists visiting", "the old town", "are putting pressure", "on local services."],
+      "errorIndex": 3,
+      "correction": "is putting pressure",
+      "explanation": "The head noun of the subject is number, and the number of ... is singular, so the verb must be is putting. Tourists and town are only part of the post-modification and do not control the verb. Compare A growing number of tourists are ..., where a number of means many and takes a plural verb: the article the or a makes the difference."
+    },
+    {
+      "kind": "order",
+      "id": "ex-07",
+      "prompt": "Put the words in order to make a sentence for an essay.",
+      "tokens": ["The government's", "decision", "to close", "rural", "railway lines", "has angered", "many commuters."],
+      "explanation": "The subject is a nominalised noun phrase: possessive (The government's) + head noun (decision) + to-infinitive (to close rural railway lines). It replaces the clause The government decided to close ..., and the verb has angered agrees with decision."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-08",
+      "prompt": "Which sentence is the correct noun-style version of: Tourism grew rapidly, so the town had to build more hotels?",
+      "options": [
+        "The rapid growth of tourism meant that the town had to build more hotels.",
+        "The rapidly growth of tourism meant that the town had to build more hotels.",
+        "The rapid grow of tourism meant that the town had to build more hotels.",
+        "The rapid growth of tourism it meant that the town had to build more hotels."
+      ],
+      "answer": 0,
+      "explanation": "Grew rapidly becomes the rapid growth of: the verb becomes a noun (grow → growth) and the adverb becomes an adjective (rapidly → rapid). The whole noun phrase is the subject of meant, so no extra it is needed."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-09",
+      "prompt": "Most residents strongly oppose the plan. → There is strong ____ the plan among residents.",
+      "hint": "(two words: a noun from oppose + a preposition)",
+      "answers": ["opposition to"],
+      "explanation": "The verb oppose becomes the noun opposition, and this noun takes to before its object: opposition to the plan. The adverb strongly has already become the adjective strong."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-10",
+      "segments": ["The council has launched", "a five-years plan", "to improve", "cycle lanes", "across the city."],
+      "errorIndex": 1,
+      "correction": "a five-year plan",
+      "explanation": "When a number + noun comes before another noun, it acts as an adjective, so the noun stays singular and is joined with a hyphen: a five-year plan. Cycle lanes is correct for the same reason: the noun modifier cycle is singular."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-11",
+      "segments": ["The introduction", "of free school meals", "has led to", "a noticeable improvement", "in pupils' concentration."],
+      "errorIndex": -1,
+      "explanation": "There is no error. The subject is a noun phrase built on the singular head noun introduction, so has led to is correct; the adjective noticeable describes the noun improvement, which correctly takes in before what improved."
+    },
+    {
+      "kind": "match",
+      "id": "ex-12",
+      "prompt": "Match each clause with the noun phrase that expresses the same idea.",
+      "pairs": [
+        ["people consume too much sugar", "excessive sugar consumption"],
+        ["the factory closed suddenly", "the sudden closure of the factory"],
+        ["the city depends heavily on tourism", "the city's heavy dependence on tourism"],
+        ["the river is becoming more polluted", "the increasing pollution of the river"],
+        ["young people cannot find work", "youth unemployment"]
+      ],
+      "explanation": "In each case the verb or adjective becomes a noun (consume → consumption, close → closure, depend → dependence, polluted → pollution), any adverb becomes an adjective (suddenly → sudden, heavily → heavy), too much becomes excessive, becoming more turns into increasing, and the subject or object moves into an of-phrase, a possessive or a noun modifier (the factory, the city's, sugar, youth)."
+    },
+    {
+      "kind": "order",
+      "id": "ex-13",
+      "prompt": "Put the words in order to make a sentence with a long noun phrase as its subject.",
+      "tokens": ["The number", "of students", "choosing", "to study abroad", "has doubled", "since 2010."],
+      "explanation": "The head noun number is followed by an of-phrase and an -ing participle clause (choosing to study abroad), a shorter form of who choose to study abroad. The verb has doubled is singular because it agrees with number, not with students."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-14",
+      "prompt": "Original: The implementation of a reduction in the speed limit by the council resulted in a decrease in the occurrence of accidents. Which version keeps the meaning and is both correct and clear?",
+      "options": [
+        "The council's implementation of the speed limit's reduction decreased accident occurrence.",
+        "The council lowered the speed limit, and as a result the number of accidents fell.",
+        "The council lowered the speed limit, and as a result accidents occurrence decreased.",
+        "The council lowered the speed limit, which it resulted in fewer accidents."
+      ],
+      "answer": 1,
+      "explanation": "The original stacks four nominalisations (implementation, reduction, decrease, occurrence) and hides the action. The second version uses clear verbs (lowered, fell), keeps the cause and effect with as a result, and keeps one useful noun phrase, the number of accidents. The first is still overloaded, the third uses a plural noun modifier (accidents occurrence), and the fourth gives which an extra subject (which it resulted)."
+    }
+  ]
+}

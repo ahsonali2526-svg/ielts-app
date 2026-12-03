@@ -1,0 +1,149 @@
+{
+  "kind": "listening",
+  "id": "ls-t07-p1",
+  "test": 7,
+  "part": 1,
+  "title": "Choosing an evening language course",
+  "blurb": "A woman who wants to take up a new language visits a college enrolment office to compare three evening courses and book a place.",
+  "topic": "language",
+  "scenario": "You will hear a conversation between a woman who wants to learn a language and an adviser at a college enrolment office.",
+  "speakers": [
+    { "id": "A", "name": "Greg Navarro", "role": "Adviser at the college enrolment office", "gender": "male", "accent": "american" },
+    { "id": "B", "name": "Hannah", "role": "Woman enquiring about evening language classes", "gender": "female", "accent": "british" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Hi there, welcome to the enrolment office at Fernley College. I'm Greg, one of the advisers. What can I do for you?" },
+    { "speaker": "B", "text": "Hello. I'm interested in your evening language classes. My children have both left home now, so I've got my evenings free, and I've decided it's finally time I learned a language properly." },
+    { "speaker": "A", "text": "Good for you. Have you studied any languages before?" },
+    { "speaker": "B", "text": "Only French at school, and I've forgotten almost all of it, so I'd be a complete beginner. I've narrowed it down to three: Italian, Portuguese or Japanese. But I just can't make up my mind, so I was hoping you could tell me a bit about each one." },
+    { "speaker": "A", "text": "Sure, I can do that. All three have beginners' groups starting in January, and each course runs for ten weeks. Let's start with Italian. That's on Tuesday evenings, from seven till nine. Oh, wait, no, I'm thinking of last year. It moved to Wednesdays in September, because the tutor teaches at another college on Tuesdays now." },
+    { "speaker": "B", "text": "Wednesdays, right. And who's the tutor?" },
+    { "speaker": "A", "text": "Paolo Gentile. He's been teaching here for years, and his students love him. The fee for the ten weeks is £148." },
+    { "speaker": "B", "text": "That sounds reasonable. A friend told me some courses include a trip to a restaurant, or something like that. Does Paolo do anything like that?" },
+    { "speaker": "A", "text": "Well, he always used to finish the course with a film night. This year, though, he's doing a cookery evening instead, in the college kitchens. Everyone prepares a meal together from scratch, and then you all get to eat it." },
+    { "speaker": "B", "text": "Oh, how lovely. I go to Italy on holiday most summers, so in a way Italian's the obvious choice. But my daughter's just moved to Brazil to teach English for a year, and I'm hoping to visit her in August. So Portuguese might actually be more useful." },
+    { "speaker": "A", "text": "Then you're in luck, because our Portuguese tutor is from Brazil. So it's Brazilian Portuguese she teaches, not the European kind. Her name's Ana Carvalho, and there's a short profile of her on the college website if you want to look her up." },
+    { "speaker": "B", "text": "Could you spell her surname for me?" },
+    { "speaker": "A", "text": "Sure. It's C-A-R-V-A-L-H-O." },
+    { "speaker": "B", "text": "L-H-O at the end? That's an unusual combination." },
+    { "speaker": "A", "text": "Yeah, in Portuguese those two letters together make a sound a bit like the middle of the English word 'million'." },
+    { "speaker": "B", "text": "How interesting. And when does her class meet?" },
+    { "speaker": "A", "text": "Mondays, from 6:30 to 8:30. And the fee is £155. Oh, no, hang on, I'm reading the line underneath. That's the price for Japanese. Portuguese is £132." },
+    { "speaker": "B", "text": "So it's a bit cheaper than Italian. And what about Japanese? A colleague of mine took that course last year and said it was brilliant." },
+    { "speaker": "A", "text": "It's one of our most popular courses. It's on Thursdays. It used to start at six, but a lot of people couldn't get here from work in time, so now it runs from 6:45 to 8:45. And, as I said, the fee's £155." },
+    { "speaker": "B", "text": "Quarter to seven would suit me, actually. Are the groups very big?" },
+    { "speaker": "A", "text": "Most of our language classes take up to eighteen people. But the Japanese tutor, Haruka Ito, never takes more than twelve, because she wants everyone to get plenty of speaking practice." },
+    { "speaker": "B", "text": "Twelve. That's nice and small. Is there still room for one more?" },
+    { "speaker": "A", "text": "Let me check. Oh, I'm sorry, it's already full. I could put you on the waiting list, but there are four people ahead of you." },
+    { "speaker": "B", "text": "Oh, that's a pity. Well, I suppose that leaves Italian or Portuguese. My heart says Italian, but I've just remembered that Wednesday is my book club night, and I'd hate to miss that. And, to be honest, I'll get far more use out of Portuguese this year. So, Portuguese, please." },
+    { "speaker": "A", "text": "Great choice. Right, let me bring up the Portuguese group. So, the first class is on Monday the 13th of January." },
+    { "speaker": "B", "text": "The 13th. I'll put that in my diary." },
+    { "speaker": "A", "text": "Actually, I've just noticed a note on the screen. The rooms in that building are being redecorated that week, so all the Monday evening classes are starting a week late. That means your first class will be Monday the 20th." },
+    { "speaker": "B", "text": "The 20th, then. It's a good thing you spotted that." },
+    { "speaker": "A", "text": "Sure is. Now, I'll just need a few details. Can I take your name?" },
+    { "speaker": "B", "text": "It's Hannah Mercer. I did a watercolour course here a couple of years ago, so I might still be on your system." },
+    { "speaker": "A", "text": "Let's see. Yes, here you are. And is your mobile still oh seven seven oh oh, nine oh oh, five one two?" },
+    { "speaker": "B", "text": "No, that's my old one. It's oh seven seven double oh, nine double oh, eight four six now." },
+    { "speaker": "A", "text": "Eight four six. Thanks, I've updated that. We'll text you a reminder a few days beforehand." },
+    { "speaker": "B", "text": "Lovely. And do I have to pay the whole fee today?" },
+    { "speaker": "A", "text": "No, you don't. To hold your place, you just pay a deposit of £30 now, and the rest is due a week before the course starts." },
+    { "speaker": "B", "text": "That's fine. I'll pay by card. Oh, and will I need to buy a textbook?" },
+    { "speaker": "A", "text": "No, Ana prefers to give out her own handouts. But there is one thing she asks everyone to bring to the first class, and that's a photograph of their family. It can be an old photo or a recent one. The first lesson's all about introducing yourself and the people close to you, so it gives everyone something to talk about." },
+    { "speaker": "B", "text": "I've got a lovely one from my daughter's leaving party. One last thing, then. Is it easy to park here in the evenings?" },
+    { "speaker": "A", "text": "Pretty easy. The visitors' car park by the main entrance charges £4 an evening. But after six, evening students can use the staff car park at the back of the building, and that one's free." },
+    { "speaker": "B", "text": "Even better. Thanks so much, Greg. You've been really helpful." },
+    { "speaker": "A", "text": "You're welcome, Hannah. Enjoy the course." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "table",
+        "title": "Fernley College: evening courses for beginners (ten weeks)",
+        "headers": ["Language", "Day and time", "Tutor", "Fee", "Other information"],
+        "rows": [
+          ["Italian", "[[1]], 7:00 to 9:00 pm", "Paolo Gentile", "£148", "the final session is a [[2]] evening"],
+          ["Portuguese", "Monday, 6:30 to 8:30 pm", "Ana [[3]]", "£[[4]]", "tutor is from Brazil"],
+          ["Japanese", "Thursday, [[5]] to 8:45 pm", "Haruka Ito", "£155", "class size limited to [[6]]"]
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["Wednesday", "Wednesdays"],
+          "explanation": "Greg first says Italian is on Tuesday evenings, then corrects himself with 'Oh, wait, no, I'm thinking of last year'. The class moved to Wednesdays in September because the tutor now teaches somewhere else on Tuesdays. Hannah confirms the day later, when she realises it clashes with her book club.",
+          "evidence": "It moved to Wednesdays in September"
+        },
+        {
+          "n": 2,
+          "answer": ["cookery"],
+          "explanation": "Greg says Paolo 'always used to finish the course with a film night', but 'used to' tells you this has changed, so 'film' is the trap. This year the course ends with a cookery evening in the college kitchens. 'Finish the course with' is paraphrased in the table as 'the final session is'.",
+          "evidence": "This year, though, he's doing a cookery evening instead"
+        },
+        {
+          "n": 3,
+          "answer": ["Carvalho"],
+          "explanation": "Greg spells the Portuguese tutor's surname letter by letter, and Hannah checks the unusual L-H-O ending. Write the name exactly as it is spelt, C-A-R-V-A-L-H-O; every letter must be correct for the mark.",
+          "evidence": "It's C-A-R-V-A-L-H-O."
+        },
+        {
+          "n": 4,
+          "answer": ["132"],
+          "explanation": "Greg first reads out £155, then realises he is 'reading the line underneath', which is the Japanese price. The Portuguese fee is £132, and Hannah confirms it is 'a bit cheaper than Italian' (£148). Phrases such as 'Oh, no, hang on' warn you that a correction is coming.",
+          "evidence": "Portuguese is £132."
+        },
+        {
+          "n": 5,
+          "answer": ["6:45"],
+          "explanation": "The Japanese class 'used to start at six', so six is out of date. It was moved later because people could not get there from work in time, and it now runs from 6:45 to 8:45, which matches the finishing time in the table. Hannah's 'quarter to seven' confirms the same time in different words.",
+          "evidence": "so now it runs from 6:45 to 8:45"
+        },
+        {
+          "n": 6,
+          "answer": ["12", "twelve"],
+          "explanation": "Most classes at the college 'take up to eighteen people', so eighteen is the distractor. The Japanese tutor 'never takes more than twelve', which the table expresses as a class size 'limited to' twelve. The number four is the people already on the waiting list, not the size of the class.",
+          "evidence": "never takes more than twelve"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "The first Portuguese class will take place on ____ January.",
+          "answer": ["20th", "20", "twentieth", "Monday 20th"],
+          "explanation": "Greg first gives Monday the 13th of January, and Hannah even repeats it. He then finds a note: the rooms are being redecorated, so Monday evening classes are 'starting a week late'. The first class is therefore on the 20th, which Hannah confirms with 'The 20th, then'.",
+          "evidence": "That means your first class will be Monday the 20th."
+        },
+        {
+          "n": 8,
+          "prompt": "The woman can reserve her place by paying a £30 ____.",
+          "answer": ["deposit"],
+          "explanation": "Hannah asks if she must pay the whole fee, and Greg says 'No, you don't'. To 'hold' her place, paraphrased as 'reserve' in the sentence, she pays a deposit of £30, and the rest is due a week before the course. 'Card' is how she pays, not what she pays, so it does not fit the gap.",
+          "evidence": "To hold your place, you just pay a deposit of £30 now"
+        },
+        {
+          "n": 9,
+          "prompt": "Learners are asked to bring a ____ showing their family to the first lesson.",
+          "answer": ["photograph", "photo"],
+          "explanation": "Hannah asks whether she needs to buy a textbook, but Greg says the tutor gives out her own handouts, so 'textbook' and 'handouts' are both wrong. The one thing to bring to the first class is 'a photograph of their family', which the sentence paraphrases as something 'showing their family'. Greg uses both 'photograph' and 'photo', so either is accepted.",
+          "evidence": "that's a photograph of their family"
+        },
+        {
+          "n": 10,
+          "prompt": "After 6 pm, people attending evening classes can park for free in the ____ car park.",
+          "answer": ["staff"],
+          "explanation": "Two car parks are mentioned. The visitors' car park by the main entrance charges £4 an evening, so it is not free. After six, evening students can use the staff car park at the back of the building, 'and that one's free', which matches 'park for free'.",
+          "evidence": "evening students can use the staff car park at the back of the building, and that one's free"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "kind": "reading",
+  "id": "ac-t02-p1",
+  "module": "academic",
+  "test": 2,
+  "part": 1,
+  "title": "Tea: From Leaf to Cup",
+  "blurb": "How one evergreen plant is grown, plucked and processed into the world's favourite hot drink, and how the finished tea is graded, tasted, auctioned and blended, with Kenya's small farmers now among its leading suppliers.",
+  "topic": "food",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Tea: From Leaf to Cup",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "After water, tea is the most widely consumed drink in the world. Whether it is sold as black, green, white or oolong, every true tea is made from the leaves of a single species, Camellia sinensis, an evergreen plant native to the region where south-west China meets Myanmar and north-east India. Two main varieties are grown commercially. The small-leaved Chinese variety can withstand frost and suits high mountain slopes, whereas the Assam variety, which has much larger leaves, is easily damaged by cold and thrives in hot, wet lowlands."
+        },
+        {
+          "label": "B",
+          "text": "The tea plant needs warmth, acidic soil and plenty of rain. Its roots, however, will not survive in waterlogged ground, which is why so many estates are laid out on hillsides, where rainwater runs off quickly. Left alone, the plant would become a tree several metres tall, so growers prune it to about waist height, keeping the young shoots within easy reach. On modern estates, new plants are raised from cuttings rather than seed, so that every bush shares the qualities of its parent. A bush gives its first harvest after three to five years and can remain productive for fifty years or more. Altitude matters too: in the cool air of the highest estates the leaves grow slowly, giving a smaller crop but a finer flavour."
+        },
+        {
+          "label": "C",
+          "text": "Harvesting, known as plucking, is highly selective: only the bud at the tip of each shoot and the two youngest leaves below it are taken. On flat estates machines can do the work much faster, but they cannot tell tender leaves from coarse ones, so the finest teas are still picked by hand. The fresh leaf must reach the factory within hours, and roughly four and a half kilograms are needed to make one kilogram of finished tea."
+        },
+        {
+          "label": "D",
+          "text": "What happens next determines the type of tea. For black tea, the leaves are first spread out in long troughs and left for up to 18 hours while air circulates around them. This stage, known as withering, removes much of their moisture and leaves them soft enough to be twisted without snapping. They then pass through rolling machines, which crush the cells of the leaf and release the juices inside. In a cool, damp room these juices react with oxygen, and over the next few hours the leaf turns from green to coppery brown and develops its familiar flavour. This step, oxidation, is still widely called 'fermentation', although nothing is actually fermenting. Finally, the leaves are dried with hot air, which brings the reaction to a halt, and shaken through a series of sieves that sort them into grades according to the size of the pieces. Green tea starts with exactly the same leaf, but this is heated by steam or in a hot pan soon after plucking, so that oxidation never begins."
+        },
+        {
+          "label": "E",
+          "text": "The names of these grades can puzzle newcomers. Whole leaves are usually labelled 'orange pekoe', a term that has nothing to do with oranges or with flavour; it simply describes a size and style of leaf. Below it come the broken grades, then the fine particles called 'fannings', and finally 'dust'. A grade describes only the size of the pieces, not the quality of the tea, and fannings from a good estate can fetch more than whole leaf from a poor one. Because small pieces brew quickly, they fill most tea bags, and much black tea is now made by a method known as CTC (crush, tear, curl), which turns the leaf directly into tiny granules."
+        },
+        {
+          "label": "F",
+          "text": "Before any tea is sold, its quality is judged by professional tasters. A carefully measured amount of leaf is brewed in a small lidded pot for a fixed number of minutes, so that every sample is treated identically, and the liquid, which tasters call the 'liquor', is poured into a white bowl. The taster draws it noisily from a spoon, spraying it across the whole tongue, and then spits it out rather than swallowing it. Finally, attention turns to the wet leaf left behind in the pot, known as the 'infusion'. A bright, coppery infusion shows that the leaf was withered and oxidised correctly, whereas a dull, dark one suggests a fault in the factory."
+        },
+        {
+          "label": "G",
+          "text": "Most of the world's tea has long been sold at auction. London was the centre of the trade for more than three hundred years, but as a growing share of tea was sold where it was grown, the London sales declined, and the last was held in 1998. Today the largest auctions take place in producing countries, in cities such as Mombasa, Colombo and Kolkata. Shortly before each sale, brokers, who act as go-betweens for estates and buyers, receive samples of every lot, taste them and print catalogues giving their own valuation of each one. Buyers, many working for companies that blend and pack tea, then bid against one another."
+        },
+        {
+          "label": "H",
+          "text": "Blending explains why buyers are so careful. A popular packet tea may combine leaf from twenty or more estates, and the blender must keep its taste the same year after year, even though each estate's tea changes with the seasons. Kenyan tea is now a key ingredient in such blends. Tea was not planted in Kenya until 1903, and for its first fifty years it was grown mainly on large estates. From the 1950s onwards, however, small farmers were encouraged to grow it on their own plots, often of less than a hectare. Their leaf is weighed at local collection points and taken to factories shared by thousands of growers. Smallholders now produce more than half of the country's tea, most of it made by the CTC method and sold in Mombasa."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "flow",
+        "title": "The production of black tea",
+        "steps": [
+          "Plucking: from each shoot, workers take two young leaves together with the [[1]] found at its end.",
+          "Withering: the leaves lie in troughs for as long as 18 hours, losing a large part of their [[2]] and becoming flexible.",
+          "Rolling: machines break up the [[3]] inside the leaves so that the juices escape.",
+          "Oxidation: in cool, damp conditions the juices undergo a reaction with [[4]]; within hours the leaves darken and their flavour forms.",
+          "Drying: hot air puts a stop to oxidation.",
+          "Grading: a set of [[5]] divides the tea according to how large the pieces are."
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "bud"
+          ],
+          "explanation": "Paragraph C explains exactly what pluckers take: 'only the bud at the tip of each shoot and the two youngest leaves below it'. In the flow-chart, 'found at its end' paraphrases 'at the tip', and 'two young leaves' paraphrases 'the two youngest leaves', so the missing word is 'bud'. 'Tip' is tempting because it sits next to the answer, but the tip is the place, not the thing that is picked.",
+          "evidence": "only the bud at the tip of each shoot and the two youngest leaves below it are taken"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "moisture"
+          ],
+          "explanation": "Paragraph D says that withering 'removes much of their moisture and leaves them soft enough to be twisted without snapping'. 'Losing a large part of' paraphrases 'removes much of', and 'flexible' sums up 'soft enough to be twisted'. 'Air' appears in the sentence before, but the air moves around the leaves: it is not something they lose.",
+          "evidence": "removes much of their moisture and leaves them soft enough to be twisted without snapping"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "cells"
+          ],
+          "explanation": "According to paragraph D, the rolling machines 'crush the cells of the leaf and release the juices inside'. 'Break up' paraphrases 'crush', and 'the juices escape' paraphrases 'release the juices'. The juices are what comes out, so they cannot also be the thing that is broken: the answer is 'cells'.",
+          "evidence": "which crush the cells of the leaf and release the juices inside"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "oxygen"
+          ],
+          "explanation": "Paragraph D says that 'In a cool, damp room these juices react with oxygen'. 'Undergo a reaction with' is simply a longer way of saying 'react with', and 'cool, damp conditions' matches 'a cool, damp room'. Do not write 'oxidation': that is the name of the stage, already printed at the start of the step, not the substance involved. 'Air' belongs to the withering and drying stages, not this one.",
+          "evidence": "In a cool, damp room these juices react with oxygen"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "sieves"
+          ],
+          "explanation": "In the final stage described in paragraph D, the leaves are 'shaken through a series of sieves that sort them into grades according to the size of the pieces'. 'A set of' paraphrases 'a series of', and 'how large the pieces are' paraphrases 'the size of the pieces'. 'Grades' is tempting, but the grades are the result of the sorting, not the equipment that does it.",
+          "evidence": "shaken through a series of sieves that sort them into grades according to the size of the pieces"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Black tea and green tea are made from two different species of plant.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A states that, whether it is black, green, white or oolong, 'every true tea is made from the leaves of a single species'. 'Two different species' contradicts 'a single species'. Do not be misled by the two 'varieties' mentioned next: these are two forms of the same species, and the passage does not link either of them to a colour of tea. Paragraph D confirms the point, saying green tea 'starts with exactly the same leaf'.",
+          "evidence": "every true tea is made from the leaves of a single species"
+        },
+        {
+          "n": 7,
+          "prompt": "Tea is commonly grown on sloping land because water does not collect there.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B says the roots 'will not survive in waterlogged ground, which is why so many estates are laid out on hillsides, where rainwater runs off quickly'. 'Sloping land' paraphrases 'hillsides', 'commonly' matches 'so many estates', and 'water does not collect' paraphrases 'rainwater runs off quickly'. The words 'which is why' give the reason, just as 'because' does in the statement.",
+          "evidence": "which is why so many estates are laid out on hillsides, where rainwater runs off quickly"
+        },
+        {
+          "n": 8,
+          "prompt": "Bushes raised from cuttings produce more leaf than bushes grown from seed.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B says new plants are raised from cuttings rather than seed 'so that every bush shares the qualities of its parent': the reason given is that the bushes will all be alike. The passage never compares how much leaf the two kinds of bush produce. The phrase 'a smaller crop' at the end of the paragraph is about altitude, not about cuttings, so there is nothing here to confirm or contradict the statement."
+        },
+        {
+          "n": 9,
+          "prompt": "The name 'orange pekoe' indicates that a tea has a fruity flavour.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph E says that 'orange pekoe' is 'a term that has nothing to do with oranges or with flavour'. A 'fruity flavour' is exactly what the passage rules out, so the statement is contradicted. The name 'orange' is the trap here: the passage explains that the term simply describes a size and style of leaf.",
+          "evidence": "a term that has nothing to do with oranges or with flavour"
+        },
+        {
+          "n": 10,
+          "prompt": "Professional tasters avoid swallowing the tea samples they assess.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph F says the taster draws the tea from a spoon 'and then spits it out rather than swallowing it'. 'Avoid swallowing' paraphrases 'rather than swallowing', and 'assess' matches the tasters' job of judging quality. The noisy slurping described in the same sentence is how they taste the tea, not a sign that they drink it.",
+          "evidence": "and then spits it out rather than swallowing it"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "short-answer",
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "What term do tasters use for the wet leaf that remains after brewing?",
+          "answer": [
+            "infusion",
+            "the infusion"
+          ],
+          "explanation": "Paragraph F says that attention finally 'turns to the wet leaf left behind in the pot, known as the \"infusion\"'. 'Remains after brewing' paraphrases 'left behind in the pot', and 'term' matches 'known as'. Do not write 'liquor': that is the tasters' word for the brewed liquid, not for the leaf.",
+          "evidence": "Finally, attention turns to the wet leaf left behind in the pot, known as the 'infusion'."
+        },
+        {
+          "n": 12,
+          "prompt": "What do brokers print, showing their valuation of each lot, before an auction?",
+          "answer": [
+            "catalogues",
+            "catalogs"
+          ],
+          "explanation": "Paragraph G explains that, shortly before each sale, brokers 'taste them and print catalogues giving their own valuation of each one'. 'Before an auction' paraphrases 'shortly before each sale', and 'showing their valuation' paraphrases 'giving their own valuation'. 'Samples' is tempting, but the brokers receive the samples; what they produce is the catalogues.",
+          "evidence": "taste them and print catalogues giving their own valuation of each one"
+        },
+        {
+          "n": 13,
+          "prompt": "In which year did tea growing begin in Kenya?",
+          "answer": [
+            "1903"
+          ],
+          "explanation": "Paragraph H states that 'Tea was not planted in Kenya until 1903'. 'Tea growing began' paraphrases 'tea was ... planted', and 'not ... until' tells you that this was the starting date. Be careful with the other dates in the paragraph: the 1950s is when small farmers began to grow tea, not when the crop first arrived in the country.",
+          "evidence": "Tea was not planted in Kenya until 1903"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "prune",
+      "meaning": "to cut back the branches of a plant so that it stays small or grows in a particular way"
+    },
+    {
+      "term": "cuttings",
+      "meaning": "pieces cut from a living plant and planted so that they grow into new plants"
+    },
+    {
+      "term": "waterlogged",
+      "meaning": "(of soil) so full of water that it cannot hold any more"
+    },
+    {
+      "term": "trough",
+      "meaning": "a long, narrow, open container"
+    }
+  ]
+}

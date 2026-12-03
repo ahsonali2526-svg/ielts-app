@@ -1,0 +1,707 @@
+{
+  "kind": "mistakes",
+  "id": "mistakes-1",
+  "title": "Common mistakes: set 1",
+  "items": [
+    {
+      "id": "tense-past-after-last-year",
+      "category": "tenses",
+      "wrong": "Last year my family move to a bigger flat closer to my university.",
+      "right": "Last year my family moved to a bigger flat closer to my university.",
+      "why": "A finished time such as 'last year' needs the past simple, so the verb must carry the past ending: moved, not move."
+    },
+    {
+      "id": "tense-stative-have-possession",
+      "category": "tenses",
+      "wrong": "I am having two elder sisters and a younger brother.",
+      "right": "I have two elder sisters and a younger brother.",
+      "why": "When 'have' means own or describes family and relationships, it is a stative verb, so it is not used in the continuous."
+    },
+    {
+      "id": "tense-will-not-would-promise",
+      "category": "tenses",
+      "wrong": "I would send you the signed form by email tomorrow morning.",
+      "right": "I will send you the signed form by email tomorrow morning.",
+      "why": "For a definite promise or plan, use 'will'; 'would' belongs to imagined or conditional situations, so here it sounds as if the sending depends on something you have not mentioned."
+    },
+    {
+      "id": "tense-present-simple-customs",
+      "category": "tenses",
+      "wrong": "Where I come from, people are usually taking off their shoes when they enter a house.",
+      "right": "Where I come from, people usually take off their shoes when they enter a house.",
+      "why": "Customs, routines and general facts take the present simple; the present continuous is for actions in progress or temporary situations."
+    },
+    {
+      "id": "tense-used-to-past-habit",
+      "category": "tenses",
+      "wrong": "When I was a child, I use to spend every summer on my grandparents' farm.",
+      "right": "When I was a child, I used to spend every summer on my grandparents' farm.",
+      "why": "A past habit is expressed with 'used to' + base verb; the spelling 'use to' appears only after 'did' or 'didn't'."
+    },
+    {
+      "id": "tense-past-participle-fallen",
+      "category": "tenses",
+      "wrong": "Since 2015, the proportion of households with a landline has fell to just 12%.",
+      "right": "Since 2015, the proportion of households with a landline has fallen to just 12%.",
+      "why": "After 'has' or 'have', use the past participle, which for 'fall' is 'fallen'; 'fell' is only the past simple."
+    },
+    {
+      "id": "tense-irregular-rise-rose",
+      "category": "tenses",
+      "wrong": "The average price of a new car rised sharply in 2012, reaching almost £20,000.",
+      "right": "The average price of a new car rose sharply in 2012, reaching almost £20,000.",
+      "why": "'Rise' is an irregular verb (rise, rose, risen), so the form 'rised' does not exist."
+    },
+    {
+      "id": "tense-consistent-past-data",
+      "category": "tenses",
+      "wrong": "In 1990, coal accounts for half of the electricity generated, but by 2010 this figure had fallen to a quarter.",
+      "right": "In 1990, coal accounted for half of the electricity generated, but by 2010 this figure had fallen to a quarter.",
+      "why": "Data from a finished past year is described in the past simple, so do not switch to the present tense in the middle of a past description."
+    },
+    {
+      "id": "tense-changing-situation",
+      "category": "tenses",
+      "wrong": "Because of inflation, food becomes more expensive in my country at the moment.",
+      "right": "Because of inflation, food is becoming more expensive in my country at the moment.",
+      "why": "A situation that is changing around now, especially with verbs such as get, become, rise and grow, takes the present continuous."
+    },
+    {
+      "id": "tense-past-perfect-already",
+      "category": "tenses",
+      "wrong": "When we reached the stadium, the match has already started, so we missed the first goal.",
+      "right": "When we reached the stadium, the match had already started, so we missed the first goal.",
+      "why": "An action completed before another past event takes the past perfect (had + past participle); 'has' wrongly links it to the present."
+    },
+    {
+      "id": "tense-was-born",
+      "category": "tenses",
+      "wrong": "I am born in a small village near Multan, but now I live in Lahore.",
+      "right": "I was born in a small village near Multan, but now I live in Lahore.",
+      "why": "Birth is a finished past event, so the form is always 'was born' or 'were born', never 'am born'."
+    },
+    {
+      "id": "tense-part2-past-event",
+      "category": "tenses",
+      "wrong": "I'd like to talk about a time when I have helped a stranger at a railway station.",
+      "right": "I'd like to talk about a time when I helped a stranger at a railway station.",
+      "why": "'A time when' points to one particular finished occasion, which takes the past simple, not the present perfect."
+    },
+    {
+      "id": "tense-since-past-simple",
+      "category": "tenses",
+      "wrong": "It has been almost three years since I have moved to this city.",
+      "right": "It has been almost three years since I moved to this city.",
+      "why": "When 'since' introduces a single starting event, that clause takes the past simple; the present perfect belongs in the main clause ('it has been')."
+    },
+    {
+      "id": "tense-present-perfect-continuous-for",
+      "category": "tenses",
+      "wrong": "I am working as an accountant for six years now, mostly for small family businesses.",
+      "right": "I have been working as an accountant for six years now, mostly for small family businesses.",
+      "why": "An activity that started in the past and is still going on takes the present perfect continuous (or present perfect) with 'for' or 'since', not the present continuous."
+    },
+    {
+      "id": "tense-process-present-simple",
+      "category": "tenses",
+      "wrong": "First, the tea leaves were picked by hand, and then they are carried to the factory in baskets.",
+      "right": "First, the tea leaves are picked by hand, and then they are carried to the factory in baskets.",
+      "why": "A Task 1 process describes what generally happens, so every stage is written in the present simple (usually passive)."
+    },
+    {
+      "id": "tense-future-prediction",
+      "category": "tenses",
+      "wrong": "In the future, robots replace many factory workers, so governments need to prepare for this.",
+      "right": "In the future, robots will replace many factory workers, so governments need to prepare for this.",
+      "why": "A prediction needs a future form such as 'will' or 'are likely to'; the present simple presents it as something that is already true."
+    },
+    {
+      "id": "tense-future-continuous",
+      "category": "tenses",
+      "wrong": "This time next month, I will sit in a lecture hall in Manchester.",
+      "right": "This time next month, I will be sitting in a lecture hall in Manchester.",
+      "why": "For an action that will be in progress at a particular moment in the future, use the future continuous: will be + -ing."
+    },
+    {
+      "id": "noun-equipment-uncountable",
+      "category": "nouns-articles",
+      "wrong": "Many village schools still lack modern equipments for their science laboratories.",
+      "right": "Many village schools still lack modern equipment for their science laboratories.",
+      "why": "'Equipment' is uncountable, so it never takes -s; to count it, say 'pieces of equipment'."
+    },
+    {
+      "id": "article-the-uk",
+      "category": "nouns-articles",
+      "wrong": "After my bachelor's degree, I am hoping to do a master's in UK.",
+      "right": "After my bachelor's degree, I am hoping to do a master's in the UK.",
+      "why": "Country names that contain a word such as kingdom, states or republic take 'the' (the UK, the United States, the Czech Republic), and so do plural names such as the Netherlands."
+    },
+    {
+      "id": "noun-research-uncountable",
+      "category": "nouns-articles",
+      "wrong": "Recent researches show that young children pick up languages more easily than adults.",
+      "right": "Recent research shows that young children pick up languages more easily than adults.",
+      "why": "'Research' is uncountable, so it takes no -s and a singular verb; if you want to count, use 'studies'."
+    },
+    {
+      "id": "noun-one-of-plural",
+      "category": "nouns-articles",
+      "wrong": "Traffic is one of the biggest problem in my city, especially in the rush hour.",
+      "right": "Traffic is one of the biggest problems in my city, especially in the rush hour.",
+      "why": "'One of the' is always followed by a plural noun, because you are choosing one item from a group."
+    },
+    {
+      "id": "noun-plural-after-number",
+      "category": "nouns-articles",
+      "wrong": "There are three main reason why young people move to big cities.",
+      "right": "There are three main reasons why young people move to big cities.",
+      "why": "A countable noun must take a plural ending after any number above one and after words such as many, several and these."
+    },
+    {
+      "id": "article-zero-abstract",
+      "category": "nouns-articles",
+      "wrong": "The education is the most effective way to reduce poverty in the long term.",
+      "right": "Education is the most effective way to reduce poverty in the long term.",
+      "why": "Abstract nouns used in a general sense, such as education, health and society, take no article."
+    },
+    {
+      "id": "article-a-good-idea",
+      "category": "nouns-articles",
+      "wrong": "In my opinion, it is good idea for teenagers to have a part-time job.",
+      "right": "In my opinion, it is a good idea for teenagers to have a part-time job.",
+      "why": "'Idea' is a singular countable noun, so it needs an article even when an adjective comes before it: a good idea."
+    },
+    {
+      "id": "article-a-before-you-sound",
+      "category": "nouns-articles",
+      "wrong": "I completed my first degree at an university in Malaysia.",
+      "right": "I completed my first degree at a university in Malaysia.",
+      "why": "The choice between 'a' and 'an' depends on the first sound, not the first letter, and 'university' starts with a 'you' sound, so it takes 'a'."
+    },
+    {
+      "id": "article-the-same",
+      "category": "nouns-articles",
+      "wrong": "My cousin and I went to same school, so we have always been close.",
+      "right": "My cousin and I went to the same school, so we have always been close.",
+      "why": "'Same' is always used with 'the': the same school, the same age, the same as."
+    },
+    {
+      "id": "article-the-internet",
+      "category": "nouns-articles",
+      "wrong": "Most teenagers in my country get their news from internet, not from newspapers.",
+      "right": "Most teenagers in my country get their news from the internet, not from newspapers.",
+      "why": "Used as a noun on its own, 'internet' takes 'the' (from the internet, on the internet) because there is only one; it drops the article only before another noun, as in 'internet access'."
+    },
+    {
+      "id": "noun-many-with-countable",
+      "category": "nouns-articles",
+      "wrong": "There are not much jobs for graduates in my home town, so most of them move away.",
+      "right": "There are not many jobs for graduates in my home town, so most of them move away.",
+      "why": "'Much' goes with uncountable nouns, while plural countable nouns such as jobs take 'many' or 'a lot of'."
+    },
+    {
+      "id": "noun-people-not-peoples",
+      "category": "nouns-articles",
+      "wrong": "Many peoples in my country cannot afford to buy a house.",
+      "right": "Many people in my country cannot afford to buy a house.",
+      "why": "'People' is already the plural of 'person'; 'peoples' means different nations or ethnic groups."
+    },
+    {
+      "id": "noun-compound-singular",
+      "category": "nouns-articles",
+      "wrong": "Last summer I took a three-months course in digital marketing.",
+      "right": "Last summer I took a three-month course in digital marketing.",
+      "why": "When a number and a noun describe another noun, that first noun stays singular: a three-month course, a ten-year-old boy."
+    },
+    {
+      "id": "article-the-first",
+      "category": "nouns-articles",
+      "wrong": "My mother was first person in her family to go to university.",
+      "right": "My mother was the first person in her family to go to university.",
+      "why": "Ordinal numbers such as first, second and third need 'the' (or a possessive such as 'my') before a noun: the first person, my second year."
+    },
+    {
+      "id": "article-the-elderly",
+      "category": "nouns-articles",
+      "wrong": "Governments should do more to support elderly, especially those who live alone.",
+      "right": "Governments should do more to support the elderly, especially those who live alone.",
+      "why": "An adjective used as a noun for a whole group of people needs 'the' (the elderly, the poor, the unemployed), or you can add a noun: elderly people."
+    },
+    {
+      "id": "noun-work-uncountable",
+      "category": "nouns-articles",
+      "wrong": "I am looking for a work in the hotel industry after I finish my diploma.",
+      "right": "I am looking for a job in the hotel industry after I finish my diploma.",
+      "why": "'Work' meaning employment is uncountable, so it cannot take 'a'; say 'a job' or simply 'work'."
+    },
+    {
+      "id": "noun-most-of-the",
+      "category": "nouns-articles",
+      "wrong": "Most of people in my city travel to work by metro.",
+      "right": "Most people in my city travel to work by metro.",
+      "why": "Use 'most' + noun for people or things in general; 'most of' must be followed by a word such as the, my or these."
+    },
+    {
+      "id": "prep-discuss-no-about",
+      "category": "prepositions",
+      "wrong": "This essay will discuss about the main advantages of studying online.",
+      "right": "This essay will discuss the main advantages of studying online.",
+      "why": "'Discuss' takes a direct object, so no preposition follows it (compare 'talk about' and 'a discussion about')."
+    },
+    {
+      "id": "prep-comprise-no-of",
+      "category": "prepositions",
+      "wrong": "The committee comprises of twelve members from different departments.",
+      "right": "The committee comprises twelve members from different departments.",
+      "why": "'Comprise' takes a direct object; if you want to use 'of', choose 'consists of' or 'is made up of' instead."
+    },
+    {
+      "id": "prep-cope-with",
+      "category": "prepositions",
+      "wrong": "Many first-year students find it hard to cope up with the pressure of exams.",
+      "right": "Many first-year students find it hard to cope with the pressure of exams.",
+      "why": "The verb is 'cope with', with no 'up', even though similar phrasal verbs such as 'keep up with' do contain one."
+    },
+    {
+      "id": "prep-depend-on",
+      "category": "prepositions",
+      "wrong": "How much you earn in this job depends of your experience.",
+      "right": "How much you earn in this job depends on your experience.",
+      "why": "'Depend' is always followed by 'on' (or the more formal 'upon'), never by 'of' or 'from'."
+    },
+    {
+      "id": "prep-listen-to",
+      "category": "prepositions",
+      "wrong": "In my free time I enjoy listening music, especially old Bollywood songs.",
+      "right": "In my free time I enjoy listening to music, especially old Bollywood songs.",
+      "why": "'Listen' needs 'to' before its object, whereas 'hear' takes an object directly."
+    },
+    {
+      "id": "prep-responsible-for",
+      "category": "prepositions",
+      "wrong": "Parents are responsible of teaching their children basic manners.",
+      "right": "Parents are responsible for teaching their children basic manners.",
+      "why": "'Responsible' is followed by 'for' + a noun or an -ing form."
+    },
+    {
+      "id": "prep-good-at",
+      "category": "prepositions",
+      "wrong": "At school I was always good in maths, so I chose to study engineering.",
+      "right": "At school I was always good at maths, so I chose to study engineering.",
+      "why": "'Good' and 'bad' take 'at' before a skill, subject or activity: good at maths, bad at cooking."
+    },
+    {
+      "id": "prep-interested-in",
+      "category": "prepositions",
+      "wrong": "I have always been interested about different cultures and languages.",
+      "right": "I have always been interested in different cultures and languages.",
+      "why": "'Interested' is followed by 'in'; 'about' goes with other adjectives such as 'curious' and 'excited'."
+    },
+    {
+      "id": "prep-married-to",
+      "category": "prepositions",
+      "wrong": "My elder brother is married with a primary school teacher from Nairobi.",
+      "right": "My elder brother is married to a primary school teacher from Nairobi.",
+      "why": "You are 'married to' a person; 'married with' appears only before a mention of children, as in 'married with two children'."
+    },
+    {
+      "id": "prep-reason-for",
+      "category": "prepositions",
+      "wrong": "One reason of the rise in house prices is the shortage of land.",
+      "right": "One reason for the rise in house prices is the shortage of land.",
+      "why": "The noun 'reason' is followed by 'for' + noun, or by 'why' + clause."
+    },
+    {
+      "id": "prep-effect-on",
+      "category": "prepositions",
+      "wrong": "Social media has a huge effect to the way teenagers see themselves.",
+      "right": "Social media has a huge effect on the way teenagers see themselves.",
+      "why": "The nouns 'effect', 'impact' and 'influence' are followed by 'on'."
+    },
+    {
+      "id": "prep-increase-in",
+      "category": "prepositions",
+      "wrong": "There was a sharp increase of the number of tourists after the new airport opened.",
+      "right": "There was a sharp increase in the number of tourists after the new airport opened.",
+      "why": "After the nouns increase, rise, fall and decrease, use 'in' for the thing that changes and keep 'of' for the amount (an increase of 20%)."
+    },
+    {
+      "id": "prep-arrive-in-at",
+      "category": "prepositions",
+      "wrong": "When I first arrived to Toronto, I was shocked by how cold the winters were.",
+      "right": "When I first arrived in Toronto, I was shocked by how cold the winters were.",
+      "why": "'Arrive' takes 'in' for a city or country and 'at' for a building or smaller place (arrive at the airport), but never 'to'."
+    },
+    {
+      "id": "prep-on-the-train",
+      "category": "prepositions",
+      "wrong": "I often meet my classmates in the train, so we chat all the way to college.",
+      "right": "I often meet my classmates on the train, so we chat all the way to college.",
+      "why": "Use 'on' for public transport and other large vehicles (on the train, on a bus, on a plane) and 'in' for cars and taxis."
+    },
+    {
+      "id": "prep-go-home",
+      "category": "prepositions",
+      "wrong": "After my evening classes I usually go to home and cook something simple.",
+      "right": "After my evening classes I usually go home and cook something simple.",
+      "why": "After verbs of movement such as go, come and get, 'home' works like an adverb, so it takes no 'to'."
+    },
+    {
+      "id": "prep-between-and",
+      "category": "prepositions",
+      "wrong": "Between 2005 to 2015, the number of cinema visits almost halved.",
+      "right": "Between 2005 and 2015, the number of cinema visits almost halved.",
+      "why": "The pairs are fixed, 'between ... and' or 'from ... to', so 'between' is never followed by 'to'."
+    },
+    {
+      "id": "prep-at-the-age-of",
+      "category": "prepositions",
+      "wrong": "In my country, children usually start school in the age of six.",
+      "right": "In my country, children usually start school at the age of six.",
+      "why": "Use 'at' for a point in someone's life: at the age of six, at 18, at the start of university."
+    },
+    {
+      "id": "struct-embedded-question-letter",
+      "category": "sentence-structure",
+      "wrong": "I would be grateful if you could tell me when will the repairs be completed.",
+      "right": "I would be grateful if you could tell me when the repairs will be completed.",
+      "why": "A question inside a statement or a polite request uses normal statement word order, with the subject before the verb."
+    },
+    {
+      "id": "struct-direct-question-order",
+      "category": "sentence-structure",
+      "wrong": "Sorry, what you mean by 'public spaces'?",
+      "right": "Sorry, what do you mean by 'public spaces'?",
+      "why": "A direct question with a main verb needs an auxiliary (do, does or did) before the subject."
+    },
+    {
+      "id": "struct-because-so",
+      "category": "sentence-structure",
+      "wrong": "Because the city centre has very little parking, so most people take the bus.",
+      "right": "Because the city centre has very little parking, most people take the bus.",
+      "why": "'Because' and 'so' both link a cause to a result, so a sentence uses only one of them."
+    },
+    {
+      "id": "struct-although-fragment",
+      "category": "sentence-structure",
+      "wrong": "Public transport in my city is cheap and reliable. Although it is very crowded in the rush hour.",
+      "right": "Public transport in my city is cheap and reliable, although it is very crowded in the rush hour.",
+      "why": "A clause that begins with a word such as although, because or when cannot be a sentence on its own, so join it to a main clause."
+    },
+    {
+      "id": "struct-there-are-not-have",
+      "category": "sentence-structure",
+      "wrong": "There have many parks and museums in my home town.",
+      "right": "There are many parks and museums in my home town.",
+      "why": "To say that something exists, use 'there is' or 'there are'; 'have' needs a real subject, as in 'My home town has many parks'."
+    },
+    {
+      "id": "struct-it-is-difficult-for-me",
+      "category": "sentence-structure",
+      "wrong": "I am difficult to remember new vocabulary without writing it down.",
+      "right": "It is difficult for me to remember new vocabulary without writing it down.",
+      "why": "'Difficult' describes the task, not the person, so the pattern is 'It is difficult (for me) to + verb'."
+    },
+    {
+      "id": "struct-not-only-inversion",
+      "category": "sentence-structure",
+      "wrong": "Not only cycling is cheap, but it is also good for your health.",
+      "right": "Not only is cycling cheap, but it is also good for your health.",
+      "why": "When 'not only' starts a clause, the verb or auxiliary comes before the subject, as it does in a question."
+    },
+    {
+      "id": "struct-find-it-adjective",
+      "category": "sentence-structure",
+      "wrong": "Many employees find difficult to concentrate in an open-plan office.",
+      "right": "Many employees find it difficult to concentrate in an open-plan office.",
+      "why": "When find, make or consider is followed by an adjective and a to-infinitive, you need 'it' as an empty object: find it difficult to concentrate."
+    },
+    {
+      "id": "struct-no-double-subject",
+      "category": "sentence-structure",
+      "wrong": "My best friend, she always helps me when I have a problem.",
+      "right": "My best friend always helps me when I have a problem.",
+      "why": "English does not repeat the subject with a pronoun, so after a noun subject go straight to the verb."
+    },
+    {
+      "id": "struct-negative-auxiliary",
+      "category": "sentence-structure",
+      "wrong": "Many people not understand how much sugar is in soft drinks.",
+      "right": "Many people do not understand how much sugar is in soft drinks.",
+      "why": "In the present simple and past simple, a negative needs an auxiliary: do not, does not or did not + base verb."
+    },
+    {
+      "id": "struct-question-tag",
+      "category": "sentence-structure",
+      "wrong": "You want me to describe a festival from my country, isn't it?",
+      "right": "You want me to describe a festival from my country, don't you?",
+      "why": "A question tag repeats the auxiliary and subject of its own sentence, so 'you want' becomes 'don't you', not a fixed 'isn't it'."
+    },
+    {
+      "id": "struct-reason-is-that",
+      "category": "sentence-structure",
+      "wrong": "The reason why many families move to the suburbs because houses there are cheaper.",
+      "right": "The reason why many families move to the suburbs is that houses there are cheaper.",
+      "why": "'The reason why ...' is the subject of the sentence and still needs a main verb, so complete it with 'is that', not 'because'."
+    },
+    {
+      "id": "struct-time-phrase-position",
+      "category": "sentence-structure",
+      "wrong": "I every morning drink a cup of green tea before work.",
+      "right": "I drink a cup of green tea every morning before work.",
+      "why": "Time phrases such as every morning, last week and twice a year go at the end or the start of a clause, not between the subject and the verb."
+    },
+    {
+      "id": "struct-so-that-not-too-that",
+      "category": "sentence-structure",
+      "wrong": "The final question was too difficult that nobody in my class could answer it.",
+      "right": "The final question was so difficult that nobody in my class could answer it.",
+      "why": "A result clause with 'that' follows 'so' + adjective, while 'too' + adjective is followed by 'to' + verb (too difficult to answer)."
+    },
+    {
+      "id": "struct-so-do-i",
+      "category": "sentence-structure",
+      "wrong": "My brother really enjoys cooking, and so I do.",
+      "right": "My brother really enjoys cooking, and so do I.",
+      "why": "In short additions with 'so' and 'neither', the auxiliary comes before the subject: so do I, neither does she."
+    },
+    {
+      "id": "struct-the-more-the-more",
+      "category": "sentence-structure",
+      "wrong": "The more you practise speaking, more confident you become.",
+      "right": "The more you practise speaking, the more confident you become.",
+      "why": "This double comparative needs 'the' at the start of both halves: 'the more ..., the more ...'."
+    },
+    {
+      "id": "struct-adverb-not-before-object",
+      "category": "sentence-structure",
+      "wrong": "I like very much reading historical novels.",
+      "right": "I like reading historical novels very much.",
+      "why": "An adverb such as 'very much' does not go between a verb and its object, so put it after the object."
+    },
+    {
+      "id": "agree-head-noun",
+      "category": "accuracy",
+      "wrong": "The quality of public services in rural areas have improved considerably over the last decade.",
+      "right": "The quality of public services in rural areas has improved considerably over the last decade.",
+      "why": "The verb agrees with the main noun of the subject ('quality'), not with the plural noun that happens to come just before it ('areas')."
+    },
+    {
+      "id": "agree-news-singular",
+      "category": "accuracy",
+      "wrong": "The news are often so depressing that I have stopped watching it.",
+      "right": "The news is often so depressing that I have stopped watching it.",
+      "why": "'News' is uncountable and takes a singular verb, even though it ends in -s."
+    },
+    {
+      "id": "agree-police-plural",
+      "category": "accuracy",
+      "wrong": "The police is trying to reduce crime by putting more officers on the streets.",
+      "right": "The police are trying to reduce crime by putting more officers on the streets.",
+      "why": "'Police' is always plural and takes a plural verb; for one person, say 'a police officer'."
+    },
+    {
+      "id": "agree-each-of-singular",
+      "category": "accuracy",
+      "wrong": "Each of the rooms have its own bathroom and a small balcony.",
+      "right": "Each of the rooms has its own bathroom and a small balcony.",
+      "why": "'Each' looks at things one at a time, so 'each of the' + plural noun takes a singular verb."
+    },
+    {
+      "id": "agree-a-number-of-plural",
+      "category": "accuracy",
+      "wrong": "A number of factors has contributed to the rise in childhood obesity.",
+      "right": "A number of factors have contributed to the rise in childhood obesity.",
+      "why": "'A number of' means 'several' and takes a plural verb, whereas 'the number of' (one figure) takes a singular verb."
+    },
+    {
+      "id": "agree-relative-clause-verb",
+      "category": "accuracy",
+      "wrong": "Young people who lives in rural areas often move to cities to find work.",
+      "right": "Young people who live in rural areas often move to cities to find work.",
+      "why": "The verb in a 'who' clause agrees with the noun that 'who' refers to, which here is the plural 'young people'."
+    },
+    {
+      "id": "agree-pronoun-gender",
+      "category": "accuracy",
+      "wrong": "My aunt runs a small clothes shop, and he opens it at seven every morning, even on Sundays.",
+      "right": "My aunt runs a small clothes shop, and she opens it at seven every morning, even on Sundays.",
+      "why": "A pronoun must match the person it refers to: 'she' and 'her' for a woman, 'he' and 'him' for a man."
+    },
+    {
+      "id": "agree-uncountable-it",
+      "category": "accuracy",
+      "wrong": "Money is important, but they cannot buy good health.",
+      "right": "Money is important, but it cannot buy good health.",
+      "why": "An uncountable noun such as money, advice or traffic is referred to with the singular pronoun 'it'."
+    },
+    {
+      "id": "pattern-want-object-infinitive",
+      "category": "accuracy",
+      "wrong": "My parents want that I study medicine, but I prefer engineering.",
+      "right": "My parents want me to study medicine, but I prefer engineering.",
+      "why": "'Want' is followed by an object + to-infinitive (want me to study), never by a 'that' clause."
+    },
+    {
+      "id": "pattern-decide-to",
+      "category": "accuracy",
+      "wrong": "After failing my driving test twice, I decided taking lessons with a professional instructor.",
+      "right": "After failing my driving test twice, I decided to take lessons with a professional instructor.",
+      "why": "'Decide' is followed by a to-infinitive, like plan, hope, agree and refuse."
+    },
+    {
+      "id": "pattern-recommend-ing",
+      "category": "accuracy",
+      "wrong": "I would recommend to visit the old town early in the morning, before the crowds arrive.",
+      "right": "I would recommend visiting the old town early in the morning, before the crowds arrive.",
+      "why": "'Recommend' is followed by an -ing form or a that-clause, never directly by a to-infinitive."
+    },
+    {
+      "id": "pattern-worth-ing",
+      "category": "accuracy",
+      "wrong": "The national museum is definitely worth to visit if you are interested in history.",
+      "right": "The national museum is definitely worth visiting if you are interested in history.",
+      "why": "'Worth' is followed by an -ing form or a noun: worth visiting, worth trying, worth the effort."
+    },
+    {
+      "id": "pattern-be-used-to-ing",
+      "category": "accuracy",
+      "wrong": "I am used to wake up at five because I help in my family's bakery.",
+      "right": "I am used to waking up at five because I help in my family's bakery.",
+      "why": "In 'be used to', meaning 'be accustomed to', 'to' is a preposition, so it is followed by an -ing form."
+    },
+    {
+      "id": "pattern-prevent-from",
+      "category": "accuracy",
+      "wrong": "Speed cameras prevent drivers to go too fast near schools.",
+      "right": "Speed cameras prevent drivers from going too fast near schools.",
+      "why": "'Prevent' and 'discourage' take an object + from + -ing form, not a to-infinitive."
+    },
+    {
+      "id": "pattern-allow-to",
+      "category": "accuracy",
+      "wrong": "Some schools do not allow students using their phones during break time.",
+      "right": "Some schools do not allow students to use their phones during break time.",
+      "why": "When 'allow' has a person as its object, the next verb is a to-infinitive: allow students to use, allow us to leave."
+    },
+    {
+      "id": "pattern-succeed-in",
+      "category": "accuracy",
+      "wrong": "Only a small number of applicants succeed to get a place at the top universities.",
+      "right": "Only a small number of applicants succeed in getting a place at the top universities.",
+      "why": "'Succeed' is followed by 'in' + -ing form, not by a to-infinitive (compare 'manage to get')."
+    },
+    {
+      "id": "adj-bored-boring",
+      "category": "adjectives-adverbs",
+      "wrong": "I felt very boring during the lecture, so I nearly fell asleep.",
+      "right": "I felt very bored during the lecture, so I nearly fell asleep.",
+      "why": "-ed adjectives describe how a person feels and -ing adjectives describe what causes the feeling: a boring lecture, a bored student."
+    },
+    {
+      "id": "adv-describe-verb-task1",
+      "category": "adjectives-adverbs",
+      "wrong": "The number of online shoppers increased rapid between 2015 and 2020.",
+      "right": "The number of online shoppers increased rapidly between 2015 and 2020.",
+      "why": "To describe how something happens, use an adverb, so the verb 'increased' takes 'rapidly', not the adjective 'rapid'."
+    },
+    {
+      "id": "adj-double-comparative",
+      "category": "adjectives-adverbs",
+      "wrong": "Renting a flat in the suburbs is more cheaper than renting one in the city centre.",
+      "right": "Renting a flat in the suburbs is cheaper than renting one in the city centre.",
+      "why": "Short adjectives form the comparative with -er and long ones with 'more', but never both at once: cheaper or more expensive, not more cheaper."
+    },
+    {
+      "id": "adv-too-negative",
+      "category": "adjectives-adverbs",
+      "wrong": "The food at the festival was too good, so we went back the next evening.",
+      "right": "The food at the festival was really good, so we went back the next evening.",
+      "why": "'Too' means more than is acceptable or wanted, so it is negative; for a strong positive meaning use 'very' or 'really'."
+    },
+    {
+      "id": "adj-enough-position",
+      "category": "adjectives-adverbs",
+      "wrong": "My salary is not enough high to rent a flat in the city centre.",
+      "right": "My salary is not high enough to rent a flat in the city centre.",
+      "why": "'Enough' comes after an adjective or adverb (high enough) but before a noun (enough money)."
+    },
+    {
+      "id": "adj-before-noun",
+      "category": "adjectives-adverbs",
+      "wrong": "We stayed in a hotel very comfortable near the beach.",
+      "right": "We stayed in a very comfortable hotel near the beach.",
+      "why": "In English an adjective normally goes before the noun it describes, not after it."
+    },
+    {
+      "id": "adj-order-size-material",
+      "category": "adjectives-adverbs",
+      "wrong": "My grandparents live in a stone small house at the foot of the hills.",
+      "right": "My grandparents live in a small stone house at the foot of the hills.",
+      "why": "When several adjectives come before a noun, size and age come before material: a small stone house, an old wooden table."
+    },
+    {
+      "id": "adj-no-plural",
+      "category": "adjectives-adverbs",
+      "wrong": "Universities now offer many differents options for part-time students.",
+      "right": "Universities now offer many different options for part-time students.",
+      "why": "English adjectives do not change for plural nouns, so they never take -s."
+    },
+    {
+      "id": "adv-hard-hardly",
+      "category": "adjectives-adverbs",
+      "wrong": "My father worked hardly all his life to give us a good education.",
+      "right": "My father worked hard all his life to give us a good education.",
+      "why": "'Hard' is both an adjective and an adverb, while 'hardly' is a different word meaning 'almost not'."
+    },
+    {
+      "id": "adv-well-not-good",
+      "category": "adjectives-adverbs",
+      "wrong": "I think I did good in the listening test, but the reading was harder.",
+      "right": "I think I did well in the listening test, but the reading was harder.",
+      "why": "'Good' is an adjective, so to describe how you did something, use its adverb 'well'."
+    },
+    {
+      "id": "adj-superlative-the",
+      "category": "adjectives-adverbs",
+      "wrong": "Leaving my home country was most difficult decision I have ever made.",
+      "right": "Leaving my home country was the most difficult decision I have ever made.",
+      "why": "A superlative before a noun needs 'the': the most difficult, the best, the largest."
+    },
+    {
+      "id": "adj-older-not-elder",
+      "category": "adjectives-adverbs",
+      "wrong": "My sister is three years elder than me.",
+      "right": "My sister is three years older than me.",
+      "why": "'Elder' goes before a noun (my elder sister) and is never followed by 'than', so comparisons need 'older'."
+    },
+    {
+      "id": "adj-extreme-absolutely",
+      "category": "adjectives-adverbs",
+      "wrong": "The view from the top of the mountain was very amazing.",
+      "right": "The view from the top of the mountain was absolutely amazing.",
+      "why": "Extreme adjectives such as amazing, terrible and huge already mean 'very', so use 'absolutely' or 'really' with them instead."
+    },
+    {
+      "id": "adj-after-linking-verb",
+      "category": "adjectives-adverbs",
+      "wrong": "The old harbour looks beautifully at night when the lights come on.",
+      "right": "The old harbour looks beautiful at night when the lights come on.",
+      "why": "After linking verbs such as look, seem, sound and feel, use an adjective, because it describes the subject rather than an action."
+    },
+    {
+      "id": "adv-a-lot-with-verb",
+      "category": "adjectives-adverbs",
+      "wrong": "My home town has changed very since I was a child.",
+      "right": "My home town has changed a lot since I was a child.",
+      "why": "'Very' can only describe an adjective or an adverb, so to make a verb stronger use 'a lot' or 'very much'."
+    },
+    {
+      "id": "adj-twice-as-much-as",
+      "category": "adjectives-adverbs",
+      "wrong": "In 2010, women spent twice more time on housework than men.",
+      "right": "In 2010, women spent twice as much time on housework as men.",
+      "why": "With multiples, use 'twice' or 'three times' + 'as much / as many ... as', not 'twice more ... than'."
+    }
+  ]
+}

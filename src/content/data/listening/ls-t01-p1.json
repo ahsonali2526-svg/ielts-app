@@ -1,0 +1,127 @@
+{
+  "kind": "listening",
+  "id": "ls-t01-p1",
+  "test": 1,
+  "part": 1,
+  "title": "Booking a pottery course",
+  "blurb": "A woman phones a community arts centre to reserve a place on an evening pottery course.",
+  "topic": "arts",
+  "scenario": "You will hear a telephone conversation between a woman who wants to join a pottery course and a receptionist at a community arts centre.",
+  "speakers": [
+    { "id": "A", "name": "Amara", "role": "Caller who wants to book a course", "gender": "female", "accent": "british" },
+    { "id": "B", "name": "Callum Reid", "role": "Receptionist at the arts centre", "gender": "male", "accent": "australian" }
+  ],
+  "script": [
+    { "speaker": "B", "text": "Good afternoon, Greystone Community Arts Centre, Callum speaking. How can I help you?" },
+    { "speaker": "A", "text": "Oh, hello. I picked up your summer brochure at the library last week, and I'd like to book a place on one of the pottery courses, if there's still room." },
+    { "speaker": "B", "text": "No worries, let me just bring up the booking form. Right, here we are. So, we're running two pottery courses for beginners this term. One is Wheel Throwing, where you learn to make bowls and mugs on the potter's wheel. The other is Hand Building, which is all about shaping the clay with your fingers and a few simple tools." },
+    { "speaker": "A", "text": "I think I'd prefer the wheel one, actually. A friend of mine did it last year and absolutely loved it." },
+    { "speaker": "B", "text": "Ah, I'm afraid Wheel Throwing filled up within a couple of days. I could add you to the waiting list, but to be honest, there are already six people on it, so I wouldn't hold out much hope." },
+    { "speaker": "A", "text": "Oh, that's a shame. Well, in that case, put me down for Hand Building. I've never touched clay in my life, so it's probably a sensible place to start anyway." },
+    { "speaker": "B", "text": "I think you'll enjoy it. By the end, most people have made a couple of pots and a small sculpture to take home. Now, that course runs on two different evenings, Tuesday or Thursday. Which would suit you better?" },
+    { "speaker": "A", "text": "Tuesday, I think. Oh, hang on, no. My choir has just moved its rehearsals to Tuesdays, so that won't work at all. It'll have to be the Thursday group, please." },
+    { "speaker": "B", "text": "Thursday it is. There's plenty of room in that one, and we never take more than ten in a class, so you'll get lots of help from the tutor." },
+    { "speaker": "A", "text": "Lovely. And when does it start? The brochure said the 2nd of May, I think." },
+    { "speaker": "B", "text": "It did, yes, but that's changed since the brochure was printed. We're having a new kiln fitted that week, so the studio will be closed. The first session will now be on the 9th of May, and the course runs for eight weeks from then." },
+    { "speaker": "A", "text": "Right, a week later, then. I'll put that in my diary. And is it a six o'clock start? I'd be coming straight from work, you see." },
+    { "speaker": "B", "text": "It used to be six, but quite a few people told us they struggled to get here in time. So this term we've pushed it back to 6:30. You'll finish at 8:30, so it's still a full two hours." },
+    { "speaker": "A", "text": "That's much better for me, actually. I don't leave the office until quarter to six." },
+    { "speaker": "B", "text": "Great. Let me take a few details, then. Can I have your full name, please?" },
+    { "speaker": "A", "text": "Yes, it's Amara Deverell." },
+    { "speaker": "B", "text": "Thanks, Amara. And is the surname D-E-V-E-R-I-L-L?" },
+    { "speaker": "A", "text": "Not quite. Everybody gets that wrong. It's D-E-V-E-R-E, double L." },
+    { "speaker": "B", "text": "E, double L. Sorry about that, I've corrected it. And could I take a contact number, in case we ever have to cancel a session at short notice?" },
+    { "speaker": "A", "text": "Of course. My mobile is oh seven seven double oh, nine double oh, one four six." },
+    { "speaker": "B", "text": "One four six. Thank you. And could I have your home address as well? I'm asking because anyone who lives in the borough pays a reduced rate." },
+    { "speaker": "A", "text": "Oh, I didn't know that. It's 18 Yarrow Close, in Marlow Green. Yarrow is spelt Y-A-double R-O-W, like the wild flower." },
+    { "speaker": "B", "text": "Marlow Green. Let me just check that against our list. Yes, that's inside the borough boundary, so you qualify for the discount. The full fee is £120, but residents get twenty per cent off, which brings it down to £96 for the whole course. That covers all your clay and glazes, and the firing as well." },
+    { "speaker": "A", "text": "That's very reasonable. Can I pay the whole amount by card now, over the phone?" },
+    { "speaker": "B", "text": "Sorry, we're not able to take card payments over the phone any more. We only need a £20 deposit today to hold your place, though, and the balance is due on the first evening. Most people either drop the deposit in as cash at reception, or do a bank transfer." },
+    { "speaker": "A", "text": "I can't really get over there during the day, so cash is out. I'll do a bank transfer this evening when I get home." },
+    { "speaker": "B", "text": "Perfect. I'll text our account details to your mobile, along with a booking reference, as soon as we finish this call." },
+    { "speaker": "A", "text": "Thanks. Now, is there anything I need to bring with me? Tools, or a towel, or anything like that?" },
+    { "speaker": "B", "text": "Tools are all provided, so don't buy any. We used to ask everyone to bring an old towel, but the studio keeps a stack of those now. The one thing you will need is an apron, because the clay really does get everywhere. And I wouldn't wear anything you're especially fond of." },
+    { "speaker": "A", "text": "I'm sure I can dig one out from somewhere. And where do I go when I arrive? I've only ever been to the café." },
+    { "speaker": "B", "text": "Good question, because it catches a lot of people out. The main doors are locked at six, once reception closes. So in the evenings you'll need to use the side entrance, which is on Foundry Lane, next to the bike racks. The pottery studio is the first door on your left once you're inside." },
+    { "speaker": "A", "text": "Foundry Lane, by the bike racks. Got it. Is there anywhere to park round there?" },
+    { "speaker": "B", "text": "There is. Our car park's free after five, and it's hardly ever full on a Thursday. Your tutor will be Ines, by the way, and she likes everyone to be there about ten minutes early on the first night, so she can show you round." },
+    { "speaker": "A", "text": "Ten minutes early, right. Well, I think that's everything. Thank you, you've been really helpful." },
+    { "speaker": "B", "text": "My pleasure, Amara. Enjoy the course. Bye now." },
+    { "speaker": "A", "text": "Bye." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Greystone Community Arts Centre: Course Booking Form",
+        "text": "# Course\nPottery course chosen: [[1]]\nDay of class: [[2]]\nCourse begins on: [[3]]\nLength of course: 8 weeks\nClass starts at: [[4]] pm\n# Customer\nFirst name: Amara\nSurname: [[5]]\nMobile: 07700 900 146\nAddress: 18 [[6]] Close, Marlow Green\n# Payment\nFee with residents' discount: [[7]]\nMethod of paying £20 deposit: [[8]]\n# First evening\nMust bring: an [[9]]\nEnter the building through the [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["hand building", "handbuilding"],
+          "explanation": "Amara first asks for 'the wheel one', but Callum tells her that Wheel Throwing 'filled up within a couple of days' and the waiting list is already long. She then changes her mind and says 'put me down for Hand Building'. Wheel Throwing is the trap: it is the course she wanted, not the one she booked.",
+          "evidence": "in that case, put me down for Hand Building"
+        },
+        {
+          "n": 2,
+          "answer": ["Thursday", "Thursdays", "Thursday evening", "Thursday evenings"],
+          "explanation": "Amara starts with 'Tuesday, I think', then corrects herself because her choir now rehearses on Tuesdays. Her final choice is 'the Thursday group'. In Part 1, wait for the speaker's last word on a point before you write anything down.",
+          "evidence": "It'll have to be the Thursday group, please."
+        },
+        {
+          "n": 3,
+          "answer": ["9 May", "9th May", "9th of May", "May 9", "May 9th", "May the 9th", "ninth May", "May ninth"],
+          "explanation": "The 2nd of May is the date in the brochure, but Callum says it has changed because a new kiln is being fitted that week. 'The first session will now be on' matches 'Course begins on' in the form. Words such as 'changed' and 'now' are signals that an earlier detail is being replaced.",
+          "evidence": "The first session will now be on the 9th of May"
+        },
+        {
+          "n": 4,
+          "answer": ["6.30", "6:30", "six thirty", "6.30 pm", "6:30 pm", "6.30pm", "6:30pm"],
+          "explanation": "Amara asks whether it is 'a six o'clock start', but Callum explains that six is the old time and that this term it has been 'pushed back' (moved later) to 6:30. Do not write 8:30, which is when the class finishes. The form already prints 'pm', so the time on its own is enough.",
+          "evidence": "So this term we've pushed it back to 6:30."
+        },
+        {
+          "n": 5,
+          "answer": ["Deverell"],
+          "explanation": "Callum guesses the spelling with an I near the end (D-E-V-E-R-I-L-L) and Amara corrects him: the name ends 'E, double L'. Names in Part 1 are nearly always spelt out, so write the letters as you hear them and remember that 'double L' means LL.",
+          "evidence": "It's D-E-V-E-R-E, double L."
+        },
+        {
+          "n": 6,
+          "answer": ["Yarrow"],
+          "explanation": "Amara gives her address as '18 Yarrow Close' and then spells the street name: Y-A-double R-O-W. 'Double R' means RR, so the word has six letters. The house number and the area, Marlow Green, are already printed on the form, so only the street name is needed.",
+          "evidence": "Yarrow is spelt Y-A-double R-O-W"
+        },
+        {
+          "n": 7,
+          "answer": ["£96", "96", "£96.00", "96 pounds", "ninety-six", "ninety-six pounds"],
+          "explanation": "Two course prices are mentioned. £120 is 'the full fee', but Amara lives inside the borough, so she gets twenty per cent off, 'which brings it down to £96'. The form asks for the fee with the residents' discount, so £120 is wrong, and the £20 mentioned a little later is only the deposit.",
+          "evidence": "which brings it down to £96 for the whole course"
+        },
+        {
+          "n": 8,
+          "answer": ["bank transfer", "transfer"],
+          "explanation": "Three ways of paying come up. The centre no longer takes card payments over the phone, and Amara rules out cash because she cannot get to reception during the day. That leaves her decision: 'I'll do a bank transfer this evening'.",
+          "evidence": "I'll do a bank transfer this evening when I get home."
+        },
+        {
+          "n": 9,
+          "answer": ["apron"],
+          "explanation": "Amara suggests tools or a towel, but tools are provided and the studio now keeps its own towels. 'The one thing you will need' matches 'Must bring' in the form. The phrase 'We used to ask' tells you that the old towel belongs to the past, so it is not the answer.",
+          "evidence": "The one thing you will need is an apron"
+        },
+        {
+          "n": 10,
+          "answer": ["side entrance"],
+          "explanation": "The main doors are a distractor: they are 'locked at six, once reception closes'. For evening classes Callum says 'you'll need to use the side entrance', which the form paraphrases as 'Enter the building through'. Foundry Lane is the street the entrance is on, not the way in itself.",
+          "evidence": "So in the evenings you'll need to use the side entrance"
+        }
+      ]
+    }
+  ]
+}

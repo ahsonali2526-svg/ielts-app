@@ -1,0 +1,174 @@
+{
+  "kind": "reading",
+  "id": "ac-t06-p2",
+  "module": "academic",
+  "test": 6,
+  "part": 2,
+  "title": "The Shorter Week on Trial",
+  "blurb": "Employers around the world have tested a four-day week on full pay. What did the trials find, and how far can their results be trusted?",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "The Shorter Week on Trial",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "The working week has been shortened before. In the late nineteenth century, factory employees in Europe and North America often worked well over fifty hours across six days. By the 1960s, a week of around forty hours, spread over five days, had become the norm in much of the industrialised world, helped along by trade union campaigns and by employers who found that exhausted workers made more mistakes and had more accidents. In 1930 the economist John Maynard Keynes went further, predicting that within a century rising productivity would allow people to work about fifteen hours a week. Output per worker has risen several times over since then, yet the standard full-time week has barely moved for half a century. The recent wave of four-day-week trials is, in part, an attempt to restart a reduction that stalled."
+        },
+        {
+          "label": "B",
+          "text": "Part of the difficulty in judging the evidence is that the phrase 'four-day week' covers several quite different arrangements. The version tested in most recent trials is often summarised as '100-80-100': staff keep 100 per cent of their pay and work 80 per cent of their previous hours while committing to 100 per cent of their output. A second model, the compressed week, squeezes the usual forty hours into four ten-hour days. Studies in the 1970s and 1980s found that such long days left many employees tired, and a number of schemes were abandoned. Treating the two as the same thing, as headlines frequently do, confuses the debate: one simply rearranges the hours, while the other removes a fifth of them. A third variant staggers days off, so that a business stays open five or six days while each employee works four."
+        },
+        {
+          "label": "C",
+          "text": "The largest body of evidence comes from coordinated programmes, in which groups of employers adopt the 100-80-100 model together and share data with independent researchers. In one such programme, run over six months by a non-profit network called the Working Time Forum, seventy-four organisations employing around 3,100 people took part, ranging from a recruitment agency to a chain of bakeries. Revenue was broadly unchanged, and in some cases rose slightly. Absence due to illness fell by about a third, and the number of staff resigning dropped by more than half compared with the same months of the previous year. Self-reported levels of burnout also improved sharply. When the six months were over, sixty-one of the organisations chose to keep the shorter week, nine extended the trial, and only four returned to their original hours."
+        },
+        {
+          "label": "D",
+          "text": "How can five days' work be done in four? Interviews with participants suggest that few of them simply worked faster. Instead, organisations went looking for hours that the conventional week had been quietly losing. At a forty-person architecture practice in Lisbon, the managing partner, Inês Duarte, asked staff to record how they spent a fortnight. Almost a quarter of their time turned out to go on internal meetings, many of which, she says, 'existed mainly because they had always existed'. The practice limited most meetings to twenty-five minutes and declared Tuesday and Thursday mornings free of interruptions: phones were diverted and the office messaging system was paused. The most persuasive explanation for the trials' results is therefore not that employees suddenly began working harder or faster, but that a surprising share of the ordinary working week had been absorbed by activity that produced very little."
+        },
+        {
+          "label": "E",
+          "text": "Sceptics, however, point out that the trials were hardly a random sample of the economy. Dr Kwame Asante, a labour economist who has reviewed several programmes, notes that the participants volunteered, and that a firm willing to reorganise itself around a shorter week is probably well managed to begin with. Most were small and office-based, and very few were compared with similar firms that kept to five days. Much of the evidence on well-being also comes from questionnaires completed by staff who knew a good result might let them keep their extra day off. Asante adds that the improvements recorded in the first months of almost any workplace change can owe a great deal to novelty, and may fade once the new routine becomes ordinary."
+        },
+        {
+          "label": "F",
+          "text": "The picture is more complicated wherever work is measured in hours of cover rather than in tasks completed. A hospital ward, a care home or a bus route cannot be run with a fifth fewer staff hours simply by shortening meetings. When a municipal home-care service in a Dutch city cut its carers' week from thirty-six to thirty-two hours, it had to recruit 12 per cent more staff to keep every visit covered, and its wage bill rose accordingly. Managers did record savings, since fewer carers left and far less was spent on temporary agency workers, but these recovered only part of the extra cost. For employers of this kind, a shorter week is not mainly a question of reorganising work; it is a question of money."
+        },
+        {
+          "label": "G",
+          "text": "Whether the benefits last is still an open question. Some organisations have now run shorter weeks for several years without obvious harm, while others have retreated: a packaging manufacturer in one trial went back to five days after eighteen months, when a surge in orders left its production lines unable to keep up. Taken together, the trials do not show that a four-day week would suit every employer, and they were never designed to. What they do show is that the forty-hour week is a convention rather than a law of nature, and that many organisations have far more freedom to reorganise their time than they assume. That message may prove more durable than any particular number of days."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        { "key": "i", "text": "A forecast that has largely come true" },
+        { "key": "ii", "text": "Grounds for caution about how the evidence was gathered" },
+        { "key": "iii", "text": "One label covering several distinct schemes" },
+        { "key": "iv", "text": "Technology as the main source of time saved" },
+        { "key": "v", "text": "A balanced verdict with a broader message" },
+        { "key": "vi", "text": "A long fall in working hours that came to a halt" },
+        { "key": "vii", "text": "Removing unproductive work instead of speeding up" },
+        { "key": "viii", "text": "Employers who were forced to give up the experiment" },
+        { "key": "ix", "text": "Encouraging results from a large joint experiment" },
+        { "key": "x", "text": "Workplaces where shorter hours mean higher costs" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph A",
+          "answer": ["vi"],
+          "explanation": "Paragraph A traces how the working week fell from 'well over fifty hours' to around forty, then notes that it 'has barely moved for half a century' and calls the current trials an attempt 'to restart a reduction that stalled'. 'Came to a halt' paraphrases 'stalled'. Heading i is the trap: Keynes did forecast a fifteen-hour week, but the standard week 'has barely moved for half a century', so his prediction has not come true.",
+          "evidence": "an attempt to restart a reduction that stalled"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph B",
+          "answer": ["iii"],
+          "explanation": "Paragraph B begins by saying that the phrase 'four-day week' 'covers several quite different arrangements', then describes three of them: 100-80-100, the compressed week and staggered days off. 'One label' paraphrases 'the phrase', and 'distinct schemes' paraphrases 'quite different arrangements'. The tiredness caused by long compressed days is only a supporting detail, not the main idea.",
+          "evidence": "the phrase 'four-day week' covers several quite different arrangements"
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph C",
+          "answer": ["ix"],
+          "explanation": "Paragraph C reports a programme in which seventy-four organisations adopted the same model together, with stable revenue, less sickness absence, fewer resignations and most employers keeping the shorter week. 'A large joint experiment' paraphrases a 'coordinated programme' of many employers, and the figures are clearly 'encouraging'. Heading viii is tempting because four organisations returned to their old hours, but they were a small minority and nothing says they were forced to.",
+          "evidence": "sixty-one of the organisations chose to keep the shorter week, nine extended the trial, and only four returned to their original hours"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph D",
+          "answer": ["vii"],
+          "explanation": "Paragraph D explains that 'few of them simply worked faster'; instead, organisations hunted for hours the normal week 'had been quietly losing', as the Lisbon practice did by cutting meetings. 'Removing unproductive work' paraphrases this search for wasted time, and 'instead of speeding up' matches 'not ... working harder or faster'. Heading iv is a trap: the only technology mentioned, the phones and the messaging system, was diverted or paused rather than used to save time.",
+          "evidence": "not that employees suddenly began working harder or faster, but that a surprising share of the ordinary working week had been absorbed by activity that produced very little"
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph E",
+          "answer": ["ii"],
+          "explanation": "Paragraph E sets out the sceptics' case: the organisations volunteered, most were small and office-based, few were compared with similar firms, and much of the well-being data came from staff who wanted a good result. Each of these is a weakness in the way the evidence was collected, so 'grounds for caution' sums up the paragraph. It does not describe any trial being abandoned, so heading viii does not fit.",
+          "evidence": "Sceptics, however, point out that the trials were hardly a random sample of the economy."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph F",
+          "answer": ["x"],
+          "explanation": "Paragraph F explains that where work depends on 'hours of cover', such as in hospitals and care homes, shorter hours need more staff: the Dutch home-care service had to recruit 12 per cent more carers and its 'wage bill rose'. The last sentence sums this up by calling it 'a question of money'. Heading viii does not fit, because the paragraph never says the service gave up the shorter week.",
+          "evidence": "For employers of this kind, a shorter week is not mainly a question of reorganising work; it is a question of money."
+        },
+        {
+          "n": 7,
+          "prompt": "Paragraph G",
+          "answer": ["v"],
+          "explanation": "Paragraph G weighs both sides, noting that some organisations have kept shorter weeks for years while others have gone back. The writer then concludes that the trials do not prove the idea suits everyone but do show the forty-hour week is only a convention, a message that may outlast 'any particular number of days'. Heading viii is tempting because of the packaging manufacturer, but that is one example, not the main point.",
+          "evidence": "Taken together, the trials do not show that a four-day week would suit every employer, and they were never designed to. What they do show is that the forty-hour week is a convention rather than a law of nature"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the views of the writer in the passage? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "It is sensible for the media to regard four ten-hour days as equivalent to the 100-80-100 model.",
+          "answer": ["NO"],
+          "explanation": "In paragraph B the writer says that treating the compressed week and the 100-80-100 model as the same thing, 'as headlines frequently do, confuses the debate', because one rearranges the hours while the other removes a fifth of them. 'The media' paraphrases 'headlines', and the writer clearly thinks the practice is unhelpful, so the statement contradicts the writer's view.",
+          "evidence": "Treating the two as the same thing, as headlines frequently do, confuses the debate"
+        },
+        {
+          "n": 9,
+          "prompt": "Public authorities should be prepared to fund the extra staff that services such as home care would need in order to offer a shorter week.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph F says the home-care service's wage bill rose and that for such employers a shorter week is 'a question of money', but the writer never says who ought to pay, or whether public authorities should. Be careful not to add your own opinion: pointing out a cost is not the same as recommending who should cover it."
+        },
+        {
+          "n": 10,
+          "prompt": "The trials indicate that the length of the standard working week is a matter of custom rather than necessity.",
+          "answer": ["YES"],
+          "explanation": "In paragraph G the writer states that the trials show 'the forty-hour week is a convention rather than a law of nature'. 'A matter of custom' paraphrases 'a convention', and 'rather than necessity' paraphrases 'rather than a law of nature', so the statement agrees with the writer. The writer's warning that the idea will not suit every employer does not change this point.",
+          "evidence": "the forty-hour week is a convention rather than a law of nature"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "During the Working Time Forum programme, employees took fewer days off because of ____.",
+          "answer": ["illness"],
+          "explanation": "Paragraph C says 'Absence due to illness fell by about a third'. 'Took fewer days off' paraphrases 'absence ... fell', and 'because of' matches 'due to'. 'Burnout' is a trap: it appears in the next sentence, but the passage only says that levels of burnout improved, not that absences caused by it went down.",
+          "evidence": "Absence due to illness fell by about a third"
+        },
+        {
+          "n": 12,
+          "prompt": "On two mornings each week, the Lisbon practice protected its staff from ____.",
+          "answer": ["interruptions"],
+          "explanation": "Paragraph D says the practice 'declared Tuesday and Thursday mornings free of interruptions', diverting phones and pausing the messaging system. 'Two mornings each week' paraphrases 'Tuesday and Thursday mornings'. 'Meetings' does not fit: the practice shortened meetings in general, but the passage does not say those two mornings were free of them.",
+          "evidence": "declared Tuesday and Thursday mornings free of interruptions"
+        },
+        {
+          "n": 13,
+          "prompt": "According to Asante, some of the gains seen in the early months of a trial may be the result of ____.",
+          "answer": ["novelty"],
+          "explanation": "In paragraph E Asante says early improvements 'can owe a great deal to novelty, and may fade once the new routine becomes ordinary'. 'Be the result of' paraphrases 'owe a great deal to', and 'the early months' matches 'the first months'. 'Routine' is wrong: the new routine becoming ordinary is what makes the gains fade, not what causes them.",
+          "evidence": "can owe a great deal to novelty"
+        }
+      ]
+    }
+  ]
+}

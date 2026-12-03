@@ -1,0 +1,580 @@
+{
+  "kind": "pronunciation",
+  "id": "pronunciation-sounds",
+  "title": "Sounds: minimal pairs",
+  "minimalPairs": [
+    {
+      "id": "mp-ship-sheep",
+      "sounds": ["/ɪ/", "/iː/"],
+      "title": "Short 'i' and long 'ee': ship or sheep",
+      "tip": "For /iː/ in 'sheep', spread your lips as if smiling, push the front of your tongue high and forward, and hold the sound. For /ɪ/ in 'ship', relax your lips and jaw and let the tongue sit a little lower and further back: it is a different, looser vowel, not just a shorter /iː/. Before /p/, /t/, /k/, /s/ or /tʃ/ the long vowel is clipped short, so in pairs like 'hit' and 'heat' the tongue position has to carry the difference.",
+      "hardFor": "Speakers of Spanish, Portuguese, Italian, Russian, Turkish, Arabic, Chinese, Japanese, Vietnamese and Bengali.",
+      "pairs": [
+        ["ship", "sheep"],
+        ["live", "leave"],
+        ["fill", "feel"],
+        ["hit", "heat"],
+        ["sit", "seat"],
+        ["chip", "cheap"],
+        ["fit", "feet"],
+        ["rich", "reach"],
+        ["slip", "sleep"],
+        ["still", "steal"]
+      ],
+      "sentences": [
+        "The ship was carrying three hundred sheep to the island.",
+        "If you live this close to the sea, you'll never want to leave.",
+        "It's cheap to fill up the tank this week, so don't miss the chance."
+      ]
+    },
+    {
+      "id": "mp-bed-bad",
+      "sounds": ["/e/", "/æ/"],
+      "title": "'E' and open 'a': bed or bad",
+      "tip": "For /æ/ in 'bad', drop your jaw well open and keep the tongue low and at the front of the mouth, with the lips slightly spread. For /e/ in 'bed', the jaw is only half open and the tongue sits higher. Rest a finger on your chin and say 'bed, bad': your chin should drop clearly for the second word. Both vowels are short, so the difference is how open the mouth is, not length.",
+      "hardFor": "Speakers of Chinese, Japanese, Korean, German, Dutch, Thai and Vietnamese.",
+      "pairs": [
+        ["bed", "bad"],
+        ["men", "man"],
+        ["pen", "pan"],
+        ["said", "sad"],
+        ["set", "sat"],
+        ["head", "had"],
+        ["beg", "bag"],
+        ["send", "sand"],
+        ["lend", "land"],
+        ["guess", "gas"]
+      ],
+      "sentences": [
+        "My sister said she felt sad when she left her old flat.",
+        "Can I lend you a pen, or have you got one in your bag?",
+        "The man at the desk said the next bus had already left."
+      ]
+    },
+    {
+      "id": "mp-cap-cup",
+      "sounds": ["/æ/", "/ʌ/"],
+      "title": "Front 'a' and central 'u': cap or cup",
+      "tip": "/æ/ in 'cap' is made at the front: tongue low and pushed forward, jaw open, lips slightly spread. /ʌ/ in 'cup' is made in the centre: the tongue relaxes into the middle of the mouth, the jaw opens a little less and the lips stay neutral, like a short, surprised 'uh'. Both are short. If 'cup' starts to sound like 'cop', your lips are rounding, so keep them flat and relaxed.",
+      "hardFor": "Speakers of Spanish, Italian, Greek, Russian, Polish, Japanese and Arabic.",
+      "pairs": [
+        ["cap", "cup"],
+        ["cat", "cut"],
+        ["hat", "hut"],
+        ["bag", "bug"],
+        ["ran", "run"],
+        ["match", "much"],
+        ["fan", "fun"],
+        ["lack", "luck"],
+        ["track", "truck"],
+        ["ankle", "uncle"]
+      ],
+      "sentences": [
+        "I had a cup of coffee and then ran for the bus.",
+        "My uncle hurt his ankle playing football at the club on Sunday.",
+        "The fans had so much fun that nobody wanted the match to end."
+      ]
+    },
+    {
+      "id": "mp-cot-caught",
+      "sounds": ["/ɒ/", "/ɔː/"],
+      "title": "Short 'o' and long 'or': cot or caught",
+      "tip": "/ɒ/ in 'cot' is short: jaw open, tongue low at the back, lips only slightly rounded. /ɔː/ in 'caught' is long: the back of the tongue rises higher and the lips round firmly and push forward, as when you blow out a candle slowly. Hold /ɔː/ about twice as long. In British English there is no /r/ sound in 'port', 'short' or 'sport': the spelling 'or' simply shows the long vowel.",
+      "hardFor": "Speakers of Spanish, Italian, Greek, Arabic and Chinese, and learners who mostly hear North American accents, where the contrast is often lost.",
+      "pairs": [
+        ["cot", "caught"],
+        ["pot", "port"],
+        ["shot", "short"],
+        ["spot", "sport"],
+        ["fox", "forks"],
+        ["odd", "awed"],
+        ["collar", "caller"],
+        ["stock", "stalk"],
+        ["not", "nought"],
+        ["cod", "cord"]
+      ],
+      "sentences": [
+        "I bought a pot of coffee and sat in a sunny spot near the port.",
+        "Olga thought the shot was too short to reach the top of the wall.",
+        "We walked along the shore and watched the ferry leave the dock."
+      ]
+    },
+    {
+      "id": "mp-full-fool",
+      "sounds": ["/ʊ/", "/uː/"],
+      "title": "Short and long 'oo': full or fool",
+      "tip": "/uː/ in 'fool' is long and tense: round your lips tightly, push them forward, raise the tongue high and hold the sound. /ʊ/ in 'full' is short and relaxed: the lips are loosely rounded but not pushed out, and the tongue is a little lower. In a mirror, your lips should move forward for 'pool' but stay loose for 'pull'. Some long-vowel partners here, such as 'cooed' and 'wooed', are rare words, but the short vowel is the one you need every day in 'could', 'should' and 'would'.",
+      "hardFor": "Speakers of Spanish, Portuguese, Italian, Greek, Arabic, Turkish, Persian and Chinese.",
+      "pairs": [
+        ["full", "fool"],
+        ["pull", "pool"],
+        ["pulled", "pooled"],
+        ["look", "Luke"],
+        ["soot", "suit"],
+        ["hood", "who'd"],
+        ["could", "cooed"],
+        ["should", "shooed"],
+        ["would", "wooed"]
+      ],
+      "sentences": [
+        "Could you pull the cover over the pool before it gets too full of leaves?",
+        "Look at that suit in the window; it would look good on you.",
+        "I took the new book back to school on Tuesday."
+      ]
+    },
+    {
+      "id": "mp-work-walk",
+      "sounds": ["/ɜː/", "/ɔː/"],
+      "title": "'Er' and 'or': work or walk",
+      "tip": "/ɜː/ in 'work' is a long vowel made in the centre of the mouth: jaw half open, tongue relaxed and flat, lips neutral or slightly spread and never rounded. /ɔː/ in 'walk' is also long, but the lips round strongly and push forward and the tongue pulls back. Say /ɜː/ with a slight smile, then round your lips into /ɔː/ without moving your jaw much. In British English neither vowel is followed by an /r/ sound.",
+      "hardFor": "Speakers of Korean, Japanese, Chinese, Spanish, Arabic and many West African languages.",
+      "pairs": [
+        ["work", "walk"],
+        ["word", "ward"],
+        ["bird", "board"],
+        ["shirt", "short"],
+        ["firm", "form"],
+        ["burn", "born"],
+        ["turn", "torn"],
+        ["were", "war"],
+        ["worm", "warm"],
+        ["learn", "lawn"]
+      ],
+      "sentences": [
+        "I walk to work on Thursdays, which takes about forty minutes.",
+        "She learnt the words of the song before the concert in the main hall.",
+        "The first guest to turn up had been born in the north of the country."
+      ]
+    },
+    {
+      "id": "mp-coat-caught",
+      "sounds": ["/əʊ/", "/ɔː/"],
+      "title": "'Oh' and 'or': coat or caught",
+      "tip": "/ɔː/ in 'caught' is one long, steady sound: the lips are firmly rounded from the start and the jaw does not move. /əʊ/ in 'coat' is a glide: begin with relaxed, neutral lips in the middle of the mouth, like the 'a' in 'about', then round the lips gently as the tongue moves up towards /ʊ/. In a mirror, your lips should move during 'coat' but stay still during 'caught'.",
+      "hardFor": "Speakers of Hindi, Urdu, Arabic, Spanish, Italian, German and Russian, who often use a pure 'o' vowel for /əʊ/.",
+      "pairs": [
+        ["coat", "caught"],
+        ["boat", "bought"],
+        ["low", "law"],
+        ["so", "saw"],
+        ["woke", "walk"],
+        ["bowl", "ball"],
+        ["hole", "hall"],
+        ["coal", "call"],
+        ["show", "shore"],
+        ["toe", "tore"]
+      ],
+      "sentences": [
+        "I bought a warm coat for the boat trip.",
+        "We saw the show from the back of the hall, so we didn't see much.",
+        "He woke up early and walked along the road to the shore."
+      ]
+    },
+    {
+      "id": "mp-late-let",
+      "sounds": ["/eɪ/", "/e/"],
+      "title": "'Ay' and 'e': late or let",
+      "tip": "/e/ in 'let' is a single short vowel: the jaw is half open and the tongue stays still. /eɪ/ in 'late' is a glide and a little longer: start in the /e/ position, then raise the tongue towards /ɪ/ so the jaw closes slightly at the end. Put a finger under your chin: it should rise a little during 'late', 'wait' and 'gate' but not during 'let', 'wet' and 'get'. A flat, pure 'e' in 'late' makes it sound like 'let'.",
+      "hardFor": "Speakers of Hindi, Urdu, Bengali, Punjabi, Arabic, Swahili and Yoruba, who often use a pure 'e' vowel for /eɪ/.",
+      "pairs": [
+        ["late", "let"],
+        ["wait", "wet"],
+        ["gate", "get"],
+        ["shade", "shed"],
+        ["taste", "test"],
+        ["sale", "sell"],
+        ["age", "edge"],
+        ["paper", "pepper"],
+        ["fail", "fell"],
+        ["waist", "west"]
+      ],
+      "sentences": [
+        "Sorry I'm late; they kept us waiting at the gate for ten minutes.",
+        "My neighbour said the rain left the whole place wet.",
+        "They tested the new paint every day for a week."
+      ]
+    },
+    {
+      "id": "mp-pin-bin",
+      "sounds": ["/p/", "/b/"],
+      "title": "P and B: pin or bin",
+      "tip": "Both sounds close the lips completely. /p/ is voiceless and, at the start of a stressed syllable, a strong puff of air follows it: hold a strip of paper in front of your mouth and it should flick for 'pin' but hardly move for 'bin'. /b/ has no puff, and between vowels (as in 'rabbit') you can feel your throat vibrate. At the end of a word, make the vowel before /b/ longer: 'cab' is held longer than 'cap'.",
+      "hardFor": "Speakers of Arabic (which has no /p/), Tamil and Vietnamese; the unaspirated /p/ of Hindi and Urdu speakers can also sound like /b/.",
+      "pairs": [
+        ["pin", "bin"],
+        ["pear", "bear"],
+        ["pack", "back"],
+        ["pride", "bride"],
+        ["pig", "big"],
+        ["pull", "bull"],
+        ["pie", "buy"],
+        ["path", "bath"],
+        ["cap", "cab"],
+        ["rope", "robe"]
+      ],
+      "sentences": [
+        "Can you put the papers back in the box before you buy any more?",
+        "There's a big pig farm by the path to the beach.",
+        "My brother keeps a pet rabbit in a pen in the back garden."
+      ]
+    },
+    {
+      "id": "mp-pan-fan",
+      "sounds": ["/p/", "/f/"],
+      "title": "P and F: pan or fan",
+      "tip": "For /p/, press both lips together, stop the air completely, then release it in a small burst. For /f/, the lips do not close: rest your top front teeth lightly on the inside of your bottom lip and let air flow out steadily. You can hold /f/ for several seconds ('ffff'), but /p/ is over in an instant. Both are voiceless. Keep the upper lip out of the way for /f/: if both lips touch, you will produce /p/ or a breathy 'ph'.",
+      "hardFor": "Speakers of Korean, Filipino languages, Indonesian, Malay, Tamil, Malayalam, Bengali and Nepali.",
+      "pairs": [
+        ["pan", "fan"],
+        ["pine", "fine"],
+        ["pair", "fair"],
+        ["past", "fast"],
+        ["pork", "fork"],
+        ["pace", "face"],
+        ["pile", "file"],
+        ["copy", "coffee"],
+        ["leap", "leaf"],
+        ["wipe", "wife"]
+      ],
+      "sentences": [
+        "Could I have a cup of coffee and a copy of the menu, please?",
+        "We found a fine spot under a pine tree for the picnic.",
+        "It's half past four, so we'll have to walk fast."
+      ]
+    },
+    {
+      "id": "mp-vest-west",
+      "sounds": ["/v/", "/w/"],
+      "title": "V and W: vest or west",
+      "tip": "For /v/, rest your top front teeth gently on your bottom lip and let your voice buzz; you should feel the lip tickle. For /w/, the teeth stay away from the lips: round your lips tightly as if starting to say 'oo', then open them quickly into the next vowel. Use a mirror: if your teeth touch your lip, you are saying /v/. Practise 'oo-est' slowly, then faster, to find 'west'.",
+      "hardFor": "Speakers of Hindi, Urdu, Punjabi, Persian, Turkish, German, Russian, Thai and Chinese.",
+      "pairs": [
+        ["vest", "west"],
+        ["vet", "wet"],
+        ["vine", "wine"],
+        ["verse", "worse"],
+        ["vent", "went"],
+        ["vary", "wary"],
+        ["veil", "whale"],
+        ["vile", "while"],
+        ["veal", "wheel"],
+        ["viper", "wiper"]
+      ],
+      "sentences": [
+        "We went to the vet on a very wet Wednesday.",
+        "The view from the west window is even lovelier in winter.",
+        "I wasn't sure whether to travel by van or wait for the evening train."
+      ]
+    },
+    {
+      "id": "mp-van-ban",
+      "sounds": ["/v/", "/b/"],
+      "title": "V and B: van or ban",
+      "tip": "For /b/, press both lips together so the air stops completely, then let it burst out. For /v/, the lips never meet: your top teeth rest lightly on the bottom lip and air keeps flowing with a buzz of voice. You can hold /v/ ('vvvv') but not /b/. Check in a mirror: for /v/ you should see your top teeth resting on your lip; for /b/ the lips close and nothing shows.",
+      "hardFor": "Speakers of Spanish, Bengali, Japanese, Korean, Indonesian, Malay and Filipino languages.",
+      "pairs": [
+        ["van", "ban"],
+        ["very", "berry"],
+        ["vote", "boat"],
+        ["vest", "best"],
+        ["veer", "beer"],
+        ["vigour", "bigger"],
+        ["vet", "bet"],
+        ["vase", "bars"],
+        ["marvel", "marble"],
+        ["curve", "kerb"]
+      ],
+      "sentences": [
+        "The valley looked very beautiful from the boat.",
+        "My brother drives a van for a bakery in the village.",
+        "Bring a vest and a big bottle of water if you visit the beach in November."
+      ]
+    },
+    {
+      "id": "mp-think-sink",
+      "sounds": ["/θ/", "/s/"],
+      "title": "Voiceless 'th' and S: think or sink",
+      "tip": "For /θ/, put the tip of your tongue lightly against the edge of your top front teeth (or just between the teeth) and blow air gently over it, with no voice. For /s/, pull the tongue tip back behind the teeth to the ridge, without touching the teeth, and push air through a narrow groove to make a sharp hiss. In a mirror, you should see the tongue tip for 'think' and 'mouth' but not for 'sink' and 'mouse'.",
+      "hardFor": "Speakers of Chinese, Japanese, Russian, Persian, French, German and several Arabic dialects.",
+      "pairs": [
+        ["think", "sink"],
+        ["thick", "sick"],
+        ["thing", "sing"],
+        ["tenth", "tense"],
+        ["thumb", "sum"],
+        ["theme", "seem"],
+        ["mouth", "mouse"],
+        ["worth", "worse"],
+        ["path", "pass"],
+        ["growth", "gross"]
+      ],
+      "sentences": [
+        "I think the sink in the kitchen is blocked again.",
+        "Both sisters thought the second test was worth taking seriously.",
+        "Thank you for the thoughtful message you sent on Thursday."
+      ]
+    },
+    {
+      "id": "mp-thin-tin",
+      "sounds": ["/θ/", "/t/"],
+      "title": "Voiceless 'th' and T: thin or tin",
+      "tip": "/t/ is a stop: the tongue tip presses firmly on the ridge behind the top teeth, blocks the air, then releases it with a small burst. /θ/ is continuous: the tongue tip touches the edge of the top teeth only lightly, so air can escape the whole time. You can hold /θ/ for several seconds, but not /t/. If your tongue taps and pulls away, 'thin' becomes 'tin' and 'three' becomes 'tree'.",
+      "hardFor": "Speakers of Hindi, Urdu, Bengali, Vietnamese, Indonesian, Filipino languages, and West African languages such as Yoruba and Igbo.",
+      "pairs": [
+        ["thin", "tin"],
+        ["three", "tree"],
+        ["thank", "tank"],
+        ["thought", "taught"],
+        ["thigh", "tie"],
+        ["thorn", "torn"],
+        ["through", "true"],
+        ["thread", "tread"],
+        ["fourth", "fort"],
+        ["both", "boat"]
+      ],
+      "sentences": [
+        "Three of us bought tickets for the theatre on Tuesday.",
+        "I thought the teacher taught the lesson very well.",
+        "Both teams travelled through the night to get there on time."
+      ]
+    },
+    {
+      "id": "mp-they-day",
+      "sounds": ["/ð/", "/d/"],
+      "title": "Voiced 'th' and D: they or day",
+      "tip": "/ð/ is the voiced partner of /θ/: place the tongue tip lightly against the edge of your top teeth and let air flow out while your voice buzzes. You can hold it. /d/ is a stop: the tongue tip presses on the ridge behind the teeth, blocks the air, then releases it. Touch your throat: both sounds are voiced, so the difference is in the tongue, not the voice. In quick speech 'the', 'this' and 'they' are short, but the tongue still touches the teeth.",
+      "hardFor": "Speakers of Hindi, Urdu, Bengali, Cantonese, Indonesian, Filipino languages, several Arabic dialects and many West African languages.",
+      "pairs": [
+        ["they", "day"],
+        ["then", "den"],
+        ["though", "dough"],
+        ["there", "dare"],
+        ["those", "doze"],
+        ["breathe", "breed"],
+        ["worthy", "wordy"],
+        ["loathe", "load"],
+        ["other", "udder"],
+        ["lather", "larder"]
+      ],
+      "sentences": [
+        "They said the day would begin with breakfast in the dining room.",
+        "I'd rather do the other module, though I don't mind either.",
+        "Breathe deeply and then decide what to do."
+      ]
+    },
+    {
+      "id": "mp-breathe-breeze",
+      "sounds": ["/ð/", "/z/"],
+      "title": "Voiced 'th' and Z: breathe or breeze",
+      "tip": "Both sounds are voiced and continuous, so you can hold them. For /ð/, bring the tongue tip forward until it touches the edge of your top teeth; you should see it in a mirror. For /z/, pull the tongue tip back behind the teeth to the ridge, without touching them, and make a buzz like a bee. Slide slowly from 'zzzz' to /ð/ by moving the tongue forward, then back again. Several pairs here, such as 'teethe' and 'seethe', are rare words; what matters is keeping the tongue forward in everyday words like 'this', 'those', 'with' and 'other'.",
+      "hardFor": "Speakers of Chinese, Japanese, Russian, Persian, French, German and several Arabic dialects, for whom 'th' tends to become /z/.",
+      "pairs": [
+        ["breathe", "breeze"],
+        ["clothing", "closing"],
+        ["clothe", "close"],
+        ["bathe", "bays"],
+        ["teethe", "tease"],
+        ["soothe", "sues"],
+        ["seethe", "seize"],
+        ["then", "Zen"],
+        ["writhing", "rising"]
+      ],
+      "sentences": [
+        "There's a cool breeze this evening, so take a jacket with you.",
+        "The clothing shop is closing early on Thursdays.",
+        "These days, my brother rarely has the time to relax."
+      ]
+    },
+    {
+      "id": "mp-sea-she",
+      "sounds": ["/s/", "/ʃ/"],
+      "title": "S and SH: sea or she",
+      "tip": "For /s/, spread your lips slightly, keep the tongue tip up behind the top teeth and send a thin, high hiss of air through a narrow groove. For /ʃ/, push your lips forward and round them, and pull the tongue back a little and widen it, so the sound is lower and softer, like the 'shh' we use to ask for quiet. Watch your lips: they round for 'she' and 'sheet' but not for 'sea' and 'seat'.",
+      "hardFor": "Speakers of Japanese, Korean, Greek, Bengali, Nepali, Sinhala and Vietnamese.",
+      "pairs": [
+        ["sea", "she"],
+        ["sip", "ship"],
+        ["same", "shame"],
+        ["seat", "sheet"],
+        ["sell", "shell"],
+        ["save", "shave"],
+        ["sock", "shock"],
+        ["suit", "shoot"],
+        ["sign", "shine"],
+        ["mess", "mesh"]
+      ],
+      "sentences": [
+        "She sells fresh fish at the market on Saturdays.",
+        "Please sign this sheet and show it to the staff at the desk.",
+        "It was a shock to see how much the station had changed."
+      ]
+    },
+    {
+      "id": "mp-chip-ship",
+      "sounds": ["/tʃ/", "/ʃ/"],
+      "title": "CH and SH: chip or ship",
+      "tip": "/tʃ/ starts with a stop: press the front of your tongue against the ridge behind your top teeth, as for /t/, then release it straight into a short 'sh'. It is sudden, like a sneeze. /ʃ/ has no stop: the tongue never touches the roof of the mouth, so the air flows smoothly and you can hold it ('shhhh'). Hold your hand in front of your mouth: 'chip' gives a sharp burst, 'ship' a steady stream.",
+      "hardFor": "Speakers of Spanish, Portuguese, French, Greek, Thai and some Arabic dialects.",
+      "pairs": [
+        ["chip", "ship"],
+        ["chair", "share"],
+        ["cheap", "sheep"],
+        ["chop", "shop"],
+        ["choose", "shoes"],
+        ["cheat", "sheet"],
+        ["catch", "cash"],
+        ["match", "mash"],
+        ["watch", "wash"],
+        ["which", "wish"]
+      ],
+      "sentences": [
+        "Do you know which shop sells cheap shoes near the station?",
+        "I'd like to wash my hands before I watch the match.",
+        "The chef shared her favourite cheese recipe with the children."
+      ]
+    },
+    {
+      "id": "mp-page-pays",
+      "sounds": ["/dʒ/", "/z/"],
+      "title": "J and Z: page or pays",
+      "tip": "/dʒ/ begins with a full stop: the front of the tongue presses on the ridge behind the top teeth, then releases into a buzzing 'zh' sound, with the lips slightly rounded. /z/ never stops: keep the tongue tip close to the ridge without touching it and let a continuous buzz pass, like a bee, with the lips spread. Try holding /z/ ('zzzz'); /dʒ/ cannot be held. Both sounds are voiced.",
+      "hardFor": "Speakers of Korean, Japanese, Bengali, Hindi, Tamil, Nepali, Sinhala and Vietnamese.",
+      "pairs": [
+        ["page", "pays"],
+        ["rage", "raise"],
+        ["wage", "ways"],
+        ["stage", "stays"],
+        ["huge", "hues"],
+        ["budge", "buzz"],
+        ["gauge", "gaze"],
+        ["jest", "zest"],
+        ["jealous", "zealous"]
+      ],
+      "sentences": [
+        "The job pays a good wage, but in other ways it's quite demanding.",
+        "The jazz singer stays on stage for nearly two hours.",
+        "She was jealous of her cousin's huge garden."
+      ]
+    },
+    {
+      "id": "mp-light-right",
+      "sounds": ["/l/", "/r/"],
+      "title": "L and R: light or right",
+      "tip": "For /l/, press the tongue tip firmly on the ridge behind your top teeth and let air and voice flow round the sides of the tongue. For /r/, the tongue tip touches nothing: curl it slightly back towards the roof of the mouth and round your lips a little. Do not roll or tap the British /r/, and remember that it is only pronounced before a vowel, so the 'r' in 'car' and 'here' is silent.",
+      "hardFor": "Speakers of Japanese, Korean, Cantonese, Thai and some Mandarin dialects; speakers of many other languages roll or tap the 'r'.",
+      "pairs": [
+        ["light", "right"],
+        ["long", "wrong"],
+        ["lead", "read"],
+        ["lock", "rock"],
+        ["load", "road"],
+        ["glass", "grass"],
+        ["fly", "fry"],
+        ["cloud", "crowd"],
+        ["collect", "correct"],
+        ["alive", "arrive"]
+      ],
+      "sentences": [
+        "Turn right at the traffic lights and follow the road along the river.",
+        "I collected the wrong form, so I had to correct it later.",
+        "We arrived late because of the heavy rain on the long drive."
+      ]
+    },
+    {
+      "id": "mp-thin-thing",
+      "sounds": ["/n/", "/ŋ/"],
+      "title": "N and NG: thin or thing",
+      "tip": "For /n/, the tongue tip presses on the ridge behind the top teeth and air comes out through the nose. For /ŋ/, keep the tongue tip down behind your bottom teeth and raise the back of the tongue to touch the soft part of the roof of the mouth; the air still comes out through the nose. In standard British English, do not add a /g/ at the end: 'sing' and 'thing' finish with the humming /ŋ/ alone.",
+      "hardFor": "Speakers of Arabic, Spanish, Italian, Greek, Japanese and some Chinese dialects; Hindi, Urdu and Polish speakers often add a /g/ or /k/ after /ŋ/.",
+      "pairs": [
+        ["thin", "thing"],
+        ["win", "wing"],
+        ["ran", "rang"],
+        ["ban", "bang"],
+        ["sun", "sung"],
+        ["ton", "tongue"],
+        ["kin", "king"],
+        ["run", "rung"],
+        ["stun", "stung"],
+        ["robin", "robbing"]
+      ],
+      "sentences": [
+        "A small bird spread its wings and sang in the morning sun.",
+        "Who's going to win the singing competition this evening?",
+        "The phone rang just as I ran out of the building."
+      ]
+    },
+    {
+      "id": "mp-price-prize",
+      "sounds": ["/s/", "/z/"],
+      "title": "S and Z at the end of words: price or prize",
+      "tip": "/s/ and /z/ use the same tongue position; the difference is voice. Put your hand on your throat: 'zzzz' vibrates, 'ssss' does not. At the end of a word, listeners mostly rely on length: the vowel before /z/ is longer ('prize', 'eyes', 'lose') and the vowel before /s/ is shorter ('price', 'ice', 'loose'), while the /s/ hiss itself is stronger. Remember that many endings are /z/: 'plays', 'knees', 'has' and 'is'.",
+      "hardFor": "Speakers of German, Dutch, Polish, Russian, Turkish, Chinese and Spanish, whose languages devoice or lack a final /z/.",
+      "pairs": [
+        ["bus", "buzz"],
+        ["ice", "eyes"],
+        ["price", "prize"],
+        ["place", "plays"],
+        ["rice", "rise"],
+        ["loose", "lose"],
+        ["peace", "peas"],
+        ["advice", "advise"],
+        ["course", "cause"],
+        ["niece", "knees"]
+      ],
+      "sentences": [
+        "The prize is a voucher worth twice the price of the course.",
+        "My niece hurt both knees playing football.",
+        "His advice was to keep the rice in a cool, dry place."
+      ]
+    },
+    {
+      "id": "mp-find-fine",
+      "sounds": ["/nd/ /ld/ /lt/ /st/ /kt/", "/n/ /l/ /s/ /k/"],
+      "title": "Keeping final consonants: find or fine",
+      "tip": "Finish every word. Keep the last sound in groups like /nd/, /ld/, /lt/, /st/ and /kt/: touch the tongue tip on the ridge behind your teeth for the final /t/ or /d/, even if you release it only lightly. Do not add a vowel after it either ('worl-duh'). Before a vowel, link the ending into the next word ('cold air', 'missed it'). Fluent speakers sometimes soften a /t/ or /d/ squeezed between two consonants, but endings that carry grammar, such as the past tense in 'walked' and 'missed', must be heard.",
+      "hardFor": "Speakers of Vietnamese, Chinese, Thai, Indonesian and Malay often drop endings; Japanese, Korean and Arabic speakers may add a vowel instead.",
+      "pairs": [
+        ["find", "fine"],
+        ["mind", "mine"],
+        ["cold", "coal"],
+        ["field", "feel"],
+        ["world", "whirl"],
+        ["felt", "fell"],
+        ["guest", "guess"],
+        ["past", "pass"],
+        ["missed", "miss"],
+        ["walked", "walk"]
+      ],
+      "sentences": [
+        "I missed the last bus, so I walked home in the cold.",
+        "She asked the guest to find a seat near the front.",
+        "The old building felt warmer than we expected."
+      ]
+    },
+    {
+      "id": "mp-hair-air",
+      "sounds": ["/h/", "no /h/"],
+      "title": "H or no H: hair or air",
+      "tip": "/h/ is just a breath: shape your mouth for the vowel that follows and push out a short, soft sigh of air, as if breathing on a pair of glasses to clean them. There is no friction in the throat, so avoid the harsh sound at the end of Scottish 'loch'. For words with no /h/, start the vowel smoothly and link it to the word before ('an old island'). Watch for the silent 'h' in 'hour', 'honest' and 'honour'.",
+      "hardFor": "Speakers of French, Italian, Portuguese and Yoruba may drop or add /h/; Spanish, Russian and Greek speakers may use a harsh throat sound.",
+      "pairs": [
+        ["hair", "air"],
+        ["heat", "eat"],
+        ["hold", "old"],
+        ["hill", "ill"],
+        ["hate", "eight"],
+        ["heart", "art"],
+        ["hear", "ear"],
+        ["harm", "arm"],
+        ["hall", "all"],
+        ["high", "eye"]
+      ],
+      "sentences": [
+        "He hurt his arm when he fell off the horse.",
+        "I hate waiting at the airport for eight hours.",
+        "Hold on to your old ticket in case they ask for it at the hotel."
+      ]
+    }
+  ]
+}

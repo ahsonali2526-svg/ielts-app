@@ -1,0 +1,288 @@
+{
+  "kind": "grammar-lesson",
+  "id": "reference-and-substitution",
+  "title": "Reference, substitution and ellipsis",
+  "category": "cohesion",
+  "level": "advanced",
+  "summary": "Avoid repeating words by pointing back to them clearly: this, these and such, the former and the latter, one and ones, that of and those of, do so, so and not, and ellipsis, with every pronoun linked to exactly one idea.",
+  "whyItMatters": "Under Coherence and Cohesion, Band 7 writing uses reference and substitution flexibly, while at Band 6 referencing is sometimes unclear or repetitive. These devices are grammar too: 'this' or 'these', 'one' or 'ones', 'that of' or 'those of' depend on number and countability, so every slip costs you an error-free sentence under Grammatical Range and Accuracy. Used well, they let you link ideas across sentences and build longer, tighter ones without repeating the same noun phrase again and again.",
+  "sections": [
+    {
+      "heading": "This, these and such: pointing back to an idea",
+      "body": "**This** and **these** point back to something you have just said. In formal writing they work best with a **summary noun** that names the idea: *this trend*, *this approach*, *these measures*, *this problem*. **Such** means 'of this kind': it points back to a type of thing rather than to the exact thing.\n\n| Word | Use with | Example |\n| --- | --- | --- |\n| this | a singular or uncountable noun | *this increase*, *this information* |\n| these | a plural noun | *these figures*, *these changes* |\n| such a / such an | a singular countable noun | *such a scheme*, *such an approach* |\n| such | a plural or uncountable noun | *such schemes*, *such behaviour* |\n\n**This + noun or this alone?** *This* on its own can refer to a whole idea: *Prices doubled. This surprised analysts.* But if the sentence before contains several ideas, the reader may not know which one you mean. A summary noun makes the link exact and shows vocabulary range at the same time: *This sudden rise surprised analysts.*\n\n**Such and its article.** Write *such a tax*, never *such tax* or *a such tax*. An adjective goes between the article and the noun: *such a sharp fall*, *such high prices*.\n\n**That and those** also point back, but in essays they are used mainly in comparisons (see *that of* and *those of* below) and in the phrase *those who* (= the people who): *Discounts are offered to those who book early.*",
+      "examples": [
+        {
+          "en": "Between 2010 and 2020, the number of people working from home tripled. This shift has changed the way city centres are used.",
+          "note": "'This' + the summary noun 'shift' picks up the whole previous sentence."
+        },
+        {
+          "en": "Several universities now record every lecture and put it online. These recordings are especially useful for students with part-time jobs.",
+          "note": "'These' agrees with the plural noun 'recordings'."
+        },
+        {
+          "en": "Some employers let staff choose their own working hours, but such an arrangement would be difficult to run in a hospital.",
+          "note": "'Such an' + a singular countable noun: an arrangement of this kind."
+        },
+        {
+          "en": "Charging drivers to enter the city centre is unpopular at first, yet such charges often gain support once traffic falls.",
+          "note": "'Such' + a plural noun, with no article."
+        }
+      ]
+    },
+    {
+      "heading": "The former and the latter",
+      "body": "When you have just mentioned **exactly two** people, things or ideas, **the former** refers to the first and **the latter** to the second. They let you return to two long noun phrases without repeating them.\n\n*Applicants can take a written test or attend an interview. The former lasts about an hour; the latter can take most of a morning.*\n\n- **Agreement.** The verb agrees with the noun the word stands for: *Doctors and nurses were surveyed. The latter **were** more likely to work night shifts.*\n- **Two items only.** For three or more, use *the first* or *the last*, or simply repeat the noun.\n- **Keep them close.** If the two items appeared several sentences earlier, the reader has to search back, so repeat the noun instead.\n- **Spelling.** *Latter* (the second of two) is not *later* (after in time).\n- **Register.** They are formal and suit essays, reports and formal letters. In conversation, *the first one* and *the second one* sound more natural.\n- **As adjectives.** They can also come before a noun: *the latter option*, *the former group*.",
+      "examples": [
+        {
+          "en": "The graph compares spending on printed books and on e-books. The former declined steadily, while the latter rose until 2018 and then levelled off.",
+          "note": "'The former' = spending on printed books; 'the latter' = spending on e-books."
+        },
+        {
+          "en": "Some people would rather holiday abroad, while others prefer to explore their own country. I have more sympathy with the latter group.",
+          "note": "'Latter' used as an adjective before a noun."
+        },
+        {
+          "en": "Teachers and parents were both asked about homework, and the latter were far more likely to say that there was too much of it.",
+          "note": "A plural verb, because 'the latter' means 'parents'."
+        }
+      ]
+    },
+    {
+      "heading": "One, ones, that of and those of",
+      "body": "**One** (singular) and **ones** (plural) replace a **countable** noun so that you do not repeat it. **That** and **those** replace *the + noun* when a phrase such as *of ...* or *in ...* follows, which makes them very useful in comparisons.\n\n| To avoid repeating | Singular or uncountable | Plural |\n| --- | --- | --- |\n| a countable noun | *a new one*, *the cheapest one* | *the old ones*, *the ones I chose* |\n| the + noun + of / in ... | *that of*, *that in* | *those of*, *those in* |\n\n- Use **one** after *a/an* + adjective, *the*, *this*, *that*, *which* and *every*: *This laptop is too heavy, so I need a lighter one.*\n- **One** cannot replace an uncountable noun such as *information*, *advice* or *equipment*. Use *that* or repeat the noun: *The equipment in the new gym is better than that in the old one.* (*that* = the equipment; *one* = gym)\n- **It or one?** *It* is the same thing; *one* is another thing of the same kind. *I lost my umbrella, so I bought a new one* (a different umbrella). *I lost my umbrella, but I found it later* (the same umbrella).\n- **That of** and **those of** agree in number with the noun they replace: *The climate of the coast is milder than **that** of the interior*, but *Prices in the capital are higher than **those** in the rest of the country.*\n- In these comparisons, avoid *the one of* and never use *it of*: write *milder than that of the interior*, not *milder than the one of the interior*.",
+      "examples": [
+        {
+          "en": "The old library was dark and cramped, but the new one has large windows and plenty of study space.",
+          "note": "'One' = library, a countable noun."
+        },
+        {
+          "en": "The cheapest flights leave at dawn, whereas the more convenient ones cost almost twice as much.",
+          "note": "'Ones' = flights; an adjective can come before it."
+        },
+        {
+          "en": "The unemployment rate among graduates is far lower than that among people who left school at sixteen.",
+          "note": "'That' = the unemployment rate (singular)."
+        },
+        {
+          "en": "In most of the towns surveyed, bus fares were higher than those in the capital.",
+          "note": "'Those' = bus fares (plural)."
+        }
+      ]
+    },
+    {
+      "heading": "Do so, so and not, and ellipsis",
+      "body": "**Do so** replaces a verb and everything that follows it. It is formal and suits essays and reports: *Many companies have promised to cut their emissions, but few have done so.* (= cut their emissions)\n\n- Change *do* for tense and person: *does so, did so, has done so, will do so, doing so*.\n- Use *do so* for actions. With state verbs such as *own, know, believe* or *seem*, use the auxiliary alone: *Most of my friends know how to drive, and I do too* (not *I do so too*).\n- In speaking, *do it* or *do that* is more usual: *I'd love to learn the piano, but I never find time to do it.*\n\n**So and not after verbs of thinking.** After *think, hope, expect, suppose, believe* and *be afraid*, **so** replaces a positive clause and **not** a negative one.\n\n| Positive | Negative |\n| --- | --- |\n| *I think so.* | *I don't think so.* |\n| *I hope so.* | *I hope not.* (never *I don't hope so*) |\n| *I expect so.* | *I don't expect so.* / *I expect not.* |\n| *I'm afraid so.* | *I'm afraid not.* |\n\n**Ellipsis** means leaving out words that the reader can recover from the sentence before. After an auxiliary or a modal, drop the rest of the verb phrase: *Some people enjoy working from home, but others don't.* After *want to*, *would like to*, *need to* and *try to*, drop the verb but keep *to*: *I haven't been to Iceland, but I'd love to.* After *and*, *but* or *or*, you can drop a repeated subject: *The scheme saves money and reduces waste.*",
+      "examples": [
+        {
+          "en": "Governments that want people to recycle more must make it easier for them to do so.",
+          "note": "'Do so' = recycle more."
+        },
+        {
+          "en": "'Will the new metro line open on time?' 'I'm afraid not. It's already two years behind schedule.'",
+          "note": "'Not' replaces the whole clause 'it will not open on time'."
+        },
+        {
+          "en": "Many of my classmates went abroad to study, but I didn't.",
+          "note": "Ellipsis: 'didn't' stands for 'didn't go abroad to study'."
+        },
+        {
+          "en": "I've never tried scuba diving, but I'd really like to.",
+          "note": "Keep 'to' when the verb after it is left out."
+        }
+      ]
+    },
+    {
+      "heading": "Make every pronoun point to one thing",
+      "body": "Reference only helps the reader if it is clear. Before you write *it*, *they*, *this* or *the latter*, check that the reader can find **exactly one** word or idea it points to.\n\n- **Two possible antecedents.** In *When students disagree with their teachers, they should explain their reasons calmly*, *they* could mean either group. Repeat the noun you mean, use *the latter*, or rebuild the sentence.\n- **Number.** Use *it/its* for singular and uncountable nouns and *they/them/their* for plurals. Take care with uncountable nouns that end in -s, such as *news*, and with plurals that do not, such as *people*, *children* and *police*.\n- **No antecedent at all.** A pronoun cannot point to a word you have not written. In *My aunt is a pilot, and I would like to do it too*, *it* has nothing to refer to. Write *I would like to do the same job* or *I would like to become one too*.\n- **Distance.** If the noun was several sentences ago, or another noun of the same number has come in between, repeat the noun or use a summary noun such as *this policy*.\n- **Consistent person.** Do not switch between *people*, *you* and *we* for the same group: *If people want to stay healthy, they should ...*, not *If people want to stay healthy, you should ...*\n\nRepeating a noun is not a weakness when it prevents confusion. Good writers vary their reference, but never at the cost of clarity.",
+      "examples": [
+        {
+          "en": "Students who disagree with their teachers should explain their reasons calmly.",
+          "note": "Rebuilding the sentence with a relative clause removes the unclear 'they'."
+        },
+        {
+          "en": "The police have closed the bridge, and they expect it to stay closed until Monday.",
+          "note": "'Police' is plural, so 'they'; 'it' can only mean the bridge."
+        },
+        {
+          "en": "The news from the factory was worse than expected, and it spread quickly through the town.",
+          "note": "'News' is uncountable, so 'it', not 'they'."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "This changes have made the city centre much quieter.",
+      "right": "These changes have made the city centre much quieter.",
+      "why": "'This' goes with a singular or uncountable noun. With a plural noun such as 'changes', use 'these'."
+    },
+    {
+      "wrong": "Some councils have introduced a tourist tax, but such tax can discourage visitors.",
+      "right": "Some councils have introduced a tourist tax, but such a tax can discourage visitors.",
+      "why": "'Such' + a singular countable noun needs 'a' or 'an' after it: 'such a tax'. With plural or uncountable nouns there is no article: 'such taxes', 'such advice'."
+    },
+    {
+      "wrong": "The information on the website was more up to date than the one in the brochure.",
+      "right": "The information on the website was more up to date than that in the brochure.",
+      "why": "'One' replaces countable nouns only. 'Information' is uncountable, so use 'that' or repeat the noun ('than the information in the brochure')."
+    },
+    {
+      "wrong": "The working hours of nurses are longer than that of teachers.",
+      "right": "The working hours of nurses are longer than those of teachers.",
+      "why": "'That of' and 'those of' agree with the noun they replace. 'Hours' is plural, so the substitute must be 'those of'."
+    },
+    {
+      "wrong": "Many students own a laptop, and most teachers do so too.",
+      "right": "Many students own a laptop, and most teachers do too.",
+      "why": "'Do so' replaces actions, not states. With state verbs such as 'own', 'know' or 'believe', use the auxiliary alone ('most teachers do too') or 'and so do most teachers'."
+    },
+    {
+      "wrong": "Local councils should work closely with residents' groups because they know the area best.",
+      "right": "Local councils should work closely with residents' groups because these groups know the area best.",
+      "why": "'They' could mean the councils or the residents' groups, and both make sense. When two plural nouns come before a pronoun, name the one you mean."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "Use 'that of' or 'those of' to compare two categories without repeating a long noun phrase, and 'this' + a summary noun ('this rise', 'this figure') to comment on a number you have just given. Use 'the former' and 'the latter' only when exactly two categories are involved.",
+      "example": "The average age of first-time buyers rose from 29 to 34 over the period, while that of renters remained at around 27."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "Start a sentence with 'This' or 'Such' + a summary noun to pick up the idea you have just explained, and use 'do so' rather than repeating a long verb phrase when you discuss what governments, companies or individuals should do.",
+      "example": "Some governments now tax sugary drinks. Such a measure may seem heavy-handed, but it gives manufacturers a strong reason to cut sugar, and several have already done so."
+    },
+    {
+      "where": "letter",
+      "tip": "In a complaint, use 'the one' for the item you actually received and 'this matter' or 'this situation' for the whole problem. The letter stays clear without repeating the product name in every sentence.",
+      "example": "I ordered a navy jacket in size medium, but the one that arrived was black and two sizes too large. I would be grateful if you could resolve this matter within the next week."
+    },
+    {
+      "where": "speaking",
+      "tip": "Answer yes/no opinion questions with 'I think so', 'I hope not' or 'I'm afraid so' before you give a reason, and use ellipsis after auxiliaries to sound natural. Keep 'the former' and 'the latter' for writing; in conversation, 'the first one' and 'the second one' sound more natural.",
+      "example": "'Will people read fewer printed books in the future?' 'I expect so, to be honest. I hardly ever buy them myself these days, although my parents still do.'"
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "More and more people now buy their groceries online. ____ trend has forced many supermarkets to offer home delivery.",
+      "options": ["These", "This", "Those", "Such"],
+      "answer": 1,
+      "explanation": "'Trend' is a singular countable noun, so it needs 'this'. 'These' and 'those' go with plural nouns, and 'such' with a singular countable noun needs 'a' ('such a trend'). 'This' + a summary noun such as 'trend' neatly sums up the whole previous sentence."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-02",
+      "prompt": "My laptop is six years old, so I'm planning to buy a new ____ in the summer.",
+      "hint": "(one word, instead of repeating 'laptop')",
+      "answers": ["one"],
+      "explanation": "'One' replaces a singular countable noun that has just been mentioned, so 'a new one' means 'a new laptop'. It must be 'one', not 'it', because you will buy a different laptop, not the same one."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-03",
+      "prompt": "Most of my classmates have already chosen a university, but I ____ yet.",
+      "hint": "(auxiliary + not)",
+      "answers": ["haven't", "have not"],
+      "explanation": "This is ellipsis: after an auxiliary, the rest of the verb phrase is left out because it is obvious. 'I haven't yet' stands for 'I haven't chosen a university yet'. The auxiliary matches the tense of the first clause, the present perfect 'have chosen'."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-04",
+      "prompt": "The council could either build a new car park or improve the bus service. It chose ____, because buses can carry far more people than cars.",
+      "options": ["the latter", "the former", "the later", "the one"],
+      "answer": 0,
+      "explanation": "'The latter' means the second of two things just mentioned: improving the bus service, which fits the reason about buses. 'The former' would mean the car park. 'The later' means 'after in time' and is a spelling trap, and 'the one' does not show which option is meant."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-05",
+      "prompt": "The population of the northern region is now twice ____ of the southern region.",
+      "hint": "(one word)",
+      "answers": ["that"],
+      "explanation": "'That of' replaces 'the population of', so a population is compared with a population. It is 'that', not 'those', because 'population' is singular. 'Those of' would need a plural noun such as 'populations'."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-06",
+      "prompt": "'Do you think high-street shops will disappear completely?' Choose the most natural reply.",
+      "options": ["No, I don't think it.", "No, I think not so.", "No, I don't think so.", "No, I don't think."],
+      "answer": 2,
+      "explanation": "After verbs of thinking, 'so' replaces a whole clause: here 'they will disappear completely'. The negative is 'I don't think so'. 'Think' is not followed by 'it' in this meaning and cannot stand alone here, and 'not so' is never used after 'think' ('I think not' exists, but it is formal)."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-07",
+      "segments": ["Several cities", "have banned cars from their centres.", "Such ban", "has made the streets", "much safer for cyclists."],
+      "errorIndex": 2,
+      "correction": "Such a ban",
+      "explanation": "'Such' + a singular countable noun needs 'a' or 'an': 'Such a ban has made the streets much safer.' 'Ban' is countable, so 'such ban' is wrong. With a plural noun there is no article ('Such bans'), but then the verb would have to change to 'have'."
+    },
+    {
+      "kind": "order",
+      "id": "ex-08",
+      "prompt": "Put the words in order to make one sentence.",
+      "tokens": ["If", "the city wants", "to attract tourists,", "it must", "do so", "without pricing out", "local residents."],
+      "explanation": "'If the city wants to attract tourists, it must do so without pricing out local residents.' 'Do so' replaces the verb phrase 'attract tourists', so the writer does not have to repeat it. It is formal and suits Task 2, where you often discuss what cities or governments should do."
+    },
+    {
+      "kind": "match",
+      "id": "ex-09",
+      "prompt": "Match each sentence with the word or words that complete it.",
+      "pairs": [
+        ["The wages of farm workers have risen faster than ____ of factory staff.", "those"],
+        ["The quality of tap water here is as high as ____ of bottled water.", "that"],
+        ["My first phone lasted eight years, but my current ____ is already slow.", "one"],
+        ["The council promised to repair the bridge, but it has still not ____.", "done so"],
+        ["'Will fuel prices fall next year?' 'I hope ____.'", "so"]
+      ],
+      "explanation": "'Those' replaces the plural 'the wages' and 'that' the singular 'the quality', so number decides these two. 'One' replaces the countable noun 'phone'. 'Done so' replaces 'repaired the bridge' after the auxiliary 'has'. 'So' replaces a whole clause after 'hope': 'I hope so' means 'I hope fuel prices will fall'."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-10",
+      "segments": ["Online courses and evening classes", "both suit working adults;", "the former, however,", "are cheaper", "and can be started", "at any time."],
+      "errorIndex": -1,
+      "explanation": "There is no error. 'The former' means 'online courses', which is plural, so the plural verb 'are' is correct: 'the former' and 'the latter' take the number of the noun they replace. 'However' inside the clause, with a comma on each side, is also correctly punctuated."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-11",
+      "segments": ["My tutor's advice", "was far more useful", "than the one", "I found", "on the website."],
+      "errorIndex": 2,
+      "correction": "than what (or than the advice)",
+      "explanation": "'Advice' is uncountable, and 'one' can only replace a countable noun. Write 'than what I found on the website', or repeat the noun: 'than the advice I found on the website'."
+    },
+    {
+      "kind": "order",
+      "id": "ex-12",
+      "prompt": "Put the words in order to make one sentence.",
+      "tokens": ["Average rents", "in the capital", "are now", "almost double", "those", "in rural areas."],
+      "explanation": "'Average rents in the capital are now almost double those in rural areas.' 'Those' replaces 'average rents', so rents are compared with rents. It is plural because 'rents' is plural, and it is followed by a phrase ('in rural areas') that says which rents are meant."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-13",
+      "segments": ["Trains, buses and trams", "were all compared", "in the survey,", "and the latter", "came out as", "the most punctual."],
+      "errorIndex": 3,
+      "correction": "and trams (or and the last of these)",
+      "explanation": "'The former' and 'the latter' can only be used when exactly two items have been mentioned. Here there are three (trains, buses and trams), so 'the latter' is incorrect and unclear. Repeat the noun ('and trams came out as the most punctual') or say 'the last of these'."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-14",
+      "prompt": "Which sentence has clear pronoun reference?",
+      "options": [
+        "Young people often teach their grandparents to use smartphones, which helps them keep in touch with their families more easily.",
+        "Young people often teach their grandparents to use smartphones, and they find this very useful for keeping in touch.",
+        "When young people teach their grandparents to use smartphones, they usually find it a rewarding experience.",
+        "Young people often teach their grandparents to use smartphones, which helps older people keep in touch with their families."
+      ],
+      "answer": 3,
+      "explanation": "Only the last sentence is clear: 'older people' can only mean the grandparents, and 'their families' then refers back to them. In the first, 'them' could mean the young people or the grandparents. In the second and third, 'they' could mean either group. When two plural nouns come first, name the one you mean."
+    }
+  ]
+}

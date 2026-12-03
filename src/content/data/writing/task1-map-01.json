@@ -1,0 +1,1738 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-map-01",
+  "items": [
+    {
+      "id": "t1-map-1",
+      "visualType": "map",
+      "topic": "travel",
+      "title": "A motorway service area in 2000 and today",
+      "prompt": "The maps below show the Kestrel Moor motorway service area in 2000 and today.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "maps",
+          "title": "Kestrel Moor service area in 2000 and today",
+          "maps": [
+            {
+              "caption": "2000",
+              "spec": {
+                "height": 74,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        10,
+                        0
+                      ],
+                      [
+                        10,
+                        74
+                      ]
+                    ],
+                    "width": 6,
+                    "label": "Motorway"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        24,
+                        20
+                      ],
+                      [
+                        90,
+                        20
+                      ]
+                    ]
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        90,
+                        20
+                      ],
+                      [
+                        90,
+                        60
+                      ],
+                      [
+                        24,
+                        60
+                      ],
+                      [
+                        10,
+                        68
+                      ]
+                    ]
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "field",
+                    "x": 26,
+                    "y": 5,
+                    "w": 27,
+                    "h": 11,
+                    "label": "Picnic area"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "forest",
+                    "x": 56,
+                    "y": 5,
+                    "w": 34,
+                    "h": 11,
+                    "label": "Woodland"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 30,
+                    "y": 25,
+                    "w": 16,
+                    "h": 12,
+                    "label": "Café"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 30,
+                    "y": 43,
+                    "w": 22,
+                    "h": 11,
+                    "label": "Petrol station"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 58,
+                    "y": 25,
+                    "w": 28,
+                    "h": 29,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 30,
+                    "y": 63,
+                    "w": 56,
+                    "h": 7,
+                    "label": "Lorry park"
+                  }
+                ]
+              }
+            },
+            {
+              "caption": "Today",
+              "spec": {
+                "height": 74,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        10,
+                        0
+                      ],
+                      [
+                        10,
+                        74
+                      ]
+                    ],
+                    "width": 6,
+                    "label": "Motorway"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        10,
+                        10
+                      ],
+                      [
+                        24,
+                        20
+                      ],
+                      [
+                        90,
+                        20
+                      ]
+                    ]
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        90,
+                        20
+                      ],
+                      [
+                        90,
+                        60
+                      ],
+                      [
+                        24,
+                        60
+                      ],
+                      [
+                        10,
+                        68
+                      ]
+                    ]
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "field",
+                    "x": 26,
+                    "y": 5,
+                    "w": 27,
+                    "h": 11,
+                    "label": "Dog walking area"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "industrial",
+                    "x": 56,
+                    "y": 5,
+                    "w": 14,
+                    "h": 11,
+                    "label": "Solar panels"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "forest",
+                    "x": 72,
+                    "y": 5,
+                    "w": 18,
+                    "h": 11,
+                    "label": "Woodland"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 30,
+                    "y": 25,
+                    "w": 22,
+                    "h": 12,
+                    "label": "Food hall"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 30,
+                    "y": 43,
+                    "w": 22,
+                    "h": 11,
+                    "label": "Petrol station"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 58,
+                    "y": 25,
+                    "w": 28,
+                    "h": 16,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 58,
+                    "y": 44,
+                    "w": 28,
+                    "h": 10,
+                    "label": "EV charging bays"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 30,
+                    "y": 63,
+                    "w": 26,
+                    "h": 7,
+                    "label": "Lorry park"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 60,
+                    "y": 63,
+                    "w": 26,
+                    "h": 7,
+                    "label": "Coach park"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "The service area has been modernised rather than enlarged: the roads are unchanged, but several facilities have been rebuilt or put to a new use, and the site now provides for electric vehicles.",
+        "keyFeatures": [
+          "The small café beside the access road has been replaced by a larger food hall; the petrol station south of it is unchanged.",
+          "The car park is smaller, and its southern section has become charging bays for electric cars.",
+          "Half of the lorry park at the southern edge is now a coach park.",
+          "North of the access road, the picnic area is now a dog walking area and the western part of the woodland has been cleared for solar panels.",
+          "No change: the motorway, the slip road, the loop road and the petrol station."
+        ],
+        "grouping": "Paragraph 3 covers the main site inside the loop road and the lorry park below it; paragraph 4 covers the strip of land north of the access road, where the changes are environmental."
+      },
+      "modelAnswer": "The maps compare the layout of the Kestrel Moor service area, which sits beside a motorway, in 2000 and at the present time.\n\nOverall, the service area has been modernised rather than enlarged. The road layout, with a slip road leading off the motorway and a loop around the main site, is exactly the same, but several facilities have been rebuilt or given a new purpose, and the site now caters for electric vehicles.\n\nIn the centre of the site, the small café that stood beside the access road has been replaced by a larger food hall, although the petrol station to its south is still in operation. The car park opposite has been reduced in size, and its southern section has been turned into charging bays for electric cars. At the southern edge of the site, half of the lorry park has been converted into a coach park.\n\nNorth of the access road, the changes are more environmental. The picnic area is now a dog walking area, while the western part of the woodland has been cleared to make way for solar panels. The remaining trees in the north-east corner have been kept.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "has been modernised rather than enlarged",
+          "why": "The overview sums up the nature of the change in four words and tells the reader what did not happen as well as what did."
+        },
+        {
+          "phrase": "is exactly the same, but several facilities have been rebuilt or given a new purpose",
+          "why": "Contrasts what stayed with what changed inside one sentence, which is the heart of a good map overview."
+        },
+        {
+          "phrase": "has been replaced by a larger food hall",
+          "why": "'Replaced by' is the key verb for one feature taking another's site, and 'larger' adds a comparison of size."
+        },
+        {
+          "phrase": "is still in operation",
+          "why": "A neat way to report a feature that has not changed without repeating 'remains' or 'unchanged'."
+        },
+        {
+          "phrase": "has been reduced in size",
+          "why": "Reports a change of scale rather than a change of use, which many candidates forget to mention."
+        },
+        {
+          "phrase": "has been cleared to make way for solar panels",
+          "why": "'Cleared' is the precise verb for trees, and 'to make way for' links the loss to what replaced it."
+        },
+        {
+          "phrase": "The remaining trees in the north-east corner have been kept.",
+          "why": "Ends the report with a precise compass location for the part of the woodland that survived."
+        }
+      ],
+      "tips": [
+        "The second map is 'today', so report the changes in the present perfect, mostly passive ('has been replaced', 'has been converted'), and use the past simple only for what stood there in 2000.",
+        "Notice what has shrunk as well as what is new: the car park and the woodland are both smaller. Changes of size are main features too.",
+        "Use the roads as your frame. Here the loop road and the access road divide the site, so the inner site and the northern strip make natural paragraphs.",
+        "You do not need to explain why the changes happened (more electric cars, coach tours). Describe what the maps show and leave the reasons out."
+      ]
+    },
+    {
+      "id": "t1-map-2",
+      "visualType": "map",
+      "topic": "education",
+      "title": "A university campus and its planned redevelopment",
+      "prompt": "The maps below show the campus of Elmstead University as it is now and a plan for its redevelopment.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "maps",
+          "title": "Elmstead University campus: present layout and redevelopment plan",
+          "maps": [
+            {
+              "caption": "Present layout",
+              "spec": {
+                "height": 72,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 36,
+                    "y": 23,
+                    "w": 28,
+                    "h": 14,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "field",
+                    "x": 66,
+                    "y": 6,
+                    "w": 20,
+                    "h": 16,
+                    "label": "Sports field"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "forest",
+                    "x": 72,
+                    "y": 48,
+                    "w": 22,
+                    "h": 10,
+                    "label": "Wooded area"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        64
+                      ],
+                      [
+                        35,
+                        64
+                      ],
+                      [
+                        100,
+                        64
+                      ]
+                    ],
+                    "label": "College Road"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        50,
+                        64
+                      ],
+                      [
+                        50,
+                        37
+                      ]
+                    ],
+                    "width": 3,
+                    "label": "Access road"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 6,
+                    "y": 6,
+                    "w": 22,
+                    "h": 14,
+                    "label": "Lecture halls"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 34,
+                    "y": 6,
+                    "w": 18,
+                    "h": 14,
+                    "label": "Library"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 6,
+                    "y": 28,
+                    "w": 22,
+                    "h": 16,
+                    "label": "Arts block"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 72,
+                    "y": 28,
+                    "w": 22,
+                    "h": 14,
+                    "label": "Science block"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 6,
+                    "y": 50,
+                    "w": 22,
+                    "h": 8,
+                    "label": "Cafeteria"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "bus-stop",
+                    "x": 38,
+                    "y": 60,
+                    "label": "Bus stop"
+                  }
+                ]
+              }
+            },
+            {
+              "caption": "Redevelopment plan",
+              "spec": {
+                "height": 72,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "area",
+                    "fill": "garden",
+                    "x": 36,
+                    "y": 23,
+                    "w": 28,
+                    "h": 14,
+                    "label": "Central garden"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "residential",
+                    "x": 66,
+                    "y": 6,
+                    "w": 20,
+                    "h": 16,
+                    "label": "Student residences"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 72,
+                    "y": 48,
+                    "w": 22,
+                    "h": 10,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        64
+                      ],
+                      [
+                        35,
+                        64
+                      ],
+                      [
+                        100,
+                        64
+                      ]
+                    ],
+                    "label": "College Road"
+                  },
+                  {
+                    "kind": "path",
+                    "points": [
+                      [
+                        50,
+                        64
+                      ],
+                      [
+                        50,
+                        37
+                      ]
+                    ],
+                    "label": "Footpath"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        83,
+                        64
+                      ],
+                      [
+                        83,
+                        58
+                      ]
+                    ],
+                    "width": 3
+                  },
+                  {
+                    "kind": "building",
+                    "x": 6,
+                    "y": 6,
+                    "w": 22,
+                    "h": 14,
+                    "label": "Lecture halls"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 34,
+                    "y": 6,
+                    "w": 30,
+                    "h": 14,
+                    "label": "Library"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 6,
+                    "y": 28,
+                    "w": 22,
+                    "h": 16,
+                    "label": "Arts block"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 72,
+                    "y": 28,
+                    "w": 22,
+                    "h": 14,
+                    "label": "Science block"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 6,
+                    "y": 50,
+                    "w": 22,
+                    "h": 8,
+                    "label": "Cafeteria"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "bus-stop",
+                    "x": 38,
+                    "y": 60,
+                    "label": "Bus stop"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "The redevelopment will take cars out of the centre of the campus and make it greener, but the open land on the eastern side (the sports field and the wooded area) will be built on for student housing and parking. The library will grow; every other building stays as it is.",
+        "keyFeatures": [
+          "The central car park will become a garden, and the access road from College Road will become a footpath.",
+          "Parking moves to the south-east corner, where the wooded area will be cleared for a new car park entered directly from College Road.",
+          "The library will be extended eastwards and will be noticeably larger.",
+          "Student residences will be built on the sports field in the north-east corner.",
+          "No change: lecture halls, arts block, science block, cafeteria and the bus stop on College Road."
+        ],
+        "grouping": "Paragraph 3 deals with traffic and parking (the centre and the south-east corner); paragraph 4 deals with the north of the site (library, residences) and then lists the buildings that will stay the same."
+      },
+      "modelAnswer": "The first map depicts the present layout of Elmstead University's campus, while the second shows how the site is expected to look once a planned redevelopment has been completed.\n\nIt is clear that the scheme will make the heart of the campus greener and free of traffic, while the open land in the east will be built on for student accommodation and parking. Apart from an extension to the library, the existing buildings will be left as they are.\n\nAt present, an access road leads from College Road to a car park in the middle of the campus. Under the plan, this car park will become a central garden and the road will be replaced by a footpath. Parking will move to the south-east corner, where the wooded area is to be cleared to create a new car park, entered directly from College Road.\n\nIn the north, the library will be extended eastwards, making it considerably larger, and the sports field in the north-east corner will give way to student residences. No changes are planned for the lecture halls and arts block on the western side, the science block to the east or the cafeteria in the south-west.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "how the site is expected to look once a planned redevelopment has been completed",
+          "why": "Paraphrases 'a plan for its redevelopment' and makes it clear from the first sentence that the second map shows the future."
+        },
+        {
+          "phrase": "will make the heart of the campus greener and free of traffic",
+          "why": "The overview describes the effect of the plan as a whole rather than naming single buildings."
+        },
+        {
+          "phrase": "the open land in the east will be built on",
+          "why": "Treats the sports field and the wooded area as one kind of change, so the overview reports what will be lost as well as what will be gained."
+        },
+        {
+          "phrase": "Apart from an extension to the library, the existing buildings will be left as they are.",
+          "why": "Deals with every building in one sentence: the single exception comes first, followed by everything that is outside the plan."
+        },
+        {
+          "phrase": "Under the plan",
+          "why": "A neat signpost that moves the paragraph from the present situation to the proposed one."
+        },
+        {
+          "phrase": "is to be cleared to create a new car park",
+          "why": "'Is to be' plus a past participle is a formal future passive, and the infinitive of purpose links the loss of the trees to the new car park."
+        },
+        {
+          "phrase": "will give way to student residences",
+          "why": "A natural way to say that one feature will be replaced by another without repeating 'replaced'."
+        },
+        {
+          "phrase": "No changes are planned for",
+          "why": "Introduces all the unchanged buildings in one sentence, so they do not take up space elsewhere."
+        }
+      ],
+      "tips": [
+        "The second map is a plan, so nothing has happened yet. Use future passives ('will be replaced', 'is to be cleared') and never the past tense for the proposed changes.",
+        "Notice that the car park is moved, not lost. Linking the two facts (the central car park becomes a garden, parking goes to the south-east corner) shows that you understand the plan.",
+        "A compass is given, so use it: 'in the north-east corner', 'on the western side'. Avoid 'at the top' or 'on the left'.",
+        "Four buildings do not change. Sweep them into one sentence at the end instead of describing each one separately; a minor detail such as the bus stop can safely be left out."
+      ]
+    },
+    {
+      "id": "t1-map-3",
+      "visualType": "map",
+      "topic": "sport",
+      "title": "A brewery site that became a sports complex",
+      "prompt": "The maps below show the site of the Penrick Brewery in 1980 and the same site in 2015, after it had been converted into a sports complex.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "maps",
+          "title": "The Penrick Brewery site in 1980 and in 2015",
+          "maps": [
+            {
+              "caption": "1980 (brewery)",
+              "spec": {
+                "height": 70,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        6
+                      ],
+                      [
+                        100,
+                        6
+                      ]
+                    ],
+                    "label": "Station Street"
+                  },
+                  {
+                    "kind": "river",
+                    "points": [
+                      [
+                        0,
+                        62
+                      ],
+                      [
+                        70,
+                        62
+                      ],
+                      [
+                        100,
+                        62
+                      ]
+                    ],
+                    "width": 6,
+                    "label": "Canal"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 8,
+                    "y": 13,
+                    "w": 20,
+                    "h": 13,
+                    "label": "Brewhouse"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 34,
+                    "y": 13,
+                    "w": 18,
+                    "h": 13,
+                    "label": "Malt store"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 76,
+                    "y": 13,
+                    "w": 16,
+                    "h": 10,
+                    "label": "Offices"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 8,
+                    "y": 31,
+                    "w": 30,
+                    "h": 12,
+                    "label": "Bottling hall"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 46,
+                    "y": 30,
+                    "w": 46,
+                    "h": 22,
+                    "label": "Delivery yard"
+                  },
+                  {
+                    "kind": "railway",
+                    "points": [
+                      [
+                        0,
+                        50
+                      ],
+                      [
+                        42,
+                        50
+                      ]
+                    ],
+                    "label": "Railway siding"
+                  }
+                ]
+              }
+            },
+            {
+              "caption": "2015 (sports complex)",
+              "spec": {
+                "height": 70,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        6
+                      ],
+                      [
+                        100,
+                        6
+                      ]
+                    ],
+                    "label": "Station Street"
+                  },
+                  {
+                    "kind": "river",
+                    "points": [
+                      [
+                        0,
+                        62
+                      ],
+                      [
+                        70,
+                        62
+                      ],
+                      [
+                        100,
+                        62
+                      ]
+                    ],
+                    "width": 6,
+                    "label": "Canal"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 8,
+                    "y": 13,
+                    "w": 20,
+                    "h": 13,
+                    "label": "Climbing centre"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 34,
+                    "y": 13,
+                    "w": 18,
+                    "h": 13,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 76,
+                    "y": 13,
+                    "w": 16,
+                    "h": 10,
+                    "label": "Offices"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 8,
+                    "y": 31,
+                    "w": 30,
+                    "h": 12,
+                    "label": "Swimming pool"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "field",
+                    "x": 46,
+                    "y": 30,
+                    "w": 28,
+                    "h": 22,
+                    "label": "Football pitch"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 78,
+                    "y": 30,
+                    "w": 14,
+                    "h": 22,
+                    "label": "Tennis courts"
+                  },
+                  {
+                    "kind": "path",
+                    "points": [
+                      [
+                        0,
+                        50
+                      ],
+                      [
+                        42,
+                        50
+                      ]
+                    ],
+                    "label": "Cycle path"
+                  },
+                  {
+                    "kind": "path",
+                    "points": [
+                      [
+                        30,
+                        56
+                      ],
+                      [
+                        84,
+                        56
+                      ]
+                    ],
+                    "label": "Towpath"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "An industrial site became a place for sport and leisure: some brewery buildings were converted, others were demolished and replaced, and the old transport links were opened to the public. Only the offices stayed exactly as they were.",
+        "keyFeatures": [
+          "The brewhouse was converted into a climbing centre; the malt store next to it was demolished for a car park.",
+          "The bottling hall was replaced by a swimming pool of the same size.",
+          "The delivery yard was divided into a football pitch and tennis courts.",
+          "The railway siding became a cycle path, and a towpath was laid beside the canal.",
+          "No change: the offices, Station Street and the canal."
+        ],
+        "grouping": "Paragraph 3 covers the buildings in the western half of the site; paragraph 4 covers the open ground and transport links in the south and east, ending with the unchanged offices."
+      },
+      "modelAnswer": "The two maps show the site of the Penrick Brewery as it was in 1980 and as it looked in 2015, by which time it had become a sports complex.\n\nThe most noticeable change is that an industrial site was turned into a place for sport and leisure. Some of the brewery buildings were converted, others were knocked down and replaced, and the transport links that once served the brewery were adapted for public use. Only the offices remained exactly as they were.\n\nIn the western half of the site, the brewhouse beside Station Street was converted into a climbing centre, while the malt store next to it was demolished to make room for a car park. Further south, the bottling hall gave way to a swimming pool of the same size.\n\nThe large delivery yard in the south-east was divided into a football pitch and a set of tennis courts. The railway siding that ran below the bottling hall was replaced by a cycle path, and a towpath was laid along the bank of the canal. The offices in the north-east corner, however, were left unchanged.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "by which time it had become a sports complex",
+          "why": "The past perfect places the conversion before 2015 and paraphrases the rubric without copying it."
+        },
+        {
+          "phrase": "an industrial site was turned into a place for sport and leisure",
+          "why": "The overview names the character of the whole change instead of listing buildings."
+        },
+        {
+          "phrase": "Some of the brewery buildings were converted, others were knocked down and replaced",
+          "why": "Sorting the changes into types (converted, demolished, replaced) gives the overview a clear, checkable structure."
+        },
+        {
+          "phrase": "was demolished to make room for a car park",
+          "why": "An infinitive of purpose links what was lost to what took its place."
+        },
+        {
+          "phrase": "gave way to a swimming pool of the same size",
+          "why": "'Gave way to' varies the language of replacement, and 'of the same size' shows the candidate compared the two footprints."
+        },
+        {
+          "phrase": "was divided into a football pitch and a set of tennis courts",
+          "why": "'Divided into' is the exact verb when one space becomes two."
+        },
+        {
+          "phrase": "were left unchanged",
+          "why": "Closes the report with the one building that did not change, which completes the comparison."
+        }
+      ],
+      "tips": [
+        "Both maps are in the past (1980 and 2015), so use the past simple, mostly passive ('was converted', 'was demolished'). The present perfect is wrong here because 2015 is not 'now'.",
+        "Distinguish conversion from replacement. The brewhouse building survived with a new use; the malt store and bottling hall were knocked down. Saying which is which is a mark of a careful report.",
+        "Lines on a map are features too: a railway that became a cycle path and a new towpath are changes worth reporting.",
+        "Keep one sentence for what stayed the same. The offices, the street and the canal can be covered in a clause or two."
+      ]
+    },
+    {
+      "id": "t1-map-4",
+      "visualType": "map",
+      "topic": "housing",
+      "title": "A riverside wharf in 2008 and 2018",
+      "prompt": "The maps below show the Salter's Wharf area of the town of Fennick in 2008 and in 2018.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "maps",
+          "title": "Salter's Wharf, Fennick, in 2008 and 2018",
+          "maps": [
+            {
+              "caption": "2008",
+              "spec": {
+                "height": 76,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        8
+                      ],
+                      [
+                        100,
+                        8
+                      ]
+                    ],
+                    "label": "Wharf Road"
+                  },
+                  {
+                    "kind": "river",
+                    "points": [
+                      [
+                        0,
+                        57
+                      ],
+                      [
+                        100,
+                        57
+                      ]
+                    ],
+                    "width": 8,
+                    "label": "River Ennet"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "park",
+                    "x": 8,
+                    "y": 65,
+                    "w": 76,
+                    "h": 7,
+                    "label": "Meadows"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 8,
+                    "y": 14,
+                    "w": 20,
+                    "h": 14,
+                    "label": "Grain store"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 32,
+                    "y": 14,
+                    "w": 20,
+                    "h": 14,
+                    "label": "Warehouse"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "industrial",
+                    "x": 58,
+                    "y": 14,
+                    "w": 34,
+                    "h": 16,
+                    "label": "Timber yard"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 8,
+                    "y": 36,
+                    "w": 58,
+                    "h": 12,
+                    "label": "Loading quay"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 72,
+                    "y": 36,
+                    "w": 20,
+                    "h": 12,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "tower",
+                    "x": 58,
+                    "y": 42,
+                    "label": "Crane"
+                  }
+                ]
+              }
+            },
+            {
+              "caption": "2018",
+              "spec": {
+                "height": 76,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        8
+                      ],
+                      [
+                        100,
+                        8
+                      ]
+                    ],
+                    "label": "Wharf Road"
+                  },
+                  {
+                    "kind": "river",
+                    "points": [
+                      [
+                        0,
+                        57
+                      ],
+                      [
+                        100,
+                        57
+                      ]
+                    ],
+                    "width": 8,
+                    "label": "River Ennet"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "park",
+                    "x": 8,
+                    "y": 65,
+                    "w": 76,
+                    "h": 7,
+                    "label": "Meadows"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 8,
+                    "y": 14,
+                    "w": 20,
+                    "h": 14,
+                    "label": "Flats"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 32,
+                    "y": 14,
+                    "w": 20,
+                    "h": 14,
+                    "label": "Health centre"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "residential",
+                    "x": 58,
+                    "y": 14,
+                    "w": 34,
+                    "h": 16,
+                    "label": "Apartment blocks"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 8,
+                    "y": 36,
+                    "w": 58,
+                    "h": 12,
+                    "label": "Riverside walk"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "garden",
+                    "x": 72,
+                    "y": 36,
+                    "w": 20,
+                    "h": 12,
+                    "label": "Gardens"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "tower",
+                    "x": 58,
+                    "y": 42,
+                    "label": "Crane"
+                  },
+                  {
+                    "kind": "path",
+                    "points": [
+                      [
+                        30,
+                        48
+                      ],
+                      [
+                        30,
+                        66
+                      ]
+                    ]
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "bridge",
+                    "x": 30,
+                    "y": 57,
+                    "label": "Footbridge"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Over the decade a working industrial wharf became a mainly residential area, with most commercial sites turned over to housing or public use and a new link to the far bank. Wharf Road and the meadows did not change.",
+        "keyFeatures": [
+          "The grain store was converted into flats and the warehouse became a health centre.",
+          "The timber yard was cleared and apartment blocks were built on the site.",
+          "The loading quay became a riverside walk, but the crane was kept.",
+          "The car park to the east of the quay was replaced by gardens.",
+          "A footbridge was built across the River Ennet to the meadows on the southern bank."
+        ],
+        "grouping": "Paragraph 3 covers the buildings along Wharf Road (west to east); paragraph 4 covers the quay and the river, ending with the new footbridge."
+      },
+      "modelAnswer": "The maps illustrate the changes that took place at Salter's Wharf, a riverside area of the town of Fennick, between 2008 and 2018.\n\nOverall, the wharf was transformed from a working industrial area into a residential district during the decade. Most of the commercial sites were given over to housing or public use, and the area was linked to the opposite bank of the river for the first time. Wharf Road and the meadows south of the river were not affected.\n\nAlong Wharf Road, the grain store in the west was converted into flats, and the warehouse beside it became a health centre. The biggest change occurred further east, where the timber yard was cleared and blocks of apartments were built on the site.\n\nCloser to the river, the loading quay was turned into a riverside walk, although the old crane was kept. The car park to the east of the quay was replaced by gardens. Finally, a footbridge was constructed across the River Ennet, connecting the riverside walk with the meadows on the southern bank.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "was transformed from a working industrial area into a residential district",
+          "why": "'Transformed from ... into ...' captures the overall direction of change in one clause."
+        },
+        {
+          "phrase": "were given over to housing or public use",
+          "why": "Groups several separate changes under one heading, which keeps the overview general."
+        },
+        {
+          "phrase": "was linked to the opposite bank of the river for the first time",
+          "why": "Picks out the one entirely new feature, the footbridge, without naming it too early."
+        },
+        {
+          "phrase": "were not affected",
+          "why": "A concise way to deal with the unchanged features in the overview."
+        },
+        {
+          "phrase": "The biggest change occurred further east",
+          "why": "Signals relative importance and moves the reader across the map in a clear direction."
+        },
+        {
+          "phrase": "although the old crane was kept",
+          "why": "A concession clause records the one feature on the quay that survived."
+        },
+        {
+          "phrase": "connecting the riverside walk with the meadows on the southern bank",
+          "why": "A participle clause explains what the new bridge joins, using two features the reader can find on the map."
+        }
+      ],
+      "tips": [
+        "Both years are in the past, so the whole report is in the past simple, mostly passive: 'was converted', 'was cleared', 'was constructed'.",
+        "Tell conversion apart from rebuilding: the grain store and the warehouse were converted (the buildings stayed), while the timber yard was cleared and built on.",
+        "Small details such as the crane can be mentioned briefly when they show careful comparison, but keep them inside a sentence about a bigger change.",
+        "Use the river and the road to organise the report: one paragraph for the buildings along Wharf Road, one for the quay and the river."
+      ]
+    },
+    {
+      "id": "t1-map-5",
+      "visualType": "map",
+      "topic": "environment",
+      "title": "A gravel quarry turned into a nature reserve",
+      "prompt": "The maps below show a gravel quarry near the village of Thornhay before and after it was turned into a nature reserve.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "maps",
+          "title": "Thornhay gravel quarry before and after its conversion",
+          "maps": [
+            {
+              "caption": "Before (working quarry)",
+              "spec": {
+                "height": 70,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "river",
+                    "points": [
+                      [
+                        0,
+                        8
+                      ],
+                      [
+                        100,
+                        8
+                      ]
+                    ],
+                    "width": 6,
+                    "label": "River Tarrow"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        63
+                      ],
+                      [
+                        100,
+                        63
+                      ]
+                    ],
+                    "label": "Long Lane"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "sand",
+                    "x": 8,
+                    "y": 16,
+                    "w": 28,
+                    "h": 18,
+                    "label": "Gravel pit"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "sand",
+                    "x": 42,
+                    "y": 16,
+                    "w": 26,
+                    "h": 18,
+                    "label": "Gravel pit"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 74,
+                    "y": 16,
+                    "w": 20,
+                    "h": 14,
+                    "label": "Processing plant"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "sand",
+                    "x": 8,
+                    "y": 40,
+                    "w": 24,
+                    "h": 12,
+                    "label": "Stockpiles"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 38,
+                    "y": 42,
+                    "w": 16,
+                    "h": 9,
+                    "label": "Site office"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        62,
+                        63
+                      ],
+                      [
+                        62,
+                        42
+                      ],
+                      [
+                        84,
+                        42
+                      ],
+                      [
+                        84,
+                        30
+                      ]
+                    ],
+                    "width": 3,
+                    "label": "Haul road"
+                  }
+                ]
+              }
+            },
+            {
+              "caption": "After (nature reserve)",
+              "spec": {
+                "height": 70,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "river",
+                    "points": [
+                      [
+                        0,
+                        8
+                      ],
+                      [
+                        100,
+                        8
+                      ]
+                    ],
+                    "width": 6,
+                    "label": "River Tarrow"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        63
+                      ],
+                      [
+                        100,
+                        63
+                      ]
+                    ],
+                    "label": "Long Lane"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "water",
+                    "shape": "ellipse",
+                    "x": 8,
+                    "y": 16,
+                    "w": 28,
+                    "h": 18,
+                    "label": "West Lake"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "water",
+                    "shape": "ellipse",
+                    "x": 42,
+                    "y": 16,
+                    "w": 26,
+                    "h": 18,
+                    "label": "East Lake"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "field",
+                    "x": 74,
+                    "y": 16,
+                    "w": 20,
+                    "h": 14,
+                    "label": "Reed beds"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "forest",
+                    "x": 8,
+                    "y": 40,
+                    "w": 24,
+                    "h": 12,
+                    "label": "Woodland"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 38,
+                    "y": 42,
+                    "w": 16,
+                    "h": 9,
+                    "label": "Visitor centre"
+                  },
+                  {
+                    "kind": "path",
+                    "points": [
+                      [
+                        62,
+                        63
+                      ],
+                      [
+                        62,
+                        42
+                      ],
+                      [
+                        84,
+                        42
+                      ],
+                      [
+                        84,
+                        30
+                      ]
+                    ],
+                    "label": "Nature trail"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 66,
+                    "y": 46,
+                    "w": 18,
+                    "h": 10,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "tower",
+                    "x": 39,
+                    "y": 25,
+                    "label": "Bird hide"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "A working quarry has become a wildlife habitat open to visitors: the pits are now lakes and the industrial buildings and materials have largely gone. The river and Long Lane, on the northern and southern boundaries, are unchanged.",
+        "keyFeatures": [
+          "The two gravel pits have filled with water to form West Lake and East Lake, with a bird hide between them.",
+          "The processing plant has been removed and replaced by reed beds.",
+          "The stockpiles have given way to woodland.",
+          "The site office has been converted into a visitor centre.",
+          "The haul road is now a nature trail, and a car park has been added beside it near Long Lane."
+        ],
+        "grouping": "Paragraph 3 covers the northern half (pits, bird hide, processing plant); paragraph 4 covers the southern half (stockpiles, office, haul road, car park)."
+      },
+      "modelAnswer": "The maps show a gravel quarry close to the village of Thornhay while it was still being worked, and the same site after its conversion into a nature reserve.\n\nOverall, the quarry has been turned from an industrial site into a wildlife habitat that is open to visitors. The pits have become lakes and the industrial buildings and materials have largely disappeared, while the River Tarrow and Long Lane, which form the northern and southern boundaries, have remained as they were.\n\nThe most striking change is that the two gravel pits in the northern half of the site have been flooded to form West Lake and East Lake, and a bird hide has been put up on the narrow strip of land between them. To the east, the processing plant has been removed and reed beds have been planted in its place.\n\nIn the southern half of the site, the stockpiles have given way to woodland, and the former site office has been converted into a visitor centre. The haul road, which once carried lorries up to the processing plant, is now a nature trail, and a small car park has been created beside it, just north of Long Lane.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "while it was still being worked",
+          "why": "Paraphrases 'before' with a past continuous passive and makes the first map's situation clear."
+        },
+        {
+          "phrase": "has been turned from an industrial site into a wildlife habitat",
+          "why": "The overview states the overall direction of change rather than listing features."
+        },
+        {
+          "phrase": "which form the northern and southern boundaries",
+          "why": "A relative clause locates the unchanged features precisely, using the compass."
+        },
+        {
+          "phrase": "have been flooded to form West Lake and East Lake",
+          "why": "An infinitive of result links the change (flooding) to what it produced."
+        },
+        {
+          "phrase": "reed beds have been planted in its place",
+          "why": "'In its place' reports replacement neatly without repeating 'replaced by'."
+        },
+        {
+          "phrase": "the stockpiles have given way to woodland",
+          "why": "Varies the language of replacement and keeps the subject of the sentence on the old feature."
+        },
+        {
+          "phrase": "which once carried lorries up to the processing plant",
+          "why": "Shows the earlier function of the road, so the reader understands what the change of use means."
+        }
+      ],
+      "tips": [
+        "No dates are given. Treat the second map as the present and use the present perfect passive ('has been converted', 'have been planted'); do not invent years.",
+        "Water features count: noticing that the pits are now lakes is the single most important observation on this map, so put it in the overview.",
+        "Split the site into halves with the compass (northern half, southern half) instead of describing features in random order.",
+        "Describe, do not evaluate. Saying the reserve is 'better for wildlife' is an opinion; say what has been added and removed."
+      ]
+    },
+    {
+      "id": "t1-map-6",
+      "visualType": "map",
+      "topic": "food",
+      "title": "Converting a fire station into a food market",
+      "prompt": "The plans below show the ground floor of the fire station in Morley Street as it is now and as it would look after a proposed conversion into a food market.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "maps",
+          "title": "Morley Street fire station, ground floor: present layout and proposed conversion",
+          "maps": [
+            {
+              "caption": "Present layout",
+              "spec": {
+                "height": 66,
+                "features": [
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 6,
+                    "y": 6,
+                    "w": 88,
+                    "h": 48
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        60
+                      ],
+                      [
+                        100,
+                        60
+                      ]
+                    ],
+                    "label": "Morley Street"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 10,
+                    "y": 10,
+                    "w": 48,
+                    "h": 16,
+                    "label": "Drill yard"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 62,
+                    "y": 10,
+                    "w": 12,
+                    "h": 16,
+                    "label": "Hose tower"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 78,
+                    "y": 10,
+                    "w": 12,
+                    "h": 16,
+                    "label": "Store"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 10,
+                    "y": 30,
+                    "w": 48,
+                    "h": 20,
+                    "label": "Engine bay"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 62,
+                    "y": 30,
+                    "w": 28,
+                    "h": 9,
+                    "label": "Mess room"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 62,
+                    "y": 42,
+                    "w": 28,
+                    "h": 8,
+                    "label": "Watch room"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "entrance",
+                    "x": 34,
+                    "y": 54,
+                    "label": "Bay doors"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "entrance",
+                    "x": 76,
+                    "y": 54,
+                    "label": "Front door"
+                  }
+                ]
+              }
+            },
+            {
+              "caption": "Proposed conversion",
+              "spec": {
+                "height": 66,
+                "features": [
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 6,
+                    "y": 6,
+                    "w": 88,
+                    "h": 48
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        60
+                      ],
+                      [
+                        100,
+                        60
+                      ]
+                    ],
+                    "label": "Morley Street"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "garden",
+                    "x": 10,
+                    "y": 10,
+                    "w": 48,
+                    "h": 16,
+                    "label": "Outdoor seating"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 62,
+                    "y": 10,
+                    "w": 12,
+                    "h": 16,
+                    "label": "Hose tower"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 78,
+                    "y": 10,
+                    "w": 12,
+                    "h": 16,
+                    "label": "Toilets"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 10,
+                    "y": 30,
+                    "w": 48,
+                    "h": 20,
+                    "label": "Market hall"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 62,
+                    "y": 30,
+                    "w": 28,
+                    "h": 9,
+                    "label": "Cookery school"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 62,
+                    "y": 42,
+                    "w": 28,
+                    "h": 8,
+                    "label": "Café"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "entrance",
+                    "x": 34,
+                    "y": 54,
+                    "label": "Main entrance"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "entrance",
+                    "x": 76,
+                    "y": 54,
+                    "label": "Front door"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "The building would change from a working fire station into a place to buy, cook and eat food. Almost every space would get a new function; only the hose tower and the front door would stay as they are.",
+        "keyFeatures": [
+          "The engine bay, the largest space, would become a market hall, and its bay doors onto Morley Street would be the main entrance.",
+          "The watch room would become a café and the mess room behind it a cookery school.",
+          "The drill yard at the back would be converted into outdoor seating.",
+          "The store in the rear right-hand corner would make way for toilets.",
+          "No change: the hose tower and the front door."
+        ],
+        "grouping": "Paragraph 3 covers the front of the building (engine bay, bay doors, watch room, mess room); paragraph 4 covers the rear (drill yard, store) and ends with the unchanged hose tower."
+      },
+      "modelAnswer": "The plans compare the current ground floor of the fire station in Morley Street with the layout that has been proposed for its conversion into a food market.\n\nOverall, the building would change from a working fire station into a place where people come to buy, cook and eat food. Almost every space is to be given a new function, and the hose tower and the front door are the only features that would remain as they are.\n\nThe largest change concerns the engine bay, which takes up most of the front left-hand side of the building. Under the proposal, it would become a market hall, and the bay doors that open onto Morley Street would serve as the main entrance. To the right of the hall, the watch room would be turned into a café, while the mess room behind it is set to become a cookery school.\n\nAt the back of the building, the drill yard would be converted into an outdoor seating area and the store in the rear right-hand corner would make way for toilets. The hose tower between them, however, would be kept.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "the layout that has been proposed for its conversion into a food market",
+          "why": "Paraphrases the rubric and makes it clear from the start that the second plan is only a proposal."
+        },
+        {
+          "phrase": "a place where people come to buy, cook and eat food",
+          "why": "Three verbs sum up the market hall, the cookery school and the café and seating in a single overview phrase."
+        },
+        {
+          "phrase": "Almost every space is to be given a new function",
+          "why": "'Is to be' plus a passive participle is a formal way to describe planned change."
+        },
+        {
+          "phrase": "which takes up most of the front left-hand side of the building",
+          "why": "On a plan with no compass, front, rear, left and right are the reference points, measured from the street."
+        },
+        {
+          "phrase": "would serve as the main entrance",
+          "why": "'Serve as' reports a change of role for a feature that is not rebuilt."
+        },
+        {
+          "phrase": "is set to become a cookery school",
+          "why": "Varies the future forms so the paragraph does not repeat 'would be' in every clause."
+        },
+        {
+          "phrase": "would make way for toilets",
+          "why": "A natural alternative to 'be replaced by' for one use giving way to another."
+        }
+      ],
+      "tips": [
+        "The second plan is a proposal, so use future and conditional forms ('would become', 'is to be given', 'is set to become'), never the past tense.",
+        "A floor plan has no compass. Take the street as the front of the building and use 'front', 'rear', 'left-hand' and 'right-hand' consistently.",
+        "Start the detail with the largest space. The engine bay covers most of the plan, so its new use deserves the first and fullest sentence.",
+        "Only two features stay the same. Name them in the overview and confirm one of them at the end; that is enough."
+      ]
+    }
+  ]
+}

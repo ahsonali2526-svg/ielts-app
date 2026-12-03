@@ -1,0 +1,198 @@
+{
+  "kind": "reading",
+  "id": "gt-t01-s3",
+  "module": "general",
+  "test": 1,
+  "part": 3,
+  "title": "Free to All: The Story of the Public Library",
+  "blurb": "From chained books and paid subscriptions to recording studios and telescopes on loan: how the free lending library came about, and how it is changing to survive.",
+  "topic": "history",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Free to All: The Story of the Public Library",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Walk into a public library almost anywhere in the world and you can leave with an armful of books without paying anything. The arrangement seems timeless, yet for most of history a library was a place where books were guarded rather than lent. The great collections of the ancient world were reserved for scholars and rulers, and in medieval Europe a book cost so much to produce that it was commonly chained to the desk where it was read. The idea that ordinary people should carry books home free of charge is surprisingly recent."
+        },
+        {
+          "label": "B",
+          "text": "The first libraries to lend widely did so for a fee. In 1731 Benjamin Franklin and a group of friends founded the Library Company of Philadelphia so that, by pooling their money, they could buy books that none of them could afford alone. Each of the first fifty members paid forty shillings to join and ten shillings a year after that. In Britain, meanwhile, booksellers found there was a profit in renting out novels, and commercial 'circulating libraries' appeared in towns across the country. The best known, opened in London by Charles Mudie in 1842, charged a guinea a year. Such schemes made keen readers of the middle classes, but a guinea was more than most labourers earned in a week, and the poor remained shut out."
+        },
+        {
+          "label": "C",
+          "text": "In Britain the first attempt to close this gap came from parliament. The Public Libraries Act of 1850 allowed town councils to open libraries that were free to enter and to fund them from local taxes. It was a timid law. It applied only to towns of more than 10,000 people; two thirds of the local taxpayers who voted had to approve; and the tax could be no higher than a halfpenny in the pound. Stranger still, the money could be spent on a building and staff but not on books, which wealthy citizens were expected to donate. Even so, some members of parliament objected to taxing people for a service they might never use. The novelist Charles Dickens spoke when Manchester opened its free library in 1852, but progress elsewhere was slow. Only in 1855 was the tax limit doubled and the ban on buying books lifted."
+        },
+        {
+          "label": "D",
+          "text": "Laws could permit libraries, but it took money to build them, and much of it came from one man. Andrew Carnegie, who left Scotland as a child and grew rich from American steel, never forgot that as a working boy he had been allowed to borrow from a local businessman's private collection. Between 1883 and 1929 his money paid for 2,509 library buildings, most of them in the United States and Britain but others as far away as New Zealand and Fiji. Carnegie was generous, but his gifts were never unconditional. His grant paid for the building and nothing more. The town had to supply the land, admit everyone without charge, and promise that each year it would raise from local taxes a sum equal to one tenth of his gift, to be spent on books, wages and repairs. Communities unwilling to make that commitment received nothing."
+        },
+        {
+          "label": "E",
+          "text": "Even a free library was not, at first, a simple place to use. Books were kept behind a counter: the reader picked a title from a printed catalogue and waited while an assistant checked whether it was on the shelf. In 1894 James Duff Brown, a librarian in Clerkenwell, London, took the bold step of letting the public walk among the shelves and choose for themselves. Critics warned that books would be stolen, but 'open access' gradually became normal practice. In the same period, libraries that had once turned children away began to set aside rooms for them. Efforts were also made to reach people who lived far from any branch: in 1905 Mary Titcomb, a librarian in the American state of Maryland, sent a horse-drawn wagon of books along country roads to farming families, an early forerunner of the mobile library."
+        },
+        {
+          "label": "F",
+          "text": "In the twenty-first century the public library has been squeezed from both sides. Facts that once meant a trip to the reference desk can now be found on a phone in seconds, and in many countries the borrowing of printed books has fallen. At the same time, local governments short of money have treated the library as an easy saving: in Britain alone, several hundred branches have closed since 2010, and some of those that survive are now run by volunteers. Nor has the move to digital reading brought the savings that might be expected. A publisher normally sells a library not an e-book itself but a licence to lend it, and this often runs out after two years or a fixed number of loans and must then be paid for again."
+        },
+        {
+          "label": "G",
+          "text": "Yet the library has not disappeared; it has reinvented itself. Helsinki's central library, Oodi, which opened in 2018, gives only about a third of its floor space to books. The rest is occupied by recording studios, sewing machines, 3D printers and even a cinema. Elsewhere, 'libraries of things' lend objects that people need only occasionally, such as power tools, musical instruments and telescopes. Many branches run conversation groups for new residents learning the local language, and for anyone without an internet connection at home, the library may be the only place to apply for a job or complete an official form, with staff on hand to help. The lawmakers of 1850 would be astonished by what is on offer, but they would recognise the principle behind it: a door open to everyone, whatever their income."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        { "key": "i", "text": "A service designed for the young" },
+        { "key": "ii", "text": "A donor who expected something in return" },
+        { "key": "iii", "text": "The savings made possible by technology" },
+        { "key": "iv", "text": "Access limited to those with money" },
+        { "key": "v", "text": "An old institution takes on new roles" },
+        { "key": "vi", "text": "A cautious change in the law" },
+        { "key": "vii", "text": "A celebrated author lends his support" },
+        { "key": "viii", "text": "Removing obstacles for readers" },
+        { "key": "ix", "text": "Threats on two fronts" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": ["iv"],
+          "explanation": "Paragraph B describes two early kinds of lending library, Franklin's members' library and the booksellers' circulating libraries, and what they share is that readers had to pay. The opening sentence ('did so for a fee') and the closing one ('the poor remained shut out') frame the whole paragraph, and heading iv paraphrases both. The dates, names and sums of money are supporting details, so do not look for a heading about any single one of them.",
+          "evidence": "Such schemes made keen readers of the middle classes, but a guinea was more than most labourers earned in a week, and the poor remained shut out."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": ["vi"],
+          "explanation": "The paragraph is about the 1850 Act and how little it dared to do: the writer calls it 'a timid law' and then lists its limits on town size, voting, the level of tax and what the money could buy. 'Cautious' in heading vi paraphrases 'timid'. Heading vii is tempting because Charles Dickens is named, but he appears in one clause about the opening of a single library, which is a detail and not the main idea.",
+          "evidence": "It was a timid law."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": ["ii"],
+          "explanation": "Paragraph D introduces Carnegie as the man whose money built thousands of libraries (the 'donor'), then spends its second half on what he demanded from each town: land, free entry and yearly funding from taxes. 'Expected something in return' paraphrases 'his gifts were never unconditional' and 'make that commitment'. Heading iv also mentions money, but it is about people being kept out of libraries, which is the subject of paragraph B.",
+          "evidence": "Carnegie was generous, but his gifts were never unconditional."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": ["viii"],
+          "explanation": "Paragraph E begins by saying that early free libraries were not simple to use, then gives three ways in which things that stood between people and books were removed: open shelves instead of a counter, rooms for children who had been turned away, and a book wagon for families far from a branch. Heading viii covers all three. Heading i fits only the single sentence about children, so it is too narrow for the paragraph as a whole.",
+          "evidence": "Even a free library was not, at first, a simple place to use."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": ["ix"],
+          "explanation": "The first sentence says the library 'has been squeezed from both sides', and the paragraph then explains the two sides: facts are now on every phone and fewer printed books are borrowed, while local governments short of money are closing branches. 'Threats on two fronts' paraphrases this. Heading iii says the opposite of the text, which states that digital reading has not 'brought the savings that might be expected' because e-book licences have to be paid for again.",
+          "evidence": "In the twenty-first century the public library has been squeezed from both sides."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": ["v"],
+          "explanation": "Paragraph G says the library 'has reinvented itself' and gives examples of what it now does besides lending books: studios and 3D printers, objects on loan, language practice and help with online forms. 'Takes on new roles' paraphrases 'reinvented itself'. Heading viii may look possible because the last sentence talks about an open door, but that sentence describes what has stayed the same, while the paragraph as a whole is about new activities.",
+          "evidence": "Yet the library has not disappeared; it has reinvented itself."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "What are we told about the library founded in Philadelphia in 1731?",
+          "choices": [
+            "It could be used by the public free of charge.",
+            "It was started by booksellers hoping to make a profit.",
+            "It was paid for by the people who belonged to it.",
+            "It specialised in lending popular novels."
+          ],
+          "answer": ["C"],
+          "explanation": "Paragraph B says Franklin and his friends set up the Library Company so that 'by pooling their money' they could buy books, and that each member paid to join and then paid again every year. That matches C: the members themselves provided the funds. B and D describe the commercial circulating libraries in Britain, which come later in the paragraph, and A is wrong because the paragraph is about libraries that lent 'for a fee'.",
+          "evidence": "by pooling their money, they could buy books that none of them could afford alone"
+        },
+        {
+          "n": 8,
+          "prompt": "Which of the following was true of the Public Libraries Act when it was passed in 1850?",
+          "choices": [
+            "It did not allow the new tax to be spent on books.",
+            "It required every large town to open a library.",
+            "It set no upper limit on the tax a council could charge.",
+            "It was passed without any opposition in parliament."
+          ],
+          "answer": ["A"],
+          "explanation": "Paragraph C says the money 'could be spent on a building and staff but not on books', so A is correct; the ban was only lifted in 1855. B is wrong because the Act 'allowed' councils to act and even then only after a vote, C is wrong because the tax 'could be no higher than a halfpenny in the pound', and D is contradicted by the members of parliament who 'objected'.",
+          "evidence": "the money could be spent on a building and staff but not on books"
+        },
+        {
+          "n": 9,
+          "prompt": "What did a town have to do in order to receive a library from Carnegie?",
+          "choices": [
+            "pay part of the cost of constructing the building",
+            "restrict membership to working people",
+            "collect gifts of books from wealthy residents",
+            "guarantee yearly funding from public money"
+          ],
+          "answer": ["D"],
+          "explanation": "Paragraph D lists Carnegie's conditions, including a promise to raise 'from local taxes' each year a sum equal to one tenth of his gift. 'Yearly funding from public money' paraphrases 'each year ... from local taxes'. A is wrong because his grant 'paid for the building' (the town supplied the land and the running costs, not the construction money), B is the opposite of 'admit everyone', and C mixes in a detail from paragraph C, where donated books were part of the 1850 Act, not of Carnegie's terms.",
+          "evidence": "promise that each year it would raise from local taxes a sum equal to one tenth of his gift, to be spent on books, wages and repairs"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the text for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "The public library since 2000",
+        "text": "In the present century, libraries have had to cope with both a fall in the borrowing of printed books and pressure on public spending. In Britain, hundreds of branches have shut, and [[10]] have taken over the running of some of the others. E-books have not solved the problem, because what a library actually buys is a [[11]], which in many cases expires and has to be purchased a second time. Libraries have responded by offering far more than reading. At Oodi in Helsinki, books take up roughly a [[12]] of the building, while visitors can also record music, sew or watch films. Other libraries lend items that are seldom needed, from tools and musical instruments to [[13]], and many help people to practise a new language or to apply for work online."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": ["volunteers"],
+          "explanation": "Paragraph F says that several hundred British branches have closed and that 'some of those that survive are now run by volunteers'. In the summary, 'have taken over the running of some of the others' paraphrases this. 'Governments' also appears nearby, but local governments are the ones trying to save money, not the ones stepping in.",
+          "evidence": "some of those that survive are now run by volunteers"
+        },
+        {
+          "n": 11,
+          "answer": ["licence", "license"],
+          "explanation": "Paragraph F explains that a publisher sells a library 'not an e-book itself but a licence to lend it'. The summary's 'expires and has to be purchased a second time' paraphrases 'runs out ... and must then be paid for again'. 'E-book' is the trap here: the text says clearly that the e-book itself is not what the library buys.",
+          "evidence": "A publisher normally sells a library not an e-book itself but a licence to lend it"
+        },
+        {
+          "n": 12,
+          "answer": ["third"],
+          "explanation": "Paragraph G says Oodi 'gives only about a third of its floor space to books'. 'Roughly' in the summary paraphrases 'about', and 'take up ... of the building' paraphrases 'floor space'. Be careful with the other fractions in the text: 'two thirds' is about a vote in 1850 and 'one tenth' is about Carnegie's conditions.",
+          "evidence": "gives only about a third of its floor space to books"
+        },
+        {
+          "n": 13,
+          "answer": ["telescopes"],
+          "explanation": "Paragraph G gives three examples of objects lent by 'libraries of things': 'power tools, musical instruments and telescopes'. The summary already names the first two, so the missing example is the third. 'Seldom needed' paraphrases 'need only occasionally'. Sewing machines and 3D printers belong to Oodi and are used in the building, not listed among the things on loan.",
+          "evidence": "such as power tools, musical instruments and telescopes"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "shilling", "meaning": "a coin used in Britain and its colonies in the past; there were twenty shillings in one pound" },
+    { "term": "guinea", "meaning": "an old British sum of money equal to twenty-one shillings, slightly more than one pound" },
+    { "term": "halfpenny in the pound", "meaning": "a local tax of half an old penny for every pound that a person's property was officially valued at" }
+  ]
+}

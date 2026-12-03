@@ -1,0 +1,58 @@
+name: Android APK
+
+# Builds an installable debug APK of the app on every push to main, and on demand.
+# Runs on GitHub's free build minutes. Nothing here costs money or needs a secret.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Content checks
+        run: npm run content:validate
+
+      - name: Build the web app (content index, typecheck, bundle)
+        run: npm run build
+
+      - name: Copy the web app into the Android project
+        run: npx cap sync android
+
+      - name: Build the debug APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Name the APK
+        run: |
+          mkdir -p out
+          cp android/app/build/outputs/apk/debug/app-debug.apk "out/cloud-nine-ielts-${GITHUB_SHA::7}.apk"
+          ls -l out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cloud-nine-ielts-apk
+          path: out/*.apk
+          retention-days: 30

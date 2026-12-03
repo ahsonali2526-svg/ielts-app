@@ -1,0 +1,789 @@
+{
+  "lastVerified": "2026-11-27",
+  "version": "2026-11-27b",
+  "about": "Canonical hard facts for the IELTS Prep app, synthesised from docs/research/*.md. Where a brief's 'Direct-fetch verification' or 'Verification log' section disagrees with its earlier text, the later finding is used. Fields marked confidence 'low' must be re-checked at the named source before they are shown as fact. All descriptions are our own words, not official text.",
+  "conventions": {
+    "ranges": "A two-number range is written as { min, max } (inclusive) or, for durations, as [min, max] minutes.",
+    "confidence": "high = read on an official page on 2026-11-27; medium = official partner page or listing only, or a minor conflict between official pages; low = recalled, secondary, or conflicting. Show 'check with the organisation' next to every requirement.",
+    "notAffiliated": "The app is independent and not affiliated with or endorsed by the British Council, IDP or Cambridge University Press & Assessment."
+  },
+
+  "test": {
+    "types": ["Academic", "General Training"],
+    "shared": "Listening and Speaking are the same for both test types; Reading and Writing differ.",
+    "totalMinutes": 165,
+    "totalNote": "2 h 45 min is the published figure for all four sections. ielts.org gives 2 h 40 min for the written sitting (Listening, Reading, Writing with no breaks); on computer the real figure is about 2 h 32 min (30 + 2 + 60 + 60).",
+    "writtenSittingMinutes": 160,
+    "sectionOrderOnComputer": "Listening, Reading, Writing in one sitting with no scheduled breaks. One IDP Canada page lists a different order, so tell learners to follow their confirmation.",
+    "passFail": "There is no pass or fail for Academic or General Training; each organisation sets its own required bands. Life Skills is the exception (Pass or Fail).",
+    "resultValidity": "IELTS recommends treating results as valid for 2 years; the receiving organisation decides.",
+    "humanMarking": "Writing and Speaking are marked by trained, certificated human examiners in every delivery mode. IDP states Writing is not marked by a computer.",
+    "contentUnchanged2024to2026": "No official change to parts, timings, question types, task types, minimum word counts or criteria in 2024-2026. The 5 March 2026 delivery announcement says the skills assessed and the test construct are unchanged; the Writing descriptors PDF is still the May 2023 version.",
+    "sources": [
+      "https://ielts.org/take-a-test/test-types/ielts-academic-test",
+      "https://ielts.org/take-a-test/preparation-resources/on-test-day",
+      "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery"
+    ]
+  },
+
+  "sections": [
+    {
+      "id": "listening",
+      "name": "Listening",
+      "durationMinutes": 30,
+      "questions": 40,
+      "parts": [
+        { "name": "Part 1", "description": "A conversation between two speakers in an everyday social situation, such as making a booking or an enquiry. Usually the easiest part; names, numbers and dates are common answers." },
+        { "name": "Part 2", "description": "One main speaker on an everyday social topic, such as a talk about local facilities. Map labelling and matching are common." },
+        { "name": "Part 3", "description": "A conversation in an education or training setting, such as students discussing an assignment, sometimes guided by a tutor. ielts.org says two main speakers; the 2026 Guide for Test Takers says up to four people." },
+        { "name": "Part 4", "description": "One speaker on an academic subject, in lecture style. Usually the hardest part and normally runs without a mid-part pause." }
+      ],
+      "questionTypes": [
+        "Multiple choice (one answer from three, or several from a longer list)",
+        "Matching",
+        "Plan, map or diagram labelling",
+        "Form, note, table, flow-chart or summary completion",
+        "Sentence completion",
+        "Short-answer questions"
+      ],
+      "notes": [
+        "10 questions per part, one mark each; questions follow the order of the recording.",
+        "Each recording is played once only. No pause or replay.",
+        "Accents include British, Australian, New Zealand and North American.",
+        "On computer there is no transfer time; candidates type as they listen and get 2 minutes at the end to review (the 2-minute figure rests on one IDP article). The whole section runs about 30-34 minutes.",
+        "There is time before each part to read the questions; its length is not published (coaching sources say about 30-45 seconds).",
+        "The legacy paper test gave 10 minutes to transfer answers; that ended with the paper test in 2026.",
+        "No toilet break is allowed during Listening."
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "durationMinutes": 60,
+      "questions": 40,
+      "parts": [
+        { "name": "Section 1", "description": "Academic: one long passage from a book, journal, magazine, newspaper or online source, written for a non-specialist reader. General Training: two or three short texts, or several shorter ones (notices, adverts, timetables) about everyday life." },
+        { "name": "Section 2", "description": "Academic: a second long passage, usually harder. General Training: two workplace texts such as job descriptions, contracts or staff training material." },
+        { "name": "Section 3", "description": "Academic: the hardest passage; at least one Academic text contains a detailed logical argument. General Training: one longer, more complex general-interest text, generally descriptive or narrative." }
+      ],
+      "questionTypes": [
+        "Multiple choice (one of four, or several from a longer list)",
+        "Identifying information (TRUE / FALSE / NOT GIVEN)",
+        "Identifying the writer's views or claims (YES / NO / NOT GIVEN)",
+        "Matching information",
+        "Matching headings",
+        "Matching features",
+        "Matching sentence endings",
+        "Sentence completion",
+        "Summary, note, table or flow-chart completion",
+        "Diagram label completion",
+        "Short-answer questions"
+      ],
+      "notes": [
+        "One mark per correct answer; no extra time to transfer answers.",
+        "Academic texts total 2,150-2,750 words; General Training texts total 2,150-2,375 words.",
+        "Academic texts may include diagrams or graphs; a simple definition is given for technical terms.",
+        "ielts.org and Cambridge list 8 question types for General Training (no separate YES/NO/NOT GIVEN or matching sentence endings); IDP lists the same 11 for both. Build GT tests mainly from the ielts.org 8.",
+        "General Training needs more correct answers than Academic for the same band (30 correct is about band 7 Academic and band 6 General Training).",
+        "IDP advises no more than about 20 minutes per passage. The on-screen timer flashes when 10 and 5 minutes remain."
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "durationMinutes": 60,
+      "questions": null,
+      "parts": [
+        { "name": "Task 1", "description": "At least 150 words, about 20 minutes. Academic: describe one or more graphs, charts, tables, maps or a diagram of a process or object, selecting main features and making comparisons. General Training: a letter responding to a situation, covering three bullet points, in a personal, semi-formal or formal style; no addresses needed." },
+        { "name": "Task 2", "description": "At least 250 words, about 40 minutes. An essay responding to a point of view, argument or problem, in an academic or semi-formal/neutral style. General Training topics are of general interest. Counts twice as much as Task 1." }
+      ],
+      "notes": [
+        "Both tasks must be completed; the candidate manages the 60 minutes and may do the tasks in either order.",
+        "No upper word limit and no penalty for writing more; answers must be full connected prose (notes and bullet points are penalised).",
+        "On computer the answer is typed with an on-screen word count; there is no spell-check and no autocorrect. Copy and paste works within the answer.",
+        "With Writing on Paper (selected countries) the tasks stay on screen and the answer is handwritten in pen on an answer sheet supplied by the centre.",
+        "Marked on four equally weighted criteria per task: Task Achievement (Task 1) or Task Response (Task 2), Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy."
+      ]
+    },
+    {
+      "id": "speaking",
+      "name": "Speaking",
+      "durationMinutes": [11, 14],
+      "questions": null,
+      "parts": [
+        { "name": "Part 1: Introduction and interview", "description": "4-5 minutes. Identity check, then questions on familiar topics such as home, family, work, studies and interests." },
+        { "name": "Part 2: Long turn", "description": "3-4 minutes in total. A task card with a topic and points to cover; exactly 1 minute to prepare with paper for notes, then a talk of up to 2 minutes (IDP says 1-2 minutes). The examiner stops the talk at the time limit and may ask one or two short follow-up questions." },
+        { "name": "Part 3: Discussion", "description": "4-5 minutes. More general and abstract questions linked to the Part 2 topic: justifying opinions, analysing, speculating." }
+      ],
+      "notes": [
+        "A face-to-face interview with one certificated human examiner; never an AI. Every test is recorded.",
+        "Some test centres run Speaking by video call with a live examiner, the candidate still attending the centre; content, timing and scoring are identical.",
+        "Scheduling: the same day as the other sections, or up to a week before or after (2026 Guide for Test Takers). With IELTS on computer it is normally the same day.",
+        "Rated on average performance across the whole test, not part by part. Four equally weighted criteria: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, Pronunciation.",
+        "Accent is not assessed; intelligibility is. Asking the examiner to repeat a question is acceptable."
+      ]
+    }
+  ],
+
+  "delivery": {
+    "computer": {
+      "status": "The standard mode from mid-2026 in every market (offered in over 100 countries per IDP).",
+      "listening": "No transfer time; 2 minutes at the end to review typed answers.",
+      "tools": "Flag for review, scroll bar, text size and colour settings, volume control, highlighting, typed notes, on-screen clock, bottom navigation bar showing all question numbers. Reading is split-screen: passage left, questions right.",
+      "timer": "Flashes in the last 10 and 5 minutes of Reading and Writing (2021 IDP article).",
+      "writingEditor": "Live word count; no spell-check or autocorrect; copy and paste within the answer; free movement between tasks.",
+      "results": "1-5 days after the test; about 80% within 2 days and about half within 1 day (May-June 2024 data).",
+      "breaks": "No toilet break in Listening; in Reading and Writing the timer keeps running while the candidate is out.",
+      "unverified": "Drag-and-drop matching, Tab between gaps, a pre-test sound check and whether Help pauses the clock are not stated on any official page read.",
+      "sources": [
+        "https://ielts.idp.com/prepare/article-how-computer-delivered-ielts-works",
+        "https://ielts.idp.com/about/news-and-articles/article-ielts-on-computer-wop-expect-on-test-day",
+        "https://ielts.idp.com/about/news-and-articles/article-ielts-on-computer-writing-on-paper-key-facts-to-put-your-mind-at-ease",
+        "https://ielts.org/take-a-test/your-results/fast-test-results-and-sharing"
+      ]
+    },
+    "writingOnPaper": {
+      "status": "Hybrid offered in selected countries from mid-2026 (IDP: from 1 July 2026): Listening and Reading on computer, Writing handwritten.",
+      "how": "Tasks stay on screen with a clock; answers in pen on IELTS Writing Answer Sheets supplied with a blank notes sheet; extra paper on request; the section stops automatically at 60 minutes.",
+      "testTypes": "Academic and General Training. Not available for IELTS for UKVI.",
+      "results": "Within 5 days (1-5 days in the 2026 Guide for Test Takers). Any 13-day figure is stale.",
+      "trf": "The Test Report Form does not show which Writing mode was used.",
+      "confirmedMarkets": "Canada (select centres), Australia (IDP, from 29 September and 7 October 2026), Thailand, and several US centres. No global list exists; check the booking page.",
+      "fee": "Same as IELTS on computer.",
+      "oneSkillRetake": "A Writing retake must use the same mode as the original test.",
+      "sources": [
+        "https://ielts.org/take-a-test/test-types/ielts-on-computer-writing-on-paper",
+        "https://ielts.idp.com/prepare/article-how-to-prepare-for-writing-on-paper"
+      ]
+    },
+    "paper": {
+      "status": "Withdrawn. Announced 5 March 2026: from mid-2026 IELTS is no longer offered as a paper test; timelines vary by market.",
+      "notes": [
+        "Official market end dates: Mauritius after 15 January 2025; Bangladesh after 31 January 2026; Cambodia and Taiwan from 1 February 2026; UAE and Egypt from 21 March 2026; Thailand from 22 March 2026; Canada last paper date 7 May 2026; Nepal after 27 June 2026; Australia, New Zealand and Singapore computer-only from 28 June 2026; Indonesia from July 2026.",
+        "Reported but not confirmed at an official source: India 22 August 2026, mainland China 1 September 2026, 'most countries' 27 June 2026, IELTS for UKVI computer-only from 22 March 2026.",
+        "IELTS USA still describes a paper test for some candidates who need access arrangements (results usually within 13 days).",
+        "IELTS Life Skills continues face to face and, in some markets (IDP Singapore, Indonesia), on paper.",
+        "Existing paper results stay valid to the end of the usual two-year period. The partners state scores are comparable across formats."
+      ],
+      "sources": [
+        "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery",
+        "https://ielts.idp.com/canada/about/news-and-articles/article-ielts-on-paper-discontinued-in-canada",
+        "https://ielts.org/ielts-usa"
+      ]
+    },
+    "online": {
+      "status": "IELTS Online (taken at home) is still offered in some countries (IDP: over 60).",
+      "testTypes": "Academic only.",
+      "minimumAge": 18,
+      "acceptance": "Not accepted for immigration or professional registration; Australia, the UK and New Zealand refuse at-home tests for visas. Universities decide individually.",
+      "format": "Same content, timing and marking as Academic on computer. Speaking is a video call with a live examiner, usually before the written sections.",
+      "rules": "Windows or macOS computer, webcam, microphone, speakers (no headphones); on-screen notes only; one 5-minute break, only between sections; lost connection time is added back.",
+      "results": "6-8 days (IDP: typically within 6); electronic Test Report Form only.",
+      "booking": "Bookable up to 48 hours before; cancellable up to 72 hours before (IDP).",
+      "oneSkillRetake": "Not eligible. Access arrangements are not offered.",
+      "sources": [
+        "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-online",
+        "https://ielts.idp.com/about/ielts-online-bookings-open"
+      ]
+    },
+    "oneSkillRetake": {
+      "what": "Resit one section (Listening, Reading, Writing or Speaking) instead of the whole test; Academic and General Training.",
+      "limit": "One skill, once per original full test.",
+      "window": "Must be booked and sat within 60 calendar days of the original test date.",
+      "windowDays": 60,
+      "eligibility": "The original full test must have been IELTS on computer at a centre that offers One Skill Retake. IELTS Online is not eligible.",
+      "where": "Any eligible centre of the same test partner as the original test; use the same passport or ID.",
+      "result": "A new Test Report Form showing the retaken score, the three original scores and a recalculated overall band; both forms stay valid and the candidate chooses which to use.",
+      "validity": "The new form carries the original test date, so validity runs from the original test.",
+      "results": "3-5 days.",
+      "availability": "Selected centres in more than 110 countries. United States availability is unconfirmed (the ielts.org centre finder listed no US centre on 27 November 2026, but it under-reports).",
+      "acceptance": {
+        "australia": "Accepted by Home Affairs 'for eligible visas'; check the specific visa page. The 485 accepts it if finished before lodging; the 482 only for tests from 13 September 2025.",
+        "newZealand": "Accepted by Immigration New Zealand.",
+        "uk": "Accepted by UKVI for IELTS for UKVI on computer in selected locations (approved 24 October 2023).",
+        "canadaExpressEntry": "Not accepted. IRCC states the Economic Mobility Pathways Pilot is the only programme that accepts it.",
+        "universities": "Mixed; each institution decides."
+      },
+      "remarkFirst": "Official pages conflict on whether an Enquiry on Results must come first: IDP global says within two weeks and wait for the outcome; IDP Canada says six weeks; IDP Australia allows it after booking. Tell learners to ask their centre.",
+      "fee": "Lower than a full test (Canada CAD 199-229 before tax; Australia AUD 320). Other markets unverified.",
+      "sources": [
+        "https://ielts.org/take-a-test/booking-your-test/one-skill-retake",
+        "https://ielts.org/organisations/ielts-for-organisations/verifying-ielts-results/one-skill-retake",
+        "https://ielts.idp.com/about/ielts-one-skill-retake",
+        "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english",
+        "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html"
+      ]
+    },
+    "ukvi": {
+      "what": "IELTS for UKVI (Academic or General Training) is a Secure English Language Test (SELT) for UK visas. Same content, format, difficulty and scoring as standard IELTS, with extra security and a UKVI reference on the Test Report Form.",
+      "delivery": "Computer only, in person at an approved IELTS for UKVI centre. No Writing on Paper option.",
+      "availability": "Over 115 countries. UKVI extended IELTS as an approved SELT on 26 March 2026; the partners are not bidding for the planned Home Office English Language Test.",
+      "results": "1-5 days.",
+      "validity": "The SELT must be awarded within the 2 years before the visa application.",
+      "cefrCutoffsPerSkill": { "B1": 4.0, "B2": 5.5, "C1": 7.0 },
+      "c2Note": "8.5 per skill for C2 is commonly quoted but was not found on an official page read.",
+      "trfCefr": "Since 29 August 2024 the UKVI Test Report Form shows a CEFR level for each skill.",
+      "whenNeeded": "Work, family and settlement routes need a SELT. For a Student visa at degree level, ordinary IELTS may be accepted if the university is a Higher Education Provider.",
+      "sources": [
+        "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration",
+        "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt"
+      ]
+    },
+    "lifeSkills": {
+      "what": "IELTS for UKVI Life Skills: a speaking-and-listening test for some UK visa routes, taken with one examiner and one other candidate (whose performance does not affect yours).",
+      "levels": [
+        { "level": "A1", "maxMinutes": 18, "use": "Family visa, first application" },
+        { "level": "A2", "maxMinutes": 20, "use": "Family visa extension; offered only in the UK" },
+        { "level": "B1", "maxMinutes": 22, "use": "Settlement (indefinite leave to remain) and citizenship" }
+      ],
+      "result": "Pass or Fail; no band score.",
+      "results": "Up to 9 days (IDP Hong Kong releases after 7 calendar days).",
+      "noB2": "There is no Life Skills test at B2, which matters for UK settlement rules from 26 March 2027.",
+      "unverified": "The rule that a candidate who passes should not resit the same level for two years is not confirmed on any official page read; do not show it.",
+      "sources": [
+        "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration/ielts-life-skills-test",
+        "https://ielts.idp.com/about/ielts-for-ukvi/lifeskills"
+      ]
+    },
+    "sources": [
+      "https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts",
+      "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-guide-for-test-takers.pdf"
+    ]
+  },
+
+  "results": {
+    "turnaroundDays": {
+      "computer": { "min": 1, "max": 5 },
+      "computerWritingOnPaper": { "min": 1, "max": 5 },
+      "ukvi": { "min": 1, "max": 5 },
+      "oneSkillRetake": { "min": 3, "max": 5 },
+      "online": { "min": 6, "max": 8 },
+      "lifeSkills": { "min": 1, "max": 9 },
+      "legacyPaper": { "min": 13, "max": 13 }
+    },
+    "testReportForm": "Shows the overall band, the four section bands, a CEFR level, the candidate's photo and a unique TRF number. From 15 July 2026 all forms carry the Ofqual logo and qualification title; older forms stay valid, and forms issued June 2024 to 14 July 2026 can be reissued free without resetting validity.",
+    "sharing": "Postal delivery to up to five organisations is free; electronic delivery through the IELTS Results Service is unlimited.",
+    "enquiryOnResults": {
+      "deadline": "Within 6 weeks of the test date on the Test Report Form, through the test centre.",
+      "deadlineWeeks": 6,
+      "scope": "The whole test or any one or more sections; IDP charges the same fee however many sections.",
+      "refund": "Fee refunded in full if the band score changes.",
+      "turnaround": "From the same day up to 21 days.",
+      "outcome": "IDP states the score either stays the same or goes up. Writing and Speaking are where change is realistic.",
+      "appeal": "A formal appeal is possible through the centre within 21 days of the decision."
+    },
+    "retake": "A full retake can be booked as soon as the candidate feels ready; no waiting period is published.",
+    "corrections2025": "IELTS found an error affecting tests between 24 August 2023 and 4 September 2025: 63,216 of about 7.79 million test instances changed (21,717 at overall level, almost all by half a band, mostly upward). Affected candidates were contacted and offered a refund or free resit; anyone not contacted was not affected. Statement published 11 June 2026 after Ofqual enforcement action.",
+    "sources": [
+      "https://ielts.org/take-a-test/your-results/getting-and-sharing-your-results",
+      "https://ielts.idp.com/results/request-remark",
+      "https://ielts.org/news-and-insights/changes-to-test-report-forms",
+      "https://ielts.org/news-and-insights/ofqual-enforcement-action-marking-incident-ielts-statement"
+    ]
+  },
+
+  "bandScale": [
+    { "band": 9, "label": "Expert user", "shortLabel": "Expert", "description": "Complete command of English: accurate, natural and fluent, and understands everything." },
+    { "band": 8, "label": "Very good user", "shortLabel": "Very good", "description": "Fully effective with only rare, random slips; may misread unfamiliar situations but handles detailed argument well." },
+    { "band": 7, "label": "Good user", "shortLabel": "Good", "description": "Effective command with occasional mistakes or misunderstandings; generally copes with complex language and reasoning." },
+    { "band": 6, "label": "Competent user", "shortLabel": "Competent", "description": "Generally effective despite some errors; manages fairly complex language, especially in familiar settings." },
+    { "band": 5, "label": "Modest user", "shortLabel": "Modest", "description": "Partial command: gets the overall meaning in most situations but makes many mistakes; handles basic communication in their own field." },
+    { "band": 4, "label": "Limited user", "shortLabel": "Limited", "description": "Basic ability restricted to familiar situations, with frequent problems understanding and expressing; cannot use complex language." },
+    { "band": 3, "label": "Extremely limited user", "shortLabel": "Extremely limited", "description": "Conveys and understands only general meaning in very familiar situations; communication often breaks down." },
+    { "band": 2, "label": "Intermittent user", "shortLabel": "Intermittent", "description": "Has great difficulty with spoken and written English." },
+    { "band": 1, "label": "Non-user", "shortLabel": "Non-user", "description": "No real ability beyond a few isolated words." },
+    { "band": 0, "label": "Did not attempt the test", "shortLabel": "Did not attempt", "description": "No answers were given, so there is nothing to assess." }
+  ],
+  "bandScaleNote": "Bands run 1-9 in whole and half bands for each section and overall; 0 means the test was not attempted. ielts.org now shows the short form of the labels; the '... user' form is in the teachers' guide and on IDP pages. Use one form consistently.",
+
+  "rawToBand": {
+    "listening": [
+      { "band": 9, "min": 39, "max": 40 },
+      { "band": 8.5, "min": 37, "max": 38 },
+      { "band": 8, "min": 35, "max": 36 },
+      { "band": 7.5, "min": 32, "max": 34 },
+      { "band": 7, "min": 30, "max": 31 },
+      { "band": 6.5, "min": 26, "max": 29 },
+      { "band": 6, "min": 23, "max": 25 },
+      { "band": 5.5, "min": 18, "max": 22 },
+      { "band": 5, "min": 16, "max": 17 },
+      { "band": 4.5, "min": 13, "max": 15 },
+      { "band": 4, "min": 11, "max": 12 },
+      { "band": 3.5, "min": 8, "max": 10 },
+      { "band": 3, "min": 6, "max": 7 },
+      { "band": 2.5, "min": 4, "max": 5 }
+    ],
+    "readingAcademic": [
+      { "band": 9, "min": 39, "max": 40 },
+      { "band": 8.5, "min": 37, "max": 38 },
+      { "band": 8, "min": 35, "max": 36 },
+      { "band": 7.5, "min": 33, "max": 34 },
+      { "band": 7, "min": 30, "max": 32 },
+      { "band": 6.5, "min": 27, "max": 29 },
+      { "band": 6, "min": 23, "max": 26 },
+      { "band": 5.5, "min": 19, "max": 22 },
+      { "band": 5, "min": 15, "max": 18 },
+      { "band": 4.5, "min": 13, "max": 14 },
+      { "band": 4, "min": 10, "max": 12 },
+      { "band": 3.5, "min": 8, "max": 9 },
+      { "band": 3, "min": 6, "max": 7 },
+      { "band": 2.5, "min": 4, "max": 5 }
+    ],
+    "readingGeneral": [
+      { "band": 9, "min": 40, "max": 40 },
+      { "band": 8.5, "min": 39, "max": 39 },
+      { "band": 8, "min": 37, "max": 38 },
+      { "band": 7.5, "min": 36, "max": 36 },
+      { "band": 7, "min": 34, "max": 35 },
+      { "band": 6.5, "min": 32, "max": 33 },
+      { "band": 6, "min": 30, "max": 31 },
+      { "band": 5.5, "min": 27, "max": 29 },
+      { "band": 5, "min": 23, "max": 26 },
+      { "band": 4.5, "min": 19, "max": 22 },
+      { "band": 4, "min": 15, "max": 18 },
+      { "band": 3.5, "min": 12, "max": 14 },
+      { "band": 3, "min": 9, "max": 11 },
+      { "band": 2.5, "min": 6, "max": 8 }
+    ],
+    "disclaimer": "Approximate: the exact number of correct answers needed for each band varies slightly between test versions. ielts.org publishes only average marks at a few bands; the full tables come from IDP, an IELTS co-owner.",
+    "officialAnchors": {
+      "listening": [{ "band": 8, "correct": 35 }, { "band": 7, "correct": 30 }, { "band": 6, "correct": 23 }, { "band": 5, "correct": 16 }],
+      "readingAcademic": [{ "band": 8, "correct": 35 }, { "band": 7, "correct": 30 }, { "band": 6, "correct": 23 }, { "band": 5, "correct": 15 }],
+      "readingGeneral": [{ "band": 7, "correct": 35 }, { "band": 6, "correct": 30 }, { "band": 5, "correct": 23 }, { "band": 4, "correct": 15 }]
+    },
+    "rowConfidence": {
+      "listening": "Bands 4.0-9.0 official (IDP full table). Bands 3.5, 3.0 and 2.5 are secondary: no official page publishes Listening rows below band 4. Band 4 starts at 11 (corrected from 10 on 2026-11-27); 10 correct therefore falls to band 3.5.",
+      "readingAcademic": "Bands 2.5-9.0 official (IDP full table).",
+      "readingGeneral": "Bands 3.0-9.0 official (IDP full table); band 2.5 (6-8) is secondary. ielts.org's band 7 anchor is 35; IDP's table gives 34-35 and some IDP pages still print 34 for band 7 and 38 for band 8. Show band 7 as 34-35."
+    },
+    "belowFloor": "Below band 2.5 no reliable mapping is published; show 'below band 2.5' rather than a number where possible.",
+    "sources": [
+      "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+      "https://ielts.com.au/australia/results/ielts-band-scores/listening-band-score",
+      "https://ielts.idp.com/uae/results/scores/reading"
+    ]
+  },
+
+  "overallRounding": {
+    "rule": "Average the four section bands (equal weight) and round to the nearest half band. A mean ending in .25 rounds up to the next half band; a mean ending in .75 rounds up to the next whole band. Fractions: .000 and .125 round down to .0; .250, .375, .500 and .625 give .5; .750 and .875 go up to the next whole band.",
+    "formula": "overall = floor((round(2 * (L + R + W + S)) + 2) / 4) / 2",
+    "targetShortcut": "Overall band X is reached when the four section bands sum to at least 4X - 1 (7.0 needs 27.0; 6.5 needs 25.0).",
+    "examples": [
+      { "scores": [6.5, 6.5, 5.0, 7.0], "average": 6.25, "overall": 6.5, "source": "ielts.org, Test taker A" },
+      { "scores": [4.0, 3.5, 4.0, 4.0], "average": 3.875, "overall": 4.0, "source": "ielts.org, Test taker B" },
+      { "scores": [6.5, 6.5, 5.5, 6.0], "average": 6.125, "overall": 6.0, "source": "ielts.org, Test taker C" },
+      { "scores": [4.0, 4.5, 4.0, 4.0], "average": 4.125, "overall": 4.0, "source": "IDP Australia" },
+      { "scores": [6.5, 6.0, 6.0, 7.0], "average": 6.375, "overall": 6.5, "source": "IDP Canada" },
+      { "scores": [7.0, 6.5, 6.5, 7.0], "average": 6.75, "overall": 7.0, "source": "derived; '6.75 becomes 7.0' is stated by IDP" },
+      { "scores": [7.0, 6.5, 6.5, 6.5], "average": 6.625, "overall": 6.5, "source": "derived (nearest half band)" },
+      { "scores": [8.0, 7.0, 6.5, 6.0], "average": 6.875, "overall": 7.0, "source": "derived" }
+    ],
+    "sources": [
+      "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail",
+      "https://ielts.com.au/australia/results/band-score-calculation",
+      "https://ielts.idp.com/canada/results/how-ielts-is-marked/ielts-score-calculator"
+    ]
+  },
+
+  "writingWeighting": {
+    "task1": 1,
+    "task2": 2,
+    "formula": "writing ≈ (task1 + 2 × task2) / 3, where each task band is the mean of its four criterion bands",
+    "note": "Task 2 contributes twice as much as Task 1 (ielts.org Writing format pages; the scoring page says only that Task 2 'carries more weight'). Each task's four criteria are worth 25% each. How the combined figure is rounded to a half band is not published; former examiners report rounding down, so show the estimate as a range. IDP says each Writing test is marked by between 2 and 4 examiners.",
+    "criterionRounding": "IELTS does not publish how a criterion mean that falls between half bands is rounded for Writing or Speaking; coaching sources report rounding down (for example 7, 7, 7, 6 = 6.75 reported as 6.5). This is the opposite of the published overall-band rule. Label any Writing or Speaking calculator as an estimate.",
+    "confidence": "high for the 2:1 weighting; low for any rounding rule",
+    "sources": [
+      "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing",
+      "https://www.cambridgeenglish.org/exams-and-tests/ielts/test-format/"
+    ]
+  },
+
+  "writingPenalties": [
+    { "situation": "Under 150 / 250 words", "effect": "No fixed published deduction. A short answer may not show enough language for the higher bands; length is mentioned in the descriptors only at band 3." },
+    { "situation": "20 words or fewer", "effect": "That task is rated band 1." },
+    { "situation": "Off topic", "effect": "Task Achievement/Response falls sharply: tangential answers are band 4, barely related band 2, wholly unrelated band 1 on that criterion." },
+    { "situation": "Wholly memorised answer", "effect": "Can be rated band 0; memorised or formulaic language is a band 4 limiter." },
+    { "situation": "Copying the question wording", "effect": "Copied words are discounted and do not count towards the minimum." },
+    { "situation": "Notes, bullet points or sub-headings", "effect": "Penalised: the answer must be full connected prose." },
+    { "situation": "Plagiarism", "effect": "Severely penalised." },
+    { "situation": "Task not attempted", "effect": "Band 0 only for no attempt, a response wholly in another language, or proven total memorisation. A blank Task 2 devastates the Writing band." },
+    { "situation": "Writing more than the minimum", "effect": "No penalty, but it costs checking time and Task 2 time." },
+    { "situation": "Academic Task 1 with no overview", "effect": "Band 7 needs a clear overview and band 6 an attempted one; with none, the band 5 wording applies." },
+    { "situation": "General Training letter missing a bullet point", "effect": "Band 4 for Task Achievement; band 6 or higher needs every bullet covered." }
+  ],
+
+  "answerRules": {
+    "wordLimit": "Each question states its limit (for example NO MORE THAN TWO WORDS AND/OR A NUMBER); going over it loses the mark even if the right word is included.",
+    "hyphenated": "Hyphenated words count as one word.",
+    "numbers": "Numbers may be written as figures or words; either counts as 'a number'.",
+    "contractions": "Contracted forms are not tested.",
+    "spelling": "Spelling must be correct in Listening and Reading; a misspelt answer is wrong. In Writing, spelling is judged by how often errors occur and how much they affect the reader.",
+    "britishAmerican": "British and American spellings are both accepted (IDP); be consistent. Mixing them is a style inconsistency, not a spelling error.",
+    "capitals": "Answers may be written entirely in capital letters in Listening and Reading (IDP). No official statement covers all-capitals handwriting in Writing; teach normal sentence case.",
+    "negativeMarking": "None: one mark per correct answer, a blank scores zero, so always answer.",
+    "readingGaps": "Reading gap-fill answers are words taken from the passage, copied without changing their form.",
+    "sources": [
+      "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-listening",
+      "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-reading",
+      "https://ielts.idp.com/prepare/article-ielts-how-to-spell",
+      "https://ielts.idp.com/canada/about/test-day"
+    ]
+  },
+
+  "criteria": {
+    "writing": [
+      {
+        "id": "TA",
+        "name": "Task Achievement",
+        "appliesTo": "Task 1",
+        "bands": {
+          "5": "The task is only generally addressed: Academic key features are under-covered or recounted mechanically, or a General Training bullet point is thin and the tone uneven. Detail dominates the big picture.",
+          "6": "The task is addressed in a suitable format: an Academic overview is attempted and key features adequately highlighted, or the letter's purpose is generally clear with small tone slips. Some detail is irrelevant, inaccurate, missing or excessive.",
+          "7": "Requirements are covered with relevant, accurate content: a clear Academic overview with main trends or differences identified and data grouped sensibly, or a clear letter purpose with a consistent, suitable tone.",
+          "8": "All requirements are covered well: key features are skilfully chosen and illustrated, or every bullet point is clearly presented and extended, with only occasional small omissions.",
+          "9": "Every requirement of the task is fully and appropriately met, with almost no lapses in content."
+        }
+      },
+      {
+        "id": "TR",
+        "name": "Task Response",
+        "appliesTo": "Task 2",
+        "bands": {
+          "5": "The question is only partly addressed; a position exists but its development is unclear, and ideas are limited, with irrelevant detail and repetition.",
+          "6": "Main parts are addressed unevenly; the position is relevant but conclusions may be unclear, unjustified or repetitive, and some ideas are underdeveloped.",
+          "7": "All main parts are addressed with a clear, developed position; main ideas are extended and supported but may over-generalise or lose focus.",
+          "8": "The question is sufficiently addressed with a clear, well-developed position; ideas are relevant and well supported, with occasional lapses.",
+          "9": "The question is explored in depth, with a clear, fully developed position and ideas that are fully extended and well supported."
+        }
+      },
+      {
+        "id": "CC",
+        "name": "Coherence and Cohesion",
+        "appliesTo": "Task 1 and Task 2",
+        "bands": {
+          "5": "There is some organisation but little overall progression; sentences are not smoothly linked, linkers are limited or overused, and paragraphing may be inadequate or missing.",
+          "6": "Generally coherent with clear overall progression, but linking can be mechanical or faulty, referencing is sometimes unclear, and paragraphing is not always logical.",
+          "7": "Logically organised with clear progression; a range of linking, including reference and substitution, is used flexibly with some over- or under-use, and paragraphs generally support coherence.",
+          "8": "Easy to follow with logical sequencing; cohesion is well managed with occasional lapses, and paragraphing is sufficient and appropriate.",
+          "9": "Effortless to follow: linking is so natural that it goes unnoticed, and paragraphing is skilful."
+        },
+        "note": "In Task 1, paragraphing matters only at bands 8 and 9; in Task 2, paragraphs are expected from band 6 up."
+      },
+      {
+        "id": "LR",
+        "name": "Lexical Resource",
+        "appliesTo": "Task 1 and Task 2",
+        "bands": {
+          "5": "Vocabulary is limited but just adequate, with little variety; frequent poor word choice and repetition, and noticeable spelling errors that cause the reader some difficulty.",
+          "6": "Vocabulary is adequate and appropriate; meaning stays clear despite a restricted range or imprecision, and errors do not block communication.",
+          "7": "Enough range for some flexibility and precision, with some less common or idiomatic items and awareness of style and collocation; only a few errors, none hurting clarity.",
+          "8": "A wide range used fluently for precise meaning, including skilful use of uncommon and idiomatic items, with occasional slips in word choice, collocation or spelling.",
+          "9": "A wide vocabulary used with full flexibility, precision and natural sophistication; spelling and word-formation slips are extremely rare."
+        }
+      },
+      {
+        "id": "GRA",
+        "name": "Grammatical Range and Accuracy",
+        "appliesTo": "Task 1 and Task 2",
+        "bands": {
+          "5": "A limited, repetitive range; complex sentences are attempted but usually faulty, and errors may be frequent and cause some difficulty.",
+          "6": "A mix of simple and complex sentences with limited flexibility; complex structures are less accurate, but grammar and punctuation errors rarely impede communication.",
+          "7": "A variety of complex structures with good general control; error-free sentences are frequent and the few persistent errors do not impede meaning.",
+          "8": "A wide range used flexibly and accurately; most sentences are error-free, punctuation is well managed, and errors are occasional and non-systematic.",
+          "9": "A wide range of structures used with full flexibility and control; grammar and punctuation are appropriate throughout and errors are extremely rare."
+        }
+      }
+    ],
+    "speaking": [
+      {
+        "id": "FC",
+        "name": "Fluency and Coherence",
+        "appliesTo": "Parts 1-3",
+        "bands": {
+          "5": "Usually keeps going but relies on repetition, self-correction or slow speech; simple speech flows while more complex speech breaks down.",
+          "6": "Willing and able to speak at length, but coherence is sometimes lost through hesitation, repetition or self-correction, and connectives are not always apt.",
+          "7": "Speaks at length without noticeable effort; some language-related hesitation or self-correction does not harm coherence, and discourse markers are used flexibly.",
+          "8": "Fluent with only very occasional repetition or self-correction; hesitation is mostly about content, and topics are developed coherently.",
+          "9": "Speaks fluently; any rare hesitation is about ideas rather than language, and speech is fully coherent and suitably extended."
+        }
+      },
+      {
+        "id": "LR",
+        "name": "Lexical Resource",
+        "appliesTo": "Parts 1-3",
+        "bands": {
+          "5": "Can discuss familiar and unfamiliar topics but with limited flexibility; attempts to paraphrase have mixed success.",
+          "6": "Has enough vocabulary to discuss topics at length; some word choices are inappropriate, but meaning stays clear and paraphrase is generally successful.",
+          "7": "Uses vocabulary flexibly across a variety of topics, with some less common and idiomatic items and awareness of style and collocation; paraphrases effectively.",
+          "8": "A wide resource used readily and precisely, with skilful less common and idiomatic items, occasional inaccuracies and effective paraphrase.",
+          "9": "Total flexibility and precision on all topics, with sustained accurate, idiomatic language."
+        }
+      },
+      {
+        "id": "GRA",
+        "name": "Grammatical Range and Accuracy",
+        "appliesTo": "Parts 1-3",
+        "bands": {
+          "5": "Basic sentence forms are fairly well controlled; complex structures are limited and almost always contain errors.",
+          "6": "A mix of short and complex forms with limited flexibility; complex structures often contain errors, but these rarely impede communication.",
+          "7": "A range of structures used flexibly, with frequent error-free sentences; some errors, including a few basic ones, persist.",
+          "8": "A wide range used flexibly; most sentences are error-free, with occasional non-systematic errors.",
+          "9": "Structures are precise and accurate throughout, apart from slips typical of native speakers."
+        }
+      },
+      {
+        "id": "P",
+        "name": "Pronunciation",
+        "appliesTo": "Parts 1-3",
+        "bands": {
+          "5": "Shows all the strengths of band 4 and some, but not all, of band 6 (band 4: a limited range of features, frequent lapses and mispronunciations, and the listener must make some effort).",
+          "6": "Uses a range of features with variable control; chunking is generally appropriate, there are occasional mispronunciations, and the speaker is generally understood without much effort.",
+          "7": "Shows all the strengths of band 6 and some, but not all, of band 8.",
+          "8": "Uses a wide range of features with sustained rhythm and flexible stress and intonation; easily understood, and accent has minimal effect.",
+          "9": "Uses the full range of pronunciation features precisely and is effortless to understand; accent has no effect on intelligibility."
+        },
+        "note": "Accent itself is never penalised; intelligibility is. The band 6 wording also names a rapid speech rate as something that can disturb rhythm."
+      }
+    ],
+    "note": "Own-words summaries of the public descriptors (Writing: 'Updated May 2023'; Speaking: PDF dated September 2025), checked cell by cell on 2026-11-27. Never reproduce the official text; link to the PDFs. A response must fit all the positive features of a band to be awarded it.",
+    "sources": [
+      "https://ielts.org/cdn/Guides/ielts-writing-band-descriptors.pdf",
+      "https://ielts.org/cdn/Guides/ielts-writing-key-assessment-criteria.pdf",
+      "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf",
+      "https://ielts.org/cdn/ielts-guides/ielts-speaking-key-assessment-criteria.pdf"
+    ]
+  },
+
+  "cefr": [
+    { "cefr": "C2", "bands": { "min": 8.5, "max": 9 }, "note": "Band 8 is borderline C2." },
+    { "cefr": "C1", "bands": { "min": 7, "max": 8 }, "note": "The C1 threshold falls between 6.5 and 7.0, so 7.0 is the safe figure for C1." },
+    { "cefr": "B2", "bands": { "min": 5.5, "max": 6.5 }, "note": "Band 5 is borderline B1/B2." },
+    { "cefr": "B1", "bands": { "min": 4, "max": 5 }, "note": "" },
+    { "cefr": "A2 and below", "bands": { "min": 0, "max": 3.5 }, "note": "The official figure does not map bands below 4.0." }
+  ],
+  "cefrNote": "Approximate and for the overall band only, not the four section bands; IELTS says it is not a claim of exact equivalence. UK visas apply fixed per-skill cut-offs instead: B1 = 4.0, B2 = 5.5, C1 = 7.0 in each skill.",
+  "cefrSource": "https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr",
+
+  "clb": [
+    { "clb": 10, "listening": 8.5, "reading": 8.0, "writing": 7.5, "speaking": 7.5 },
+    { "clb": 9, "listening": 8.0, "reading": 7.0, "writing": 7.0, "speaking": 7.0 },
+    { "clb": 8, "listening": 7.5, "reading": 6.5, "writing": 6.5, "speaking": 6.5 },
+    { "clb": 7, "listening": 6.0, "reading": 6.0, "writing": 6.0, "speaking": 6.0 },
+    { "clb": 6, "listening": 5.5, "reading": 5.0, "writing": 5.5, "speaking": 5.5 },
+    { "clb": 5, "listening": 5.0, "reading": 4.0, "writing": 5.0, "speaking": 5.0 },
+    { "clb": 4, "listening": 4.5, "reading": 3.5, "writing": 4.0, "speaking": 4.0 }
+  ],
+  "clbNote": "Minimum IELTS General Training band in each skill for each Canadian Language Benchmark level, confirmed on two canada.ca pages on 2026-11-27. CLB is assigned per skill (no overall); a learner's CLB for a programme is limited by the weakest skill. The top row is 'CLB 10 and above'. ielts.org's comparison page and one IDP chart print CLB 4 Reading as 3.0; canada.ca says 3.5 and is the authority. Only General Training is accepted for Express Entry (also CELPIP-General and PTE Core). One Skill Retake is not accepted for Express Entry. Results must be under 2 years old when the profile is created and when the application is submitted. CLB 9 or above in all four abilities doubles the language-linked skill-transferability maximum (50 points instead of 25).",
+  "clbSources": [
+    "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/standard-requirements/language-requirements.html",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+  ],
+
+  "australiaLevels": [
+    { "level": "Functional", "requirement": "Average of at least 4.5 across the four components", "points": null, "confidence": "low" },
+    { "level": "Vocational", "requirement": "At least 5.0 in each component", "points": null, "confidence": "low" },
+    { "level": "Competent", "requirement": "At least 6.0 in each component", "points": 0, "confidence": "high" },
+    { "level": "Proficient", "requirement": "At least 7.0 in each component", "points": 10, "confidence": "high" },
+    { "level": "Superior", "requirement": "At least 8.0 in each component", "points": 20, "confidence": "high" }
+  ],
+  "australiaNote": "Competent, Proficient and Superior thresholds are identical for IELTS Academic and General Training and for tests before and after 7 August 2025 (Home Affairs). The level equals the lowest component. Test must be taken within 3 years for skilled-visa English. Functional and Vocational rows are long-standing definitions not re-read on 2026-11-27.",
+
+  "requirements": [
+    { "purpose": "University: foundation or pathway (typical)", "country": "Various", "testType": "Academic (IELTS for UKVI below degree level in the UK)", "typical": "4.5-5.5 overall, 4.0-5.0 per skill", "notes": "Typical range only; check the course page.", "source": "docs/research/study-plans-requirements.md (recalled 2025-26 admissions pages)", "confidence": "low" },
+    { "purpose": "University: undergraduate (typical)", "country": "Various", "testType": "Academic", "typical": "6.0-6.5 overall, 5.5-6.0 per skill", "notes": "Highly selective universities ask 7.0-7.5.", "source": "docs/research/study-plans-requirements.md (recalled)", "confidence": "low" },
+    { "purpose": "University: postgraduate taught (typical)", "country": "Various", "testType": "Academic", "typical": "6.5-7.0 overall, 6.0-6.5 per skill", "notes": "Law, medicine, education, journalism and MBAs often ask 7.0-7.5.", "source": "docs/research/study-plans-requirements.md (recalled)", "confidence": "low" },
+    { "purpose": "University: PhD or research (typical)", "country": "Various", "testType": "Academic", "typical": "6.5-7.5 overall, 6.0-7.0 per skill", "notes": "Usually the same as or half a band above the department's taught master's level.", "source": "docs/research/study-plans-requirements.md (recalled)", "confidence": "low" },
+    { "purpose": "University of Oxford, undergraduate", "country": "United Kingdom", "testType": "Academic", "typical": "7.5 overall, 7.0 per skill", "notes": "Postgraduate: 7.0 (6.5 each) standard or 7.5 (7.0 each) higher, by course.", "source": "https://www.ox.ac.uk", "confidence": "low" },
+    { "purpose": "University of Cambridge, undergraduate", "country": "United Kingdom", "testType": "Academic", "typical": "7.5 overall, usually 7.0 per skill", "notes": "Postgraduate typically 7.0-7.5 by course.", "source": "https://www.cam.ac.uk", "confidence": "low" },
+    { "purpose": "Imperial College London, undergraduate", "country": "United Kingdom", "testType": "Academic", "typical": "6.5 (6.0 each) standard; 7.0 (6.5 each) higher", "notes": "Same two tiers for postgraduate.", "source": "https://www.imperial.ac.uk", "confidence": "low" },
+    { "purpose": "UCL, all levels", "country": "United Kingdom", "testType": "Academic", "typical": "Five levels from 6.5 (6.0 each) to 8.0 (8.0 each)", "notes": "Level set by programme.", "source": "https://www.ucl.ac.uk", "confidence": "low" },
+    { "purpose": "University of Edinburgh, undergraduate", "country": "United Kingdom", "testType": "Academic", "typical": "6.5 overall, 5.5 per skill", "notes": "Postgraduate 6.5-7.0 (6.0-6.5 each).", "source": "https://www.ed.ac.uk", "confidence": "low" },
+    { "purpose": "MIT, undergraduate", "country": "United States", "testType": "Academic", "typical": "7.0 minimum, 7.5 recommended", "notes": "Graduate requirements set by department.", "source": "https://mitadmissions.org", "confidence": "low" },
+    { "purpose": "University of Toronto, undergraduate", "country": "Canada", "testType": "Academic", "typical": "6.5 overall, no band below 6.0", "notes": "School of Graduate Studies default 7.0, 6.5 each.", "source": "https://www.utoronto.ca", "confidence": "low" },
+    { "purpose": "University of British Columbia, undergraduate", "country": "Canada", "testType": "Academic", "typical": "6.5 overall, 6.0 per skill", "notes": "Graduate 6.5 (6.0 each), higher by programme.", "source": "https://www.ubc.ca", "confidence": "low" },
+    { "purpose": "University of Melbourne, undergraduate", "country": "Australia", "testType": "Academic", "typical": "6.5 overall, no band below 6.0", "notes": "Postgraduate 6.5-7.0+ by course.", "source": "https://www.unimelb.edu.au", "confidence": "low" },
+    { "purpose": "University of Sydney, undergraduate", "country": "Australia", "testType": "Academic", "typical": "6.5 overall, 6.0 per skill", "notes": "Some courses 7.0+.", "source": "https://www.sydney.edu.au", "confidence": "low" },
+    { "purpose": "University of Auckland, undergraduate", "country": "New Zealand", "testType": "Academic", "typical": "6.0 overall, no band below 5.5", "notes": "Postgraduate 6.5, no band below 6.0.", "source": "https://www.auckland.ac.nz", "confidence": "low" },
+    { "purpose": "Trinity College Dublin / UCD, undergraduate", "country": "Ireland", "testType": "Academic", "typical": "6.5 overall, no band below 6.0", "notes": "Some postgraduate courses 7.0.", "source": "https://www.tcd.ie", "confidence": "low" },
+    { "purpose": "Doctor registration (GMC)", "country": "United Kingdom", "testType": "Academic", "typical": "7.5 overall, 7.0 in each skill", "notes": "Matches the GMC entry on ielts.org (indicative). One sitting and 2-year test age not re-checked.", "source": "https://ielts.org/receiving-organisations/general-medical-council-gmc", "confidence": "medium" },
+    { "purpose": "Nurse or midwife registration (NMC)", "country": "United Kingdom", "testType": "Academic", "typical": "7.0 overall; 7.0 in Listening, Reading and Speaking, 6.5 in Writing", "notes": "Overall and Writing match ielts.org's NMC entry. Two sittings within 12 months can reportedly be combined; not re-checked. NMC is reported not to accept One Skill Retake.", "source": "https://ielts.org/receiving-organisations/nursing-and-midwifery-council-nmc", "confidence": "medium" },
+    { "purpose": "Pharmacist registration (GPhC)", "country": "United Kingdom", "testType": "Academic", "typical": "7.0 in every skill", "notes": "Matches ielts.org's GPhC entry; one-sitting rule not re-checked.", "source": "https://ielts.org/receiving-organisations/general-pharmaceutical-council-gphc", "confidence": "medium" },
+    { "purpose": "Dentist registration (GDC)", "country": "United Kingdom", "testType": "Academic", "typical": "7.5 overall, no score below 7.0", "notes": "Conflict: ielts.org's GDC entry shows 7.5 / 7.0, while the brief's recalled figure was 7.0 overall with nothing below 6.5. The ielts.org listing is used as the more official source; check gdc-uk.org before showing.", "source": "https://ielts.org/receiving-organisations/general-dental-council-gdc", "confidence": "low" },
+    { "purpose": "Health professions (Ahpra National Boards)", "country": "Australia", "testType": "Academic", "typical": "7.0 overall; reportedly 7.0 in Listening, Reading and Speaking and 6.5 in Writing since 18 March 2025", "notes": "7.0 overall matches ielts.org entries for five boards; the per-skill figures and the 2025 change are unverified. Two-sitting rules exist; confirm per profession.", "source": "https://ielts.org/receiving-organisations/medical-board-of-australia", "confidence": "low" },
+    { "purpose": "Teacher skills assessment (AITSL)", "country": "Australia", "testType": "Academic", "typical": "7.0 in Reading and Writing, 8.0 in Speaking and Listening", "notes": "No ielts.org entry found; aitsl.edu.au not read.", "source": "https://www.aitsl.edu.au", "confidence": "low" },
+    { "purpose": "Teacher registration (Ontario College of Teachers)", "country": "Canada", "testType": "Academic", "typical": "7.0 overall; 6.5 in Reading and Listening, 7.0 in Writing and Speaking", "notes": "Matches ielts.org's entry (indicative).", "source": "https://ielts.org/receiving-organisations/ontario-college-of-teachers", "confidence": "medium" },
+    { "purpose": "Registered nurse VisaScreen (CGFNS)", "country": "United States", "testType": "Academic", "typical": "6.5 overall with 7.0 in Speaking", "notes": "ielts.org's entry confirms Academic is accepted but shows no score.", "source": "https://ielts.org/receiving-organisations/cgfns-international", "confidence": "low" },
+    { "purpose": "Express Entry: Federal Skilled Worker", "country": "Canada", "testType": "General Training", "typical": "CLB 7 in all four = 6.0 in each skill", "notes": "Academic is not accepted; One Skill Retake is not accepted; results under 2 years old.", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html", "confidence": "high" },
+    { "purpose": "Express Entry: Canadian Experience Class", "country": "Canada", "testType": "General Training", "typical": "CLB 7 for TEER 0 or 1 jobs; CLB 5 for TEER 2 or 3 jobs", "notes": "CLB 5 = Listening 5.0, Reading 4.0, Writing 5.0, Speaking 5.0.", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html", "confidence": "high" },
+    { "purpose": "Express Entry: Federal Skilled Trades", "country": "Canada", "testType": "General Training", "typical": "CLB 5 in Speaking and Listening, CLB 4 in Reading and Writing", "notes": "", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html", "confidence": "high" },
+    { "purpose": "Express Entry: CLB 9 target (CRS boost)", "country": "Canada", "testType": "General Training", "typical": "Listening 8.0, Reading 7.0, Writing 7.0, Speaking 7.0", "notes": "CLB 9+ in all four doubles the language-linked skill-transferability maximum (50 instead of 25 points). Listening is usually the limiting skill.", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html", "confidence": "high" },
+    { "purpose": "Post-graduation work permit", "country": "Canada", "testType": "General Training (per IDP; whether Academic is accepted is unconfirmed)", "typical": "CLB 7 in all four for university graduates; CLB 5 for college and other graduates", "notes": "Required since 1 November 2024; results under 2 years old at application. canada.ca page not re-read.", "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/language-results.html", "confidence": "medium" },
+    { "purpose": "Skilled visa English level (Competent / Proficient / Superior)", "country": "Australia", "testType": "Academic or General Training", "typical": "6.0 / 7.0 / 8.0 in each skill (0 / 10 / 20 points)", "notes": "Level equals the lowest component; test within 3 years; points-tested visas need at least Competent at invitation. IELTS Online not accepted.", "source": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english", "confidence": "high" },
+    { "purpose": "Student visa (subclass 500)", "country": "Australia", "testType": "Academic or General Training", "typical": "6.0 overall", "notes": "5.5 with at least 10 weeks of ELICOS or a foundation/pathway programme; 5.0 with at least 20 weeks of ELICOS. Test within 2 years.", "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500", "confidence": "high" },
+    { "purpose": "Temporary Graduate visa (subclass 485)", "country": "Australia", "testType": "Academic or General Training", "typical": "6.5 overall, 5.5 in each skill", "notes": "Test must be taken in the 12 months before applying. Hong Kong and BN(O) passport holders: 6.0 overall, 5.0 each. One Skill Retake accepted if finished before lodging.", "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work", "confidence": "high" },
+    { "purpose": "Skills in Demand visa (subclass 482), Core and Specialist streams", "country": "Australia", "testType": "Academic or General Training", "typical": "5.0 in each skill (tests from 13 September 2025)", "notes": "Earlier tests: 5.0 overall with at least 5 in each, one sitting. Test within 3 years.", "source": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/sufficient-english", "confidence": "high" },
+    { "purpose": "Skilled Worker, Health and Care Worker, Scale-up, High Potential Individual (new applicants from 8 January 2026)", "country": "United Kingdom", "testType": "IELTS for UKVI", "typical": "CEFR B2 = 5.5 in each skill", "notes": "People already on the route before 8 January 2026 and extending stay at B1 (4.0 each).", "source": "https://www.gov.uk/skilled-worker-visa/knowledge-of-english", "confidence": "high" },
+    { "purpose": "Student visa, degree level and above", "country": "United Kingdom", "testType": "IELTS for UKVI, or ordinary IELTS if the university (a Higher Education Provider) assesses English itself", "typical": "CEFR B2 = 5.5 in each skill", "notes": "", "source": "https://www.gov.uk/student-visa/knowledge-of-english", "confidence": "high" },
+    { "purpose": "Student visa, below degree level", "country": "United Kingdom", "testType": "IELTS for UKVI", "typical": "CEFR B1 = 4.0 in each skill", "notes": "", "source": "https://www.gov.uk/student-visa/knowledge-of-english", "confidence": "high" },
+    { "purpose": "Family visa (5-year route): entry / extension / settlement", "country": "United Kingdom", "testType": "IELTS Life Skills", "typical": "A1 / A2 / B1 pass, speaking and listening", "notes": "", "source": "https://www.gov.uk/uk-family-visa/knowledge-of-english", "confidence": "high" },
+    { "purpose": "Settlement for Skilled Workers and dependants, and 10-year-route partner or parent settlement (applications from 26 March 2027)", "country": "United Kingdom", "testType": "Unclear: Life Skills has no B2 level; IELTS for UKVI B2 is published as 5.5 in all four skills", "typical": "CEFR B2 in speaking and listening", "notes": "Immigration Rules SW 22A.1, SW 44.1, SETF 5.1 and SETF 15.1. Which IELTS product will evidence B2 in two skills is unconfirmed.", "source": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker", "confidence": "medium" },
+    { "purpose": "Skilled Migrant Category, principal applicant", "country": "New Zealand", "testType": "Academic or General Training", "typical": "6.5 overall", "notes": "Matches ielts.org's Immigration New Zealand entry; the 6.5 figure was not re-read on immigration.govt.nz. INZ requires an in-person test at a centre, accepts One Skill Retake, and wants results no more than 2 years old.", "source": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/english-language-requirements/english-language-requirements-for-skilled-residence-visas/", "confidence": "medium" },
+    { "purpose": "Skilled Migrant Category, partners and dependent children aged 16+", "country": "New Zealand", "testType": "Academic or General Training", "typical": "5.0 overall", "notes": "Not re-read on immigration.govt.nz.", "source": "https://www.immigration.govt.nz", "confidence": "low" }
+  ],
+
+  "speakingRate": {
+    "targetWpmMin": 110,
+    "targetWpmMax": 160,
+    "note": "IELTS publishes no words-per-minute target; speech rate is a fluency indicator and slowness is the main concern, while a rapid rate that disturbs rhythm is named at Pronunciation band 6. 110-160 wpm is our uncalibrated 'comfort zone' default (coaching sites usually quote 120-150). A two-minute Part 2 talk at a natural pace is about 220-300 words. Show it as a comfort zone, never as a score.",
+    "coachingRange": { "min": 120, "max": 150 },
+    "interpretation": [
+      { "maxWpm": 90, "label": "slow" },
+      { "maxWpm": 110, "label": "careful" },
+      { "maxWpm": 160, "label": "comfortable" },
+      { "maxWpm": 180, "label": "fast" },
+      { "maxWpm": null, "label": "very fast: check clarity" }
+    ],
+    "nativeNorms": "Native British English: about 140 wpm in lectures, 160 on radio, 190 in interviews, 210 in conversation (Tauroza and Allison 1990; recalled).",
+    "part2TalkSeconds": { "tooShortBelow": 60, "targetMin": 90, "targetMax": 120 },
+    "confidence": "low"
+  },
+
+  "srs": {
+    "algorithm": "sm2-anki",
+    "parameters": {
+      "easeStart": 2.5,
+      "easeMin": 1.3,
+      "againEaseChange": -0.2,
+      "hardEaseChange": -0.15,
+      "easyEaseChange": 0.15,
+      "hardIntervalFactor": 1.2,
+      "easyBonus": 1.3,
+      "learningStepsMinutes": [1, 10],
+      "relearningStepsMinutes": [10],
+      "lapseNewInterval": 0,
+      "matureDays": 21,
+      "leechLapses": 8,
+      "fuzzFromDays": 3,
+      "fuzz": 0.05,
+      "newPerDay": { "default": 10, "options": [5, 10, 15, 20] },
+      "reviewsPerNewCard": 10,
+      "maxIntervalDaysWithExam": "clamp(round(daysToExam * 0.25), 2, 60)",
+      "maxIntervalDaysWithoutExam": 365,
+      "finalSweepDays": 7,
+      "targetSessionAccuracy": { "min": 0.8, "max": 0.9 }
+    },
+    "note": "The app ships the SM-2 family as tuned by Anki (src/lib/srs.ts). Starting ease 2.5, easy bonus 1.3, hard interval 1.2, lapse reset, 21-day mature and 8-lapse leech are confirmed in the Anki manual; the -20 / -15 / +15 ease steps come from Anki's FAQ, which could not be opened (low confidence). With an exam date set, cap intervals so no card disappears until after the test.",
+    "recommendedUpgrade": {
+      "algorithm": "fsrs-6",
+      "desiredRetention": 0.9,
+      "desiredRetentionRange": { "min": 0.8, "max": 0.95 },
+      "hardClamp": { "min": 0.7, "max": 0.97 },
+      "weights": [0.212, 1.2931, 2.3065, 8.2956, 6.4133, 0.8334, 3.0194, 0.001, 1.8722, 0.1666, 0.796, 1.4835, 0.0614, 0.2629, 1.6483, 0.6014, 1.8729, 0.5425, 0.0912, 0.0658, 0.1542],
+      "testVectorGoodEveryTimeDays": [2, 11, 46, 163, 497],
+      "note": "FSRS-6 default weights, confirmed digit for digit against the maintainers' wiki and py-fsrs 6.3.3. Pin the version: ts-fsrs v6 defaults to FSRS-7. Default weights were fitted on Anki users; re-fit once the app has review logs."
+    },
+    "sources": [
+      "https://github.com/ankitects/anki-manual/blob/main/src/deck-options.md",
+      "https://github.com/open-spaced-repetition/awesome-fsrs/wiki/The-Algorithm",
+      "https://github.com/open-spaced-repetition/py-fsrs"
+    ]
+  },
+
+  "measurement": {
+    "standardError": { "listening": 0.43, "readingAcademic": 0.36, "readingGeneral": 0.47, "overallAcademic": 0.17, "overallGeneral": 0.19 },
+    "note": "IELTS standard errors of measurement (2024-25), in bands: a half-band swing in one skill between two sittings can be chance alone; the overall band is steadier.",
+    "improvementResearch": "About half a band gained on average after 10-12 weeks of full-time intensive English (Elder and O'Loughlin 2003, 112 students); Listening moved most and Reading least. Over a degree, Writing improved least and lower starters gained more (O'Loughlin and Arkoudis 2009).",
+    "planningHeuristic": [
+      { "startingBand": "up to 5.5", "hoursPerHalfBand": { "min": 60, "max": 100 } },
+      { "startingBand": "6.0-6.5", "hoursPerHalfBand": { "min": 100, "max": 150 } },
+      { "startingBand": "7.0 and above", "hoursPerHalfBand": { "min": 150, "max": 250 } }
+    ],
+    "planningNote": "The hours table is our own estimate, not an official figure. One or two weeks cannot raise language level; they can stop a learner under-performing.",
+    "sources": ["https://ielts.org/researchers/our-research/test-statistics"]
+  },
+
+  "accessArrangements": {
+    "notice": "Contact the test centre at least 6 weeks before the test; some equipment requests (own headphones or amplification) need 2 weeks.",
+    "extraTime": "Normally 25%, more in severe cases; with 100% extra time the test may be split over two days. Practice timers should offer +25%, +50% and +100%.",
+    "cost": "Free of charge. Not available for IELTS Online.",
+    "source": "https://ielts.org/take-a-test/booking-your-test/access-arrangements"
+  },
+
+  "testDay": [
+    "Bring the same passport or national ID used at booking; without it you cannot sit the test. ID is checked again at Speaking.",
+    "A photo is taken at the centre; some centres also take a finger scan.",
+    "Phones, electronics and watches stay outside the room; the room has a clock and the computer shows one.",
+    "Water only in a clear bottle (at some centres); no food.",
+    "Paper and a pen or pencil for notes are supplied; you cannot bring your own stationery or headphones.",
+    "Listening, Reading and Writing run back to back with no scheduled break; the clock keeps running during a toilet break.",
+    "Arrive in time for the check-in on your confirmation (IDP Australia asks for at least 30 minutes); late arrivals may be refused."
+  ],
+
+  "changes2024to2026": [
+    { "date": "2024-08-29", "change": "IELTS for UKVI Test Report Forms show a CEFR level for each skill." },
+    { "date": "2024-11-01", "change": "Canada: language results required for post-graduation work permits (CLB 7 university, CLB 5 college)." },
+    { "date": "2024-11-08", "change": "Canada: Student Direct Stream closed." },
+    { "date": "2025-08-07", "change": "Australia: new English-test instruments and more accepted tests; IELTS thresholds unchanged; One Skill Retake accepted for eligible visas." },
+    { "date": "2025-09-13", "change": "Australia: Skills in Demand (482) moves to 5.0 in each skill." },
+    { "date": "2025-11", "change": "IELTS disclosed a results error covering 24 August 2023 to 4 September 2025; under 1% of results changed." },
+    { "date": "2026-01-08", "change": "UK: Skilled Worker, Health and Care, Scale-up and HPI new applicants need B2 (5.5 each), up from B1." },
+    { "date": "2026-03-05", "change": "IELTS partners announce the end of paper-based IELTS from mid-2026." },
+    { "date": "2026-03-26", "change": "UKVI extends IELTS as an approved SELT; the partners do not bid for the Home Office English Language Test." },
+    { "date": "2026-06-11", "change": "IELTS statement on Ofqual enforcement action; Test Report Form redesign announced." },
+    { "date": "2026-07-01", "change": "Writing on Paper available in selected countries (IDP)." },
+    { "date": "2026-07-15", "change": "New Test Report Form design with the Ofqual logo." },
+    { "date": "2027-03-26", "change": "Upcoming UK rule: B2 in speaking and listening for Skilled Worker settlement and 10-year-route family settlement." }
+  ],
+
+  "sources": [
+    { "title": "IELTS scoring in detail (ielts.org)", "url": "https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail" },
+    { "title": "Understanding IELTS scoring, for organisations (ielts.org)", "url": "https://ielts.org/organisations/ielts-for-organisations/understanding-ielts-scoring" },
+    { "title": "Updates to IELTS test delivery, 5 March 2026 (ielts.org)", "url": "https://ielts.org/news-and-insights/updates-to-ielts-test-delivery" },
+    { "title": "IELTS on computer (Writing on Paper) (ielts.org)", "url": "https://ielts.org/take-a-test/test-types/ielts-on-computer-writing-on-paper" },
+    { "title": "Ways to take IELTS (ielts.org)", "url": "https://ielts.org/take-a-test/why-choose-ielts/ways-to-take-ielts" },
+    { "title": "IELTS Academic test and format pages (ielts.org)", "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test" },
+    { "title": "IELTS General Training test and format pages (ielts.org)", "url": "https://ielts.org/take-a-test/test-types/ielts-general-training-test" },
+    { "title": "IELTS Guide for Test Takers 2026 (PDF)", "url": "https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-guide-for-test-takers.pdf" },
+    { "title": "One Skill Retake (ielts.org)", "url": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake" },
+    { "title": "IELTS Online (ielts.org)", "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-online" },
+    { "title": "On test day (ielts.org)", "url": "https://ielts.org/take-a-test/preparation-resources/on-test-day" },
+    { "title": "Getting and sharing your results (ielts.org)", "url": "https://ielts.org/take-a-test/your-results/getting-and-sharing-your-results" },
+    { "title": "Cancellations, refunds, remarks and transfers (ielts.org)", "url": "https://ielts.org/take-a-test/booking-your-test/cancellations-refunds-remarks-transfers" },
+    { "title": "Access arrangements (ielts.org)", "url": "https://ielts.org/take-a-test/booking-your-test/access-arrangements" },
+    { "title": "IELTS tests for UK Visas and Immigration (ielts.org)", "url": "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration" },
+    { "title": "IELTS and the CEFR (ielts.org)", "url": "https://ielts.org/organisations/ielts-for-organisations/compare-ielts/ielts-and-the-cefr" },
+    { "title": "IELTS Writing band descriptors, updated May 2023 (PDF)", "url": "https://ielts.org/cdn/Guides/ielts-writing-band-descriptors.pdf" },
+    { "title": "IELTS Writing key assessment criteria (PDF)", "url": "https://ielts.org/cdn/Guides/ielts-writing-key-assessment-criteria.pdf" },
+    { "title": "IELTS Speaking band descriptors (PDF)", "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-band-descriptors.pdf" },
+    { "title": "IELTS Speaking key assessment criteria (PDF)", "url": "https://ielts.org/cdn/ielts-guides/ielts-speaking-key-assessment-criteria.pdf" },
+    { "title": "Changes to Test Report Forms, 11 June 2026 (ielts.org)", "url": "https://ielts.org/news-and-insights/changes-to-test-report-forms" },
+    { "title": "Ofqual enforcement action: IELTS statement, 11 June 2026 (ielts.org)", "url": "https://ielts.org/news-and-insights/ofqual-enforcement-action-marking-incident-ielts-statement" },
+    { "title": "IELTS test statistics (ielts.org)", "url": "https://ielts.org/researchers/our-research/test-statistics" },
+    { "title": "Listening band score table (IDP Australia)", "url": "https://ielts.com.au/australia/results/ielts-band-scores/listening-band-score" },
+    { "title": "Reading band score tables (IDP UAE)", "url": "https://ielts.idp.com/uae/results/scores/reading" },
+    { "title": "Band score calculation (IDP Australia)", "url": "https://ielts.com.au/australia/results/band-score-calculation" },
+    { "title": "How computer-delivered IELTS works (IDP)", "url": "https://ielts.idp.com/prepare/article-how-computer-delivered-ielts-works" },
+    { "title": "IELTS on computer and Writing on Paper: what to expect on test day (IDP)", "url": "https://ielts.idp.com/about/news-and-articles/article-ielts-on-computer-wop-expect-on-test-day" },
+    { "title": "Writing on Paper key facts (IDP)", "url": "https://ielts.idp.com/about/news-and-articles/article-ielts-on-computer-writing-on-paper-key-facts-to-put-your-mind-at-ease" },
+    { "title": "Request a re-mark (IDP)", "url": "https://ielts.idp.com/results/request-remark" },
+    { "title": "How to spell in IELTS (IDP)", "url": "https://ielts.idp.com/prepare/article-ielts-how-to-spell" },
+    { "title": "IELTS test format (Cambridge English)", "url": "https://www.cambridgeenglish.org/exams-and-tests/ielts/test-format/" },
+    { "title": "IRCC language test equivalency charts (canada.ca)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/standard-requirements/language-requirements.html" },
+    { "title": "Express Entry language test (canada.ca)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html" },
+    { "title": "Comprehensive Ranking System criteria (canada.ca)", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html" },
+    { "title": "English language requirements (Australian Home Affairs)", "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language" },
+    { "title": "Competent English (Australian Home Affairs)", "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/competent-english" },
+    { "title": "Student visa subclass 500 (Australian Home Affairs)", "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500" },
+    { "title": "Temporary Graduate visa subclass 485 (Australian Home Affairs)", "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work" },
+    { "title": "Skills in Demand visa subclass 482, sufficient English (Australian Home Affairs)", "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/sufficient-english" },
+    { "title": "Prove your English with a SELT (gov.uk)", "url": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt" },
+    { "title": "Skilled Worker visa: knowledge of English (gov.uk)", "url": "https://www.gov.uk/skilled-worker-visa/knowledge-of-english" },
+    { "title": "Student visa: knowledge of English (gov.uk)", "url": "https://www.gov.uk/student-visa/knowledge-of-english" },
+    { "title": "Family visa: knowledge of English (gov.uk)", "url": "https://www.gov.uk/uk-family-visa/knowledge-of-english" },
+    { "title": "Immigration Rules: Appendix Skilled Worker (gov.uk)", "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker" },
+    { "title": "English language requirements (Immigration New Zealand)", "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/english-language-requirements/" },
+    { "title": "FSRS algorithm (open-spaced-repetition wiki)", "url": "https://github.com/open-spaced-repetition/awesome-fsrs/wiki/The-Algorithm" },
+    { "title": "Anki manual: deck options", "url": "https://github.com/ankitects/anki-manual/blob/main/src/deck-options.md" }
+  ]
+}

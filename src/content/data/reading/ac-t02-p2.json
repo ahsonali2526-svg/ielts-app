@@ -1,0 +1,186 @@
+{
+  "kind": "reading",
+  "id": "ac-t02-p2",
+  "module": "academic",
+  "test": 2,
+  "part": 2,
+  "title": "The Brain's Night Shift",
+  "blurb": "Does the sleeping brain file the day's memories, edit them or simply keep them safe? Researchers are still arguing.",
+  "topic": "psychology",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "The Brain's Night Shift",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of history, sleep was thought of as a time when the mind simply switched off. An early test of whether it mattered for memory came in 1924, when two psychologists at Cornell University in the United States asked a pair of students to memorise lists of meaningless syllables and tested them one, two, four or eight hours later. In between, the students either slept or went about their usual daily activities, and they consistently remembered more after sleeping. The psychologists' conclusion was modest. Sleep, they reasoned, did nothing to memories itself; it merely sheltered them from interference, the stream of fresh experience that would otherwise have crowded them out. This passive account remained the standard explanation for decades."
+        },
+        {
+          "label": "B",
+          "text": "The picture began to change in 1953, when researchers in Chicago identified rapid eye movement (REM) sleep, a state in which the brain is almost as active as it is during waking. A night's sleep, it emerged, moves through cycles of roughly ninety minutes. Deep, slow-wave sleep is concentrated in the early part of the night, while REM sleep dominates the hours before waking. Whatever the sleeping brain was doing, it was plainly not idle. More direct evidence came in the 1990s from recordings made in rats. Cells in the hippocampus, a small structure deep inside the brain, that had fired in a particular order while an animal explored a maze were found to fire in the same order during the sleep that followed, only many times faster. The brain appeared to be rehearsing its day."
+        },
+        {
+          "label": "C",
+          "text": "These findings underpin what is now the leading theory. Professor Hana Kobayashi, a neuroscientist in Osaka, Japan, compares the hippocampus to a reception desk where the day's deliveries pile up: it accepts things quickly but has little room. During slow-wave sleep, she argues, the hippocampus replays recent events to the cortex, the outer layer of the brain where lasting memories are kept, and so frees the desk for the following day. Support comes from a German experiment published in 2007. Volunteers learnt the positions of picture cards while smelling the scent of roses. When the scent was released again during slow-wave sleep, they recalled more positions the next morning; released during REM sleep, it made no difference. Nor, Kobayashi insists, is the process indiscriminate. In her own experiments, a night's sleep improved recall only among volunteers who had been told in advance that a test would follow."
+        },
+        {
+          "label": "D",
+          "text": "Not everyone accepts that strengthening is the heart of the matter. Dr Tomás Herrera, a Chilean physiologist, favours an idea first put forward in the early 2000s: that sleep serves memory mainly through forgetting. On this view, learning strengthens the junctions between brain cells throughout the day, and stronger junctions consume more energy and leave less room for further learning. During deep sleep they are weakened across the board, so that only the most robust survive. 'We go to bed carrying far more than we need,' Herrera says. 'By morning the clutter has gone and the outline is easier to see.' The idea gained support in 2017, when microscope studies of mouse brain tissue showed that these junctions were on average about 18% smaller after sleep than after time spent awake."
+        },
+        {
+          "label": "E",
+          "text": "REM sleep appears to do a different job. During this stage, levels of noradrenaline, a brain chemical associated with stress, fall to their lowest point of the entire day. Dr Amara Nwosu, a clinical psychologist in Lagos, Nigeria, believes that this allows upsetting experiences to be replayed in safety. 'We keep the facts of what happened and lose much of the sting,' she says. Sleep has also been linked to insight. In a 2004 study, volunteers worked through a long series of number puzzles that, unknown to them, could be solved by a hidden shortcut. Those who then slept for eight hours were more than twice as likely to discover it as those who stayed awake, which suggests that sleep reorganises memories as well as storing them."
+        },
+        {
+          "label": "F",
+          "text": "Such claims leave some researchers uneasy. Professor Lukas Brandt, an experimental psychologist in Vienna, Austria, points out that many of the best-known studies involved fewer than twenty volunteers, and that larger repetitions have often produced weaker results. He also notes that people taking certain antidepressants lose most of their REM sleep for months or even years without obvious damage to their memory, which is hard to reconcile with the idea that this stage is indispensable. Most awkwardly for the active theories, he adds, ten minutes of quiet rest with the eyes closed straight after learning has been found to improve later recall in much the same way as sleep. 'Sleep may simply be the most convenient condition for consolidation, not a unique one,' Brandt says. The old Cornell explanation, he feels, deserves more respect."
+        },
+        {
+          "label": "G",
+          "text": "Where does this leave popular advice? The old dream of learning a language from recordings played overnight can be discounted: studies in the 1950s showed that sleepers remembered such material only if brain-wave monitoring revealed that they had in fact woken up. Sleep can reinforce what has already been learnt, but there is little evidence that it can teach complex new material. Sleep before learning matters too. Volunteers kept awake all night before a lesson form markedly fewer new memories than rested ones, which undermines the student habit of revising until dawn. These researchers disagree about mechanisms, but none disputes the basic observation made in 1924. Whether sleep files the day, edits it or merely protects it, a full night after learning remains one of the cheapest aids to memory available."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The passage has seven paragraphs, A-G. Which paragraph contains the following information? You may use any letter more than once.",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Paragraph A" },
+        { "key": "B", "text": "Paragraph B" },
+        { "key": "C", "text": "Paragraph C" },
+        { "key": "D", "text": "Paragraph D" },
+        { "key": "E", "text": "Paragraph E" },
+        { "key": "F", "text": "Paragraph F" },
+        { "key": "G", "text": "Paragraph G" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "an example of a method of learning that has been shown not to work",
+          "answer": ["G"],
+          "explanation": "Paragraph G describes 'learning a language from recordings played overnight' and says the idea 'can be discounted', because the 1950s studies found that sleepers only remembered the material if they had actually woken up. 'Shown not to work' paraphrases 'can be discounted'. Paragraph C may tempt you because of the rose scent used during sleep, but that technique succeeded, and it reinforced something the volunteers had already learnt while awake.",
+          "evidence": "The old dream of learning a language from recordings played overnight can be discounted"
+        },
+        {
+          "n": 2,
+          "prompt": "a description of brain activity being repeated at a higher speed",
+          "answer": ["B"],
+          "explanation": "At the end of paragraph B, cells in the rat's hippocampus that fired in a certain order in the maze 'fire in the same order during the sleep that followed, only many times faster'. 'Repeated' matches 'fire in the same order' and 'at a higher speed' matches 'many times faster'. Paragraph C also mentions the hippocampus replaying events, but it says nothing at all about how fast this happens.",
+          "evidence": "were found to fire in the same order during the sleep that followed, only many times faster"
+        },
+        {
+          "n": 3,
+          "prompt": "a reference to the length of time for which one explanation was generally accepted",
+          "answer": ["A"],
+          "explanation": "The last sentence of paragraph A says the passive account 'remained the standard explanation for decades'. 'Generally accepted' paraphrases 'standard', and 'for decades' is the length of time. Paragraph C calls replay 'the leading theory' and paragraph D says when Herrera's idea was first proposed, but neither tells you how long a theory stayed dominant.",
+          "evidence": "This passive account remained the standard explanation for decades."
+        },
+        {
+          "n": 4,
+          "prompt": "a comparison of two groups' chances of finding a concealed way of solving a problem",
+          "answer": ["E"],
+          "explanation": "Paragraph E reports the 2004 study in which number puzzles 'could be solved by a hidden shortcut'. The volunteers who slept 'were more than twice as likely to discover it as those who stayed awake': two groups, and a comparison of their chances. 'Concealed' paraphrases 'hidden'. Kobayashi's experiment in paragraph C also compares two sets of volunteers, but it measures how much they recalled, not whether they found a secret solution.",
+          "evidence": "Those who then slept for eight hours were more than twice as likely to discover it as those who stayed awake"
+        },
+        {
+          "n": 5,
+          "prompt": "a contrast between the earlier and later parts of a night's sleep",
+          "answer": ["B"],
+          "explanation": "Paragraph B explains that slow-wave sleep 'is concentrated in the early part of the night, while REM sleep dominates the hours before waking'. The linking word 'while' signals the contrast between the start of the night and its final hours. Paragraph A is the trap: it contrasts sleeping with staying awake, not one part of the night with another. This is the second answer in paragraph B, which the instructions allow.",
+          "evidence": "Deep, slow-wave sleep is concentrated in the early part of the night, while REM sleep dominates the hours before waking."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. You may use any letter more than once.",
+      "optionsTitle": "List of Researchers",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Hana Kobayashi" },
+        { "key": "B", "text": "Tomás Herrera" },
+        { "key": "C", "text": "Amara Nwosu" },
+        { "key": "D", "text": "Lukas Brandt" }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Remaining awake but inactive after learning may help memory in a similar way to sleep.",
+          "answer": ["D"],
+          "explanation": "In paragraph F, Brandt 'adds' that ten minutes of 'quiet rest with the eyes closed straight after learning' improves recall 'in much the same way as sleep'. 'Awake but inactive' paraphrases 'quiet rest', and 'in a similar way' paraphrases 'in much the same way'. None of the other three researchers suggests that anything other than sleep itself produces the benefit.",
+          "evidence": "ten minutes of quiet rest with the eyes closed straight after learning has been found to improve later recall in much the same way as sleep"
+        },
+        {
+          "n": 7,
+          "prompt": "The chief benefit of sleep for memory lies in getting rid of what is unnecessary.",
+          "answer": ["B"],
+          "explanation": "Paragraph D says Herrera favours the idea 'that sleep serves memory mainly through forgetting', and he describes waking up after 'the clutter has gone'. 'Chief benefit' matches 'mainly', and 'getting rid of what is unnecessary' matches 'forgetting' and 'clutter'. Kobayashi is tempting because her 'desk' is freed overnight, but in her account the memories are passed on to the cortex to be kept, not thrown away.",
+          "evidence": "that sleep serves memory mainly through forgetting"
+        },
+        {
+          "n": 8,
+          "prompt": "Evidence from people on medication suggests that one stage of sleep is not vital for memory.",
+          "answer": ["D"],
+          "explanation": "Brandt notes in paragraph F that people on certain antidepressants lose most of their REM sleep 'without obvious damage to their memory', which is hard to square with REM being 'indispensable'. 'People on medication' paraphrases 'people taking certain antidepressants', and 'not vital' is the opposite of 'indispensable'. Nwosu also discusses REM sleep, but she argues for its value and says nothing about drugs. Brandt is the answer twice, which the instructions permit.",
+          "evidence": "people taking certain antidepressants lose most of their REM sleep for months or even years without obvious damage to their memory"
+        },
+        {
+          "n": 9,
+          "prompt": "Whether sleep benefits a memory depends on the sleeper knowing that it will be required.",
+          "answer": ["A"],
+          "explanation": "At the end of paragraph C, Kobayashi insists that the process is not 'indiscriminate': in her experiments, sleep helped 'only among volunteers who had been told in advance that a test would follow'. Knowing 'it will be required' paraphrases being told that a test was coming. Herrera also talks about some memories surviving and others not, but for him it is the strength of the connection that decides, not what the sleeper expects.",
+          "evidence": "a night's sleep improved recall only among volunteers who had been told in advance that a test would follow"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 10,
+          "prompt": "The hippocampus has been likened to a ____ on which the day's arrivals accumulate.",
+          "answer": ["reception desk", "desk"],
+          "explanation": "In paragraph C, Kobayashi 'compares the hippocampus to a reception desk where the day's deliveries pile up'. In the question, 'likened to' paraphrases 'compares ... to', 'arrivals' stands for 'deliveries' and 'accumulate' for 'pile up'. Do not write 'cortex': that is where the memories are sent afterwards, not the thing the hippocampus is compared with.",
+          "evidence": "compares the hippocampus to a reception desk where the day's deliveries pile up"
+        },
+        {
+          "n": 11,
+          "prompt": "According to one theory, the stronger the connections between brain cells become, the more ____ they burn.",
+          "answer": ["energy"],
+          "explanation": "Paragraph D sets out the theory Herrera supports: 'stronger junctions consume more energy and leave less room for further learning'. 'Connections between brain cells' paraphrases 'junctions between brain cells', and 'burn' paraphrases 'consume'. 'Room' does not fit: the text says stronger junctions leave less room, and room is not something that can be burnt.",
+          "evidence": "stronger junctions consume more energy and leave less room for further learning"
+        },
+        {
+          "n": 12,
+          "prompt": "A substance called ____ is less plentiful in the brain during REM sleep than at any other time.",
+          "answer": ["noradrenaline"],
+          "explanation": "Paragraph E states that during REM sleep 'levels of noradrenaline, a brain chemical associated with stress, fall to their lowest point of the entire day'. 'A substance' paraphrases 'a brain chemical', and 'less plentiful ... than at any other time' paraphrases 'lowest point of the entire day'. 'Stress' is not the answer: it is what the chemical is linked to, not the name of the chemical.",
+          "evidence": "levels of noradrenaline, a brain chemical associated with stress, fall to their lowest point of the entire day"
+        },
+        {
+          "n": 13,
+          "prompt": "Research on sleep loss calls into question the common student practice of ____ through the night.",
+          "answer": ["revising"],
+          "explanation": "Paragraph G says that people kept awake before a lesson form fewer new memories, 'which undermines the student habit of revising until dawn'. 'Calls into question' paraphrases 'undermines', 'practice' stands for 'habit' and 'through the night' for 'until dawn'. 'Learning' appears nearby, but the only student habit the writer names is revising, so that is the word you need.",
+          "evidence": "which undermines the student habit of revising until dawn"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "slow-wave sleep", "meaning": "the deepest stage of sleep, in which brain activity is slow and regular and the sleeper is hard to wake" },
+    { "term": "hippocampus", "meaning": "a small part of the brain that plays a central role in forming new memories" },
+    { "term": "consolidation", "meaning": "the process by which a new, fragile memory becomes stable and long-lasting" },
+    { "term": "antidepressants", "meaning": "medicines used to treat depression" }
+  ]
+}

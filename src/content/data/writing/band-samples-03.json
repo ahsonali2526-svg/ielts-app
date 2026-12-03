@@ -1,0 +1,571 @@
+{
+  "kind": "band-samples",
+  "id": "band-samples-03",
+  "items": [
+    {
+      "id": "bs-03-1",
+      "task": "task2",
+      "topic": "media",
+      "title": "More time on social media: why, and is it a good thing?",
+      "prompt": "Many people now spend several hours a day on social media, far more time than they did a decade ago.\n\nWhy is this the case? Is this a positive or negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "Many people now spend several hours a day on social media, far more time than a decade ago. There are many reasons for this and I think it is a negative development for the society.\n\nThe first reason is that smartphone is very cheap and almost everybody have one. In the past only rich people had a smartphone, but now even children in primary school has their own phone. Secondly, social media is very interesting. You can watch videos, see photos and read news, and you can know what your friends are doing. For example, my sister spend three or four hours every evening on her phone and she don't want to stop. Also, the companies who make this apps want people to use it more, because they earn money from advertising.\n\nHowever, social media has some good points. People can keep in touch with their relatives who live in other country, and it is cheaper than phone call. It is also easy to sell things online, my uncle sold his old motorbike in two days. But in my opinion the disadvantages are more than the advantages. Many young people become addict and they do not sleep enough, so they are tired in the school. They also compare their life with other people and they feel sad. Moreover, there are many fake news and people believe it.\n\nIn conclusion, people use social media more because smartphones are cheap and it is interesting. I think it is a bad thing and the government should do something.",
+          "comments": {
+            "task": "Both questions are answered: three causes are offered (cheap smartphones, interesting content, companies that profit from advertising) and the writer says the trend is negative. Development is thin, though. The most promising cause, the companies' business model, gets one clause, and each harm is a single sentence. The good points are not weighed against the bad ones, and selling a motorbike online does not explain why people spend more time on social media. The conclusion adds a vague new idea about the government.",
+            "coherence": "There is an overall structure, and the introduction and conclusion frame the essay, but the third paragraph combines the good points, the writer's opinion and the harms, so the reader loses track of the argument. Linkers are mechanical ('The first reason', 'Secondly', 'Also', 'Moreover', 'But') and simply add points. A comma joins two full sentences in the motorbike example, and 'it' is used loosely: in 'use it more' and 'people believe it' the reader has to guess what 'it' refers to.",
+            "lexical": "The vocabulary is just enough for the topic, but it is basic and repetitive: 'people' appears eight times, and evaluation relies on 'good', 'bad', 'interesting' and 'sad'. There are a few useful items ('keep in touch with', 'earn money from advertising', 'fake news'), but also word-form errors ('become addict') and unnatural choices ('you can know what your friends are doing', 'the disadvantages are more than the advantages'). Spelling is accurate, which helps the reader.",
+            "grammar": "Simple sentences are often accurate ('In the past only rich people had a smartphone'), and there are attempts at complex forms with 'because', 'so', 'but' and relative clauses. Errors are frequent, especially subject-verb agreement ('everybody have', 'children in primary school has', 'my sister spend', 'she don't'), articles ('for the society', 'in the school', 'than phone call') and plurals ('this apps', 'in other country'). 'Many fake news' treats an uncountable noun as plural. The meaning is still clear."
+          },
+          "annotations": [
+            {
+              "quote": "Many people now spend several hours a day on social media, far more time than a decade ago.",
+              "type": "weakness",
+              "note": "This sentence is copied almost word for word from the question. Examiners do not count copied wording, so the introduction effectively starts with the second sentence. Paraphrase the situation in your own words instead.",
+              "fix": "Checking social media has become a habit that fills a large part of many people's day, much more than it did ten years ago."
+            },
+            {
+              "quote": "There are many reasons for this and I think it is a negative development",
+              "type": "strength",
+              "note": "The introduction signals both parts of the answer, the reasons and the writer's view, and the view stays the same in the conclusion. A clear position is the main strength of this essay. (Note: 'society' takes no article when it means society in general.)"
+            },
+            {
+              "quote": "my sister spend three or four hours every evening on her phone and she don't want to stop",
+              "type": "weakness",
+              "note": "A relevant personal example, which the task invites, but it contains the agreement error that runs through the whole essay: a third person singular subject needs -s or 'does'.",
+              "fix": "my sister spends three or four hours on her phone every evening and does not want to stop"
+            },
+            {
+              "quote": "the companies who make this apps want people to use it more, because they earn money from advertising",
+              "type": "weakness",
+              "note": "This is the best idea in the essay, but it is dropped after one clause. Explain how advertising income makes people spend more time online. Grammar: 'that' is more usual than 'who' for companies, use 'these' before a plural noun, and 'them' to refer back to 'apps'.",
+              "fix": "the companies that make these apps want people to use them for as long as possible, because the longer users scroll, the more adverts they see. This is why the apps send constant notifications."
+            },
+            {
+              "quote": "It is also easy to sell things online, my uncle sold his old motorbike in two days.",
+              "type": "weakness",
+              "note": "Selling a motorbike does not explain why people spend more time on social media, and it is not weighed as a benefit of that extra time, so it does not answer either question. The comma also joins two complete sentences.",
+              "fix": "Many people also use these sites to buy and sell things, which gives them one more reason to open the apps several times a day."
+            },
+            {
+              "quote": "But in my opinion the disadvantages are more than the advantages.",
+              "type": "weakness",
+              "note": "The writer's judgement is buried in the middle of a paragraph that has already listed the good points, so the reader cannot see where one side ends and the other begins. Start a new paragraph here. In natural English, disadvantages 'outweigh' advantages.",
+              "fix": "Start a new paragraph: 'In my view, however, the disadvantages outweigh the advantages.'"
+            },
+            {
+              "quote": "Many young people become addict and they do not sleep enough, so they are tired in the school.",
+              "type": "weakness",
+              "note": "The most serious harm in the essay is given only one sentence. 'Addict' is a noun; the adjective is 'addicted'. 'At school' needs no 'the' when it means the place where pupils study.",
+              "fix": "Many young people become addicted to their phones and stay up late scrolling, so they arrive at school tired and find it hard to concentrate."
+            },
+            {
+              "quote": "the government should do something",
+              "type": "weakness",
+              "note": "A conclusion should sum up the answer, not introduce a new idea, and 'do something' is too vague to mean anything. End by restating your view on both questions.",
+              "fix": "Overall, I believe this trend does more harm than good, especially for teenagers, because the extra hours are taken from sleep and real friendships."
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Over the last ten years, social media has changed from a hobby for young people into something that most adults use every day. In this essay I will explain the main reasons for this change and argue that, although it has some risks, it is mainly a positive development.\n\nThe most obvious reason is technology. Smartphones and cheap mobile data mean that people can go online anywhere, for example while they are waiting for a bus or having lunch. Moreover, the applications themselves are designed to be addictive. They send notifications all the time and the videos play one after another automatically, so users often spend much longer than they planned. In addition, the number of people who use these platforms have grown so much that it is now difficult to stay in contact with friends without them.\n\nIn my opinion, this trend brings many benefits. First of all, social media allows to communicate with people all over the world for free. For example, my cousin moved to Canada three years ago, and our family can still see her photos and talk to her every week. Furthermore, it is a useful source of information, and small businesses can advertise their products without paying a lot of money. As a result, many people have started their own online shop.\n\nAlthough some people say that social media makes young people lonely and unhappy, but I think this only happens when they use it too much. Parents and schools should teach children how to control their time online.\n\nIn conclusion, people spend more time on social media because it is easy to access and designed to keep them busy. Overall, I believe it is a positive development which makes our lives more connected and convenient, as long as it is used sensibly.",
+          "comments": {
+            "task": "Both questions are answered, and the position (mainly positive, if used sensibly) is stated in the introduction and repeated at the end. The causes are well explained, especially the point about notifications and autoplay. Development is uneven, however: the benefits are supported by the cousin example, but the main objection is dismissed in one sentence, and the writer never reconciles 'designed to be addictive' with the positive verdict. 'Parents and schools should teach children' is a solution, not an answer to either question.",
+            "coherence": "The essay is logically organised, with one paragraph for causes, one for benefits and a short paragraph for the counter-argument, and each body paragraph opens with a clear topic sentence. Cohesive devices are accurate but overused: 'Moreover', 'In addition', 'First of all', 'Furthermore' and 'As a result' fill two paragraphs, and 'As a result' introduces something that is not really a result. The fourth paragraph is only two sentences long, which makes the argument feel unbalanced.",
+            "lexical": "The range is adequate and sometimes precise: 'cheap mobile data', 'notifications', 'play one after another automatically', 'stay in contact', 'advertise their products'. Some choices are general, though: 'brings many benefits', 'a useful source of information', 'keep them busy' and 'connected and convenient' could describe almost anything. 'Social media' is repeated where 'these platforms' or 'these apps' would add variety, and 'online shop' should be plural. Spelling and word formation are accurate.",
+            "grammar": "A mix of simple and complex structures is used, including relative clauses, 'so' and 'while' clauses and a concessive 'although' clause, and most sentences are accurate. Errors appear when sentences become more complex: agreement after 'the number of people who ...' ('have grown'), the verb pattern 'allows to communicate' and the double conjunction 'Although ..., but'. None of these slips reduce clarity, but they show that control of complex forms is not yet consistent. Punctuation is accurate."
+          },
+          "annotations": [
+            {
+              "quote": "argue that, although it has some risks, it is mainly a positive development",
+              "type": "strength",
+              "note": "The introduction answers the second question directly and shows that the writer has considered both sides. The reader knows the position before the body paragraphs begin."
+            },
+            {
+              "quote": "the videos play one after another automatically, so users often spend much longer than they planned",
+              "type": "strength",
+              "note": "The cause is explained, not just named: the writer shows how a design feature leads to more time online. This is the kind of explanation the 5.5 essay lacks."
+            },
+            {
+              "quote": "Moreover, the applications themselves are designed to be addictive.",
+              "type": "weakness",
+              "note": "A sharp point, but it sits awkwardly with the conclusion that the trend is 'mainly positive', and the essay never comes back to it. If you describe something as addictive, you need to explain why it is still a positive development.",
+              "fix": "Keep the point and answer it in the opinion paragraph: 'The addictive design I described above is a real risk, but features such as screen-time limits allow users to stay in control.'"
+            },
+            {
+              "quote": "the number of people who use these platforms have grown",
+              "type": "weakness",
+              "note": "The subject is 'the number', which is singular, so the verb is 'has'. The words between the subject and the verb make this an easy mistake in a long sentence.",
+              "fix": "the number of people who use these platforms has grown"
+            },
+            {
+              "quote": "social media allows to communicate with people all over the world for free",
+              "type": "weakness",
+              "note": "'Allow' needs an object before the infinitive: allow someone to do something. 'People all over the world' is also very general; the example that follows is about family.",
+              "fix": "social media allows people to communicate with friends and relatives all over the world at no cost"
+            },
+            {
+              "quote": "my cousin moved to Canada three years ago, and our family can still see her photos and talk to her every week",
+              "type": "strength",
+              "note": "A specific, relevant example that shows the benefit in action. It supports the claim directly before it, which is exactly what an example should do."
+            },
+            {
+              "quote": "As a result, many people have started their own online shop.",
+              "type": "weakness",
+              "note": "'As a result' is added automatically: the sentence is a separate claim, not a result the writer has explained. It is also one more benefit of social media in general, not of spending more time on it. 'Their own' with a plural subject needs 'shops'.",
+              "fix": "Free advertising of this kind has encouraged many people to start their own online shops."
+            },
+            {
+              "quote": "Although some people say that social media makes young people lonely and unhappy, but I think this only happens when they use it too much.",
+              "type": "weakness",
+              "note": "'Although' and 'but' cannot both join the same two clauses: use one or the other. More importantly, the strongest objection to the writer's view is dismissed without a reason or an example, so this paragraph is the weakest part of the answer.",
+              "fix": "Although some people say that social media makes young people lonely and unhappy, this mainly happens when it replaces time with friends, for example when a teenager stays in to scroll instead of going out."
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Glancing at a phone between tasks has become so routine that few of us notice how many hours it adds up to. The growth in time spent on social media has identifiable causes, and while the platforms offer genuine benefits, I believe the trend is, on balance, a harmful one.\n\nThe most important cause is deliberate design. Social media companies earn their income from advertising, so every extra minute a user stays on an app is worth money to them. Features such as endless scrolling and personalised feeds remove the natural stopping points that the end of a newspaper or a television programme once provided. A second factor is social pressure. Once most of a friendship group organises its plans in online chats, staying away means missing out, so even reluctant users find themselves checking their accounts throughout the day.\n\nIt would be unfair to deny the advantages. For people separated from their families by migration, or for patients with a rare condition searching for others in the same situation, these networks can be a lifeline. Such benefits, however, require relatively little time; they neither explain nor justify three or four hours a day. What fills most of those hours is passive scrolling, and that time is usually taken from something more valuable: a student who scrolls in bed until midnight simply has less hours left for sleep. Teenagers are particularly vulnerable, as their self-esteem is closely tied to how they compare with their peers.\n\nFor these reasons, I regard the rise in social media use as a largely negative development, not because the technology is harmful in itself but because it is engineered to absorb time that people would otherwise spend more rewardingly. The aim should be to keep the connection while resisting the compulsion.",
+          "comments": {
+            "task": "Both questions are fully answered. Two causes are explained rather than listed (the advertising model behind endless scrolling, and the social cost of staying offline), and the evaluation focuses on time, which is what the question asks about: the benefits are real but 'require relatively little time'. The position (largely negative) is stated in the introduction and refined in the conclusion. The point about teenagers is raised in one sentence and not developed, which keeps the essay at band 8.",
+            "coherence": "The essay progresses logically from causes to evaluation to conclusion, and each paragraph has a clear focus. Linking is varied and economical ('A second factor', 'however', 'For these reasons'), and much of the cohesion comes from reference ('Such benefits', 'those hours', 'that time'). The colon after 'something more valuable' introduces an example smoothly. Paragraphing is well managed, although the last sentence of the third paragraph opens a new topic instead of completing the one before it.",
+            "lexical": "A wide range of vocabulary is used naturally and precisely: 'deliberate design', 'personalised feeds', 'natural stopping points', 'missing out', 'a lifeline', 'passive scrolling', 'engineered to absorb time'. Collocations are accurate, and the closing contrast between 'connection' and 'compulsion' is controlled rather than showy. Words are chosen for exact meaning, as in 'neither explain nor justify'. There are no spelling errors.",
+            "grammar": "A wide range of structures is used flexibly and accurately: a 'so ... that' result clause, participle phrases ('separated from their families by migration', 'searching for others'), 'neither ... nor', 'not because ... but because' and a semicolon to balance two clauses. Sentence length is varied for effect. The only error is a countability slip ('less hours' for 'fewer hours'), which does not affect communication. Punctuation is accurate throughout."
+          },
+          "annotations": [
+            {
+              "quote": "Glancing at a phone between tasks has become so routine that few of us notice how many hours it adds up to.",
+              "type": "strength",
+              "note": "The opening describes the situation in the question without copying any of its wording, and it does so through a familiar picture instead of a general statement. Compare the 5.5 essay, which copies the prompt."
+            },
+            {
+              "quote": "I believe the trend is, on balance, a harmful one",
+              "type": "strength",
+              "note": "A clear answer to the second question in the introduction. 'On balance' tells the reader that the advantages will be considered, so the later concession does not look like a change of mind."
+            },
+            {
+              "quote": "every extra minute a user stays on an app is worth money to them",
+              "type": "strength",
+              "note": "The 5.5 essay states that companies 'earn money from advertising'; this essay explains why that leads to more time online. Making the link between cause and effect explicit is what 'develop your ideas' means."
+            },
+            {
+              "quote": "remove the natural stopping points that the end of a newspaper or a television programme once provided",
+              "type": "strength",
+              "note": "A precise, concrete comparison that makes an abstract idea (endless feeds) easy to picture. 'Natural stopping points' is an exact, economical phrase."
+            },
+            {
+              "quote": "they neither explain nor justify three or four hours a day",
+              "type": "strength",
+              "note": "This keeps the evaluation on the exact question. The writer does not ask whether social media is good in general, but whether its benefits justify the extra time, and 'neither ... nor' links both questions in one clause."
+            },
+            {
+              "quote": "simply has less hours left for sleep",
+              "type": "weakness",
+              "note": "A rare slip. 'Hours' is a countable plural noun, so it takes 'fewer', not 'less'. One error like this does not threaten a band 8 for grammar.",
+              "fix": "simply has fewer hours left for sleep"
+            },
+            {
+              "quote": "Teenagers are particularly vulnerable, as their self-esteem is closely tied to how they compare with their peers.",
+              "type": "weakness",
+              "note": "An important new idea added in the last line of the paragraph and then left. Either give it a sentence of explanation or leave it out; an undeveloped point is what separates this essay from a band 9.",
+              "fix": "Add: 'A fifteen-year-old who measures herself against hundreds of carefully edited photos every evening is likely to feel worse about herself, not more connected.'"
+            },
+            {
+              "quote": "not because the technology is harmful in itself but because it is engineered to absorb time",
+              "type": "strength",
+              "note": "The conclusion refines the position instead of repeating it: the problem is the design, not the technology. This links back to the first cause and closes the argument neatly."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: write your own introduction. The 5.5 essay opens by copying the question, and copied words do not count; the 6.5 essay paraphrases it ('changed from a hobby for young people into something that most adults use every day') and announces a position on both questions.",
+        "5.5 to 6.5: give each part of the answer its own paragraph. The 5.5 essay mixes the good points, the opinion and the harms in one block; the 6.5 essay puts causes, benefits and the counter-argument in separate paragraphs, each with a clear topic sentence.",
+        "5.5 to 6.5: explain how a cause works, and check your verbs. 'They earn money from advertising' is a fact; 'they send notifications all the time and the videos play one after another automatically, so users often spend much longer than they planned' is an explanation. Then proofread every present-tense verb: 'she does not', 'everybody has'.",
+        "6.5 to 8: keep your evaluation on the exact question. The 6.5 essay lists the benefits of social media in general; the band 8 essay asks whether those benefits justify the extra hours ('they neither explain nor justify three or four hours a day'), which answers 'Is this a positive or negative development?' far more directly.",
+        "6.5 to 8: deal with the other side properly and drop automatic linkers. 'Although ..., but I think this only happens when they use it too much' dismisses the objection; the band 8 essay concedes it ('It would be unfair to deny the advantages') and then limits it. Replace 'Moreover / In addition / Furthermore / As a result' with reference words such as 'Such benefits' and 'those hours'."
+      ]
+    },
+    {
+      "id": "bs-03-2",
+      "task": "task2",
+      "topic": "education",
+      "title": "Should university education be free for every student?",
+      "prompt": "Many students now finish university with large debts because of the fees they have to pay. Some people believe that governments should cover the full cost of higher education, so that a university degree is free for every student.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "Education is the key of success in life. These days many students must pay a lot of money for study in university and after they finish they have big debt. In my opinion, I totally agree that university should be free for every students.\n\nFirstly, if university is free, poor students can also study. In my country the fees is very expensive and many family cannot pay it. For example, my neighbour was very good student in high school but he could not go to university because his parents are farmers and they don't have enough money. Now he is working in a factory and he is not happy. This is not fair. Everybody should have same chance to study.\n\nSecondly, when more people have a degree, the country will develop faster. Educated people can get better job and pay more tax to the government, so the economy become stronger. Also, universities in my country need more modern computers and bigger library, and the teachers salary is very low, so the government must give more money to them.\n\nSome people think it is too expensive for the government to pay for everybody. However I don't agree because the government is collecting a lot of money from taxes every year and they can use this money for education. Education is more important than other things.\n\nIn conclusion, I strongly believe that university education should be free because poor students can study and the country will be develop. The government should pay all the cost.",
+          "comments": {
+            "task": "The writer agrees completely and keeps this position throughout, and two relevant reasons are given: free tuition would let poor students study, and graduates would help the economy. The neighbour example supports the first reason well. The second is stated rather than explained, and the sentence about computers, libraries and teachers' salaries is about university funding, not about fees, so it is partly irrelevant. The opposing view is dismissed in one sentence, so the extent of agreement is asserted, not argued.",
+            "coherence": "The essay has a clear introduction, two body paragraphs, a short counter-argument paragraph and a conclusion, so the overall organisation can be followed. Linking is mechanical ('Firstly', 'Secondly', 'Also', 'However', 'In conclusion'), and inside paragraphs ideas are placed side by side without explanation, as in 'This is not fair. Everybody should have same chance to study.' Reference is sometimes unclear: in 'cannot pay it' and 'give more money to them', the reader has to work out what 'it' and 'them' mean.",
+            "lexical": "The vocabulary is adequate for the basic message but limited, with frequent repetition of 'government', 'money' and 'study'. There are some topic words ('fees', 'debt', 'degree', 'taxes', 'economy'), but collocation is often wrong: 'the key of success', 'the fees is very expensive', 'big debt'. Memorised phrases ('Education is the key of success in life', 'In my opinion, I totally agree') add length without adding meaning. Spelling is generally accurate.",
+            "grammar": "There is a mix of simple and complex sentences, and conditional and reason clauses are attempted ('if university is free, poor students can also study'). Errors are frequent but rarely hide the meaning: subject-verb agreement ('the fees is', 'the economy become'), tense ('the government is collecting' for a regular, repeated action), articles ('very good student', 'same chance', 'better job'), plurals ('every students', 'many family'), possessives ('the teachers salary') and verb forms ('for study', 'will be develop'). Fewer than half of the sentences are error-free."
+          },
+          "annotations": [
+            {
+              "quote": "Education is the key of success in life.",
+              "type": "weakness",
+              "note": "A memorised opening that could start almost any essay about education, and the preposition is wrong ('the key to'). Begin with the specific issue in the question instead.",
+              "fix": "Paying for a degree has become a heavy burden for many young people, and some argue that the state should cover the cost entirely."
+            },
+            {
+              "quote": "In my opinion, I totally agree that university should be free for every students.",
+              "type": "weakness",
+              "note": "The position is clear, which is good, but 'In my opinion' and 'I agree' say the same thing twice. 'Every' is followed by a singular noun, and 'university education' matches the question more exactly.",
+              "fix": "I completely agree that university education should be free for every student."
+            },
+            {
+              "quote": "the fees is very expensive and many family cannot pay it",
+              "type": "weakness",
+              "note": "'Fees' is plural, so the verb is 'are'. Fees are 'high', not 'expensive' (a product or service is expensive). 'Many' needs a plural noun, and 'it' should be 'them' because it refers to the fees.",
+              "fix": "the fees are very high and many families cannot afford them"
+            },
+            {
+              "quote": "he could not go to university because his parents are farmers",
+              "type": "strength",
+              "note": "A relevant personal example that shows exactly the problem free tuition would solve, followed by its result (working in a factory). It is the best-supported point in the essay. (Earlier in the sentence, 'a very good student' needs the article.)"
+            },
+            {
+              "quote": "This is not fair. Everybody should have same chance to study.",
+              "type": "weakness",
+              "note": "Two short statements placed side by side, with nothing to show how they connect. Explain why it is unfair in one linked sentence. 'Same' needs 'the'.",
+              "fix": "This is unfair, because a student's chance of going to university should depend on ability, not on how much their parents earn."
+            },
+            {
+              "quote": "Also, universities in my country need more modern computers and bigger library, and the teachers salary is very low",
+              "type": "weakness",
+              "note": "Equipment and salaries are about how universities spend money, not about whether students should pay fees, so this sentence drifts away from the question. It also contains a missing article ('a bigger library') and a missing apostrophe ('teachers' salaries').",
+              "fix": "Remove the sentence and use the space to explain the economic point: 'Graduates usually earn more and pay more tax, so over a working life they repay much of what their education cost.'"
+            },
+            {
+              "quote": "However I don't agree because the government is collecting a lot of money from taxes every year",
+              "type": "weakness",
+              "note": "The opposing view is answered with a simple statement, not a reason. A fact that is true every year needs the present simple ('collects'), not the present continuous, and a comma is needed after 'However'.",
+              "fix": "However, I do not accept this argument, because most governments already pay for free schooling until the age of eighteen, and extending it to university is a question of priorities."
+            },
+            {
+              "quote": "the country will be develop",
+              "type": "weakness",
+              "note": "'Will' is followed by the base form of the main verb, so 'be' is not needed. The same form was correct earlier in the essay ('the country will develop faster'), which suggests a slip that careful checking would catch.",
+              "fix": "the country will develop"
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "In many countries the cost of a university degree has risen sharply, and a lot of graduates spend years to pay back their loans. Some people therefore argue that higher education should be completely free. I mostly agree with this view, as long as students who receive free education show that they are working seriously.\n\nThe main argument for free university education is that it gives equal opportunities to everyone. Talented young people from low-income families often decide not to apply, because they are afraid of the debt. If university was free, the decision would depend on their ability instead of their parents' income. For example, in Germany, where most public universities do not charge tuition fees, students from many backgrounds can study subjects such as medicine or engineering. In addition, this is good for the whole society, since the country needs well-trained doctors, engineers and teachers.\n\nAnother advantage is that graduates without debt have more freedom. They can choose a job that they enjoy, even if the salary is not high, and they can start a family or buy a house earlier.\n\nOn the other hand, free education is very costly for governments, and the money must come from taxes, which means ordinary workers who never studied at university pays for others. Moreover, some students may not take their studies seriously if they do not pay anything. Therefore, I think that students should have to pass their exams every year for keeping their free place, and those who fail should pay for repeating the year.\n\nIn conclusion, I agree that university education should be free for all students, because it creates equal chances and helps the country. However, there should be rules to make sure that students do not waste this opportunity.",
+          "comments": {
+            "task": "The writer responds with a clear, qualified position (mostly agree, if students work seriously) and supports it with two relevant advantages. The equal-opportunity argument is the best developed, with a conditional and the example of free tuition in Germany, although the example stays general. The second advantage has no support. The strongest objection, that taxpayers who never studied would pay, is raised and then ignored, and 'free for all students' in the conclusion does not quite match the condition in the introduction.",
+            "coherence": "Ideas are arranged logically: two paragraphs in favour, one presenting objections and the writer's condition, and a conclusion. Progression is clear overall, but cohesive devices are overused and sometimes mechanical: 'In addition', 'Another advantage', 'On the other hand', 'Moreover', 'Therefore' and 'However' each open a sentence or paragraph, and 'Therefore' introduces the rule about exams even though it answers only one of the two objections before it. The third paragraph is too short to stand alone.",
+            "lexical": "The vocabulary is sufficient to discuss the topic with some flexibility, and there are some precise items: 'risen sharply', 'low-income families', 'tuition fees', 'well-trained', 'their free place'. Other choices are vague or slightly unnatural: 'working seriously', 'good for the whole society', 'very costly', and 'equal chances' (for 'equal opportunities', which the writer uses correctly earlier). 'Free' appears seven times; 'without charge' or 'publicly funded' would show more range.",
+            "grammar": "A range of complex structures is used, including a second conditional, defining and non-defining relative clauses and 'even if', and most sentences are accurate. Errors occur in the longer sentences: the verb pattern after 'spend years' ('to pay back' for 'paying back'), agreement with a long subject ('ordinary workers who never studied at university pays') and 'for keeping' instead of an infinitive of purpose. These errors are noticeable but never cause difficulty for the reader. Punctuation is accurate."
+          },
+          "annotations": [
+            {
+              "quote": "a lot of graduates spend years to pay back their loans",
+              "type": "weakness",
+              "note": "The pattern is 'spend time doing something', with an -ing form, not an infinitive. 'Many' is also more suitable than 'a lot of' in a formal essay.",
+              "fix": "many graduates spend years paying back their loans"
+            },
+            {
+              "quote": "I mostly agree with this view, as long as students who receive free education show that they are working seriously.",
+              "type": "strength",
+              "note": "A clear position with a condition, which is a good way to answer 'To what extent'. 'Working seriously' is vague, though: the essay later explains it as passing exams each year, and that exact wording would be better here."
+            },
+            {
+              "quote": "If university was free, the decision would depend on their ability instead of their parents' income.",
+              "type": "strength",
+              "note": "An accurate second conditional that states the central argument precisely, through a clear contrast between ability and income. ('Were' is more formal, but 'was' is acceptable.)"
+            },
+            {
+              "quote": "In addition, this is good for the whole society",
+              "type": "weakness",
+              "note": "'In addition' is added automatically, and 'good for the whole society' is vague. A precise phrase and a link to the previous idea would raise both Coherence and Lexical Resource.",
+              "fix": "This also benefits society as a whole, since the country needs well-trained doctors, engineers and teachers from every background."
+            },
+            {
+              "quote": "Another advantage is that graduates without debt have more freedom.",
+              "type": "weakness",
+              "note": "This paragraph has two sentences and no example, so the idea is listed rather than developed. Either support it or join it to the previous paragraph.",
+              "fix": "Add an example: 'A newly qualified nurse with no loans to repay, for instance, can accept a lower-paid post in a rural clinic where she is badly needed.'"
+            },
+            {
+              "quote": "which means ordinary workers who never studied at university pays for others",
+              "type": "weakness",
+              "note": "The subject is 'workers', so the verb is 'pay'; the relative clause in between hides the subject. This is also the strongest argument against the writer's view, and the essay never answers it.",
+              "fix": "which means that ordinary workers who never went to university pay for others. However, these workers also depend on the doctors and teachers that universities train."
+            },
+            {
+              "quote": "students should have to pass their exams every year for keeping their free place",
+              "type": "weakness",
+              "note": "Purpose is expressed with 'to' + infinitive, not 'for' + -ing. The idea itself is good: it turns the condition in the introduction into a concrete rule.",
+              "fix": "students should have to pass their exams every year to keep their free place"
+            },
+            {
+              "quote": "I agree that university education should be free for all students",
+              "type": "weakness",
+              "note": "The introduction said 'I mostly agree' and the essay says students who fail should pay, but the conclusion says 'free for all'. Keep the position exactly the same from beginning to end.",
+              "fix": "I mostly agree that university education should be free, provided that students pass their exams each year."
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Few would argue that talented school leavers should be kept out of university by the price of a degree. Whether the solution is to make higher education free for everyone, however, is a different question, and on this point I largely disagree.\n\nThe appeal of free tuition is easy to understand. A student who knows that a degree will leave her with a large debt may decide not to apply, especially if no one in her family has studied before. Removing fees removes that fear, and society gains doctors, engineers and teachers who might otherwise have been lost.\n\nThe difficulty is that 'free' never really means free; it means paid for by taxpayers. Many of them did not go to university, and some earn considerably less than the graduates whose education they would be funding. Since a degree typically raises a person's lifetime earnings, asking a refuse collector to subsidise a future lawyer seems hard to justify. There is a practical cost as well. When governments carry the entire bill, universities may be forced to limit number of places or let class sizes grow, so the students who do get in may receive a poorer education.\n\nA fairer system would target support where it is needed. Students from low-income households could have their fees paid in full, while others would repay theirs only once their salary passed a certain level. A graduate who chose a modestly paid career, such as nursing, would therefore repay little or nothing, whereas a high earner would return the full cost to the system that made their success possible.\n\nIn short, the aim of free tuition is admirable, but a blanket policy is not the best way to achieve it. Help should depend on need, not be given to everyone regardless of means.",
+          "comments": {
+            "task": "The writer presents a fully developed, clearly qualified position: the aim of free tuition is right, but a universal policy is not. The opposing case is given fairly before it is challenged, and the counter-arguments (taxpayers who did not study funding higher earners, and pressure on places) are relevant and extended. A concrete alternative is proposed and illustrated with a nurse and a high earner. Only the point about pressure on places lacks a specific example, which keeps the essay at band 8.",
+            "coherence": "The argument is skilfully sequenced: the case for free tuition, two objections, an alternative and a conclusion that restates the position precisely. Each paragraph has a clear central idea, signalled by its opening sentence ('The appeal of free tuition is easy to understand', 'The difficulty is that ...'). Linking is varied and unobtrusive ('however', 'as well', 'therefore', 'whereas'), and reference ties sentences together ('that fear', 'Many of them', 'theirs'). The reader never has to work to follow the logic.",
+            "lexical": "The vocabulary is wide, natural and precise: 'school leavers', 'lifetime earnings', 'subsidise', 'carry the entire bill', 'target support', 'a modestly paid career', 'a blanket policy', 'regardless of means'. The writer handles shades of meaning well, for example by putting 'free' in quotation marks to question the word itself. Collocations are accurate throughout, and there is no inflated or memorised language. Spelling is error-free.",
+            "grammar": "A wide range of structures is used with full flexibility and control: a noun clause as subject ('Whether the solution is ...'), a perfect modal ('might otherwise have been lost'), a relative clause with 'whose', a semicolon to balance two clauses, and 'whereas' to contrast two outcomes. Hypothetical 'would' is used consistently in the proposal paragraph. The only slip is a missing article ('limit number of places'), which is rare and does not affect meaning."
+          },
+          "annotations": [
+            {
+              "quote": "Whether the solution is to make higher education free for everyone, however, is a different question, and on this point I largely disagree.",
+              "type": "strength",
+              "note": "The introduction separates the goal (no talented student kept out by cost) from the method (free tuition for all) and states the extent of disagreement precisely. This is exactly what 'To what extent' invites."
+            },
+            {
+              "quote": "Removing fees removes that fear",
+              "type": "strength",
+              "note": "The opposing view is presented fairly and concisely before it is challenged. 'That fear' refers back to the student in the previous sentence, linking the ideas without a connector."
+            },
+            {
+              "quote": "'free' never really means free; it means paid for by taxpayers",
+              "type": "strength",
+              "note": "The central objection in one sharp sentence. Quotation marks around the first 'free' question the word itself, and the semicolon balances the claim and its correction."
+            },
+            {
+              "quote": "asking a refuse collector to subsidise a future lawyer seems hard to justify",
+              "type": "strength",
+              "note": "An abstract point about fairness is made concrete with two contrasting jobs, and 'seems hard to justify' keeps the claim measured. Compare the 6.5 essay, which raises the same objection and then leaves it."
+            },
+            {
+              "quote": "There is a practical cost as well.",
+              "type": "weakness",
+              "note": "The point that follows is sound but general, with no example, so it is less fully supported than the rest of the essay. This small unevenness is what separates band 8 from band 9.",
+              "fix": "Add a concrete case after the point: 'A popular course with three hundred applicants might be able to fund only a hundred places.'"
+            },
+            {
+              "quote": "universities may be forced to limit number of places",
+              "type": "weakness",
+              "note": "A rare slip: 'number' is a singular countable noun here and needs 'the'. One isolated error does not affect a band 8 for grammar.",
+              "fix": "universities may be forced to limit the number of places"
+            },
+            {
+              "quote": "while others would repay theirs only once their salary passed a certain level",
+              "type": "strength",
+              "note": "The writer does not simply reject the proposal but offers a precise alternative. 'Theirs' avoids repeating 'their fees', and the next sentence shows how the system would work for two different graduates."
+            },
+            {
+              "quote": "Help should depend on need, not be given to everyone regardless of means.",
+              "type": "strength",
+              "note": "The final sentence states the position in its most exact form and matches the introduction. 'Regardless of means' is a precise, formal phrase for 'whatever their income'."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: cut the memorised opening and go straight to the issue. 'Education is the key of success in life' could begin any essay; the 6.5 essay begins with the specific problem in the question (graduates paying back loans for years) and gives a clear position by its third sentence.",
+        "5.5 to 6.5: keep every sentence on the question. Computers, libraries and teachers' salaries are about university budgets, not about whether students should pay. Before you add a point, ask: does this help to show that university should, or should not, be free?",
+        "5.5 to 6.5: fix the agreement, tense and article errors that appear in almost every sentence: 'the fees are', 'the economy becomes', 'the government collects every year', 'a very good student', 'the same chance'. A few minutes spent checking verbs and nouns will raise the Grammar score more than trying a new structure.",
+        "6.5 to 8: answer the strongest objection, not the easiest one. The 6.5 essay raises the taxpayer argument and then discusses only students who do not work hard; the band 8 essay puts the taxpayer argument at the centre of its reasoning ('asking a refuse collector to subsidise a future lawyer') and then proposes an alternative.",
+        "6.5 to 8: keep the position exact from the first paragraph to the last. 'I mostly agree' and 'free for all students' contradict each other; the band 8 essay says 'I largely disagree' and ends with 'Help should depend on need'. Note that the band rises because of how the view is argued, not because the writer chose the other side."
+      ]
+    },
+    {
+      "id": "bs-03-3",
+      "task": "letter",
+      "topic": "work",
+      "title": "Semi-formal letter: asking your manager to change your working hours",
+      "prompt": "You work full-time for a company. Recently there has been a change in your personal circumstances, and you would now like to change your working hours.\n\nWrite a letter to your manager. In your letter\n\n- explain why you would like to change your working hours\n- say what new working hours you would like\n- explain how you will make sure that your work is not affected\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear ............,",
+      "samples": [
+        {
+          "band": 5.5,
+          "text": "Dear Manager,\n\nI am writing this letter for ask you about change my working hours. As you know I am working in the sales department since four years.\n\nLast month my father had a operation on his back and now he cannot walk well. My mother is old too, so every morning I must help him to wash and dress and also take him to the hospital two times a week. Because of this I am always late to the office and I feel very bad about it.\n\nSo I want to start my work at 10 o'clock and finish at 7 o'clock, not 8:30 to 5:30 like now. I think this is not a big problem for the company.\n\nI promise you my work will not be affected. I will work hard and finish all my task on time. Also if there is important meeting in the morning I can try to come.\n\nI hope you will accept my request because it is very important for me and my family. Please reply me soon.\n\nYours faithfully,\nNguyen Van Thanh",
+          "comments": {
+            "task": "The purpose is clear and all three bullet points are addressed, but not equally. The reason is well covered with relevant detail (the father's operation, morning care and hospital visits), and the new hours are stated. The third bullet is the weakest: 'I will work hard' and 'I can try to come' are promises, not a plan. The tone is inconsistent: 'Dear Manager' and 'Yours faithfully' are too impersonal for someone you work with, while 'I want', 'I feel very bad' and 'Please reply me soon' sound too direct.",
+            "coherence": "The letter follows a logical order (purpose, reason, new hours, how work will be covered, closing request), and each paragraph broadly matches a bullet point. Linking within paragraphs is limited to 'and', 'so', 'also' and 'Because of this', and two sentences begin with 'So' and 'Also', which sounds like speech. The third paragraph is very short and the fourth depends on vague promises, so the second half of the letter is less clearly developed than the first.",
+            "lexical": "The vocabulary is enough to explain the situation, and some items are suitable ('operation on his back', 'sales department'). Overall, though, the range is basic and conversational: 'feel very bad', 'not a big problem', 'work hard', 'very important for me'. There is little of the language expected in a request to a manager, such as 'arrangement', 'cover' or 'available'. Some word choices are unnatural ('late to the office', 'two times a week').",
+            "grammar": "Simple sentences are mostly controlled, and there are some complex ones with 'because', 'so' and 'if'. About half of the sentences are accurate, but errors are frequent in the rest: the present continuous with 'since' ('I am working ... since four years'), verb patterns ('for ask you about change', 'Please reply me'), articles ('a operation', 'important meeting') and plurals ('all my task'). 'I think this is not' places the negative unnaturally. The message is clear despite these errors."
+          },
+          "annotations": [
+            {
+              "quote": "Dear Manager,",
+              "type": "weakness",
+              "note": "You know your manager's name, so use it. 'Dear Manager' sounds like a letter to a stranger and sets the wrong tone for a semi-formal letter from an employee.",
+              "fix": "Dear Mrs Okafor,"
+            },
+            {
+              "quote": "I am writing this letter for ask you about change my working hours.",
+              "type": "weakness",
+              "note": "Purpose is expressed with 'to' + infinitive, and after a preposition such as 'about' the verb takes -ing. A polite indirect question also makes the request sound less like a demand.",
+              "fix": "I am writing to ask whether it would be possible to change my working hours."
+            },
+            {
+              "quote": "I am working in the sales department since four years",
+              "type": "weakness",
+              "note": "For a situation that started in the past and continues now, use the present perfect. 'Since' is used with a point in time; a period of time takes 'for'.",
+              "fix": "I have been working in the sales department for four years"
+            },
+            {
+              "quote": "every morning I must help him to wash and dress and also take him to the hospital two times a week",
+              "type": "strength",
+              "note": "A specific, relevant reason that fully answers the first bullet point and explains why the mornings are the problem. ('Twice a week' is more natural than 'two times a week'.)"
+            },
+            {
+              "quote": "So I want to start my work at 10 o'clock and finish at 7 o'clock",
+              "type": "weakness",
+              "note": "The new hours are clear, which answers the second bullet, but 'I want' sounds like a demand. To a manager, make it a request. 'Start work' needs no 'my'.",
+              "fix": "I would like to ask if I could start work at 10.00 and finish at 19.00, instead of my current hours of 8.30 to 17.30."
+            },
+            {
+              "quote": "I think this is not a big problem for the company.",
+              "type": "weakness",
+              "note": "It is for the manager to decide whether the change is a problem, so this sounds presumptuous. In English the negative usually goes with 'think': 'I don't think this is ...'.",
+              "fix": "I hope that this change would not cause too much difficulty for the team."
+            },
+            {
+              "quote": "Also if there is important meeting in the morning I can try to come.",
+              "type": "weakness",
+              "note": "The third bullet asks how you will make sure your work is not affected, and 'I can try' is not a plan. Give concrete arrangements. 'Meeting' is countable and needs 'an'.",
+              "fix": "If an important meeting is arranged for the morning, I will make sure that I attend, and I can answer customer emails from home before I come in."
+            },
+            {
+              "quote": "Yours faithfully,",
+              "type": "weakness",
+              "note": "'Yours faithfully' is for letters to someone whose name you do not know. A letter to your own manager, opened with their name, closes with 'Kind regards' or 'Yours sincerely'.",
+              "fix": "Kind regards,"
+            }
+          ]
+        },
+        {
+          "band": 6.5,
+          "text": "Dear Mr Albrecht,\n\nI am writing to ask if it would be possible to change my working hours on two days a week from next month.\n\nI have recently enrolled on a part-time accounting course at Westfield College, which I hope will be useful for my role in the finance team. The classes start at 5.30 on Tuesday and Thursday evenings, so with my current hours of 9.00 to 5.30 I cannot get there on time.\n\nTherefore, I would like to start at 7.30 and finish at 4.00 on those two days. My hours on the other days would stay the same, so the total hours I work each week will not change.\n\nMoreover, I will make sure that my work is not affected. Firstly, I will update the payment records before I leave. In addition, my colleague Anna has kindly agreed to take my phone calls after 4.00, and I will check emails on the train in case there will be anything urgent.\n\nI know this is a bit of a big ask, but I would be grateful if you could consider it. I am happy to discuss about it whenever is convenient for you.\n\nKind regards,\nJoanna Kowalska",
+          "comments": {
+            "task": "All three bullet points are covered. The reason is explained clearly, the new hours are exact and limited to two days, and the third bullet is answered with practical measures (updating the payment records, a colleague taking calls, checking emails). The purpose is clear from the first sentence and the tone is mostly suitable for a manager. It slips at the end, where 'a bit of a big ask' is too colloquial, and checking emails 'on the train' is a weaker promise than the rest.",
+            "coherence": "The letter is well organised, with one paragraph for each bullet point and a short closing paragraph, and the information is easy to follow. Linking, however, is mechanical: 'Therefore', 'Moreover', 'Firstly' and 'In addition' come in quick succession, and 'Moreover' opens a paragraph that does not add to the one before it. These essay-style connectors sound stiff in a letter. Reference is handled well ('those two days', 'consider it').",
+            "lexical": "The vocabulary is appropriate and reasonably precise for a request at work: 'enrolled on a part-time accounting course', 'current hours', 'finance team', 'kindly agreed', 'consider it'. Some phrases are less natural ('the total hours I work'), and 'a bit of a big ask' is a conversational idiom that does not suit a semi-formal letter to a manager. 'Hours' appears four times in the first three paragraphs. Spelling is accurate.",
+            "grammar": "A good mix of structures is used, including a relative clause, an indirect question ('ask if it would be possible'), and 'in case' and 'before' clauses, and most sentences are error-free. Errors occur in the more complex sentences: 'would' and 'will' are mixed in the same hypothetical statement, 'in case' is followed by 'will', and 'discuss' is wrongly followed by 'about'. These slips do not affect understanding."
+          },
+          "annotations": [
+            {
+              "quote": "I am writing to ask if it would be possible to change my working hours on two days a week",
+              "type": "strength",
+              "note": "The purpose is in the first sentence, phrased as a polite indirect question, and it already tells the manager the scale of the change (two days a week)."
+            },
+            {
+              "quote": "which I hope will be useful for my role in the finance team",
+              "type": "strength",
+              "note": "A personal reason is linked to the company's interest, which makes the request easier to accept. 'I hope' is placed correctly inside the relative clause."
+            },
+            {
+              "quote": "Therefore, I would like to start at 7.30",
+              "type": "weakness",
+              "note": "'Therefore' at the start of a paragraph reads like an essay. In a letter, the linking word sits more naturally in mid-position, or can be left out altogether.",
+              "fix": "I would therefore like to start at 7.30"
+            },
+            {
+              "quote": "My hours on the other days would stay the same, so the total hours I work each week will not change.",
+              "type": "weakness",
+              "note": "The writer is describing an arrangement that has not been agreed yet, so both verbs should be 'would'. Mixing 'would' and 'will' in one sentence is a typical slip at this level.",
+              "fix": "My hours on the other days would stay the same, so the total number of hours I work each week would not change."
+            },
+            {
+              "quote": "Moreover, I will make sure that my work is not affected.",
+              "type": "weakness",
+              "note": "'Moreover' adds a further point of the same kind, but this paragraph begins a new topic. The sentence also repeats the wording of the bullet point instead of leading into the arrangements.",
+              "fix": "To make sure that the change does not affect my work, I have already made some arrangements."
+            },
+            {
+              "quote": "my colleague Anna has kindly agreed to take my phone calls after 4.00",
+              "type": "strength",
+              "note": "A concrete arrangement that answers the third bullet with a fact, not a promise. It shows the manager that the writer has already solved part of the problem."
+            },
+            {
+              "quote": "in case there will be anything urgent",
+              "type": "weakness",
+              "note": "After 'in case', use a present tense to refer to the future, not 'will'.",
+              "fix": "in case anything urgent comes up"
+            },
+            {
+              "quote": "I know this is a bit of a big ask",
+              "type": "weakness",
+              "note": "A colloquial idiom that you might use with a friend. With a manager, acknowledge the request in neutral words to keep the tone consistent.",
+              "fix": "I appreciate that this would require some flexibility on your part"
+            },
+            {
+              "quote": "I am happy to discuss about it",
+              "type": "weakness",
+              "note": "'Discuss' takes a direct object, so 'about' is not needed. This is one of the most common verb-pattern errors in letters.",
+              "fix": "I would be happy to discuss it"
+            }
+          ]
+        },
+        {
+          "band": 8,
+          "text": "Dear Ms Lindqvist,\n\nI am writing to ask whether I could adjust my working hours from the beginning of September.\n\nMy daughter starts primary school that month, and as my partner works shifts, I will be the one collecting her at 4.00 on most afternoons. With my current hours of 9.00 to 5.00, this would be impossible.\n\nI would therefore like to propose starting at 7.30 and finishing at 3.30, Monday to Friday. My weekly hours would remain exactly the same, and I am happy to stay late on the rare occasions when an urgent order requires it, provided I am given a day's notice.\n\nI am confident that the change would not effect my work, and it may even help. Because several of our suppliers are a few hours ahead of us, an earlier start would allow me to deal with their queries during their working day. Before leaving each afternoon, I would also send Marco an update on any open orders, so that customers who call late in the day are not kept waiting.\n\nPerhaps we could try this for an initial three months and then review it together?\n\nKind regards,\nDaniel Mensah",
+          "comments": {
+            "task": "All three bullet points are fully covered and extended. The reason is specific and convincing (a daughter starting school, a partner who works shifts, a 4.00 collection time), the new hours are exact, and the third bullet goes beyond reassurance: the writer shows how an earlier start could help with suppliers' queries and how a colleague will be kept informed. The tone is consistently polite and cooperative, ending with a trial period rather than a demand. 'Provided I am given a day's notice' is very slightly firm.",
+            "coherence": "Information is sequenced logically, with one clear purpose for each paragraph: request, reason, proposed hours, effect on work, next step. Cohesion is natural and unobtrusive: 'that month', 'this would be impossible', 'therefore' in mid-position, 'it may even help' leading into the supplier example, and 'also' to add the handover. There are no mechanical linkers, and the one-sentence closing paragraph is appropriate for a letter.",
+            "lexical": "The vocabulary is precise and suits a semi-formal request at work: 'adjust my working hours', 'works shifts', 'propose', 'remain exactly the same', 'deal with their queries', 'open orders', 'an initial three months'. The writer chooses words that sound cooperative rather than demanding. The only slip is the confusion of 'effect' and 'affect', a common error even among proficient writers.",
+            "grammar": "A wide range of structures is used accurately and flexibly: the present simple for a scheduled future event ('starts primary school that month'), 'would' for the proposed arrangement, 'propose' + -ing, 'provided' and 'so that' clauses, and a question used as a polite suggestion. Tenses are consistent throughout, and punctuation is accurate. The sentences are error-free apart from the word-choice slip noted under Lexical Resource."
+          },
+          "annotations": [
+            {
+              "quote": "I am writing to ask whether I could adjust my working hours from the beginning of September.",
+              "type": "strength",
+              "note": "Purpose and timing in one short, polite sentence. 'Adjust' suggests a small change, which is a tactful way to open a request."
+            },
+            {
+              "quote": "as my partner works shifts, I will be the one collecting her at 4.00 on most afternoons",
+              "type": "strength",
+              "note": "The reason is specific and answers the question a manager would ask next (why can no one else do it?). Exact times make the request easy to judge."
+            },
+            {
+              "quote": "I would therefore like to propose starting at 7.30 and finishing at 3.30, Monday to Friday.",
+              "type": "strength",
+              "note": "Exact new hours, the correct pattern 'propose' + -ing, and 'therefore' in mid-position, where it links the request to the reason without sounding like an essay."
+            },
+            {
+              "quote": "provided I am given a day's notice",
+              "type": "weakness",
+              "note": "Not an error, but attaching a condition to an offer of flexibility can sound slightly grudging. A softer phrase gives the same information and keeps the goodwill the rest of the letter builds.",
+              "fix": "as long as I have a little notice to arrange for someone to collect my daughter"
+            },
+            {
+              "quote": "the change would not effect my work",
+              "type": "weakness",
+              "note": "A rare slip. 'Affect' is the verb (to have an influence on); 'effect' is normally a noun. One error like this does not affect the band.",
+              "fix": "the change would not affect my work"
+            },
+            {
+              "quote": "an earlier start would allow me to deal with their queries during their working day",
+              "type": "strength",
+              "note": "The writer turns the request into a benefit for the company. This goes beyond the third bullet, showing not only that work will not suffer but that it may improve."
+            },
+            {
+              "quote": "so that customers who call late in the day are not kept waiting",
+              "type": "strength",
+              "note": "A practical handover arrangement with its purpose stated. The passive 'are not kept waiting' keeps the focus on the customer, which is what a manager cares about."
+            },
+            {
+              "quote": "Perhaps we could try this for an initial three months and then review it together?",
+              "type": "strength",
+              "note": "A cooperative closing suggestion that makes it easy for the manager to say yes. A question with 'Perhaps we could' is polite without being weak."
+            }
+          ]
+        }
+      ],
+      "takeaways": [
+        "5.5 to 6.5: address your manager as you would in real life. You know their name, so write 'Dear Mr Albrecht' and close with 'Kind regards'. 'Dear Manager ... Yours faithfully' sounds like a letter to a stranger and damages the tone from the first line.",
+        "5.5 to 6.5: turn promises into arrangements. 'I will work hard' and 'I can try to come' do not answer the third bullet; the 6.5 letter names specific steps (updating the payment records, a colleague taking calls), which is what 'explain how' requires.",
+        "5.5 to 6.5: make requests, not statements of what you want. Replace 'I want to start ...' and 'Please reply me soon' with 'I would like to ask if ...' and 'I would be very grateful if you could consider ...'. Check the tense after 'since' and 'for': 'I have been working here for four years'.",
+        "6.5 to 8: remove essay linkers and colloquial idioms. 'Therefore', 'Moreover', 'Firstly' and 'In addition' make a short letter sound mechanical, and 'a bit of a big ask' is too casual; the band 8 letter links with reference ('that month', 'this would be impossible') and keeps a polite, even tone.",
+        "6.5 to 8: show the benefit to the reader, not only the cost to you. The band 8 letter explains that an earlier start would help with suppliers who are a few hours ahead, and offers a three-month trial. A manager is more likely to agree to a request that solves a problem as well as creating one."
+      ]
+    }
+  ]
+}

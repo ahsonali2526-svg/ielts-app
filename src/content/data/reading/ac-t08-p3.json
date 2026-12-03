@@ -1,0 +1,206 @@
+{
+  "kind": "reading",
+  "id": "ac-t08-p3",
+  "module": "academic",
+  "test": 8,
+  "part": 3,
+  "title": "Paying Attention",
+  "blurb": "Is attention really the money of the digital age? The writer argues that the comparison explains why so much online is free, but hides how often our attention is taken rather than spent.",
+  "topic": "media",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Paying Attention",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "English speakers 'pay' attention, as though it were money handed over a counter. Other languages picture the transaction differently: in Spanish, and often in French, attention is lent rather than paid, while German speakers can present it as a gift. Over the past two decades, however, the English version has come to be taken almost literally: attention, we are now told, is the real currency of the digital economy, and the companies that gather the most of it are, in effect, its central banks. The claim is rarely examined. My argument is that it is half right, and that the half which is wrong matters more than the half which is right."
+        },
+        {
+          "label": "B",
+          "text": "The idea has a respectable ancestry. In 1971 the economist Herbert Simon observed that information consumes the attention of those who receive it, so that a wealth of the one must produce a poverty of the other. Simon had in mind organisations whose decision-makers were buried in reports, but his point has only grown sharper since. The business model is older still. When the New York Sun appeared in 1833 at a price of one cent, at a time when most of its rivals charged six, its owner was, in a sense, selling not newspapers to readers but readers to advertisers. Commercial radio and television refined the arrangement, and today's free search engines and social networks have perfected it."
+        },
+        {
+          "label": "C",
+          "text": "On one point the metaphor is plainly correct: attention is scarce, and its supply cannot be expanded. Each of us has the same sixteen or so waking hours a day, whereas the material competing for them grows without obvious limit; on a single large video platform, several hundred hours of footage are uploaded every minute. Under these conditions it is unsurprising that so much is offered without charge. A service that asks for money must persuade people to part with something they can earn more of; a service that asks only for time is bidding for something nobody can replace. To that extent, the metaphor reminds us that what feels free is nonetheless being paid for."
+        },
+        {
+          "label": "D",
+          "text": "The trouble begins when the comparison is pushed further. Money is valuable precisely because any one unit of it is as good as any other: a euro earned on Monday buys the same loaf as one earned on Friday, and it can be saved, borrowed or pooled. Attention has none of these properties. It cannot be stored during a quiet weekend for use in a hectic week, nor handed to someone who is short of it, and a minute of absorbed reading is not remotely equivalent to a minute of glancing at a phone on a crowded train. Yet the market treats every minute as if it were the same. Advertising is commonly priced per thousand 'impressions', and under one widely used industry standard, a display advertisement counts as seen if half of it appears on a screen for a single second. What is traded, in other words, is not attention at all but a crude measure of exposure."
+        },
+        {
+          "label": "E",
+          "text": "A second difficulty concerns consent. In an ordinary exchange, the price is agreed before anything changes hands. Attention, by contrast, is frequently taken before it is offered. A sound, a vibration or a sudden movement at the edge of our vision is registered by the brain before we have decided whether it deserves our interest. The reflex probably served our ancestors well when the movement was a predator; it is now triggered many times a day by notifications designed for that purpose. When the behavioural economist Amara Nwosu logged the phone use of 640 volunteers in Lagos and Manchester for a month in 2021, she found that almost two-thirds of the occasions on which they picked up their devices followed an alert rather than any prior intention. To call such moments spending seems strained; 'levied' would be nearer the mark."
+        },
+        {
+          "label": "F",
+          "text": "Defenders of the industry reply that users are getting a fair deal. The media economist Tomasz Wierzbicki points to surveys in which people say they would need to be paid substantial sums, often more than 40 dollars a month, to give up a free service they use daily. If the exchange were exploitative, he argues, it would hardly be valued so highly. The finding is genuine enough, but it proves less than it appears to. People also value habits they would like to break, and when Nwosu's volunteers rated each day's sessions, they described fewer than a third of them as time well spent. A market that measures success in seconds captured will, quite rationally, produce more of whatever captures seconds, whether or not anyone is glad afterwards to have given them."
+        },
+        {
+          "label": "G",
+          "text": "The currency metaphor has one further cost: it quietly assigns responsibility. If attention is money, whoever runs short of it has simply overspent, and the remedy is self-discipline: screen-time limits, 'digital detox' weekends, apps that reward us for leaving our phones alone. I would not dismiss such measures, but they treat a problem built into the design of products as though it were a weakness of character. Here, perhaps, the languages in which attention is lent offer the better image. A loan, unlike a payment, implies an expectation of return: whoever borrows our attention ought to give back something of comparable worth. It would be naive to imagine that a change of vocabulary could reform an industry. Yet the metaphors we live by shape the rules we write, and an economy that regarded attention as borrowed rather than spent might at least begin to ask what borrowers owe."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "People whose languages describe attention as something lent tend to use their attention more carefully than English speakers.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph A says that in Spanish, and often in French, attention 'is lent rather than paid', and paragraph G suggests these languages 'offer the better image'. However, the writer only compares the expressions themselves. Nothing is said about how speakers of those languages actually behave, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 2,
+          "prompt": "The writer considers the weaknesses of the idea that attention is a currency to be more important than its strengths.",
+          "answer": ["YES"],
+          "explanation": "At the end of paragraph A the writer sets out the argument of the whole passage. 'The half which is wrong' is paraphrased by 'the weaknesses', 'the half which is right' by 'its strengths', and 'matters more' by 'more important'. This is clearly the writer's own view, so the answer is YES.",
+          "evidence": "My argument is that it is half right, and that the half which is wrong matters more than the half which is right."
+        },
+        {
+          "n": 3,
+          "prompt": "Simon's observation is less relevant now than it was when he first made it.",
+          "answer": ["NO"],
+          "explanation": "In paragraph B the writer admits that Simon was thinking about organisations and their reports, but then adds that 'his point has only grown sharper since', which means it has become more relevant, not less. Do not be misled by the narrow original context: the word 'but' introduces the writer's real view, and it contradicts the statement. The answer is NO.",
+          "evidence": "Simon had in mind organisations whose decision-makers were buried in reports, but his point has only grown sharper since."
+        },
+        {
+          "n": 4,
+          "prompt": "The low price of the New York Sun eventually forced most of its competitors to close.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph B gives the Sun's price (one cent) and the usual price of its rivals (six cents), and explains that the paper really earned its money from advertisers. The passage never says what happened to the rival newspapers afterwards, so it is impossible to know what the writer thinks about this. The answer is NOT GIVEN."
+        },
+        {
+          "n": 5,
+          "prompt": "It is understandable that a great deal of online material costs its users nothing.",
+          "answer": ["YES"],
+          "explanation": "In paragraph C the writer explains that attention is limited while content keeps growing, and concludes that 'it is unsurprising that so much is offered without charge'. 'Understandable' paraphrases 'unsurprising', and 'costs its users nothing' paraphrases 'offered without charge'. The answer is YES.",
+          "evidence": "Under these conditions it is unsurprising that so much is offered without charge."
+        },
+        {
+          "n": 6,
+          "prompt": "Services that ask to be paid in money are competing for something that is harder to replace than time.",
+          "answer": ["NO"],
+          "explanation": "Paragraph C contrasts the two kinds of service. Money is 'something they can earn more of', whereas time is 'something nobody can replace'. The statement reverses this by claiming that money is the harder of the two to replace, so it contradicts the writer and the answer is NO.",
+          "evidence": "A service that asks for money must persuade people to part with something they can earn more of; a service that asks only for time is bidding for something nobody can replace."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "What does the writer say about the way the brain reacts to a sudden sound or movement?",
+          "choices": [
+            "It has become more sensitive as notifications have grown more common.",
+            "It takes place before we have consciously chosen to pay attention.",
+            "It is weaker in people who are used to receiving frequent alerts.",
+            "It first developed as a way of helping our ancestors to find food."
+          ],
+          "answer": ["B"],
+          "explanation": "Paragraph E says that such signals are 'registered by the brain before we have decided whether it deserves our interest', which B paraphrases. The writer says notifications trigger the reflex 'many times a day' but never claims that it has become stronger (A) or weaker (C). D is a trap: the reflex is linked to noticing a predator, not to finding food.",
+          "evidence": "A sound, a vibration or a sudden movement at the edge of our vision is registered by the brain before we have decided whether it deserves our interest."
+        },
+        {
+          "n": 8,
+          "prompt": "Why does the writer refer to Nwosu's study of phone use?",
+          "choices": [
+            "to compare the phone habits of people in two very different cities",
+            "to show that alerts are less effective than their designers assume",
+            "to support the claim that much of our attention is taken without our consent",
+            "to suggest that people check their phones more often than they realise"
+          ],
+          "answer": ["C"],
+          "explanation": "Paragraph E opens with 'A second difficulty concerns consent' and argues that attention 'is frequently taken before it is offered'. Nwosu's finding that almost two-thirds of pick-ups followed an alert 'rather than any prior intention' supports this, which is why the writer prefers 'levied' to 'spending'. The study took place in Lagos and Manchester, but the cities are not compared (A); the finding suggests that alerts work very well, not badly (B); and nothing is said about people underestimating their phone use (D).",
+          "evidence": "she found that almost two-thirds of the occasions on which they picked up their devices followed an alert rather than any prior intention"
+        },
+        {
+          "n": 9,
+          "prompt": "What is the writer's response to Wierzbicki's argument?",
+          "choices": [
+            "His evidence is reliable, but it does not support his conclusion as strongly as he believes.",
+            "The surveys he relies on probably exaggerate how much people value free services.",
+            "Most users would in fact prefer to pay for online services with money.",
+            "His argument is true of some kinds of online service but not of others."
+          ],
+          "answer": ["A"],
+          "explanation": "In paragraph F the writer accepts that 'The finding is genuine enough' but adds that 'it proves less than it appears to', which is what A says. B is wrong because the writer does not doubt the surveys themselves; the point is that people also value habits they would like to break. C and D are never suggested.",
+          "evidence": "The finding is genuine enough, but it proves less than it appears to."
+        },
+        {
+          "n": 10,
+          "prompt": "What is the writer's main point in the final paragraph?",
+          "choices": [
+            "Individuals need to take more responsibility for the way they spend their time.",
+            "Measures such as limits on screen time are of little real value.",
+            "A change in vocabulary would be enough to reform the technology industry.",
+            "Seeing attention as a loan might raise questions about what companies owe users."
+          ],
+          "answer": ["D"],
+          "explanation": "The paragraph ends by suggesting that an economy that saw attention 'as borrowed rather than spent might at least begin to ask what borrowers owe', and the borrowers are the companies that take our attention. A is the view the writer criticises, B is contradicted by 'I would not dismiss such measures', and C is the opposite of 'It would be naive to imagine that a change of vocabulary could reform an industry'.",
+          "evidence": "an economy that regarded attention as borrowed rather than spent might at least begin to ask what borrowers owe"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-H, below.",
+      "options": [
+        { "key": "A", "text": "busy" },
+        { "key": "B", "text": "calm" },
+        { "key": "C", "text": "consent" },
+        { "key": "D", "text": "interchangeable" },
+        { "key": "E", "text": "price" },
+        { "key": "F", "text": "quality" },
+        { "key": "G", "text": "scarce" },
+        { "key": "H", "text": "visibility" }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "Why attention is not like money",
+        "text": "Money is useful partly because its units are [[11]]: a euro earned at the start of the week buys exactly what one earned at the end of it buys. Attention, on the other hand, cannot be saved up during a [[12]] period and used later, and it cannot be given to a person who lacks it. Nor is every minute of attention alike: concentrating on a text and looking at a phone while travelling differ enormously in [[13]]. Advertisers nevertheless pay for 'impressions', and an advertisement may be counted as seen when only half of it is on screen for one second, so what they are really buying is a rough measure of [[14]] rather than attention itself."
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": ["D"],
+          "explanation": "Paragraph D says money is valuable because 'any one unit of it is as good as any other', and the euro example shows that one unit can stand in for another. 'Interchangeable' means exactly this, so the answer is D. 'Scarce' fits the grammar and recalls paragraph C, but there scarcity describes attention, and it does not explain the example after the colon.",
+          "evidence": "Money is valuable precisely because any one unit of it is as good as any other"
+        },
+        {
+          "n": 12,
+          "answer": ["B"],
+          "explanation": "The writer says attention 'cannot be stored during a quiet weekend for use in a hectic week'. A 'calm' period paraphrases 'a quiet weekend', so the answer is B. 'Busy' is the trap: it matches 'hectic week', which is when the stored attention would be used, not when it would be saved.",
+          "evidence": "It cannot be stored during a quiet weekend for use in a hectic week"
+        },
+        {
+          "n": 13,
+          "answer": ["F"],
+          "explanation": "Paragraph D says that 'a minute of absorbed reading is not remotely equivalent to a minute of glancing at a phone'. Both activities last the same length of time, so what differs is how deep or good the attention is: its quality (F). 'Price' is wrong because the writer's complaint is precisely that the market pays the same for both.",
+          "evidence": "a minute of absorbed reading is not remotely equivalent to a minute of glancing at a phone on a crowded train"
+        },
+        {
+          "n": 14,
+          "answer": ["H"],
+          "explanation": "The writer concludes that what is traded 'is not attention at all but a crude measure of exposure', since an advertisement counts as seen if half of it is on screen for a second. Being on screen is a matter of visibility, so H paraphrases 'exposure'. 'Consent' is a word from paragraph E and plays no part in this argument.",
+          "evidence": "What is traded, in other words, is not attention at all but a crude measure of exposure."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "impressions", "meaning": "in advertising, the number of times an advertisement is shown on a screen, whether or not anyone actually looks at it" },
+    { "term": "display advertisement", "meaning": "an advertisement made of pictures or graphics that appears on a website or in an app" },
+    { "term": "levied", "meaning": "collected by an authority, whether people agree or not, in the way that a tax is" }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "kind": "listening",
+  "id": "ls-t03-p2",
+  "test": 3,
+  "part": 2,
+  "title": "A welcome talk for volunteers at Fernbank City Farm",
+  "blurb": "The volunteer coordinator talks newcomers through a plan of the farm, then explains the rules on clothing, hygiene and what happens to the food.",
+  "topic": "food",
+  "scenario": "You will hear the volunteer coordinator at a city farm welcoming a group of new volunteers and telling them about the site and its rules.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Leon Oyelaran",
+      "role": "Volunteer coordinator at the city farm",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everybody, and thank you for giving up your Saturday. I'm Leon, the volunteer coordinator here at Fernbank City Farm. We're a working farm on about a hectare of land, and nearly everything we produce, the vegetables, the fruit, the eggs, is sold in our shop or goes out in our weekly veg boxes. None of that would happen without volunteers, so you're very welcome."
+    },
+    {
+      "speaker": "A",
+      "text": "What I'd like to do this morning is show you where things are on the plan you've each been given, and then run through a few rules. So, we're standing just inside the main gate, with Tannery Lane behind us. That's the farm shop on our right and the goat paddock on our left. The main track goes straight ahead, north, up to the barn, and about halfway along it, Bramble Walk turns off to the right and runs east across the site."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, first of all, the tool store, because whatever job you're given, that's where you'll begin. Walk straight up the main track and ignore the turning for Bramble Walk. Just after it, there's a building on your left. That one's the feed store, and it's kept locked. Keep going, and the tool store is the next one along, the last building on the left before you reach the barn."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the polytunnels, where we raise salad leaves, tomatoes and chillies. For those, you turn right onto Bramble Walk. The first plot on your left is our outdoor vegetable beds, and people often assume the tunnels must be there too. Well, they're not. Carry on past the orchard, and the polytunnels are in the corner beyond it, the north-east corner of the farm. It was the only space big enough for three of them, you see."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the hens. Collecting the eggs is usually the first job of the day. From the main track, follow Bramble Walk until you've passed the pond, which is on your right. The hen house is the very next building on that side, right on the eastern edge of the pond. Until last spring, the hens lived in the building at the far end of the path, but the flock outgrew it, so that one's only used for storing straw now."
+    },
+    {
+      "speaker": "A",
+      "text": "Moving on to the packing shed. Every Thursday we pack the veg boxes in there, and customers pick them up from the shop, so, sensibly enough, the shed stands directly behind the shop, on its north side. Don't try to reach it through the shop, though, because there's no door between the two. Instead, go up to Bramble Walk, turn right, and it's the first building on your right."
+    },
+    {
+      "speaker": "A",
+      "text": "And the last place to find on the plan is the volunteers' kitchen, where we take our tea breaks and where you can leave your bags. You might expect it to be in the barn, and years ago it was. These days, from where we're standing now, you take the short path that runs along the front of the farm shop. The kitchen is the next building after the shop, with the pond just behind it."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, so that's the site. Let me turn to the practical side, starting with what to wear. You don't need to buy gloves. We've got boxes of them, in every size, in the tool store. And if the weather turns, there's a rail of waterproof jackets in the barn that anyone can borrow. What we can't lend you is footwear, so please arrive in strong boots or shoes that cover your toes. Trainers really aren't up to the job, and nor are sandals."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, hygiene, which matters a great deal when you're producing food. Everybody remembers to wash their hands after touching the goats or the hens. And nobody forgets before lunch, because there's a large sign on the kitchen door. The moment people do forget is before they start harvesting. Those salad leaves go straight into a bag for a customer, so please use the sink outside the polytunnels before you pick anything at all."
+    },
+    {
+      "speaker": "A",
+      "text": "Still on the subject of food, a word about leftovers. In the kitchen there's a green bin for peelings and scraps, and all of that goes to the compost bays. Please don't throw any of it to the hens or the goats. It isn't that a few carrot peelings would do them any harm, and we're certainly not short of compost. The point is that feeding kitchen waste to farm animals is against the law in this country."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, a question I'm always asked: can you take food home? Well, what you pick isn't yours, I'm afraid. It's sold, and that income keeps the farm going. The same goes for the eggs. There's actually a waiting list for those in the shop. But just inside the door of the packing shed you'll see a blue crate. Anything that's too small or too oddly shaped to sell ends up in there, and you're welcome to fill a bag from it before you leave."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, your first month. Several of you have told me which part of the farm you'd like to work in, the hens, say, or the polytunnels, and you will get to choose, but not straight away. And there's no machinery training until next spring. So for those first four weeks, each of you will be paired with one of our regular volunteers, someone who's been here a year or more, and you'll simply join in with whatever they're doing that day."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, that's quite enough from me. Sessions begin at half past nine, so there's time for a cup of tea first, and then I'll introduce you to your partners for the day. If anything's unclear, just come and find me. Thanks again for coming."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 87,
+        "compass": true,
+        "features": [
+          { "kind": "road", "points": [[0, 81], [44, 81], [100, 81]], "label": "Tannery Lane" },
+          { "kind": "path", "points": [[27, 79], [27, 14]], "label": "Main track" },
+          { "kind": "path", "points": [[27, 42], [95, 42]], "label": "Bramble Walk" },
+          { "kind": "path", "points": [[27, 70], [76, 70]] },
+          { "kind": "building", "x": 22, "y": 5, "w": 18, "h": 9, "label": "Barn" },
+          { "kind": "building", "x": 5, "y": 19, "w": 13, "h": 7, "letter": "A" },
+          { "kind": "area", "fill": "park", "x": 33, "y": 17, "w": 15, "h": 13, "letter": "B" },
+          { "kind": "area", "fill": "forest", "x": 52, "y": 17, "w": 17, "h": 13, "label": "Orchard" },
+          { "kind": "area", "fill": "park", "x": 73, "y": 17, "w": 21, "h": 13, "letter": "C" },
+          { "kind": "building", "x": 5, "y": 31, "w": 13, "h": 7, "letter": "D" },
+          { "kind": "area", "fill": "field", "x": 5, "y": 47, "w": 16, "h": 19, "label": "Goat paddock" },
+          { "kind": "building", "x": 33, "y": 47, "w": 14, "h": 7, "letter": "E" },
+          { "kind": "area", "fill": "water", "shape": "ellipse", "x": 52, "y": 47, "w": 17, "h": 9, "label": "Pond" },
+          { "kind": "building", "x": 73, "y": 47, "w": 9, "h": 8, "letter": "F" },
+          { "kind": "building", "x": 86, "y": 47, "w": 9, "h": 8, "letter": "G" },
+          { "kind": "building", "x": 33, "y": 57, "w": 14, "h": 9, "label": "Farm shop" },
+          { "kind": "building", "x": 54, "y": 59, "w": 12, "h": 7, "letter": "H" },
+          { "kind": "area", "fill": "sand", "x": 76, "y": 64, "w": 18, "h": 12, "label": "Compost bays" },
+          { "kind": "point", "icon": "gate", "x": 27, "y": 76, "label": "Main gate" },
+          { "kind": "you-are-here", "x": 27, "y": 70 }
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Tool store",
+          "answer": ["A"],
+          "explanation": "From the gate you walk north up the main track and pass the turning for Bramble Walk on your right. The first building on your left after that, D, is the feed store, which Leon mentions only to rule it out. You keep going, and the tool store is 'the next one along, the last building on the left before you reach the barn', which is A.",
+          "evidence": "the tool store is the next one along, the last building on the left before you reach the barn"
+        },
+        {
+          "n": 2,
+          "prompt": "Polytunnels",
+          "answer": ["C"],
+          "explanation": "Turning right onto Bramble Walk takes you east, so 'on your left' means the north side of the path. The first plot there, B, is the outdoor vegetable beds, and Leon warns that the tunnels are not there ('Well, they're not'). You carry on past the orchard to 'the corner beyond it, the north-east corner of the farm', which is C.",
+          "evidence": "Carry on past the orchard, and the polytunnels are in the corner beyond it, the north-east corner of the farm."
+        },
+        {
+          "n": 3,
+          "prompt": "Hen house",
+          "answer": ["F"],
+          "explanation": "Walking east along Bramble Walk, the pond is on your right, and the hen house is 'the very next building on that side', on the pond's eastern edge: that is F. G is the trap. It is 'the building at the far end of the path', where the hens used to live, but it only stores straw now. The phrase 'until last spring' tells you that this is old information.",
+          "evidence": "The hen house is the very next building on that side, right on the eastern edge of the pond."
+        },
+        {
+          "n": 4,
+          "prompt": "Packing shed",
+          "answer": ["E"],
+          "explanation": "Leon gives two clues that lead to the same place. The shed 'stands directly behind the shop, on its north side', and it is also 'the first building on your right' once you have turned onto Bramble Walk. Both describe E. H is next to the shop as well, but it lies to the east, beside the shop and not behind it.",
+          "evidence": "the shed stands directly behind the shop, on its north side"
+        },
+        {
+          "n": 5,
+          "prompt": "Volunteers' kitchen",
+          "answer": ["H"],
+          "explanation": "This time you do not go up the main track at all. From the starting point you follow the short path along the front of the farm shop, and the kitchen is 'the next building after the shop, with the pond just behind it', which is H. The barn is a distractor: the kitchen was there 'years ago', but it is not there now.",
+          "evidence": "The kitchen is the next building after the shop, with the pond just behind it."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "What do volunteers have to provide for themselves?",
+          "choices": [
+            "gloves for outdoor work",
+            "a waterproof jacket",
+            "suitable footwear"
+          ],
+          "answer": ["C"],
+          "explanation": "The key sentence is 'What we can't lend you is footwear', so volunteers must come in their own strong boots or shoes. Gloves and jackets are both mentioned first, but only to say that the farm supplies them: there are 'boxes of them' in the tool store, and a rail of jackets 'that anyone can borrow'. Wait for the item the speaker says he cannot provide.",
+          "evidence": "What we can't lend you is footwear, so please arrive in strong boots or shoes that cover your toes."
+        },
+        {
+          "n": 7,
+          "prompt": "According to the coordinator, volunteers tend to forget to wash their hands",
+          "choices": [
+            "after they have touched the animals.",
+            "before they start picking crops.",
+            "before they sit down to eat."
+          ],
+          "answer": ["B"],
+          "explanation": "Leon says 'The moment people do forget is before they start harvesting', and 'harvesting' is paraphrased as 'picking crops'. A and C are the two occasions that people do remember: 'Everybody remembers' after touching the goats or the hens, and 'nobody forgets before lunch' because of the sign on the kitchen door.",
+          "evidence": "The moment people do forget is before they start harvesting."
+        },
+        {
+          "n": 8,
+          "prompt": "Why must volunteers not give kitchen scraps to the animals?",
+          "choices": [
+            "Doing so is prohibited by law.",
+            "The scraps could make them ill.",
+            "The scraps are needed for compost."
+          ],
+          "answer": ["A"],
+          "explanation": "The real reason comes after 'The point is that': feeding kitchen waste to farm animals 'is against the law', which matches 'prohibited by law'. B is rejected when Leon says it 'isn't that a few carrot peelings would do them any harm'. C is tempting because the scraps do go to the compost bays, but he adds that the farm is 'certainly not short of compost', so that is not why.",
+          "evidence": "The point is that feeding kitchen waste to farm animals is against the law in this country"
+        },
+        {
+          "n": 9,
+          "prompt": "What are volunteers allowed to take home?",
+          "choices": [
+            "some of the eggs collected that day",
+            "a share of whatever they have picked",
+            "produce that the farm cannot sell"
+          ],
+          "answer": ["C"],
+          "explanation": "The blue crate holds 'Anything that's too small or too oddly shaped to sell', and volunteers are 'welcome to fill a bag from it'. That is produce the farm cannot sell. B is wrong because 'what you pick isn't yours', and A is wrong because 'The same goes for the eggs', which even have a waiting list in the shop.",
+          "evidence": "Anything that's too small or too oddly shaped to sell ends up in there, and you're welcome to fill a bag from it before you leave."
+        },
+        {
+          "n": 10,
+          "prompt": "During their first month, new volunteers will",
+          "choices": [
+            "choose which part of the farm to work in.",
+            "work alongside an experienced volunteer.",
+            "be shown how to use the machinery."
+          ],
+          "answer": ["B"],
+          "explanation": "For 'those first four weeks' each newcomer is 'paired with one of our regular volunteers, someone who's been here a year or more', in other words an experienced volunteer. Choosing an area will happen, 'but not straight away', so A is too early. C is ruled out because there is 'no machinery training until next spring'.",
+          "evidence": "each of you will be paired with one of our regular volunteers, someone who's been here a year or more"
+        }
+      ]
+    }
+  ]
+}

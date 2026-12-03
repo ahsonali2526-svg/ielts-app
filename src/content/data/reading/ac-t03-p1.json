@@ -1,0 +1,160 @@
+{
+  "kind": "reading",
+  "id": "ac-t03-p1",
+  "module": "academic",
+  "test": 3,
+  "part": 1,
+  "title": "Lighthouses: Engineering Light for the Sea",
+  "blurb": "From a fire on an Egyptian island to solar-powered lamps: how engineers learned to build towers in the waves and send a beam of light far out to sea.",
+  "topic": "technology",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Lighthouses: Engineering Light for the Sea",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For as long as ships have sailed at night, sailors have needed help to find harbours and avoid rocks in the dark. The most celebrated early solution was the Pharos of Alexandria, completed in about 280 BC on a small island at the entrance to the Egyptian city's harbour. Early accounts suggest that it rose more than 100 metres, making it one of the tallest structures of its age. A fire burned at the top after dark, while during the day a large mirror is said to have reflected sunlight out to sea. The Pharos stood for well over a thousand years before a series of earthquakes finally brought it down, but its name has survived: the French word for a lighthouse is 'phare' and the Spanish is 'faro'."
+        },
+        {
+          "label": "B",
+          "text": "The Romans went on to build lighthouses across their empire, and one of them, the Tower of Hercules in north-west Spain, still guides ships almost 2,000 years later. For centuries afterwards, however, the technology hardly advanced. Most lights were simply open fires of wood or coal on a platform at the top of a tower. Such fires consumed enormous quantities of fuel and were easily dimmed by rain or hidden by their own smoke. Candles enclosed in a glass lantern were more dependable, but the light they gave was too weak to be seen from any great distance."
+        },
+        {
+          "label": "C",
+          "text": "A far greater challenge was to build not on the shore but on an isolated rock surrounded by waves. The Eddystone Rocks, about 14 kilometres off the coast of south-west England, had wrecked countless vessels, including two belonging to a merchant named Henry Winstanley. In 1698 he completed a tower there, built largely of wood, and was so confident of its strength that he hoped to be inside it during a great storm. He got his wish. In 1703 a violent storm swept the lighthouse away, and Winstanley, who was there supervising repairs, was never seen again. A second wooden tower, designed by John Rudyerd, survived for more than 40 years until fire destroyed it in 1755."
+        },
+        {
+          "label": "D",
+          "text": "The engineer John Smeaton then took a completely different approach. His lighthouse, finished in 1759, was made of granite blocks, each cut to lock into its neighbours like the pieces of a jigsaw puzzle. He based its outline on the trunk of an oak tree, broad at the bottom and curving gently inwards, a shape that kept its weight low and helped it to resist the waves. He also developed a mortar that would set even under water. The tower remained in service for well over a century and was eventually replaced not because it had failed, but because the sea was wearing away the rock beneath it. Its upper section was taken apart and rebuilt on shore, where visitors can still climb it."
+        },
+        {
+          "label": "E",
+          "text": "Stronger towers still needed better lights. Around 1780 a Swiss scientist, Aimé Argand, designed an oil lamp with a hollow circular wick, which let air reach the flame from the inside as well as the outside. Protected by a glass chimney, it burned with a steady, almost smokeless flame several times brighter than a candle. Lighthouse engineers placed curved metal reflectors behind these lamps to throw the light out to sea. This was a clear improvement, but even the best reflectors wasted roughly half of the light that fell on them, and their shiny surfaces needed constant polishing."
+        },
+        {
+          "label": "F",
+          "text": "The answer came from a French physicist, Augustin Fresnel, who had been asked to improve his country's lighthouses. Instead of reflecting light, he chose to bend it. A single lens big enough for the task would have been impossibly thick and heavy, so Fresnel divided it into a central lens surrounded by rings of glass prisms, each angled to send the light in the same horizontal direction. A complete Fresnel lens resembles a giant glass beehive with the lamp at its centre. The first was installed in 1823 at the Cordouan lighthouse, off the Atlantic coast of France, where its beam could be seen more than 30 kilometres away. Fresnel lenses were later made in six main sizes, known as 'orders': the largest served major coastal lights, while the smallest marked harbours."
+        },
+        {
+          "label": "G",
+          "text": "A light is only useful if sailors know which lighthouse they are looking at. Many were therefore given their own pattern of flashes, produced by rotating the lens around the lamp. The rotation was driven by clockwork powered by a slowly falling weight, which the keeper had to wind back up by hand every few hours throughout the night. Keepers also trimmed wicks, topped up the oil and cleaned soot from the glass. In daylight, towers could be recognised by their paintwork, often bold stripes or bands, and in fog, when no light could get through, bells and later powerful horns were sounded instead."
+        },
+        {
+          "label": "H",
+          "text": "The keeper's lonely job began to disappear in the twentieth century. In 1907 the Swedish engineer Gustaf Dalén invented a valve that reacted to daylight, shutting off a gas lamp at dawn and relighting it at dusk without any human help, an achievement that helped to win him a Nobel Prize. Electricity completed the process, and the last keepers in Britain left their lighthouse in 1998. Today most ships rely on satellite navigation, and many lights are LED lamps powered by solar panels. Yet lighthouses have not been abandoned. Maritime authorities keep many of them working as a backup in case electronic systems fail, while others have found new lives as museums or holiday accommodation."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "The development of early lighthouses",
+        "text": "# The Pharos of Alexandria\n- finished around 280 BC; over 100 metres in height\n- after dark: a fire at the top\n- in daytime: a [[1]] reportedly sent sunlight towards ships\n- finally collapsed after a number of [[2]]\n# Lights in the centuries that followed\n- open fires: burned huge amounts of fuel; made less bright by rain; could be concealed by [[3]]\n- candles in lanterns: more reliable, but could not be seen from far away\n# The Eddystone lighthouses\n- site: roughly [[4]] kilometres from the English coast\n- Winstanley's tower (1698): carried off by a storm\n- Rudyerd's tower: lasted over 40 years before being ruined by [[5]]\n- Smeaton's tower (1759): interlocking blocks of [[6]]; outline copied from a tree trunk; special mortar\n- Smeaton's tower was replaced because of erosion of the [[7]] under it"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["mirror"],
+          "explanation": "Paragraph A contrasts night and day at the Pharos: a fire after dark, but 'during the day a large mirror is said to have reflected sunlight out to sea'. 'In daytime' matches 'during the day', and 'reportedly' matches 'is said to have'. 'Fire' is the tempting wrong answer, but the fire was the night-time signal and is already in the line above. Only one word is allowed, so leave out 'large'.",
+          "evidence": "during the day a large mirror is said to have reflected sunlight out to sea"
+        },
+        {
+          "n": 2,
+          "answer": ["earthquakes"],
+          "explanation": "The end of paragraph A says that 'a series of earthquakes finally brought it down'. 'A number of' in the notes paraphrases 'a series of', and 'collapsed' paraphrases 'brought it down'. The plural form is needed after 'a number of', so copy the word exactly as it appears in the passage.",
+          "evidence": "a series of earthquakes finally brought it down"
+        },
+        {
+          "n": 3,
+          "answer": ["smoke"],
+          "explanation": "Paragraph B says open fires 'were easily dimmed by rain or hidden by their own smoke'. 'Concealed' in the notes paraphrases 'hidden', so the answer is 'smoke'. 'Rain' is tempting, but rain only 'dimmed' the fires, which the notes have already covered with 'made less bright by rain'.",
+          "evidence": "were easily dimmed by rain or hidden by their own smoke"
+        },
+        {
+          "n": 4,
+          "answer": ["14", "fourteen"],
+          "explanation": "Paragraph C locates the Eddystone Rocks 'about 14 kilometres off the coast of south-west England'. 'Roughly' paraphrases 'about', and 'from the English coast' paraphrases 'off the coast of ... England'. The other figures nearby (1698, 1703, 40 and 1755) are dates or a number of years, so none of them fits before 'kilometres'.",
+          "evidence": "The Eddystone Rocks, about 14 kilometres off the coast of south-west England"
+        },
+        {
+          "n": 5,
+          "answer": ["fire"],
+          "explanation": "The last sentence of paragraph C says Rudyerd's tower 'survived for more than 40 years until fire destroyed it in 1755'. 'Lasted over 40 years' matches 'survived for more than 40 years', and 'ruined by' matches 'destroyed'. Do not write 'storm': that is what removed Winstanley's earlier tower, as the line above in the notes tells you.",
+          "evidence": "survived for more than 40 years until fire destroyed it in 1755"
+        },
+        {
+          "n": 6,
+          "answer": ["granite"],
+          "explanation": "Paragraph D says Smeaton's lighthouse 'was made of granite blocks, each cut to lock into its neighbours'. 'Interlocking' in the notes sums up 'cut to lock into its neighbours', and 'blocks of ...' reverses the word order of 'granite blocks'. 'Wood' is the trap here: it was the material of the two earlier towers, and Smeaton's design was 'a completely different approach'.",
+          "evidence": "was made of granite blocks, each cut to lock into its neighbours"
+        },
+        {
+          "n": 7,
+          "answer": ["rock", "rocks"],
+          "explanation": "Paragraph D explains that the tower was replaced 'because the sea was wearing away the rock beneath it'. 'Erosion' in the notes is the noun for 'wearing away', and 'under it' paraphrases 'beneath it'. 'Sea' cannot be the answer, because the sea was doing the damage rather than being damaged. The passage adds that the tower itself had not failed, so the problem was what it stood on.",
+          "evidence": "because the sea was wearing away the rock beneath it"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "The reflectors placed behind Argand lamps directed nearly all of the light out to sea.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph E says that 'even the best reflectors wasted roughly half of the light that fell on them'. If about half was lost, they cannot have sent 'nearly all' of it out to sea, so the statement contradicts the passage. The phrase 'a clear improvement' might tempt you towards TRUE, but it is followed by 'but', which introduces the weakness.",
+          "evidence": "even the best reflectors wasted roughly half of the light that fell on them"
+        },
+        {
+          "n": 9,
+          "prompt": "A one-piece lens large enough for a lighthouse would have weighed too much to be practical.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph F states that 'a single lens big enough for the task would have been impossibly thick and heavy'. 'One-piece' paraphrases 'single', 'large enough for a lighthouse' paraphrases 'big enough for the task', and 'weighed too much to be practical' paraphrases 'impossibly ... heavy'. This is exactly why Fresnel split the lens into a centre and rings of prisms, so the statement agrees with the text.",
+          "evidence": "A single lens big enough for the task would have been impossibly thick and heavy"
+        },
+        {
+          "n": 10,
+          "prompt": "Fresnel lenses were more expensive to manufacture than metal reflectors.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraphs E and F compare reflectors and Fresnel lenses in terms of how well they handled light, and paragraph F describes how the lens was constructed and how far its beam reached. However, the cost of making either device is never mentioned. All those glass prisms may sound expensive, but that is your own guess, not information in the passage."
+        },
+        {
+          "n": 11,
+          "prompt": "Once the clockwork had been wound in the evening, the lens would keep turning until morning.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph G says the weight that powered the clockwork had to be wound back up 'by hand every few hours throughout the night'. That means several windings each night, not a single one in the evening, so the statement contradicts the passage. Notice that the statement never uses the words 'every few hours': you have to understand the idea, not look for matching words.",
+          "evidence": "which the keeper had to wind back up by hand every few hours throughout the night"
+        },
+        {
+          "n": 12,
+          "prompt": "Dalén's valve was first installed in a lighthouse in Sweden.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph H tells us that Dalén was a 'Swedish engineer', that he invented the valve in 1907 and what it did. It does not say where the valve was first put to use. Because the inventor was Swedish it is tempting to choose TRUE, but his nationality tells us nothing about the location of the first lighthouse to use it."
+        },
+        {
+          "n": 13,
+          "prompt": "Some lighthouses are kept in operation in case modern navigation equipment stops working.",
+          "answer": ["TRUE"],
+          "explanation": "The final sentence of paragraph H says maritime authorities 'keep many of them working as a backup in case electronic systems fail'. 'Kept in operation' paraphrases 'keep ... working', and 'modern navigation equipment stops working' paraphrases 'electronic systems fail'. 'Some' is a safe match for 'many', so the statement agrees with the passage.",
+          "evidence": "Maritime authorities keep many of them working as a backup in case electronic systems fail"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "mortar", "meaning": "a paste, usually made with lime or cement, that hardens and holds stones or bricks together" },
+    { "term": "wick", "meaning": "the strip or tube of woven material in a lamp or candle that draws up the fuel and burns" },
+    { "term": "prism", "meaning": "a block of glass with angled sides that changes the direction of light passing through it" }
+  ]
+}

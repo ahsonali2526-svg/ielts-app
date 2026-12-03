@@ -1,0 +1,1581 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-crime",
+  "title": "Crime and justice",
+  "description": "Seventy band-raising words and expressions for discussing offences, punishment, crime prevention, policing, rehabilitation and the legal system in Writing Task 2 and Speaking Part 3, from 'commit an offence' and 'behind bars' to 'recidivism' and 'restorative justice', with the collocations and usage traps that keep your arguments precise.",
+  "category": "topic",
+  "topic": "crime",
+  "items": [
+    {
+      "id": "victim",
+      "term": "victim",
+      "pos": "noun",
+      "ipa": "/ˈvɪktɪm/",
+      "definition": "a person who has been harmed, hurt or had something taken from them because of an illegal act",
+      "example": "Many victims of street robbery say that the fear they feel afterwards lasts much longer than the financial loss.",
+      "collocations": [
+        "victims of crime",
+        "fall victim to",
+        "support for victims"
+      ],
+      "family": [
+        "victimise (v)",
+        "victimisation (n)"
+      ],
+      "band": 5,
+      "note": "Use 'victim of' + the crime ('victims of fraud') and 'fall victim to' with no article ('Older people often fall victim to online scams'). A 'casualty' is someone hurt in an accident or a war, not usually in a crime.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "theft",
+      "term": "theft",
+      "pos": "noun",
+      "ipa": "/θeft/",
+      "definition": "the crime of taking something that belongs to another person without permission",
+      "example": "Bicycle theft is so common round here that most people use two locks, even if they're only popping into a shop for a minute.",
+      "synonyms": [
+        "stealing"
+      ],
+      "collocations": [
+        "car theft",
+        "identity theft",
+        "report a theft"
+      ],
+      "family": [
+        "thief (n)",
+        "anti-theft (adj)"
+      ],
+      "band": 5,
+      "note": "The verb is 'steal', not 'theft': 'Someone stole my phone.' Keep three crimes apart: theft is taking property in general, robbery involves force or threats against a person, and burglary means entering a building to steal. You steal a thing but rob a person or a place.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "witness",
+      "term": "witness",
+      "pos": "noun",
+      "ipa": "/ˈwɪtnəs/",
+      "definition": "a person who sees a crime or accident happen, or who tells a court what they know about it",
+      "example": "Police are appealing for witnesses who were near the bus station at around eleven o'clock on Saturday night.",
+      "synonyms": [
+        "eyewitness"
+      ],
+      "collocations": [
+        "a key witness",
+        "appeal for witnesses",
+        "a witness statement"
+      ],
+      "family": [
+        "witness (v)"
+      ],
+      "band": 5,
+      "note": "As a verb it takes a direct object: 'She witnessed the robbery', not 'witnessed to the robbery'. As a noun, say 'a witness to' something: 'He was the only witness to the accident.'",
+      "tags": [
+        "legal-system",
+        "policing"
+      ]
+    },
+    {
+      "id": "arrest",
+      "term": "arrest",
+      "pos": "verb",
+      "ipa": "/əˈrest/",
+      "definition": "(of the police) to take someone away and keep them because they are believed to have committed a crime",
+      "example": "The man was arrested at the airport after customs officers found dozens of counterfeit watches in his luggage.",
+      "synonyms": [
+        "detain",
+        "apprehend"
+      ],
+      "collocations": [
+        "arrest sb for sth",
+        "be arrested on suspicion of",
+        "make an arrest"
+      ],
+      "family": [
+        "arrest (n)",
+        "under arrest (phrase)"
+      ],
+      "band": 5,
+      "note": "Use 'for' with the crime: 'arrested for theft'. Being arrested does not mean someone is guilty, only that they are suspected. The noun is common in 'make an arrest' and 'under arrest'; 'apprehend' is a formal alternative.",
+      "tags": [
+        "policing"
+      ]
+    },
+    {
+      "id": "fine",
+      "term": "fine",
+      "pos": "verb",
+      "ipa": "/faɪn/",
+      "definition": "to make someone pay an amount of money as a punishment for breaking a law or rule",
+      "example": "Shops that sell alcohol to customers under the legal age can be fined and may lose their licence.",
+      "collocations": [
+        "be fined for",
+        "fine sb £500",
+        "be heavily fined"
+      ],
+      "family": [
+        "fine (n)"
+      ],
+      "band": 5,
+      "note": "The amount follows directly, with no preposition: 'She was fined £200', not 'fined with £200'. The noun is 'a fine': you 'pay a fine' or 'receive a fine'. Do not confuse it with 'fine' meaning 'good' or 'thin'.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "commit",
+      "term": "commit",
+      "pos": "verb",
+      "ipa": "/kəˈmɪt/",
+      "definition": "to do something illegal or seriously wrong",
+      "example": "Studies in several countries suggest that a large share of crimes are committed by a relatively small number of persistent offenders.",
+      "collocations": [
+        "commit a crime",
+        "commit an offence",
+        "crimes committed by"
+      ],
+      "band": 5,
+      "note": "Crimes are 'committed', never 'done' or 'made': say 'commit a crime', not 'do a crime'. 'Commit' has other meanings too ('commit to a plan', 'a committed teacher'), so make sure the object is a crime or offence. Double the t: committed, committing.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "illegal",
+      "term": "illegal",
+      "pos": "adjective",
+      "ipa": "/ɪˈliːɡl/",
+      "definition": "not allowed by law",
+      "example": "Downloading films from unofficial websites is illegal, but a lot of people my age don't really think of it as a crime.",
+      "synonyms": [
+        "unlawful",
+        "against the law"
+      ],
+      "antonyms": [
+        "legal",
+        "lawful"
+      ],
+      "collocations": [
+        "illegal drugs",
+        "illegal activity",
+        "it is illegal to"
+      ],
+      "family": [
+        "illegally (adv)",
+        "illegality (n)"
+      ],
+      "band": 5,
+      "note": "Spelt with a double l: illegal, illegally. The pattern 'it is illegal to + verb' is very common. 'Unlawful' is a more formal alternative, while 'illicit' usually describes trade or substances ('the illicit drug trade').",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "guilty",
+      "term": "guilty",
+      "pos": "adjective",
+      "ipa": "/ˈɡɪlti/",
+      "definition": "having done something against the law, especially when a court officially decides this",
+      "example": "If the jury finds her guilty, she could face several years in prison.",
+      "antonyms": [
+        "innocent",
+        "not guilty"
+      ],
+      "collocations": [
+        "be found guilty of",
+        "plead guilty",
+        "a guilty verdict"
+      ],
+      "family": [
+        "guilt (n)"
+      ],
+      "band": 5,
+      "note": "Use 'guilty of', not 'guilty for': 'He was found guilty of fraud.' Be careful: 'feel guilty' describes an emotion, while 'be found guilty' is a legal decision. The opposite verdict is 'not guilty'.",
+      "tags": [
+        "legal-system"
+      ]
+    },
+    {
+      "id": "violent",
+      "term": "violent",
+      "pos": "adjective",
+      "ipa": "/ˈvaɪələnt/",
+      "definition": "using physical force that hurts, or is intended to hurt, other people",
+      "example": "Although violent crime gets most of the media attention, people are far more likely to experience property crime such as burglary or theft.",
+      "antonyms": [
+        "non-violent",
+        "peaceful"
+      ],
+      "collocations": [
+        "violent crime",
+        "violent offenders",
+        "turn violent"
+      ],
+      "family": [
+        "violence (n)",
+        "violently (adv)"
+      ],
+      "band": 5,
+      "note": "The noun 'violence' is uncountable: 'an increase in violence', not 'violences'. 'Violent crime' is the standard term in reports for offences such as assault and robbery.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "break-the-law",
+      "term": "break the law",
+      "pos": "phrase",
+      "definition": "to do something that is not legally allowed",
+      "example": "Most teenagers who break the law only do it once or twice and then grow out of it, so I don't think they should be treated like serious criminals.",
+      "synonyms": [
+        "commit an offence"
+      ],
+      "antonyms": [
+        "obey the law",
+        "abide by the law"
+      ],
+      "collocations": [
+        "knowingly break the law",
+        "break the law by doing sth",
+        "have never broken the law"
+      ],
+      "band": 5,
+      "note": "The general expression uses 'the': 'break the law'. Use 'a law' only for one particular rule: 'They broke a law that protects wildlife.' 'Break the rules' is for schools, games and workplaces, not for crimes.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "offence",
+      "term": "offence",
+      "pos": "noun",
+      "ipa": "/əˈfens/",
+      "definition": "an illegal act; something that is against a particular law",
+      "example": "The report found that nearly half of all recorded offences in the city centre took place between 10 p.m. and 3 a.m., mostly near bars and clubs.",
+      "synonyms": [
+        "crime"
+      ],
+      "collocations": [
+        "commit an offence",
+        "a serious offence",
+        "a minor offence",
+        "a criminal offence"
+      ],
+      "family": [
+        "offend (v)",
+        "offender (n)"
+      ],
+      "band": 6,
+      "note": "British spelling is 'offence' (American 'offense'). It is countable when it means a crime ('two driving offences'). The expression 'take offence' means 'feel insulted' and has nothing to do with crime.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "offender",
+      "term": "offender",
+      "pos": "noun",
+      "ipa": "/əˈfendə(r)/",
+      "definition": "a person who has committed a crime",
+      "example": "Supporters of mentoring schemes argue that young offenders who have a trusted adult to talk to are less likely to end up back in court.",
+      "synonyms": [
+        "criminal",
+        "lawbreaker"
+      ],
+      "collocations": [
+        "young offenders",
+        "persistent offenders",
+        "a repeat offender"
+      ],
+      "family": [
+        "offend (v)",
+        "offence (n)",
+        "ex-offender (n)"
+      ],
+      "band": 6,
+      "note": "'Offender' sounds more neutral and official than 'criminal', so it suits essays about punishment and rehabilitation. An 'ex-offender' is someone who has finished their sentence.",
+      "tags": [
+        "offences",
+        "rehabilitation"
+      ]
+    },
+    {
+      "id": "crime-rate",
+      "term": "crime rate",
+      "pos": "noun",
+      "definition": "the number of offences recorded in a particular place or period, usually compared with the size of the population",
+      "example": "The graph shows that the crime rate in the town fell steadily between 2010 and 2020, while the number of police officers stayed roughly the same.",
+      "collocations": [
+        "a high crime rate",
+        "the crime rate falls",
+        "reduce the crime rate"
+      ],
+      "band": 6,
+      "note": "Rates are 'high' or 'low', not 'big' or 'small'. Say 'the crime rate has fallen', or use 'crime rates' when comparing several places. 'The level of crime' is a useful alternative to avoid repetition.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "burglary",
+      "term": "burglary",
+      "pos": "noun",
+      "ipa": "/ˈbɜːɡləri/",
+      "definition": "the crime of entering a building illegally, usually to steal things",
+      "example": "After a burglary on our street last year, almost every family put in better locks and an alarm.",
+      "collocations": [
+        "a spate of burglaries",
+        "domestic burglary",
+        "victims of burglary"
+      ],
+      "family": [
+        "burglar (n)",
+        "burgle (v)"
+      ],
+      "band": 6,
+      "note": "The person is a 'burglar', and in British English the verb is 'burgle' ('Our house was burgled'); 'burglarize' is American. Remember the difference: burglary involves entering a building, robbery involves force against a person.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "vandalism",
+      "term": "vandalism",
+      "pos": "noun",
+      "ipa": "/ˈvændəlɪzəm/",
+      "definition": "the crime of deliberately damaging public or private property",
+      "example": "Since the youth club closed, there's been a lot more vandalism in the park, like smashed benches and graffiti all over the playground.",
+      "synonyms": [
+        "criminal damage"
+      ],
+      "collocations": [
+        "an act of vandalism",
+        "mindless vandalism",
+        "reduce vandalism"
+      ],
+      "family": [
+        "vandal (n)",
+        "vandalise (v)"
+      ],
+      "band": 6,
+      "note": "Uncountable: say 'an act of vandalism' or 'acts of vandalism', not 'a vandalism'. The verb is 'vandalise' in British spelling ('vandalize' in American).",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "suspect",
+      "term": "suspect",
+      "pos": "noun",
+      "ipa": "/ˈsʌspekt/",
+      "definition": "a person who the police think may have committed a crime",
+      "example": "Officers questioned three suspects, but none of them could be linked to the robbery.",
+      "collocations": [
+        "the prime suspect",
+        "question a suspect",
+        "detain a suspect"
+      ],
+      "family": [
+        "suspect (v)",
+        "suspicion (n)",
+        "suspicious (adj)"
+      ],
+      "band": 6,
+      "note": "Stress the first syllable for the noun (SUSpect) and the second for the verb (susPECT). A suspect has not been proved guilty, so do not call them 'the criminal' in a report.",
+      "tags": [
+        "policing"
+      ]
+    },
+    {
+      "id": "petty-crime",
+      "term": "petty crime",
+      "pos": "noun",
+      "definition": "minor illegal acts, such as shoplifting or pickpocketing, that do not cause serious harm",
+      "example": "Residents in the survey were less worried about serious offences than about petty crime, which they described as a constant, everyday nuisance.",
+      "synonyms": [
+        "minor offences"
+      ],
+      "antonyms": [
+        "serious crime"
+      ],
+      "collocations": [
+        "commit petty crime",
+        "a rise in petty crime",
+        "be involved in petty crime"
+      ],
+      "band": 6,
+      "note": "Usually uncountable: 'Petty crime is rising.' On its own, 'petty' can also mean 'small and unimportant' ('a petty argument') or describe someone who cares too much about small things ('Don't be so petty'), so keep it with 'crime' or 'theft' in this sense.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "crime-prevention",
+      "term": "crime prevention",
+      "pos": "noun",
+      "definition": "actions and policies that aim to stop illegal acts from happening in the first place",
+      "example": "The council's crime prevention budget pays for better street lighting, alarms for elderly residents and free advice on securing homes.",
+      "collocations": [
+        "a crime prevention scheme",
+        "invest in crime prevention",
+        "a crime prevention strategy"
+      ],
+      "family": [
+        "prevent (v)",
+        "preventive (adj)"
+      ],
+      "band": 6,
+      "note": "Uncountable, with no article: 'Crime prevention is cheaper than punishment.' It is a useful umbrella term in Task 2 when you want to contrast stopping offences before they happen with punishing them afterwards.",
+      "tags": [
+        "prevention"
+      ]
+    },
+    {
+      "id": "criminal-record",
+      "term": "criminal record",
+      "pos": "noun",
+      "definition": "an official list kept by the police of the offences a person has been found guilty of",
+      "example": "Having a criminal record makes it much harder to get a job, which is one reason why some ex-prisoners drift back into crime.",
+      "collocations": [
+        "have a criminal record",
+        "be left with a criminal record",
+        "a criminal record check"
+      ],
+      "family": [
+        "criminal (n, adj)",
+        "criminality (n)"
+      ],
+      "band": 6,
+      "note": "Use 'have' for the state: 'He has a criminal record.' 'A clean record' and 'no previous convictions' describe the opposite. Employers may carry out 'a criminal record check' before hiring staff for some jobs.",
+      "tags": [
+        "rehabilitation",
+        "legal-system"
+      ]
+    },
+    {
+      "id": "community-service",
+      "term": "community service",
+      "pos": "noun",
+      "definition": "unpaid work that an offender must do to benefit the local area, often instead of going to prison",
+      "example": "Instead of a short prison term, the judge gave him 150 hours of community service cleaning up local parks.",
+      "synonyms": [
+        "unpaid work"
+      ],
+      "collocations": [
+        "do community service",
+        "be sentenced to community service",
+        "hours of community service"
+      ],
+      "band": 6,
+      "note": "Uncountable and used without 'a': 'She did community service', not 'a community service'. The phrase can also mean voluntary work for the community, so make the meaning clear from the context.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "trial",
+      "term": "trial",
+      "pos": "noun",
+      "ipa": "/ˈtraɪəl/",
+      "definition": "the formal process in a court in which evidence is examined to decide whether someone is guilty",
+      "example": "Everyone accused of a crime should have the right to a fair trial, however serious the accusation is.",
+      "collocations": [
+        "a fair trial",
+        "stand trial",
+        "be on trial for"
+      ],
+      "family": [
+        "try (v)"
+      ],
+      "band": 6,
+      "note": "Useful patterns: 'on trial for' a crime ('He is on trial for fraud') and 'stand trial'. The related verb is 'try': 'She was tried for theft.' 'Trial' also means a test, as in 'a clinical trial', so context matters.",
+      "tags": [
+        "legal-system"
+      ]
+    },
+    {
+      "id": "jury",
+      "term": "jury",
+      "pos": "noun",
+      "ipa": "/ˈdʒʊəri/",
+      "definition": "a group of ordinary members of the public who hear the facts of a case in court and decide whether someone is guilty",
+      "example": "Some people argue that complex fraud cases should be decided by judges alone, because the evidence is too technical for a jury to follow.",
+      "collocations": [
+        "serve on a jury",
+        "the jury reached a verdict",
+        "trial by jury"
+      ],
+      "family": [
+        "juror (n)"
+      ],
+      "band": 6,
+      "note": "A collective noun: in British English the verb can be singular or plural ('the jury is' / 'the jury are'). One member is a 'juror', and the duty is 'jury service' in British English ('jury duty' in American). Not every country uses juries, so avoid assuming that all legal systems do.",
+      "tags": [
+        "legal-system"
+      ]
+    },
+    {
+      "id": "cctv",
+      "term": "CCTV",
+      "pos": "noun",
+      "ipa": "/ˌsiː siː tiː ˈviː/",
+      "definition": "a system of video cameras that record public places or buildings to help prevent and solve crime (short for closed-circuit television)",
+      "example": "The shopping centre put up more CCTV cameras after a series of thefts, and the manager says shoplifting has fallen since then.",
+      "synonyms": [
+        "security cameras"
+      ],
+      "collocations": [
+        "CCTV cameras",
+        "CCTV footage",
+        "be caught on CCTV"
+      ],
+      "band": 6,
+      "note": "This is the usual British term; American English more often says 'security cameras' or 'surveillance cameras'. Use 'CCTV footage' for the recorded video and 'caught on CCTV' for being filmed doing something.",
+      "tags": [
+        "prevention",
+        "policing"
+      ]
+    },
+    {
+      "id": "fraud",
+      "term": "fraud",
+      "pos": "noun",
+      "ipa": "/frɔːd/",
+      "definition": "the crime of deceiving people or organisations in order to get money, goods or other benefits illegally",
+      "example": "My grandmother nearly lost her savings to a phone scam, so I think banks should do far more to protect older customers from fraud.",
+      "collocations": [
+        "commit fraud",
+        "online fraud",
+        "credit card fraud"
+      ],
+      "family": [
+        "fraudster (n)",
+        "fraudulent (adj)",
+        "defraud (v)"
+      ],
+      "band": 6,
+      "note": "Usually uncountable for the crime: 'He was convicted of fraud.' 'A fraud' can also mean a person who pretends to be something they are not, so the criminal is usually called 'a fraudster'. 'Scam' is the informal word for one dishonest scheme ('a phone scam').",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "gang",
+      "term": "gang",
+      "pos": "noun",
+      "ipa": "/ɡæŋ/",
+      "definition": "an organised group of people, often young, who spend time together and may commit crimes or use violence",
+      "example": "Teenagers who feel ignored at school and at home may join a gang simply because it gives them a sense of belonging and protection.",
+      "collocations": [
+        "join a gang",
+        "gang violence",
+        "gang culture"
+      ],
+      "family": [
+        "gangster (n)"
+      ],
+      "band": 6,
+      "note": "In a crime essay 'gang' suggests criminal activity, but in informal speech it can simply mean a group of friends ('the whole gang came round'). It is countable: 'rival gangs'.",
+      "tags": [
+        "offences",
+        "young-offenders"
+      ]
+    },
+    {
+      "id": "sentence",
+      "term": "sentence",
+      "pos": "verb",
+      "ipa": "/ˈsentəns/",
+      "definition": "(of a judge or court) to officially state the punishment that a guilty person will receive",
+      "example": "He was sentenced to two years in prison, although he will probably be released after serving half of that time.",
+      "collocations": [
+        "be sentenced to five years in prison",
+        "sentence sb to community service",
+        "serve a sentence"
+      ],
+      "family": [
+        "sentence (n)",
+        "sentencing (n)"
+      ],
+      "band": 6,
+      "note": "Use 'sentence sb to' + the punishment: 'sentenced to five years', not 'sentenced for five years' ('for' goes with the crime: 'sentenced for robbery'). As a noun, offenders 'serve' a sentence.",
+      "tags": [
+        "punishment",
+        "legal-system"
+      ]
+    },
+    {
+      "id": "investigate",
+      "term": "investigate",
+      "pos": "verb",
+      "ipa": "/ɪnˈvestɪɡeɪt/",
+      "definition": "to examine the facts of a crime or problem carefully in order to find out the truth",
+      "example": "When my neighbour's car was stolen, the police took a statement, but she felt they never really investigated it properly.",
+      "synonyms": [
+        "look into",
+        "examine"
+      ],
+      "collocations": [
+        "investigate a crime",
+        "investigate allegations",
+        "thoroughly investigate"
+      ],
+      "family": [
+        "investigation (n)",
+        "investigator (n)",
+        "investigative (adj)"
+      ],
+      "band": 6,
+      "note": "It takes a direct object with no preposition: 'investigate the case', not 'investigate about the case'. 'Under investigation' is a useful phrase: 'Three officers are under investigation.'",
+      "tags": [
+        "policing"
+      ]
+    },
+    {
+      "id": "accuse",
+      "term": "accuse",
+      "pos": "verb",
+      "ipa": "/əˈkjuːz/",
+      "definition": "to say that someone has done something wrong or illegal",
+      "example": "Two employees were accused of stealing customer data and selling it to a rival company.",
+      "collocations": [
+        "accuse sb of sth",
+        "be falsely accused",
+        "stand accused of"
+      ],
+      "family": [
+        "accusation (n)",
+        "the accused (n)",
+        "accuser (n)"
+      ],
+      "band": 6,
+      "note": "The preposition is 'of', followed by a noun or an -ing form: 'accused of theft', 'accused of lying', never 'accused for'. Compare 'charge sb with', the official step taken by the police: 'He was charged with burglary.'",
+      "tags": [
+        "legal-system"
+      ]
+    },
+    {
+      "id": "patrol",
+      "term": "patrol",
+      "pos": "verb",
+      "ipa": "/pəˈtrəʊl/",
+      "definition": "to go around an area regularly to check that there is no trouble and to prevent crime",
+      "example": "I'd feel a lot safer if more officers patrolled the town centre on foot at night, rather than just driving past in cars.",
+      "collocations": [
+        "patrol the streets",
+        "be on patrol",
+        "foot patrols"
+      ],
+      "family": [
+        "patrol (n)"
+      ],
+      "band": 6,
+      "note": "Double the l before -ed and -ing: patrolled, patrolling. The verb normally takes a direct object ('patrol the area'). The noun appears in 'on patrol' and 'police patrols'.",
+      "tags": [
+        "policing",
+        "prevention"
+      ]
+    },
+    {
+      "id": "lock-sb-up",
+      "term": "lock sb up",
+      "pos": "phrasal verb",
+      "definition": "to put someone in prison",
+      "example": "Just locking people up doesn't solve anything if they come out with no job, no home and the same friends as before.",
+      "synonyms": [
+        "put sb away"
+      ],
+      "collocations": [
+        "lock offenders up",
+        "be locked up for",
+        "lock them up and throw away the key"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "Informal and very natural in Speaking. With a pronoun the object must go in the middle: 'lock them up', not 'lock up them'. In an essay, use 'imprison' or 'send to prison'.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "get-away-with-sth",
+      "term": "get away with sth",
+      "pos": "phrasal verb",
+      "definition": "to do something wrong or illegal without being caught or punished",
+      "example": "If young people see their friends shoplifting and getting away with it, they're far more likely to try it themselves.",
+      "collocations": [
+        "get away with it",
+        "let sb get away with sth",
+        "get away with murder"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "Informal but fine in Speaking Part 3. The action goes after 'with': 'get away with cheating'. 'Get away with murder' is an idiom meaning 'do whatever you like without being punished', usually about small things. In essays, write 'go unpunished'.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "break-into",
+      "term": "break into",
+      "pos": "phrasal verb",
+      "definition": "to enter a building or vehicle illegally, usually by force, in order to steal something",
+      "example": "Someone tried to break into my uncle's car last month, but the alarm went off and they ran away empty-handed.",
+      "collocations": [
+        "break into a house",
+        "break into a car",
+        "be broken into"
+      ],
+      "family": [
+        "break-in (n)"
+      ],
+      "band": 6,
+      "note": "It needs an object: 'They broke into the flat.' Without an object use 'break in' ('Thieves broke in through a window'). The noun 'a break-in' is a less formal word for a burglary.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "harsh",
+      "term": "harsh",
+      "pos": "adjective",
+      "ipa": "/hɑːʃ/",
+      "definition": "very severe or strict, especially in a way that seems unkind or unfair",
+      "example": "Personally, I think a year in prison for stealing food from a supermarket is far too harsh, especially if the person was genuinely hungry.",
+      "synonyms": [
+        "severe",
+        "tough"
+      ],
+      "antonyms": [
+        "lenient"
+      ],
+      "collocations": [
+        "harsh punishment",
+        "harsh sentences",
+        "harsh penalties"
+      ],
+      "family": [
+        "harshly (adv)",
+        "harshness (n)"
+      ],
+      "band": 6,
+      "note": "Use 'harsh on' or 'harsh with' a person ('The judge was harsh on young offenders'). 'Harsh' often implies criticism; 'severe' or 'strict' sounds more neutral when you want to appear balanced.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "anti-social",
+      "term": "anti-social",
+      "pos": "adjective",
+      "ipa": "/ˌæntiˈsəʊʃl/",
+      "definition": "harmful or annoying to other people in the community, for example by being noisy, aggressive or damaging property",
+      "example": "Residents complained to the council about anti-social behaviour in the square, including loud music late at night and broken bottles.",
+      "collocations": [
+        "anti-social behaviour",
+        "anti-social neighbours",
+        "tackle anti-social behaviour"
+      ],
+      "band": 6,
+      "note": "In British English 'anti-social behaviour' is an official term for nuisance behaviour that is not always a crime. The word can also mean 'not wanting to spend time with other people' ('I'm feeling a bit anti-social tonight'). It is also spelt 'antisocial'.",
+      "tags": [
+        "offences",
+        "prevention"
+      ]
+    },
+    {
+      "id": "non-violent",
+      "term": "non-violent",
+      "pos": "adjective",
+      "ipa": "/ˌnɒn ˈvaɪələnt/",
+      "definition": "not involving the use of physical force against people",
+      "example": "One way to ease the pressure on prisons would be to give non-violent offenders community sentences instead of short jail terms.",
+      "antonyms": [
+        "violent"
+      ],
+      "collocations": [
+        "non-violent offenders",
+        "non-violent crime",
+        "non-violent drug offences"
+      ],
+      "band": 6,
+      "note": "Usually hyphenated in British English. It is especially useful in essays about alternatives to prison, where writers often distinguish between dangerous and non-violent offenders.",
+      "tags": [
+        "offences",
+        "punishment"
+      ]
+    },
+    {
+      "id": "armed",
+      "term": "armed",
+      "pos": "adjective",
+      "ipa": "/ɑːmd/",
+      "definition": "carrying a weapon, especially a gun",
+      "example": "In some countries ordinary police officers are not routinely armed, and only specially trained units carry guns.",
+      "antonyms": [
+        "unarmed"
+      ],
+      "collocations": [
+        "armed robbery",
+        "armed police",
+        "heavily armed"
+      ],
+      "family": [
+        "arms (n)",
+        "unarmed (adj)"
+      ],
+      "band": 6,
+      "note": "'Armed robbery' is the standard phrase for robbery with a weapon, and 'armed police' are officers who carry guns. Do not confuse 'arms' (weapons) with 'army'.",
+      "tags": [
+        "policing"
+      ]
+    },
+    {
+      "id": "first-time",
+      "term": "first-time",
+      "pos": "adjective",
+      "definition": "describing a person who has never done something before, especially committed an offence",
+      "example": "For first-time offenders, a formal warning is often more effective than a conviction that could follow them for the rest of their lives.",
+      "collocations": [
+        "first-time offenders",
+        "a first-time offence"
+      ],
+      "band": 6,
+      "note": "Only used before a noun: 'a first-time offender', not 'an offender who is first-time'. 'First offender' and 'first offence' are common alternatives.",
+      "tags": [
+        "punishment",
+        "young-offenders"
+      ]
+    },
+    {
+      "id": "tough-on-crime",
+      "term": "tough on crime",
+      "pos": "phrase",
+      "definition": "in favour of strict laws and severe punishment for offenders",
+      "example": "Politicians always want to look tough on crime, but building more prisons doesn't automatically make communities any safer.",
+      "antonyms": [
+        "soft on crime"
+      ],
+      "collocations": [
+        "get tough on crime",
+        "be seen as tough on crime",
+        "tough-on-crime policies"
+      ],
+      "band": 6,
+      "note": "The preposition is 'on': 'tough on crime', 'soft on crime'. Hyphenate it before a noun ('tough-on-crime policies'). In a balanced essay you might write 'a stricter approach to crime' instead.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "behind-bars",
+      "term": "behind bars",
+      "pos": "idiom",
+      "ipa": "/bɪˌhaɪnd ˈbɑːz/",
+      "definition": "in prison",
+      "example": "He spent most of his twenties behind bars, and now he visits schools to talk to students about the choices he regrets.",
+      "synonyms": [
+        "in prison",
+        "in jail"
+      ],
+      "collocations": [
+        "put sb behind bars",
+        "spend years behind bars",
+        "keep sb behind bars"
+      ],
+      "band": 6,
+      "note": "Neutral to informal and common in journalism and Speaking. Do not add 'the': 'behind bars', not 'behind the bars'.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "turn-to-crime",
+      "term": "turn to crime",
+      "pos": "phrase",
+      "definition": "to start committing offences, often because of difficult circumstances",
+      "example": "When the factories in the region closed, some young people with no qualifications turned to crime simply to get by.",
+      "synonyms": [
+        "be drawn into crime"
+      ],
+      "collocations": [
+        "turn to crime out of desperation",
+        "turn to petty crime",
+        "be forced to turn to crime"
+      ],
+      "band": 6,
+      "note": "Add a reason with 'because of' or 'out of': 'turn to crime out of necessity'. It is ideal for cause-and-effect essays about why people offend. Do not add an article: 'turn to crime', not 'turn to a crime'.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "capital-punishment",
+      "term": "capital punishment",
+      "pos": "noun",
+      "ipa": "/ˌkæpɪtl ˈpʌnɪʃmənt/",
+      "definition": "the execution of a person by the state as the penalty for a very serious crime",
+      "example": "Opponents of capital punishment point out that a mistaken conviction can never be put right once the sentence has been carried out.",
+      "synonyms": [
+        "the death penalty"
+      ],
+      "collocations": [
+        "abolish capital punishment",
+        "reintroduce capital punishment",
+        "support for capital punishment"
+      ],
+      "band": 7,
+      "note": "Uncountable and used without an article ('Capital punishment was abolished'), whereas 'the death penalty' needs 'the'. Here 'capital' comes from the Latin word for 'head' and has nothing to do with a capital city.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "rehabilitation",
+      "term": "rehabilitation",
+      "pos": "noun",
+      "ipa": "/ˌriːəˌbɪlɪˈteɪʃn/",
+      "definition": "the process of helping an offender to change their behaviour and return to normal life in society",
+      "example": "Prisons that focus on rehabilitation, offering education and job training, aim to release people who can support themselves without returning to crime.",
+      "synonyms": [
+        "reform"
+      ],
+      "collocations": [
+        "the rehabilitation of offenders",
+        "focus on rehabilitation",
+        "rehabilitation programmes"
+      ],
+      "family": [
+        "rehabilitate (v)",
+        "rehabilitative (adj)"
+      ],
+      "band": 7,
+      "note": "Uncountable. In Task 2 it is the natural opposite of punishment: 'Should prisons focus on punishment or rehabilitation?' The short form 'rehab' is informal and usually refers to treatment for drug or alcohol addiction.",
+      "tags": [
+        "rehabilitation"
+      ]
+    },
+    {
+      "id": "law-enforcement",
+      "term": "law enforcement",
+      "pos": "noun",
+      "definition": "the work of the police and other official bodies in making sure that people follow legal rules and in catching those who do not",
+      "example": "Law enforcement agencies are increasingly working across borders, because a great deal of fraud is now carried out online from other countries.",
+      "synonyms": [
+        "policing"
+      ],
+      "collocations": [
+        "law enforcement agencies",
+        "law enforcement officers",
+        "effective law enforcement"
+      ],
+      "band": 7,
+      "note": "Uncountable and used without 'a'. It often works like an adjective before another noun ('law enforcement officers'). 'Policing' is a more everyday British alternative.",
+      "tags": [
+        "policing"
+      ]
+    },
+    {
+      "id": "criminal-justice-system",
+      "term": "criminal justice system",
+      "pos": "noun",
+      "definition": "the police, courts, prisons and other services that deal with offences and the people involved in them",
+      "example": "Victims often say they feel forgotten by the criminal justice system, which tends to focus on the accused rather than on those who were harmed.",
+      "synonyms": [
+        "the justice system"
+      ],
+      "collocations": [
+        "reform the criminal justice system",
+        "confidence in the criminal justice system",
+        "pass through the criminal justice system"
+      ],
+      "band": 7,
+      "note": "Normally used with 'the'. It is a useful collective term in essays when you mean everything from arrest to release, rather than only 'the courts' or 'the police'.",
+      "tags": [
+        "legal-system"
+      ]
+    },
+    {
+      "id": "white-collar-crime",
+      "term": "white-collar crime",
+      "pos": "noun",
+      "definition": "illegal acts such as fraud or tax evasion, committed by professional people or office workers, usually for financial gain",
+      "example": "White-collar crime may seem less serious than burglary, but a single case of investment fraud can wipe out the savings of thousands of people.",
+      "collocations": [
+        "commit white-collar crime",
+        "white-collar criminals",
+        "prosecute white-collar crime"
+      ],
+      "band": 7,
+      "note": "Hyphenate 'white-collar' before a noun. It is usually uncountable and contrasts with 'street crime' such as robbery and theft. Typical examples to mention are fraud, embezzlement and tax evasion.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "inmate",
+      "term": "inmate",
+      "pos": "noun",
+      "ipa": "/ˈɪnmeɪt/",
+      "definition": "a person who is kept in a prison",
+      "example": "Overcrowding means that in some prisons two or three inmates have to share a cell designed for one.",
+      "synonyms": [
+        "prisoner"
+      ],
+      "collocations": [
+        "fellow inmates",
+        "prison inmates",
+        "former inmates"
+      ],
+      "band": 7,
+      "note": "'Inmate' is common in reports and journalism, while 'prisoner' is the most neutral everyday word. 'Convict' as a noun can sound harsh, so it is best avoided in a balanced essay.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "parole",
+      "term": "parole",
+      "pos": "noun",
+      "ipa": "/pəˈrəʊl/",
+      "definition": "permission for a prisoner to leave prison before the end of their sentence, on condition that they behave well and report regularly to an officer",
+      "example": "After eight years she became eligible for parole, but the board decided that she still posed a risk to the public.",
+      "collocations": [
+        "be released on parole",
+        "be eligible for parole",
+        "a parole board"
+      ],
+      "family": [
+        "parole (v)"
+      ],
+      "band": 7,
+      "note": "Use 'on parole' ('He is on parole'). Do not confuse it with 'probation', which is supervision in the community that is often given instead of prison rather than after it.",
+      "tags": [
+        "rehabilitation",
+        "legal-system"
+      ]
+    },
+    {
+      "id": "zero-tolerance",
+      "term": "zero tolerance",
+      "pos": "noun",
+      "ipa": "/ˌzɪərəʊ ˈtɒlərəns/",
+      "definition": "a strict policy of punishing every offence, however minor, to show that no law-breaking will be accepted",
+      "example": "The new mayor promised zero tolerance of street drinking, but critics say the policy has simply moved the problem to other parts of the city.",
+      "collocations": [
+        "a zero-tolerance policy",
+        "a zero-tolerance approach",
+        "zero tolerance of"
+      ],
+      "band": 7,
+      "note": "Hyphenate it before a noun: 'a zero-tolerance policy'. Otherwise use 'zero tolerance of', 'for' or 'towards' something: 'zero tolerance of violence'.",
+      "tags": [
+        "policing",
+        "punishment"
+      ]
+    },
+    {
+      "id": "custodial-sentence",
+      "term": "custodial sentence",
+      "pos": "noun",
+      "definition": "a punishment in which the offender is sent to prison for a period of time",
+      "example": "In most legal systems a custodial sentence is meant to be a last resort, used only when no other punishment would protect the public.",
+      "synonyms": [
+        "prison sentence",
+        "jail term"
+      ],
+      "antonyms": [
+        "non-custodial sentence"
+      ],
+      "collocations": [
+        "receive a custodial sentence",
+        "a lengthy custodial sentence",
+        "avoid a custodial sentence"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Formal and typical of legal or report language; in Speaking, 'a prison sentence' sounds more natural. Its opposite, 'a non-custodial sentence', covers fines, community service and similar punishments.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "convict",
+      "term": "convict",
+      "pos": "verb",
+      "ipa": "/kənˈvɪkt/",
+      "definition": "to decide officially in a court that someone is guilty of a crime",
+      "example": "Even when a suspect has been arrested, there may not be enough evidence to convict them.",
+      "antonyms": [
+        "acquit"
+      ],
+      "collocations": [
+        "be convicted of",
+        "convicted criminals",
+        "be wrongly convicted"
+      ],
+      "family": [
+        "conviction (n)",
+        "convict (n)"
+      ],
+      "band": 7,
+      "note": "Use 'convicted of', not 'convicted for': 'She was convicted of fraud.' The noun 'convict' (a prisoner) is stressed on the first syllable, the verb on the second. 'Previous convictions' means earlier crimes on someone's record.",
+      "tags": [
+        "legal-system"
+      ]
+    },
+    {
+      "id": "prosecute",
+      "term": "prosecute",
+      "pos": "verb",
+      "ipa": "/ˈprɒsɪkjuːt/",
+      "definition": "to officially accuse someone of a crime and try to prove it in a court",
+      "example": "Two directors of the building firm were prosecuted for ignoring safety rules that led to a worker being seriously injured.",
+      "collocations": [
+        "prosecute sb for sth",
+        "be prosecuted for",
+        "decide not to prosecute"
+      ],
+      "family": [
+        "prosecution (n)",
+        "prosecutor (n)"
+      ],
+      "band": 7,
+      "note": "Do not confuse it with 'persecute', which means to treat people cruelly because of their beliefs or identity. The crime follows 'for': 'prosecuted for tax evasion'. 'The prosecution' is also the side in court that argues the accused is guilty.",
+      "tags": [
+        "legal-system"
+      ]
+    },
+    {
+      "id": "deter",
+      "term": "deter",
+      "pos": "verb",
+      "ipa": "/dɪˈtɜː(r)/",
+      "definition": "to make someone decide not to do something by making them worried about what will happen if they do it",
+      "example": "Research suggests that the likelihood of being caught deters people from committing crime far more than the length of the sentence they might receive.",
+      "synonyms": [
+        "discourage",
+        "put off"
+      ],
+      "collocations": [
+        "deter sb from doing sth",
+        "deter crime",
+        "act as a deterrent"
+      ],
+      "family": [
+        "deterrent (n, adj)",
+        "deterrence (n)"
+      ],
+      "band": 7,
+      "note": "The pattern is 'deter sb from doing sth', not 'deter sb to do'. Double the r: deterred, deterring. The noun 'deterrent' is essential in punishment essays: 'Prison acts as a deterrent.'",
+      "tags": [
+        "punishment",
+        "prevention"
+      ]
+    },
+    {
+      "id": "reoffend",
+      "term": "reoffend",
+      "pos": "verb",
+      "ipa": "/ˌriːəˈfend/",
+      "definition": "to commit another crime after being punished for an earlier one",
+      "example": "The evaluation found that drivers who completed the safety course were less likely to reoffend over the next three years than those who paid a fine instead.",
+      "collocations": [
+        "be likely to reoffend",
+        "the risk of reoffending",
+        "reoffending rates"
+      ],
+      "family": [
+        "reoffending (n)",
+        "reoffender (n)"
+      ],
+      "band": 7,
+      "note": "Usually written as one word with no hyphen. It has no object: 'He reoffended', not 'He reoffended a crime'. 'Reoffending' is the everyday alternative to the formal 'recidivism'.",
+      "tags": [
+        "rehabilitation"
+      ]
+    },
+    {
+      "id": "reintegrate",
+      "term": "reintegrate",
+      "pos": "verb",
+      "definition": "to help someone, especially a former prisoner, become an accepted and active part of society again",
+      "example": "Charities that help former prisoners find housing play a vital role in reintegrating them into the community.",
+      "collocations": [
+        "reintegrate into society",
+        "reintegrate ex-offenders",
+        "help sb reintegrate"
+      ],
+      "family": [
+        "reintegration (n)"
+      ],
+      "band": 7,
+      "note": "Use 'into': 'reintegrate into society'. It can take an object ('reintegrate offenders into the community') or none ('find it hard to reintegrate'). 'Reintegration' makes a strong noun for essay topic sentences.",
+      "tags": [
+        "rehabilitation"
+      ]
+    },
+    {
+      "id": "reform",
+      "term": "reform",
+      "pos": "verb",
+      "ipa": "/rɪˈfɔːm/",
+      "definition": "to improve a system by making changes to it, or to help a person stop behaving badly",
+      "example": "Few people believe that a three-month sentence is long enough to reform someone who has been stealing cars since the age of fourteen.",
+      "synonyms": [
+        "rehabilitate",
+        "overhaul"
+      ],
+      "collocations": [
+        "reform offenders",
+        "reform the prison system",
+        "a reformed character"
+      ],
+      "family": [
+        "reform (n)",
+        "reformed (adj)",
+        "reformer (n)"
+      ],
+      "band": 7,
+      "note": "Both meanings are useful: you can 'reform the justice system' (change it) or 'reform an offender' (make them a better person). 'A reformed character' is someone who has stopped behaving badly. 'Re-form' with a hyphen means 'form again', a different word.",
+      "tags": [
+        "rehabilitation"
+      ]
+    },
+    {
+      "id": "steer-sb-away-from-sth",
+      "term": "steer sb away from sth",
+      "pos": "phrasal verb",
+      "definition": "to influence someone gently so that they avoid a particular activity or way of life",
+      "example": "Sports clubs and music projects can steer young people away from crime by giving them something positive to do in the evenings.",
+      "synonyms": [
+        "divert",
+        "dissuade"
+      ],
+      "collocations": [
+        "steer young people away from crime",
+        "steer sb away from gangs",
+        "steer sb away from trouble"
+      ],
+      "band": 7,
+      "note": "The person goes between 'steer' and 'away': 'steer them away from gangs'. Learners often write 'prevent young people from crime', which sounds unnatural: say 'prevent them from committing crime' or 'steer them away from crime'.",
+      "tags": [
+        "prevention",
+        "young-offenders"
+      ]
+    },
+    {
+      "id": "lenient",
+      "term": "lenient",
+      "pos": "adjective",
+      "ipa": "/ˈliːniənt/",
+      "definition": "not as strict or severe in punishing someone as might be expected",
+      "example": "Victims' groups often complain that sentences for online fraud are far too lenient, given the damage it can do to people's lives.",
+      "synonyms": [
+        "soft",
+        "light"
+      ],
+      "antonyms": [
+        "harsh",
+        "severe"
+      ],
+      "collocations": [
+        "a lenient sentence",
+        "be lenient with offenders",
+        "unduly lenient"
+      ],
+      "family": [
+        "leniency (n)",
+        "leniently (adv)"
+      ],
+      "band": 7,
+      "note": "Use 'lenient with' or 'lenient on' someone. In British legal language an 'unduly lenient' sentence is one considered too light. 'Soft on crime' is the informal, usually critical, equivalent.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "law-abiding",
+      "term": "law-abiding",
+      "pos": "adjective",
+      "ipa": "/ˈlɔː əbaɪdɪŋ/",
+      "definition": "obeying legal rules and behaving in a responsible way",
+      "example": "People who defend random identity checks often say that law-abiding citizens have nothing to fear, but this ignores the risk of innocent people being wrongly targeted.",
+      "collocations": [
+        "law-abiding citizens",
+        "a law-abiding member of society",
+        "otherwise law-abiding"
+      ],
+      "family": [
+        "abide by (phrasal verb)"
+      ],
+      "band": 7,
+      "note": "Always hyphenated. 'Law-abiding citizens' is a very common phrase in essays about punishment, safety and surveillance. The related verb phrase is 'abide by the law', meaning 'obey it'.",
+      "tags": [
+        "offences"
+      ]
+    },
+    {
+      "id": "juvenile",
+      "term": "juvenile",
+      "pos": "adjective",
+      "ipa": "/ˈdʒuːvənaɪl/",
+      "definition": "connected with young people who are not yet adults, especially in legal contexts",
+      "example": "In many countries, juvenile offenders are dealt with in separate courts, where the emphasis is on education rather than punishment.",
+      "collocations": [
+        "juvenile offenders",
+        "juvenile crime",
+        "juvenile delinquency"
+      ],
+      "family": [
+        "juvenile (n)"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Formal and legal in this sense; 'youth crime' and 'young offenders' are more everyday. Outside legal contexts 'juvenile' is critical and means 'childish' ('juvenile jokes'), so do not use it to describe young people's behaviour in general.",
+      "tags": [
+        "young-offenders"
+      ]
+    },
+    {
+      "id": "preventive",
+      "term": "preventive",
+      "pos": "adjective",
+      "ipa": "/prɪˈventɪv/",
+      "definition": "intended to stop something bad, such as crime, from happening",
+      "example": "Preventive work with families, such as parenting classes and early support for children who are excluded from school, may save money on prisons in the long run.",
+      "synonyms": [
+        "preventative"
+      ],
+      "collocations": [
+        "preventive measures",
+        "preventive action",
+        "a preventive approach"
+      ],
+      "family": [
+        "prevent (v)",
+        "prevention (n)"
+      ],
+      "band": 7,
+      "note": "'Preventive' and 'preventative' are both correct and mean the same; just use one form consistently. In essays it pairs naturally with a plural noun: 'a range of preventive measures'.",
+      "tags": [
+        "prevention"
+      ]
+    },
+    {
+      "id": "hardened",
+      "term": "hardened",
+      "pos": "adjective",
+      "ipa": "/ˈhɑːdnd/",
+      "definition": "having committed many crimes and being unlikely to change",
+      "example": "Putting a first-time shoplifter in the same wing as hardened criminals may teach them more about crime than about changing their behaviour.",
+      "collocations": [
+        "hardened criminals",
+        "hardened offenders"
+      ],
+      "band": 7,
+      "note": "Used only before a noun, almost always 'criminal' or 'offender' in this sense. It can also describe people made tough by experience ('hardened journalists'), but in crime essays it suggests someone who will not easily change.",
+      "tags": [
+        "offences",
+        "rehabilitation"
+      ]
+    },
+    {
+      "id": "crime-ridden",
+      "term": "crime-ridden",
+      "pos": "adjective",
+      "definition": "full of illegal activity; affected by a lot of offences",
+      "example": "The report describes how a once crime-ridden housing estate was transformed after residents, police and the council started working together.",
+      "synonyms": [
+        "high-crime"
+      ],
+      "collocations": [
+        "a crime-ridden area",
+        "crime-ridden neighbourhoods",
+        "crime-ridden streets"
+      ],
+      "band": 7,
+      "note": "The suffix '-ridden' means 'full of something unpleasant', as in 'debt-ridden' or 'disease-ridden'. It is quite strong, so keep it for areas with serious, long-term problems.",
+      "tags": [
+        "offences",
+        "prevention"
+      ]
+    },
+    {
+      "id": "innocent-until-proven-guilty",
+      "term": "innocent until proven guilty",
+      "pos": "phrase",
+      "definition": "the legal principle that a person accused of an offence must be treated as not having done it unless a court decides otherwise",
+      "example": "Posting a suspect's name and photo online before the trial ignores the basic principle that everyone is innocent until proven guilty.",
+      "synonyms": [
+        "the presumption of innocence"
+      ],
+      "collocations": [
+        "be presumed innocent until proven guilty",
+        "the principle that everyone is innocent until proven guilty"
+      ],
+      "band": 7,
+      "note": "'Proved' is also possible ('innocent until proved guilty'), but 'proven' is far more common in this fixed phrase. In formal writing, 'the presumption of innocence' names the principle.",
+      "tags": [
+        "legal-system"
+      ]
+    },
+    {
+      "id": "a-slap-on-the-wrist",
+      "term": "a slap on the wrist",
+      "pos": "idiom",
+      "definition": "a punishment that is much too mild for what someone has done",
+      "example": "A small fine is just a slap on the wrist for a company that makes millions from selling its customers' data illegally.",
+      "synonyms": [
+        "a token punishment"
+      ],
+      "collocations": [
+        "get off with a slap on the wrist",
+        "receive a slap on the wrist",
+        "little more than a slap on the wrist"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Informal and always critical. 'Get off with a slap on the wrist' means 'receive only a light punishment'. In essays, 'an inadequate penalty' or 'an unduly lenient sentence' is the formal equivalent.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "recidivism",
+      "term": "recidivism",
+      "pos": "noun",
+      "ipa": "/rɪˈsɪdɪvɪzəm/",
+      "definition": "the tendency of people who have been punished for a crime to commit further crimes",
+      "example": "Recidivism rates among young adults released from short sentences remain stubbornly high, with many back in custody within two years.",
+      "synonyms": [
+        "reoffending"
+      ],
+      "collocations": [
+        "recidivism rates",
+        "reduce recidivism",
+        "high levels of recidivism"
+      ],
+      "family": [
+        "recidivist (n, adj)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal and academic: excellent in Task 2, but in Speaking 'reoffending' sounds more natural. It is uncountable: 'the rate of recidivism', not 'a recidivism'.",
+      "tags": [
+        "rehabilitation"
+      ]
+    },
+    {
+      "id": "restorative-justice",
+      "term": "restorative justice",
+      "pos": "noun",
+      "definition": "an approach in which offenders meet or communicate with the people they have harmed, so that they understand the damage caused and can try to put it right",
+      "example": "Under a restorative justice scheme, a teenager who damaged a café might meet the owner, apologise in person and help to repair the shop.",
+      "collocations": [
+        "a restorative justice scheme",
+        "a restorative justice meeting",
+        "take part in restorative justice"
+      ],
+      "band": 8,
+      "note": "Uncountable. It is usually presented as an alternative or addition to punishment, so it fits neatly into essays that compare punishment with rehabilitation. Victims normally take part voluntarily.",
+      "tags": [
+        "rehabilitation",
+        "punishment"
+      ]
+    },
+    {
+      "id": "miscarriage-of-justice",
+      "term": "miscarriage of justice",
+      "pos": "noun",
+      "definition": "a situation in which a court makes a wrong decision, especially when an innocent person is punished",
+      "example": "DNA evidence has helped to expose a number of miscarriages of justice, freeing people who spent years in prison for crimes they did not commit.",
+      "collocations": [
+        "a serious miscarriage of justice",
+        "prevent miscarriages of justice",
+        "the victim of a miscarriage of justice"
+      ],
+      "band": 8,
+      "note": "Countable: 'a miscarriage of justice', plural 'miscarriages of justice'. Always keep 'of justice': on its own, 'miscarriage' means the loss of a baby during pregnancy.",
+      "tags": [
+        "legal-system"
+      ]
+    },
+    {
+      "id": "incarcerate",
+      "term": "incarcerate",
+      "pos": "verb",
+      "ipa": "/ɪnˈkɑːsəreɪt/",
+      "definition": "to put someone in prison or keep them there",
+      "example": "Critics argue that it makes little sense to incarcerate people for minor drug offences when treatment would be cheaper and more effective.",
+      "synonyms": [
+        "imprison",
+        "jail"
+      ],
+      "collocations": [
+        "be incarcerated for",
+        "incarcerate offenders",
+        "incarceration rates"
+      ],
+      "family": [
+        "incarceration (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Very formal and usually passive ('He was incarcerated for six years'). It suits Task 2 and report writing; in Speaking, 'send to prison' or 'lock up' sounds more natural. 'The incarceration rate' is the standard term for the share of a population in prison.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "punitive",
+      "term": "punitive",
+      "pos": "adjective",
+      "ipa": "/ˈpjuːnətɪv/",
+      "definition": "intended to punish someone, often severely",
+      "example": "Countries with the most punitive sentencing policies do not necessarily have lower crime rates than those that invest heavily in rehabilitation.",
+      "antonyms": [
+        "rehabilitative"
+      ],
+      "collocations": [
+        "punitive measures",
+        "a punitive approach",
+        "punitive sentencing"
+      ],
+      "family": [
+        "punish (v)",
+        "punishment (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal and often critical, suggesting that punishment is the main or only aim. It works well when contrasting two philosophies: 'punitive versus rehabilitative approaches to crime'.",
+      "tags": [
+        "punishment"
+      ]
+    },
+    {
+      "id": "draconian",
+      "term": "draconian",
+      "pos": "adjective",
+      "ipa": "/drəˈkəʊniən/",
+      "definition": "(of laws or punishments) extremely harsh, often far more severe than seems fair",
+      "example": "Banning all teenagers from the town centre after 9 p.m. would be a draconian response to the behaviour of a small minority.",
+      "synonyms": [
+        "excessively harsh"
+      ],
+      "collocations": [
+        "draconian laws",
+        "draconian measures",
+        "draconian punishments"
+      ],
+      "band": 8,
+      "note": "Strongly disapproving: use it to criticise a law or rule, not simply to describe it. It comes from Draco, a lawmaker in ancient Athens known for very severe laws, and is usually written with a small d.",
+      "tags": [
+        "punishment"
+      ]
+    }
+  ]
+}
