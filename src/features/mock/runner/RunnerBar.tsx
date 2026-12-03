@@ -17,7 +17,7 @@ export function RunnerBar({ title, sections, index, timer, onLeave }: RunnerBarP
   const current = sections[index];
   const Icon = current ? SKILL_META[current].icon : SKILL_META.mock.icon;
   return (
-    <header className="border-b border-line bg-bg/90 px-3 pt-[env(safe-area-inset-top)] backdrop-blur-md sm:px-6 lg:px-10">
+    <header className="border-b border-line bg-bg/90 px-3 pt-[var(--sa-top)] backdrop-blur-md sm:px-6 lg:px-10">
       <div className="mx-auto flex min-h-16 max-w-[1440px] items-center gap-3 py-2">
         <IconButton label="Leave the test" icon={X} variant="ghost" onClick={onLeave} />
         <SkillScope skill={current ?? 'mock'} className="flex min-w-0 items-center gap-2.5">

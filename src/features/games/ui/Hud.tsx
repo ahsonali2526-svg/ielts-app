@@ -18,7 +18,7 @@ export function GameHud({ score, onQuit, children, progress }: GameHudProps) {
   const reduce = useReducedMotion();
   const mult = comboMultiplier(score.combo);
   return (
-    <div className="sticky top-0 z-30 -mx-4 mb-4 border-b border-line/60 bg-bg/85 px-4 pt-[calc(env(safe-area-inset-top)+0.5rem)] pb-2 backdrop-blur-md sm:mx-0 sm:rounded-b-3xl sm:border-x">
+    <div className="sticky top-0 z-30 -mx-4 mb-4 border-b border-line/60 bg-bg/85 px-4 pt-[calc(var(--sa-top)+0.5rem)] pb-2 backdrop-blur-md sm:mx-0 sm:rounded-b-3xl sm:border-x">
       <div className="flex items-center gap-2 sm:gap-3">
         <IconButton label="Quit game" icon={X} variant="ghost" onClick={onQuit} />
         <div className="relative flex min-w-0 items-baseline gap-1.5" aria-live="polite">

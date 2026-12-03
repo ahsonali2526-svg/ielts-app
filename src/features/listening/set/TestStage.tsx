@@ -57,7 +57,7 @@ export function TestStage({ set, session, voice }: TestStageProps) {
     setJump((k) => k + 1);
   };
 
-  const stickyTop = chromeHidden ? 'top-0' : 'top-[calc(3.5rem+env(safe-area-inset-top))]';
+  const stickyTop = chromeHidden ? 'top-0' : 'top-[calc(3.5rem+var(--sa-top))]';
 
   return (
     <div className="grid grid-cols-1 gap-5 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start lg:gap-6">

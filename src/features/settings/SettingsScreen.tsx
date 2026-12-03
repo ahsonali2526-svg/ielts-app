@@ -116,7 +116,7 @@ export function SettingsScreen() {
         <nav
           aria-label="Settings sections"
           className={cx(
-            'sticky top-[calc(3.5rem+env(safe-area-inset-top))] z-20 -mx-4 mb-4 bg-bg/85 px-4 py-2.5 backdrop-blur-md sm:-mx-6 sm:px-6',
+            'sticky top-[calc(3.5rem+var(--sa-top))] z-20 -mx-4 mb-4 bg-bg/85 px-4 py-2.5 backdrop-blur-md sm:-mx-6 sm:px-6',
             'lg:top-6 lg:mx-0 lg:mb-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none',
           )}
         >

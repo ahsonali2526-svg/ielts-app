@@ -61,7 +61,7 @@ const MODAL_SOUND: Partial<Record<string, SoundName>> = { level: 'levelup', badg
 /** The floating "+XP" chip: above the phone tab bar, top centre on desktop. */
 function XpChipView({ amount, pulseKey, reduce, inset }: { amount: number | null; pulseKey: number; reduce: boolean; inset?: string }) {
   return (
-    <div className={cx('pointer-events-none fixed inset-x-0 bottom-[calc(5.25rem+env(safe-area-inset-bottom))] z-[75] flex justify-center lg:bottom-auto lg:top-6', inset)}>
+    <div className={cx('pointer-events-none fixed inset-x-0 bottom-[calc(5.25rem+var(--sa-bottom))] z-[75] flex justify-center lg:bottom-auto lg:top-6', inset)}>
       <AnimatePresence>
         {amount !== null ? (
           <motion.div

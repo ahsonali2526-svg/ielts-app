@@ -16,7 +16,7 @@ import { useShellStatus } from './status';
 export function TopBar() {
   const { streak, practisedToday, xp, level } = useShellStatus();
   return (
-    <header className="sticky top-0 z-40 border-b border-line/60 bg-surface/75 pt-[env(safe-area-inset-top)] backdrop-blur-xl lg:hidden">
+    <header className="sticky top-0 z-40 border-b border-line/60 bg-surface/75 pt-[var(--sa-top)] backdrop-blur-xl lg:hidden">
       <div className="mx-auto flex h-14 max-w-[70rem] items-center gap-2 px-4 sm:px-6">
         <Link to="/" aria-label="Cloud Nine IELTS, home" className="-ml-1 rounded-2xl p-1">
           <Logo size={32} withWordmark />

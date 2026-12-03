@@ -333,7 +333,7 @@ function ToasterHost({ auto }: { auto: boolean }) {
         aria-relevant="additions text"
         className={cx(
           'pointer-events-none fixed z-[80] flex gap-2.5',
-          mobile ? 'inset-x-0 top-0 flex-col-reverse items-center px-3 pt-[max(0.75rem,env(safe-area-inset-top))]' : 'bottom-0 right-0 w-[26rem] flex-col items-end p-6',
+          mobile ? 'inset-x-0 top-0 flex-col-reverse items-center px-3 pt-[max(0.75rem,var(--sa-top))]' : 'bottom-0 right-0 w-[26rem] flex-col items-end p-6',
         )}
       >
         <ol className="contents">

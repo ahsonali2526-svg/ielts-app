@@ -160,7 +160,7 @@ export function FlashSession({ cards, mode, refId, title, backTo, quizDeckId }: 
         </AnimatePresence>
       </main>
 
-      <footer className="sticky bottom-0 -mx-4 bg-linear-to-t from-bg from-75% to-transparent px-4 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-6 sm:-mx-6 sm:px-6">
+      <footer className="sticky bottom-0 -mx-4 bg-linear-to-t from-bg from-75% to-transparent px-4 pb-[max(0.5rem,var(--sa-bottom))] pt-6 sm:-mx-6 sm:px-6">
         {state.flipped && intervals ? (
           <motion.div initial={reduce ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.2 }}>
             <p className="mb-2 hidden text-center text-[0.875rem] font-semibold text-muted sm:block">How well did you know it?</p>

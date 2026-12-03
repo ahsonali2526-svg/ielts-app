@@ -197,7 +197,7 @@ function LessonReader({ lesson, onPractise }: { lesson: GrammarLesson; onPractis
             </Button>
           </Card>
           {/* Phones: the one obvious action floats above the tab bar while you read. */}
-          <div className="sticky bottom-[calc(5.75rem+env(safe-area-inset-bottom))] z-30 lg:hidden">
+          <div className="sticky bottom-[calc(5.75rem+var(--sa-bottom))] z-30 lg:hidden">
             <Button variant="skill" size="lg" full icon={Play} onClick={onPractise} className="shadow-raised">
               Practise ({n} questions)
             </Button>

@@ -23,7 +23,7 @@ export function ReadingProgressBar({ progress }: { progress: ReturnType<typeof u
   const reduce = useReducedMotion();
   const smooth = useSpring(progress, { stiffness: 260, damping: 40, restDelta: 0.001 });
   return (
-    <div aria-hidden="true" className="pointer-events-none fixed inset-x-0 top-[calc(3.5rem+env(safe-area-inset-top))] z-30 h-1 bg-skill/12 lg:top-0 lg:z-50">
+    <div aria-hidden="true" className="pointer-events-none fixed inset-x-0 top-[calc(3.5rem+var(--sa-top))] z-30 h-1 bg-skill/12 lg:top-0 lg:z-50">
       <motion.div className="h-full origin-left rounded-r-full bg-linear-to-r from-skill-from to-skill-to shadow-[0_0_12px_var(--skill)]" style={{ scaleX: reduce ? progress : smooth }} />
     </div>
   );

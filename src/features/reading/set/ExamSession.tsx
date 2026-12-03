@@ -181,7 +181,7 @@ export function ExamSession({ set, entry, mode, resume, onRetry }: ExamSessionPr
   };
 
   const leftLabel = set.texts.length > 1 ? 'Texts' : 'Passage';
-  const stickyTop = chromeHidden ? '3.75rem' : 'calc(3.5rem + env(safe-area-inset-top))';
+  const stickyTop = chromeHidden ? '3.75rem' : 'calc(3.5rem + var(--sa-top))';
   const flaggedActive = active !== undefined && flagged.has(active);
 
   const passage = (
@@ -265,7 +265,7 @@ export function ExamSession({ set, entry, mode, resume, onRetry }: ExamSessionPr
       />
 
       <div
-        style={mobile ? { bottom: chromeHidden ? 0 : 'calc(4rem + max(0.5rem, env(safe-area-inset-bottom)))' } : undefined}
+        style={mobile ? { bottom: chromeHidden ? 0 : 'calc(4rem + max(0.5rem, var(--sa-bottom)))' } : undefined}
         className={cx('mt-4', mobile && 'sticky z-30 -mx-4 bg-bg/95 px-4 pt-2 backdrop-blur-md sm:-mx-6 sm:px-6', mobile && (chromeHidden ? 'pb-safe' : 'pb-2'))}
       >
         <Card padding="none" className="flex items-center gap-3 px-3 py-2 sm:gap-4 sm:px-5 sm:py-3">

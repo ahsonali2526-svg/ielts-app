@@ -317,7 +317,7 @@ export function Sheet({ open, onClose, title, description, children, footer, sid
             ) : null}
             <DialogHeader title={title} description={description} iconTone="skill" titleId={titleId} descriptionId={descriptionId} onClose={onClose} />
             <div className="min-h-0 flex-1 overflow-y-auto px-5 py-4 sm:px-6">{children}</div>
-            {footer ? <div className={cx(SHEET_FOOTER, bottom && 'pb-[max(1rem,env(safe-area-inset-bottom))]')}>{footer}</div> : bottom ? <div className="pb-safe shrink-0" /> : null}
+            {footer ? <div className={cx(SHEET_FOOTER, bottom && 'pb-[max(1rem,var(--sa-bottom))]')}>{footer}</div> : bottom ? <div className="pb-safe shrink-0" /> : null}
           </motion.div>
         </div>
       ) : null}

@@ -73,7 +73,7 @@ export function ReadingReview({ sets, answers, general }: { sets: readonly Readi
         pane={pane}
         onPaneChange={setPane}
         height="calc(100dvh - 8rem)"
-        stickyTop="calc(3.5rem + env(safe-area-inset-top))"
+        stickyTop="calc(3.5rem + var(--sa-top))"
       />
     </div>
   );

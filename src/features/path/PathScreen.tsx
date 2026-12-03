@@ -202,7 +202,7 @@ export function PathScreen() {
       </div>
 
       {mobile && next && !summaryVisible && (
-        <div className="pointer-events-none fixed inset-x-0 bottom-[calc(5.25rem+env(safe-area-inset-bottom))] z-30 flex justify-center px-4 animate-rise">
+        <div className="pointer-events-none fixed inset-x-0 bottom-[calc(5.25rem+var(--sa-bottom))] z-30 flex justify-center px-4 animate-rise">
           <div className="pointer-events-auto w-full max-w-sm">
             <Link
               to={next.node.to}

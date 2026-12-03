@@ -55,7 +55,7 @@ export function MobileAnswerBar({ session, groups, active, onSelect, onSubmit, c
   return (
     <div
       className={cx('sticky z-30 -mx-4 bg-bg/90 px-4 pt-2 backdrop-blur-md sm:-mx-6 sm:px-6 lg:hidden', chromeHidden ? 'bottom-0 pb-safe' : 'pb-2')}
-      style={chromeHidden ? undefined : { bottom: 'calc(4rem + max(0.5rem, env(safe-area-inset-bottom)))' }}
+      style={chromeHidden ? undefined : { bottom: 'calc(4rem + max(0.5rem, var(--sa-bottom)))' }}
     >
       <Card padding="none" className="flex items-center gap-2 py-2 pl-2 pr-2">
         <QuestionNav groups={groups} answers={session.answers} active={active} onSelect={onSelect} hideSummary className="min-w-0 flex-1" />

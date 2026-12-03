@@ -178,7 +178,7 @@ export function WelcomeScreen() {
             </motion.section>
           </AnimatePresence>
 
-          <div className="sticky bottom-0 z-10 -mx-4 mt-6 flex flex-col-reverse gap-2 bg-linear-to-t from-bg from-70% to-transparent px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-6 sm:-mx-6 sm:flex-row sm:items-center sm:justify-end sm:px-6 lg:mx-0 lg:px-0 lg:pb-6">
+          <div className="sticky bottom-0 z-10 -mx-4 mt-6 flex flex-col-reverse gap-2 bg-linear-to-t from-bg from-70% to-transparent px-4 pb-[max(1rem,var(--sa-bottom))] pt-6 sm:-mx-6 sm:flex-row sm:items-center sm:justify-end sm:px-6 lg:mx-0 lg:px-0 lg:pb-6">
             {SKIPPABLE.has(id) && !(id === 'name' && draft.name.trim()) ? (
               <Button variant="ghost" size="lg" onClick={skip} className="sm:mr-auto">
                 Skip

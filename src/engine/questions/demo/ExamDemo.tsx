@@ -20,8 +20,8 @@ export function ExamDemo({ set, initialMode, prefill }: { set: LoadedSet; initia
   const mobile = useIsMobile();
   // The app's phone top bar (3.5rem) and tab bar (4rem + safe area) stay on screen in practice mode.
   const { hidden: chromeHidden } = useChrome();
-  const stickyTop = chromeHidden ? '0px' : 'calc(3.5rem + env(safe-area-inset-top))';
-  const stickyBottom = chromeHidden ? '0px' : 'calc(4rem + max(0.5rem, env(safe-area-inset-bottom)))';
+  const stickyTop = chromeHidden ? '0px' : 'calc(3.5rem + var(--sa-top))';
+  const stickyBottom = chromeHidden ? '0px' : 'calc(4rem + max(0.5rem, var(--sa-bottom)))';
   const { answers, setAnswer, setAnswers } = useAnswers(prefill || initialMode === 'review' ? sampleAnswers(set.groups) : {});
   const [mode, setMode] = useState<QuestionMode>(initialMode);
   const [active, setActive] = useState<number | undefined>(undefined);

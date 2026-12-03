@@ -32,7 +32,7 @@ export function Dock(props: DockProps) {
   // Every view highlights the right answer in place, so a long one is not repeated here (it would crowd the screen).
   const showAnswer = !correct && expected.length > 0 && expected.length <= SHORT_ANSWER;
   return (
-    <div className="sticky bottom-[calc(var(--c9-dock-offset,0px)+max(0.75rem,env(safe-area-inset-bottom)))] z-20 mt-auto">
+    <div className="sticky bottom-[calc(var(--c9-dock-offset,0px)+max(0.75rem,var(--sa-bottom)))] z-20 mt-auto">
       {phase === 'answering' ? (
         <div className="flex items-center gap-3 rounded-3xl border border-line/70 bg-surface/90 p-2.5 shadow-raised backdrop-blur-lg sm:p-3">
           <Button variant="ghost" size="lg" onClick={onSkip} className="px-5 text-muted">

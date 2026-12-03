@@ -101,7 +101,7 @@ export function Summary({ result, xp, title, onAgain, onDone, autoFocus = true }
         )}
       </div>
 
-      <div className="sticky bottom-[calc(var(--c9-dock-offset,0px)+max(0.75rem,env(safe-area-inset-bottom)))] z-20 flex w-full items-center gap-2.5 rounded-3xl border border-line/70 bg-surface/90 p-2.5 shadow-raised backdrop-blur-lg sm:justify-end sm:p-3">
+      <div className="sticky bottom-[calc(var(--c9-dock-offset,0px)+max(0.75rem,var(--sa-bottom)))] z-20 flex w-full items-center gap-2.5 rounded-3xl border border-line/70 bg-surface/90 p-2.5 shadow-raised backdrop-blur-lg sm:justify-end sm:p-3">
         {/* Phones get a compact icon button so "Done" keeps a full, easy target beside it. */}
         <IconButton label="Practise again" icon={RotateCcw} variant="outline" size="lg" onClick={onAgain} className="sm:hidden" />
         <Button variant="outline" size="lg" icon={RotateCcw} onClick={onAgain} className="hidden sm:inline-flex">

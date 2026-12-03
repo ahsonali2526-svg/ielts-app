@@ -23,7 +23,7 @@ export function QuestionDock({ groups, answers, flagged, active, onSelect, onFla
   const isFlagged = active !== undefined && flagged.includes(active);
   const flagLabel = isFlagged ? `Remove flag from ${active}` : `Flag question ${active ?? ''}`;
   return (
-    <div className={cx('sticky bottom-0 z-30 -mx-4 mt-4 bg-bg/90 px-4 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 backdrop-blur-md sm:-mx-6 sm:px-6 lg:mx-0 lg:px-0', staticOnDesktop && 'lg:static lg:mt-3 lg:bg-transparent lg:p-0 lg:backdrop-blur-none')}>
+    <div className={cx('sticky bottom-0 z-30 -mx-4 mt-4 bg-bg/90 px-4 pb-[max(0.5rem,var(--sa-bottom))] pt-2 backdrop-blur-md sm:-mx-6 sm:px-6 lg:mx-0 lg:px-0', staticOnDesktop && 'lg:static lg:mt-3 lg:bg-transparent lg:p-0 lg:backdrop-blur-none')}>
       <Card padding="none" className="flex items-center gap-3 px-3 py-2 sm:gap-4 sm:px-5 sm:py-3">
         <QuestionNav groups={groups} answers={answers} flagged={flagged} active={active} onSelect={onSelect} hideSummary className="min-w-0 flex-1" />
         <div className="flex shrink-0 items-center gap-2">
