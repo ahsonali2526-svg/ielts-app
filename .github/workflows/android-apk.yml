@@ -7,6 +7,10 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# Lets the build put the newest APK on this private repo's Releases page.
+permissions:
+  contents: write
+
 jobs:
   apk:
     runs-on: ubuntu-latest
@@ -56,3 +60,16 @@ jobs:
           name: cloud-nine-ielts-apk
           path: out/*.apk
           retention-days: 30
+
+      # The newest APK also goes on the repo's Releases page, so it can be downloaded straight to a phone
+      # (Actions artifacts only come as a zip). The repo is private, so only people with access can see it.
+      - name: Put the APK on the Releases page
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete android-latest --yes --cleanup-tag || true
+          gh release create android-latest out/*.apk \
+            --title "Android app, latest build" \
+            --notes "Debug build of commit ${GITHUB_SHA::7}. On your phone, download the .apk and allow installs from this source when Android asks." \
+            --prerelease --target "$GITHUB_SHA"
