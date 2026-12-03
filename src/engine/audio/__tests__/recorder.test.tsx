@@ -4,9 +4,14 @@
  */
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { phoneSpeech } from '@/lib/speech/env';
+import { createRecognitionClass } from '@/lib/speech/native-recognition';
+import { TRANSCRIPT_NOTE } from '@/lib/speech/transcriber';
 import {
+  FakePhone,
   FakeRecognition,
   installMedia,
+  setUserAgent,
   installRecognition,
   mediaError,
   uninstallMedia,
@@ -224,5 +229,58 @@ describe('VoiceRecorder', () => {
   it('tells the learner when no live transcript is possible', () => {
     render(<VoiceRecorder maxSeconds={60} autoTranscribe onRecorded={() => {}} />);
     expect(screen.getByText(/Live transcripts need Chrome or Edge/)).toBeTruthy();
+  });
+});
+
+describe('VoiceRecorder in the Android app, where the phone writes the answer down', () => {
+  const ANDROID = 'Mozilla/5.0 (Linux; Android 15; Pixel 9; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0 Mobile Safari/537.36';
+  let phone: FakePhone;
+
+  beforeEach(() => {
+    uninstallMedia(); // the phone's recogniser takes the microphone: no MediaRecorder is used
+    setUserAgent(ANDROID);
+    phone = new FakePhone();
+    Object.defineProperty(window, 'SpeechRecognition', { value: createRecognitionClass(phone), configurable: true });
+    phoneSpeech.available = true;
+    phoneSpeech.requestMic = async () => true;
+  });
+
+  afterEach(() => {
+    setUserAgent(null);
+    delete (window as unknown as { SpeechRecognition?: unknown }).SpeechRecognition;
+    phoneSpeech.available = false;
+    phoneSpeech.requestMic = null;
+  });
+
+  it('says it writes the answer down, then hands over the words with no audio', async () => {
+    const onRecorded = vi.fn();
+    render(<VoiceRecorder maxSeconds={60} autoTranscribe onRecorded={onRecorded} />);
+    expect(screen.getByText(TRANSCRIPT_NOTE)).toBeTruthy();
+
+    click('Start recording');
+    await flush();
+    expect(screen.getByRole('button', { name: 'Stop recording' })).toBeTruthy();
+    expect(phone.starts).toHaveLength(1);
+    phone.emit('result', { text: 'My favourite teacher taught me maths' });
+    await flush(4000);
+    expect(screen.getByText(/My favourite teacher taught me maths/)).toBeTruthy();
+
+    click('Stop recording');
+    phone.emit('end');
+    await flush(50);
+    expect(screen.getByText('Your take')).toBeTruthy();
+    expect(document.querySelector('audio')).toBeNull();
+
+    click('Keep this take');
+    expect(onRecorded).toHaveBeenCalledTimes(1);
+    const take = onRecorded.mock.calls[0]?.[0];
+    expect(take).toMatchObject({ transcript: 'My favourite teacher taught me maths' });
+    expect(take.url).toBeUndefined();
+    expect(take.seconds).toBeGreaterThanOrEqual(4);
+  });
+
+  it('records audio as before when the screen does not want a transcript', async () => {
+    render(<VoiceRecorder maxSeconds={60} onRecorded={() => {}} />);
+    expect(screen.queryByText(TRANSCRIPT_NOTE)).toBeNull();
   });
 });

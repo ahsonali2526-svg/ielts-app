@@ -2,6 +2,7 @@
  * Test doubles for the Web Speech and MediaRecorder APIs (jsdom has none). Used only by the unit tests in this
  * folder; nothing here is exported from the barrel or bundled into the app.
  */
+import type { PhoneEvent, PhoneSpeechPlugin } from './native-recognition';
 
 /* ------------------------------------------------------------------ voices */
 
@@ -548,3 +549,44 @@ export function setUserAgent(agent: string | null): void {
   if (agent === null) delete (navigator as unknown as { userAgent?: string }).userAgent;
   else Object.defineProperty(navigator, 'userAgent', { configurable: true, get: () => agent });
 }
+
+/* ------------------------------------------------------------------ the Android app's PhoneSpeech plugin */
+
+type PhoneListener = (data: PhoneEvent) => void;
+
+/** A stand-in for the Android PhoneSpeech plugin: records calls and lets a test fire its events. */
+export class FakePhone implements PhoneSpeechPlugin {
+  listeners = new Map<string, Set<PhoneListener>>();
+  starts: { lang: string; partial: boolean }[] = [];
+  stops = 0;
+  aborts = 0;
+  startError: { code: string } | null = null;
+  mic = 'granted';
+
+  available = async () => ({ available: true });
+  requestPermissions = async () => ({ microphone: this.mic });
+
+  async start(options: { lang: string; partial: boolean }) {
+    this.starts.push(options);
+    if (this.startError) throw this.startError;
+  }
+  async stop() {
+    this.stops += 1;
+  }
+  async abort() {
+    this.aborts += 1;
+  }
+  addListener(event: string, fn: PhoneListener) {
+    const set = this.listeners.get(event) ?? new Set<PhoneListener>();
+    set.add(fn);
+    this.listeners.set(event, set);
+    return Promise.resolve({ remove: async () => void set.delete(fn) });
+  }
+  emit(event: string, data: PhoneEvent = {}) {
+    [...(this.listeners.get(event) ?? [])].forEach((fn) => fn(data));
+  }
+  count(event: string) {
+    return this.listeners.get(event)?.size ?? 0;
+  }
+}
+

@@ -11,13 +11,18 @@ import {
   canRecogniseWhileRecording,
   createRecognizer,
   createRecorder,
+  createTranscriber,
   isRecognitionSupported,
+  prefersTranscript,
   recorderProblem,
   releaseRecording,
   type ActivityStats,
   type Recognizer,
   type Recorder,
   type Recording,
+  type Transcriber,
+  type Transcription,
+  TRANSCRIPT_NOTE,
 } from '@/lib/speech';
 import { haptic, play } from '@/lib/sound';
 import { useStopwatch } from '@/ui';
@@ -80,20 +85,29 @@ export interface VoiceRecorderModel {
 const NO_LIVE_TRANSCRIPT = 'Live transcripts need Chrome or Edge on a computer. Your recording works without one.';
 const PHONE_TRANSCRIPT = 'Phones cannot transcribe and record at the same time, so the report shows your time.';
 
-function initialPhase(): RecorderPhase {
+function initialPhase(viaTranscript: boolean): RecorderPhase {
+  if (viaTranscript) return INITIAL_PHASE;
   const problem = recorderProblem();
   return problem ? { kind: 'error', issue: problem.code === 'cancelled' ? 'unknown' : problem.code, message: problem.message, embedded: problem.embedded } : INITIAL_PHASE;
 }
 
 export function useVoiceRecorder({ maxSeconds, autoTranscribe = false, onRecorded }: VoiceRecorderOptions): VoiceRecorderModel {
   const limit = Number.isFinite(maxSeconds) && maxSeconds > 0 ? maxSeconds : 120;
-  const [phase, dispatch] = useReducer(recorderReducer, undefined, initialPhase);
+  const [phase, dispatch] = useReducer(recorderReducer, autoTranscribe && prefersTranscript(), initialPhase);
   const [seconds, setSeconds] = useState(0);
   const [live, setLive] = useState<LiveTranscript>({ final: '', interim: '' });
-  const [canTranscribe] = useState(() => autoTranscribe && canRecogniseWhileRecording());
-  const [recordable] = useState(() => recorderProblem() === null);
+  // In the Android app the phone writes the answer down instead of recording it (one microphone, one user).
+  const [viaTranscript] = useState(() => autoTranscribe && prefersTranscript());
+  const [canTranscribe] = useState(() => autoTranscribe && (viaTranscript || canRecogniseWhileRecording()));
+  const [recordable] = useState(() => viaTranscript || recorderProblem() === null);
   const [transcriptNote, setTranscriptNote] = useState<string | null>(() =>
-    !autoTranscribe || canRecogniseWhileRecording() ? null : isRecognitionSupported() ? PHONE_TRANSCRIPT : NO_LIVE_TRANSCRIPT,
+    viaTranscript
+      ? TRANSCRIPT_NOTE
+      : !autoTranscribe || canRecogniseWhileRecording()
+        ? null
+        : isRecognitionSupported()
+          ? PHONE_TRANSCRIPT
+          : NO_LIVE_TRANSCRIPT,
   );
   const { seconds: watchSeconds, start: startWatch, pause: pauseWatch, reset: resetWatch } = useStopwatch();
   const onRecordedRef = useLatestRef(onRecorded);
@@ -103,7 +117,7 @@ export function useVoiceRecorder({ maxSeconds, autoTranscribe = false, onRecorde
   phaseRef.current = phase;
   const mounted = useRef(true);
   const abort = useRef<AbortController | null>(null);
-  const recorder = useRef<Recorder | null>(null);
+  const recorder = useRef<Recorder | Transcriber | null>(null);
   const recognizer = useRef<Recognizer | null>(null);
   const endWaiter = useRef<((text: string) => void) | null>(null);
   const current = useRef<Take | null>(null); // the take on screen, not yet kept
@@ -137,10 +151,10 @@ export function useVoiceRecorder({ maxSeconds, autoTranscribe = false, onRecorde
   }, []);
 
   const finishTake = useCallback(
-    async (recording: Recording) => {
+    async (recording: Recording | Transcription) => {
       dispatch({ type: 'stopping' });
       recorder.current = null;
-      const transcript = await stopRecognition();
+      const transcript = 'transcript' in recording ? recording.transcript : await stopRecognition();
       // Left the screen, or the route changed while the last words were coming in: nobody will see this take.
       if (!mounted.current || !isLive(phaseRef.current)) {
         releaseRecording(recording);
@@ -156,14 +170,14 @@ export function useVoiceRecorder({ maxSeconds, autoTranscribe = false, onRecorde
   );
 
   const startRecognition = useCallback(() => {
-    if (!canTranscribe) return;
+    if (!canTranscribe || viaTranscript) return;
     const r = createRecognizer({
       onResult: ({ final, interim }) => setLive({ final, interim }),
       onError: (e) => setTranscriptNote(e.message),
       onEnd: (result) => endWaiter.current?.(result.final),
     });
     if (r.start()) recognizer.current = r;
-  }, [canTranscribe]);
+  }, [canTranscribe, viaTranscript]);
 
   const releaseCurrent = () => {
     if (current.current && current.current !== kept.current) releaseRecording(current.current);
@@ -180,13 +194,15 @@ export function useVoiceRecorder({ maxSeconds, autoTranscribe = false, onRecorde
     setLive({ final: '', interim: '' });
     dispatch({ type: 'request' });
     play('tap');
-    const result = await createRecorder({
-      maxSeconds: limit,
-      signal: controller.signal,
-      onLevel: setLevel,
-      onTick: setSeconds,
-      onStop: (take) => void finishTake(take),
-    });
+    const shared = { maxSeconds: limit, signal: controller.signal, onLevel: setLevel, onTick: setSeconds };
+    const result = viaTranscript
+      ? await createTranscriber({
+          ...shared,
+          onStop: (take) => void finishTake(take),
+          onText: (final, interim) => setLive({ final, interim }),
+          onError: (message) => setTranscriptNote(message),
+        })
+      : await createRecorder({ ...shared, onStop: (take) => void finishTake(take) });
     // A newer request (or Cancel, or leaving the screen) took over while the prompt was open: this answer is stale
     // and must not touch the newer request's state.
     const stale = abort.current !== controller || controller.signal.aborted || !mounted.current;
@@ -207,7 +223,7 @@ export function useVoiceRecorder({ maxSeconds, autoTranscribe = false, onRecorde
     haptic('tap');
     startRecognition(); // same tap as start(), as the recogniser prefers
     dispatch({ type: 'granted' });
-  }, [limit, finishTake, startRecognition]);
+  }, [limit, finishTake, startRecognition, viaTranscript]);
 
   const stop = useCallback(() => {
     const r = recorder.current;

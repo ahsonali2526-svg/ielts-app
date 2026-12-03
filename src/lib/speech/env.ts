@@ -53,3 +53,30 @@ export function isEmbedded(): boolean {
 }
 
 export const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
+
+/* ---------- the Android app's own speech recogniser (see native-recognition.ts) ---------- */
+
+type LevelListener = (level: number) => void;
+
+/**
+ * Set inside the Android app once the phone's recogniser is known to work. The phone gives the microphone to either
+ * the recogniser or a recording, never both, so there Speaking writes down the answer instead of recording audio.
+ */
+export const phoneSpeech: {
+  available: boolean;
+  levelListeners: Set<LevelListener>;
+  /** Asks for the microphone; true once it is allowed. Set with `available`. */
+  requestMic: (() => Promise<boolean>) | null;
+} = {
+  available: false,
+  levelListeners: new Set<LevelListener>(),
+  requestMic: null,
+};
+
+/** Input level 0..1 from the phone's recogniser, while it listens. Returns the unsubscribe function. */
+export function onPhoneLevel(listener: LevelListener): () => void {
+  phoneSpeech.levelListeners.add(listener);
+  return () => {
+    phoneSpeech.levelListeners.delete(listener);
+  };
+}

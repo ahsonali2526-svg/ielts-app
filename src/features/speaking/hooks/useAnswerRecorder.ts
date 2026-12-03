@@ -6,8 +6,8 @@
  */
 import { useCallback, useEffect, useRef, useState, type RefObject } from 'react';
 import {
-  canRecogniseWhileRecording, createRecognizer, createRecorder, releaseRecording,
-  type ActivityStats, type Recognizer, type Recorder,
+  canRecogniseWhileRecording, createRecognizer, createRecorder, createTranscriber, prefersTranscript, releaseRecording,
+  type ActivityStats, type Recognizer, type Recorder, type Transcriber,
 } from '@/lib/speech';
 
 export type AnswerMode = 'record' | 'practise';
@@ -53,7 +53,8 @@ export function useAnswerRecorder({ mode, transcribe = true }: { mode: AnswerMod
   // Recording failed once: every later answer is timed only, whatever the chosen mode.
   const failed = useRef(false);
   const controller = useRef<AbortController | null>(null);
-  const recorder = useRef<Recorder | null>(null);
+  // In the Android app the phone writes the answer down instead of recording it (one microphone, one user).
+  const recorder = useRef<Recorder | Transcriber | null>(null);
   const recognizer = useRef<Recognizer | null>(null);
   const endWaiter = useRef<((text: string) => void) | null>(null);
   const onLimitRef = useRef<() => void>(() => {});
@@ -144,10 +145,11 @@ export function useAnswerRecorder({ mode, transcribe = true }: { mode: AnswerMod
     setStatus('starting');
     const ctrl = new AbortController();
     controller.current = ctrl;
-    const result = await createRecorder({
+    const viaTranscript = transcribe && prefersTranscript();
+    const options = {
       maxSeconds,
       onLevel: setLevel,
-      onTick: (s) => {
+      onTick: (s: number) => {
         if (mounted.current) setSeconds(s);
       },
       onStop: () => {
@@ -155,7 +157,15 @@ export function useAnswerRecorder({ mode, transcribe = true }: { mode: AnswerMod
         if (!finishing.current && controller.current === ctrl) onLimitRef.current();
       },
       signal: ctrl.signal,
-    });
+    };
+    const result = viaTranscript
+      ? await createTranscriber({
+          ...options,
+          onText: (final, interim) => {
+            if (mounted.current) setLive(`${final} ${interim}`.trim());
+          },
+        })
+      : await createRecorder(options);
     if (!mounted.current || ctrl.signal.aborted) {
       if (result.ok) result.recorder.cancel();
       return;
@@ -171,7 +181,7 @@ export function useAnswerRecorder({ mode, transcribe = true }: { mode: AnswerMod
       return;
     }
     setStatus('recording');
-    if (transcribe && canRecogniseWhileRecording()) {
+    if (!viaTranscript && transcribe && canRecogniseWhileRecording()) {
       const r = createRecognizer({
         onResult: ({ final, interim }) => {
           if (mounted.current) setLive(`${final} ${interim}`.trim());
@@ -230,7 +240,7 @@ export function useAnswerRecorder({ mode, transcribe = true }: { mode: AnswerMod
     const take = await rec.stop();
     recorder.current = null;
     controller.current = null;
-    const transcript = await stopRecognition();
+    const transcript: string = 'transcript' in take && typeof take.transcript === 'string' ? take.transcript : await stopRecognition();
     setLevel(0);
     const blob = take.blob.size > 0 ? take.blob : null;
     // The screen makes its own URL from the blob; the recorder's own one is not needed.
