@@ -72,7 +72,10 @@ class NativeSynthesis {
           default: Boolean(v.default),
           lang: (v.lang ?? '').replace(/_/g, '-'),
           localService: v.localService !== false,
-          name: v.name ?? v.voiceURI ?? 'Voice',
+          // The plugin names every voice after its country ("English United Kingdom"), so all British voices
+          // would look like one. Its voiceURI is Android's own voice code ("en-gb-x-rjs-local"), which is also
+          // what Chrome on Android calls them: `voices.ts` reads accent, gender and identity from it.
+          name: v.voiceURI || v.name || 'Voice',
           voiceURI: v.voiceURI ?? v.name ?? '',
         }));
         const event = { type: 'voiceschanged' };
