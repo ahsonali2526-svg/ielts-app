@@ -1,6 +1,6 @@
 /**
- * Model answer: the band 8-9 answer with tappable highlights (and vocabulary for Task 2), the task's tips or
- * pitfalls, and what to do next. Opening this step marks the task as studied (`writing/<id>`).
+ * Model answer: the band 8-9 answer with tappable highlights (and vocabulary for Task 2), a band 6 answer to the same
+ * question where the task has one, the task's tips or pitfalls, and what to do next. Opening this step marks the task as studied (`writing/<id>`).
  */
 import { useEffect } from 'react';
 import { ArrowRight, CircleCheck, List, TriangleAlert } from 'lucide-react';
@@ -8,6 +8,8 @@ import { ModelAnswer } from '@/engine/writing';
 import { useProgress } from '@/store';
 import { Button, Card } from '@/ui';
 import { taskRoute } from '../labels';
+import { AnnotatedAnswer } from '../samples/AnnotatedAnswer';
+import { ExaminerComments } from '../samples/SampleParts';
 import { tipsFor, type LoadedTask } from '../taskModel';
 
 export interface ModelStepProps {
@@ -37,6 +39,13 @@ export function ModelStep({ task, next, backTo, backLabel }: ModelStepProps) {
         vocabulary={kind === 'task2' ? task.item.vocabulary : undefined}
         band={item.modelBand}
       />
+
+      {kind === 'task2' && task.item.band6 ? (
+        <section aria-label="A band 6 answer to compare" className="space-y-4">
+          <AnnotatedAnswer text={task.item.band6.text} band={task.item.band6.band} annotations={task.item.band6.annotations} level={`Band ${task.item.band6.band}`} />
+          <ExaminerComments comments={task.item.band6.comments} task="task2" band={task.item.band6.band} />
+        </section>
+      ) : null}
 
       {tips.items.length ? (
         <Card tone={kind === 'task2' ? 'soft' : 'skill'} padding="none" className="p-5 sm:p-6">

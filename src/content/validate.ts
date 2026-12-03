@@ -487,8 +487,20 @@ export function validateContent(raw: unknown, fileBase?: string): ValidationResu
         const paras = paragraphs(it.modelAnswer).length;
         if (paras < 4 || paras > 5) r.err(`${at}: modelAnswer needs 4-5 paragraphs separated by blank lines (found ${paras})`);
         checkHighlights(it.highlights, it.modelAnswer, at, r);
+        if (it.band6) {
+          const b = it.band6;
+          checkWords(b.text, 230, 340, `${at} band6`, r, [250, 310]);
+          const bp = paragraphs(b.text).length;
+          if (bp < 3 || bp > 6) r.err(`${at} band6: needs 3-6 paragraphs separated by blank lines (found ${bp})`);
+          const t = normalizeForSearch(b.text);
+          for (const a of b.annotations) if (!t.includes(normalizeForSearch(a.quote))) r.err(`${at} band6: annotation quote "${a.quote}" is not verbatim from the text`);
+          for (const a of b.annotations) if (t.split(normalizeForSearch(a.quote)).length > 2) r.warn(`${at} band6: annotation quote "${a.quote}" occurs more than once; quote a longer, unique phrase`);
+          for (const a of b.annotations) if (a.type === 'weakness' && !a.fix) r.warn(`${at} band6: weakness "${a.quote}" has no fix`);
+          if (!b.annotations.some((a) => a.type === 'weakness')) r.err(`${at} band6: annotate at least one weakness`);
+        }
       }
       r.stats.items = d.items.length;
+      r.stats.band6 = d.items.filter((it) => it.band6).length;
       break;
     case 'band-samples':
       uniqueIds(d.items, 'item', r);

@@ -12,7 +12,10 @@
     "content:validate": "tsx scripts/validate-content.ts",
     "content:index": "tsx scripts/build-content-index.ts",
     "e2e": "node tests/e2e/run.cjs",
-    "android:sync": "npm run build && cap sync android"
+    "android:sync": "npm run build && cap sync android",
+    "content:check": "tsx scripts/content/check.ts",
+    "content:paper": "tsx scripts/content/paper.ts",
+    "content:mark": "tsx scripts/content/mark.ts"
   },
   "dependencies": {
     "@capacitor-community/text-to-speech": "8.0.2",

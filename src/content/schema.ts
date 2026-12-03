@@ -413,6 +413,16 @@ export const WritingTask2 = z.strictObject({
   vocabulary: z.array(Term).min(5).max(12),
   /** Typical ways candidates lose marks on THIS question. */
   pitfalls: z.array(line).min(2).max(4),
+  /**
+   * A realistic band 6-6.5 answer to the same question, to set against the model: what holds it back, criterion by
+   * criterion, with verbatim annotations (weaknesses carry a better version). Its text keeps the learner's slips.
+   */
+  band6: z.strictObject({
+    band: z.union([z.literal(6), z.literal(6.5)]),
+    text: text(800, 2600),
+    comments: z.strictObject({ task: line, coherence: line, lexical: line, grammar: line }),
+    annotations: z.array(z.strictObject({ quote: short, type: z.enum(['strength', 'weakness']), note: line, fix: line.optional() })).min(3).max(8),
+  }).optional(),
 });
 export type WritingTask2 = z.infer<typeof WritingTask2>;
 export const Task2Pack = z.strictObject({ kind: z.literal('writing-task2'), id: Slug, items: z.array(WritingTask2).min(1).max(20) });

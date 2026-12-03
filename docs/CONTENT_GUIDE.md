@@ -7,11 +7,12 @@ Schemas: `src/content/schema.ts` (read the kind you are writing: field comments 
 Semantic rules: `src/content/validate.ts`. Validate every file you write:
 
 ```
-cd /home/user/Material-Explorer/ielts-prep
-npm run content:validate -- src/content/data/<folder>/<file>.json
+npm run content:check -- src/content/data/<folder>/<file>.json
 ```
 
-Fix **every error and every warning**, then re-run until the file prints a clean `✓` line. Do not edit the schema,
+Fix **every error and every warning**, then re-run until the file prints a clean `✓` line. `content:check` runs the
+validator plus house style (British spelling, no em dashes, no stock phrases), originality against the whole bank and
+the Task 1 figure check. The full pipeline is in `docs/CONTENT_PIPELINE.md`. Do not edit the schema,
 the validator or any file you were not asked to write. One JSON object per file, UTF-8, 2-space indent,
 file name = the object's `id` + `.json`, in the folder for its kind (see `KIND_FOLDER` at the end of schema.ts).
 
@@ -210,6 +211,12 @@ answer uniquely (use compass points only if `compass: true`).
 - **Task 2**: an original question in authentic exam style; a model essay of 270-310 words with a clear position,
   two developed body paragraphs (idea, explanation, specific example), natural cohesion, precise vocabulary. Vary
   the stance and structure across essays. `highlights` quote phrases verbatim from the model.
+- **Task 2 `band6`** (new items): a second answer to the same question at band 6 or 6.5, 250-310 words, 4-5
+  paragraphs. It answers the question and has a position, but shows what really holds a band 6 writer back:
+  less precise vocabulary with some repetition, mechanical linking ("Firstly", "Moreover" on every paragraph), a
+  generalised or thinly developed example, a few grammar slips and a less clear conclusion. It must stay
+  believable (no caricature, no spelling errors in every line). `comments` say what holds it at that band for each
+  criterion; 3-6 `annotations` quote it verbatim (mostly weaknesses with a `fix`, at least one strength).
 - **Band samples**: the same question answered at three levels. Lower bands must contain *realistic* learner
   errors (grammar slips, repetition, memorised phrases, thin development, weak cohesion), not caricature.
   Annotations quote the sample verbatim.
