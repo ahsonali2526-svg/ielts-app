@@ -7,8 +7,8 @@ composes them exactly as before, plus the dev galleries (`/kit`, `/dev/*`), insi
 
 | Thing | Behaviour |
 |---|---|
-| **Desktop (>= 1024px)** | Fixed left sidebar: Logo, search, Home and Learning path, "Practise" (Listening, Reading, Writing, Speaking), "Build" (Vocabulary, Grammar), "More" (Mock tests, Games, Guide, Tools), then Progress and Settings. The active item is lit in its section's skill colour (gradient icon tile + soft background that slides between items). A status card at the bottom: StreakFlame, LevelEmblem, level title, XP bar, "12 days · 60 XP to go"; it links to `/progress`. Collapsible to icons (remembered per browser). On laptop-height screens (<= 900px) rows get denser and search moves into the logo row, so the whole nav fits without scrolling at 1280 x 800. |
-| **Phone and tablet** | Sticky top bar (Logo, streak chip, XP chip, search) and a bottom tab bar (Home, Path, Practise, Progress, More) that respects the home-indicator inset and has a sliding pill on the active tab. Practise opens a sheet of the six practice areas with SkillArt and live content counts ("35 passages"); More opens Games, Guide, Tools, Mock tests, Settings. The Practise and More tabs take the colour of the section you are in. |
+| **Desktop (>= 1024px)** | Fixed left sidebar: Logo, search, then the nav in four groups (`NAV_SECTIONS` in `nav.ts`): Home and Learning path; "Practise" (Listening, Reading, Writing, Speaking, Mock tests); "Learn" (Learn, the hub, then Vocabulary, Grammar, Guide, Games); and, after a divider with no heading, Progress, Tools and Settings. The active item is lit in its section's skill colour (gradient icon tile + soft background that slides between items). A status card at the bottom: StreakFlame, LevelEmblem, level title, XP bar, "12 days · 60 XP to go"; it links to `/progress`. Collapsible to icons (remembered per browser). On laptop-height screens (<= 900px) rows get denser and search moves into the logo row, so the whole nav fits without scrolling at 1280 x 800. |
+| **Phone and tablet** | Sticky top bar (Logo, streak chip, XP chip, search) and a bottom tab bar (Home, Practise, Learn, Progress, More) that respects the home-indicator inset and has a sliding pill on the active tab. Home, Learn and Progress open their screens directly (Learn opens the `/learn` hub). Practise opens a sheet of the four skills plus Mock tests (`PRACTISE_IDS`), with SkillArt and live content counts ("35 passages"); More opens a sheet of Learning path, Tools and Settings (`MORE_IDS`); the learning path is also one tap away on Home. Which tab is lit comes from `activeTab()`: the Learn tab stays lit inside Vocabulary, Grammar, Guide and Games (`LEARN_IDS`), Practise inside the skills and mock tests, More inside the path, tools and settings. The Practise, Learn and More tabs take the colour of the section you are in. |
 | **Backdrop** | `.sky` gradient with a faint layer of slow clouds (stars at night) in the top band only, kept off the heading area, behind everything. |
 | **First run** | `profile.onboarded === false` redirects every route to `/welcome` (except `/welcome`, `/kit`, `/dev/*`), with `state.from` set to where the learner was going. |
 | **No chrome** | `/welcome` never shows navigation. Any screen can hide it while mounted with `useChrome({ hidden: true })` (see below). |
@@ -68,6 +68,16 @@ building this screen" card with Home and Search, and a back link on detail route
 NAV_ITEMS: readonly NavItem[]   // { id, label, to, icon, scope, group, blurb, art? } in sidebar order
 activeNavId(pathname): NavId | null   // '/reading/ac-t01-p1' -> 'reading'; '/pathway' -> null (segment aware)
 navItem(id): NavItem
+```
+
+Inside the shell, `nav.ts` also holds the grouping (not in the public barrel):
+
+```ts
+NAV_SECTIONS                      // sidebar groups: main (no heading), practise ('Practise'), learn ('Learn'), account (no heading)
+PRACTISE_IDS                      // phone Practise sheet: listening, reading, writing, speaking, mock
+LEARN_IDS                         // light the phone Learn tab: learn, vocabulary, grammar, guide, games
+MORE_IDS                          // phone More sheet: path, tools, settings
+activeTab(pathname): TabId | null // 'home' | 'practise' | 'learn' | 'progress' | 'more'
 ```
 
 Use these if a screen wants the same labels, icons or blurbs as the navigation (a home grid, a "where next" card).
@@ -130,7 +140,7 @@ then the toasts together; toasts never sit on top of a modal. Duplicates are dro
 ```
 router.tsx            composes every feature's routes + dev galleries inside AppShell and one error/loading boundary
 AppShell.tsx          layout, first-run redirect, search shortcut, storage care, route transition
-Sidebar.tsx           desktop nav + status block            MobileNav.tsx   top bar, tab bar, Practise and More sheets
+Sidebar.tsx           desktop nav + status block            MobileNav.tsx   top bar, tab bar (Home, Practise, Learn, Progress, More), Practise and More sheets
 nav.ts                nav model and pure route rules         chrome.tsx      ChromeProvider + useChrome
 theme.ts              pure appearance rules                  ThemeController.tsx  applies them (mounted in App.tsx)
 useRouteEffects.ts    title, scroll, focus                   RouteStates.tsx PageSkeleton, NavProgress, NotFound, RouteError, ShellError
@@ -144,7 +154,7 @@ index.ts              public barrel
 
 ## Tests
 
-86 tests in 8 files: `npx vitest run src/shell`.
+93 tests in 9 files: `npx vitest run src/shell`.
 
 - `nav.test.ts`: segment-aware active matching for every section and look-alike paths, phone tab grouping, sheet
   coverage, fallback titles, first-run redirect and its exemptions, chrome-hidden routes.

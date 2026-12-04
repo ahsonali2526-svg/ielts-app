@@ -266,24 +266,38 @@ export function verdictFor(correct: number, total: number): Verdict {
 
 /* ------------------------------------------------------------------ guide links */
 
-/** Types that share a guide article when there is none of their own. */
-const FAMILY: Partial<Record<QuestionType, QuestionType[]>> = {
+/**
+ * Closest relatives of each question type, nearest first. A type's own strategy article always wins; these are the
+ * fallbacks when its own article is missing, or when only the other skill teaches it (a Reading set with a
+ * note-completion task should reach the Reading completion lesson, not the Listening Part 4 lesson).
+ */
+export const FAMILY: Partial<Record<QuestionType, readonly QuestionType[]>> = {
+  'multiple-select': ['multiple-choice'],
   'matching-sentence-endings': ['matching-features'],
   matching: ['matching-features', 'matching-information'],
-  'multiple-select': ['multiple-choice'],
-  'sentence-completion': ['summary-completion'],
-  'note-completion': ['summary-completion'],
-  'table-completion': ['summary-completion'],
-  'flow-chart-completion': ['summary-completion'],
-  'diagram-labelling': ['summary-completion'],
-  'short-answer': ['summary-completion', 'sentence-completion'],
+  'sentence-completion': ['summary-completion', 'short-answer'],
+  'note-completion': ['summary-completion', 'form-completion'],
+  'table-completion': ['summary-completion', 'form-completion'],
+  'flow-chart-completion': ['table-completion', 'summary-completion'],
+  'form-completion': ['note-completion', 'table-completion'],
+  'diagram-labelling': ['map-labelling', 'flow-chart-completion', 'summary-completion'],
+  'map-labelling': ['diagram-labelling'],
+  'short-answer': ['sentence-completion', 'summary-completion'],
 };
 
-/** The guide article that teaches a question type, preferring Reading articles; `undefined` when there is none. */
-export function guideArticleFor(type: QuestionType, articles: readonly ArticleEntry[]): ArticleEntry | undefined {
-  for (const wanted of [type, ...(FAMILY[type] ?? [])]) {
-    const hits = articles.filter((a) => a.questionType === wanted);
-    const hit = hits.find((a) => a.section === 'reading') ?? hits[0];
+/**
+ * The guide article that teaches a question type; `undefined` when there is none. The type itself is tried first,
+ * then its family, nearest first, all within the preferred skill (Reading unless asked otherwise); only when that
+ * skill has nothing does any article for the type or its family do.
+ */
+export function guideArticleFor(type: QuestionType, articles: readonly ArticleEntry[], prefer: 'reading' | 'listening' = 'reading'): ArticleEntry | undefined {
+  const chain = [type, ...(FAMILY[type] ?? [])];
+  for (const wanted of chain) {
+    const hit = articles.find((a) => a.questionType === wanted && a.section === prefer);
+    if (hit) return hit;
+  }
+  for (const wanted of chain) {
+    const hit = articles.find((a) => a.questionType === wanted);
     if (hit) return hit;
   }
   return undefined;

@@ -1,6 +1,6 @@
 {
  "counts": {
-  "articles": 60,
+  "articles": 70,
   "bandSamples": 12,
   "confusedPairs": 80,
   "cueCards": 150,
@@ -10181,6 +10181,33 @@
    "minutes": 5
   },
   {
+   "id": "listening-diagram-labelling",
+   "file": "guide/guide-listening-03.json",
+   "section": "listening",
+   "title": "Labelling a diagram in Listening",
+   "summary": "How to read a diagram of a device or a process before the audio, follow the speaker from part to part with position words, and write each label exactly as you hear it.",
+   "minutes": 4,
+   "questionType": "diagram-labelling"
+  },
+  {
+   "id": "listening-short-answer",
+   "file": "guide/guide-listening-03.json",
+   "section": "listening",
+   "title": "Answering short questions while you listen",
+   "summary": "Short-answer questions ask for a fact in a few words or a number: predict the answer from the question word, wait for corrections, and type only the words the limit allows.",
+   "minutes": 4,
+   "questionType": "short-answer"
+  },
+  {
+   "id": "listening-sentence-completion",
+   "file": "guide/guide-listening-03.json",
+   "section": "listening",
+   "title": "Sentence completion while you listen",
+   "summary": "Each sentence sums up one point from the recording: use the start of the sentence to know when the answer is coming, check who the sentence is about, and write the words exactly as you hear them.",
+   "minutes": 4,
+   "questionType": "sentence-completion"
+  },
+  {
    "id": "overview-what-is-ielts",
    "file": "guide/guide-overview-01.json",
    "section": "overview",
@@ -10378,6 +10405,69 @@
    "title": "Paraphrase: the key to every question",
    "summary": "Reading questions almost always reword the passage, so learn the common paraphrase patterns, spot word-form changes, and build the skill with a simple review routine.",
    "minutes": 4
+  },
+  {
+   "id": "reading-multiple-select",
+   "file": "guide/guide-reading-03.json",
+   "section": "reading",
+   "title": "Choose TWO or THREE: multiple-answer questions",
+   "summary": "When a question asks for two or three letters, test every option on its own against the passage, check it fits the exact category the question names, and never leave a box empty.",
+   "minutes": 5,
+   "questionType": "multiple-select"
+  },
+  {
+   "id": "reading-sentence-endings",
+   "file": "guide/guide-reading-03.json",
+   "section": "reading",
+   "title": "Sentence endings: grammar first, then meaning",
+   "summary": "Match each sentence beginning to the ending that makes a true, grammatical sentence: work in passage order, rule endings out by grammar, and let the passage decide between the survivors.",
+   "minutes": 5,
+   "questionType": "matching-sentence-endings"
+  },
+  {
+   "id": "reading-sentence-completion",
+   "file": "guide/guide-reading-03.json",
+   "section": "reading",
+   "title": "Sentence completion in Reading",
+   "summary": "Complete each sentence with words copied from the passage: the sentences follow passage order, the word limit is strict, and the words around the gap tell you exactly what kind of word you need.",
+   "minutes": 5,
+   "questionType": "sentence-completion"
+  },
+  {
+   "id": "reading-table-completion",
+   "file": "guide/guide-reading-03.json",
+   "section": "reading",
+   "title": "Table completion: read the grid first",
+   "summary": "Use the column headings, the row labels and the cells already filled in to predict every gap, then search the part of the passage the table summarises, which may not follow the table's order.",
+   "minutes": 5,
+   "questionType": "table-completion"
+  },
+  {
+   "id": "reading-flow-chart",
+   "file": "guide/guide-reading-03.json",
+   "section": "reading",
+   "title": "Flow-chart completion: follow the process",
+   "summary": "A flow-chart shows the stages of a process in order, but the passage may describe them in a different order: follow time words, not sentence order, and copy each answer exactly within the word limit.",
+   "minutes": 5,
+   "questionType": "flow-chart-completion"
+  },
+  {
+   "id": "reading-diagram-labelling",
+   "file": "guide/guide-reading-03.json",
+   "section": "reading",
+   "title": "Labelling a diagram in Reading",
+   "summary": "Find the part of the passage that describes the object, use the labels already printed as anchors, follow the position words, and copy each label exactly within the word limit, whatever order the numbers run in.",
+   "minutes": 5,
+   "questionType": "diagram-labelling"
+  },
+  {
+   "id": "reading-short-answer",
+   "file": "guide/guide-reading-03.json",
+   "section": "reading",
+   "title": "Short-answer questions in Reading",
+   "summary": "Answer direct questions with a few words or a number copied from the passage: let the question word tell you what to look for, keep to the word limit, and never write a full sentence.",
+   "minutes": 4,
+   "questionType": "short-answer"
   },
   {
    "id": "speaking-overview",

@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import type { ArticleEntry, QuestionType, ReadingEntry } from '@/content';
+import { manifest, QUESTION_TYPES, type ArticleEntry, type QuestionType, type ReadingEntry } from '@/content';
 import { rawToBand } from '@/lib/scoring';
 import {
   resumeMode,
-  activeFilterCount, bandFor, clearFilters, eyebrowFor, filterChoices, filterSets, filtersToParams, groupByTest, guideArticleFor,
+  activeFilterCount, bandFor, clearFilters, eyebrowFor, FAMILY, filterChoices, filterSets, filtersToParams, groupByTest, guideArticleFor,
   hubStats, nextSetId, nextUp, parseFilters, partLabel, progressKey, readingMinutes, scaledTo40, setsForModule, setStatus, sortSets,
   verdictFor, type HubFilters, type ProgressView,
 } from './logic';
@@ -190,6 +190,59 @@ describe('guide links', () => {
   it('returns undefined when nothing teaches it', () => {
     expect(guideArticleFor('matching-headings', articles)).toBeUndefined();
     expect(guideArticleFor('multiple-choice', [])).toBeUndefined();
+  });
+  it('prefers a family article in the preferred skill over an exact match in the other skill', () => {
+    const mixed = [art('part-4', 'listening', 'note-completion'), art('completion', 'reading', 'summary-completion')];
+    expect(guideArticleFor('note-completion', mixed)?.id).toBe('completion');
+    expect(guideArticleFor('note-completion', mixed, 'listening')?.id).toBe('part-4');
+  });
+  it('uses the other skill when the preferred one teaches nothing in the family', () => {
+    const listeningOnly = [art('map', 'listening', 'map-labelling')];
+    expect(guideArticleFor('map-labelling', listeningOnly)?.id).toBe('map');
+    expect(guideArticleFor('diagram-labelling', listeningOnly)?.id).toBe('map');
+  });
+  it('tries the family nearest first', () => {
+    const list = [art('summary', 'reading', 'summary-completion'), art('table', 'reading', 'table-completion')];
+    expect(guideArticleFor('flow-chart-completion', list)?.id).toBe('table');
+  });
+  it('keeps every family to real types, never the type itself', () => {
+    for (const [type, family] of Object.entries(FAMILY)) {
+      expect(QUESTION_TYPES).toContain(type);
+      for (const relative of family ?? []) {
+        expect(QUESTION_TYPES).toContain(relative);
+        expect(relative).not.toBe(type);
+      }
+    }
+  });
+});
+
+describe('guide links in the real bank', () => {
+  const own: [QuestionType, 'reading' | 'listening', string][] = [
+    ['multiple-select', 'reading', 'reading-multiple-select'],
+    ['matching-sentence-endings', 'reading', 'reading-sentence-endings'],
+    ['sentence-completion', 'reading', 'reading-sentence-completion'],
+    ['table-completion', 'reading', 'reading-table-completion'],
+    ['flow-chart-completion', 'reading', 'reading-flow-chart'],
+    ['diagram-labelling', 'reading', 'reading-diagram-labelling'],
+    ['short-answer', 'reading', 'reading-short-answer'],
+    ['diagram-labelling', 'listening', 'listening-diagram-labelling'],
+    ['short-answer', 'listening', 'listening-short-answer'],
+    ['sentence-completion', 'listening', 'listening-sentence-completion'],
+  ];
+  it.each(own)('%s in %s opens its own lesson', (type, skill, id) => {
+    expect(guideArticleFor(type, manifest.articles, skill)?.id).toBe(id);
+  });
+  it('reaches a lesson from every question type, in the preferred skill where one exists', () => {
+    for (const type of QUESTION_TYPES) {
+      for (const skill of ['reading', 'listening'] as const) {
+        const article = guideArticleFor(type, manifest.articles, skill);
+        expect(article, `${type} (${skill})`).toBeDefined();
+      }
+    }
+  });
+  it('sends every type found in Reading sets to a Reading lesson', () => {
+    const types = new Set(manifest.reading.flatMap((e) => e.types));
+    for (const type of types) expect(guideArticleFor(type, manifest.articles)?.section, type).toBe('reading');
   });
 });
 
