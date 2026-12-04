@@ -64,11 +64,12 @@ export function useQuests(): QuestToday[] {
   return useMemo(() => questsToday({ today: tally }, module, today), [tally, module, today]);
 }
 
-/** Estimated bands from recent practice. */
+/** Estimated bands from recent practice, with the placement test filling skills not practised yet (see `fromPlacement`). */
 export function useBands(): BandEstimates {
   const attempts = useProgress((s) => s.attempts);
   const module = useProfile((s) => s.profile.module);
-  return useMemo(() => estimateBands(attempts, module), [attempts, module]);
+  const placement = useProfile((s) => s.profile.placement.bands);
+  return useMemo(() => estimateBands(attempts, module, placement), [attempts, module, placement]);
 }
 
 /** The current time, refreshed every `intervalMs` (a minute by default) and when the tab comes back into view. */

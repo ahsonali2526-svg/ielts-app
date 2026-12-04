@@ -2,23 +2,27 @@
  * The one thing the dashboard's "Continue" button does. In order:
  *   1. a half-finished set or an unfinished draft (resume),
  *   2. for a brand-new learner, the first of the starter steps (read the format guide, a first passage, 10 words),
- *   3. today's unfinished quest that is closest to done,
- *   4. the next step of the learning path,
- *   5. a set in the learner's focus (weakest, or not yet tried) skill.
+ *   3. the first unfinished block of today's plan (when a plan is passed in),
+ *   4. today's unfinished quest that is closest to done,
+ *   5. the next step of the learning path,
+ *   6. a set in the learner's focus (weakest, or not yet tried) skill.
  * Pure: everything comes in through `HomeCtx`.
  */
 import { continueSuggestions, focusSkill, type ActivityKind, type QuestToday } from '@/store';
+import type { DailyPlan } from './dailyPlan';
 import { countDone, nextActivity, nextDeck, readingFor, task1For } from './activities';
 import type { Activity, HomeCtx } from './types';
 
-export type StepReason = 'resume' | 'draft' | 'start' | 'quest' | 'path' | 'focus';
+export type StepReason = 'resume' | 'draft' | 'start' | 'plan' | 'quest' | 'path' | 'focus';
 
 export interface NextStep extends Activity {
   reason: StepReason;
   /** Why this is next, e.g. "Pick up where you left off". */
   lead: string;
-  /** The button label: "Start here" for a new learner, otherwise "Continue". */
+  /** The button label: "Start here" for a new learner, "Start" for a fresh plan, otherwise "Continue". */
   cta: string;
+  /** The plan block this step opens, for `reason: 'plan'`. */
+  blockId?: string;
 }
 
 export interface PathStep {
@@ -148,7 +152,7 @@ export function questToChase(quests: readonly QuestToday[]): QuestToday | undefi
     .sort((a, b) => b.q.pct - a.q.pct || a.i - b.i)[0]?.q;
 }
 
-export function computeNextStep(ctx: HomeCtx): NextStep {
+export function computeNextStep(ctx: HomeCtx, plan?: DailyPlan | null): NextStep {
   const open = continueSuggestions(ctx, 6).find((s) => s.reason === 'resume' || s.reason === 'draft');
   if (open && open.kind) {
     return {
@@ -166,6 +170,20 @@ export function computeNextStep(ctx: HomeCtx): NextStep {
   if (ctx.attempts.length === 0) {
     const first = firstSteps(ctx).find((s) => !s.done);
     if (first) return { ...first.activity, reason: 'start', lead: 'Your first step', cta: 'Start here' };
+  }
+
+  const block = plan?.blocks.find((b) => !b.done);
+  if (plan && block) {
+    return {
+      ...block.activity,
+      title: block.title,
+      route: block.route,
+      meta: `${block.minutes} min · ${block.detail}`,
+      reason: 'plan',
+      lead: "Today's plan",
+      cta: plan.doneCount === 0 ? 'Start' : 'Continue',
+      blockId: block.id,
+    };
   }
 
   const quest = questToChase(ctx.quests);

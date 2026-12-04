@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { attemptScore, exploreLines, greetingFor, heroBand, heroMessage, insideNumbers, skillCards, skillOf, skyVariantFor, testCountdown, tipOfDay, wordAt, wordOfDayRef } from '../logic/dashboard';
+import { attemptScore, dailyChallengeStatus, exploreLines, greetingFor, heroBand, heroMessage, insideNumbers, skillCards, skillOf, skyVariantFor, testCountdown, tipOfDay, wordAt, wordOfDayRef } from '../logic/dashboard';
 import { EMPTY_BANDS, makeBank, makeCtx } from './fixtures';
 
 describe('skillCards', () => {
@@ -110,7 +110,7 @@ describe('time of day', () => {
 describe('bands and scores', () => {
   it('heroBand uses overall, else the mean of known skills', () => {
     expect(heroBand(EMPTY_BANDS).band).toBeNull();
-    expect(heroBand({ ...EMPTY_BANDS, reading: 6, listening: 6.5 })).toEqual({ band: 6.5, label: 'Estimate from 2 skills', skills: 2 });
+    expect(heroBand({ ...EMPTY_BANDS, reading: 6, listening: 6.5 })).toEqual({ band: 6.5, label: 'Estimate from 2 skills', skills: 2, fromPlacement: 0 });
     expect(heroBand({ listening: 7, reading: 7, writing: 6, speaking: 6, overall: 6.5 }).label).toBe('Estimated overall');
   });
   it('attemptScore formats marked, banded and unscored attempts', () => {
@@ -137,5 +137,33 @@ describe('wordAt', () => {
   it('copes with odd indexes', () => {
     expect(wordAt(['a', 'b'], -1)).toBe('b');
     expect(wordAt(['a', 'b'], Number.NaN)).toBeUndefined();
+  });
+});
+
+describe('dailyChallengeStatus', () => {
+  const dayOf = (ts: number) => `2026-12-0${ts}`;
+  const go = (day: number, over: Partial<{ mode: string; correct: number; total: number; refId: string }> = {}) => ({ kind: 'game' as const, refId: 'daily-challenge', at: day, correct: 7, total: 10, ...over });
+
+  it('reports today\'s scored go and the run of days', () => {
+    const status = dailyChallengeStatus([go(4, { correct: 8 }), go(3), go(2), go(1, { refId: 'word-scramble' })], '2026-12-04', dayOf);
+    expect(status).toEqual({ result: { correct: 8, total: 10 }, streak: 3 });
+  });
+
+  it('ignores practice replays, and keeps yesterday\'s run open', () => {
+    const status = dailyChallengeStatus([go(4, { mode: 'practice' }), go(3), go(2)], '2026-12-04', dayOf);
+    expect(status).toEqual({ result: null, streak: 2 });
+  });
+});
+
+describe('placement bands on the dashboard', () => {
+  it('heroBand says when the estimate rests on the placement test', () => {
+    expect(heroBand({ ...EMPTY_BANDS, reading: 6, listening: 6.5, fromPlacement: ['reading', 'listening'] })).toEqual({ band: 6.5, label: 'Estimate from 2 skills, from your placement test', skills: 2, fromPlacement: 2 });
+    expect(heroBand({ listening: 7, reading: 7, writing: 6, speaking: 6, overall: 6.5, fromPlacement: ['writing'] }).label).toBe('Estimated overall, partly from placement');
+  });
+
+  it('skill cards flag a band from the placement test', () => {
+    const cards = skillCards(makeCtx({ bands: { ...EMPTY_BANDS, reading: 6, writing: 5.5, fromPlacement: ['writing'] } }));
+    expect(cards.find((c) => c.skill === 'writing')?.fromPlacement).toBe(true);
+    expect(cards.find((c) => c.skill === 'reading')?.fromPlacement).toBe(false);
   });
 });

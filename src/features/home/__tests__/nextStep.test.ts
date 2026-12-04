@@ -93,3 +93,40 @@ describe('computeNextStep', () => {
     expect(computeNextStep(finished).lead).toBe('Time to try Writing');
   });
 });
+
+describe('computeNextStep with a daily plan', () => {
+  const plan = {
+    day: '2026-12-04',
+    phase: 'normal' as const,
+    blocks: [
+      { id: 'words', kind: 'words' as const, activity: { kind: 'vocabulary' as const, id: 'review', title: 'Review your words', route: '/vocabulary/review', meta: '' }, title: 'Review your words', detail: '4 words due', minutes: 5, route: '/vocabulary/review', why: '', done: true },
+      { id: 'main', kind: 'skill' as const, activity: { kind: 'reading' as const, id: 'ac-t01-p1', title: 'The Story of the Pencil', route: '/reading/ac-t01-p1', meta: '' }, title: 'The Story of the Pencil', detail: 'Passage 1', minutes: 20, route: '/reading/ac-t01-p1', why: '', done: false },
+    ],
+    minutes: 25,
+    budget: 30,
+    over: false,
+    daysLeft: null,
+    note: '',
+    doneCount: 1,
+    complete: false,
+  };
+
+  it('opens the first unfinished block, after resume and before quests', () => {
+    const ctx = makeCtx({ attempts: [attempt({ kind: 'reading', refId: 'ac-t01-p2' })], quests: [quest({ id: 'q', kind: 'grammar' })] });
+    const step = computeNextStep(ctx, plan);
+    expect(step.reason).toBe('plan');
+    expect(step.route).toBe('/reading/ac-t01-p1');
+    expect(step.blockId).toBe('main');
+    expect(step.cta).toBe('Continue');
+
+    const resuming = makeCtx({ ...ctx, inProgress: { 'reading/ac-t01-p2': { answers: { 1: 'A' }, elapsed: 30, at: 5 } } });
+    expect(computeNextStep(resuming, plan).reason).toBe('resume');
+  });
+
+  it('keeps "Start here" for a brand-new learner, and falls through once the plan is done', () => {
+    expect(computeNextStep(makeCtx(), plan).reason).toBe('start');
+    const ctx = makeCtx({ attempts: [attempt({ kind: 'reading', refId: 'ac-t01-p2' })], quests: [quest({ id: 'q', kind: 'grammar' })] });
+    const finished = { ...plan, blocks: plan.blocks.map((b) => ({ ...b, done: true })), doneCount: 2, complete: true };
+    expect(computeNextStep(ctx, finished).reason).toBe('quest');
+  });
+});

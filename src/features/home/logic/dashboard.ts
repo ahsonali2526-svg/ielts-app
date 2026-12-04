@@ -2,6 +2,7 @@
  * Small pure helpers behind the dashboard cards: skill statuses, the "What's inside" numbers, the word and tip of
  * the day, the greeting and sky for the hour, the hero band and attempt scores.
  */
+import { addDays } from '@/lib/dates';
 import { dailySeed } from '@/lib/random';
 import { attemptPct, type ActivityKind, type Attempt, type BandEstimates } from '@/store';
 import { countDone, readingFor, task1For } from './activities';
@@ -20,6 +21,8 @@ export interface SkillCard {
   max: number;
   /** Estimated band for the four test skills, when there is one. */
   band: number | null;
+  /** The band comes from the placement test (no practice in this skill yet): a lower-confidence estimate. */
+  fromPlacement: boolean;
 }
 
 const n = (value: number) => value.toLocaleString('en-GB');
@@ -45,6 +48,7 @@ export function skillCards(ctx: Pick<HomeCtx, 'bank' | 'module' | 'best' | 'done
   const doneS = countDone(ctx, 'speaking', speaking);
   const doneG = countDone(ctx, 'grammar', grammar);
   const general = ctx.module === 'general';
+  const placed = (skill: 'listening' | 'reading' | 'writing' | 'speaking') => ctx.bands[skill] !== null && (ctx.bands.fromPlacement ?? []).includes(skill);
 
   const words1 = (count: number) => `${n(count)} ${count === 1 ? 'word' : 'words'}`;
   let vocabStatus = `${n(words)} words to learn`;
@@ -53,12 +57,12 @@ export function skillCards(ctx: Pick<HomeCtx, 'bank' | 'module' | 'best' | 'done
   else if (ctx.srs.total > 0) vocabStatus = `${words1(ctx.srs.total)} in your review`;
 
   return [
-    { skill: 'listening', status: progressLine(doneL, listening.length, 'parts'), value: doneL, max: listening.length, band: ctx.bands.listening },
-    { skill: 'reading', status: progressLine(doneR, reading.length, general ? 'sections' : 'passages'), value: doneR, max: reading.length, band: ctx.bands.reading },
-    { skill: 'writing', status: doneW > 0 ? `${n(doneW)} ${doneW === 1 ? 'task' : 'tasks'} written` : progressLine(0, writing.length, 'tasks'), value: doneW, max: writing.length, band: ctx.bands.writing },
-    { skill: 'speaking', status: doneS > 0 ? `${n(doneS)} ${doneS === 1 ? 'topic' : 'topics'} practised` : progressLine(0, speaking.length, 'topics'), value: doneS, max: speaking.length, band: ctx.bands.speaking },
-    { skill: 'vocabulary', status: vocabStatus, value: ctx.srs.total, max: words, band: null },
-    { skill: 'grammar', status: progressLine(doneG, grammar.length, 'lessons'), value: doneG, max: grammar.length, band: null },
+    { skill: 'listening', status: progressLine(doneL, listening.length, 'parts'), value: doneL, max: listening.length, band: ctx.bands.listening, fromPlacement: placed('listening') },
+    { skill: 'reading', status: progressLine(doneR, reading.length, general ? 'sections' : 'passages'), value: doneR, max: reading.length, band: ctx.bands.reading, fromPlacement: placed('reading') },
+    { skill: 'writing', status: doneW > 0 ? `${n(doneW)} ${doneW === 1 ? 'task' : 'tasks'} written` : progressLine(0, writing.length, 'tasks'), value: doneW, max: writing.length, band: ctx.bands.writing, fromPlacement: placed('writing') },
+    { skill: 'speaking', status: doneS > 0 ? `${n(doneS)} ${doneS === 1 ? 'topic' : 'topics'} practised` : progressLine(0, speaking.length, 'topics'), value: doneS, max: speaking.length, band: ctx.bands.speaking, fromPlacement: placed('speaking') },
+    { skill: 'vocabulary', status: vocabStatus, value: ctx.srs.total, max: words, band: null, fromPlacement: false },
+    { skill: 'grammar', status: progressLine(doneG, grammar.length, 'lessons'), value: doneG, max: grammar.length, band: null, fromPlacement: false },
   ];
 }
 
@@ -180,15 +184,22 @@ export interface HeroBand {
   label: string;
   /** How many of the four skills the figure rests on. */
   skills: number;
+  /** How many of those come from the placement test rather than practice (lower confidence). */
+  fromPlacement: number;
 }
 
-/** The overall estimate, or, until all four skills have one, the mean of the skills measured so far. */
+/**
+ * The overall estimate, or, until all four skills have one, the mean of the skills measured so far. When some of
+ * the skills come from the placement test the label says so.
+ */
 export function heroBand(bands: BandEstimates): HeroBand {
   const known = [bands.listening, bands.reading, bands.writing, bands.speaking].filter((b): b is number => b !== null);
-  if (bands.overall !== null) return { band: bands.overall, label: 'Estimated overall', skills: 4 };
-  if (known.length === 0) return { band: null, label: 'Estimated overall', skills: 0 };
+  const placed = (bands.fromPlacement ?? []).filter((s) => bands[s] !== null).length;
+  const suffix = placed === 0 ? '' : placed >= known.length ? ', from your placement test' : ', partly from placement';
+  if (bands.overall !== null) return { band: bands.overall, label: `Estimated overall${suffix}`, skills: 4, fromPlacement: placed };
+  if (known.length === 0) return { band: null, label: 'Estimated overall', skills: 0, fromPlacement: 0 };
   const mean = known.reduce((sum, b) => sum + b, 0) / known.length;
-  return { band: Math.round(mean * 2) / 2, label: `Estimate from ${known.length} ${known.length === 1 ? 'skill' : 'skills'}`, skills: known.length };
+  return { band: Math.round(mean * 2) / 2, label: `Estimate from ${known.length} ${known.length === 1 ? 'skill' : 'skills'}${suffix}`, skills: known.length, fromPlacement: placed };
 }
 
 export interface AttemptScore {
@@ -223,4 +234,32 @@ export const KIND_LABEL: Record<ActivityKind, string> = {
 export function skillOf(kind: ActivityKind | 'any' | null): 'listening' | 'reading' | 'writing' | 'speaking' | 'vocabulary' | 'grammar' | 'mock' | 'games' | 'guide' | 'brand' {
   if (kind === null || kind === 'any') return 'brand';
   return kind === 'game' ? 'games' : kind;
+}
+
+/* ------------------------------------------------------------------ daily challenge */
+
+/**
+ * Id of the games' daily challenge (`DAILY_ID` in features/games/logic/daily.ts). Mirrored here so the dashboard
+ * does not pull the exercise engine into its chunk.
+ */
+export const DAILY_CHALLENGE_ID = 'daily-challenge';
+
+export interface DailyChallengeStatus {
+  /** Today's scored go, when played (replays are practice and do not count). */
+  result: { correct: number; total: number } | null;
+  /** Days in a row with a daily challenge, ending today (or yesterday while today is still open). */
+  streak: number;
+}
+
+export function dailyChallengeStatus(attempts: readonly Pick<Attempt, 'kind' | 'refId' | 'at' | 'mode' | 'correct' | 'total'>[], today: string, dayOf: (ts: number) => string): DailyChallengeStatus {
+  const scored = attempts.filter((a) => a.kind === 'game' && a.refId === DAILY_CHALLENGE_ID && a.mode !== 'practice');
+  const days = new Set(scored.map((a) => dayOf(a.at)));
+  const mine = scored.find((a) => dayOf(a.at) === today);
+  let day = days.has(today) ? today : addDays(today, -1);
+  let streak = 0;
+  while (days.has(day) && streak < 3660) {
+    streak += 1;
+    day = addDays(day, -1);
+  }
+  return { result: mine ? { correct: mine.correct ?? 0, total: mine.total ?? 10 } : null, streak };
 }

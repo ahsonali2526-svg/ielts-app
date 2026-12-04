@@ -1,12 +1,12 @@
 /**
  * Mistakes: the log grouped by skill and tag, each with the prompt, the learner's answer, the right answer and
  * why. "Got it" marks one resolved (with undo), "Practise again" reopens the source, "Clear resolved" tidies up.
+ * Each question type with open mistakes has "Drill this type", and the trickiest types open the same drill.
  */
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router';
 import { AnimatePresence, motion } from 'motion/react';
-import { Check, Eraser, RotateCcw, X } from 'lucide-react';
-import { BarList } from '@/graphics/charts';
+import { Check, Eraser, RotateCcw, Target, X } from 'lucide-react';
 import { EmptyArt } from '@/graphics/art';
 import { formatRelative } from '@/lib/dates';
 import { play } from '@/lib/sound';
@@ -14,7 +14,9 @@ import { mistakeSummary, routeFor, useProgress, type MistakeEntry } from '@/stor
 import { Button, Card, EmptyState, FilterChips, Segmented, SkillScope, toast, useConfirm, useReducedMotion } from '@/ui';
 import { formatCount, kindLabel, kindSkill } from '../logic/format';
 import { kindCounts, parseKind, type KindFilter } from '../logic/history';
-import { filterMistakes, groupMistakes, parseView, reopened, trickiestTags, withoutResolved, type MistakeView } from '../logic/mistakes';
+import { filterMistakes, groupMistakes, parseView, reopened, withoutResolved, type MistakeView } from '../logic/mistakes';
+import { DrillTargetList } from '../drill/DrillLinks';
+import { drillPath, drillTargets } from '../drill/logic';
 import { KindIcon, Panel } from '../parts';
 
 const PAGE = 30;
@@ -35,11 +37,21 @@ export function MistakesTab() {
   const confirm = useConfirm();
 
   const summary = useMemo(() => mistakeSummary(mistakes), [mistakes]);
-  const tricky = useMemo(() => trickiestTags(mistakes, 5), [mistakes]);
+  const targets = useMemo(() => drillTargets(mistakes), [mistakes]);
+  const openByType = useMemo(() => new Map(targets.map((t) => [`${t.kind}|${t.tag}`, t.open])), [targets]);
   const viewList = useMemo(() => filterMistakes(mistakes, view, 'all'), [mistakes, view]);
   const counts = useMemo(() => kindCounts(viewList), [viewList]);
   const list = useMemo(() => filterMistakes(mistakes, view, kind), [mistakes, view, kind]);
   const groups = useMemo(() => groupMistakes(list.slice(0, limit)), [list, limit]);
+  // Counts per type over the whole filtered list, not only the page shown so far.
+  const typeCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const m of list) {
+      const id = `${m.kind}|${m.tag?.trim() ?? ''}`;
+      counts.set(id, (counts.get(id) ?? 0) + 1);
+    }
+    return counts;
+  }, [list]);
 
   const setParam = (key: string, value: string | null) => {
     const p = new URLSearchParams(params);
@@ -120,14 +132,24 @@ export function MistakesTab() {
                 <h2 id={`mk-${g.kind}`} className="font-display text-lg font-extrabold tracking-tight text-ink">{kindLabel(g.kind)}</h2>
                 <span className="tabular rounded-full bg-skill-soft px-2.5 py-0.5 text-sm font-bold text-skill-ink">{g.count}</span>
               </div>
-              {g.tags.map((t) => (
-                <div key={t.tag || 'other'} className="flex flex-col gap-2.5">
-                  <h3 className="px-1 text-sm font-bold uppercase tracking-wide text-muted">{t.label} <span className="tabular font-semibold">· {t.items.length}</span></h3>
-                  <AnimatePresence initial={false}>
-                    {t.items.map((m) => <MistakeCard key={m.key} mistake={m} />)}
-                  </AnimatePresence>
-                </div>
-              ))}
+              {g.tags.map((t) => {
+                const open = t.tag ? (openByType.get(`${g.kind}|${t.tag}`) ?? 0) : 0;
+                return (
+                  <div key={t.tag || 'other'} className="flex flex-col gap-2.5">
+                    <div className="flex min-h-9 items-center justify-between gap-2 px-1">
+                      <h3 className="min-w-0 text-sm font-bold uppercase tracking-wide text-muted">{t.label} <span className="tabular font-semibold">· {typeCounts.get(`${g.kind}|${t.tag}`) ?? t.items.length}</span></h3>
+                      {open > 0 ? (
+                        <Button variant="soft" size="sm" icon={Target} to={drillPath(g.kind, t.tag)} aria-label={`Drill ${t.label}, ${open} open`} className="shrink-0">
+                          Drill this type
+                        </Button>
+                      ) : null}
+                    </div>
+                    <AnimatePresence initial={false}>
+                      {t.items.map((m) => <MistakeCard key={m.key} mistake={m} />)}
+                    </AnimatePresence>
+                  </div>
+                );
+              })}
             </SkillScope>
           ))
         )}
@@ -138,10 +160,13 @@ export function MistakesTab() {
 
       <aside className="flex min-w-0 flex-col gap-5 lg:sticky lg:top-6" aria-label="Mistake summary">
         <Panel title="Your trickiest areas" padding="md">
-          {tricky.length === 0 ? (
+          {targets.length === 0 ? (
             <p className="text-sm text-muted">No open mistakes. Brilliant work.</p>
           ) : (
-            <BarList items={tricky.map((t) => ({ label: t.label, value: t.open, hint: `${t.total} total` }))} tone="bad" formatValue={(v) => formatCount(v)} label="Open mistakes by type" />
+            <>
+              <p className="mb-2 text-sm text-muted">Tap a question type for a short drill on it.</p>
+              <DrillTargetList targets={targets.slice(0, 5)} label="Open mistakes by type" />
+            </>
           )}
         </Panel>
         <Card tone="soft" padding="md" className="flex items-center gap-4">

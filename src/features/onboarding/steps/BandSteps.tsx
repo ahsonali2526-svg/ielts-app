@@ -7,7 +7,8 @@ import { formatBand } from '@/lib/scoring';
 import { play } from '@/lib/sound';
 import { BandBadge, Button, Card, Slider, cx, useReducedMotion } from '@/ui';
 import { CURRENT_BANDS, TARGET_MAX, TARGET_MIN, bandMeaning, requirementExamples } from '../logic';
-import type { CheckScore } from '../levelCheck';
+import { TOTAL_MINUTES, overallEstimate, type PlacementOutcome } from '../placement';
+import { SkillBands } from '../placement/PlacementResult';
 import type { StepProps } from './types';
 
 const tick = () => {
@@ -82,19 +83,19 @@ export function TargetStep({ draft, update }: StepProps) {
 }
 
 export interface LevelStepProps extends StepProps {
-  /** Result of a finished level check, if any. */
-  check: CheckScore | null;
+  /** Result of the latest placement test, if any. */
+  placement: PlacementOutcome | null;
   onStartCheck: () => void;
 }
 
 /** The level choices in reading order: the ten bands, then "I don't know yet". */
 const LEVEL_CHOICES: readonly (number | 'unknown')[] = [...CURRENT_BANDS, 'unknown'];
 
-export function LevelStep({ draft, update, check, onStartCheck }: LevelStepProps) {
+export function LevelStep({ draft, update, placement: check, onStartCheck, editing }: LevelStepProps) {
   const unknown = draft.currentBand === 'unknown';
   const group = useRef<HTMLDivElement>(null);
   const offer = useRef<HTMLDivElement>(null);
-  // Back from the level check: bring its result into view (on phones it sits below the fold, under the sticky bar).
+  // Back from the placement test: bring its result into view (on phones it sits below the fold, under the sticky bar).
   const hasCheck = check !== null;
   useEffect(() => {
     if (!hasCheck) return;
@@ -179,7 +180,7 @@ export function LevelStep({ draft, update, check, onStartCheck }: LevelStepProps
         </p>
       ) : null}
 
-      {unknown || check ? (
+      {unknown || check || editing ? (
         <div ref={offer} className="scroll-mb-40">
           <Card tone="soft" padding="md" className="animate-rise flex flex-col gap-4 sm:flex-row sm:items-center">
             <span className="hidden shrink-0 sm:block">
@@ -188,21 +189,25 @@ export function LevelStep({ draft, update, check, onStartCheck }: LevelStepProps
             {check ? (
               <div className="min-w-0 flex-1">
                 <p className="flex flex-wrap items-center gap-2 font-display font-extrabold text-ink">
-                  Your level check: about <BandBadge band={check.band} size="sm" />
+                  {overallEstimate(check.bands) !== null ? (
+                    <>
+                      Your placement test: about <BandBadge band={overallEstimate(check.bands)} size="sm" /> overall
+                    </>
+                  ) : (
+                    'Your placement test'
+                  )}
                 </p>
-                <p className="mt-1 text-sm text-muted">
-                  {check.correct} of {check.total} right. A rough guide between {formatBand(check.range[0])} and {formatBand(check.range[1])}; your practice
-                  scores will sharpen it.
-                </p>
+                <SkillBands outcome={check} compact className="mt-2" />
+                <p className="mt-2 text-sm text-muted">Rough estimates. Your practice scores will sharpen them and replace them skill by skill.</p>
               </div>
             ) : (
               <div className="min-w-0 flex-1">
-                <p className="font-display font-extrabold text-ink">Try a 3-minute level check</p>
-                <p className="mt-1 text-sm text-muted">10 quick grammar and vocabulary questions at mixed levels. Optional, and you can skip it.</p>
+                <p className="font-display font-extrabold text-ink">Take a {TOTAL_MINUTES}-minute placement test</p>
+                <p className="mt-1 text-sm text-muted">Short parts for grammar and vocabulary, reading, listening, writing and speaking. Optional, and you can skip any part.</p>
               </div>
             )}
             <Button variant={check ? 'ghost' : 'outline'} icon={check ? RotateCcw : Timer} onClick={onStartCheck} className="shrink-0">
-              {check ? 'Try again' : 'Start the check'}
+              {check ? 'Take it again' : 'Start the test'}
             </Button>
           </Card>
         </div>

@@ -5,17 +5,17 @@
 import { ArrowLeft, ArrowRight, Rocket, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useRef, useState } from 'react';
-import { useLocation, useNavigate } from 'react-router';
+import { useLocation, useNavigate, useSearchParams } from 'react-router';
 import { dayKey } from '@/lib/dates';
 import { play } from '@/lib/sound';
-import { useProfile } from '@/store';
+import { takenPlacement, useProfile } from '@/store';
 import { Button, Dots, IconButton, Page, PageHeader, useReducedMotion } from '@/ui';
 import { Stage } from './components/Stage';
 import { clearFlow, readFlow, saveFlow } from './draftStore';
 import { LevelCheck } from './LevelCheck';
-import type { CheckScore } from './levelCheck';
-import { STEP_COUNT, STEP_IDS, canContinue, clampStep, draftFromProfile, emptyDraft, profilePatch, type Draft, type StepId } from './logic';
+import { STEP_COUNT, STEP_IDS, canContinue, clampCurrent, clampStep, draftFromProfile, emptyDraft, profilePatch, type Draft, type StepId } from './logic';
 import { nimbusLine } from './nimbus';
+import { outcomeFromPlacement, suggestedBand, toPlacement, type PlacementOutcome } from './placement';
 import { stepCopy } from './stepCopy';
 import { LevelStep, TargetStep } from './steps/BandSteps';
 import { DateStep, GoalStep, ModuleStep } from './steps/ChoiceSteps';
@@ -26,8 +26,11 @@ import { useConfettiBurst } from './useConfettiBurst';
 /** Steps with a secondary Skip button (the date step has its own "I haven't booked yet" card). */
 const SKIPPABLE: ReadonlySet<StepId> = new Set(['name']);
 
-function initialState(editing: boolean, profile: ReturnType<typeof useProfile.getState>['profile']): { step: number; draft: Draft } {
-  if (editing) return { step: 0, draft: draftFromProfile(profile) };
+/** `/welcome?placement=1` (Settings) opens an onboarded learner's goals straight on the placement test. */
+const LEVEL_STEP = STEP_IDS.indexOf('level');
+
+function initialState(editing: boolean, profile: ReturnType<typeof useProfile.getState>['profile'], direct = false): { step: number; draft: Draft } {
+  if (editing) return { step: direct ? LEVEL_STEP : 0, draft: draftFromProfile(profile) };
   return readFlow() ?? { step: 0, draft: emptyDraft() };
 }
 
@@ -44,12 +47,19 @@ export function WelcomeScreen() {
   const profile = useProfile((s) => s.profile);
   const navigate = useNavigate();
   const location = useLocation();
+  const [params] = useSearchParams();
   const reduce = useReducedMotion();
   const [editing] = useState(() => profile.onboarded);
-  const [state, setState] = useState(() => initialState(editing, profile));
+  // Opened from Settings to retake the placement test: closing the test goes back there.
+  const [direct] = useState(() => editing && params.get('placement') === '1');
+  const [state, setState] = useState(() => initialState(editing, profile, direct));
   const [dir, setDir] = useState(1);
-  const [checking, setChecking] = useState(false);
-  const [check, setCheck] = useState<CheckScore | null>(null);
+  const [checking, setChecking] = useState(direct);
+  // The latest placement result: this session's, or the one saved in the profile.
+  const [check, setCheck] = useState<PlacementOutcome | null>(() => {
+    const saved = takenPlacement(profile.placement);
+    return saved ? outcomeFromPlacement(saved) : null;
+  });
   const confetti = useRef<HTMLCanvasElement>(null);
   // Guards against a double tap on the last button (one save, one sound, one navigation).
   const finished = useRef(false);
@@ -91,9 +101,9 @@ export function WelcomeScreen() {
   };
   // Skipping keeps whatever is there (an unbooked date is saved as "not booked").
   const skip = () => go(step + 1);
-  const exitTo = () => {
+  const exitTo = (fallback = '/') => {
     const from = (location.state as { from?: unknown } | null)?.from;
-    return typeof from === 'string' && from.startsWith('/') && !from.startsWith('/welcome') ? from : '/';
+    return typeof from === 'string' && from.startsWith('/') && !from.startsWith('/welcome') ? from : fallback;
   };
   function finish() {
     if (finished.current) return;
@@ -112,10 +122,16 @@ export function WelcomeScreen() {
   if (checking) {
     return (
       <LevelCheck
-        onClose={() => openCheck(false)}
-        onResult={(score) => {
-          setCheck(score);
-          update({ currentBand: score.band });
+        module={draft.module}
+        onClose={() => (direct ? navigate(exitTo('/settings'), { replace: true }) : openCheck(false))}
+        onResult={(outcome) => {
+          setCheck(outcome);
+          // The placement result is a measurement, so it is kept at once (not only when the goals are saved). The
+          // single current band follows it, in the draft and, for a returning learner, in the profile too.
+          const band = suggestedBand(outcome);
+          const currentBand = band === null ? null : clampCurrent(band);
+          if (currentBand !== null) update({ currentBand });
+          useProfile.getState().updateProfile({ placement: toPlacement(outcome, dayKey()), ...(editing && currentBand !== null ? { currentBand } : {}) });
         }}
       />
     );
@@ -133,7 +149,7 @@ export function WelcomeScreen() {
       case 'target':
         return <TargetStep {...props} />;
       case 'level':
-        return <LevelStep {...props} check={check} onStartCheck={() => openCheck(true)} />;
+        return <LevelStep {...props} placement={check} onStartCheck={() => openCheck(true)} />;
       case 'date':
         return <DateStep {...props} />;
       case 'goal':

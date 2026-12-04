@@ -44,7 +44,7 @@ afterEach(() => {
 describe('profile store', () => {
   it('starts with sensible defaults', () => {
     const { profile, settings } = useProfile.getState();
-    expect(profile).toEqual({ name: '', module: 'academic', targetBand: 7, currentBand: null, testDate: null, dailyGoalMin: 10, onboarded: false, createdAt: '2026-11-27', avatar: 0 });
+    expect(profile).toEqual({ name: '', module: 'academic', targetBand: 7, currentBand: null, testDate: null, dailyGoalMin: 10, onboarded: false, createdAt: '2026-11-27', avatar: 0, placement: { date: null, bands: { listening: null, reading: null, writing: null, speaking: null }, languageBand: null } });
     expect(settings).toEqual({ theme: 'system', sound: true, motion: 'system', fontScale: 1, ttsRate: 1, ttsAccent: 'auto', hints: true });
   });
 

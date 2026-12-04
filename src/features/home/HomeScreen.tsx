@@ -1,6 +1,6 @@
 /**
- * Route `/`: the dashboard. In three seconds the learner should see what to do next (the hero's one primary
- * button) and feel good about their progress (goal ring, streak, level, quests, skills).
+ * Route `/`: the dashboard ("Today"). In three seconds the learner should see what to do next (today's plan and its
+ * one Start button in the hero) and feel good about their progress (goal ring, streak, level, quests, skills).
  *
  * Phone: one column. Desktop: hero and today strip across the top, then a main column (quests, skills, explore)
  * beside a side column (word of the day, tip, recent activity), then "What's inside" across the bottom.
@@ -10,6 +10,8 @@ import { manifest } from '@/content';
 import { dayKey, daysUntil, formatDate, weekdayLabel } from '@/lib/dates';
 import { recentAttempts, useGoal, useNow, useProfile, useStreak, useToday } from '@/store';
 import { Page, cx } from '@/ui';
+import { hasContent } from '@/features/games/content';
+import { DailyChallengeCard } from './components/DailyChallengeCard';
 import { FirstSteps } from './components/FirstSteps';
 import { Hero } from './components/Hero';
 import { InsideBand } from './components/InsideBand';
@@ -22,7 +24,7 @@ import { VocabDue } from './components/VocabDue';
 import { WordOfDay } from './components/WordOfDay';
 import { exploreLines, greetingFor, heroBand, heroMessage, insideNumbers, skillCards, skyVariantFor, testCountdown } from './logic/dashboard';
 import { computeNextStep, firstSteps, questActivity, showFirstSteps } from './logic/nextStep';
-import { useHomeCtx, useIsDark } from './useHome';
+import { useDailyChallenge, useDailyPlan, useHomeCtx, useIsDark, useProjection } from './useHome';
 
 const WEEKDAY_NAMES: Record<string, string> = { Mon: 'Monday', Tue: 'Tuesday', Wed: 'Wednesday', Thu: 'Thursday', Fri: 'Friday', Sat: 'Saturday', Sun: 'Sunday' };
 
@@ -43,7 +45,11 @@ export function HomeScreen() {
 
   const hour = new Date(now).getHours();
   const isNew = ctx.attempts.length === 0 && Object.keys(ctx.done).length === 0;
-  const step = useMemo(() => computeNextStep(ctx), [ctx]);
+  const plan = useDailyPlan(ctx);
+  const projection = useProjection(ctx);
+  const daily = useDailyChallenge(ctx.attempts);
+  const dailyReady = useMemo(() => hasContent('mixed'), []);
+  const step = useMemo(() => computeNextStep(ctx, plan), [ctx, plan]);
   const steps = useMemo(() => firstSteps(ctx), [ctx]);
   const questRows = useMemo(() => ctx.quests.map((quest) => ({ quest, route: questActivity(ctx, quest).route })), [ctx]);
   const skills = useMemo(() => skillCards(ctx), [ctx]);
@@ -69,6 +75,8 @@ export function HomeScreen() {
           hero={heroBand(ctx.bands)}
           bands={ctx.bands}
           targetBand={ctx.targetBand}
+          plan={plan}
+          projection={projection}
         />
       </div>
 
@@ -86,6 +94,11 @@ export function HomeScreen() {
           {questRows.length > 0 ? (
             <div {...rise(3)}>
               <QuestsCard rows={questRows} />
+            </div>
+          ) : null}
+          {dailyReady ? (
+            <div {...rise(4)}>
+              <DailyChallengeCard status={daily} />
             </div>
           ) : null}
           <div {...rise(4)}>

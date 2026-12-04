@@ -1,10 +1,12 @@
 /**
  * Skills: one card per skill with attempts, average score, time, how much of the bank has been tried, a trend
  * line (bands for the four exam skills and mocks, percentages for vocabulary and grammar), the strongest and
- * weakest question types, and one "Practise" button.
+ * weakest question types (the weak one opens a drill of that type when it has open mistakes), and one "Practise"
+ * button.
  */
 import { useMemo, type ReactNode } from 'react';
-import { ArrowRight, History, ThumbsUp, TrendingDown } from 'lucide-react';
+import { Link } from 'react-router';
+import { ArrowRight, ChevronRight, History, ThumbsUp, TrendingDown } from 'lucide-react';
 import { manifest } from '@/content';
 import { SkillArt } from '@/graphics/art';
 import { TrendChart } from '@/graphics/charts';
@@ -17,6 +19,7 @@ import { formatCount, formatHours, kindSkill } from '../logic/format';
 import { tabSearch } from '../logic/tabs';
 import { BUILD_SKILLS, CORE_SKILLS, bankSize, mistakeTags, skillSummary, strongestWeakest, typeBreakdown, uniqueTried, type SkillSummary } from '../logic/skills';
 import { rise } from '../parts';
+import { drillPath } from '../drill/logic';
 
 const ORDER: readonly ActivityKind[] = [...CORE_SKILLS, ...BUILD_SKILLS];
 
@@ -57,6 +60,7 @@ function SkillCard({ kind, attempts, mistakes, module, bands, target }: CardProp
   const tried = useMemo(() => uniqueTried(attempts, kind), [attempts, kind]);
   const empty = summary.trend.length === 0;
   const weakTag = !types.weakest && tags[0] && tags[0].open > 0 ? tags[0] : null;
+  const weakestOpen = types.weakest ? (tags.find((t) => t.tag === types.weakest?.type)?.open ?? 0) : 0;
 
   return (
     <SkillScope skill={skill} as="article" aria-labelledby={`skill-${kind}`} className="h-full">
@@ -105,9 +109,23 @@ function SkillCard({ kind, attempts, mistakes, module, bands, target }: CardProp
               <TypeRow icon={<ThumbsUp className="size-4" />} tone="good" heading="Strongest" label={types.strongest.label} detail={`${types.strongest.correct} of ${types.strongest.total} right`} />
             ) : null}
             {types.weakest ? (
-              <TypeRow icon={<TrendingDown className="size-4" />} tone="warn" heading="Work on" label={types.weakest.label} detail={`${types.weakest.correct} of ${types.weakest.total} right`} />
+              <TypeRow
+                icon={<TrendingDown className="size-4" />}
+                tone="warn"
+                heading="Work on"
+                label={types.weakest.label}
+                detail={`${types.weakest.correct} of ${types.weakest.total} right`}
+                to={weakestOpen > 0 ? drillPath(kind, types.weakest.type) : undefined}
+              />
             ) : weakTag ? (
-              <TypeRow icon={<TrendingDown className="size-4" />} tone="warn" heading="Trickiest" label={weakTag.label} detail={weakTag.open === 1 ? '1 open mistake' : `${weakTag.open} open mistakes`} />
+              <TypeRow
+                icon={<TrendingDown className="size-4" />}
+                tone="warn"
+                heading="Trickiest"
+                label={weakTag.label}
+                detail={weakTag.open === 1 ? '1 open mistake' : `${weakTag.open} open mistakes`}
+                to={drillPath(kind, weakTag.tag)}
+              />
             ) : null}
           </ul>
         ) : null}
@@ -157,15 +175,30 @@ function Fact({ label, value }: { label: string; value: string }) {
   );
 }
 
-function TypeRow({ icon, tone, heading, label, detail }: { icon: ReactNode; tone: 'good' | 'warn'; heading: string; label: string; detail: string }) {
-  return (
-    <li className={cx('flex min-w-0 items-start gap-2.5 rounded-2xl p-3', tone === 'good' ? 'bg-good-soft' : 'bg-warn-soft')}>
+/** One question type. With `to` the whole row opens that type's drill. */
+function TypeRow({ icon, tone, heading, label, detail, to }: { icon: ReactNode; tone: 'good' | 'warn'; heading: string; label: string; detail: string; to?: string }) {
+  const body = (
+    <>
       <span aria-hidden="true" className={cx('mt-0.5 grid size-7 shrink-0 place-items-center rounded-full text-white', tone === 'good' ? 'bg-good' : 'bg-warn')}>{icon}</span>
-      <div className="min-w-0">
+      <div className="min-w-0 flex-1">
         <p className={cx('text-[0.8125rem] font-bold', tone === 'good' ? 'text-good-ink' : 'text-warn-ink')}>{heading}</p>
         <p className="line-clamp-2 font-bold leading-snug text-ink">{label}</p>
-        <p className="text-sm text-muted">{detail}</p>
+        <p className="text-sm text-muted">{detail}{to ? <span className="font-semibold text-warn-ink"> · Drill it</span> : null}</p>
       </div>
+    </>
+  );
+  const box = cx('flex min-w-0 items-start gap-2.5 rounded-2xl p-3', tone === 'good' ? 'bg-good-soft' : 'bg-warn-soft');
+  if (!to) return <li className={box}>{body}</li>;
+  return (
+    <li className="min-w-0">
+      <Link
+        to={to}
+        aria-label={`Drill ${label}: ${detail}`}
+        className={cx(box, 'group h-full transition-[filter] hover:brightness-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-warn')}
+      >
+        {body}
+        <ChevronRight aria-hidden="true" className="mt-1 size-4 shrink-0 text-warn-ink transition-transform group-hover:translate-x-0.5" />
+      </Link>
     </li>
   );
 }

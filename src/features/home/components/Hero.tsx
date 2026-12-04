@@ -1,14 +1,18 @@
 /**
- * The dashboard hero: a sky for the time of day, the greeting, Nimbus, and a frosted panel with the one next step
- * (the screen's only primary button) beside the band estimate.
+ * The dashboard hero: a sky for the time of day, the greeting, Nimbus, and a frosted panel with today's plan and
+ * its one Start button (the screen's only primary button) beside the band estimate and its test-day projection.
+ * A brand-new learner sees the single first step instead of a plan.
  */
-import { ArrowRight, CalendarDays, Route } from 'lucide-react';
+import { ArrowRight, CalendarDays, Route, TrendingUp } from 'lucide-react';
 import { BandGauge } from '@/graphics/charts';
 import { Mascot, SkillArt, SkyScene, type MascotMood } from '@/graphics/art';
 import { Button, Card, PageHeader, SKILL_META, SkillScope, cx, formatBand } from '@/ui';
 import type { BandEstimates } from '@/store';
 import { KIND_LABEL, skillOf, type HeroBand } from '../logic/dashboard';
+import type { DailyPlan } from '../logic/dailyPlan';
 import type { NextStep } from '../logic/nextStep';
+import type { Projection } from '../logic/projection';
+import { TodayPlan } from './TodayPlan';
 
 export interface HeroProps {
   greeting: string;
@@ -21,11 +25,15 @@ export interface HeroProps {
   hero: HeroBand;
   bands: BandEstimates;
   targetBand: number;
+  /** Today's plan; left out (or ignored) while the learner is on their very first step. */
+  plan?: DailyPlan | null;
+  projection?: Projection | null;
 }
 
 const FOUR = ['listening', 'reading', 'writing', 'speaking'] as const;
 
-export function Hero({ greeting, dateLabel, message, mood, sky, countdown, step, hero, bands, targetBand }: HeroProps) {
+export function Hero({ greeting, dateLabel, message, mood, sky, countdown, step, hero, bands, targetBand, plan, projection }: HeroProps) {
+  const showPlan = plan && plan.blocks.length > 0 && step.reason !== 'start';
   return (
     <Card padding="none" className="isolate overflow-hidden shadow-raised">
       <SkyScene variant={sky} className="absolute inset-0 -z-10" />
@@ -53,9 +61,9 @@ export function Hero({ greeting, dateLabel, message, mood, sky, countdown, step,
       </div>
 
       <div className="relative m-3 mt-5 grid gap-5 rounded-[1.25rem] border border-line/60 bg-surface/90 p-5 shadow-card backdrop-blur-md sm:m-4 sm:mt-7 sm:p-6 md:grid-cols-[minmax(0,1fr)_16.5rem] md:gap-8">
-        <NextStepPanel step={step} />
+        {showPlan ? <TodayPlan plan={plan} step={step} /> : <NextStepPanel step={step} />}
         <div className="border-t border-line pt-5 md:border-l md:border-t-0 md:pl-8 md:pt-0">
-          <BandPanel hero={hero} bands={bands} targetBand={targetBand} />
+          <BandPanel hero={hero} bands={bands} targetBand={targetBand} projection={projection ?? null} />
         </div>
       </div>
     </Card>
@@ -91,10 +99,18 @@ function NextStepPanel({ step }: { step: NextStep }) {
   );
 }
 
-function BandPanel({ hero, bands, targetBand }: { hero: HeroBand; bands: BandEstimates; targetBand: number }) {
+function BandPanel({ hero, bands, targetBand, projection }: { hero: HeroBand; bands: BandEstimates; targetBand: number; projection: Projection | null }) {
   return (
     <div className="flex flex-col items-center text-center">
       <BandGauge band={hero.band} target={targetBand} label={hero.label} tone="brand" className="max-w-[13.5rem] sm:max-w-[16rem]" />
+      {projection ? (
+        <p className="mt-1 inline-flex items-center gap-1.5 rounded-full bg-brand-soft px-3 py-1 text-[0.8125rem] font-semibold text-ink">
+          <TrendingUp aria-hidden="true" className="size-4 text-brand" strokeWidth={2.4} />
+          <span>
+            Projected for test day (estimate): <span className="tabular font-display font-extrabold">{formatBand(projection.band)}</span>
+          </span>
+        </p>
+      ) : null}
       {hero.band === null ? (
         <p className="mt-1 max-w-[16rem] text-sm text-muted">Finish a reading or listening set and Nimbus will estimate your band.</p>
       ) : (
@@ -102,16 +118,27 @@ function BandPanel({ hero, bands, targetBand }: { hero: HeroBand; bands: BandEst
           {FOUR.map((skill) => {
             const Icon = SKILL_META[skill].icon;
             const band = bands[skill];
+            const placed = band !== null && (bands.fromPlacement ?? []).includes(skill);
             return (
-              <li key={skill} className={cx(SKILL_META[skill].scope, 'flex flex-col items-center gap-1 rounded-2xl bg-skill-soft py-2')}>
+              <li
+                key={skill}
+                className={cx(SKILL_META[skill].scope, 'flex flex-col items-center gap-1 rounded-2xl border py-2', placed ? 'border-dashed border-skill/60 bg-surface' : 'border-transparent bg-skill-soft')}
+              >
                 <Icon aria-hidden="true" className="size-4 text-skill" strokeWidth={2.4} />
                 <span className="tabular font-display text-sm font-extrabold text-ink">{band === null ? '–' : formatBand(band)}</span>
-                <span className="sr-only">{SKILL_META[skill].label}: {band === null ? 'no estimate yet' : `band ${formatBand(band)}`}</span>
+                <span className="sr-only">
+                  {SKILL_META[skill].label}: {band === null ? 'no estimate yet' : `band ${formatBand(band)}${placed ? ', from your placement test' : ''}`}
+                </span>
               </li>
             );
           })}
         </ul>
       )}
+      {hero.band !== null && hero.fromPlacement > 0 ? (
+        <p className="mt-2 text-xs text-muted" aria-hidden="true">
+          Dashed: from your placement test, a rough estimate until you practise that skill.
+        </p>
+      ) : null}
     </div>
   );
 }

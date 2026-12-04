@@ -179,6 +179,12 @@ export function ProfileSection({ meta, index }: { meta: SectionMeta; index: numb
         </ControlNote>
       </SettingRow>
 
+      <SettingRow title="Placement test" description="About 15 minutes across all four skills, every part optional. Retake it to refresh your starting estimates.">
+        <Button variant="outline" icon={Timer} to="/welcome?placement=1">
+          {profile.placement?.date ? 'Retake the placement test' : 'Take the placement test'}
+        </Button>
+      </SettingRow>
+
       <SettingRow title="Start fresh with setup" description="Answer the welcome questions again. Your progress stays as it is.">
         <Button variant="outline" icon={RotateCcw} to="/welcome">
           Redo the welcome setup

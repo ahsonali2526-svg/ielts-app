@@ -1,5 +1,5 @@
 /**
- * The optional 3-minute level check: 10 mixed questions from real grammar lessons (three levels) and vocabulary
+ * Part 1 of the placement test (see placement.ts): 10 mixed questions from real grammar lessons (three levels) and vocabulary
  * items (bands 5 to 8), weighted by level and mapped to a rough band. Pure, seeded and unit tested.
  */
 import type { DeckEntry, Exercise, GrammarEntry, GrammarLesson, VocabItem } from '@/content';

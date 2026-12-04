@@ -32,7 +32,7 @@ export function nimbusLine(step: StepId, d: Draft, options: { editing?: boolean;
       if (d.targetBand >= 6.5) return { mood: 'proud', text: 'A popular target for universities and visas.' };
       return { mood: 'happy', text: 'A solid, reachable goal. Let us build up to it.' };
     case 'level':
-      if (d.currentBand === 'unknown') return { mood: 'think', text: 'No problem. A quick level check can give us a rough idea.' };
+      if (d.currentBand === 'unknown') return { mood: 'think', text: 'No problem. A short placement test can give us a rough idea.' };
       if (typeof d.currentBand === 'number') {
         if (d.currentBand >= d.targetBand) return { mood: 'wink', text: "You're there already! Let's make it rock solid." };
         const gap = d.targetBand - d.currentBand;

@@ -17,13 +17,14 @@ export function SkillsGrid({ cards }: { cards: SkillCard[] }) {
           return (
             <li key={card.skill} className="min-w-0">
               <SkillScope skill={card.skill} className="h-full">
-                <Card to={meta.route} padding="none" className="flex h-full flex-col p-4 sm:p-5" aria-label={`${meta.label}: ${card.status}${card.band !== null ? `, estimated band ${card.band.toFixed(1)}` : ''}`}>
+                <Card to={meta.route} padding="none" className="flex h-full flex-col p-4 sm:p-5" aria-label={`${meta.label}: ${card.status}${card.band !== null ? `, estimated band ${card.band.toFixed(1)}${card.fromPlacement ? ' from your placement test' : ''}` : ''}`}>
                   <div className="flex items-start justify-between gap-2">
                     <SkillArt skill={card.skill} size={56} className="-ml-1 -mt-1 shrink-0 sm:size-16" />
                     {card.band !== null ? <BandBadge band={card.band} size="sm" /> : null}
                   </div>
                   <h3 className="mt-2.5 font-display text-base font-extrabold tracking-tight text-ink sm:text-lg">{meta.label}</h3>
                   <p className="mt-0.5 text-pretty text-[0.8125rem] leading-snug text-muted sm:text-sm">{card.status}</p>
+                  {card.fromPlacement ? <p className="mt-0.5 text-xs font-semibold text-skill-ink">Band from your placement test</p> : null}
                   <div className="mt-auto pt-3">
                     {card.max > 0 ? <ProgressBar value={card.value} max={card.max} size="sm" aria-label={`${meta.label} progress`} /> : <div className="h-1.5" />}
                   </div>

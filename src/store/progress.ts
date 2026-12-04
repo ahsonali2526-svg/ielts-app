@@ -151,22 +151,39 @@ function slimOld(a: Attempt, index: number): Attempt {
 }
 
 /**
+ * Records that are no longer practice. Older versions saved the onboarding level check as a grammar attempt
+ * (`grammar/level-check`): it ticked the "Take a grammar lesson" path step, added a History row to a lesson that does
+ * not exist and could be offered as a retry. The placement result now lives in the profile, so these are dropped
+ * whenever progress is loaded or imported.
+ */
+export const RETIRED_KEYS: readonly string[] = ['grammar/level-check'];
+
+const isRetiredKey = (key: string) => RETIRED_KEYS.includes(key);
+
+function withoutRetired<V>(dict: Record<string, V>): Record<string, V> {
+  if (!RETIRED_KEYS.some((key) => key in dict)) return dict;
+  return Object.fromEntries(Object.entries(dict).filter(([key]) => !isRetiredKey(key)));
+}
+
+/**
  * Drop malformed records from saved or imported progress. Attempts are put back newest first, because the estimates,
  * "recent" lists and the double-call check all read the front of the list.
  */
 export function cleanProgress<T extends ProgressData>(state: T): T {
   return {
     ...state,
-    attempts: state.attempts.map(cleanAttempt).filter((a): a is Attempt => a !== undefined).sort(newestFirst).slice(0, ATTEMPT_CAP).map(slimOld),
-    best: mapDict<BestEntry>(state.best, (entry) => (isPlainObject(entry) ? { pct: Math.min(1, Math.max(0, num(entry.pct))), at: num(entry.at), count: Math.max(1, Math.floor(num(entry.count, 1))) } : undefined)),
-    done: timestamps(state.done),
+    attempts: state.attempts.map(cleanAttempt).filter((a): a is Attempt => a !== undefined && !isRetiredKey(attemptKey(a))).sort(newestFirst).slice(0, ATTEMPT_CAP).map(slimOld),
+    best: withoutRetired(mapDict<BestEntry>(state.best, (entry) => (isPlainObject(entry) ? { pct: Math.min(1, Math.max(0, num(entry.pct))), at: num(entry.at), count: Math.max(1, Math.floor(num(entry.count, 1))) } : undefined))),
+    done: withoutRetired(timestamps(state.done)),
     bookmarks: timestamps(state.bookmarks),
-    mistakes: state.mistakes.map(cleanMistake).filter((m): m is MistakeEntry => m !== undefined).sort(newestFirst).slice(0, MISTAKE_CAP),
+    mistakes: state.mistakes.map(cleanMistake).filter((m): m is MistakeEntry => m !== undefined && !isRetiredKey(attemptKey(m))).sort(newestFirst).slice(0, MISTAKE_CAP),
     drafts: mapDict<Draft>(state.drafts, (entry) => (isPlainObject(entry) && typeof entry.text === 'string' ? { text: entry.text, at: num(entry.at) } : undefined)),
-    inProgress: mapDict<InProgress>(state.inProgress, (entry) =>
-      isPlainObject(entry) && isPlainObject(entry.answers)
-        ? { answers: mapDict(entry.answers, (v) => (typeof v === 'string' ? v : undefined)) as Record<number, string>, elapsed: Math.max(0, num(entry.elapsed)), at: num(entry.at) }
-        : undefined,
+    inProgress: withoutRetired(
+      mapDict<InProgress>(state.inProgress, (entry) =>
+        isPlainObject(entry) && isPlainObject(entry.answers)
+          ? { answers: mapDict(entry.answers, (v) => (typeof v === 'string' ? v : undefined)) as Record<number, string>, elapsed: Math.max(0, num(entry.elapsed)), at: num(entry.at) }
+          : undefined,
+      ),
     ),
   };
 }
@@ -331,7 +348,15 @@ export interface BandEstimates {
   writing: number | null;
   speaking: number | null;
   overall: number | null;
+  /**
+   * Skills whose band comes from the placement test because there is no practice for them yet: a lower-confidence
+   * source, so say "from your placement test" next to these. Absent when every band comes from practice.
+   */
+  fromPlacement?: Skill[];
 }
+
+/** Placement bands per skill (`profile.placement.bands`); `null` = that part was skipped. */
+export type PlacementBands = Partial<Record<Skill, number | null>>;
 
 /** How many recent marked sets feed a Listening or Reading estimate. */
 const SCORE_SAMPLE = 5;
@@ -426,18 +451,35 @@ function bandEstimate(attempts: readonly Attempt[], skill: 'writing' | 'speaking
   return m === null ? null : Math.min(9, Math.max(0, roundHalf(m)));
 }
 
+const placementValue = (value: unknown): number | null => (typeof value === 'number' && Number.isFinite(value) && value > 0 ? Math.min(9, roundHalf(value)) : null);
+
 /**
  * Estimated bands from recent practice. Listening and Reading come from the last few marked sets, Writing and
  * Speaking from the learner's self-assessments (`band` on the attempt), and the overall band appears once all
  * four exist. These are estimates: say so wherever they are shown.
+ *
+ * `placement` (the profile's placement bands) fills a skill that has no practice data yet; those skills are listed in
+ * `fromPlacement`. Any real practice result for a skill replaces its placement band.
  */
-export function estimateBands(attempts: readonly Attempt[], module: Module): BandEstimates {
-  const listening = scoreEstimate(attempts, 'listening', module);
-  const reading = scoreEstimate(attempts, 'reading', module);
-  const writing = bandEstimate(attempts, 'writing');
-  const speaking = bandEstimate(attempts, 'speaking');
+export function estimateBands(attempts: readonly Attempt[], module: Module, placement?: PlacementBands | null): BandEstimates {
+  const practice: Record<Skill, number | null> = {
+    listening: scoreEstimate(attempts, 'listening', module),
+    reading: scoreEstimate(attempts, 'reading', module),
+    writing: bandEstimate(attempts, 'writing'),
+    speaking: bandEstimate(attempts, 'speaking'),
+  };
+  const fromPlacement: Skill[] = [];
+  const bands = { ...practice };
+  for (const skill of SKILLS) {
+    if (bands[skill] !== null) continue;
+    const seeded = placementValue(placement?.[skill]);
+    if (seeded === null) continue;
+    bands[skill] = seeded;
+    fromPlacement.push(skill);
+  }
+  const { listening, reading, writing, speaking } = bands;
   const overall = listening !== null && reading !== null && writing !== null && speaking !== null ? overallBand(listening, reading, writing, speaking) : null;
-  return { listening, reading, writing, speaking, overall };
+  return fromPlacement.length > 0 ? { listening, reading, writing, speaking, overall, fromPlacement } : { listening, reading, writing, speaking, overall };
 }
 
 /**
