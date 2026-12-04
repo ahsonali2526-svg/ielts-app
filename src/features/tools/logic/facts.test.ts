@@ -57,7 +57,7 @@ describe('facts readers on missing or broken data', () => {
 
   it('keeps partial requirement rows that have the essentials', () => {
     const rows = requirementRows({ requirements: [{ purpose: 'X', typical: '6.5 overall' }, { purpose: 'No score' }, { typical: '7.0' }] });
-    expect(rows).toEqual([{ purpose: 'X', typical: '6.5 overall', country: 'Various', testType: '', notes: '', source: '', confidence: 'low' }]);
+    expect(rows).toEqual([{ purpose: 'X', typical: '6.5 overall', country: 'Various', testType: '', notes: '', source: '', confidence: 'low', checkedOn: null }]);
   });
 
   it('rejects a malformed date', () => {

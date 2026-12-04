@@ -1,7 +1,8 @@
 /**
- * Your data: what this device holds, back up (download a JSON file or copy it), restore (from a file or pasted
- * text, checked first and confirmed with a summary) and reset everything (typed confirmation). Everything goes
- * through the `@/store` backup helpers; every browser API is feature-detected in `../logic/browser`.
+ * Your data: what this device holds, back up (download a JSON file or copy it; in the Android app, save it through
+ * the share sheet), restore (from a file or pasted text, checked first and confirmed with a summary) and reset
+ * everything (typed confirmation). Everything goes through the `@/store` backup helpers; every browser API is
+ * feature-detected in `../logic/browser`, and the phone's own file and share plugins live in `@/lib/native`.
  */
 import { useMemo, useRef, useState, type ChangeEvent } from 'react';
 import { useNavigate } from 'react-router';
@@ -16,12 +17,15 @@ import {
   FileUp,
   HardDrive,
   RotateCcw,
+  Share2,
   ShieldCheck,
   Sparkles,
   TriangleAlert,
   Upload,
 } from 'lucide-react';
 import { formatRelative } from '@/lib/dates';
+import { isNative } from '@/lib/native/notifications';
+import { shareTextFile } from '@/lib/native/share';
 import { formatBytes, storageUsage } from '@/lib/storage';
 import { backupFileName, exportAll, importAll, resetAll, useGame, useProfile, useProgress, useSrs } from '@/store';
 import { Badge, Button, Feedback, Input, Modal, Stat, Textarea, toast } from '@/ui';
@@ -77,9 +81,11 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
       return { bytes: 0, keys: 0, mode: 'memory' as const };
     }
   });
-  const [downloadable] = useState(canDownload);
-  const [busy, setBusy] = useState<'download' | 'copy' | 'read' | 'restore' | null>(null);
-  const [lastBackup, setLastBackup] = useState<'downloaded' | 'maybe' | 'copied' | null>(null);
+  // Inside the Android app a browser download saves nothing (the WebView has no download handler): share instead.
+  const [native] = useState(isNative);
+  const [downloadable] = useState(() => !native && canDownload());
+  const [busy, setBusy] = useState<'download' | 'share' | 'copy' | 'read' | 'restore' | null>(null);
+  const [lastBackup, setLastBackup] = useState<'downloaded' | 'maybe' | 'copied' | 'shared' | null>(null);
   const [importError, setImportError] = useState<string | null>(null);
   const [pending, setPending] = useState<Pending | null>(null);
   const [pasteOpen, setPasteOpen] = useState(false);
@@ -124,6 +130,28 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
     } else {
       toast.error('Download is blocked here', { description: 'Copy the backup instead.', action: { label: 'Copy', onClick: () => void copyBackup() } });
     }
+  };
+
+  const shareBackup = async () => {
+    setBusy('share');
+    const fileName = backupFileName();
+    const result = await shareTextFile(exportAll(), fileName, 'Cloud Nine backup');
+    setBusy(null);
+    if (result === 'shared') {
+      setLastBackup('shared');
+      toast.success('Backup ready', { description: `${fileName} went to the app you picked. Finish saving it there if it asks.` });
+    } else if (result === 'cancelled') {
+      toast.info('Backup not saved', { description: 'You closed the share sheet. Try again, or copy the backup instead.', action: { label: 'Copy', onClick: () => void copyBackup() } });
+    } else {
+      toast.error('The backup could not be saved', { description: 'Copy the backup instead.', action: { label: 'Copy', onClick: () => void copyBackup() } });
+    }
+  };
+
+  /** The main "back up" action for this platform: share on the phone, download in a browser, else copy. */
+  const backUp = () => {
+    if (native) void shareBackup();
+    else if (downloadable) downloadBackup();
+    else void copyBackup();
   };
 
   const check = (text: string, source: string): boolean => {
@@ -184,7 +212,7 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
 
   return (
     <SettingsSection meta={meta} index={index}>
-      <SettingRow stacked title="On this device" description="No account, no cloud. Your progress lives in this browser only.">
+      <SettingRow stacked title="On this device" description={native ? 'No account, no cloud. Your progress lives on this phone only.' : 'No account, no cloud. Your progress lives in this browser only.'}>
         <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
           <Stat icon={ListChecks} tone="brand" label="Activities" value={device.attempts.toLocaleString('en-GB')} />
           <Stat icon={Gem} tone="gold" label="XP" value={device.xp.toLocaleString('en-GB')} />
@@ -200,26 +228,44 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
 
       <SettingRow title="Back up" description="Save a file you can restore on this or another device.">
         <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
+          {native ? (
+            <Button variant="primary" icon={Share2} loading={busy === 'share'} onClick={() => void shareBackup()}>
+              Save or share backup
+            </Button>
+          ) : null}
           {downloadable ? (
             <Button variant="primary" icon={Download} loading={busy === 'download'} onClick={downloadBackup}>
               Download backup
             </Button>
           ) : null}
-          <Button variant={downloadable ? 'outline' : 'primary'} icon={ClipboardCopy} loading={busy === 'copy'} onClick={() => void copyBackup()}>
+          <Button variant={downloadable || native ? 'outline' : 'primary'} icon={ClipboardCopy} loading={busy === 'copy'} onClick={() => void copyBackup()}>
             Copy to clipboard
           </Button>
         </div>
         {lastBackup ? (
           <ControlNote icon={<ShieldCheck />} tone="good" className="animate-pop">
-            {lastBackup === 'copied' ? 'Copied. Paste it somewhere safe.' : lastBackup === 'downloaded' ? 'Backup saved. Nice one.' : 'Download started. If nothing appeared, use Copy.'}
+            {lastBackup === 'copied'
+              ? 'Copied. Paste it somewhere safe.'
+              : lastBackup === 'downloaded'
+                ? 'Backup saved. Nice one.'
+                : lastBackup === 'shared'
+                  ? 'Backup handed over. Check it arrived where you sent it.'
+                  : 'Download started. If nothing appeared, use Copy.'}
           </ControlNote>
         ) : (
-          <ControlNote>{empty ? 'Nothing to back up yet. Come back after some practice.' : 'A good habit before a new phone or clearing your browser.'}</ControlNote>
+          <ControlNote>
+            {empty
+              ? 'Nothing to back up yet. Come back after some practice.'
+              : native
+                ? 'Save it to Files, Drive or a chat with yourself. A good habit before a new phone.'
+                : 'A good habit before a new phone or clearing your browser.'}
+          </ControlNote>
         )}
       </SettingRow>
 
       <SettingRow title="Restore" description="Bring back progress from a backup. You will see what is inside before anything changes.">
-        <input ref={fileInput} type="file" accept=".json,application/json,text/plain" className="sr-only" tabIndex={-1} aria-hidden="true" onChange={(e) => void onFile(e)} />
+        {/* On the phone any file type is offered: backups saved through chat apps often lose their JSON type. */}
+        <input ref={fileInput} type="file" accept={native ? undefined : '.json,application/json,text/plain'} className="sr-only" tabIndex={-1} aria-hidden="true" onChange={(e) => void onFile(e)} />
         <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
           <Button variant="soft" icon={FileUp} loading={busy === 'read'} onClick={() => fileInput.current?.click()}>
             Choose a backup file
@@ -244,7 +290,7 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
         ) : null}
       </SettingRow>
 
-      <SettingRow title="Start again" description="Clear every score, word and badge on this device. This cannot be undone.">
+      <SettingRow title="Start again" description="Clear every score, word, badge and reminder on this device. This cannot be undone.">
         <Button variant="danger" icon={RotateCcw} onClick={() => setResetOpen(true)}>
           Reset all progress
         </Button>
@@ -318,7 +364,7 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
               </Feedback>
             ) : (
               <Feedback state="info" title="What happens">
-                Your profile, scores, words and badges are replaced with the backup.
+                Your profile, scores, words, badges, reminders and preferences are replaced with the backup.
               </Feedback>
             )}
           </div>
@@ -335,7 +381,7 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
         role="alertdialog"
         size="sm"
         title="Reset all progress?"
-        description="Every score, word, badge and setting on this device goes. This cannot be undone."
+        description="Every score, word, badge, setting and reminder on this device goes. This cannot be undone."
         icon={TriangleAlert}
         iconTone="bad"
         footer={
@@ -363,8 +409,8 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
           }}
         >
           {!empty ? (
-            <Button variant="soft" icon={Download} onClick={downloadable ? downloadBackup : () => void copyBackup()}>
-              {downloadable ? 'Download a backup first' : 'Copy a backup first'}
+            <Button variant="soft" icon={native ? Share2 : Download} loading={busy === 'share' || busy === 'download'} onClick={backUp}>
+              {native ? 'Save a backup first' : downloadable ? 'Download a backup first' : 'Copy a backup first'}
             </Button>
           ) : null}
           <Input

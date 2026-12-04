@@ -287,6 +287,24 @@ describe('TabBar', () => {
     if (reading) fireEvent.click(reading);
     await waitFor(() => expect(screen.queryByRole('dialog', { name: 'Practise' })).toBeNull());
   });
+
+  it('shows Home, Practise, Learn, Progress and More, with Learn lit on its sections', () => {
+    renderRoutes([{ path: '*', element: <TabBar /> }], '/vocabulary/review');
+    const nav = screen.getByRole('navigation', { name: 'Main' });
+    expect(Array.from(nav.querySelectorAll('li')).map((li) => li.textContent)).toEqual(['Home', 'Practise', 'Learn', 'Progress', 'More']);
+    const learn = screen.getByRole('link', { name: 'Learn' });
+    expect(learn.getAttribute('href')).toBe('/learn');
+    expect(learn.getAttribute('aria-current')).toBe('page');
+  });
+
+  it('keeps the learning path one tap away in the More sheet', async () => {
+    renderRoutes([{ path: '*', element: <TabBar /> }], '/path');
+    fireEvent.click(screen.getByRole('button', { name: 'More' }));
+    const sheet = await screen.findByRole('dialog', { name: 'More' });
+    const path = Array.from(sheet.querySelectorAll('a')).find((a) => a.textContent?.includes('Learning path'));
+    expect(path?.getAttribute('href')).toBe('/path');
+    expect(path?.getAttribute('aria-current')).toBe('page');
+  });
 });
 
 describe('statusCaption', () => {

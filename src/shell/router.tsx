@@ -2,6 +2,7 @@ import { createHashRouter, type RouteObject } from 'react-router';
 import { routes as onboarding } from '@/features/onboarding/routes';
 import { routes as home } from '@/features/home/routes';
 import { routes as path } from '@/features/path/routes';
+import { routes as learn } from '@/features/learn/routes';
 import { routes as listening } from '@/features/listening/routes';
 import { routes as reading } from '@/features/reading/routes';
 import { routes as writing } from '@/features/writing/routes';
@@ -41,7 +42,7 @@ export const router = createHashRouter([
       {
         errorElement: <RouteError />,
         hydrateFallbackElement: <PageSkeleton />,
-        children: [...home, ...path, ...listening, ...reading, ...writing, ...speaking, ...vocabulary, ...grammar, ...mock, ...games, ...guide, ...tools, ...progress, ...settings, ...dev, ...onboarding, { path: '*', element: <NotFound /> }],
+        children: [...home, ...path, ...learn, ...listening, ...reading, ...writing, ...speaking, ...vocabulary, ...grammar, ...mock, ...games, ...guide, ...tools, ...progress, ...settings, ...dev, ...onboarding, { path: '*', element: <NotFound /> }],
       },
     ],
   },

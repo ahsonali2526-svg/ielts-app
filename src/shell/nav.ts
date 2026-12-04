@@ -3,11 +3,11 @@
  * offer, plus the pure rules the shell runs on each route change (which item is active, the fallback tab title,
  * first-run redirect, routes that hide the navigation chrome). No React here, so it is all unit-tested.
  */
-import { ChartNoAxesColumnIncreasing, House, Route, Settings, Wrench, type LucideIcon } from 'lucide-react';
+import { ChartNoAxesColumnIncreasing, GraduationCap, House, Route, Settings, Wrench, type LucideIcon } from 'lucide-react';
 import { SKILL_META, type SkillKey, type SkillScopeKey } from '@/ui';
 
-export type NavId = 'home' | 'path' | SkillKey | 'tools' | 'progress' | 'settings';
-export type NavGroup = 'main' | 'practise' | 'build' | 'more' | 'account';
+export type NavId = 'home' | 'path' | 'learn' | SkillKey | 'tools' | 'progress' | 'settings';
+export type NavGroup = 'main' | 'practise' | 'learn' | 'account';
 
 export interface NavItem {
   id: NavId;
@@ -37,13 +37,14 @@ export const NAV_ITEMS: readonly NavItem[] = [
   skillItem('reading', 'practise'),
   skillItem('writing', 'practise'),
   skillItem('speaking', 'practise'),
-  skillItem('vocabulary', 'build'),
-  skillItem('grammar', 'build'),
-  skillItem('mock', 'more'),
-  skillItem('games', 'more'),
-  skillItem('guide', 'more'),
-  { id: 'tools', label: 'Tools', to: '/tools', icon: Wrench, scope: 'brand', group: 'more', blurb: 'Band calculator, study plan and test-day help.' },
+  skillItem('mock', 'practise'),
+  { id: 'learn', label: 'Learn', to: '/learn', icon: GraduationCap, scope: 'brand', group: 'learn', blurb: 'Words, grammar, strategy lessons and word games in one place.' },
+  skillItem('vocabulary', 'learn'),
+  skillItem('grammar', 'learn'),
+  skillItem('guide', 'learn'),
+  skillItem('games', 'learn'),
   { id: 'progress', label: 'Progress', to: '/progress', icon: ChartNoAxesColumnIncreasing, scope: 'brand', group: 'account', blurb: 'Stats, history, mistakes and badges.' },
+  { id: 'tools', label: 'Tools', to: '/tools', icon: Wrench, scope: 'brand', group: 'account', blurb: 'Band calculator, study plan and test-day help.' },
   { id: 'settings', label: 'Settings', to: '/settings', icon: Settings, scope: 'brand', group: 'account', blurb: 'Theme, sound, voices and your data.' },
 ];
 
@@ -63,18 +64,20 @@ export interface NavSection {
   items: NavItem[];
 }
 
-const SECTION_LABELS: Record<NavGroup, string | null> = { main: null, practise: 'Practise', build: 'Build', more: 'More', account: null };
-const SECTION_ORDER: readonly NavGroup[] = ['main', 'practise', 'build', 'more', 'account'];
+const SECTION_LABELS: Record<NavGroup, string | null> = { main: null, practise: 'Practise', learn: 'Learn', account: null };
+const SECTION_ORDER: readonly NavGroup[] = ['main', 'practise', 'learn', 'account'];
 
 /** The sidebar, grouped. */
 export const NAV_SECTIONS: readonly NavSection[] = SECTION_ORDER.map((id) => ({ id, label: SECTION_LABELS[id], items: NAV_ITEMS.filter((item) => item.group === id) }));
 
-/** Phone "Practise" sheet: the six areas you train in. */
-export const PRACTISE_IDS: readonly NavId[] = ['listening', 'reading', 'writing', 'speaking', 'vocabulary', 'grammar'];
-/** Phone "More" sheet, in the order the brief asks for. */
-export const MORE_IDS: readonly NavId[] = ['games', 'guide', 'tools', 'mock', 'settings'];
+/** Phone "Practise" sheet: the four skills and the full mock tests. */
+export const PRACTISE_IDS: readonly NavId[] = ['listening', 'reading', 'writing', 'speaking', 'mock'];
+/** Destinations that light the phone "Learn" tab: the Learn hub and everything it gathers. */
+export const LEARN_IDS: readonly NavId[] = ['learn', 'vocabulary', 'grammar', 'guide', 'games'];
+/** Phone "More" sheet. The learning path is also one tap away on Home. */
+export const MORE_IDS: readonly NavId[] = ['path', 'tools', 'settings'];
 
-export type TabId = 'home' | 'path' | 'practise' | 'progress' | 'more';
+export type TabId = 'home' | 'practise' | 'learn' | 'progress' | 'more';
 
 /** Path without query, hash or trailing slashes ("/reading/" -> "/reading"; "" -> "/"). */
 export function normalizePath(pathname: string): string {
@@ -105,8 +108,9 @@ export function activeNavId(pathname: string): NavId | null {
 export function activeTab(pathname: string): TabId | null {
   const id = activeNavId(pathname);
   if (id === null) return null;
-  if (id === 'home' || id === 'path' || id === 'progress') return id;
+  if (id === 'home' || id === 'progress') return id;
   if (PRACTISE_IDS.includes(id)) return 'practise';
+  if (LEARN_IDS.includes(id)) return 'learn';
   return 'more';
 }
 

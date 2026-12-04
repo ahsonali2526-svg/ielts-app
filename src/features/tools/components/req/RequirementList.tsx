@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react';
 import { motion } from 'motion/react';
-import { BadgeCheck, Briefcase, ExternalLink, FileText, GraduationCap, MapPin, Plane, TriangleAlert, type LucideIcon } from 'lucide-react';
+import { BadgeCheck, Briefcase, CalendarCheck, CalendarX, ExternalLink, FileText, GraduationCap, MapPin, Plane, TriangleAlert, type LucideIcon } from 'lucide-react';
 import { EmptyArt } from '@/graphics/art';
 import { BandBadge, Badge, Button, Card, EmptyState, FilterChips, SearchInput, useReducedMotion } from '@/ui';
-import { isWebLink, linkHost, type Requirement } from '../../logic/facts';
+import { checkedLabel, isWebLink, linkHost, sourceParts, type Requirement } from '../../logic/facts';
 import { PURPOSES, countriesOf, filterRequirements, headlineOf, purposeOf, type Purpose } from '../../logic/requirements';
 
 const PURPOSE_ICON: Record<Purpose, LucideIcon> = { study: GraduationCap, work: Briefcase, migration: Plane };
@@ -81,7 +81,9 @@ function RequirementCard({ row, index }: { row: Requirement; index: number }) {
   const head = headlineOf(row.typical);
   const purpose = purposeOf(row);
   const Icon = PURPOSE_ICON[purpose];
-  const web = isWebLink(row.source) ? row.source : null;
+  const { url, title } = sourceParts(row.source);
+  const web = url && isWebLink(url) ? url : null;
+  const Checked = row.checkedOn ? CalendarCheck : CalendarX;
   return (
     <motion.li initial={reduce ? false : { opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: Math.min(index, 8) * 0.03 }}>
       <Card padding="md" className="flex h-full flex-col gap-3">
@@ -107,6 +109,13 @@ function RequirementCard({ row, index }: { row: Requirement; index: number }) {
         </div>
         <p className="rounded-2xl bg-surface-2 px-3.5 py-2.5 font-display text-[0.9375rem] font-bold text-ink">{row.typical}</p>
         {row.notes ? <p className="text-pretty text-sm leading-relaxed text-muted">{row.notes}</p> : null}
+        <div className="flex flex-col gap-1 text-xs text-muted">
+          <p className="flex items-center gap-1.5">
+            <Checked aria-hidden="true" className="size-3.5 shrink-0" />
+            <span className={row.checkedOn ? 'font-semibold text-ink' : undefined}>{checkedLabel(row.checkedOn)}</span>
+          </p>
+          {web && title ? <p className="text-pretty">Source: {title}</p> : null}
+        </div>
         <div className="mt-auto flex flex-wrap items-center gap-2 pt-1">
           {row.confidence === 'high' ? (
             <Badge tone="good" size="sm" icon={BadgeCheck}>
@@ -121,7 +130,7 @@ function RequirementCard({ row, index }: { row: Requirement; index: number }) {
             <a href={web} target="_blank" rel="noopener noreferrer" className="ml-auto inline-flex min-h-9 items-center gap-1 text-sm font-semibold text-skill-ink underline decoration-skill/40 underline-offset-4 hover:decoration-skill">
               {linkHost(web)}
               <ExternalLink aria-hidden="true" className="size-3.5" />
-              <span className="sr-only">(opens in a new tab)</span>
+              <span className="sr-only">{title ? `, ${title}` : ''} (opens in a new tab)</span>
             </a>
           ) : null}
         </div>

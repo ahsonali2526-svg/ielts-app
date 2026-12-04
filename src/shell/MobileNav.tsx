@@ -57,8 +57,8 @@ interface TabDef {
 
 const TABS: readonly TabDef[] = [
   { id: 'home', label: 'Home', icon: navItem('home').icon },
-  { id: 'path', label: 'Path', icon: navItem('path').icon },
   { id: 'practise', label: 'Practise', icon: Dumbbell },
+  { id: 'learn', label: 'Learn', icon: navItem('learn').icon },
   { id: 'progress', label: 'Progress', icon: navItem('progress').icon },
   { id: 'more', label: 'More', icon: LayoutGrid },
 ];
@@ -87,7 +87,7 @@ function TabInner({ tab, active, scope }: { tab: TabDef; active: boolean; scope:
 const TAB_CLASS =
   'flex h-full w-full flex-col items-center justify-center rounded-2xl outline-offset-[-2px] [-webkit-tap-highlight-color:transparent] active:scale-[0.97] transition-transform';
 
-/** Phone and tablet navigation: five tabs; Practise and More open sheets. Respects the home-indicator inset. */
+/** Phone and tablet navigation: Home, Practise, Learn, Progress, More. Practise and More open sheets; Learn opens its hub. */
 export function TabBar() {
   const { pathname, key } = useLocation();
   const current = activeTab(pathname);
@@ -105,8 +105,8 @@ export function TabBar() {
         <ul className="mx-auto flex h-16 max-w-xl items-stretch px-1.5 pt-1">
           {TABS.map((tab) => {
             const active = lit === tab.id;
-            // Practise and More take the colour of the section you are in; the rest are brand.
-            const scope: SkillScopeKey = (tab.id === 'practise' || tab.id === 'more') && current === tab.id ? sectionScope : 'brand';
+            // Practise, Learn and More take the colour of the section you are in; Home and Progress are brand.
+            const scope: SkillScopeKey = (tab.id === 'practise' || tab.id === 'learn' || tab.id === 'more') && current === tab.id ? sectionScope : 'brand';
             const inner = <TabInner tab={tab} active={active} scope={scope} />;
             return (
               <li key={tab.id} className="flex-1">
@@ -141,13 +141,15 @@ export function TabBar() {
 
 function PractiseSheet({ open, onClose, active }: { open: boolean; onClose: () => void; active: NavId | null }) {
   return (
-    <Sheet open={open} onClose={onClose} side="bottom" title="Practise" description="Pick a skill. Every set counts towards your daily goal.">
+    <Sheet open={open} onClose={onClose} side="bottom" title="Practise" description="Pick a skill or sit a full mock test. Every set counts towards your daily goal.">
       <ul className="grid grid-cols-2 gap-2.5 pb-1">
-        {PRACTISE_IDS.map((id) => {
+        {PRACTISE_IDS.map((id, index) => {
           const item = navItem(id);
           const headline = sectionStats(id, manifest)[0];
+          // An odd last card (mock tests) spans the row, so the grid never ends with a gap.
+          const wide = PRACTISE_IDS.length % 2 === 1 && index === PRACTISE_IDS.length - 1;
           return (
-            <SkillScope key={id} skill={item.scope} as="li">
+            <SkillScope key={id} skill={item.scope} as="li" className={wide ? 'col-span-2' : undefined}>
               <Link
                 to={item.to}
                 aria-current={active === id ? 'page' : undefined}
@@ -196,7 +198,7 @@ function SheetRow({ to, art, label, blurb, active, scope }: { to: string; art: R
 
 function MoreSheet({ open, onClose, active }: { open: boolean; onClose: () => void; active: NavId | null }) {
   return (
-    <Sheet open={open} onClose={onClose} side="bottom" title="More" description="Mock tests, games, the guide and your settings.">
+    <Sheet open={open} onClose={onClose} side="bottom" title="More" description="Your learning path, tools and settings.">
       <ul className="-mx-2 space-y-1 pb-1">
         {MORE_IDS.map((id) => {
           const item = navItem(id);

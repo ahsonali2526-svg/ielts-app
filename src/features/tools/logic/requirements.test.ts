@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { clbRows, requirementRows, type Requirement } from './facts';
+import factsJson from '@/data/facts.json';
+import { checkedLabel, clbRows, isWebLink, requirementRows, shortDate, sourceParts, type Requirement } from './facts';
 import { clbForSkill, clbResult, countriesOf, filterRequirements, headlineOf, purposeOf } from './requirements';
 
 const row = (purpose: string, extra: Partial<Requirement> = {}): Requirement => ({
-  purpose, country: 'United Kingdom', testType: 'Academic', typical: '6.5 overall', notes: '', source: '', confidence: 'low', ...extra,
+  purpose, country: 'United Kingdom', testType: 'Academic', typical: '6.5 overall', notes: '', source: '', confidence: 'low', checkedOn: null, ...extra,
 });
 
 describe('purposeOf', () => {
@@ -86,5 +87,57 @@ describe('Canada CLB', () => {
   });
   it('is empty-safe', () => {
     expect(clbResult([], { listening: 8, reading: 8, writing: 8, speaking: 8 }).level).toBeNull();
+  });
+});
+
+describe('requirement dates and sources', () => {
+  const raw = (factsJson as { requirements: Record<string, unknown>[] }).requirements;
+
+  it('every row in facts.json has a checkedOn field that is a real date or null', () => {
+    expect(raw.length).toBeGreaterThan(30);
+    for (const r of raw) {
+      expect(r).toHaveProperty('checkedOn');
+      const value = r.checkedOn;
+      if (value !== null) {
+        expect(typeof value).toBe('string');
+        expect(shortDate(value as string)).not.toBeNull();
+      }
+    }
+  });
+
+  it('high-confidence rows carry a date, a web source and no date in the future', () => {
+    const rows = requirementRows();
+    const today = new Date().toISOString().slice(0, 10);
+    for (const r of rows.filter((row) => row.confidence === 'high')) {
+      expect(r.checkedOn, r.purpose).not.toBeNull();
+      expect(r.checkedOn! <= today, r.purpose).toBe(true);
+      const { url, title } = sourceParts(r.source);
+      expect(url && isWebLink(url), r.purpose).toBeTruthy();
+      expect(title, r.purpose).toBeTruthy();
+    }
+  });
+
+  it('unchecked rows are low confidence and say so', () => {
+    for (const r of requirementRows().filter((row) => row.checkedOn === null)) {
+      expect(r.confidence, r.purpose).toBe('low');
+      expect(r.notes, r.purpose).toMatch(/not checked against an official page/i);
+    }
+  });
+
+  it('labels the date for the card', () => {
+    expect(checkedLabel('2026-12-04')).toBe('Checked 4 Dec 2026');
+    expect(checkedLabel(null)).toBe('Not yet checked against an official page');
+    expect(checkedLabel('2026-02-30')).toBe('Not yet checked against an official page');
+  });
+
+  it('splits a source into title and link', () => {
+    expect(sourceParts('Competent English, Department of Home Affairs, https://immi.homeaffairs.gov.au/x')).toEqual({ url: 'https://immi.homeaffairs.gov.au/x', title: 'Competent English, Department of Home Affairs' });
+    expect(sourceParts('https://www.ox.ac.uk')).toEqual({ url: 'https://www.ox.ac.uk', title: null });
+    expect(sourceParts('docs/research/notes.md (recalled)')).toEqual({ url: null, title: 'docs/research/notes.md (recalled)' });
+  });
+
+  it('reads checkedOn defensively', () => {
+    const rows = requirementRows({ requirements: [{ purpose: 'A', typical: '6.5 overall', checkedOn: '2026-12-04' }, { purpose: 'B', typical: '6.5 overall', checkedOn: 'yesterday' }, { purpose: 'C', typical: '6.5 overall' }] });
+    expect(rows.map((r) => r.checkedOn)).toEqual(['2026-12-04', null, null]);
   });
 });

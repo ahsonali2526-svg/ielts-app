@@ -35,14 +35,14 @@ afterEach(() => {
 });
 
 describe('SettingsScreen', () => {
-  it('shows all six cards with the learner name and the jump list', () => {
+  it('shows all seven cards with the learner name and the jump list', () => {
     renderScreen();
     expect(screen.getByRole('heading', { level: 1 }).textContent).toContain('Sam');
-    for (const name of ['Profile', 'Appearance', 'Sound and voice', 'Learning', 'Your data', 'About']) {
+    for (const name of ['Profile', 'Appearance', 'Sound and voice', 'Learning', 'Reminders', 'Your data', 'About']) {
       expect(screen.getByRole('heading', { level: 2, name })).toBeTruthy();
     }
     const nav = screen.getByRole('navigation', { name: 'Settings sections' });
-    expect(within(nav).getAllByRole('link')).toHaveLength(6);
+    expect(within(nav).getAllByRole('link')).toHaveLength(7);
     expect(document.title).toContain('Settings');
   });
 

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  activeNavId, activeTab, chromeHiddenForPath, isUnder, MORE_IDS, NAV_ITEMS, NAV_SECTIONS, navItem, normalizePath, onboardingRedirect,
+  activeNavId, activeTab, chromeHiddenForPath, isUnder, LEARN_IDS, MORE_IDS, NAV_ITEMS, NAV_SECTIONS, navItem, normalizePath, onboardingRedirect,
   PRACTISE_IDS, scopeForPath, titleForPath,
 } from '../nav';
 
@@ -46,10 +46,13 @@ describe('activeNavId', () => {
     expect(activeNavId('/progress')).toBe('progress');
     expect(activeNavId('/settings/')).toBe('settings');
     expect(activeNavId('/path')).toBe('path');
+    expect(activeNavId('/learn')).toBe('learn');
+    expect(activeNavId('/learn/')).toBe('learn');
   });
 
   it('ignores look-alike prefixes and screens outside the nav', () => {
     expect(activeNavId('/pathway')).toBeNull();
+    expect(activeNavId('/learning')).toBeNull();
     expect(activeNavId('/readings')).toBeNull();
     expect(activeNavId('/welcome')).toBeNull();
     expect(activeNavId('/kit')).toBeNull();
@@ -61,28 +64,35 @@ describe('activeNavId', () => {
 describe('activeTab', () => {
   it('groups sections under the five phone tabs', () => {
     expect(activeTab('/')).toBe('home');
-    expect(activeTab('/path')).toBe('path');
     expect(activeTab('/progress')).toBe('progress');
-    for (const route of ['/listening', '/reading/x', '/writing', '/speaking/simulator', '/vocabulary/review', '/grammar/x']) expect(activeTab(route)).toBe('practise');
-    for (const route of ['/games', '/guide/faq', '/tools/test-day', '/mock', '/settings']) expect(activeTab(route)).toBe('more');
+    for (const route of ['/listening', '/reading/x', '/writing', '/speaking/simulator', '/mock', '/mock/result/a1']) expect(activeTab(route)).toBe('practise');
+    for (const route of ['/learn', '/vocabulary/review', '/vocabulary/deck/academic-01', '/grammar/x', '/grammar/mistakes', '/games', '/games/daily-challenge', '/guide/faq', '/guide/article/overview']) {
+      expect(activeTab(route)).toBe('learn');
+    }
+    for (const route of ['/path', '/tools/test-day', '/settings']) expect(activeTab(route)).toBe('more');
     expect(activeTab('/welcome')).toBeNull();
   });
 
-  it('puts every non-tab destination in exactly one sheet', () => {
-    const tabs = new Set(['home', 'path', 'progress']);
+  it('puts every destination under exactly one tab', () => {
+    const tabs = new Set(['home', 'progress']);
     for (const item of NAV_ITEMS) {
-      if (tabs.has(item.id)) continue;
-      expect(Number(PRACTISE_IDS.includes(item.id)) + Number(MORE_IDS.includes(item.id))).toBe(1);
+      const homes = Number(tabs.has(item.id)) + Number(PRACTISE_IDS.includes(item.id)) + Number(LEARN_IDS.includes(item.id)) + Number(MORE_IDS.includes(item.id));
+      expect(homes, item.id).toBe(1);
     }
+  });
+
+  it('keeps the learning path reachable from the More sheet', () => {
+    expect(MORE_IDS).toContain('path');
   });
 });
 
 describe('nav model', () => {
   it('follows the sidebar order of the brief', () => {
-    expect(NAV_SECTIONS.map((s) => s.label)).toEqual([null, 'Practise', 'Build', 'More', null]);
+    expect(NAV_SECTIONS.map((s) => s.label)).toEqual([null, 'Practise', 'Learn', null]);
     expect(NAV_SECTIONS.flatMap((s) => s.items.map((i) => i.label))).toEqual([
-      'Home', 'Learning path', 'Listening', 'Reading', 'Writing', 'Speaking', 'Vocabulary', 'Grammar', 'Mock tests', 'Games', 'Guide', 'Tools', 'Progress', 'Settings',
+      'Home', 'Learning path', 'Listening', 'Reading', 'Writing', 'Speaking', 'Mock tests', 'Learn', 'Vocabulary', 'Grammar', 'Guide', 'Games', 'Progress', 'Tools', 'Settings',
     ]);
+    expect(NAV_SECTIONS.find((s) => s.id === 'learn')?.items.map((i) => i.id)).toEqual([...LEARN_IDS]);
   });
 
   it('colours skills with their own scope and the rest with the brand', () => {
@@ -103,6 +113,7 @@ describe('titleForPath', () => {
     expect(titleForPath('/')).toBe('');
     expect(titleForPath('/reading/ac-t01-p1')).toBe('Reading');
     expect(titleForPath('/mock/result/1')).toBe('Mock tests');
+    expect(titleForPath('/learn')).toBe('Learn');
     expect(titleForPath('/welcome')).toBe('Welcome');
     expect(titleForPath('/dev/art')).toBe('Developer gallery');
     expect(titleForPath('/zzz')).toBe('');

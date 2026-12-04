@@ -1,5 +1,5 @@
 /**
- * /settings: six grouped cards (Profile, Appearance, Sound and voice, Learning, Your data, About). Every control
+ * /settings: seven grouped cards (Profile, Appearance, Sound and voice, Learning, Reminders, Your data, About). Every control
  * writes to its store at once and a small "Saved" toast confirms it; there is no Save button to forget.
  * A jump row (phones) or a sticky side list (desktop) moves between cards; `?section=data` opens at a card.
  */
@@ -16,6 +16,7 @@ import { AppearanceSection } from './sections/AppearanceSection';
 import { DataSection } from './sections/DataSection';
 import { LearningSection } from './sections/LearningSection';
 import { ProfileSection } from './sections/ProfileSection';
+import { RemindersSection } from './sections/RemindersSection';
 import { SoundSection } from './sections/SoundSection';
 
 const VIEWS: Record<SectionId, ComponentType<{ meta: SectionMeta; index: number }>> = {
@@ -23,6 +24,7 @@ const VIEWS: Record<SectionId, ComponentType<{ meta: SectionMeta; index: number 
   appearance: AppearanceSection,
   sound: SoundSection,
   learning: LearningSection,
+  reminders: RemindersSection,
   data: DataSection,
   about: AboutSection,
 };

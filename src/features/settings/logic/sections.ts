@@ -2,10 +2,10 @@
  * The Settings screen's sections, in page order. Other screens can deep-link to one with
  * `/settings?section=data` (for example a "back up your progress" nudge).
  */
-import { Info, Palette, Sprout, UserRound, Volume2, Database, type LucideIcon } from 'lucide-react';
+import { BellRing, Info, Palette, Sprout, UserRound, Volume2, Database, type LucideIcon } from 'lucide-react';
 import type { SkillScopeKey } from '@/ui';
 
-export type SectionId = 'profile' | 'appearance' | 'sound' | 'learning' | 'data' | 'about';
+export type SectionId = 'profile' | 'appearance' | 'sound' | 'learning' | 'reminders' | 'data' | 'about';
 
 export interface SectionMeta {
   id: SectionId;
@@ -22,6 +22,7 @@ export const SECTIONS: readonly SectionMeta[] = [
   { id: 'appearance', label: 'Appearance', blurb: 'Theme, text size and motion.', icon: Palette, tone: 'games' },
   { id: 'sound', label: 'Sound and voice', blurb: 'Sound effects, accents, speed and your microphone.', icon: Volume2, tone: 'listening' },
   { id: 'learning', label: 'Learning', blurb: 'How many new words a day, and hints.', icon: Sprout, tone: 'reading' },
+  { id: 'reminders', label: 'Reminders', blurb: 'A gentle nudge on your phone to keep practising.', icon: BellRing, tone: 'speaking' },
   { id: 'data', label: 'Your data', blurb: 'Back up, restore or start again.', icon: Database, tone: 'vocabulary' },
   { id: 'about', label: 'About', blurb: 'What is inside Cloud Nine, and the small print.', icon: Info, tone: 'guide' },
 ];

@@ -90,8 +90,11 @@ export interface Requirement {
   testType: string;
   typical: string;
   notes: string;
+  /** Where the figures come from: "Page title, https://..." (older rows may hold a bare link or a note). */
   source: string;
   confidence: Confidence;
+  /** `YYYY-MM-DD` the row was last checked against the page in `source`, or `null` when it has not been. */
+  checkedOn: string | null;
 }
 
 const confidenceOf = (value: unknown): Confidence => (value === 'high' || value === 'medium' ? value : 'low');
@@ -110,8 +113,46 @@ export function requirementRows(source: unknown = FACTS): Requirement[] {
       notes: text(at(row, 'notes')) ?? '',
       source: text(at(row, 'source')) ?? '',
       confidence: confidenceOf(at(row, 'confidence')),
+      checkedOn: isoDay(at(row, 'checkedOn')),
     }];
   });
+}
+
+/** A real calendar day written `YYYY-MM-DD`, else `null`. */
+function isoDay(value: unknown): string | null {
+  const t = text(value);
+  if (!t || !/^\d{4}-\d{2}-\d{2}$/.test(t)) return null;
+  const y = Number(t.slice(0, 4));
+  const m = Number(t.slice(5, 7));
+  const d = Number(t.slice(8, 10));
+  const date = new Date(Date.UTC(y, m - 1, d));
+  return date.getUTCFullYear() === y && date.getUTCMonth() === m - 1 && date.getUTCDate() === d ? t : null;
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+/** "4 Dec 2026" from "2026-12-04"; `null` for anything that is not a real day. */
+export function shortDate(value: string | null): string | null {
+  const day = isoDay(value);
+  if (!day) return null;
+  return `${Number(day.slice(8, 10))} ${MONTHS[Number(day.slice(5, 7)) - 1]} ${day.slice(0, 4)}`;
+}
+
+/** The line a requirement card shows about when its figures were checked. */
+export function checkedLabel(checkedOn: string | null): string {
+  const day = shortDate(checkedOn);
+  return day ? `Checked ${day}` : 'Not yet checked against an official page';
+}
+
+/**
+ * Split a row's `source` ("Page title, https://...") into a link and a title. A bare link gives `title: null`; a
+ * source with no link (a research note) gives `url: null` and its text as the title.
+ */
+export function sourceParts(source: string): { url: string | null; title: string | null } {
+  const match = /https?:\/\/[^\s]+/i.exec(source);
+  if (!match) return { url: null, title: text(source) };
+  const title = source.slice(0, match.index).replace(/[\s,:;|(]+$/, '').trim();
+  return { url: match[0], title: title || null };
 }
 
 /** True for a link that can open in a browser (research rows sometimes cite a local brief instead). */

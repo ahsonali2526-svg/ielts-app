@@ -170,7 +170,7 @@ describe('sections', () => {
     expect(parseSection('nope')).toBeNull();
     expect(parseSection(null)).toBeNull();
     expect(sectionDomId('about')).toBe('settings-about');
-    expect(SECTIONS.map((s) => s.id)).toEqual(['profile', 'appearance', 'sound', 'learning', 'data', 'about']);
+    expect(SECTIONS.map((s) => s.id)).toEqual(['profile', 'appearance', 'sound', 'learning', 'reminders', 'data', 'about']);
   });
 
   it('finds the section being read', () => {

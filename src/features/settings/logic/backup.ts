@@ -74,6 +74,8 @@ export function inspectBackup(text: string): BackupCheck {
   const present = STORE_NAMES.filter((name) => stores[name] !== undefined);
   if (present.length === 0) return { ok: false, error: 'That backup is empty.' };
   if (present.some((name) => !isPlainObject(stores[name]))) return { ok: false, error: 'That backup is damaged and cannot be restored.' };
+  // Newer backups also carry the app's other saved entries (reminders, reading and speaking preferences).
+  if (parsed.extras !== undefined && !isPlainObject(parsed.extras)) return { ok: false, error: 'That backup is damaged and cannot be restored.' };
   const at = typeof parsed.exportedAt === 'string' ? Date.parse(parsed.exportedAt) : Number.NaN;
   return { ok: true, summary: summarise(stores, Number.isFinite(at) ? at : null) };
 }

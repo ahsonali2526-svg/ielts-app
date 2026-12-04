@@ -151,6 +151,7 @@ const TOOLS: readonly Draft[] = [
 const SECTION_KEYWORDS: Partial<Record<string, string>> = {
   home: 'dashboard today start',
   path: 'journey route steps guided plan',
+  learn: 'flashcards words grammar lessons strategy question types games study',
   listening: 'audio recordings accents',
   reading: 'passages academic general training',
   writing: 'essay task 1 task 2 letter report charts',
