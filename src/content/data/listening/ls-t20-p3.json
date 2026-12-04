@@ -1,0 +1,345 @@
+{
+  "kind": "listening",
+  "id": "ls-t20-p3",
+  "test": 20,
+  "part": 3,
+  "title": "Discussing a dissertation on music venues and noise complaints",
+  "blurb": "A planning student and her tutor go through her dissertation on complaints about noise from city music venues, covering her sources, a flaw in the complaint data, what is missing and how her interviews went.",
+  "topic": "cities",
+  "scenario": "You will hear a student called Chiara talking to her tutor, Dr Hale, about her dissertation on noise from music venues in a city centre.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Simon Hale",
+      "role": "Tutor in urban planning",
+      "gender": "male",
+      "accent": "new-zealand"
+    },
+    {
+      "id": "B",
+      "name": "Chiara",
+      "role": "Final-year student of urban planning",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Come in, Chiara, have a seat. So, you sent me your first three chapters last week. Before we get into them, remind me how you ended up with music venues. I seem to remember your proposal was about something quite different."
+    },
+    {
+      "speaker": "B",
+      "text": "It was. I was going to look at noise from building sites. But when the council sent me their noise complaint records, the thing that jumped out was music. Complaints about amplified music had almost doubled in five years, and nearly all of them came from a handful of streets where new blocks of flats had gone up."
+    },
+    {
+      "speaker": "A",
+      "text": "And I suppose playing in a band yourself had something to do with it?"
+    },
+    {
+      "speaker": "B",
+      "text": "Everyone says that, but honestly, no. And the Lantern Rooms closing down was very sad, but that happened after I'd already changed topic. It was the figures that did it."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, it's a good question to ask. Right, the literature review. The length is about right, and your explanation of the agent of change principle is very clear: the idea that whoever brings in a change, say a developer building flats next to an existing venue, is responsible for dealing with its effects, by paying for soundproofing, for instance."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, good. I was worried that section was a bit basic."
+    },
+    {
+      "speaker": "A",
+      "text": "Not at all. My concern is where your evidence comes from. Most of your references are newspaper articles and music magazines. They're fine for the story of particular venues, but you'll need far more academic research to support your argument."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. I did find a few journal articles on urban soundscapes that I left out, so I can bring those back in."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Now, the complaint records themselves. How reliable do you think they are?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, the council took out the callers' exact addresses, for privacy reasons, so I've only got their street names. But every record still names the venue the complaint was about, and that's enough for what I need. And I was surprised that there are no gaps at all. The records go back ten years, and every year is complete."
+    },
+    {
+      "speaker": "A",
+      "text": "So what's the catch?"
+    },
+    {
+      "speaker": "B",
+      "text": "The catch is that every phone call is logged as a separate complaint. If one resident rings three times on the same Saturday night, that goes into the figures as three complaints. So the totals probably make the problem look bigger than it is."
+    },
+    {
+      "speaker": "A",
+      "text": "That's an important point. What are you planning to do about it?"
+    },
+    {
+      "speaker": "B",
+      "text": "I was just going to mention it in the section on limitations."
+    },
+    {
+      "speaker": "A",
+      "text": "You could, but I think you can actually fix it. Each record has a date and the name of the venue, doesn't it?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it does."
+    },
+    {
+      "speaker": "A",
+      "text": "Then instead of counting calls, count the nights on which at least one complaint was made about each venue. That gets rid of the repeats."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, of course. I'd thought about asking the council to clean up the data for me, but the officer I dealt with said they haven't got the staff. So I'll recount everything by nights, then."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Now, two things are missing from what I've read so far. The first is visual. A reader who doesn't know the city has no idea where these venues are in relation to the new developments. You need a map showing both."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd been thinking of putting in some photographs of the venues as well."
+    },
+    {
+      "speaker": "A",
+      "text": "They'd be nice to have, but they won't help your argument. The map is what matters. The second thing is that you use terms like decibels and average sound level without ever explaining them. Remember that your examiners might be planners, not experts in acoustics. Add a short section explaining how noise is measured."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. And should I be comparing the city with somewhere else? I did wonder about bringing in a second city."
+    },
+    {
+      "speaker": "A",
+      "text": "That would be a different dissertation, Chiara. Stick to one."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. And do I need to interview more residents? I only managed twelve."
+    },
+    {
+      "speaker": "A",
+      "text": "No, for in-depth interviews like yours, twelve is perfectly respectable. Speaking of which, tell me how your main interviews went. You talked to the manager of the Foundry, didn't you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, Tom. I'd expected him to ask me to keep his name out of it, because the venue's still in a dispute with the developer, but he was happy to be named. And afterwards he emailed me copies of all the letters the venue had exchanged with the developer about soundproofing. They're going to be really useful."
+    },
+    {
+      "speaker": "A",
+      "text": "Excellent. And the resident you interviewed?"
+    },
+    {
+      "speaker": "B",
+      "text": "She lives in the flats opposite the Foundry. She'd been on the point of moving out last year, but she's still there. At the start, she said the venue should simply be shut down. But by the end she was telling me she'd chosen the flat partly because the area was so lively, and that the real problem was the cheap windows the developer had put in."
+    },
+    {
+      "speaker": "A",
+      "text": "Interesting. People often soften once they've had a chance to talk it through. What about the sound engineer?"
+    },
+    {
+      "speaker": "B",
+      "text": "The one who did the acoustic survey for the flats. He didn't mind being recorded at all. He couldn't tell me much about the building regulations, but he gave me the name of the council's building control officer and said she'd be the person to ask. So I'm seeing her next week."
+    },
+    {
+      "speaker": "A",
+      "text": "Very good. And finally, the licensing officer?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd wondered if she'd refuse to be recorded, but she was fine with that. The only condition was that, because she works for the council, I can't use her name. So in the dissertation she'll just be 'a council officer'."
+    },
+    {
+      "speaker": "A",
+      "text": "That's very common. Well, it sounds as if you're in good shape. Send me the next chapter when it's ready."
+    },
+    {
+      "speaker": "B",
+      "text": "I will. Thanks, Dr Hale."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why did Chiara decide to write about music venues?",
+          "choices": [
+            "She is a musician herself.",
+            "She noticed a pattern in some records.",
+            "A venue she knew had recently closed."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Chiara rejects the idea that playing in a band was the reason ('honestly, no'), and the Lantern Rooms closed 'after I'd already changed topic'. What decided it was the complaint records, where music complaints had almost doubled: 'It was the figures that did it.'",
+          "evidence": "But when the council sent me their noise complaint records, the thing that jumped out was music."
+        },
+        {
+          "n": 2,
+          "prompt": "What is Dr Hale's main criticism of Chiara's literature review?",
+          "choices": [
+            "It is longer than it needs to be.",
+            "It does not explain a key planning principle clearly.",
+            "It relies too heavily on non-academic sources."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Dr Hale says the length 'is about right' and the agent of change explanation 'is very clear', which rules out A and B. His concern is that most references are newspaper articles and magazines, so she needs 'far more academic research'.",
+          "evidence": "Most of your references are newspaper articles and music magazines."
+        },
+        {
+          "n": 3,
+          "prompt": "What does Chiara say is the main weakness of the council's complaint records?",
+          "choices": [
+            "The same incident may be counted more than once.",
+            "They do not include exact addresses.",
+            "Some years are missing from them."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The callers' exact addresses were removed, but each record still names the venue, which is 'enough for what I need', and every year is complete, so B and C are not problems. The catch is that each call is logged separately, so one resident ringing three times becomes three complaints.",
+          "evidence": "The catch is that every phone call is logged as a separate complaint."
+        },
+        {
+          "n": 4,
+          "prompt": "What will Chiara do about this problem?",
+          "choices": [
+            "ask the council to correct the data",
+            "count nights instead of individual complaints",
+            "simply mention it as a limitation of the study"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Chiara's first idea was to mention it as a limitation, but Dr Hale says she can fix it by counting nights with at least one complaint, and she agrees: 'I'll recount everything by nights'. The council has no staff to clean the data.",
+          "evidence": "So I'll recount everything by nights, then."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO things does Dr Hale say Chiara should add to her dissertation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "a map of the venues and the new housing"
+        },
+        {
+          "key": "B",
+          "text": "photographs of the music venues"
+        },
+        {
+          "key": "C",
+          "text": "an explanation of how noise levels are measured"
+        },
+        {
+          "key": "D",
+          "text": "a comparison with a second city"
+        },
+        {
+          "key": "E",
+          "text": "interviews with more local residents"
+        }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "answer": [
+            "A"
+          ],
+          "explanation": "The first missing thing is visual: readers cannot tell where the venues are in relation to the new flats, so 'You need a map showing both.' Photographs (B) 'won't help your argument'.",
+          "evidence": "You need a map showing both."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "C"
+          ],
+          "explanation": "The second missing thing is an explanation of terms like decibels, because the examiners may not be acoustics experts. A second city (D) 'would be a different dissertation', and twelve residents (E) is 'perfectly respectable'.",
+          "evidence": "Add a short section explaining how noise is measured."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching",
+      "instructions": "What does Chiara say about each person she interviewed? Choose FOUR answers from the box and write the correct letter, A-F, next to each person.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "made it a condition that they were not named"
+        },
+        {
+          "key": "B",
+          "text": "changed their opinion during the interview"
+        },
+        {
+          "key": "C",
+          "text": "sent her some documents afterwards"
+        },
+        {
+          "key": "D",
+          "text": "has moved out of the area"
+        },
+        {
+          "key": "E",
+          "text": "recommended someone else to speak to"
+        },
+        {
+          "key": "F",
+          "text": "did not want to be recorded"
+        }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "prompt": "venue manager",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Chiara expected the manager to want his name kept out, but he 'was happy to be named', so not A. Afterwards he emailed her copies of the letters between the venue and the developer.",
+          "evidence": "And afterwards he emailed me copies of all the letters the venue had exchanged with the developer about soundproofing."
+        },
+        {
+          "n": 8,
+          "prompt": "resident",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The resident nearly moved out but is 'still there', so D is wrong. She began by saying the venue should be shut but ended by blaming the developer's windows, so her view changed as they talked.",
+          "evidence": "At the start, she said the venue should simply be shut down. But by the end she was telling me she'd chosen the flat partly because the area was so lively"
+        },
+        {
+          "n": 9,
+          "prompt": "sound engineer",
+          "answer": [
+            "E"
+          ],
+          "explanation": "He 'didn't mind being recorded', which rules out F. He could not answer questions on building regulations but gave Chiara the name of the building control officer to ask instead.",
+          "evidence": "he gave me the name of the council's building control officer and said she'd be the person to ask"
+        },
+        {
+          "n": 10,
+          "prompt": "licensing officer",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Chiara wondered if the officer would refuse to be recorded, but 'she was fine with that', so not F. Her 'only condition' was that her name is not used, because she works for the council, so A.",
+          "evidence": "The only condition was that, because she works for the council, I can't use her name."
+        }
+      ]
+    }
+  ]
+}

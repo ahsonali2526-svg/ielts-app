@@ -1,0 +1,260 @@
+{
+  "kind": "reading",
+  "id": "gt-t12-s1",
+  "module": "general",
+  "test": 12,
+  "part": 1,
+  "title": "Moving into a rented flat and paying for energy",
+  "blurb": "Work through a letting agent's guide to your first weeks in a new flat, then compare three ways of paying for gas and electricity.",
+  "topic": "housing",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Kingsmere Lettings: Moving Into Your New Flat",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "text": "Thank you for choosing a home through Kingsmere Lettings. This leaflet explains what happens on the day you move in and what you need to arrange during your first few weeks. Please keep it safe, as some of it will matter again when you move out."
+        },
+        {
+          "style": "heading",
+          "text": "Collecting your keys"
+        },
+        {
+          "text": "Keys can be collected from our office at 14 Wharf Street from 10.00 am on the first day of your tenancy. Please bring photo identification, such as a passport or a driving licence. We can only hand over the keys once your first month's rent and your deposit have reached our bank account, so please make both payments in good time. Our opening hours are 8.30 am to 6.00 pm, Monday to Friday, and 9.30 am to 12.30 pm on Saturday. As we are closed on Sundays, none of our tenancies begins on a Sunday."
+        },
+        {
+          "style": "heading",
+          "text": "Checking the inventory"
+        },
+        {
+          "text": "Before you move any belongings in, a member of our team will meet you at the flat to go through the inventory. This is a detailed record, with photographs, of every item of furniture and equipment in the property and the condition it is in. Point out anything that is missing or damaged, however small. You then have seven days to sign the inventory and return it to us, adding any further faults that you notice once you have settled in. If we do not receive a signed copy within that time, the inventory will be treated as correct, and you could later be charged for damage that was there before you arrived."
+        },
+        {
+          "style": "heading",
+          "text": "Gas, electricity and water"
+        },
+        {
+          "text": "The meters will be read during your inventory meeting and the readings written on the inventory, so you will not pay for energy used by the previous tenant. Gas and electricity at all our flats are currently supplied by Harbourside Energy, and the account will be moved into your name automatically. You are welcome to switch to another supplier at any time, but please tell us if you do. Water is different: you must contact Vale Water yourself, by phone or online, within a week of moving in, to open an account in your name."
+        },
+        {
+          "style": "heading",
+          "text": "Broadband"
+        },
+        {
+          "text": "None of our flats comes with broadband already connected. Providers usually need two to three weeks to set up a new line, so we suggest placing your order as soon as you know your moving date. You do not need our permission to have a line installed unless the work involves drilling through an outside wall."
+        },
+        {
+          "style": "heading",
+          "text": "Bins and recycling"
+        },
+        {
+          "text": "General waste is collected every Tuesday, and recycling every other Thursday. Please put bins out the evening before and bring them back in by the end of collection day. The bins belong to the local council, so if one is damaged or goes missing, report it to the council rather than to us."
+        },
+        {
+          "style": "note",
+          "text": "Repairs can be reported at any time through the tenant area of our website. In an emergency outside office hours, such as a burst pipe, call our out-of-hours line on 0161 496 0732."
+        }
+      ]
+    },
+    {
+      "title": "Harbourside Energy: Three Ways to Pay",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "text": "Whether you have just moved home or simply want a change, Harbourside Energy offers three ways to pay for your gas and electricity. Choose the one that suits your budget."
+        },
+        {
+          "style": "heading",
+          "text": "Monthly Direct Debit"
+        },
+        {
+          "text": "A fixed amount is taken from your bank account on the same date each month. The amount is based on an estimate of the energy you will use over a whole year, so you pay the same in summer as in winter, when you are likely to use more. We review your payments every six months and will raise or lower them if the energy you actually use differs from our estimate. Customers who pay this way receive a 4% discount on the price of their gas and electricity, making this our best-value option."
+        },
+        {
+          "style": "heading",
+          "text": "Quarterly Bill"
+        },
+        {
+          "text": "Every three months we send you a bill for the energy you have used, based on the meter readings that you give us through our app or website. You then have 14 days to pay by card, by phone or by bank transfer. If you forget to send us a reading, your bill will be estimated instead. This option is not available to customers who have missed a payment to us during the past year."
+        },
+        {
+          "style": "heading",
+          "text": "Pay As You Go"
+        },
+        {
+          "text": "With a prepayment meter, you buy credit before you use any energy, so you never receive a bill. You can top up in the Harbourside app, or with your payment card at any shop that displays the Harbourside sign. If your credit runs out, your supply will stop until you top up again. To help you avoid this, every meter holds £10 of emergency credit, which is repaid automatically the next time you top up. Prices are slightly lower than for Quarterly Bill customers but higher than for Direct Debit."
+        },
+        {
+          "style": "note",
+          "text": "To change the way you pay, call our customer team free on 0808 157 0418 (lines open 8.00 am to 7.30 pm, every day except Sunday). If you choose Pay As You Go, we will fit a prepayment meter at no cost to you or your landlord."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the first text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Tenants will not be given their keys until both the first month's rent and the deposit have been paid.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Under 'Collecting your keys', Kingsmere says it can only hand over the keys 'once your first month's rent and your deposit have reached our bank account'. 'Given their keys' paraphrases 'hand over the keys', so the statement agrees with the text.",
+          "evidence": "We can only hand over the keys once your first month's rent and your deposit have reached our bank account"
+        },
+        {
+          "n": 2,
+          "prompt": "Faults that tenants notice after the inventory meeting can still be added to the inventory.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Tenants have seven days to return the signed inventory, 'adding any further faults that you notice once you have settled in'. Those faults are found after the meeting, so the statement is TRUE.",
+          "evidence": "You then have seven days to sign the inventory and return it to us, adding any further faults that you notice once you have settled in."
+        },
+        {
+          "n": 3,
+          "prompt": "Tenants who return the signed inventory late have to pay a fee.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The text says what happens if the signed copy does not arrive within seven days: the inventory is 'treated as correct', and tenants could later be charged for damage that was already there. That is a charge for damage, not a fee for being late, and no late fee is mentioned anywhere, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 4,
+          "prompt": "Tenants must keep the same gas and electricity supplier for as long as they rent the flat.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The flats are supplied by Harbourside Energy, but tenants are 'welcome to switch to another supplier at any time'. This contradicts the idea that they must stay with the same supplier. They only need to tell Kingsmere if they change.",
+          "evidence": "You are welcome to switch to another supplier at any time, but please tell us if you do."
+        },
+        {
+          "n": 5,
+          "prompt": "Kingsmere Lettings will open a water account for new tenants.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The text says 'Water is different': tenants 'must contact Vale Water yourself' to open an account. It is the gas and electricity account that is moved into the tenant's name automatically, not the water account.",
+          "evidence": "Water is different: you must contact Vale Water yourself, by phone or online, within a week of moving in, to open an account in your name."
+        },
+        {
+          "n": 6,
+          "prompt": "The council replaces damaged bins free of charge.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The text says only that a damaged or missing bin should be reported 'to the council rather than to us'. It does not say whether the council charges for a new bin, so there is no information on this."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below, using information from the first text. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "When collecting their keys, tenants need to show some form of ____.",
+          "answer": [
+            "photo identification",
+            "identification"
+          ],
+          "explanation": "The text asks tenants to 'bring photo identification', so 'photo identification' or simply 'identification' completes the sentence. A passport and a driving licence are only examples of it, and neither fits after 'some form of'.",
+          "evidence": "Please bring photo identification, such as a passport or a driving licence."
+        },
+        {
+          "n": 8,
+          "prompt": "As well as listing the furniture and equipment, the inventory describes the ____ of each item.",
+          "answer": [
+            "condition"
+          ],
+          "explanation": "The inventory is a record of every item 'and the condition it is in'. 'Photographs' does not fit: they are part of how the record is made, not a description of each item.",
+          "evidence": "This is a detailed record, with photographs, of every item of furniture and equipment in the property and the condition it is in."
+        },
+        {
+          "n": 9,
+          "prompt": "Tenants should take their bins back inside before the end of ____.",
+          "answer": [
+            "collection day"
+          ],
+          "explanation": "Under 'Bins and recycling', tenants must 'bring them back in by the end of collection day'. 'Take back inside' paraphrases 'bring back in'. 'Tuesday' does not work, because recycling is collected on Thursdays.",
+          "evidence": "Please put bins out the evening before and bring them back in by the end of collection day."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the three ways to pay in the second text. Match each statement with the correct way to pay, A, B or C. You may use any letter more than once.",
+      "optionsTitle": "Ways to Pay",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Monthly Direct Debit"
+        },
+        {
+          "key": "B",
+          "text": "Quarterly Bill"
+        },
+        {
+          "key": "C",
+          "text": "Pay As You Go"
+        }
+      ],
+      "items": [
+        {
+          "n": 10,
+          "prompt": "Customers pay for their energy after they have used it.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "With a Quarterly Bill, Harbourside sends 'a bill for the energy you have used' and you then have 14 days to pay. Pay As You Go is the opposite, since you buy credit 'before you use any energy', and Direct Debit payments are based on an estimate of future use.",
+          "evidence": "Every three months we send you a bill for the energy you have used"
+        },
+        {
+          "n": 11,
+          "prompt": "The amount customers pay may be changed twice a year.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "For Monthly Direct Debit, payments are reviewed 'every six months', and Harbourside may 'raise or lower them'. Every six months means twice a year. Quarterly bills vary too, but they are sent four times a year and simply follow your meter readings.",
+          "evidence": "We review your payments every six months and will raise or lower them if the energy you actually use differs from our estimate."
+        },
+        {
+          "n": 12,
+          "prompt": "Customers can make payments in local shops.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Pay As You Go customers can top up 'at any shop that displays the Harbourside sign'. Quarterly Bill customers pay by card, by phone or by bank transfer, and no shop is mentioned for them.",
+          "evidence": "You can top up in the Harbourside app, or with your payment card at any shop that displays the Harbourside sign."
+        },
+        {
+          "n": 13,
+          "prompt": "This option costs less than the others.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Direct Debit customers get 'a 4% discount', which makes it Harbourside's 'best-value option'. Pay As You Go is cheaper than a Quarterly Bill, but its prices are still 'higher than for Direct Debit', so it is not the answer.",
+          "evidence": "Customers who pay this way receive a 4% discount on the price of their gas and electricity, making this our best-value option."
+        },
+        {
+          "n": 14,
+          "prompt": "Customers could find themselves temporarily without gas or electricity.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "With Pay As You Go, 'If your credit runs out, your supply will stop until you top up again'. The stop lasts only until you top up, so it is temporary. The other two options do not mention the supply stopping.",
+          "evidence": "If your credit runs out, your supply will stop until you top up again."
+        }
+      ]
+    }
+  ]
+}

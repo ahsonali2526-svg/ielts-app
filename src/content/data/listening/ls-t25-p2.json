@@ -1,0 +1,362 @@
+{
+  "kind": "listening",
+  "id": "ls-t25-p2",
+  "test": 25,
+  "part": 2,
+  "title": "A welcome talk at Wrayford Castle",
+  "blurb": "A guide gives visitors some history of a medieval castle, explains what is open and what their ticket covers, and then shows where things are on a plan of the grounds.",
+  "topic": "travel",
+  "scenario": "You will hear a guide talking to a group of visitors at the start of their visit to a castle.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Clare",
+      "role": "Guide at Wrayford Castle",
+      "gender": "female",
+      "accent": "irish"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone, and welcome to Wrayford Castle. My name's Clare, and I'll be looking after you this morning. Before you set off on your own, I'll tell you a bit about the castle's past and go through a few practical points. After that, we'll use the plan that came with your ticket to find our way round the grounds."
+    },
+    {
+      "speaker": "A",
+      "text": "The castle was begun in the 1280s, and a lot of visitors assume it was built to keep out raiders from the sea. In fact, we're nearly thirty miles from the coast. Others think it must have been a royal palace, because of the grand hall you'll see inside, but that hall was only added two centuries later."
+    },
+    {
+      "speaker": "A",
+      "text": "The real reason for building here was the river. In those days, this was the only place for miles where the River Wray could be crossed on foot, which is where the name Wrayford comes from, and whoever held the castle controlled the crossing and everyone who used it."
+    },
+    {
+      "speaker": "A",
+      "text": "As you walk round, you may notice that large sections of the outer wall have disappeared. It's easy to imagine cannons pounding the walls in some great battle, but Wrayford was never actually besieged. Once the family moved out in the sixteen hundreds, local people simply helped themselves. The stone was carted away and used for farmhouses, barns and even the village church, and on some of the older houses you can still spot the carved blocks."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the keep. On most days you can climb the spiral staircase right up to the roof, where the views are wonderful. I'm afraid the roof is closed at the moment, though. You'll see scaffolding as you walk round, but that's on the chapel, not the keep. And although we do close the roof on very windy days, that's not the reason either."
+    },
+    {
+      "speaker": "A",
+      "text": "A pair of peregrine falcons has chosen to nest up there, and they're protected by law, so the top of the keep will stay closed until the end of July, when the young birds should have flown. You can still visit the lower floors, and there's a camera by the nest, so you can watch the birds on a screen in the great hall."
+    },
+    {
+      "speaker": "A",
+      "text": "Just a word about your tickets. Please hang on to them, because your ticket lets you come back as often as you like, free of charge, for the next twelve months. We used to give a discount in the café with every ticket, but that's now only for members, I'm afraid. And the tour of the dungeons isn't included. It runs three times a day, it costs an extra three pounds, and you'll need to book it at the ticket office."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, if you'd like to look at your plan. At the moment we're just through the main gate, with Castle Road at our backs. The main drive runs straight ahead of you, up to the keep at the northern end of the grounds, and the building on your right is the ticket office, where you all came in."
+    },
+    {
+      "speaker": "A",
+      "text": "Directly opposite the ticket office, on the other side of the drive, is the old stable block. The horses moved out a long time ago, and it's now our café. You can't miss it: it's right beside the drive, on your left as you face the keep."
+    },
+    {
+      "speaker": "A",
+      "text": "People often expect the gift shop to be next door to the café. But the building beyond the café, the one furthest to the west on that side, is actually the toilets. The shop is on this side of the drive. It's the next building along from the ticket office, just beyond it to the east."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, if you walk up the drive, you'll come to a fountain. That's where the drive crosses the Lime Walk, the avenue of trees that runs right across the grounds from west to east. Carry straight on past the fountain, and the first building on your left, right beside the drive, is the chapel. It's the one with the scaffolding round it."
+    },
+    {
+      "speaker": "A",
+      "text": "Just to the west of the chapel, at the far western end of the Lime Walk, is the old laundry. It's used for storage now, so it isn't open to visitors."
+    },
+    {
+      "speaker": "A",
+      "text": "If you turn right at the fountain instead and head east along the Lime Walk, you'll pass the gardeners' store on your left, which is private, I'm afraid. Keep going right to the end of the walk, and the last place on your left, just beside the path, is the walled garden. It's well worth a visit at this time of year."
+    },
+    {
+      "speaker": "A",
+      "text": "Lastly, up at the far end of the grounds, on either side of the keep, there are two corners that people often miss. Up in the north-west corner, tucked away among the trees, is the ice house. It's a sort of underground cellar where ice was kept through the summer, and it's quite dark inside, so do watch your step."
+    },
+    {
+      "speaker": "A",
+      "text": "And in the opposite corner, the north-east, is the children's play area, with a wooden fort that the younger ones love. Right, that's everything from me. Enjoy your visit, and if you have any questions, just look for someone in a green jacket like mine."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why was the castle originally built?",
+          "choices": [
+            "to defend the area against raids from the sea",
+            "to provide a home for the royal family",
+            "to control a place where people crossed the river"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Clare rejects both other ideas: the castle is nearly thirty miles from the coast (not A), and the grand hall that makes people think of a palace was added two centuries later (not B). 'The real reason' was the river crossing.",
+          "evidence": "whoever held the castle controlled the crossing and everyone who used it"
+        },
+        {
+          "n": 2,
+          "prompt": "What happened to large parts of the outer wall?",
+          "choices": [
+            "They were destroyed during a siege.",
+            "Their stone was used in other buildings.",
+            "They were taken down to build the grand hall."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Wrayford 'was never actually besieged', so A is wrong. After the family moved out, local people carted the stone away for farmhouses, barns and the church. The grand hall is mentioned earlier, but nothing links it to the missing walls, so C is wrong too.",
+          "evidence": "The stone was carted away and used for farmhouses, barns and even the village church"
+        },
+        {
+          "n": 3,
+          "prompt": "Why is the top of the keep closed at the moment?",
+          "choices": [
+            "Birds are nesting on the roof.",
+            "Repair work is being carried out.",
+            "The weather is too windy."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The scaffolding is on the chapel, not the keep (not B), and although the roof closes on very windy days, Clare says 'that's not the reason either' (not C). It is closed because peregrine falcons are nesting there.",
+          "evidence": "A pair of peregrine falcons has chosen to nest up there"
+        },
+        {
+          "n": 4,
+          "prompt": "What does the visitors' ticket allow them to do?",
+          "choices": [
+            "get a discount in the café",
+            "return to the castle free for a year",
+            "join a tour of the dungeons"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The café discount is 'now only for members' (not A), and the dungeon tour 'isn't included' and costs extra (not C). The ticket lets visitors come back free of charge for the next twelve months, which is a year.",
+          "evidence": "your ticket lets you come back as often as you like, free of charge, for the next twelve months"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-I, for each place.",
+      "map": {
+        "height": 84,
+        "compass": true,
+        "features": [
+          {
+            "kind": "road",
+            "points": [
+              [
+                0,
+                79
+              ],
+              [
+                100,
+                79
+              ]
+            ],
+            "label": "Castle Road"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                50,
+                74
+              ],
+              [
+                50,
+                23
+              ]
+            ],
+            "label": "Main drive"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                6,
+                45
+              ],
+              [
+                94,
+                45
+              ]
+            ],
+            "label": "Lime Walk"
+          },
+          {
+            "kind": "building",
+            "x": 40,
+            "y": 7,
+            "w": 20,
+            "h": 15,
+            "label": "Keep"
+          },
+          {
+            "kind": "building",
+            "x": 8,
+            "y": 8,
+            "w": 16,
+            "h": 12,
+            "letter": "E"
+          },
+          {
+            "kind": "building",
+            "x": 76,
+            "y": 8,
+            "w": 16,
+            "h": 12,
+            "letter": "B"
+          },
+          {
+            "kind": "building",
+            "x": 8,
+            "y": 28,
+            "w": 16,
+            "h": 10,
+            "letter": "H"
+          },
+          {
+            "kind": "building",
+            "x": 28,
+            "y": 28,
+            "w": 14,
+            "h": 10,
+            "letter": "A"
+          },
+          {
+            "kind": "building",
+            "x": 58,
+            "y": 28,
+            "w": 14,
+            "h": 10,
+            "letter": "G"
+          },
+          {
+            "kind": "building",
+            "x": 76,
+            "y": 28,
+            "w": 16,
+            "h": 10,
+            "letter": "D"
+          },
+          {
+            "kind": "building",
+            "x": 8,
+            "y": 52,
+            "w": 16,
+            "h": 10,
+            "letter": "I"
+          },
+          {
+            "kind": "building",
+            "x": 28,
+            "y": 52,
+            "w": 14,
+            "h": 10,
+            "letter": "F"
+          },
+          {
+            "kind": "building",
+            "x": 58,
+            "y": 52,
+            "w": 14,
+            "h": 10,
+            "label": "Ticket office"
+          },
+          {
+            "kind": "building",
+            "x": 76,
+            "y": 52,
+            "w": 16,
+            "h": 10,
+            "letter": "C"
+          },
+          {
+            "kind": "point",
+            "icon": "fountain",
+            "x": 50,
+            "y": 45,
+            "label": "Fountain"
+          },
+          {
+            "kind": "point",
+            "icon": "gate",
+            "x": 50,
+            "y": 74,
+            "label": "Main gate"
+          },
+          {
+            "kind": "you-are-here",
+            "x": 50,
+            "y": 68
+          }
+        ]
+      },
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Café",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The café is in the old stable block, 'directly opposite the ticket office, on the other side of the drive' and right beside the drive on the left as you face the keep. That is F. I is further west, away from the drive.",
+          "evidence": "Directly opposite the ticket office, on the other side of the drive, is the old stable block."
+        },
+        {
+          "n": 6,
+          "prompt": "Gift shop",
+          "answer": [
+            "C"
+          ],
+          "explanation": "The building next to the café, furthest to the west (I), is the toilets. The shop is on the ticket office side of the drive, 'just beyond it to the east', which is C.",
+          "evidence": "It's the next building along from the ticket office, just beyond it to the east."
+        },
+        {
+          "n": 7,
+          "prompt": "Chapel",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Going straight on past the fountain, the chapel is 'the first building on your left, right beside the drive'. That is A. H, just to the west of it at the end of the Lime Walk, is the old laundry.",
+          "evidence": "the first building on your left, right beside the drive, is the chapel"
+        },
+        {
+          "n": 8,
+          "prompt": "Walled garden",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Turning right (east) at the fountain, you pass the gardeners' store on your left (G). At the end of the walk, the last place on your left, beside the path, is the walled garden: D. C is also at the eastern end, but it is on your right, and B is up in the corner, away from the path.",
+          "evidence": "Keep going right to the end of the walk, and the last place on your left, just beside the path, is the walled garden."
+        },
+        {
+          "n": 9,
+          "prompt": "Ice house",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The ice house is 'up in the north-west corner', to the left of the keep. With north at the top of the plan, that is the top left-hand corner, E.",
+          "evidence": "Up in the north-west corner, tucked away among the trees, is the ice house."
+        },
+        {
+          "n": 10,
+          "prompt": "Children's play area",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The play area is 'in the opposite corner, the north-east', which is the top right-hand corner of the plan, B.",
+          "evidence": "And in the opposite corner, the north-east, is the children's play area"
+        }
+      ]
+    }
+  ]
+}

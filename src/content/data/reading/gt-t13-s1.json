@@ -1,0 +1,295 @@
+{
+  "kind": "reading",
+  "id": "gt-t13-s1",
+  "module": "general",
+  "test": 13,
+  "part": 1,
+  "title": "Evening classes and services for evening learners",
+  "blurb": "Compare five evening classes at a college, then find out what the library, IT desk, café and car park offer to people who study after work.",
+  "topic": "education",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Penrose Hill College: Evening Classes for Adults, Autumn Term",
+      "format": "advert",
+      "paragraphs": [
+        {
+          "text": "All classes meet once a week in the main building on Station Road and begin in the first week of October."
+        },
+        {
+          "style": "heading",
+          "text": "Italian: Next Steps"
+        },
+        {
+          "text": "Mondays, 6.30-8.30 pm, ten weeks, £110. Tutor: Chiara Benedetti. For learners who have finished our beginners' course or can already talk about their family and daily routine in simple Italian. If you have not studied with us before, Chiara will phone you for a short chat in Italian before you enrol, to check that this is the right level for you. You will need your own copy of the course book, Avanti Insieme 2 (about £24), from the second week."
+        },
+        {
+          "style": "heading",
+          "text": "Bookkeeping for Small Businesses"
+        },
+        {
+          "text": "Tuesdays, 6.00-8.30 pm, ten weeks, £155. Tutor: Daniel Okonjo. Ideal if you run a business or plan to start one. Learn to record money coming in and going out, prepare invoices and read a simple set of accounts. No previous knowledge is needed. Learners who pass the final assessment receive a Level 2 certificate, and the assessment fee is included in the price. Please bring a calculator to every class."
+        },
+        {
+          "style": "heading",
+          "text": "Garden Design"
+        },
+        {
+          "text": "Wednesdays, 7.00-9.00 pm, eight weeks, £96. Tutor: Fiona Strachan. Learn to measure your plot, draw a plan to scale and choose plants that suit your soil. In week five, the class will spend a Saturday morning at the gardens of Hartwell Manor to see good design in practice. The coach and entry ticket cost an extra £18, which is paid when you enrol."
+        },
+        {
+          "style": "heading",
+          "text": "Guitar for Beginners"
+        },
+        {
+          "text": "Thursdays, 6.30-8.00 pm, ten weeks, £110. Tutor: Marcus Lindqvist. Learn the chords you need to play hundreds of well-known songs. Bring your own acoustic guitar if you have one. If not, the college has a small number of instruments that learners may borrow for the length of the course; please ask when you enrol."
+        },
+        {
+          "style": "heading",
+          "text": "Build Your Own Website"
+        },
+        {
+          "text": "Fridays, 6.00-8.30 pm, six weeks, £84. Tutor: Priya Raman. Create a simple website for a club or small business using free online tools. No knowledge of coding is required, but you should already be confident using a keyboard and mouse, sending emails and searching the internet. Classes take place in a computer room, so there is no need to bring a laptop."
+        },
+        {
+          "style": "note",
+          "text": "Enrolment: use our website, or visit the Student Services desk (Monday to Friday, 10.00 am to 8.00 pm). Fees are refunded in full if you cancel at least ten days before your course begins."
+        }
+      ]
+    },
+    {
+      "title": "Penrose Hill College: A Guide to Services for Evening Learners",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "text": "As an evening learner, you can use most of the services open to our full-time students."
+        },
+        {
+          "style": "heading",
+          "text": "Your student card"
+        },
+        {
+          "text": "Your tutor will give you your student card at your first class. You will need it to enter the library, borrow books and use the printers. If you lose your card, a replacement can be issued at the Student Services desk for £5."
+        },
+        {
+          "style": "heading",
+          "text": "The library"
+        },
+        {
+          "text": "The library is open until 9.00 pm from Monday to Thursday and until 8.30 pm on Fridays. Evening learners may borrow up to six books at a time for three weeks. Laptops are also available, but they must not be taken out of the library and can be borrowed for a maximum of three hours."
+        },
+        {
+          "style": "heading",
+          "text": "IT help"
+        },
+        {
+          "text": "If you have trouble logging on to the college Wi-Fi or the learning website, visit the IT help desk in Room G14, which is staffed until 7.00 pm on weekdays. At other times, use the online request form, and a member of the team will reply on the next working day."
+        },
+        {
+          "style": "heading",
+          "text": "Learning support"
+        },
+        {
+          "text": "If you have dyslexia or any other condition that affects your learning, our learning support team can arrange help such as extra time in assessments. Please contact them at least two weeks before your course begins, as some kinds of support take time to arrange."
+        },
+        {
+          "style": "heading",
+          "text": "Food, travel and safety"
+        },
+        {
+          "style": "bullet",
+          "text": "The café serves food and drinks until 8.00 pm from Monday to Thursday. On Fridays it closes at 3.00 pm, but the drinks machines in the main entrance can be used whenever the building is open."
+        },
+        {
+          "style": "bullet",
+          "text": "Evening learners may park at the college without charge from 5.30 pm onwards, but must display a parking permit, available from the Student Services desk."
+        },
+        {
+          "style": "bullet",
+          "text": "Cyclists can leave their bikes in the covered shelter next to the sports hall, which is watched by security cameras."
+        },
+        {
+          "style": "bullet",
+          "text": "If you would like someone to walk with you to your car after a late class, just ask at main reception."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-features",
+      "instructions": "Look at the five evening classes in the first text. Which class mentions each of the following? Choose the correct letter, A-E. You may use any letter more than once.",
+      "optionsTitle": "List of Classes",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Italian: Next Steps"
+        },
+        {
+          "key": "B",
+          "text": "Bookkeeping for Small Businesses"
+        },
+        {
+          "key": "C",
+          "text": "Garden Design"
+        },
+        {
+          "key": "D",
+          "text": "Guitar for Beginners"
+        },
+        {
+          "key": "E",
+          "text": "Build Your Own Website"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a trip that is not covered by the course fee",
+          "answer": [
+            "C"
+          ],
+          "explanation": "The Garden Design class visits Hartwell Manor, and 'The coach and entry ticket cost an extra £18'. 'Not covered by the course fee' paraphrases 'cost an extra'. No other class includes a trip.",
+          "evidence": "The coach and entry ticket cost an extra £18, which is paid when you enrol."
+        },
+        {
+          "n": 2,
+          "prompt": "a conversation with the tutor before joining",
+          "answer": [
+            "A"
+          ],
+          "explanation": "New Italian learners have 'a short chat in Italian' with the tutor, who phones them before they enrol to check their level. 'Before joining' paraphrases 'before you enrol'. The guitar class also mentions enrolling, but only to ask for an instrument.",
+          "evidence": "Chiara will phone you for a short chat in Italian before you enrol"
+        },
+        {
+          "n": 3,
+          "prompt": "something that learners can borrow from the college",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The guitar class says the college has instruments 'that learners may borrow for the length of the course'. The website class is the trap: it uses the college's computer room, but nothing there is lent to learners to take away, and bookkeeping learners must bring their own calculator.",
+          "evidence": "the college has a small number of instruments that learners may borrow for the length of the course"
+        },
+        {
+          "n": 4,
+          "prompt": "a qualification for successful learners",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Bookkeeping learners 'who pass the final assessment receive a Level 2 certificate'. A certificate is a qualification, and 'successful learners' paraphrases 'learners who pass'. None of the other classes ends with an assessment.",
+          "evidence": "Learners who pass the final assessment receive a Level 2 certificate"
+        },
+        {
+          "n": 5,
+          "prompt": "a book that learners must obtain",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Italian learners 'will need your own copy of the course book', which costs about £24. 'Obtain' paraphrases 'need your own copy of'. The bookkeeping class asks for a calculator, not a book.",
+          "evidence": "You will need your own copy of the course book, Avanti Insieme 2 (about £24), from the second week."
+        },
+        {
+          "n": 6,
+          "prompt": "a need for some existing computer skills",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The website class needs no coding, 'but you should already be confident using a keyboard and mouse, sending emails and searching the internet'. These are basic computer skills that learners must already have. Bookkeeping says 'No previous knowledge is needed', so it is not the answer.",
+          "evidence": "you should already be confident using a keyboard and mouse, sending emails and searching the internet"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Look at the second text, the guide to services. Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Learners are sent their student card before their course starts.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The guide says 'Your tutor will give you your student card at your first class', so learners do not receive it before the course starts. The statement contradicts the text.",
+          "evidence": "Your tutor will give you your student card at your first class."
+        },
+        {
+          "n": 8,
+          "prompt": "There is a charge for replacing a lost student card.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "A replacement card 'can be issued at the Student Services desk for £5'. Paying £5 means there is a charge, so the statement agrees with the text.",
+          "evidence": "If you lose your card, a replacement can be issued at the Student Services desk for £5."
+        },
+        {
+          "n": 9,
+          "prompt": "Library laptops may be used anywhere in the college building.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Library laptops 'must not be taken out of the library', so they cannot be used anywhere else in the building. The three-hour limit is about time, not place.",
+          "evidence": "Laptops are also available, but they must not be taken out of the library"
+        },
+        {
+          "n": 10,
+          "prompt": "The IT help desk can repair learners' own laptops.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The IT help desk deals with trouble 'logging on to the college Wi-Fi or the learning website'. The text says nothing about repairing learners' own laptops, so there is no information either way."
+        },
+        {
+          "n": 11,
+          "prompt": "Learners who need extra time in assessments should contact the learning support team at least a fortnight before their course starts.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Learners who need help such as 'extra time in assessments' should contact the learning support team 'at least two weeks before your course begins'. A fortnight is two weeks, so the statement agrees with the text.",
+          "evidence": "Please contact them at least two weeks before your course begins"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS from the second text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "body": {
+        "kind": "text",
+        "title": "Evening learners: food, travel and safety",
+        "text": "- On Fridays, after the café has closed, use the [[12]] in the main entrance for a drink.\n- To use the college car park free of charge in the evening, display a [[13]].\n- Bicycles can be left in a covered shelter beside the [[14]]."
+      },
+      "items": [
+        {
+          "n": 12,
+          "answer": [
+            "drinks machines",
+            "machines"
+          ],
+          "explanation": "On Fridays the café 'closes at 3.00 pm, but the drinks machines in the main entrance can be used whenever the building is open'. Do not write 'café', which is closed by then.",
+          "evidence": "On Fridays it closes at 3.00 pm, but the drinks machines in the main entrance can be used whenever the building is open."
+        },
+        {
+          "n": 13,
+          "answer": [
+            "parking permit",
+            "permit"
+          ],
+          "explanation": "Parking is free from 5.30 pm, but learners 'must display a parking permit'. The student card is the tempting wrong answer, but the text never says it is used for parking.",
+          "evidence": "must display a parking permit"
+        },
+        {
+          "n": 14,
+          "answer": [
+            "sports hall"
+          ],
+          "explanation": "Cyclists 'can leave their bikes in the covered shelter next to the sports hall'. 'Beside' paraphrases 'next to'. The main entrance is where the drinks machines are, not where bikes are left.",
+          "evidence": "Cyclists can leave their bikes in the covered shelter next to the sports hall"
+        }
+      ]
+    }
+  ]
+}

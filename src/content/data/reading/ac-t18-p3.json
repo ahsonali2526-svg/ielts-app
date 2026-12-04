@@ -1,0 +1,283 @@
+{
+  "kind": "reading",
+  "id": "ac-t18-p3",
+  "module": "academic",
+  "test": 18,
+  "part": 3,
+  "title": "Looking for Trouble: The Uncertain Promise of Screening",
+  "blurb": "Testing healthy people to catch disease early sounds like common sense. The writer argues that screening should have to prove it saves lives, not just that it finds more illness.",
+  "topic": "health",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Looking for Trouble: The Uncertain Promise of Screening",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few messages in public health are as intuitively appealing as 'catch it early'. If a disease can be found before it causes symptoms, the reasoning goes, it can be treated while it is still small and manageable, and lives will be saved. This logic underpins screening, the practice of testing people who feel perfectly well in order to find hidden illness or the risk of it. The idea attracts politicians, charities and patients alike. Yet the history of screening suggests that the instinct to look harder, at more people and more often, is a poor guide to whether anyone will actually benefit."
+        },
+        {
+          "label": "B",
+          "text": "None of this is an argument against screening as such. Since the 1960s, newborn babies in many countries have had a few drops of blood taken from the heel to test for phenylketonuria, an inherited condition in which the body cannot properly process a substance found in many protein-rich foods; children identified in this way can be given a special diet that prevents the serious brain damage the condition would otherwise cause. Organised screening for cervical cancer has been followed by large falls in deaths from the disease in the countries that adopted it. What these successes have in common is not merely a test, but a condition whose course is reasonably well understood and an early treatment that clearly changes the outcome."
+        },
+        {
+          "label": "C",
+          "text": "That combination was spelled out more than half a century ago. In 1968 a report published by the United Nations' health agency set out principles for deciding when screening is worthwhile: among other things, the condition should be an important health problem, there should be a recognisable early stage, a suitable test and an accepted treatment, and the cost of finding cases should be balanced against the benefits. The principles are still widely quoted. They are less often followed, partly because the development of tests has outpaced our understanding of what the results mean. It is now far easier to detect an abnormality than to know whether it matters."
+        },
+        {
+          "label": "D",
+          "text": "The central difficulty is a phenomenon known as overdiagnosis: the detection of conditions that, left alone, would never have caused symptoms or shortened a person's life. Many cancers, for example, grow so slowly that the people who have them will die of something else first, and a few shrink or disappear of their own accord. A test often cannot distinguish these harmless cases from dangerous ones, so most people who receive a diagnosis are treated, and everyone treated unnecessarily has been harmed: by surgery, by the side effects of drugs and by the experience of being told that they are seriously ill. Worse, these people will usually believe that screening saved them. Overdiagnosis is invisible to its victims, which is precisely why it so easily inflates the apparent success of a programme."
+        },
+        {
+          "label": "E",
+          "text": "The clearest illustrations come from programmes that found more and more disease without saving lives. In the 1980s Japan began testing infants nationwide for neuroblastoma, a childhood cancer of nerve tissue. The number of cases detected rose sharply, but deaths from the disease did not fall, and large studies in Germany and Canada reached the same conclusion; many of the tumours found would have disappeared without treatment. Japan ended the programme in 2004. In South Korea, ultrasound examination of the thyroid gland became a popular addition to routine health check-ups in the early 2000s. Within about a decade, thyroid cancer had become the most commonly diagnosed cancer in the country, while the number of people dying of it barely changed. A real epidemic would have shown up in the death rates; this one existed largely in the scanning rooms."
+        },
+        {
+          "label": "F",
+          "text": "Even the statistics used to judge screening can mislead. Survival rates, the figures most often quoted in campaigns, measure how many patients are still alive a given number of years after diagnosis, and screening can improve them without helping anyone. If a disease is found three years earlier than it otherwise would have been, but the patient dies on exactly the same day, the patient appears to have survived three years longer: the clock has simply been started sooner. The only reliable measure is whether fewer people in a screened population die of the disease, or suffer seriously from it, than in a comparable population that was not screened, and that requires large, long and costly trials."
+        },
+        {
+          "label": "G",
+          "text": "None of these problems is obvious to the individual deciding whether to accept an invitation. Leaflets have traditionally stressed benefits and said little about harms, and benefits have often been presented as relative reductions in risk, which sound far more impressive than the same facts expressed as absolute numbers. A reduction of 'twenty per cent' in deaths may mean that one fewer person dies for every thousand screened over ten years. Commercial clinics that sell whole-body scans to anxious customers go further still, offering reassurance while generating a stream of incidental findings that call for further tests."
+        },
+        {
+          "label": "H",
+          "text": "What, then, should be done? Not less screening across the board, but a different standard of proof. A new programme should be introduced only when trials have shown that it reduces deaths or serious illness, not merely that it finds more disease, and existing programmes should be reviewed as treatments improve, since a better cure for advanced illness weakens the case for early detection. People who are invited should be told plainly, in numbers rather than percentages, what they may gain and what they risk, and a decision to decline should be respected as a reasonable choice rather than treated as negligence. Screening is a medical intervention offered to healthy people, and for that reason it should be held to a higher standard than treatment, not a lower one."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "In the first paragraph, the writer suggests that the popularity of screening",
+          "choices": [
+            "is based mainly on the results of successful programmes.",
+            "rests on reasoning that seems obvious but may not be reliable.",
+            "is greater among patients than among politicians.",
+            "has encouraged doctors to neglect people who are already ill."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph A presents 'catch it early' as 'intuitively appealing' and then warns that the instinct to look harder 'is a poor guide to whether anyone will actually benefit'. An idea that is intuitive but a poor guide is reasoning that seems obvious but may not be reliable. C is wrong because politicians, charities and patients are said to be attracted 'alike'.",
+          "evidence": "the instinct to look harder, at more people and more often, is a poor guide to whether anyone will actually benefit"
+        },
+        {
+          "n": 2,
+          "prompt": "Why does the writer mention phenylketonuria and cervical cancer?",
+          "choices": [
+            "to show that screening works best for inherited conditions",
+            "to contrast programmes for babies with programmes for adults",
+            "to suggest that older programmes were better planned than recent ones",
+            "to illustrate the circumstances in which screening can succeed"
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph B uses these two programmes as examples of success, then states what they 'have in common': a condition that is well understood and an early treatment that works. That is the set of circumstances in which screening succeeds. A is tempting because phenylketonuria is inherited, but cervical cancer is not, and the writer does not make this point.",
+          "evidence": "What these successes have in common is not merely a test, but a condition whose course is reasonably well understood and an early treatment that clearly changes the outcome."
+        },
+        {
+          "n": 3,
+          "prompt": "According to the writer, one reason why the 1968 principles are not always applied today is that",
+          "choices": [
+            "new tests have appeared faster than knowledge of how to interpret them.",
+            "they were drawn up before effective treatments were available.",
+            "they are too complicated for most health services to use.",
+            "they ignore the financial cost of screening."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph C says the principles are less often followed 'partly because the development of tests has outpaced our understanding of what the results mean'. 'Appeared faster than' paraphrases 'outpaced', and 'how to interpret them' paraphrases 'what the results mean'. D is wrong because the principles do include balancing the cost of finding cases against the benefits.",
+          "evidence": "They are less often followed, partly because the development of tests has outpaced our understanding of what the results mean."
+        },
+        {
+          "n": 4,
+          "prompt": "What does the writer say about people who have been overdiagnosed?",
+          "choices": [
+            "They usually receive milder treatment than other patients.",
+            "They are often unwilling to take part in screening again.",
+            "They tend to give screening the credit for their survival.",
+            "Their doctors can normally identify them once treatment is over."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph D says these people 'will usually believe that screening saved them'. Believing that screening saved them is giving it the credit for their survival. D is wrong because overdiagnosis is described as 'invisible', and the writer says a test often cannot tell harmless cases from dangerous ones.",
+          "evidence": "these people will usually believe that screening saved them"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "The sharp rise in thyroid cancer diagnoses in South Korea reflected a real increase in the disease.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph E the writer argues that a genuine epidemic 'would have shown up in the death rates', which barely changed, and that this one 'existed largely in the scanning rooms'. In other words, the rise came from more scanning, not from more disease, so the statement contradicts the writer.",
+          "evidence": "A real epidemic would have shown up in the death rates; this one existed largely in the scanning rooms."
+        },
+        {
+          "n": 6,
+          "prompt": "An improvement in survival rates does not prove that a screening programme is beneficial.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph F says screening can improve survival rates 'without helping anyone', because the clock simply starts earlier. So better survival figures are not proof of benefit, which agrees with the statement.",
+          "evidence": "screening can improve them without helping anyone"
+        },
+        {
+          "n": 7,
+          "prompt": "Trials comparing screened and unscreened populations are now too expensive for most countries to carry out.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F says reliable evidence 'requires large, long and costly trials', but the writer never says whether countries can or cannot afford them. Costly is not the same as too expensive to carry out, so there is no information on this."
+        },
+        {
+          "n": 8,
+          "prompt": "Describing a benefit as a percentage reduction in risk can make it seem more significant than it is.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph G says relative reductions in risk 'sound far more impressive' than the same facts given as absolute numbers, and shows how 'twenty per cent' may mean one fewer death per thousand people. This agrees with the statement.",
+          "evidence": "benefits have often been presented as relative reductions in risk, which sound far more impressive than the same facts expressed as absolute numbers"
+        },
+        {
+          "n": 9,
+          "prompt": "People who turn down an invitation to be screened are behaving irresponsibly.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph H the writer says a decision to decline 'should be respected as a reasonable choice rather than treated as negligence'. Negligence means irresponsible behaviour, so the writer rejects the statement.",
+          "evidence": "a decision to decline should be respected as a reasonable choice rather than treated as negligence"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-J, below.",
+      "body": {
+        "kind": "text",
+        "title": "The writer's case for a new standard",
+        "text": "In the writer's view, the most serious drawback of screening is [[10]], the discovery of conditions that would never have troubled the patient. Since the people affected have no way of knowing that their treatment was [[11]], they speak well of the programme, which consequently appears more [[12]] than it really is. The writer believes that no programme should be introduced unless trials show that it results in fewer [[13]], and that those invited should learn about the possible [[14]] of screening, expressed in absolute numbers, and not only about what they might gain."
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "overdiagnosis"
+        },
+        {
+          "key": "B",
+          "text": "anxiety"
+        },
+        {
+          "key": "C",
+          "text": "effective"
+        },
+        {
+          "key": "D",
+          "text": "diagnoses"
+        },
+        {
+          "key": "E",
+          "text": "unnecessary"
+        },
+        {
+          "key": "F",
+          "text": "expensive"
+        },
+        {
+          "key": "G",
+          "text": "harms"
+        },
+        {
+          "key": "H",
+          "text": "survival"
+        },
+        {
+          "key": "I",
+          "text": "deaths"
+        },
+        {
+          "key": "J",
+          "text": "urgent"
+        }
+      ],
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph D calls overdiagnosis 'The central difficulty' and defines it as detecting conditions that 'would never have caused symptoms or shortened a person's life'. 'Most serious drawback' paraphrases 'central difficulty'. Anxiety is one of the harms of screening, but it is not the thing defined here.",
+          "evidence": "The central difficulty is a phenomenon known as overdiagnosis: the detection of conditions that, left alone, would never have caused symptoms or shortened a person's life."
+        },
+        {
+          "n": 11,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph D says that 'everyone treated unnecessarily has been harmed' and that overdiagnosis 'is invisible to its victims'. So these patients cannot know that their treatment was unnecessary.",
+          "evidence": "everyone treated unnecessarily has been harmed"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph D says overdiagnosis 'inflates the apparent success of a programme', so the programme seems more effective than it is. 'Expensive' and 'urgent' fit the grammar but have nothing to do with patients praising the programme.",
+          "evidence": "which is precisely why it so easily inflates the apparent success of a programme"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "I"
+          ],
+          "explanation": "Paragraph H says a programme should be introduced only when trials show 'that it reduces deaths or serious illness, not merely that it finds more disease'. 'Diagnoses' is the trap: finding more disease is exactly what the writer says is not enough.",
+          "evidence": "A new programme should be introduced only when trials have shown that it reduces deaths or serious illness, not merely that it finds more disease"
+        },
+        {
+          "n": 14,
+          "answer": [
+            "G"
+          ],
+          "explanation": "Paragraph G complains that leaflets 'stressed benefits and said little about harms', and paragraph H says people should be told 'what they may gain and what they risk'. The summary contrasts the possible harms with what people might gain.",
+          "evidence": "Leaflets have traditionally stressed benefits and said little about harms"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "phenylketonuria",
+      "meaning": "an inherited condition in which the body cannot break down a substance found in protein, which can damage the brain if untreated"
+    },
+    {
+      "term": "neuroblastoma",
+      "meaning": "a cancer of nerve tissue that mainly affects babies and young children"
+    },
+    {
+      "term": "thyroid gland",
+      "meaning": "a gland in the neck that produces hormones controlling how the body uses energy"
+    },
+    {
+      "term": "incidental findings",
+      "meaning": "unexpected abnormalities found by a test that was done for a different reason"
+    }
+  ]
+}

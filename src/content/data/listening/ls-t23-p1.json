@@ -1,0 +1,318 @@
+{
+  "kind": "listening",
+  "id": "ls-t23-p1",
+  "test": 23,
+  "part": 1,
+  "title": "Hiring a car for a family holiday",
+  "blurb": "A visitor from New Zealand phones a car hire company to book a car for a week, choosing where to collect it, the type of car, extras and insurance.",
+  "topic": "travel",
+  "scenario": "You will hear a man phoning a car hire company to book a car for a week-long family holiday.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Niamh",
+      "role": "Booking agent at a car hire company",
+      "gender": "female",
+      "accent": "irish"
+    },
+    {
+      "id": "B",
+      "name": "Tom",
+      "role": "Customer booking a hire car",
+      "gender": "male",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, Seaview Car Hire, Niamh speaking. How can I help?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hi there. I'd like to book a car for a week, please. My family and I are coming over for a holiday in June."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. Let me just open a new booking. Could I start with your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure. It's Tom Rangiwai."
+    },
+    {
+      "speaker": "A",
+      "text": "Rangiwai. Is that R-A-N-G-I-W-H-A-I? I know a lot of Māori names have a W-H in them."
+    },
+    {
+      "speaker": "B",
+      "text": "They do, but this one hasn't. There's no H. It's R-A-N-G-I-W-A-I."
+    },
+    {
+      "speaker": "A",
+      "text": "R-A-N-G-I-W-A-I. Got it, thanks. And could I have a phone number? Ideally one that'll work while you're over here."
+    },
+    {
+      "speaker": "B",
+      "text": "My New Zealand mobile won't be much use, so I've already bought a local SIM card. Let me read it off. It's oh seven seven double oh, nine double oh, five one eight."
+    },
+    {
+      "speaker": "A",
+      "text": "So that's oh seven seven double oh, nine double oh, five one eight."
+    },
+    {
+      "speaker": "B",
+      "text": "That's it."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. Now, where would you like to collect the car? We've got a desk at the airport and an office down at the harbour."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, we're actually spending the first part of the trip in France, and then coming across on the ferry as foot passengers. So the airport's no good to us. The harbour, please."
+    },
+    {
+      "speaker": "A",
+      "text": "No problem. The office is right next to the ferry terminal, so you'll see it as soon as you come out. And which day would you like to pick it up?"
+    },
+    {
+      "speaker": "B",
+      "text": "The ferry gets in on Friday the thirteenth of June, but not until about eleven at night."
+    },
+    {
+      "speaker": "A",
+      "text": "Ah. I'm afraid the harbour office closes at eight in the evening, and there's nobody there overnight."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, in that case we'll stay in a hotel near the port that night and come and get the car first thing the next morning. So that would be Saturday the fourteenth."
+    },
+    {
+      "speaker": "A",
+      "text": "That's fine. We open at eight on Saturdays. And you'd like it for a week, so you'd be bringing it back on Saturday the twenty-first?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, that's right. Our flight home is on the Sunday."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. Now, what sort of car are you after? How many of you are there?"
+    },
+    {
+      "speaker": "B",
+      "text": "Five altogether. My wife and me and three kids. I was wondering about one of those people carriers."
+    },
+    {
+      "speaker": "A",
+      "text": "You could, but our people carriers have seven seats, so you'd be paying for two you don't need. For five people with luggage, I'd suggest our estate. It has five proper seats and a really big boot."
+    },
+    {
+      "speaker": "B",
+      "text": "An estate sounds much more sensible, actually. We'll have the estate, then, as long as it'll take three big suitcases."
+    },
+    {
+      "speaker": "A",
+      "text": "It'll take those easily, and there's still room for a pushchair or a few bags of shopping. I had a family with two surfboards in one last month."
+    },
+    {
+      "speaker": "B",
+      "text": "No surfboards this time, I promise. So how much will the estate be for the week?"
+    },
+    {
+      "speaker": "A",
+      "text": "Let me check. The people carrier would have been four hundred and ten pounds, but the estate is two hundred and eighty. Oh, hang on, sorry, I've got the July prices up on my screen. In June the estate is £245 for the seven days."
+    },
+    {
+      "speaker": "B",
+      "text": "£245? That's a lot more like what we'd planned to spend."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. Would you like any extras? Satnav, child seats?"
+    },
+    {
+      "speaker": "B",
+      "text": "We'll just use our phones for directions, so not the satnav. Our youngest is four, and we're bringing her car seat with us from home. But I think our eight-year-old will need a booster seat over here, won't she?"
+    },
+    {
+      "speaker": "A",
+      "text": "She will, yes. Children have to use one until they're twelve or a hundred and thirty-five centimetres tall, whichever comes first. So I'll add one booster seat. That's £4 a day."
+    },
+    {
+      "speaker": "B",
+      "text": "Fine. What about insurance? Is that included?"
+    },
+    {
+      "speaker": "A",
+      "text": "Basic insurance is included in the price, but there's an excess of £1,200, which is the amount you'd pay if the car were damaged. You can reduce that to nothing with our full cover, at £15 a day."
+    },
+    {
+      "speaker": "B",
+      "text": "Hmm. That would add quite a bit, and I think my credit card covers some of that anyway. Is there anything cheaper?"
+    },
+    {
+      "speaker": "A",
+      "text": "A lot of our customers just take the tyre and windscreen cover. Those two things aren't covered by the basic insurance at all, and on country roads a stone can easily crack a windscreen. It's only £3 a day."
+    },
+    {
+      "speaker": "B",
+      "text": "Right, I'll have that one, then, but not the full cover."
+    },
+    {
+      "speaker": "A",
+      "text": "Done. And when you come to collect the car, you'll need to bring your driving licence and a credit card in the main driver's name for the deposit."
+    },
+    {
+      "speaker": "B",
+      "text": "Do I need one of those international permits as well?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not with a New Zealand licence. It's in English, so it's accepted as it is. But because your licence wasn't issued here, we'll also need to see your passport. That's company policy for all overseas drivers."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, I'll make sure I've got it with me. And when do we need to have the car back on the twenty-first?"
+    },
+    {
+      "speaker": "A",
+      "text": "On Saturdays the office closes at 5, but we ask for cars to be back by 4:30 at the latest, so that we have time to check them over before we lock up."
+    },
+    {
+      "speaker": "B",
+      "text": "4:30. That should be easy enough, as our hotel that night is only ten minutes away."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. I'll email you a confirmation in the next hour. Is there anything else I can help with?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, I think that's everything. Thanks very much, Niamh."
+    },
+    {
+      "speaker": "A",
+      "text": "You're welcome. Enjoy your trip."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Seaview Car Hire: Booking Form",
+        "text": "# Hire details\nCustomer name: Tom [[1]]\nMobile number: [[2]]\nCollect from: the office at the [[3]]\nCollection date: Saturday [[4]] June\nReturn date: Saturday 21 June\nType of car: [[5]]\nPrice for the week: £[[6]]\nExtras: one [[7]] seat (£4 per day)"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Rangiwai"
+          ],
+          "explanation": "Niamh guesses a spelling with W-H, as in many Māori names, but Tom says 'There's no H' and spells it 'R-A-N-G-I-W-A-I'. Niamh then reads the correct spelling back.",
+          "evidence": "There's no H. It's R-A-N-G-I-W-A-I."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "07700 900518",
+            "07700900518"
+          ],
+          "explanation": "Tom's New Zealand mobile 'won't be much use', so he gives the number of the local SIM card he has bought: 'oh seven seven double oh, nine double oh, five one eight', which Niamh repeats.",
+          "evidence": "It's oh seven seven double oh, nine double oh, five one eight."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "harbour",
+            "harbor"
+          ],
+          "explanation": "The company has a desk at the airport and an office at the harbour. The family are arriving by ferry as foot passengers, so 'the airport's no good' and Tom chooses the harbour.",
+          "evidence": "So the airport's no good to us. The harbour, please."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "14",
+            "14th",
+            "fourteenth"
+          ],
+          "explanation": "The ferry arrives on Friday the thirteenth, but too late: the office closes at eight. Tom will collect the car 'first thing the next morning', on 'Saturday the fourteenth'. A week from then matches the return date on the form, Saturday 21 June.",
+          "evidence": "So that would be Saturday the fourteenth."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "estate"
+          ],
+          "explanation": "Tom asks about a people carrier, but Niamh points out it has seven seats, more than they need, and suggests the estate instead. He agrees: 'We'll have the estate, then.'",
+          "evidence": "We'll have the estate, then, as long as it'll take three big suitcases."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "245"
+          ],
+          "explanation": "Niamh first says two hundred and eighty pounds, but corrects herself: that is the July price. 'In June the estate is £245 for the seven days.' £410 is what the people carrier would have cost.",
+          "evidence": "In June the estate is £245 for the seven days."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "booster"
+          ],
+          "explanation": "They do not want the satnav, and they are bringing their own car seat for the four-year-old. The extra seat they need is 'one booster seat' for their eight-year-old.",
+          "evidence": "So I'll add one booster seat."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Points to remember",
+        "text": "- Extra insurance chosen: [[8]] and windscreen cover (£3 per day)\n- Documents needed on collection: driving licence, credit card and [[9]]\n- Car must be returned by [[10]] on 21 June"
+      },
+      "items": [
+        {
+          "n": 8,
+          "answer": [
+            "tyre",
+            "tyres",
+            "tire",
+            "tires"
+          ],
+          "explanation": "Tom turns down the full cover at £15 a day. He chooses 'the tyre and windscreen cover', which costs £3 a day, because these are not part of the basic insurance.",
+          "evidence": "A lot of our customers just take the tyre and windscreen cover."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "passport"
+          ],
+          "explanation": "Besides his licence and a credit card, Tom must bring his passport because his licence 'wasn't issued here'. He does not need an international permit, which is the trap.",
+          "evidence": "But because your licence wasn't issued here, we'll also need to see your passport."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "4:30",
+            "4.30",
+            "16:30",
+            "16.30"
+          ],
+          "explanation": "The office closes at 5 on Saturdays, but cars must be back 'by 4:30 at the latest' so staff can check them. Five o'clock is the closing time, not the return time.",
+          "evidence": "we ask for cars to be back by 4:30 at the latest"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1391 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-population",
+  "title": "Population and demographics",
+  "description": "Seventy words and expressions for discussing population: birth and death rates, ageing societies, migration, where people live and the policies countries use to respond, with the precise terms you need to describe population data in Task 1 and to argue about demographic change in Task 2 and Speaking Part 3.",
+  "category": "topic",
+  "topic": "society",
+  "items": [
+    {
+      "id": "demographic",
+      "term": "demographic",
+      "pos": "adjective",
+      "ipa": "/ˌdeməˈɡræfɪk/",
+      "definition": "relating to the size and structure of a population, for example its ages, births, deaths and movements",
+      "example": "Demographic change is forcing governments to rethink how pensions and healthcare will be paid for over the next thirty years.",
+      "collocations": [
+        "demographic change",
+        "demographic trends",
+        "a demographic shift",
+        "demographic data"
+      ],
+      "family": [
+        "demographics (n)",
+        "demography (n)",
+        "demographer (n)"
+      ],
+      "band": 7,
+      "note": "Also a noun: 'a demographic' is a particular group of people, such as 'the 18 to 24 demographic'. 'Demographics' (plural) means the characteristics of a population; the academic subject is 'demography'.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "census",
+      "term": "census",
+      "pos": "noun",
+      "ipa": "/ˈsensəs/",
+      "definition": "an official count of the people living in a country, which also collects details such as their age, job and home",
+      "example": "In many countries a census is held every ten years, and planners use its results to decide where new schools and hospitals are needed.",
+      "collocations": [
+        "carry out a census",
+        "census data",
+        "the latest census",
+        "according to the census"
+      ],
+      "band": 6,
+      "note": "Plural: censuses. Do not confuse it with 'consensus' (general agreement) or 'sense'.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "birth-rate",
+      "term": "birth rate",
+      "pos": "noun",
+      "ipa": "/ˈbɜːθ reɪt/",
+      "definition": "the number of babies born in a year for every 1,000 people in a population",
+      "example": "The birth rate in Country A fell from 32 to 14 per thousand between 1960 and 2020, while the death rate changed very little.",
+      "synonyms": [
+        "crude birth rate"
+      ],
+      "collocations": [
+        "a falling birth rate",
+        "a high birth rate",
+        "the birth rate drops",
+        "boost the birth rate"
+      ],
+      "band": 6,
+      "note": "Usually two words. In Task 1, give the unit: 'per thousand people'. The birth rate is different from the fertility rate, which counts children per woman.",
+      "tags": [
+        "births"
+      ]
+    },
+    {
+      "id": "fertility-rate",
+      "term": "fertility rate",
+      "pos": "noun",
+      "ipa": "/fəˈtɪləti reɪt/",
+      "definition": "the average number of children a woman has during her life in a particular population",
+      "example": "With a fertility rate of only 1.3 children per woman, the country's population will eventually shrink unless more people move there.",
+      "collocations": [
+        "a low fertility rate",
+        "the total fertility rate",
+        "fertility rates have fallen"
+      ],
+      "band": 7,
+      "note": "Give it as a number of children per woman, not a percentage. Use 'fertility rate' when the question is about family size and 'birth rate' for births per 1,000 people.",
+      "tags": [
+        "births"
+      ]
+    },
+    {
+      "id": "replacement-level",
+      "term": "replacement level",
+      "pos": "noun",
+      "ipa": "/rɪˈpleɪsmənt levl/",
+      "definition": "the number of children each woman needs to have on average, about 2.1 in countries with low death rates, for a population to stay the same size without migration",
+      "example": "Because fertility has been below replacement level for decades, the country now has more deaths than births each year.",
+      "collocations": [
+        "below replacement level",
+        "above replacement level",
+        "replacement-level fertility"
+      ],
+      "band": 8,
+      "note": "Almost always with 'below' or 'above'. It is slightly above 2 because slightly more boys than girls are born and some girls do not survive to the age of having children.",
+      "tags": [
+        "births"
+      ]
+    },
+    {
+      "id": "mortality-rate",
+      "term": "mortality rate",
+      "pos": "noun",
+      "ipa": "/mɔːˈtæləti reɪt/",
+      "definition": "the number of deaths in a particular group or population over a period of time",
+      "example": "Mortality rates from heart disease have fallen steadily in Country B since smoking became less common.",
+      "synonyms": [
+        "death rate"
+      ],
+      "collocations": [
+        "a high mortality rate",
+        "mortality rates among",
+        "reduce the mortality rate"
+      ],
+      "band": 7,
+      "note": "More formal than 'death rate' and often linked to a cause or group: 'the mortality rate from malaria', 'mortality rates among the over-80s'.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "infant-mortality",
+      "term": "infant mortality",
+      "pos": "noun",
+      "ipa": "/ˌɪnfənt mɔːˈtæləti/",
+      "definition": "the death of babies in their first year of life, or the rate at which this happens",
+      "example": "The sharp fall in infant mortality during the twentieth century owed much to clean water, vaccination and better care for mothers.",
+      "collocations": [
+        "high infant mortality",
+        "reduce infant mortality",
+        "the infant mortality rate"
+      ],
+      "band": 7,
+      "note": "Uncountable. It is often measured per 1,000 live births, and it is one of the clearest indicators of a country's health system.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "natural-increase",
+      "term": "natural increase",
+      "pos": "noun",
+      "ipa": "/ˌnætʃrəl ˈɪŋkriːs/",
+      "definition": "the growth in a population caused by there being more births than deaths, not counting migration",
+      "example": "Natural increase accounted for most of the city's growth in the 1980s, but by 2010 migration had become the main factor.",
+      "antonyms": [
+        "natural decrease"
+      ],
+      "collocations": [
+        "natural increase in population",
+        "the rate of natural increase",
+        "through natural increase"
+      ],
+      "band": 8,
+      "note": "Stress the noun 'increase' on the first syllable: IN-crease. The opposite, more deaths than births, is 'natural decrease'.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "net-migration",
+      "term": "net migration",
+      "pos": "noun",
+      "ipa": "/ˌnet maɪˈɡreɪʃn/",
+      "definition": "the number of people who move into a country minus the number who leave it",
+      "example": "Net migration was negative throughout the 1990s, meaning that more people left the island than arrived.",
+      "collocations": [
+        "net migration figures",
+        "positive net migration",
+        "net migration fell to"
+      ],
+      "band": 7,
+      "note": "A useful term in Task 1 when a chart shows arrivals and departures. 'Net' means what remains after one figure is taken from another.",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "population-pyramid",
+      "term": "population pyramid",
+      "pos": "noun",
+      "ipa": "/ˌpɒpjuˈleɪʃn ˌpɪrəmɪd/",
+      "definition": "a chart with horizontal bars that shows how many males and females there are in each age group of a population",
+      "example": "Country K's population pyramid for 2050 is projected to look more like a column, with almost as many people in their seventies as in their twenties.",
+      "collocations": [
+        "a population pyramid shows",
+        "a wide-based population pyramid",
+        "the shape of the population pyramid"
+      ],
+      "band": 7,
+      "note": "In Task 1, describe the shape: a wide base means many young people; a narrow base and wide top mean an ageing population.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "age-structure",
+      "term": "age structure",
+      "pos": "noun",
+      "ipa": "/ˈeɪdʒ ˌstrʌktʃə(r)/",
+      "definition": "the way a population is divided into age groups, and the share of people in each one",
+      "example": "The two countries have similar populations but very different age structures, which explains why one spends far more on pensions.",
+      "synonyms": [
+        "age profile"
+      ],
+      "collocations": [
+        "the age structure of the population",
+        "a young age structure",
+        "changes in age structure"
+      ],
+      "band": 8,
+      "note": "A precise alternative to 'how old people are' in reports. Use 'age profile' as a less technical variant.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "age-group",
+      "term": "age group",
+      "pos": "noun",
+      "ipa": "/ˈeɪdʒ ɡruːp/",
+      "definition": "people of a similar age, for example everyone aged between 25 and 34",
+      "example": "In the survey, the 25 to 34 age group was the most likely to move abroad, while those over 55 rarely relocated.",
+      "synonyms": [
+        "age bracket"
+      ],
+      "collocations": [
+        "the 18 to 24 age group",
+        "in every age group",
+        "the oldest age group"
+      ],
+      "band": 5,
+      "note": "In Task 1, write ranges as 'the 25 to 34 age group' or 'those aged 25 to 34'. Avoid 'the people of 25 to 34 years'.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "cohort",
+      "term": "cohort",
+      "pos": "noun",
+      "ipa": "/ˈkəʊhɔːt/",
+      "definition": "a group of people who share a characteristic, especially people born or starting something at the same time",
+      "example": "Each cohort of school leavers is smaller than the last, so universities are competing harder for students.",
+      "collocations": [
+        "a birth cohort",
+        "the same cohort",
+        "successive cohorts"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A formal word common in research and reports. It can take a singular or plural verb in British English.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "median-age",
+      "term": "median age",
+      "pos": "noun",
+      "ipa": "/ˌmiːdiən ˈeɪdʒ/",
+      "definition": "the age that divides a population into two equal halves, with half the people younger and half older",
+      "example": "Japan has one of the highest median ages in the world, while many countries in Africa have a median age below twenty.",
+      "collocations": [
+        "a median age of",
+        "the median age rose to",
+        "a low median age"
+      ],
+      "band": 8,
+      "note": "'Median' is the middle value, not the average (mean). It is the standard figure for comparing how old two populations are.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "sex-ratio",
+      "term": "sex ratio",
+      "pos": "noun",
+      "ipa": "/ˈseks ˌreɪʃiəʊ/",
+      "definition": "the number of males compared with the number of females in a population",
+      "example": "Because women generally live longer than men, the sex ratio among people over eighty is heavily weighted towards women.",
+      "synonyms": [
+        "gender ratio"
+      ],
+      "collocations": [
+        "a balanced sex ratio",
+        "a skewed sex ratio",
+        "the sex ratio at birth"
+      ],
+      "band": 8,
+      "note": "The standard technical term in demography. Usually expressed as the number of males per 100 females.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "per-head",
+      "term": "per head",
+      "pos": "phrase",
+      "ipa": "/pə ˈhed/",
+      "definition": "for each person",
+      "example": "Although the country's total spending on health is high, spending per head is lower than in its smaller neighbours.",
+      "synonyms": [
+        "per capita",
+        "per person"
+      ],
+      "collocations": [
+        "per head of population",
+        "income per head",
+        "cost per head"
+      ],
+      "band": 6,
+      "note": "A less formal alternative to 'per capita', useful for avoiding repetition in Task 1: 'consumption per head'.",
+      "tags": [
+        "measures"
+      ]
+    },
+    {
+      "id": "population-growth",
+      "term": "population growth",
+      "pos": "noun",
+      "ipa": "/ˌpɒpjuˈleɪʃn ɡrəʊθ/",
+      "definition": "an increase in the number of people living in a place",
+      "example": "Rapid population growth around the capital has put pressure on housing, water supplies and public transport.",
+      "collocations": [
+        "rapid population growth",
+        "slow down population growth",
+        "the rate of population growth"
+      ],
+      "band": 5,
+      "note": "Uncountable. 'A population growth' is wrong; say 'a rise in population' or 'population growth'.",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "id": "population-explosion",
+      "term": "population explosion",
+      "pos": "noun",
+      "ipa": "/ˌpɒpjuˈleɪʃn ɪkˌspləʊʒn/",
+      "definition": "a very fast and large increase in the number of people",
+      "example": "The world experienced a population explosion in the twentieth century, growing from fewer than two billion people to about six billion.",
+      "collocations": [
+        "a population explosion in",
+        "fears of a population explosion",
+        "the post-war population explosion"
+      ],
+      "band": 6,
+      "note": "Dramatic and slightly informal; in academic writing 'rapid population growth' is often safer.",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "id": "overpopulation",
+      "term": "overpopulation",
+      "pos": "noun",
+      "ipa": "/ˌəʊvəˌpɒpjuˈleɪʃn/",
+      "definition": "a situation in which there are too many people for the space, food or resources available",
+      "example": "Some argue that overpopulation is the main threat to the environment, but others say that high consumption in rich countries matters more.",
+      "collocations": [
+        "the problem of overpopulation",
+        "overpopulation in cities",
+        "concerns about overpopulation"
+      ],
+      "family": [
+        "overpopulated (adj)"
+      ],
+      "band": 6,
+      "note": "Written as one word. The adjective is 'overpopulated': 'an overpopulated region'.",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "id": "shrink",
+      "term": "shrink",
+      "pos": "verb",
+      "ipa": "/ʃrɪŋk/",
+      "definition": "to become smaller in size or number",
+      "example": "Without immigration, the workforce in many ageing countries would soon begin to shrink.",
+      "synonyms": [
+        "contract",
+        "decline"
+      ],
+      "antonyms": [
+        "expand"
+      ],
+      "collocations": [
+        "shrink rapidly",
+        "a shrinking population",
+        "shrink by 10%"
+      ],
+      "band": 6,
+      "note": "Irregular: shrink, shrank, shrunk. In Task 1, 'shrink by' gives the amount of change and 'shrink to' gives the final figure.",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "id": "swell",
+      "term": "swell",
+      "pos": "verb",
+      "ipa": "/swel/",
+      "definition": "to increase in number or size, especially more than usual",
+      "example": "The town's population swells from 20,000 to nearly 60,000 every summer as students and seasonal workers arrive.",
+      "synonyms": [
+        "grow",
+        "increase"
+      ],
+      "collocations": [
+        "swell to",
+        "swell the ranks of",
+        "swollen by tourists"
+      ],
+      "band": 7,
+      "note": "Irregular: swell, swelled, swollen (or swelled). Good for sudden or seasonal increases.",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "id": "tail-off",
+      "term": "tail off",
+      "pos": "phrasal verb",
+      "ipa": "/ˌteɪl ˈɒf/",
+      "definition": "to become gradually smaller or weaker until almost nothing is left",
+      "example": "Births rose sharply after the war and then tailed off during the 1960s.",
+      "synonyms": [
+        "taper off",
+        "fall away"
+      ],
+      "collocations": [
+        "gradually tail off",
+        "tail off towards the end of the period"
+      ],
+      "band": 7,
+      "note": "Intransitive, so it takes no object. It describes the end of a trend, which makes it useful in Task 1 line graphs.",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "id": "rebound",
+      "term": "rebound",
+      "pos": "verb",
+      "ipa": "/rɪˈbaʊnd/",
+      "definition": "to rise again after a fall",
+      "example": "After dropping to a record low in 2020, the number of births on the island rebounded slightly over the next two years.",
+      "synonyms": [
+        "recover",
+        "bounce back"
+      ],
+      "collocations": [
+        "rebound strongly",
+        "rebound to",
+        "rebound slightly"
+      ],
+      "family": [
+        "rebound (n)"
+      ],
+      "band": 7,
+      "note": "As a verb, stress the second syllable: re-BOUND. As a noun, stress the first: 'a REbound in births'.",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "id": "upsurge",
+      "term": "upsurge",
+      "pos": "noun",
+      "ipa": "/ˈʌpsɜːdʒ/",
+      "definition": "a sudden large increase in something",
+      "example": "The early 2000s saw an upsurge in the number of young people moving from the region's villages to the coast.",
+      "synonyms": [
+        "surge",
+        "rise"
+      ],
+      "collocations": [
+        "an upsurge in",
+        "a sudden upsurge",
+        "a sharp upsurge"
+      ],
+      "band": 8,
+      "note": "Always 'an upsurge in', and it suggests suddenness. It is a noun only.",
+      "tags": [
+        "trends"
+      ]
+    },
+    {
+      "id": "baby-boom",
+      "term": "baby boom",
+      "pos": "noun",
+      "ipa": "/ˈbeɪbi buːm/",
+      "definition": "a period when many more babies are born than usual",
+      "example": "The post-war baby boom in countries such as the United States and Britain means that a very large group of people is now retiring.",
+      "collocations": [
+        "the post-war baby boom",
+        "a baby boom in",
+        "experience a baby boom"
+      ],
+      "family": [
+        "baby boomer (n)"
+      ],
+      "band": 5,
+      "note": "People born in the baby boom after 1945 are often called 'baby boomers' or simply 'boomers'.",
+      "tags": [
+        "births"
+      ]
+    },
+    {
+      "id": "demographic-time-bomb",
+      "term": "demographic time bomb",
+      "pos": "noun",
+      "definition": "a situation in which the population is ageing so quickly that it will cause serious economic and social problems in the future",
+      "example": "Some economists describe the falling number of young workers as a demographic time bomb for the pension system.",
+      "collocations": [
+        "defuse a demographic time bomb",
+        "face a demographic time bomb"
+      ],
+      "band": 8,
+      "register": "informal",
+      "note": "A dramatic, journalistic phrase. In formal essays, use it once and explain it with specific consequences.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "demographic-dividend",
+      "term": "demographic dividend",
+      "pos": "noun",
+      "ipa": "/ˌdeməˌɡræfɪk ˈdɪvɪdend/",
+      "definition": "the economic benefit a country can gain when a large share of its population is of working age and has relatively few dependants",
+      "example": "Economists often link part of East Asia's rapid growth in the late twentieth century to a demographic dividend.",
+      "collocations": [
+        "reap a demographic dividend",
+        "benefit from a demographic dividend",
+        "the demographic dividend fades"
+      ],
+      "band": 8,
+      "note": "The benefit is not automatic: a country needs jobs, education and investment to turn a young workforce into growth.",
+      "tags": [
+        "policy"
+      ]
+    },
+    {
+      "id": "unevenly-distributed",
+      "term": "unevenly distributed",
+      "pos": "collocation",
+      "definition": "spread across an area or group in an unequal way, with much more in some parts than others",
+      "example": "The country's population is very unevenly distributed, with almost 70% living within fifty kilometres of the coast.",
+      "antonyms": [
+        "evenly distributed"
+      ],
+      "collocations": [
+        "highly unevenly distributed",
+        "unevenly distributed across the country"
+      ],
+      "band": 7,
+      "note": "Very useful for maps and pie charts in Task 1. The positive version is 'evenly distributed'.",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "populous",
+      "term": "populous",
+      "pos": "adjective",
+      "ipa": "/ˈpɒpjələs/",
+      "definition": "having a large population",
+      "example": "According to UN estimates, India overtook China as the world's most populous country in 2023.",
+      "collocations": [
+        "the most populous country",
+        "a populous region",
+        "the second most populous"
+      ],
+      "band": 7,
+      "note": "Do not confuse it with 'popular'. It is often used in the superlative: 'the most populous'.",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "sparsely-populated",
+      "term": "sparsely populated",
+      "pos": "adjective",
+      "ipa": "/ˌspɑːsli ˈpɒpjuleɪtɪd/",
+      "definition": "having very few people living there for the size of the area",
+      "example": "In sparsely populated areas, it can be very expensive to provide every village with a doctor and a bus service.",
+      "antonyms": [
+        "densely populated"
+      ],
+      "collocations": [
+        "a sparsely populated region",
+        "sparsely populated areas",
+        "remain sparsely populated"
+      ],
+      "band": 7,
+      "note": "The opposite is 'densely populated'. You can also say 'thinly populated' with the same meaning.",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "megacity",
+      "term": "megacity",
+      "pos": "noun",
+      "ipa": "/ˈmeɡəsɪti/",
+      "definition": "a very large city, usually defined as one with more than ten million people",
+      "example": "Tokyo, Delhi and Shanghai are among the world's largest megacities, and each faces serious pressure on housing and transport.",
+      "synonyms": [
+        "metropolis"
+      ],
+      "collocations": [
+        "the growth of megacities",
+        "a sprawling megacity",
+        "Asian megacities"
+      ],
+      "band": 7,
+      "note": "Written as one word. Use it in essays on urban growth; 'metropolis' is a more general word for any large city.",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "conurbation",
+      "term": "conurbation",
+      "pos": "noun",
+      "ipa": "/ˌkɒnɜːˈbeɪʃn/",
+      "definition": "a large urban area formed when several towns and cities grow until they join together",
+      "example": "What began as five separate mining towns has merged into a single conurbation of over two million people.",
+      "collocations": [
+        "a large conurbation",
+        "part of the conurbation",
+        "the conurbation around"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A formal geography term, popular in British English. Stress the third syllable: con-ur-BA-tion.",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "city-dweller",
+      "term": "city dweller",
+      "pos": "noun",
+      "ipa": "/ˈsɪti dwelə(r)/",
+      "definition": "a person who lives in a city",
+      "example": "Since 2007 city dwellers have made up more than half of the world's population, according to UN estimates.",
+      "synonyms": [
+        "urban resident",
+        "urbanite"
+      ],
+      "collocations": [
+        "the average city dweller",
+        "young city dwellers",
+        "most city dwellers"
+      ],
+      "band": 7,
+      "note": "'Dweller' is usually combined with a place: 'city dwellers', 'forest dwellers'. It is more formal than 'people who live in cities'.",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "ghost-town",
+      "term": "ghost town",
+      "pos": "noun",
+      "ipa": "/ˈɡəʊst taʊn/",
+      "definition": "a town that most or all of its people have left",
+      "example": "When the mine closed, younger families moved away and the once busy town gradually became a ghost town.",
+      "collocations": [
+        "become a ghost town",
+        "turn into a ghost town",
+        "a virtual ghost town"
+      ],
+      "band": 6,
+      "note": "Informally, people also use it for a place that is temporarily empty: 'the city centre is a ghost town on Sundays'.",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "teeming",
+      "term": "teeming",
+      "pos": "adjective",
+      "ipa": "/ˈtiːmɪŋ/",
+      "definition": "full of people or animals moving around",
+      "example": "The once quiet fishing village is now teeming with visitors and new residents for much of the year.",
+      "synonyms": [
+        "crowded",
+        "swarming"
+      ],
+      "collocations": [
+        "teeming with people",
+        "teeming streets",
+        "a teeming city"
+      ],
+      "band": 8,
+      "note": "Usually 'teeming with'. It is descriptive and lively, better suited to Speaking or narrative writing than to a Task 1 report.",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "economic-migrant",
+      "term": "economic migrant",
+      "pos": "noun",
+      "ipa": "/ˌiːkəˌnɒmɪk ˈmaɪɡrənt/",
+      "definition": "a person who moves to another country or region mainly to find work or a better income",
+      "example": "Many economic migrants send part of their wages home, which can be a lifeline for families in poorer regions.",
+      "collocations": [
+        "attract economic migrants",
+        "recruit economic migrants",
+        "skilled economic migrants"
+      ],
+      "band": 7,
+      "note": "Different from a 'refugee', who flees danger or persecution. Use the terms accurately and neutrally in essays.",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "push-factor",
+      "term": "push factor",
+      "pos": "noun",
+      "ipa": "/ˈpʊʃ fæktə(r)/",
+      "definition": "a problem in a place, such as unemployment or conflict, that makes people want to leave it",
+      "example": "Lack of jobs is the main push factor driving young people out of the region, while higher wages in the capital act as a strong pull.",
+      "antonyms": [
+        "pull factor"
+      ],
+      "collocations": [
+        "a key push factor",
+        "push and pull factors",
+        "push factors such as"
+      ],
+      "band": 7,
+      "note": "Pair it with 'pull factor', something that attracts people to a new place, such as better schools or wages. Together they structure migration essays well.",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "exodus",
+      "term": "exodus",
+      "pos": "noun",
+      "ipa": "/ˈeksədəs/",
+      "definition": "a situation in which a large number of people leave a place at the same time",
+      "example": "The closure of the factory triggered an exodus of skilled workers to the larger cities.",
+      "collocations": [
+        "a mass exodus",
+        "an exodus of",
+        "a rural exodus"
+      ],
+      "band": 8,
+      "note": "Countable and singular in use: 'an exodus of doctors', 'a mass exodus'. Stress the first syllable.",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "outflow",
+      "term": "outflow",
+      "pos": "noun",
+      "ipa": "/ˈaʊtfləʊ/",
+      "definition": "the movement of people or money out of a place",
+      "example": "The steady outflow of graduates has left the region with too few engineers and teachers.",
+      "antonyms": [
+        "inflow"
+      ],
+      "collocations": [
+        "an outflow of",
+        "a net outflow",
+        "a steady outflow"
+      ],
+      "band": 7,
+      "note": "The opposite is 'inflow' or 'influx'. A 'net outflow' means more people left than arrived.",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "newcomer",
+      "term": "newcomer",
+      "pos": "noun",
+      "ipa": "/ˈnjuːkʌmə(r)/",
+      "definition": "a person who has recently arrived in a place or joined a group",
+      "example": "Language classes and local mentors can help newcomers find work and feel part of the community more quickly.",
+      "synonyms": [
+        "new arrival"
+      ],
+      "collocations": [
+        "help newcomers settle",
+        "a newcomer to",
+        "welcome newcomers"
+      ],
+      "band": 6,
+      "note": "Use 'to' with the place or activity: 'a newcomer to the city', 'a newcomer to politics'. It is neutral and friendly in tone.",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "foreign-born",
+      "term": "foreign-born",
+      "pos": "adjective",
+      "ipa": "/ˌfɒrən ˈbɔːn/",
+      "definition": "born in another country",
+      "example": "In 2020 roughly one in five residents of City C was foreign-born, compared with one in twenty in 1980.",
+      "antonyms": [
+        "native-born"
+      ],
+      "collocations": [
+        "the foreign-born population",
+        "foreign-born residents",
+        "foreign-born workers"
+      ],
+      "band": 7,
+      "note": "A neutral, statistical term often used in Task 1 and in reports. The opposite is 'native-born'.",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "second-generation",
+      "term": "second-generation",
+      "pos": "adjective",
+      "ipa": "/ˌsekənd ˌdʒenəˈreɪʃn/",
+      "definition": "born in a country to parents who moved there from another country",
+      "example": "Second-generation immigrants often speak the local language fluently while still using their parents' language at home.",
+      "collocations": [
+        "second-generation immigrants",
+        "second-generation migrants",
+        "second-generation families"
+      ],
+      "band": 7,
+      "note": "Use a hyphen before a noun ('second-generation immigrants') but not after a verb ('they are the second generation').",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "homeland",
+      "term": "homeland",
+      "pos": "noun",
+      "ipa": "/ˈhəʊmlænd/",
+      "definition": "the country where a person or their family was born or comes from",
+      "example": "Migrants often dream of returning to their homeland when they retire, although many end up staying where they have built their lives.",
+      "synonyms": [
+        "country of origin",
+        "native land"
+      ],
+      "collocations": [
+        "return to their homeland",
+        "leave their homeland",
+        "a sense of their homeland"
+      ],
+      "band": 6,
+      "note": "Emotional in tone. In neutral reports, 'country of origin' is often preferred.",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "xenophobia",
+      "term": "xenophobia",
+      "pos": "noun",
+      "ipa": "/ˌzenəˈfəʊbiə/",
+      "definition": "a strong dislike or fear of people from other countries",
+      "example": "Clear information about why people migrate can help to reduce xenophobia, which often grows from rumours rather than facts.",
+      "collocations": [
+        "combat xenophobia",
+        "rising xenophobia",
+        "xenophobia towards migrants"
+      ],
+      "family": [
+        "xenophobic (adj)"
+      ],
+      "band": 8,
+      "note": "The 'x' is pronounced /z/. The adjective is 'xenophobic'. Use it with care in essays: it describes attitudes, not policies.",
+      "tags": [
+        "migration"
+      ]
+    },
+    {
+      "id": "quota",
+      "term": "quota",
+      "pos": "noun",
+      "ipa": "/ˈkwəʊtə/",
+      "definition": "a fixed limit on the number of people or things that are allowed",
+      "example": "Some countries set annual quotas for skilled workers in sectors where there are not enough local applicants.",
+      "collocations": [
+        "set a quota",
+        "an annual quota",
+        "impose a quota on",
+        "quotas for"
+      ],
+      "band": 7,
+      "note": "Pronounced KWOH-ta. Common in essays on immigration policy and on fishing or trade limits.",
+      "tags": [
+        "policy"
+      ]
+    },
+    {
+      "id": "labour-shortage",
+      "term": "labour shortage",
+      "pos": "noun",
+      "ipa": "/ˈleɪbə ˌʃɔːtɪdʒ/",
+      "definition": "a situation in which there are not enough workers to fill the available jobs",
+      "example": "An ageing population can lead to labour shortages in care homes and hospitals just when demand for them is rising.",
+      "synonyms": [
+        "shortage of workers"
+      ],
+      "collocations": [
+        "a severe labour shortage",
+        "ease labour shortages",
+        "a labour shortage in"
+      ],
+      "band": 7,
+      "note": "British spelling: 'labour'. You can also say 'a shortage of workers' or 'a skills shortage' for particular jobs.",
+      "tags": [
+        "policy"
+      ]
+    },
+    {
+      "id": "workforce",
+      "term": "workforce",
+      "pos": "noun",
+      "ipa": "/ˈwɜːkfɔːs/",
+      "definition": "all the people who work in a country, region or company, or who are available to work",
+      "example": "Women's rising participation in the workforce is one reason why many couples are having children later.",
+      "synonyms": [
+        "labour force"
+      ],
+      "collocations": [
+        "the national workforce",
+        "enter the workforce",
+        "a shrinking workforce",
+        "an ageing workforce"
+      ],
+      "band": 6,
+      "note": "One word. It can take a singular or plural verb in British English, but a singular verb is safer in writing.",
+      "tags": [
+        "policy"
+      ]
+    },
+    {
+      "id": "tax-base",
+      "term": "tax base",
+      "pos": "noun",
+      "ipa": "/ˈtæks beɪs/",
+      "definition": "the total amount of income, property and spending that a government can tax",
+      "example": "With fewer people of working age, the tax base is shrinking just as spending on pensions grows.",
+      "collocations": [
+        "a shrinking tax base",
+        "broaden the tax base",
+        "erode the tax base"
+      ],
+      "band": 8,
+      "note": "A precise term for population essays: an ageing society means a narrower tax base to pay for public services.",
+      "tags": [
+        "policy"
+      ]
+    },
+    {
+      "id": "working-age-population",
+      "term": "working-age population",
+      "pos": "noun",
+      "definition": "the people in a country who are old enough and young enough to work, usually those aged 15 to 64",
+      "example": "Country D's working-age population is expected to fall by a quarter by 2060, according to the government's own projections.",
+      "collocations": [
+        "a shrinking working-age population",
+        "the share of the working-age population"
+      ],
+      "band": 7,
+      "note": "Note the hyphen in 'working-age'. In Task 1 you can also say 'people of working age'.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "the-over-65s",
+      "term": "the over-65s",
+      "pos": "noun",
+      "definition": "people aged sixty-five or over",
+      "example": "In Country F, the over-65s are projected to make up almost a third of the population by 2040.",
+      "collocations": [
+        "the over-65s account for",
+        "among the over-65s",
+        "the proportion of over-65s"
+      ],
+      "band": 6,
+      "note": "A compact way to refer to an age group in Task 1. It takes a plural verb. 'The under-18s' and 'the over-80s' work the same way.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "senior-citizen",
+      "term": "senior citizen",
+      "pos": "noun",
+      "ipa": "/ˌsiːniə ˈsɪtɪzn/",
+      "definition": "an older person, especially one who has retired",
+      "example": "Free bus passes allow many senior citizens to stay active and visit friends without depending on a car.",
+      "synonyms": [
+        "older person",
+        "pensioner"
+      ],
+      "collocations": [
+        "discounts for senior citizens",
+        "a senior citizens' centre",
+        "a senior citizen's bus pass"
+      ],
+      "band": 5,
+      "note": "A polite, neutral term. 'Older people' is also widely used and often preferred today; avoid 'the old' in essays.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "middle-aged",
+      "term": "middle-aged",
+      "pos": "adjective",
+      "ipa": "/ˌmɪdl ˈeɪdʒd/",
+      "definition": "neither young nor old, usually between about 45 and 65 years old",
+      "example": "Middle-aged workers who lose their jobs often find it harder than younger people to retrain.",
+      "collocations": [
+        "middle-aged adults",
+        "middle-aged parents",
+        "in middle age"
+      ],
+      "family": [
+        "middle age (n)"
+      ],
+      "band": 5,
+      "note": "The noun is 'middle age': 'in middle age'. The adjective ends in '-aged', with a final 'd'.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "centenarian",
+      "term": "centenarian",
+      "pos": "noun",
+      "ipa": "/ˌsentɪˈneəriən/",
+      "definition": "a person who is 100 years old or older",
+      "example": "As medical care improves, the number of centenarians is expected to rise sharply in many developed countries.",
+      "collocations": [
+        "the number of centenarians",
+        "a growing number of centenarians",
+        "become a centenarian"
+      ],
+      "band": 8,
+      "note": "From 'century'. Stress: cen-te-NAIR-ian. A strong, precise word in essays on longevity.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "age-related",
+      "term": "age-related",
+      "pos": "adjective",
+      "ipa": "/ˌeɪdʒ rɪˈleɪtɪd/",
+      "definition": "caused by or connected with getting older",
+      "example": "As the population ages, the demand for treatment of age-related conditions such as dementia and poor eyesight will increase.",
+      "collocations": [
+        "age-related illnesses",
+        "age-related decline",
+        "age-related conditions"
+      ],
+      "band": 7,
+      "note": "Write it with a hyphen before a noun. It is more precise than 'illnesses of old people'.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "outlive",
+      "term": "outlive",
+      "pos": "verb",
+      "ipa": "/ˌaʊtˈlɪv/",
+      "definition": "to live longer than another person or than something else lasts",
+      "example": "In almost every country, women outlive men by several years on average, so many older women spend their final years living alone.",
+      "collocations": [
+        "outlive their partners",
+        "outlive their savings",
+        "outlive their usefulness"
+      ],
+      "band": 7,
+      "note": "Transitive: you outlive someone or something. 'Outlive your savings' is a natural phrase for pension discussions.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "youthful",
+      "term": "youthful",
+      "pos": "adjective",
+      "ipa": "/ˈjuːθfl/",
+      "definition": "having a large proportion of young people; also, young or seeming young",
+      "example": "Countries with a youthful population need to create millions of new jobs each year to keep unemployment down.",
+      "collocations": [
+        "a youthful population",
+        "a youthful workforce",
+        "youthful energy"
+      ],
+      "band": 6,
+      "note": "When describing a population it simply means young; when describing a person it often means looking or acting younger than they are.",
+      "tags": [
+        "ageing"
+      ]
+    },
+    {
+      "id": "give-birth",
+      "term": "give birth",
+      "pos": "phrase",
+      "ipa": "/ˌɡɪv ˈbɜːθ/",
+      "definition": "to produce a baby from the body",
+      "example": "The average age at which women give birth for the first time has risen to over thirty in several wealthy countries.",
+      "collocations": [
+        "give birth to",
+        "give birth at home",
+        "give birth for the first time"
+      ],
+      "band": 5,
+      "note": "Use 'to' before the baby: 'she gave birth to twins'. Do not say 'born a baby'.",
+      "tags": [
+        "births"
+      ]
+    },
+    {
+      "id": "offspring",
+      "term": "offspring",
+      "pos": "noun",
+      "ipa": "/ˈɒfsprɪŋ/",
+      "definition": "a person's children, or an animal's young",
+      "example": "Parents in smaller families can often invest more time and money in each of their offspring.",
+      "synonyms": [
+        "children",
+        "young"
+      ],
+      "collocations": [
+        "their offspring",
+        "produce offspring",
+        "healthy offspring"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "The plural is also 'offspring' (never 'offsprings'). It is fairly formal, or humorous in conversation.",
+      "tags": [
+        "births"
+      ]
+    },
+    {
+      "id": "family-planning",
+      "term": "family planning",
+      "pos": "noun",
+      "ipa": "/ˌfæməli ˈplænɪŋ/",
+      "definition": "the practice of deciding how many children to have and when to have them, often with medical advice",
+      "example": "Access to education and family planning has allowed women in many countries to choose smaller families.",
+      "collocations": [
+        "family planning services",
+        "access to family planning",
+        "family planning clinics"
+      ],
+      "band": 6,
+      "note": "Uncountable. It is the neutral, standard term in health and development essays.",
+      "tags": [
+        "births"
+      ]
+    },
+    {
+      "id": "parenthood",
+      "term": "parenthood",
+      "pos": "noun",
+      "ipa": "/ˈpeərənthʊd/",
+      "definition": "the state of being a parent and the responsibilities that come with it",
+      "example": "Many couples delay parenthood until they have a secure job and an affordable home.",
+      "collocations": [
+        "delay parenthood",
+        "the costs of parenthood",
+        "prepare for parenthood"
+      ],
+      "band": 7,
+      "note": "Compare 'parenting', which is the activity of bringing up children. 'Parenthood' is the role or stage of life.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "child-rearing",
+      "term": "child-rearing",
+      "pos": "noun",
+      "ipa": "/ˈtʃaɪld rɪərɪŋ/",
+      "definition": "the process of looking after and bringing up children",
+      "example": "When the costs of child-rearing rise faster than wages, many young couples decide to have fewer children.",
+      "synonyms": [
+        "upbringing",
+        "childcare"
+      ],
+      "collocations": [
+        "the cost of child-rearing",
+        "share child-rearing",
+        "child-rearing responsibilities"
+      ],
+      "band": 7,
+      "note": "Slightly formal; in conversation 'bringing up children' is more natural. Often written with a hyphen.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "childless",
+      "term": "childless",
+      "pos": "adjective",
+      "ipa": "/ˈtʃaɪldləs/",
+      "definition": "having no children",
+      "example": "The proportion of women who remain childless has risen in several countries, partly through choice and partly because of cost.",
+      "synonyms": [
+        "child-free"
+      ],
+      "collocations": [
+        "remain childless",
+        "childless couples",
+        "voluntarily childless"
+      ],
+      "band": 6,
+      "note": "Neutral in reports. When the choice is deliberate, some writers prefer 'child-free'.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "later-in-life",
+      "term": "later in life",
+      "pos": "phrase",
+      "definition": "at an older age than is usual or than happened in the past",
+      "example": "People are marrying and having children later in life, which is one reason why families are getting smaller.",
+      "collocations": [
+        "marry later in life",
+        "start a career later in life",
+        "much later in life"
+      ],
+      "band": 6,
+      "note": "A natural phrase for Speaking and Writing. The opposite is 'early in life' or 'at a young age'.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "family-size",
+      "term": "family size",
+      "pos": "noun",
+      "ipa": "/ˈfæməli saɪz/",
+      "definition": "the number of children in a family",
+      "example": "Average family size in Country E fell from five children in 1970 to just under two by 2015.",
+      "collocations": [
+        "average family size",
+        "a decline in family size",
+        "ideal family size"
+      ],
+      "band": 5,
+      "note": "Uncountable in general statements: 'family size has fallen'. In Task 1, pair it with a figure.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "single-person-household",
+      "term": "single-person household",
+      "pos": "noun",
+      "definition": "a home in which only one person lives",
+      "example": "In City G, single-person households made up 15% of all homes in 1980 but almost a third by 2020.",
+      "synonyms": [
+        "one-person household"
+      ],
+      "collocations": [
+        "the rise of single-person households",
+        "the number of single-person households"
+      ],
+      "band": 7,
+      "note": "Common in Task 1 charts on housing and living arrangements. 'One-person household' means the same.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "marriage-rate",
+      "term": "marriage rate",
+      "pos": "noun",
+      "ipa": "/ˈmærɪdʒ reɪt/",
+      "definition": "the number of marriages in a year for every 1,000 people in a population",
+      "example": "In Country H, the marriage rate halved between 1970 and 2010, while the proportion of couples living together without marrying rose steeply.",
+      "collocations": [
+        "a falling marriage rate",
+        "the marriage rate dropped to",
+        "the divorce and marriage rates"
+      ],
+      "band": 6,
+      "note": "Like the birth rate, it is usually given per 1,000 people; include the unit in Task 1.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "parental-leave",
+      "term": "parental leave",
+      "pos": "noun",
+      "ipa": "/pəˌrentl ˈliːv/",
+      "definition": "time off work that a mother or father can take to look after a new baby or young child",
+      "example": "Generous parental leave for both mothers and fathers may encourage couples to have the children they say they want.",
+      "collocations": [
+        "paid parental leave",
+        "take parental leave",
+        "extend parental leave"
+      ],
+      "band": 7,
+      "note": "Uncountable: 'a parental leave' is wrong. 'Maternity leave' is for mothers and 'paternity leave' for fathers.",
+      "tags": [
+        "policy"
+      ]
+    },
+    {
+      "id": "family-friendly-policies",
+      "term": "family-friendly policies",
+      "pos": "noun",
+      "definition": "government or company rules that make it easier for people to combine work with raising children",
+      "example": "Family-friendly policies such as affordable childcare and flexible hours are often proposed as a way to raise the birth rate.",
+      "collocations": [
+        "introduce family-friendly policies",
+        "family-friendly policies such as"
+      ],
+      "band": 7,
+      "note": "'Family-friendly' also describes places and events suitable for children: 'a family-friendly restaurant'.",
+      "tags": [
+        "policy"
+      ]
+    },
+    {
+      "id": "population-control",
+      "term": "population control",
+      "pos": "noun",
+      "definition": "measures intended to limit how quickly a population grows",
+      "example": "Critics argue that strict population control can violate personal freedom, and that education is a fairer way to slow growth.",
+      "collocations": [
+        "methods of population control",
+        "population control measures",
+        "strict population control"
+      ],
+      "band": 7,
+      "note": "A sensitive topic: in essays, discuss it in general terms and weigh individual rights against national aims.",
+      "tags": [
+        "policy"
+      ]
+    },
+    {
+      "id": "skewed",
+      "term": "skewed",
+      "pos": "adjective",
+      "ipa": "/skjuːd/",
+      "definition": "not balanced or normal, because there are too many of one type",
+      "example": "In some mining towns the population is heavily skewed towards young men, which creates its own social problems.",
+      "synonyms": [
+        "unbalanced",
+        "lopsided"
+      ],
+      "collocations": [
+        "heavily skewed",
+        "skewed towards",
+        "a skewed sex ratio"
+      ],
+      "band": 7,
+      "note": "Use 'towards' to show where the imbalance lies. It can also describe data or opinions that give a false picture.",
+      "tags": [
+        "distribution"
+      ]
+    }
+  ]
+}

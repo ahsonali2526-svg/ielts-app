@@ -1,0 +1,272 @@
+{
+  "kind": "listening",
+  "id": "ls-t22-p1",
+  "test": 22,
+  "part": 1,
+  "title": "Joining a shared community allotment",
+  "blurb": "A man tired of waiting for a council plot phones a community allotment where members grow food together, and finds out about fees, sessions and how to get started.",
+  "topic": "lifestyle",
+  "scenario": "You will hear a man phoning the coordinator of a community allotment, where local people grow vegetables together, to ask about joining.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hollie",
+      "role": "Coordinator of Tanyard Lane Community Allotment",
+      "gender": "female",
+      "accent": "australian"
+    },
+    {
+      "id": "B",
+      "name": "Samir",
+      "role": "Local resident who wants to join",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, Tanyard Lane Community Allotment, Hollie speaking."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hi. I'm ringing about joining the allotment. I've been on the council's waiting list for a plot of my own for nearly two years now, and I've more or less given up."
+    },
+    {
+      "speaker": "A",
+      "text": "You're not the only one, believe me. Well, we work a bit differently from the council plots. Nobody here has their own patch. All the members grow everything together on one big site, and then we share out whatever we harvest. Is that the kind of thing you're after?"
+    },
+    {
+      "speaker": "B",
+      "text": "Actually, I think that would suit us better. I'm not sure I'd have the time to look after a whole plot on my own."
+    },
+    {
+      "speaker": "A",
+      "text": "That's what a lot of people tell us. Let me take a few details, and then I'll explain how it all works. Could I have your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it's Samir Haddad."
+    },
+    {
+      "speaker": "A",
+      "text": "And is that H-A-D-A-D?"
+    },
+    {
+      "speaker": "B",
+      "text": "Nearly. There are two Ds in the middle. So it's H-A-D-D-A-D."
+    },
+    {
+      "speaker": "A",
+      "text": "H-A-D-D-A-D. Lovely. And how did you hear about us, Samir? We like to know whether our posters are doing any good."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I did see a poster in the library, but I didn't really take it in. It was my neighbour who told me about you, in the end. She's been a member for a couple of years, and she keeps bringing us courgettes."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds about right. We always grow far too many courgettes. Now, are you thinking of joining on your own, or with other people?"
+    },
+    {
+      "speaker": "B",
+      "text": "My wife's keen, and so is our daughter, who's nine. So the three of us."
+    },
+    {
+      "speaker": "A",
+      "text": "In that case, the best option would be a household membership. We also have an individual membership and a cheaper student rate, but with a household membership, anyone who lives at your address can come along."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. And how much is that?"
+    },
+    {
+      "speaker": "A",
+      "text": "For a household, it's fifty-five pounds a year. Oh, hang on, sorry, I'm looking at last year's leaflet. The committee put all the fees up at the last meeting, so it's sixty now."
+    },
+    {
+      "speaker": "B",
+      "text": "Sixty pounds. That still seems very reasonable."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, the fee only covers things like water and insurance. What really keeps the place going is the members' time, so we ask every household to put in at least ten hours a month."
+    },
+    {
+      "speaker": "B",
+      "text": "Is that ten hours each, or between all of us?"
+    },
+    {
+      "speaker": "A",
+      "text": "Between you. So if the three of you came to one of the longer sessions together, that would cover a good chunk of it."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. And when are the sessions?"
+    },
+    {
+      "speaker": "A",
+      "text": "There's a short one on Wednesday evenings, from six until eight, but most people come on Saturdays. That's our main session, when we do all the heavy jobs like digging and moving compost."
+    },
+    {
+      "speaker": "B",
+      "text": "Saturdays would be much better for us. What time does that start?"
+    },
+    {
+      "speaker": "A",
+      "text": "We start at 9:30 and finish at about one. The only thing is, on your very first Saturday, we ask new members to get there at nine, so that someone can show you round before everyone gets busy."
+    },
+    {
+      "speaker": "B",
+      "text": "Fine. Do we need to bring any tools?"
+    },
+    {
+      "speaker": "A",
+      "text": "No, we've got plenty of spades and forks, and wheelbarrows and so on. But you'll each need your own gloves. We used to keep a box of them in the shed, but they never fitted anybody, and they kept disappearing."
+    },
+    {
+      "speaker": "B",
+      "text": "Gloves, right. My daughter will be thrilled. Can I ask what happens to all the food? There must be quite a lot in the summer."
+    },
+    {
+      "speaker": "A",
+      "text": "There is. At the end of each Saturday session, everything's shared out according to how many people there are in each household. Then whatever's left over, we sell on a stall at the Sunday market in the square. We don't make a fortune, but it pays for all our seeds for the following year."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a nice idea. So, how do we get started?"
+    },
+    {
+      "speaker": "A",
+      "text": "Once you've filled in the form on our website, you can come along the following Saturday. At nine o'clock the main gate on Tanyard Lane will still be locked, so walk round to the side gate on Mill Street and meet me at the shed. It's the big green one in the middle. You can't miss it."
+    },
+    {
+      "speaker": "B",
+      "text": "The shed, OK. And is there anywhere to park? With the three of us, we'll probably drive."
+    },
+    {
+      "speaker": "A",
+      "text": "Please don't park on Tanyard Lane itself, because the people who live there get very annoyed. And the car park at the Red Lion is for pub customers only. They're quite strict about it. But the church on the corner lets us use its car park on Saturday mornings, so that's the place to go."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant. I'll fill in the form tonight, then. Thanks so much, Hollie."
+    },
+    {
+      "speaker": "A",
+      "text": "You're welcome, Samir. See you soon."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Tanyard Lane Community Allotment: New Member Enquiry",
+        "text": "# Applicant\nName: Samir [[1]]\nFound out about the scheme from: his [[2]]\nNumber of people joining: 3\n# Membership\nType of membership: [[3]]\nAnnual fee: £[[4]]\nMinimum time to give: [[5]] hours per month (shared)\nUsual Saturday start time: [[6]] (session ends at about 1 pm)"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Haddad"
+          ],
+          "explanation": "Hollie suggests a spelling with one D in the middle, but Samir corrects her: 'There are two Ds in the middle', and spells it H-A-D-D-A-D. Hollie then repeats the correct version.",
+          "evidence": "There are two Ds in the middle. So it's H-A-D-D-A-D."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "neighbour",
+            "neighbor"
+          ],
+          "explanation": "Samir saw a poster in the library but 'didn't really take it in'. The person who actually told him about the allotment was his neighbour, so 'poster' is the trap.",
+          "evidence": "It was my neighbour who told me about you, in the end."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "household"
+          ],
+          "explanation": "Samir is joining with his wife and daughter, so Hollie recommends 'a household membership'. Individual membership and the student rate are mentioned only as other options.",
+          "evidence": "In that case, the best option would be a household membership."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "60",
+            "sixty"
+          ],
+          "explanation": "Hollie first reads fifty-five pounds from last year's leaflet, then corrects herself because the fees have gone up: 'it's sixty now'. Samir repeats 'Sixty pounds'.",
+          "evidence": "The committee put all the fees up at the last meeting, so it's sixty now."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "10",
+            "ten"
+          ],
+          "explanation": "Each household must 'put in at least ten hours a month', and Hollie confirms it is shared ('Between you'). 'Minimum time to give' paraphrases 'at least ... put in'.",
+          "evidence": "so we ask every household to put in at least ten hours a month"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "9:30",
+            "9.30"
+          ],
+          "explanation": "The Saturday session normally starts at 9:30 and finishes at about one, so the usual start time is 9:30. Nine o'clock is the trap: it is only the arrival time for a new member's very first Saturday, not the regular start of the session.",
+          "evidence": "We start at 9:30 and finish at about one."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Information for new members",
+        "text": "- Tools are provided, but each member must bring [[7]]\n- Produce is divided between households after each Saturday session\n- Surplus is sold at a Sunday [[8]] to pay for seeds\n- First visit: use the side gate on Mill Street and meet at the [[9]]\n- Parking: use the car park belonging to the [[10]]"
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "gloves"
+          ],
+          "explanation": "Spades, forks and wheelbarrows are provided, but members 'need your own gloves'. The allotment used to keep a box of gloves in the shed, but they never fitted anybody, so members now bring their own.",
+          "evidence": "But you'll each need your own gloves."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "market"
+          ],
+          "explanation": "Food left over after sharing is sold 'on a stall at the Sunday market in the square', and the money pays for next year's seeds. 'Surplus' paraphrases 'whatever's left over'.",
+          "evidence": "we sell on a stall at the Sunday market in the square"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "shed"
+          ],
+          "explanation": "The main gate will still be locked, so new members go round to the side gate and 'meet me at the shed', the big green one in the middle. The gate is where they enter, not where they meet.",
+          "evidence": "walk round to the side gate on Mill Street and meet me at the shed"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "church"
+          ],
+          "explanation": "Members should not park on Tanyard Lane, and the Red Lion car park is for pub customers only. 'The church on the corner lets us use its car park', so the answer is church.",
+          "evidence": "But the church on the corner lets us use its car park on Saturday mornings"
+        }
+      ]
+    }
+  ]
+}

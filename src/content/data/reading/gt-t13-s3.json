@@ -1,0 +1,276 @@
+{
+  "kind": "reading",
+  "id": "gt-t13-s3",
+  "module": "general",
+  "test": 13,
+  "part": 3,
+  "title": "Hoops and Staves: The Cooper's Craft",
+  "blurb": "How coopers turn oak into barrels that hold liquid without glue or nails, and why one cask can mature two different drinks on two continents.",
+  "topic": "culture",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Hoops and Staves: The Cooper's Craft",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Walk into the warehouse of almost any whisky distillery and you will see wooden casks stacked in long rows, slowly maturing the spirit inside them. Every one of those casks was made, and has probably been repaired more than once, by a cooper. A well-made barrel can hold liquid for many years without leaking, yet it is put together without a drop of glue or a single nail. What keeps it watertight is the shape of its parts, the pressure of its metal hoops and the skill of the person who made it."
+        },
+        {
+          "label": "B",
+          "text": "Wooden casks were already in use in parts of Europe around two thousand years ago. Over the following centuries they gradually took the place of the clay jars, known as amphorae, in which the Romans had carried wine and olive oil. Casks had two clear advantages over these jars: they were far less likely to break, and even a large, full cask could be moved by one person, who simply rolled it along the ground. For centuries afterwards, barrels carried almost everything that needed to be moved in bulk, from beer to salted fish and gunpowder."
+        },
+        {
+          "label": "C",
+          "text": "Over time the trade divided into three branches. Wet, or 'tight', coopers made casks for liquids, which had to be perfectly sealed. Dry, or 'slack', coopers made containers for goods such as flour, fruit and nails, where a small gap between two pieces of wood did not matter. White coopers produced buckets, washtubs and butter churns for farms and households."
+        },
+        {
+          "label": "D",
+          "text": "For casks that will hold drinks, the cooper's wood is almost always oak. Oak is strong, and when it is heated it can be bent into a curve without cracking. In white oak, the tiny tubes that carried water up through the living tree later become blocked, so liquid cannot easily pass through the wood. Before it is used, the timber is left outdoors to season, often for two years or more. Rain also washes out some of the bitter-tasting substances that would otherwise spoil the drink."
+        },
+        {
+          "label": "E",
+          "text": "Each piece of wood, called a stave, is then shaped by hand. It is made narrower at both ends than in the middle, its inner face is hollowed slightly, and each long edge is cut at an angle so that it will sit tightly against its neighbours. Coopers have traditionally shaped these edges on a jointer, a very long plane that is fixed upside down, so that the stave is pushed along the blade rather than the tool being moved. When enough staves are ready, the cooper stands them upright in a circle inside an iron hoop, a stage known as 'raising'. The staves are now held together at one end only, while at the other they spread outwards like the petals of an open flower."
+        },
+        {
+          "label": "F",
+          "text": "To pull the open end together, the wood must be made flexible. Traditionally, a small fire of oak offcuts is lit inside the barrel while the staves are kept damp, and as they soften, a rope or a steel cable is tightened around them until a second hoop can be slipped into place. Many cooperages now use steam for this stage instead. The heat does more than bend the wood, however. By toasting the inside gently, or by charring it with open flames, the cooper changes the flavour of whatever will later be stored in the barrel. Toasting brings out sweet notes such as vanilla, while charring also gives a spirit much of its colour."
+        },
+        {
+          "label": "G",
+          "text": "In the United States, the law requires bourbon to be matured in new charred oak containers, so a barrel can be used to mature bourbon only once. Rather than being wasted, large numbers of used bourbon barrels are shipped abroad every year, many of them to Scotland, where whisky must spend at least three years in oak casks and much of it is matured in casks that once held bourbon. In this way a single barrel may serve two industries on two continents during a working life of several decades."
+        },
+        {
+          "label": "H",
+          "text": "The last stages give the barrel its familiar form. The cooper cuts a groove, called the croze, around the inside of each end. The heads, or lids, are made from several boards joined with wooden pegs and cut into a circle, and each one is fitted into its groove before the hoops are driven down tight. A hole is then bored in the widest part of the barrel so that it can be filled and emptied, and the finished cask is tested for leaks. The bulging shape is not just for show. Because only the middle of a barrel touches the ground when it lies on its side, one person can roll a heavy cask and change its direction with little effort."
+        },
+        {
+          "label": "I",
+          "text": "In the twentieth century, steel drums, plastic containers and road tankers took over most of the work that barrels had once done, and the number of coopers fell sharply. Today most coopers work for distilleries, wineries and breweries, and a large part of their time is spent repairing old casks rather than making new ones. Morag Fenwick, who learned the trade at a cooperage in the north of England, served an apprenticeship of four years. When it ended, she was put inside a barrel she had made herself, covered in a sticky mixture of soot, flour and water, and rolled around the yard by her workmates, a custom that has marked the end of coopers' apprenticeships for generations."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has nine paragraphs, A-I. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "Different specialists for different goods"
+        },
+        {
+          "key": "ii",
+          "text": "Heat that bends the wood and changes the taste"
+        },
+        {
+          "key": "iii",
+          "text": "Why good oak is becoming harder to find"
+        },
+        {
+          "key": "iv",
+          "text": "The cask takes over from an older container"
+        },
+        {
+          "key": "v",
+          "text": "A long training and an unusual custom"
+        },
+        {
+          "key": "vi",
+          "text": "Choosing and preparing the raw material"
+        },
+        {
+          "key": "vii",
+          "text": "One barrel, two industries"
+        },
+        {
+          "key": "viii",
+          "text": "The tools that coopers make for themselves"
+        },
+        {
+          "key": "ix",
+          "text": "Shaping the pieces and starting to put them together"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph B explains how wooden casks 'gradually took the place of' Roman clay jars and then carried almost everything for centuries. The main idea is the cask replacing an older container. Heading vii is about barrels being used twice, which is paragraph G.",
+          "evidence": "Over the following centuries they gradually took the place of the clay jars, known as amphorae"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": [
+            "i"
+          ],
+          "explanation": "Paragraph C describes the 'three branches' of the trade: wet coopers for liquids, dry coopers for goods such as flour and white coopers for household items. Each branch is a specialist making a different kind of container.",
+          "evidence": "Over time the trade divided into three branches."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph D explains why oak is chosen and how it is left outdoors to season before use. That is choosing and preparing the raw material. Heading iii is a trap: the paragraph praises oak but never says it is becoming scarce.",
+          "evidence": "For casks that will hold drinks, the cooper's wood is almost always oak."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "Paragraph E describes how each stave is shaped on the jointer and then how the staves are stood in a circle inside a hoop, the first step in putting the barrel together. The jointer is a tool, but the paragraph does not say coopers make their own tools, so heading viii does not fit.",
+          "evidence": "Each piece of wood, called a stave, is then shaped by hand."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": [
+            "ii"
+          ],
+          "explanation": "Paragraph F explains that fire or steam makes the staves flexible enough to close the barrel, and that toasting or charring 'changes the flavour' of what is stored inside. Both ideas are in heading ii.",
+          "evidence": "The heat does more than bend the wood, however."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "Paragraph G explains that a barrel used once for bourbon in the United States is often shipped to Scotland for whisky, so 'a single barrel may serve two industries'. Heading vii summarises this.",
+          "evidence": "In this way a single barrel may serve two industries on two continents during a working life of several decades."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO advantages of wooden casks over clay jars does the writer mention?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They weighed less."
+        },
+        {
+          "key": "B",
+          "text": "They were less easily broken."
+        },
+        {
+          "key": "C",
+          "text": "They kept wine fresh for longer."
+        },
+        {
+          "key": "D",
+          "text": "A single person could move them."
+        },
+        {
+          "key": "E",
+          "text": "They were cheaper to produce."
+        }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph B says casks 'were far less likely to break'. 'Less easily broken' paraphrases this. The writer never compares the weight or the cost of casks and jars, so A and E are not mentioned.",
+          "evidence": "they were far less likely to break"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph B adds that 'even a large, full cask could be moved by one person', who rolled it. C is a trap: wine is mentioned, but nothing is said about keeping it fresh.",
+          "evidence": "even a large, full cask could be moved by one person"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 9,
+          "prompt": "Oak is often left outside to season for at least ____ before it is used.",
+          "answer": [
+            "two years",
+            "2 years"
+          ],
+          "explanation": "Paragraph D says the timber is left outdoors to season 'often for two years or more'. 'At least' paraphrases 'or more', so the minimum is two years.",
+          "evidence": "the timber is left outdoors to season, often for two years or more"
+        },
+        {
+          "n": 10,
+          "prompt": "Coopers traditionally use a ____, a long plane fixed upside down, to shape the edges of each stave.",
+          "answer": [
+            "jointer"
+          ],
+          "explanation": "Paragraph E says coopers 'have traditionally shaped these edges on a jointer', a very long plane fixed upside down. The sentence already tells you it is a plane, so the gap needs the name of this particular tool.",
+          "evidence": "Coopers have traditionally shaped these edges on a jointer"
+        },
+        {
+          "n": 11,
+          "prompt": "Instead of a fire, many cooperages now use ____ to make the staves flexible.",
+          "answer": [
+            "steam"
+          ],
+          "explanation": "Paragraph F says a small fire is the traditional way to soften the staves, but 'Many cooperages now use steam for this stage instead'. Do not write 'rope' or 'cable': these pull the staves together but do not make them flexible.",
+          "evidence": "Many cooperages now use steam for this stage instead."
+        },
+        {
+          "n": 12,
+          "prompt": "Each head is fitted into a groove known as the ____.",
+          "answer": [
+            "croze"
+          ],
+          "explanation": "Paragraph H says the cooper 'cuts a groove, called the croze, around the inside of each end', and each head is fitted into it. The answer is the name of the groove.",
+          "evidence": "The cooper cuts a groove, called the croze, around the inside of each end."
+        },
+        {
+          "n": 13,
+          "prompt": "Morag Fenwick's apprenticeship lasted ____.",
+          "answer": [
+            "four years",
+            "4 years"
+          ],
+          "explanation": "Paragraph I says Morag Fenwick 'served an apprenticeship of four years'. Do not confuse this with the two years of seasoning in paragraph D.",
+          "evidence": "served an apprenticeship of four years"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "stave",
+      "meaning": "one of the long, curved strips of wood that form the sides of a barrel"
+    },
+    {
+      "term": "hoop",
+      "meaning": "a metal band that goes round a barrel and holds the staves tightly together"
+    },
+    {
+      "term": "season",
+      "meaning": "(of wood) to dry slowly over a long time so that it is ready to use"
+    },
+    {
+      "term": "bourbon",
+      "meaning": "a type of whisky made in the United States, mainly from maize"
+    }
+  ]
+}

@@ -1,0 +1,1504 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-arts",
+  "title": "Art, theatre and music",
+  "description": "Seventy words and expressions for discussing painting and public art, theatre, music, creativity and the question of who should pay for the arts in Writing Task 2 and Speaking Part 3, from 'still life' and 'standing ovation' to 'avant-garde' and 'art for art's sake', with collocations, word families and the usage traps that keep your answers precise.",
+  "category": "topic",
+  "topic": "arts",
+  "items": [
+    {
+      "id": "the-arts",
+      "term": "the arts",
+      "pos": "noun",
+      "ipa": "/ði ˈɑːts/",
+      "definition": "painting, music, theatre, dance, literature and other creative activities, considered together, and the work they produce",
+      "example": "Some argue that the arts are a luxury in hard times, but in my view they give communities a shared identity that is difficult to put a price on.",
+      "collocations": [
+        "support the arts",
+        "funding for the arts",
+        "a career in the arts",
+        "the arts and sciences"
+      ],
+      "band": 6,
+      "note": "Plural with 'the' and a plural verb: 'The arts are...'. 'Art' on its own is uncountable and usually means visual art: 'She studied art.'",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "fine-art",
+      "term": "fine art",
+      "pos": "noun",
+      "ipa": "/ˌfaɪn ˈɑːt/",
+      "definition": "art such as painting, drawing and sculpture that is created to be beautiful or meaningful rather than useful",
+      "example": "Graduates in fine art often have to combine their own painting with teaching or design work to earn a steady income.",
+      "collocations": [
+        "study fine art",
+        "a fine art degree",
+        "fine art and design",
+        "a fine art collection"
+      ],
+      "band": 7,
+      "note": "Uncountable. It is usually contrasted with 'applied art' or 'design', which produce useful objects such as furniture or posters.",
+      "tags": [
+        "visual-arts"
+      ]
+    },
+    {
+      "id": "portrait",
+      "term": "portrait",
+      "pos": "noun",
+      "ipa": "/ˈpɔːtreɪt/",
+      "definition": "a painting, drawing or photograph of a person, especially of their face",
+      "example": "Before photography, wealthy families paid artists to paint their portraits as a way of showing off their status.",
+      "collocations": [
+        "paint a portrait",
+        "a self-portrait",
+        "a family portrait",
+        "sit for a portrait"
+      ],
+      "family": [
+        "portray (v)",
+        "portraiture (n)",
+        "portrayal (n)"
+      ],
+      "band": 5,
+      "note": "You 'paint', 'draw' or 'take' a portrait, and the person 'sits for' it. Some British speakers also say /ˈpɔːtrət/.",
+      "tags": [
+        "visual-arts"
+      ]
+    },
+    {
+      "id": "still-life",
+      "term": "still life",
+      "pos": "noun",
+      "ipa": "/ˌstɪl ˈlaɪf/",
+      "definition": "a painting or drawing of objects that do not move, such as fruit, flowers or bowls",
+      "example": "At school we spent weeks drawing still lifes of apples and bottles, which taught me to look carefully at light and shadow.",
+      "collocations": [
+        "paint a still life",
+        "a still life of flowers",
+        "still-life painting"
+      ],
+      "band": 7,
+      "note": "The plural is 'still lifes', not 'still lives'. Add a hyphen before a noun: 'a still-life drawing'.",
+      "tags": [
+        "visual-arts"
+      ]
+    },
+    {
+      "id": "abstract-art",
+      "term": "abstract art",
+      "pos": "noun",
+      "ipa": "/ˌæbstrækt ˈɑːt/",
+      "definition": "art that does not try to show people or objects realistically but uses shapes, colours and lines to express ideas or feelings",
+      "example": "People who dismiss abstract art as meaningless often change their minds once they learn what the artist was trying to express.",
+      "antonyms": [
+        "figurative art",
+        "representational art"
+      ],
+      "collocations": [
+        "a piece of abstract art",
+        "abstract painting",
+        "an abstract artist"
+      ],
+      "family": [
+        "abstraction (n)"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'a piece of abstract art', not 'an abstract art'. In academic writing 'abstract' also means theoretical, as in 'abstract ideas'.",
+      "tags": [
+        "visual-arts"
+      ]
+    },
+    {
+      "id": "installation",
+      "term": "installation",
+      "pos": "noun",
+      "ipa": "/ˌɪnstəˈleɪʃn/",
+      "definition": "a work of art made of objects, materials, sounds or light arranged in a space, often designed for one particular room or site",
+      "example": "The gallery's latest installation fills an entire room with hanging paper birds that move whenever someone walks past.",
+      "collocations": [
+        "an art installation",
+        "a video installation",
+        "a large-scale installation",
+        "a site-specific installation"
+      ],
+      "family": [
+        "install (v)"
+      ],
+      "band": 7,
+      "note": "In everyday English 'installation' also means fitting equipment, as in 'the installation of solar panels'; in an arts context it means the artwork itself.",
+      "tags": [
+        "visual-arts"
+      ]
+    },
+    {
+      "id": "contemporary-art",
+      "term": "contemporary art",
+      "pos": "noun",
+      "ipa": "/kənˌtemprəri ˈɑːt/",
+      "definition": "art produced in recent decades and up to the present day",
+      "example": "Contemporary art can be challenging because it often asks viewers to think about an idea rather than simply admire technical skill.",
+      "collocations": [
+        "a gallery of contemporary art",
+        "the contemporary art world",
+        "collect contemporary art"
+      ],
+      "band": 7,
+      "note": "'Contemporary' means 'of the present time'. 'Modern art' usually refers to an earlier period, roughly from the 1860s to the 1970s.",
+      "tags": [
+        "visual-arts"
+      ]
+    },
+    {
+      "id": "avant-garde",
+      "term": "avant-garde",
+      "pos": "adjective",
+      "ipa": "/ˌævɒ̃ ˈɡɑːd/",
+      "definition": "very new and experimental, and ahead of what most people are used to",
+      "example": "Works that seemed shockingly avant-garde a century ago are now printed on mugs and calendars in museum gift shops.",
+      "synonyms": [
+        "experimental",
+        "cutting-edge",
+        "innovative"
+      ],
+      "collocations": [
+        "avant-garde artists",
+        "an avant-garde theatre company",
+        "avant-garde music"
+      ],
+      "family": [
+        "the avant-garde (n)"
+      ],
+      "band": 8,
+      "note": "Borrowed from French and written with a hyphen. As a noun, 'the avant-garde' means the artists who lead new movements.",
+      "tags": [
+        "visual-arts",
+        "performance"
+      ]
+    },
+    {
+      "id": "retrospective",
+      "term": "retrospective",
+      "pos": "noun",
+      "ipa": "/ˌretrəˈspektɪv/",
+      "definition": "an exhibition that shows work from the whole of an artist's career",
+      "example": "The museum is holding a major retrospective of a local photographer, bringing together images from all five decades of their career.",
+      "collocations": [
+        "a major retrospective",
+        "hold a retrospective",
+        "a retrospective of someone's work"
+      ],
+      "family": [
+        "retrospective (adj)",
+        "in retrospect (phrase)"
+      ],
+      "band": 8,
+      "note": "As an adjective it means looking back at the past, or taking effect from an earlier date: 'a retrospective pay rise'.",
+      "tags": [
+        "visual-arts"
+      ]
+    },
+    {
+      "id": "street-art",
+      "term": "street art",
+      "pos": "noun",
+      "ipa": "/ˈstriːt ɑːt/",
+      "definition": "artwork such as paintings, posters or stencils created in public places like walls and bridges, sometimes with permission and sometimes without",
+      "example": "Street art has turned some run-down neighbourhoods into places that visitors actively seek out.",
+      "collocations": [
+        "a piece of street art",
+        "a street art festival",
+        "commission street art",
+        "street art tours"
+      ],
+      "band": 6,
+      "note": "'Graffiti' usually suggests unauthorised writing or drawing and is often called vandalism, while 'street art' sounds more positive. Choose your word to match your argument.",
+      "tags": [
+        "visual-arts",
+        "public-art"
+      ]
+    },
+    {
+      "id": "mural",
+      "term": "mural",
+      "pos": "noun",
+      "ipa": "/ˈmjʊərəl/",
+      "definition": "a large picture painted directly onto a wall",
+      "example": "Local schoolchildren helped design a mural for the side of the library, and it has since become a landmark in the area.",
+      "collocations": [
+        "paint a mural",
+        "a huge mural",
+        "a community mural",
+        "a mural depicting"
+      ],
+      "family": [
+        "muralist (n)"
+      ],
+      "band": 7,
+      "note": "You paint a mural 'on' a wall. Murals are a good example in essays on public art because they are free to see and often involve local people.",
+      "tags": [
+        "public-art"
+      ]
+    },
+    {
+      "id": "public-art",
+      "term": "public art",
+      "pos": "noun",
+      "ipa": "/ˌpʌblɪk ˈɑːt/",
+      "definition": "art such as sculptures, murals and installations placed in streets, parks and other spaces where anyone can see it free of charge",
+      "example": "Public art is one of the few forms of culture that reaches people who would never choose to walk into a gallery.",
+      "collocations": [
+        "a piece of public art",
+        "invest in public art",
+        "a public art project"
+      ],
+      "band": 7,
+      "note": "Uncountable: 'a piece of public art' or 'public artworks', not 'a public art'.",
+      "tags": [
+        "public-art",
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "auction",
+      "term": "auction",
+      "pos": "noun",
+      "ipa": "/ˈɔːkʃn/",
+      "definition": "a public sale where things are sold to the person who offers the most money",
+      "example": "When a single painting sells at auction for millions, it raises the question of whether art has become just another investment.",
+      "collocations": [
+        "sell at auction",
+        "an auction house",
+        "put something up for auction",
+        "a record price at auction"
+      ],
+      "family": [
+        "auction (v)",
+        "auctioneer (n)"
+      ],
+      "band": 6,
+      "note": "Use 'at auction', not 'in auction'. 'Go under the hammer' is an idiom meaning to be sold at auction.",
+      "tags": [
+        "art-market"
+      ]
+    },
+    {
+      "id": "art-market",
+      "term": "art market",
+      "pos": "noun",
+      "ipa": "/ˈɑːt mɑːkɪt/",
+      "definition": "the buying and selling of works of art, especially by wealthy collectors, dealers and auction houses",
+      "example": "Critics of the art market say it rewards famous names rather than talent, while most working artists struggle to earn a living.",
+      "collocations": [
+        "the global art market",
+        "a booming art market",
+        "prices on the art market"
+      ],
+      "band": 7,
+      "note": "Usually 'the art market'. A useful contrast in essays: a tiny number of artists earn fortunes while most earn very little.",
+      "tags": [
+        "art-market"
+      ]
+    },
+    {
+      "id": "striking",
+      "term": "striking",
+      "pos": "adjective",
+      "ipa": "/ˈstraɪkɪŋ/",
+      "definition": "unusual or attractive in a way that makes people notice it immediately",
+      "example": "What I found most striking about the exhibition was the use of colour; even the darkest subjects seemed full of light.",
+      "collocations": [
+        "a striking image",
+        "a striking contrast",
+        "strikingly beautiful",
+        "a striking resemblance"
+      ],
+      "family": [
+        "strikingly (adv)",
+        "strike (v)"
+      ],
+      "band": 6,
+      "note": "Also very useful in Task 1: 'The most striking feature of the chart is...'.",
+      "tags": [
+        "appreciation"
+      ]
+    },
+    {
+      "id": "evocative",
+      "term": "evocative",
+      "pos": "adjective",
+      "ipa": "/ɪˈvɒkətɪv/",
+      "definition": "bringing strong memories, feelings or images into your mind",
+      "example": "The play's opening scene, set in a crowded railway station, is wonderfully evocative of city life in the 1950s.",
+      "collocations": [
+        "highly evocative",
+        "evocative of something",
+        "an evocative image",
+        "evocative music"
+      ],
+      "family": [
+        "evoke (v)",
+        "evocation (n)"
+      ],
+      "band": 8,
+      "note": "Use 'evocative of', not 'evocative for': 'The song is evocative of my childhood.'",
+      "tags": [
+        "appreciation"
+      ]
+    },
+    {
+      "id": "expressive",
+      "term": "expressive",
+      "pos": "adjective",
+      "ipa": "/ɪkˈspresɪv/",
+      "definition": "clearly showing feelings or thoughts",
+      "example": "Dance can be more expressive than words, since a single movement can communicate grief or joy to an audience who speak a different language.",
+      "collocations": [
+        "highly expressive",
+        "an expressive face",
+        "expressive power",
+        "the expressive arts"
+      ],
+      "family": [
+        "express (v)",
+        "expression (n)",
+        "expressively (adv)"
+      ],
+      "band": 7,
+      "note": "Describes the work or the performer, not the viewer. Compare 'impressive', which means causing admiration.",
+      "tags": [
+        "appreciation",
+        "performance"
+      ]
+    },
+    {
+      "id": "subjective",
+      "term": "subjective",
+      "pos": "adjective",
+      "ipa": "/səbˈdʒektɪv/",
+      "definition": "based on personal feelings, tastes or opinions rather than on facts that everyone can agree on",
+      "example": "Since judgements about beauty are so subjective, it is hard to decide fairly which artists should receive public money.",
+      "antonyms": [
+        "objective"
+      ],
+      "collocations": [
+        "highly subjective",
+        "purely subjective",
+        "a subjective judgement",
+        "a subjective experience"
+      ],
+      "family": [
+        "subjectivity (n)",
+        "subjectively (adv)"
+      ],
+      "band": 7,
+      "note": "Saying that taste is subjective is fine in an essay, but follow it with something you can argue about, such as skill, originality or public benefit. British spelling: 'judgement'.",
+      "tags": [
+        "appreciation"
+      ]
+    },
+    {
+      "id": "in-the-eye-of-the-beholder",
+      "term": "in the eye of the beholder",
+      "pos": "idiom",
+      "definition": "used to say that whether something is beautiful or good is a matter of personal opinion",
+      "example": "Whether a blank white canvas counts as great art is, I suppose, in the eye of the beholder.",
+      "collocations": [
+        "beauty is in the eye of the beholder",
+        "art is in the eye of the beholder"
+      ],
+      "band": 7,
+      "note": "Keep the fixed form. In an essay, do not use it to avoid giving an opinion: say what you think and why, and use the idiom only to acknowledge other views.",
+      "tags": [
+        "appreciation"
+      ]
+    },
+    {
+      "id": "pretentious",
+      "term": "pretentious",
+      "pos": "adjective",
+      "ipa": "/prɪˈtenʃəs/",
+      "definition": "trying to seem more important, intelligent or artistic than it really is, in order to impress people",
+      "example": "Some gallery labels are so pretentious that ordinary visitors give up reading them and conclude that the art is not meant for them.",
+      "antonyms": [
+        "unpretentious",
+        "down-to-earth"
+      ],
+      "collocations": [
+        "sound pretentious",
+        "rather pretentious",
+        "a pretentious film",
+        "pretentious nonsense"
+      ],
+      "family": [
+        "pretension (n)",
+        "pretentiousness (n)"
+      ],
+      "band": 7,
+      "note": "Disapproving. 'Unpretentious' is a compliment, often used for simple food, places and people.",
+      "tags": [
+        "appreciation"
+      ]
+    },
+    {
+      "id": "art-for-arts-sake",
+      "term": "art for art's sake",
+      "pos": "phrase",
+      "definition": "the belief that art is valuable in itself and does not need a practical, moral or commercial purpose",
+      "example": "Funding bodies increasingly ask artists to prove the social benefits of their work, which leaves little room for art for art's sake.",
+      "collocations": [
+        "believe in art for art's sake",
+        "the principle of art for art's sake"
+      ],
+      "band": 8,
+      "note": "Mind the apostrophe in 'art's'. In an essay, set it against the argument that public money should bring measurable benefits.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "playwright",
+      "term": "playwright",
+      "pos": "noun",
+      "ipa": "/ˈpleɪraɪt/",
+      "definition": "a person who writes plays for the theatre",
+      "example": "Young playwrights often struggle to get their first work staged unless a small theatre is willing to take a risk on them.",
+      "synonyms": [
+        "dramatist"
+      ],
+      "collocations": [
+        "a celebrated playwright",
+        "an up-and-coming playwright",
+        "a playwright and director"
+      ],
+      "band": 6,
+      "note": "Spelling trap: '-wright' means a maker, as in 'shipwright', so it is not 'playwriter' or 'playwrite'.",
+      "tags": [
+        "theatre"
+      ]
+    },
+    {
+      "id": "rehearsal",
+      "term": "rehearsal",
+      "pos": "noun",
+      "ipa": "/rɪˈhɜːsl/",
+      "definition": "a session in which performers practise a play, piece of music or dance before performing it in public",
+      "example": "Being in the school play showed me how much work happens behind the scenes; we had rehearsals three evenings a week for two months.",
+      "collocations": [
+        "a dress rehearsal",
+        "be in rehearsal",
+        "attend rehearsals",
+        "a final rehearsal"
+      ],
+      "family": [
+        "rehearse (v)"
+      ],
+      "band": 6,
+      "note": "A 'dress rehearsal' is the last full practice in costume before the first performance.",
+      "tags": [
+        "theatre",
+        "performance"
+      ]
+    },
+    {
+      "id": "cast",
+      "term": "cast",
+      "pos": "noun",
+      "ipa": "/kɑːst/",
+      "definition": "all the actors in a play, film or show",
+      "example": "The production has a young and largely unknown cast, which makes its popularity with audiences all the more impressive.",
+      "collocations": [
+        "a strong cast",
+        "an all-star cast",
+        "the cast and crew",
+        "a member of the cast"
+      ],
+      "family": [
+        "cast (v)",
+        "casting (n)"
+      ],
+      "band": 6,
+      "note": "In British English it can take a singular or plural verb: 'The cast is/are excellent.' As a verb: 'She was cast as the queen.'",
+      "tags": [
+        "theatre"
+      ]
+    },
+    {
+      "id": "audition",
+      "term": "audition",
+      "pos": "noun",
+      "ipa": "/ɔːˈdɪʃn/",
+      "definition": "a short performance by an actor, singer, dancer or musician so that someone can judge whether they are good enough for a part or a place",
+      "example": "Hundreds of young people attend auditions at drama schools every year, knowing that only a handful will be offered a place.",
+      "collocations": [
+        "go for an audition",
+        "hold auditions",
+        "pass an audition",
+        "an audition for a role"
+      ],
+      "family": [
+        "audition (v)"
+      ],
+      "band": 6,
+      "note": "As a verb it is followed by 'for': 'She auditioned for the lead role.'",
+      "tags": [
+        "theatre",
+        "music"
+      ]
+    },
+    {
+      "id": "box-office",
+      "term": "box office",
+      "pos": "noun",
+      "ipa": "/ˈbɒks ɒfɪs/",
+      "definition": "the place in a theatre or cinema where tickets are sold; also used to mean how much money a show or film earns from ticket sales",
+      "example": "Theatres that rely entirely on the box office tend to stage safe, familiar shows rather than risky new plays.",
+      "collocations": [
+        "a box-office hit",
+        "box-office success",
+        "a box-office flop",
+        "do well at the box office"
+      ],
+      "band": 6,
+      "note": "Hyphenate it before a noun: 'box-office takings'. It is a handy way to talk about ticket income in essays on arts funding.",
+      "tags": [
+        "theatre",
+        "funding"
+      ]
+    },
+    {
+      "id": "standing-ovation",
+      "term": "standing ovation",
+      "pos": "noun",
+      "ipa": "/ˌstændɪŋ əʊˈveɪʃn/",
+      "definition": "a long period of clapping in which the audience stands up to show that they enjoyed a performance very much",
+      "example": "The orchestra received a standing ovation at the end of the concert, and the conductor had to return to the stage three times.",
+      "collocations": [
+        "give someone a standing ovation",
+        "receive a standing ovation",
+        "a five-minute standing ovation"
+      ],
+      "band": 7,
+      "note": "The audience 'gives' a standing ovation; the performers 'get' or 'receive' one.",
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "critically-acclaimed",
+      "term": "critically acclaimed",
+      "pos": "adjective",
+      "ipa": "/ˌkrɪtɪkli əˈkleɪmd/",
+      "definition": "praised by professional reviewers",
+      "example": "Critically acclaimed films do not always attract large audiences, which is why some directors depend on festivals and grants.",
+      "collocations": [
+        "a critically acclaimed novel",
+        "a critically acclaimed production",
+        "a critically acclaimed debut"
+      ],
+      "family": [
+        "acclaim (n, v)",
+        "critical acclaim (n)"
+      ],
+      "band": 7,
+      "note": "No hyphen after an '-ly' adverb. The noun phrase is 'critical acclaim': 'The play won critical acclaim.'",
+      "tags": [
+        "appreciation"
+      ]
+    },
+    {
+      "id": "rave-review",
+      "term": "rave review",
+      "pos": "noun",
+      "ipa": "/ˌreɪv rɪˈvjuː/",
+      "definition": "a very enthusiastic review praising a play, film, book or performance",
+      "example": "The musical opened to rave reviews, and within a week it was almost impossible to get a ticket.",
+      "collocations": [
+        "get rave reviews",
+        "open to rave reviews",
+        "a rave review from critics"
+      ],
+      "band": 7,
+      "note": "Usually plural. 'Open to rave reviews' is the typical phrase for a new show.",
+      "tags": [
+        "appreciation"
+      ]
+    },
+    {
+      "id": "critic",
+      "term": "critic",
+      "pos": "noun",
+      "ipa": "/ˈkrɪtɪk/",
+      "definition": "a person whose job is to give opinions about books, films, music, art or performances",
+      "example": "A bad review from an influential critic used to be able to close a show within weeks, but today audiences rely just as much on social media.",
+      "collocations": [
+        "an art critic",
+        "a theatre critic",
+        "a music critic",
+        "critics praised"
+      ],
+      "family": [
+        "criticise (v)",
+        "critical (adj)",
+        "criticism (n)",
+        "critique (n)"
+      ],
+      "band": 6,
+      "note": "'Critic' is the person; 'criticism' or 'critique' is what they write. It can also mean someone who disapproves of something: 'a critic of the policy'.",
+      "tags": [
+        "appreciation"
+      ]
+    },
+    {
+      "id": "orchestra",
+      "term": "orchestra",
+      "pos": "noun",
+      "ipa": "/ˈɔːkɪstrə/",
+      "definition": "a large group of musicians who play different instruments together, especially classical music",
+      "example": "Youth orchestras give teenagers the chance to play alongside others at a high level, and many lifelong friendships begin there.",
+      "collocations": [
+        "a symphony orchestra",
+        "a youth orchestra",
+        "play in an orchestra",
+        "conduct an orchestra"
+      ],
+      "family": [
+        "orchestral (adj)",
+        "orchestrate (v)"
+      ],
+      "band": 5,
+      "note": "Pronunciation: the 'ch' is pronounced /k/. You play 'in' an orchestra, not 'at' one.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "choir",
+      "term": "choir",
+      "pos": "noun",
+      "ipa": "/ˈkwaɪə(r)/",
+      "definition": "a group of people who sing together, for example in a school or a community",
+      "example": "Joining a community choir is one of the cheapest ways to make music, and many members say that singing together lifts their mood for days.",
+      "collocations": [
+        "sing in a choir",
+        "join a choir",
+        "a community choir",
+        "a school choir"
+      ],
+      "family": [
+        "choral (adj)"
+      ],
+      "band": 5,
+      "note": "Pronunciation trap: it sounds like 'quire' /ˈkwaɪə(r)/.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "classical-music",
+      "term": "classical music",
+      "pos": "noun",
+      "ipa": "/ˌklæsɪkl ˈmjuːzɪk/",
+      "definition": "formal music written in long-established traditions, such as European symphonies and operas or the classical traditions of India",
+      "example": "Many young people assume classical music is only for older listeners, yet film soundtracks introduce them to it all the time.",
+      "collocations": [
+        "listen to classical music",
+        "a classical music concert",
+        "Western classical music",
+        "Indian classical music"
+      ],
+      "band": 5,
+      "note": "Do not confuse 'classical' (belonging to this formal tradition) with 'classic' (excellent and typical of its kind), as in 'a classic film'.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "lyrics",
+      "term": "lyrics",
+      "pos": "noun",
+      "ipa": "/ˈlɪrɪks/",
+      "definition": "the words of a song",
+      "example": "I listen to a lot of English songs and look up the lyrics, which has been surprisingly good for my vocabulary.",
+      "collocations": [
+        "write lyrics",
+        "song lyrics",
+        "meaningful lyrics",
+        "the lyrics of a song"
+      ],
+      "family": [
+        "lyrical (adj)",
+        "lyricist (n)"
+      ],
+      "band": 5,
+      "note": "Normally plural: 'The lyrics are...'. A 'lyricist' writes the words, while a composer writes the music.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "melody",
+      "term": "melody",
+      "pos": "noun",
+      "ipa": "/ˈmelədi/",
+      "definition": "a series of musical notes that form a tune",
+      "example": "Even if you can't understand the words, a beautiful melody can make a song from another culture feel familiar.",
+      "synonyms": [
+        "tune"
+      ],
+      "collocations": [
+        "a haunting melody",
+        "a simple melody",
+        "hum a melody"
+      ],
+      "family": [
+        "melodic (adj)",
+        "melodious (adj)"
+      ],
+      "band": 6,
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "play-an-instrument",
+      "term": "play an instrument",
+      "pos": "phrase",
+      "ipa": "/ˌpleɪ ən ˈɪnstrəmənt/",
+      "definition": "to be able to make music using a piano, guitar, violin or another musical device",
+      "example": "Learning to play an instrument as a child builds patience and concentration, even for those who never become professional musicians.",
+      "collocations": [
+        "learn to play an instrument",
+        "play a musical instrument",
+        "be able to play an instrument",
+        "teach children to play an instrument"
+      ],
+      "family": [
+        "instrumental (adj)",
+        "instrumentalist (n)"
+      ],
+      "band": 5,
+      "note": "In British English use 'the' with a named instrument: 'play the piano', not 'play piano'.",
+      "tags": [
+        "music",
+        "education"
+      ]
+    },
+    {
+      "id": "tone-deaf",
+      "term": "tone-deaf",
+      "pos": "adjective",
+      "ipa": "/ˌtəʊn ˈdef/",
+      "definition": "unable to hear the differences between musical notes, so unable to sing in tune",
+      "example": "I'm completely tone-deaf, so I enjoy concerts as a listener but would never dare to sing in public.",
+      "collocations": [
+        "completely tone-deaf",
+        "claim to be tone-deaf"
+      ],
+      "band": 7,
+      "note": "It is also used figuratively to mean insensitive to how people feel: 'a tone-deaf advert'.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "prodigy",
+      "term": "prodigy",
+      "pos": "noun",
+      "ipa": "/ˈprɒdədʒi/",
+      "definition": "a young person who has an unusually high level of talent in a particular area",
+      "example": "Competitions often celebrate child prodigies, but some teachers worry that such intense pressure can destroy a young person's love of music.",
+      "collocations": [
+        "a child prodigy",
+        "a musical prodigy",
+        "a chess prodigy"
+      ],
+      "family": [
+        "prodigious (adj)"
+      ],
+      "band": 7,
+      "note": "'Child prodigy' is the most common combination. Plural: 'prodigies'.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "virtuoso",
+      "term": "virtuoso",
+      "pos": "noun",
+      "ipa": "/ˌvɜːtʃuˈəʊsəʊ/",
+      "definition": "a person, especially a musician, who is extremely skilled at performing",
+      "example": "Watching a virtuoso violinist up close made me realise how many thousands of hours of practice lie behind a few minutes of music.",
+      "collocations": [
+        "a piano virtuoso",
+        "a virtuoso performance",
+        "a guitar virtuoso"
+      ],
+      "family": [
+        "virtuosity (n)",
+        "virtuoso (adj)"
+      ],
+      "band": 8,
+      "note": "Plural 'virtuosos' or, more formally, 'virtuosi'. It is often used before a noun: 'a virtuoso performance'.",
+      "tags": [
+        "music",
+        "performance"
+      ]
+    },
+    {
+      "id": "improvise",
+      "term": "improvise",
+      "pos": "verb",
+      "ipa": "/ˈɪmprəvaɪz/",
+      "definition": "to perform music, drama or dance without preparing it first, making it up as you go along",
+      "example": "Jazz musicians often improvise, so no two performances of the same piece are ever quite alike.",
+      "collocations": [
+        "improvise a solo",
+        "the ability to improvise",
+        "improvised comedy"
+      ],
+      "family": [
+        "improvisation (n)",
+        "improvised (adj)"
+      ],
+      "band": 7,
+      "note": "Always spelt with '-ise', in American English as well. It also means to make something from whatever is available: 'We improvised a table from boxes.'",
+      "tags": [
+        "music",
+        "performance"
+      ]
+    },
+    {
+      "id": "busker",
+      "term": "busker",
+      "pos": "noun",
+      "ipa": "/ˈbʌskə(r)/",
+      "definition": "a person who plays music or performs in the street for money from people passing by",
+      "example": "Some cities now make buskers audition for a licence, which divides opinion between those who value quality and those who see street music as free expression.",
+      "collocations": [
+        "a street busker",
+        "a talented busker",
+        "a busking pitch"
+      ],
+      "family": [
+        "busk (v)",
+        "busking (n)"
+      ],
+      "band": 7,
+      "note": "Mainly British. The activity is 'busking': 'He paid for his studies by busking at weekends.'",
+      "tags": [
+        "music",
+        "public-art"
+      ]
+    },
+    {
+      "id": "catchy",
+      "term": "catchy",
+      "pos": "adjective",
+      "ipa": "/ˈkætʃi/",
+      "definition": "(of a tune or phrase) pleasant and easy to remember",
+      "example": "Pop songs are designed to be catchy, which is great for sales but means you can't get them out of your head for days.",
+      "collocations": [
+        "a catchy tune",
+        "a catchy chorus",
+        "a catchy slogan"
+      ],
+      "band": 6,
+      "note": "Neutral to informal. It works for slogans and jingles in advertising essays as well as for music.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "eclectic",
+      "term": "eclectic",
+      "pos": "adjective",
+      "ipa": "/ɪˈklektɪk/",
+      "definition": "including a wide variety of styles, ideas or sources rather than following just one",
+      "example": "My taste in music is fairly eclectic: I might listen to traditional folk songs in the morning and electronic music in the evening.",
+      "collocations": [
+        "an eclectic mix",
+        "eclectic tastes",
+        "an eclectic collection"
+      ],
+      "family": [
+        "eclecticism (n)"
+      ],
+      "band": 8,
+      "note": "A natural, high-level way to describe varied taste in Speaking Part 1 or 2: 'I've got quite eclectic taste.'",
+      "tags": [
+        "music",
+        "appreciation"
+      ]
+    },
+    {
+      "id": "music-scene",
+      "term": "music scene",
+      "pos": "noun",
+      "ipa": "/ˈmjuːzɪk siːn/",
+      "definition": "all the musicians, venues and audiences connected with music in a particular place or style",
+      "example": "The city has a thriving music scene, partly because the council offers cheap practice rooms to young bands.",
+      "collocations": [
+        "a thriving music scene",
+        "the local music scene",
+        "the underground music scene",
+        "be part of the music scene"
+      ],
+      "band": 6,
+      "note": "'Scene' in this sense also works for other activities: 'the arts scene', 'the comedy scene', 'the food scene'.",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "conductor",
+      "term": "conductor",
+      "pos": "noun",
+      "ipa": "/kənˈdʌktə(r)/",
+      "definition": "a person who stands in front of an orchestra or choir and directs its performance",
+      "example": "A good conductor does far more than keep time; they shape how loudly, softly and quickly every section of the orchestra plays.",
+      "collocations": [
+        "a guest conductor",
+        "a world-famous conductor",
+        "the principal conductor"
+      ],
+      "family": [
+        "conduct (v)"
+      ],
+      "band": 6,
+      "note": "It can also mean the person who sells or checks tickets on a bus or train ('a bus conductor').",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "id": "creativity",
+      "term": "creativity",
+      "pos": "noun",
+      "ipa": "/ˌkriːeɪˈtɪvəti/",
+      "definition": "the ability to produce new and original ideas or things",
+      "example": "Schools that cut art and music lessons to make room for exam preparation risk stifling the very creativity that employers say they want.",
+      "collocations": [
+        "foster creativity",
+        "stifle creativity",
+        "encourage creativity",
+        "a lack of creativity"
+      ],
+      "family": [
+        "create (v)",
+        "creative (adj)",
+        "creatively (adv)"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'a lot of creativity', never 'creativities'. 'Foster' and 'stifle' are strong, precise verbs to use with it.",
+      "tags": [
+        "creativity",
+        "education"
+      ]
+    },
+    {
+      "id": "originality",
+      "term": "originality",
+      "pos": "noun",
+      "ipa": "/əˌrɪdʒəˈnæləti/",
+      "definition": "the quality of being new and different, not copied from something else",
+      "example": "Judges in the competition look for originality as much as technical skill, so a simple idea done in a fresh way can win.",
+      "collocations": [
+        "show originality",
+        "a lack of originality",
+        "great originality",
+        "originality of thought"
+      ],
+      "family": [
+        "original (adj)",
+        "originally (adv)"
+      ],
+      "band": 7,
+      "note": "Uncountable. 'Original' also means 'first' ('the original plan'), but 'originality' usually means freshness of ideas.",
+      "tags": [
+        "creativity"
+      ]
+    },
+    {
+      "id": "inspiration",
+      "term": "inspiration",
+      "pos": "noun",
+      "ipa": "/ˌɪnspəˈreɪʃn/",
+      "definition": "something or someone that gives you new ideas or a strong wish to create something",
+      "example": "Many painters have found inspiration in ordinary scenes, such as a kitchen table or the view from a window.",
+      "collocations": [
+        "a source of inspiration",
+        "draw inspiration from",
+        "find inspiration in",
+        "a flash of inspiration"
+      ],
+      "family": [
+        "inspire (v)",
+        "inspiring (adj)",
+        "inspirational (adj)"
+      ],
+      "band": 6,
+      "note": "Use 'draw inspiration from' or 'find inspiration in'. 'Inspiring' describes what gives inspiration: 'an inspiring teacher'.",
+      "tags": [
+        "creativity"
+      ]
+    },
+    {
+      "id": "intrinsic-value",
+      "term": "intrinsic value",
+      "pos": "noun",
+      "ipa": "/ɪnˌtrɪnsɪk ˈvæljuː/",
+      "definition": "the worth that something has in itself, apart from any money, use or benefit it brings",
+      "example": "Defenders of arts funding argue that a symphony or a painting has intrinsic value, so it should not be judged only by the jobs or tourists it brings in.",
+      "antonyms": [
+        "instrumental value"
+      ],
+      "collocations": [
+        "have intrinsic value",
+        "the intrinsic value of art",
+        "recognise the intrinsic value of"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal. It is the key phrase in essays that ask whether art must be useful; 'instrumental value' is the worth something has because of what it leads to.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "creative-subjects",
+      "term": "creative subjects",
+      "pos": "noun",
+      "ipa": "/kriˌeɪtɪv ˈsʌbdʒɪkts/",
+      "definition": "school subjects such as art, music, drama and dance that involve making or performing something original",
+      "example": "As timetables fill up with tested subjects, creative subjects are often the first to lose teaching hours.",
+      "collocations": [
+        "cut creative subjects",
+        "take creative subjects",
+        "the decline of creative subjects"
+      ],
+      "band": 6,
+      "note": "The usual contrast is 'academic subjects' or 'core subjects'. A strong example in essays on what schools should prioritise.",
+      "tags": [
+        "education",
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "mass-appeal",
+      "term": "mass appeal",
+      "pos": "noun",
+      "ipa": "/ˌmæs əˈpiːl/",
+      "definition": "the quality of being attractive or interesting to very large numbers of ordinary people",
+      "example": "Blockbuster exhibitions with mass appeal bring in the visitors whose tickets pay for smaller, more experimental shows.",
+      "collocations": [
+        "have mass appeal",
+        "lack mass appeal",
+        "a show with mass appeal"
+      ],
+      "band": 7,
+      "note": "Uncountable: 'The show has mass appeal', not 'a mass appeal'. A related adjective is 'mass-market': 'mass-market fiction'.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "elitist",
+      "term": "elitist",
+      "pos": "adjective",
+      "ipa": "/eɪˈliːtɪst/",
+      "definition": "suggesting that something is only for a small group of rich, educated or privileged people",
+      "example": "Critics say it is elitist to spend public money on galleries that mostly attract well-off, university-educated visitors.",
+      "collocations": [
+        "be seen as elitist",
+        "accused of being elitist",
+        "an elitist attitude"
+      ],
+      "family": [
+        "elite (n, adj)",
+        "elitism (n)"
+      ],
+      "band": 7,
+      "note": "Disapproving. Some speakers say /ɪˈliːtɪst/. It is a key word for essays that ask whether the arts should be made more accessible.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "outreach",
+      "term": "outreach",
+      "pos": "noun",
+      "ipa": "/ˈaʊtriːtʃ/",
+      "definition": "work done by an organisation to bring its services to people who might not otherwise use them",
+      "example": "Through its outreach work, the theatre takes short performances into schools, hospitals and care homes across the region.",
+      "collocations": [
+        "outreach work",
+        "an outreach programme",
+        "community outreach",
+        "outreach activities"
+      ],
+      "band": 7,
+      "note": "Uncountable: 'outreach work', not 'an outreach'. British English spells the common partner 'programme'.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "admission",
+      "term": "admission",
+      "pos": "noun",
+      "ipa": "/ədˈmɪʃn/",
+      "definition": "the right to enter a place such as a museum or gallery, or the money you pay to enter",
+      "example": "Free admission encourages people to drop into a museum for twenty minutes, something few would do if they had to pay each time.",
+      "collocations": [
+        "free admission",
+        "admission charges",
+        "charge for admission",
+        "admission to the gallery"
+      ],
+      "family": [
+        "admit (v)"
+      ],
+      "band": 6,
+      "note": "'Admission' is the normal word; 'admittance' is formal and mostly seen on signs such as 'No admittance'.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "cultural-tourism",
+      "term": "cultural tourism",
+      "pos": "noun",
+      "ipa": "/ˌkʌltʃərəl ˈtʊərɪzəm/",
+      "definition": "travel whose main purpose is to visit museums, historic sites, festivals and performances",
+      "example": "A major new museum can turn a quiet regional city into a centre of cultural tourism, bringing in visitors who also spend money in local hotels and restaurants.",
+      "collocations": [
+        "boost cultural tourism",
+        "a centre of cultural tourism",
+        "the growth of cultural tourism",
+        "cultural tourism brings in"
+      ],
+      "family": [
+        "cultural tourist (n)"
+      ],
+      "band": 7,
+      "note": "Uncountable. Useful in essays on arts funding: public money spent on museums and festivals can be partly repaid by the visitors that cultural tourism brings.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "bankroll",
+      "term": "bankroll",
+      "pos": "verb",
+      "ipa": "/ˈbæŋkrəʊl/",
+      "definition": "to provide the money that a person, project or organisation needs",
+      "example": "A local businesswoman agreed to bankroll the festival for its first three years, until ticket sales could cover the costs.",
+      "synonyms": [
+        "finance",
+        "fund",
+        "sponsor"
+      ],
+      "collocations": [
+        "bankroll a project",
+        "be bankrolled by",
+        "bankroll a production"
+      ],
+      "band": 8,
+      "register": "informal",
+      "note": "Informal; in an essay 'finance' or 'fund' is more neutral. It is often passive: 'The festival is bankrolled by a bank.'",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "self-financing",
+      "term": "self-financing",
+      "pos": "adjective",
+      "ipa": "/ˌself ˈfaɪnænsɪŋ/",
+      "definition": "able to pay for itself from the money it earns, without needing grants or loans",
+      "example": "Very few orchestras are fully self-financing; even the most popular depend on some mixture of public grants and private donations.",
+      "synonyms": [
+        "self-funding",
+        "self-supporting"
+      ],
+      "collocations": [
+        "become self-financing",
+        "largely self-financing",
+        "a self-financing organisation"
+      ],
+      "band": 7,
+      "note": "Always hyphenated. A useful word for the argument that arts organisations should earn their own money rather than rely on taxes.",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "endowment",
+      "term": "endowment",
+      "pos": "noun",
+      "ipa": "/ɪnˈdaʊmənt/",
+      "definition": "a large sum of money given to an organisation such as a museum or university and invested, so that the income can pay for its work",
+      "example": "A large endowment allows a gallery to plan years ahead instead of worrying about next year's grant.",
+      "collocations": [
+        "a large endowment",
+        "an endowment fund",
+        "build up an endowment"
+      ],
+      "family": [
+        "endow (v)",
+        "endowed (adj)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal. 'Be endowed with' also means to have a natural quality: 'She is endowed with great talent.'",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "philanthropist",
+      "term": "philanthropist",
+      "pos": "noun",
+      "ipa": "/fɪˈlænθrəpɪst/",
+      "definition": "a rich person who gives large amounts of money to help others or to support good causes",
+      "example": "Many of the world's great concert halls exist because a philanthropist paid for them, often in return for having their name on the building.",
+      "collocations": [
+        "a wealthy philanthropist",
+        "a generous philanthropist",
+        "a gift from a philanthropist"
+      ],
+      "family": [
+        "philanthropy (n)",
+        "philanthropic (adj)"
+      ],
+      "band": 7,
+      "note": "Stress the second syllable: phi-LAN-thro-pist. 'Philanthropy' is the activity.",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "crowdfunding",
+      "term": "crowdfunding",
+      "pos": "noun",
+      "ipa": "/ˈkraʊdfʌndɪŋ/",
+      "definition": "raising money for a project by asking large numbers of people each to give a small amount, usually online",
+      "example": "Crowdfunding has allowed independent musicians to record albums without a record label, paid for directly by their fans.",
+      "collocations": [
+        "a crowdfunding campaign",
+        "crowdfunding platforms",
+        "raise money through crowdfunding"
+      ],
+      "family": [
+        "crowdfund (v)"
+      ],
+      "band": 7,
+      "note": "Written as one word. A good modern example in essays about alternatives to state funding.",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "ring-fence",
+      "term": "ring-fence",
+      "pos": "verb",
+      "ipa": "/ˈrɪŋ fens/",
+      "definition": "to protect an amount of money so that it can only be spent on one particular thing",
+      "example": "Arts organisations have called on the government to ring-fence funding for music education so that it cannot be moved to other areas.",
+      "collocations": [
+        "ring-fence funding",
+        "ring-fence a budget",
+        "ring-fenced money"
+      ],
+      "band": 8,
+      "note": "British and hyphenated. It is very common in discussions of public spending.",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "civic-pride",
+      "term": "civic pride",
+      "pos": "noun",
+      "ipa": "/ˌsɪvɪk ˈpraɪd/",
+      "definition": "the feeling of pride that people have in their own town or city",
+      "example": "A successful theatre or festival can boost civic pride, giving residents something positive to say about where they live.",
+      "collocations": [
+        "a sense of civic pride",
+        "boost civic pride",
+        "a source of civic pride"
+      ],
+      "band": 7,
+      "note": "Uncountable. It is a precise term for the social benefits of local arts in essays on funding.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "soft-power",
+      "term": "soft power",
+      "pos": "noun",
+      "ipa": "/ˌsɒft ˈpaʊə(r)/",
+      "definition": "a country's ability to influence others through its culture, values and reputation rather than through military or economic pressure",
+      "example": "Governments that support film, music and international festivals are partly investing in soft power, since cultural exports can make a country more admired abroad.",
+      "antonyms": [
+        "hard power"
+      ],
+      "collocations": [
+        "a source of soft power",
+        "exercise soft power",
+        "cultural soft power"
+      ],
+      "band": 8,
+      "note": "A term from international relations. It gives a strong extra argument for public spending on the arts beyond enjoyment and jobs.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "arts-led-regeneration",
+      "term": "arts-led regeneration",
+      "pos": "noun",
+      "ipa": "/ˌɑːts led rɪˌdʒenəˈreɪʃn/",
+      "definition": "the improvement of a run-down area by using theatres, galleries, studios and festivals to bring in visitors, businesses and new residents",
+      "example": "Turning an empty factory into an arts centre can be the first step in the arts-led regeneration of a struggling district.",
+      "collocations": [
+        "a strategy of arts-led regeneration",
+        "a model of arts-led regeneration"
+      ],
+      "band": 7,
+      "note": "Uncountable. A precise phrase for essays arguing that culture can revive towns; critics point out that it can also push up rents and force out existing residents.",
+      "tags": [
+        "arts-policy"
+      ]
+    },
+    {
+      "id": "stage-fright",
+      "term": "stage fright",
+      "pos": "noun",
+      "ipa": "/ˈsteɪdʒ fraɪt/",
+      "definition": "nervousness felt before or during a performance in front of an audience",
+      "example": "Even experienced actors suffer from stage fright, and some say a little fear actually improves their performance.",
+      "collocations": [
+        "suffer from stage fright",
+        "get stage fright",
+        "overcome stage fright"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'I get stage fright', not 'a stage fright'. Useful in Speaking for talking about presentations too.",
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "production",
+      "term": "production",
+      "pos": "noun",
+      "ipa": "/prəˈdʌkʃn/",
+      "definition": "a particular staging of a play, opera or show, with its own director, cast and design",
+      "example": "The new production moves the story to a modern office, which some critics loved and others found distracting.",
+      "collocations": [
+        "a new production of",
+        "a stage production",
+        "a lavish production",
+        "a student production"
+      ],
+      "family": [
+        "produce (v)",
+        "producer (n)"
+      ],
+      "band": 6,
+      "note": "In this sense it is countable: 'a production of a Shakespeare play'. In other contexts it means making goods.",
+      "tags": [
+        "theatre"
+      ]
+    },
+    {
+      "id": "adaptation",
+      "term": "adaptation",
+      "pos": "noun",
+      "ipa": "/ˌædæpˈteɪʃn/",
+      "definition": "a film, play or television series made from a book or another work",
+      "example": "A good stage adaptation of a novel can encourage audiences to go back and read the book for themselves.",
+      "collocations": [
+        "a stage adaptation",
+        "a film adaptation",
+        "a faithful adaptation",
+        "a loose adaptation"
+      ],
+      "family": [
+        "adapt (v)"
+      ],
+      "band": 7,
+      "note": "Use 'an adaptation of' a book; the verb is 'adapt for': 'The novel was adapted for television.' A 'faithful' adaptation stays close to the original.",
+      "tags": [
+        "theatre"
+      ]
+    },
+    {
+      "id": "choreography",
+      "term": "choreography",
+      "pos": "noun",
+      "ipa": "/ˌkɒriˈɒɡrəfi/",
+      "definition": "the planning and arranging of the movements and steps in a dance",
+      "example": "The choreography was so precise that thirty dancers seemed to move as a single body.",
+      "collocations": [
+        "stunning choreography",
+        "complex choreography",
+        "the choreography of a show"
+      ],
+      "family": [
+        "choreographer (n)",
+        "choreograph (v)"
+      ],
+      "band": 7,
+      "note": "Pronunciation: 'ch' is pronounced /k/, as in 'chorus'.",
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "opera",
+      "term": "opera",
+      "pos": "noun",
+      "ipa": "/ˈɒprə/",
+      "definition": "a dramatic work in which most or all of the words are sung, accompanied by an orchestra",
+      "example": "I went to the opera for the first time last year, expecting to be bored, and was surprised by how emotional the story was.",
+      "collocations": [
+        "go to the opera",
+        "an opera singer",
+        "an opera house"
+      ],
+      "family": [
+        "operatic (adj)"
+      ],
+      "band": 5,
+      "note": "'Go to the opera' refers to the art form or the event; 'an opera' is one particular work.",
+      "tags": [
+        "music",
+        "theatre"
+      ]
+    },
+    {
+      "id": "theatre-goer",
+      "term": "theatre-goer",
+      "pos": "noun",
+      "ipa": "/ˈθɪətə ɡəʊə(r)/",
+      "definition": "a person who goes to the theatre, especially regularly",
+      "example": "Ticket prices of over a hundred pounds risk turning young people away, and with them the theatre-goers of the future.",
+      "collocations": [
+        "a regular theatre-goer",
+        "keen theatre-goers",
+        "attract new theatre-goers"
+      ],
+      "band": 7,
+      "note": "Also written 'theatregoer'. The same pattern gives 'concert-goer' and 'gallery-goer'. British spelling: 'theatre'.",
+      "tags": [
+        "theatre"
+      ]
+    }
+  ]
+}

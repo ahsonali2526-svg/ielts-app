@@ -1,0 +1,208 @@
+{
+  "kind": "reading",
+  "id": "gt-t11-s3",
+  "module": "general",
+  "test": 11,
+  "part": 3,
+  "title": "Under Cover: A Short History of the Umbrella",
+  "blurb": "Follow the umbrella from a royal sunshade in the ancient world to a cheap and easily forgotten everyday object, by way of a stubborn Londoner, a Yorkshire wire maker and a pocket-sized design.",
+  "topic": "history",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Under Cover: A Short History of the Umbrella",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few objects are as ordinary as the umbrella. Most of us own several, usually cheap ones, and think about them only when it starts to rain or when we realise that we have left one on a bus. Yet the umbrella has a long and surprisingly varied history. The word itself offers a clue: it comes, through Italian, from the Latin umbra, meaning 'shade'. For most of the past few thousand years, umbrellas were used to keep off the sun rather than the rain, and carrying one said a great deal about who you were."
+        },
+        {
+          "label": "B",
+          "text": "Some of the earliest evidence comes from ancient Egypt and Assyria, where carvings and paintings show servants holding sunshades over kings and nobles. In these societies, shade was a privilege. Ordinary people worked in the heat, while the powerful moved about in a small circle of shadow that somebody else had to carry. The same idea appears across much of Asia. In parts of South and South-East Asia, for example, rulers were shaded by umbrellas with several tiers, and the number of tiers reflected the importance of the person beneath them."
+        },
+        {
+          "label": "C",
+          "text": "China played a major part in turning the sunshade into protection from the weather. There, where umbrellas have been in use for well over two thousand years, craftsmen built frames from bamboo and covered them with paper or silk, which they treated with oil so that rainwater ran off instead of soaking through. Oiled-paper umbrellas, often beautifully painted, are still made by hand in parts of China today, although they are now often bought as decorations or gifts rather than for everyday use."
+        },
+        {
+          "label": "D",
+          "text": "In Europe, the story was rather different. In ancient Greece and Rome, sunshades were mainly associated with women, and after the fall of the Roman Empire they almost disappeared from daily life, surviving chiefly in religious ceremonies. When they returned in the sixteenth and seventeenth centuries, first in Italy and France, the old association came back with them. In early eighteenth-century England, a lady might carry an umbrella or a parasol, but a man who did so risked being thought foolish or unmanly. A man caught in a shower was expected to put up with it, protected only by his hat and coat, or to pay for a ride in a coach."
+        },
+        {
+          "label": "E",
+          "text": "The person usually credited with changing men's minds is Jonas Hanway, a London merchant who had travelled widely in Russia and Persia and who later became known for his charity work. Around the middle of the eighteenth century, Hanway began carrying an umbrella through the streets of London whenever it rained. He was jeered at in public, most loudly by the drivers of hackney coaches, the horse-drawn taxis of the day, who made much of their money taking people home on wet days and saw the umbrella as a threat to their trade. Hanway took no notice and kept up the habit for around thirty years. By the time he died in 1786, it had become quite normal for a gentleman to carry an umbrella, and some Londoners even called one a 'Hanway'."
+        },
+        {
+          "label": "F",
+          "text": "Even so, umbrellas of this period were clumsy objects. Their ribs were made of whalebone or cane and their covers of oiled silk or heavy cotton, and the whole thing grew heavier still when it was wet. The breakthrough came in 1852, when Samuel Fox, a manufacturer of steel wire from Stocksbridge, near Sheffield, introduced a frame that he called the Paragon. Its ribs were thin strips of steel bent into the shape of a U, a design that made them both light and remarkably strong. Fox's frame was widely copied and remained the basis of most umbrellas for many decades."
+        },
+        {
+          "label": "G",
+          "text": "The next great change concerned size. Even with a steel frame, a full-length umbrella was awkward to carry when it was not needed. In 1928, a German named Hans Haupt developed a telescopic umbrella whose shaft slid into itself, so that the whole thing could be reduced to a fraction of its open length. Haupt is said to have walked with a stick after being injured in the First World War, which made a long umbrella particularly inconvenient for him. Compact folding umbrellas were soon being made in large numbers, and before long people could carry one in a coat pocket or a handbag."
+        },
+        {
+          "label": "H",
+          "text": "Today umbrellas are produced in enormous numbers, most of them in factories in China, and a basic model costs little more than a sandwich. Designers continue to experiment: some canopies have vents that let strong gusts pass through instead of turning the umbrella inside out, and so-called reverse umbrellas close upwards, so that the wet surface ends up on the inside. Yet cheapness has had an unexpected effect. Because an umbrella costs so little, it is also easily forgotten, and umbrellas are among the items most often handed in to lost property offices on public transport. Few of us, it seems, value an object that kings once used to display their power."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has eight paragraphs, A-H. Choose the correct heading for paragraphs B-D and F-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        { "key": "i", "text": "A craft that has died out" },
+        { "key": "ii", "text": "Shade as a sign of rank" },
+        { "key": "iii", "text": "A lighter and stronger skeleton" },
+        { "key": "iv", "text": "Drivers who feared for their income" },
+        { "key": "v", "text": "Shrinking the umbrella for easy carrying" },
+        { "key": "vi", "text": "Learning to keep out the rain" },
+        { "key": "vii", "text": "A wider choice of covering materials" },
+        { "key": "viii", "text": "Long seen as an accessory for women" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": ["ii"],
+          "explanation": "Paragraph B shows sunshades held over 'kings and nobles' and umbrellas whose tiers 'reflected the importance of the person beneath them'. The whole paragraph is about shade showing a person's status, which 'rank' sums up.",
+          "evidence": "In these societies, shade was a privilege."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": ["vi"],
+          "explanation": "Paragraph C explains how Chinese craftsmen treated paper or silk with oil 'so that rainwater ran off'. Heading i is a trap: the paragraph says these umbrellas 'are still made by hand' today, so the craft has not died out.",
+          "evidence": "which they treated with oil so that rainwater ran off instead of soaking through"
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": ["viii"],
+          "explanation": "From ancient Greece and Rome to eighteenth-century England, Paragraph D shows sunshades being 'mainly associated with women', and men who carried one being thought 'unmanly'. That association runs through the whole paragraph.",
+          "evidence": "In ancient Greece and Rome, sunshades were mainly associated with women"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph F",
+          "answer": ["iii"],
+          "explanation": "Paragraph F describes Samuel Fox's steel ribs, which were 'both light and remarkably strong'. A frame of ribs is the umbrella's skeleton. Heading vii is wrong because the covers are mentioned only to explain why older umbrellas were heavy; nothing new about covers is described.",
+          "evidence": "Its ribs were thin strips of steel bent into the shape of a U, a design that made them both light and remarkably strong."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph G",
+          "answer": ["v"],
+          "explanation": "Paragraph G opens with 'The next great change concerned size' and ends with umbrellas small enough for 'a coat pocket or a handbag'. 'Shrinking' paraphrases 'reduced to a fraction of its open length'.",
+          "evidence": "Compact folding umbrellas were soon being made in large numbers, and before long people could carry one in a coat pocket or a handbag."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "What does the writer say about the word 'umbrella'?",
+          "choices": [
+            "It came into English directly from Latin.",
+            "It reflects what the object was first used for.",
+            "It replaced an older English word for a sunshade.",
+            "It was first used to describe a cover against rain."
+          ],
+          "answer": ["B"],
+          "explanation": "Paragraph A says the word comes from Latin umbra, 'meaning shade', and that for most of history umbrellas kept off 'the sun rather than the rain'. The name therefore points to the original purpose. A is wrong because the word came 'through Italian', and D is the opposite of what the text says.",
+          "evidence": "The word itself offers a clue: it comes, through Italian, from the Latin umbra, meaning 'shade'."
+        },
+        {
+          "n": 7,
+          "prompt": "According to the writer, what did men in early eighteenth-century England usually do when it rained?",
+          "choices": [
+            "They carried a small parasol.",
+            "They stayed indoors until the rain stopped.",
+            "They relied on their clothes or paid for transport.",
+            "They borrowed umbrellas from shops."
+          ],
+          "answer": ["C"],
+          "explanation": "Paragraph D says a man in the rain was protected 'only by his hat and coat', or paid 'for a ride in a coach'. A is wrong because it was ladies who carried parasols; a man who did so 'risked being thought foolish'.",
+          "evidence": "A man caught in a shower was expected to put up with it, protected only by his hat and coat, or to pay for a ride in a coach."
+        },
+        {
+          "n": 8,
+          "prompt": "What made Samuel Fox's Paragon frame an improvement on earlier frames?",
+          "choices": [
+            "The shape of its steel ribs made them strong but light.",
+            "Its ribs were made from a better kind of whalebone.",
+            "It allowed the umbrella to fold up very small.",
+            "It came with a cover that stayed light when wet."
+          ],
+          "answer": ["A"],
+          "explanation": "In Paragraph F, the steel ribs were 'bent into the shape of a U', which made them 'both light and remarkably strong'. Whalebone belongs to the older, heavier umbrellas, and folding small is Haupt's later idea in Paragraph G.",
+          "evidence": "Its ribs were thin strips of steel bent into the shape of a U, a design that made them both light and remarkably strong."
+        },
+        {
+          "n": 9,
+          "prompt": "What does the writer say about umbrellas in the final paragraph?",
+          "choices": [
+            "Most are still made by hand.",
+            "Vents have completely solved the problem of strong winds.",
+            "Reverse umbrellas have proved unpopular with buyers.",
+            "Their low price makes people careless with them."
+          ],
+          "answer": ["D"],
+          "explanation": "Paragraph H says that 'Because an umbrella costs so little, it is also easily forgotten', so umbrellas often end up in lost property offices. A is wrong because they are made 'in factories'; B goes further than the text, which says only that designers 'continue to experiment'; and nothing is said about how well reverse umbrellas sell.",
+          "evidence": "Because an umbrella costs so little, it is also easily forgotten"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "body": {
+        "kind": "text",
+        "title": "Jonas Hanway and the umbrella",
+        "text": "Jonas Hanway, a merchant who is also remembered for his [[10]], is generally believed to have made umbrellas acceptable for men. From about the 1750s, he used one in London whenever there was rain. People mocked him in the street, especially the drivers of [[11]], who earned a great deal in wet weather and expected umbrellas to harm their business. Hanway ignored them for roughly [[12]]. When he died, gentlemen commonly carried umbrellas, and some Londoners had even started to use his name for one, calling it a [[13]]."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": ["charity work"],
+          "explanation": "Paragraph E says Hanway 'later became known for his charity work'. 'Remembered for' paraphrases 'became known for'. His travels in Russia and Persia are also mentioned, but they do not fit the gap after 'his'.",
+          "evidence": "who later became known for his charity work"
+        },
+        {
+          "n": 11,
+          "answer": ["hackney coaches"],
+          "explanation": "He was jeered at 'most loudly by the drivers of hackney coaches', who saw the umbrella 'as a threat to their trade'. 'Especially' paraphrases 'most loudly', and 'harm their business' paraphrases 'a threat to their trade'.",
+          "evidence": "most loudly by the drivers of hackney coaches"
+        },
+        {
+          "n": 12,
+          "answer": ["thirty years", "30 years"],
+          "explanation": "Hanway 'took no notice and kept up the habit for around thirty years'. 'Ignored them' paraphrases 'took no notice', and 'roughly' paraphrases 'around'. 1786 is the year he died, not the length of time.",
+          "evidence": "Hanway took no notice and kept up the habit for around thirty years."
+        },
+        {
+          "n": 13,
+          "answer": ["Hanway"],
+          "explanation": "The paragraph ends by saying that 'some Londoners even called one a Hanway', meaning an umbrella. The summary's 'use his name for one' points to this answer.",
+          "evidence": "some Londoners even called one a 'Hanway'"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "tiers", "meaning": "layers placed one above another" },
+    { "term": "jeered", "meaning": "laughed at or shouted at someone rudely in public" },
+    { "term": "hackney coaches", "meaning": "horse-drawn vehicles that could be hired for a journey, like taxis" },
+    { "term": "telescopic", "meaning": "made of sections that slide inside each other so that it can be made shorter" }
+  ]
+}

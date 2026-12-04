@@ -1,0 +1,192 @@
+{
+  "kind": "listening",
+  "id": "ls-t24-p4",
+  "test": 24,
+  "part": 4,
+  "title": "Camels, caravans and go-betweens: trade on the Silk Roads",
+  "blurb": "A history lecture on the Silk Roads: where the name came from, how the trade began, what was carried in each direction, who moved it and why the overland routes lost their importance.",
+  "topic": "history",
+  "scenario": "You will hear part of a lecture in a history course about trade along the Silk Roads.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Daniel Okoye",
+      "role": "Lecturer in world history",
+      "gender": "male",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, everyone. In this part of the course we've been looking at how long-distance trade shaped the ancient and medieval world, and today I want to turn to what are probably the most famous trade routes in history: the Silk Roads, which linked China with Central Asia, India, Persia and, eventually, the Mediterranean."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me begin with the name, because it's much younger than most people think. No merchant in the ancient world ever talked about a Silk Road. The term was coined in 1877 by Ferdinand von Richthofen, a geographer from Germany who had spent several years travelling in China. It caught on, but it's misleading in two ways."
+    },
+    {
+      "speaker": "A",
+      "text": "First, silk was only one of a great many goods. And second, there was never a single road. It's much more accurate to picture a web of tracks and trails, with branches that shifted over the centuries, as well as sea lanes across the Indian Ocean. That's why historians today usually speak of the Silk Roads, in the plural."
+    },
+    {
+      "speaker": "A",
+      "text": "So how did it all start? In about 138 BC, the Han emperor Wu sent an official called Zhang Qian on a mission to the west. China's northern border was constantly being raided by a nomadic people, the Xiongnu, and Zhang Qian's job was to find allies who would help to fight them."
+    },
+    {
+      "speaker": "A",
+      "text": "In that sense, the mission was a failure. He was captured on the way and held prisoner for about ten years, and when he finally reached the people he'd been sent to, they weren't interested. But the reports he brought home about the kingdoms of Central Asia changed the way China looked westward."
+    },
+    {
+      "speaker": "A",
+      "text": "What impressed the Han court most were the horses of the Ferghana Valley, a region that's now shared between Uzbekistan and its neighbours. They were larger and stronger than Chinese breeds, which made them ideal for cavalry, and China eventually went to war to obtain them."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the goods themselves. Moving westwards, the most famous was of course silk. How to produce it was a closely guarded Chinese secret for centuries, and in Rome it became so fashionable that the writer Pliny the Elder complained about the enormous sums the empire was spending on luxuries from the East."
+    },
+    {
+      "speaker": "A",
+      "text": "But silk wasn't only something to wear. Along the frontier it also worked as a kind of money. Documents found in the deserts of north-western China show that soldiers stationed in garrisons there were often paid in rolls of silk, which they then spent in local markets. Light and valuable, silk was far easier to transport than large quantities of coins."
+    },
+    {
+      "speaker": "A",
+      "text": "Goods also flowed the other way. China imported horses, as I've said, along with gold, silver and wool. One import that surprises people is glass. China did make glass of its own, but in a different style, and Roman glass bowls and beads have been found in Chinese tombs, where they were clearly treated as treasures."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, who actually did the trading. It's a common mistake to imagine merchants travelling the entire distance from China to Rome. In fact, very few people ever made the whole journey. Goods were passed from one trader to the next, often many times over, and their price rose at every stage."
+    },
+    {
+      "speaker": "A",
+      "text": "For several centuries, the most important of these go-betweens were the Sogdians, whose homeland was around the city of Samarkand. They set up trading communities in towns right across Central Asia and into China, and Sogdian became the common language of trade along much of the route."
+    },
+    {
+      "speaker": "A",
+      "text": "A set of letters written by Sogdian merchants early in the fourth century, and found in a ruined watchtower near the oasis town of Dunhuang, gives us a vivid picture of their business, and of their worries about money and family."
+    },
+    {
+      "speaker": "A",
+      "text": "How did the goods physically move? On the overland routes, the animal of choice was the Bactrian camel, the kind with two humps. It could carry heavy loads, go for days without water and, just as importantly, survive the bitter cold of a Central Asian winter as well as the summer heat."
+    },
+    {
+      "speaker": "A",
+      "text": "Caravans travelled from one oasis town to the next, and in western China the routes divided to pass either north or south of the Taklamakan Desert, which travellers did their best not to cross. Along the way they stopped at caravanserais, roadside inns built around a courtyard where people and animals could rest, usually about a day's journey apart."
+    },
+    {
+      "speaker": "A",
+      "text": "The Silk Roads carried technologies as well as goods. Take silk itself. China lost its monopoly gradually, but the best-known story comes from the Byzantine historian Procopius. He tells us that in the sixth century a group of monks smuggled silkworm eggs from the east and delivered them to the emperor Justinian in Constantinople, allowing a silk industry to begin in the Byzantine Empire."
+    },
+    {
+      "speaker": "A",
+      "text": "Paper is another example. For a long time, textbooks said that papermaking reached the Islamic world in 751, when Chinese papermakers were taken prisoner after a battle near the Talas River. Most historians now treat that story with caution. Those Sogdian letters I mentioned were already written on paper more than four hundred years earlier, so paper was clearly moving west long before the battle."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, why did the overland routes decline? In the thirteenth and fourteenth centuries, when much of Asia was under Mongol rule, crossing the continent was actually safer than it had ever been. But as the Mongol empire broke apart, the routes became more dangerous again."
+    },
+    {
+      "speaker": "A",
+      "text": "At the same time, the sea was becoming more and more important. A ship could carry far more cargo than a caravan, at a much lower cost, and after European sailors reached India by sailing round Africa at the end of the fifteenth century, a growing share of the trade between Asia and Europe went by water. The overland routes never disappeared completely, but they gradually lost their importance."
+    },
+    {
+      "speaker": "A",
+      "text": "Next week we'll follow those sea routes in more detail."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Trade on the Silk Roads",
+        "text": "# The name\n- Invented in the 19th century by a German [[1]]\n- Misleading: silk was one product among many, and the routes formed a changing [[2]] over land and sea\n# Beginnings\n- c. 138 BC: Zhang Qian sent west to seek [[3]] against the Xiongnu\n- His journey failed in its aim, but his reports changed China's view of the west\n- The Han court especially wanted the [[4]] of Ferghana for its mounted troops\n# Goods\n- Silk: highly fashionable in Rome\n- Silk also acted as currency, e.g. given to [[5]] at frontier garrisons as wages\n- Imports to China included gold, silver, wool and Roman [[6]] objects, valued enough to be buried with the dead\n# Traders and transport\n- Goods changed hands many times; few individuals covered the full distance\n- Sogdians (based near Samarkand): merchants across the region communicated in their [[7]]\n- Bactrian camels coped with long periods without water, summer heat and severe [[8]]\n- Caravanserais: inns spaced roughly a day apart\n# Spread of technology\n- 6th century: Byzantine silk industry made possible when monks obtained silkworm [[9]] for the emperor\n- Paper was travelling west centuries before the battle near the Talas River (751)\n# Decline\n- Under the Mongols, overland journeys became [[10]] than in earlier times\n- Later, ships took an increasing share of trade"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "geographer"
+          ],
+          "explanation": "The term was coined in 1877, in the 19th century, by Ferdinand von Richthofen, 'a geographer from Germany'. The notes turn 'from Germany' into 'German'. Merchants are mentioned only to say that none of them used the name.",
+          "evidence": "The term was coined in 1877 by Ferdinand von Richthofen, a geographer from Germany"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "web"
+          ],
+          "explanation": "There was 'never a single road'; instead the lecturer says to 'picture a web of tracks and trails' whose branches 'shifted over the centuries', which the notes call 'changing'.",
+          "evidence": "It's much more accurate to picture a web of tracks and trails, with branches that shifted over the centuries"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "allies"
+          ],
+          "explanation": "Zhang Qian's job was 'to find allies' to help fight the Xiongnu, who were raiding China's northern border. 'Seek' paraphrases 'find'. The mission failed in this aim, but that does not change what he was sent to do.",
+          "evidence": "Zhang Qian's job was to find allies who would help to fight them"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "horses"
+          ],
+          "explanation": "What 'impressed the Han court most' were the horses of the Ferghana Valley, which were 'ideal for cavalry'. 'Mounted troops' paraphrases 'cavalry'.",
+          "evidence": "What impressed the Han court most were the horses of the Ferghana Valley"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "soldiers"
+          ],
+          "explanation": "Silk 'worked as a kind of money': soldiers in the garrisons 'were often paid in rolls of silk'. 'Given ... as wages' paraphrases 'paid'. Coins are mentioned only as the heavier alternative.",
+          "evidence": "soldiers stationed in garrisons there were often paid in rolls of silk"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "glass"
+          ],
+          "explanation": "Among China's imports, the lecturer singles out glass: Roman glass bowls and beads were found in Chinese tombs and 'treated as treasures'. Gold, silver and wool are already in the notes.",
+          "evidence": "Roman glass bowls and beads have been found in Chinese tombs, where they were clearly treated as treasures"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "language"
+          ],
+          "explanation": "The Sogdians, from around Samarkand, were the leading go-betweens, and 'Sogdian became the common language of trade'. The notes say merchants communicated in it.",
+          "evidence": "Sogdian became the common language of trade along much of the route"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "cold"
+          ],
+          "explanation": "Bactrian camels could 'go for days without water' and survive 'the bitter cold of a Central Asian winter as well as the summer heat'. 'Severe' paraphrases 'bitter'; heat is already given in the notes.",
+          "evidence": "survive the bitter cold of a Central Asian winter as well as the summer heat"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "eggs"
+          ],
+          "explanation": "According to Procopius, monks 'smuggled silkworm eggs' from the east and delivered them to Justinian, which allowed a Byzantine silk industry to begin.",
+          "evidence": "a group of monks smuggled silkworm eggs from the east and delivered them to the emperor Justinian in Constantinople"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "safer"
+          ],
+          "explanation": "Under Mongol rule, 'crossing the continent was actually safer than it had ever been'. 'Overland journeys' paraphrases 'crossing the continent'. The routes only became 'more dangerous' again when the empire broke apart, so 'dangerous' does not fit.",
+          "evidence": "crossing the continent was actually safer than it had ever been"
+        }
+      ]
+    }
+  ]
+}

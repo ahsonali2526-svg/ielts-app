@@ -1,0 +1,276 @@
+{
+  "kind": "reading",
+  "id": "ac-t17-p3",
+  "module": "academic",
+  "test": 17,
+  "part": 3,
+  "title": "Proof by Doing? The Limits of Experimental Archaeology",
+  "blurb": "Rafts, longships and dragged stones make thrilling television. The writer argues that rebuilding the past shows what was possible, not what happened, and asks what reconstructions are really good for.",
+  "topic": "history",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Proof by Doing? The Limits of Experimental Archaeology",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In April 1947 the Norwegian adventurer Thor Heyerdahl and five companions set off from the coast of Peru on a raft of balsa logs. After 101 days at sea, drifting and sailing westward across the Pacific, the Kon-Tiki ran aground on a reef in the Tuamotu Islands of French Polynesia. Heyerdahl's aim was to show that Polynesia could have been settled from South America, and his book about the voyage became an international bestseller. Yet the weight of linguistic, archaeological and genetic evidence points the other way: the ancestors of the Polynesians came from the west, by way of the islands of South-East Asia. The voyage demonstrated that such a crossing was feasible. It could not show that anyone had ever made it, and that gap between the possible and the actual seems to me the central problem of experimental archaeology."
+        },
+        {
+          "label": "B",
+          "text": "The field, which tests ideas about the past by reconstructing ancient tools, buildings, boats and techniques, has achieved a great deal, and I have no wish to belittle it. At an open-air research farm in southern England, founded in the 1970s, archaeologists set out to understand why Iron Age farmers had dug so many pits in the chalk. Over years of trials they found that grain sealed in such a pit keeps well for months: the grain next to the walls begins to sprout, using up the oxygen and giving off carbon dioxide, which keeps the rest dormant. That is experiment at its best: a precise question, a procedure that others can repeat, and an answer that made sense of puzzling remains."
+        },
+        {
+          "label": "C",
+          "text": "Most experiments, however, are of a different kind. They set out to show how something was done: how a monument's stones were moved, how a famous sword was forged, how a pyramid's blocks were raised. When volunteers manage to drag a multi-tonne stone on a wooden sledge, the result is often reported as an explanation. Strictly speaking, it is nothing of the sort. Archaeologists have a name for the difficulty, equifinality: the same end can be reached by different routes. A successful reconstruction establishes one way in which a thing could have been done, but it says nothing about the other ways that nobody has tried. Experiments are therefore far better at ruling ideas out than at ruling them in. If a replica tool cannot produce the marks found on an ancient object, that method can reasonably be set aside. Success, by contrast, merely adds one more candidate to the list."
+        },
+        {
+          "label": "D",
+          "text": "A second difficulty lies with the experimenters themselves. Those who build and test reconstructions are modern volunteers and researchers, not the craftspeople whose work they are imitating. A medieval smith or an ancient boatbuilder would have practised the trade from childhood, often learning methods refined over generations. When a modern team fails, the failure may reveal more about its inexperience than about the method. When it succeeds, it may have drawn, without realising it, on modern knowledge, materials or safety nets: the Kon-Tiki, after all, carried a radio. Neither outcome can simply be read back into the past."
+        },
+        {
+          "label": "E",
+          "text": "None of this makes such work worthless; it means that its value often lies somewhere other than where its promoters claim. In 2007 a full-size reconstruction of an eleventh-century Viking warship, based on a wreck found in a Danish fjord, sailed from Denmark to Dublin, where the original had been built. The voyage established nothing about the ship's history that the surviving timbers had not already revealed. What it produced instead was a different kind of knowledge: how long a crew could row in cold, wet conditions, how the hull behaved in heavy seas, how little room there was to sleep. Dr Paolo Ricci, an archaeologist who has studied several such voyages, calls this 'knowledge of the hands', an understanding that no text or measurement can supply. I agree with him, with one qualification. Such knowledge raises excellent questions, but questions are not answers, and they still have to be tested against what has been excavated."
+        },
+        {
+          "label": "F",
+          "text": "My sharpest criticism is reserved for the way experiments reach the public. Television has taken enthusiastically to reconstruction, and it is easy to see why: a team racing to raise a stone or launch a boat makes compelling viewing. But a programme needs a satisfying ending, and a reconstruction that fails is rarely broadcast. Experiments designed for the camera are also seldom repeated or varied, and they are hardly ever written up in enough detail for others to check them. The audience is left with the impression that a mystery has been solved, when all that has been shown is that a well-funded modern team, working with the benefit of hindsight, could produce something similar."
+        },
+        {
+          "label": "G",
+          "text": "What experimental archaeology needs is not less ambition but more discipline. An experiment should be framed as a test of a clearly stated hypothesis, with the results that would count as failure decided in advance. It should be repeated, ideally by different teams, and its failures should be published with the same care as its successes. Above all, its result should be weighed alongside the rest of the evidence rather than allowed to stand in for it. Heyerdahl's raft was a feat of courage and a magnificent piece of storytelling. As a contribution to the history of the Pacific, however, its main lesson is a cautionary one: being able to do something is not the same as knowing that it was done."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What is the writer's view of the Kon-Tiki expedition in paragraph A?",
+          "choices": [
+            "It gave strong support to Heyerdahl's theory about the settlement of Polynesia.",
+            "It proved that a journey was achievable but not that it had taken place.",
+            "It was the first serious attempt to cross the Pacific on a raft.",
+            "It achieved less than Heyerdahl later claimed in his book."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "In paragraph A the writer says the voyage 'demonstrated that such a crossing was feasible' but 'could not show that anyone had ever made it'. 'Achievable' paraphrases 'feasible'. Option A is the opposite of the writer's view, since the evidence 'points the other way', and options C and D are never stated.",
+          "evidence": "The voyage demonstrated that such a crossing was feasible. It could not show that anyone had ever made it"
+        },
+        {
+          "n": 2,
+          "prompt": "The writer presents the grain-storage trials in paragraph B as an example of",
+          "choices": [
+            "research that took far longer than its organisers had expected.",
+            "a finding that overturned earlier ideas about Iron Age farming.",
+            "an experiment that addressed a clearly defined problem.",
+            "a technique that modern farmers have since adopted."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The writer calls the trials 'experiment at its best' because they had 'a precise question', a repeatable procedure and a useful answer. 'A clearly defined problem' paraphrases 'a precise question'. Option A may tempt because the trials ran 'over years', but the writer never says this was longer than expected.",
+          "evidence": "That is experiment at its best: a precise question, a procedure that others can repeat, and an answer that made sense of puzzling remains."
+        },
+        {
+          "n": 3,
+          "prompt": "What point does the writer make about equifinality in paragraph C?",
+          "choices": [
+            "Most reconstructions of ancient techniques are carried out carelessly.",
+            "Ancient builders generally chose the simplest method available to them.",
+            "Experiments that fail are of little use to archaeologists.",
+            "Showing that a method works does not reveal which method was really used."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Equifinality means 'the same end can be reached by different routes', so a successful reconstruction 'says nothing about the other ways that nobody has tried'. Option C is the opposite of the writer's view: failed experiments are useful because they can rule a method out.",
+          "evidence": "A successful reconstruction establishes one way in which a thing could have been done, but it says nothing about the other ways that nobody has tried."
+        },
+        {
+          "n": 4,
+          "prompt": "Why does the writer mention that the Kon-Tiki carried a radio?",
+          "choices": [
+            "to show that present-day resources can help an experiment to succeed",
+            "to explain how the crew obtained help when the raft ran aground",
+            "to suggest that Heyerdahl misled the public about his methods",
+            "to give an example of equipment that ancient sailors also possessed"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "In paragraph D the radio illustrates the claim that a successful team 'may have drawn, without realising it, on modern knowledge, materials or safety nets'. A radio is a present-day resource of this kind. The writer never says the radio was used after the raft ran aground, and does not accuse Heyerdahl of misleading anyone.",
+          "evidence": "it may have drawn, without realising it, on modern knowledge, materials or safety nets: the Kon-Tiki, after all, carried a radio"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Experimental archaeology has made some genuinely useful contributions.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "At the start of paragraph B the writer says the field 'has achieved a great deal' and that they have 'no wish to belittle it'. The grain-storage trials are then given as an example of a valuable result, so the statement agrees with the writer.",
+          "evidence": "has achieved a great deal, and I have no wish to belittle it"
+        },
+        {
+          "n": 6,
+          "prompt": "If a modern team cannot reproduce an ancient technique, this proves that the technique was never used.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph D the writer says that when a modern team fails, 'the failure may reveal more about its inexperience than about the method'. So a failure proves nothing about the past, which contradicts the statement. Paragraph C says a method can 'reasonably be set aside' in some cases, but that is far weaker than proof.",
+          "evidence": "When a modern team fails, the failure may reveal more about its inexperience than about the method."
+        },
+        {
+          "n": 7,
+          "prompt": "The 2007 voyage provided new information about where the original Viking ship had been built.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "Paragraph E says the voyage 'established nothing about the ship's history that the surviving timbers had not already revealed'. The place where the ship was built was therefore already known, so the voyage did not provide new information about it. What the voyage did offer was practical knowledge about conditions on board.",
+          "evidence": "The voyage established nothing about the ship's history that the surviving timbers had not already revealed."
+        },
+        {
+          "n": 8,
+          "prompt": "Television companies should stop making programmes about archaeological reconstructions.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "In paragraph F the writer criticises how television presents experiments, for example by rarely showing failures. However, the writer never says whether such programmes should stop being made, and the recommendations in paragraph G are about how experiments are run, not about broadcasting. It is impossible to say what the writer thinks."
+        },
+        {
+          "n": 9,
+          "prompt": "Unsuccessful experiments deserve to be reported as thoroughly as successful ones.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph G the writer says an experiment's 'failures should be published with the same care as its successes'. 'Reported as thoroughly' paraphrases 'published with the same care', so the statement agrees with the writer.",
+          "evidence": "its failures should be published with the same care as its successes"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-I, below.",
+      "optionsTitle": "List of Words",
+      "options": [
+        {
+          "key": "A",
+          "text": "detail"
+        },
+        {
+          "key": "B",
+          "text": "evidence"
+        },
+        {
+          "key": "C",
+          "text": "hypothesis"
+        },
+        {
+          "key": "D",
+          "text": "mystery"
+        },
+        {
+          "key": "E",
+          "text": "successful"
+        },
+        {
+          "key": "F",
+          "text": "expensive"
+        },
+        {
+          "key": "G",
+          "text": "audience"
+        },
+        {
+          "key": "H",
+          "text": "tradition"
+        },
+        {
+          "key": "I",
+          "text": "accurate"
+        }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "Reconstructions on screen, and a better approach",
+        "text": "The reconstructions that viewers see on television are mostly [[10]] ones, since programme makers want a satisfying conclusion and attempts that go wrong are seldom shown. Such experiments are rarely repeated, and the [[11]] in which they are recorded is usually too limited for other researchers to verify them. Viewers may therefore come away believing that a [[12]] has been cleared up. The writer proposes that every experiment should set out to test a [[13]], with the conditions for failure agreed beforehand, and that its outcome should be considered together with other [[14]] instead of replacing it."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph F says 'a reconstruction that fails is rarely broadcast', so the ones viewers see are mostly successful. 'Expensive' may tempt because the paragraph mentions a 'well-funded' team, but the reason given in the summary, that failures are seldom shown, points only to 'successful'.",
+          "evidence": "But a programme needs a satisfying ending, and a reconstruction that fails is rarely broadcast."
+        },
+        {
+          "n": 11,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph F says these experiments are 'hardly ever written up in enough detail for others to check them'. 'Too limited for other researchers to verify' paraphrases 'not in enough detail for others to check'.",
+          "evidence": "they are hardly ever written up in enough detail for others to check them"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph F says the audience is left with 'the impression that a mystery has been solved'. 'Cleared up' paraphrases 'solved'. 'Audience' appears in the same sentence, but it refers to the viewers, not to what has been solved.",
+          "evidence": "The audience is left with the impression that a mystery has been solved"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph G says an experiment 'should be framed as a test of a clearly stated hypothesis'. The summary's 'set out to test a ...' paraphrases 'framed as a test of'.",
+          "evidence": "An experiment should be framed as a test of a clearly stated hypothesis"
+        },
+        {
+          "n": 14,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph G says the result 'should be weighed alongside the rest of the evidence rather than allowed to stand in for it'. 'Considered together with' paraphrases 'weighed alongside', and 'instead of replacing it' paraphrases 'rather than allowed to stand in for it'.",
+          "evidence": "its result should be weighed alongside the rest of the evidence rather than allowed to stand in for it"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "balsa",
+      "meaning": "a tropical tree with very light wood that floats well"
+    },
+    {
+      "term": "dormant",
+      "meaning": "alive but not growing or active for a period"
+    },
+    {
+      "term": "fjord",
+      "meaning": "a long, narrow inlet of the sea between high cliffs, common in Scandinavia"
+    },
+    {
+      "term": "hindsight",
+      "meaning": "understanding of an event that comes only after it has happened"
+    }
+  ]
+}

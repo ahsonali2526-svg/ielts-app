@@ -1,0 +1,384 @@
+{
+  "kind": "listening",
+  "id": "ls-t22-p2",
+  "test": 22,
+  "part": 2,
+  "title": "An induction talk for new hospital volunteers",
+  "blurb": "The manager of a hospital's volunteer service tells new volunteers what they must do before their first shift and how to behave on the wards, then shows them round the ground floor on a plan.",
+  "topic": "health",
+  "scenario": "You will hear a woman who runs a hospital's volunteer service giving an induction talk to a group of new volunteers.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Maggie Thornbury",
+      "role": "Manager of the volunteer service at Ellerby General Hospital",
+      "gender": "female",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Hello, everyone, and welcome to Ellerby General Hospital. My name's Maggie Thornbury, and I manage the volunteer service here. Thank you all for giving up your time to join us. This morning's induction is in two parts. First, I'll go through what still needs to happen before you start, and some of the rules we ask all volunteers to follow. Then I'll show you round the ground floor on the plan, because that's where most of you will be based."
+    },
+    {
+      "speaker": "A",
+      "text": "So, before your first shift. You've all had your references checked already, so you don't need to worry about that. And you've just done the fire safety session with our fire officer, so that's one more thing ticked off. What you do still need to do is the infection control course. It's online, it takes about forty minutes, and you'll get a link by email this afternoon. Nobody goes onto a ward without it."
+    },
+    {
+      "speaker": "A",
+      "text": "The other thing is your identity badge. We took your photos earlier, and the badges will be ready from Thursday. You'll need to collect yours in person from the security office, because you have to sign for it, and you must wear it at all times when you're on duty."
+    },
+    {
+      "speaker": "A",
+      "text": "Some of you asked about the flu jab. We'd certainly encourage you to have one, and it's free here, but it's entirely your choice. And as for uniform, there's nothing to buy. Your green volunteer tops are in the bags you were given this morning."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, a word about the wards. Patients will often ask you for help, and most of the time that's absolutely fine: fetching a newspaper, finding their glasses, or just sitting and having a chat. But there's one thing you must never do, and that's help a patient to move, whether it's getting out of bed, sitting up or walking to the bathroom."
+    },
+    {
+      "speaker": "A",
+      "text": "Even if the patient seems perfectly steady on their feet, and even if there's another volunteer there with you, the answer is always the same: go and find a nurse or a healthcare assistant. They're trained to do it safely, and they know each patient's condition."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm often asked about expenses. Parking, I'm afraid, is a bit of a sore point. Volunteers pay the same charges as visitors, and we're not able to refund them. If you come by bus or train, though, keep your tickets, and we'll pay you back in full at the end of each month. You also get a discount in the hospital restaurant, although meals aren't free, I'm sorry to say."
+    },
+    {
+      "speaker": "A",
+      "text": "One more thing, and it's important. Ellerby isn't a big town, so sooner or later you'll see someone you know here, as a patient or a visitor. That's fine. You can say hello, and there's no need to report it to anyone. But whatever you see or hear in the hospital stays here. That means not mentioning it to anyone at all, not even your own family, and certainly not online."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, could you all turn to the plan of the ground floor in your welcome pack? On it, we're standing in the main entrance hall, with Station Road behind us. The main corridor runs straight ahead of you from here, up to a second corridor that runs across the building."
+    },
+    {
+      "speaker": "A",
+      "text": "First of all, the volunteers' office, which is where you'll sign in at the start of every shift. As you come in through the main entrance, the reception desk is on your right, and our office is directly opposite it, immediately on your left. If it's locked, ask at reception for the key."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the wheelchair store. Many of you will be meeting patients at the entrance and taking them to their appointments, so you'll be in and out of there a lot. It's the room right next to reception, in the front right-hand corner of the building. Please always bring the chairs back there, and not to the room behind it, which belongs to the physiotherapy team."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the lockers and changing room. Walk up the main corridor, and the room on your left after the volunteers' office is a storeroom, which is always kept locked. The lockers aren't in there. They're in the room next door to it, at the far left of the building, directly behind the X-ray department. On the other side of the main corridor, by the way, is the pharmacy."
+    },
+    {
+      "speaker": "A",
+      "text": "Then there's the patient advice centre. If a patient or a relative has a complaint, or a question you can't answer, this is where you send them. Go right to the top of the main corridor, and cross over the corridor that runs across the building. Facing you there are two rooms: the restaurant on the left, and the patient advice centre on the right."
+    },
+    {
+      "speaker": "A",
+      "text": "And lastly, the multi-faith room, which is open day and night to patients, visitors and staff of any faith, or none. A lot of people still head for the back right-hand corner, because that's where the old chapel used to be, but that room is now used for staff training. The multi-faith room is at the opposite end of the building, in the back left-hand corner, on the far side of the restaurant."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that's everything for the ground floor. Let's have a short break for coffee, and then I'll take you up to see one of the wards."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO things do the volunteers still have to do before their first shift?",
+      "options": [
+        {
+          "key": "A",
+          "text": "attend a fire safety session"
+        },
+        {
+          "key": "B",
+          "text": "have a flu vaccination"
+        },
+        {
+          "key": "C",
+          "text": "collect an identity badge in person"
+        },
+        {
+          "key": "D",
+          "text": "complete a course on the internet"
+        },
+        {
+          "key": "E",
+          "text": "buy a uniform"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "D"
+          ],
+          "explanation": "References and the fire safety session are already done (so not A). What the volunteers 'still need to do is the infection control course', which is online and compulsory before going onto a ward.",
+          "evidence": "What you do still need to do is the infection control course. It's online"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Badges must be collected 'in person from the security office' because volunteers have to sign for them. The flu jab (B) is 'entirely your choice', and there is 'nothing to buy' for the uniform (E).",
+          "evidence": "You'll need to collect yours in person from the security office, because you have to sign for it"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 3,
+          "prompt": "What should a volunteer do if a patient asks for help getting out of bed?",
+          "choices": [
+            "fetch a member of the ward staff",
+            "help only if the patient seems steady",
+            "ask another volunteer to assist"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Volunteers must never help a patient to move. Maggie rules out B ('Even if the patient seems perfectly steady') and C ('even if there's another volunteer there with you'): the answer is always to find a nurse or healthcare assistant.",
+          "evidence": "the answer is always the same: go and find a nurse or a healthcare assistant"
+        },
+        {
+          "n": 4,
+          "prompt": "What can volunteers claim back from the hospital?",
+          "choices": [
+            "parking charges",
+            "bus and train fares",
+            "the cost of meals"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Parking charges cannot be refunded, and volunteers only get a discount in the restaurant because 'meals aren't free'. Bus and train fares are paid back 'in full' if volunteers keep their tickets.",
+          "evidence": "If you come by bus or train, though, keep your tickets, and we'll pay you back in full at the end of each month."
+        },
+        {
+          "n": 5,
+          "prompt": "What should volunteers do if they see someone they know in the hospital?",
+          "choices": [
+            "avoid speaking to the person",
+            "report it to the volunteers' office",
+            "keep what they see to themselves"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Volunteers 'can say hello' (so not A) and there is 'no need to report it' (so not B). What matters is that whatever they see or hear stays in the hospital and is not mentioned to anyone.",
+          "evidence": "But whatever you see or hear in the hospital stays here. That means not mentioning it to anyone at all"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 72,
+        "features": [
+          {
+            "kind": "road",
+            "points": [
+              [
+                0,
+                67
+              ],
+              [
+                100,
+                67
+              ]
+            ],
+            "label": "Station Road"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                50,
+                60
+              ],
+              [
+                50,
+                30
+              ]
+            ],
+            "label": "Main corridor"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                6,
+                30
+              ],
+              [
+                94,
+                30
+              ]
+            ]
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 8,
+            "w": 16,
+            "h": 16,
+            "letter": "A"
+          },
+          {
+            "kind": "building",
+            "x": 28,
+            "y": 8,
+            "w": 16,
+            "h": 16,
+            "label": "Restaurant"
+          },
+          {
+            "kind": "building",
+            "x": 56,
+            "y": 8,
+            "w": 16,
+            "h": 16,
+            "letter": "B"
+          },
+          {
+            "kind": "building",
+            "x": 78,
+            "y": 8,
+            "w": 16,
+            "h": 16,
+            "letter": "C"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 35,
+            "w": 16,
+            "h": 10,
+            "letter": "D"
+          },
+          {
+            "kind": "building",
+            "x": 28,
+            "y": 35,
+            "w": 16,
+            "h": 10,
+            "letter": "E"
+          },
+          {
+            "kind": "building",
+            "x": 56,
+            "y": 35,
+            "w": 16,
+            "h": 10,
+            "label": "Pharmacy"
+          },
+          {
+            "kind": "building",
+            "x": 78,
+            "y": 35,
+            "w": 16,
+            "h": 10,
+            "letter": "F"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 49,
+            "w": 16,
+            "h": 10,
+            "label": "X-ray"
+          },
+          {
+            "kind": "building",
+            "x": 28,
+            "y": 49,
+            "w": 16,
+            "h": 10,
+            "letter": "G"
+          },
+          {
+            "kind": "building",
+            "x": 56,
+            "y": 49,
+            "w": 16,
+            "h": 10,
+            "label": "Reception"
+          },
+          {
+            "kind": "building",
+            "x": 78,
+            "y": 49,
+            "w": 16,
+            "h": 10,
+            "letter": "H"
+          },
+          {
+            "kind": "point",
+            "icon": "entrance",
+            "x": 50,
+            "y": 62,
+            "label": "Main entrance"
+          },
+          {
+            "kind": "you-are-here",
+            "x": 50,
+            "y": 56
+          }
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Volunteers' office",
+          "answer": [
+            "G"
+          ],
+          "explanation": "Coming in through the main entrance, reception is on the right and the volunteers' office is 'directly opposite it, immediately on your left', which is G.",
+          "evidence": "our office is directly opposite it, immediately on your left"
+        },
+        {
+          "n": 7,
+          "prompt": "Wheelchair store",
+          "answer": [
+            "H"
+          ],
+          "explanation": "The store is 'right next to reception, in the front right-hand corner of the building', which is H. F, the room behind it, belongs to the physiotherapy team.",
+          "evidence": "It's the room right next to reception, in the front right-hand corner of the building."
+        },
+        {
+          "n": 8,
+          "prompt": "Lockers and changing room",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The room after the volunteers' office on the left of the main corridor (E) is a locked storeroom. The lockers are in the room next door to it, at the far left of the building, 'directly behind the X-ray department', which is D. A is also on the left, but it is at the back of the building, across the second corridor.",
+          "evidence": "They're in the room next door to it, at the far left of the building, directly behind the X-ray department."
+        },
+        {
+          "n": 9,
+          "prompt": "Patient advice centre",
+          "answer": [
+            "B"
+          ],
+          "explanation": "At the top of the main corridor, across the cross corridor, two rooms face you: the restaurant on the left and the patient advice centre 'on the right', which is B.",
+          "evidence": "Facing you there are two rooms: the restaurant on the left, and the patient advice centre on the right."
+        },
+        {
+          "n": 10,
+          "prompt": "Multi-faith room",
+          "answer": [
+            "A"
+          ],
+          "explanation": "C, in the back right-hand corner, was the old chapel and is now a training room. The multi-faith room is 'in the back left-hand corner, on the far side of the restaurant', which is A.",
+          "evidence": "The multi-faith room is at the opposite end of the building, in the back left-hand corner, on the far side of the restaurant."
+        }
+      ]
+    }
+  ]
+}

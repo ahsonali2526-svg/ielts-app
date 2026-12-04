@@ -1,0 +1,229 @@
+{
+  "kind": "reading",
+  "id": "ac-t19-p1",
+  "module": "academic",
+  "test": 19,
+  "part": 1,
+  "title": "Borrowed Light: How Roads Show the Way at Night",
+  "blurb": "Road studs, painted lines and road signs glow in the dark without any power supply. How retroreflection works, from the cat's eye to tiny glass beads and prisms on the Moon.",
+  "topic": "technology",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Borrowed Light: How Roads Show the Way at Night",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Anyone who has driven along an unlit country road at night knows how quickly its edges disappear beyond the reach of the headlights. On most main roads, however, lines, signs and small studs shine brightly out of the darkness, even though none of them is connected to an electricity supply. They work by a principle known as retroreflection, and the way engineers have put it to use over the past century is a good example of a simple idea becoming an everyday necessity."
+        },
+        {
+          "label": "B",
+          "text": "Most surfaces reflect light in one of two ways. A mirror sends a beam away at the same angle as the one at which it arrived, so headlights striking a mirror at the roadside would simply bounce off across the fields. A matt surface, such as ordinary paint, scatters light in all directions, and only a tiny fraction of it finds its way back to the driver. A retroreflector behaves quite differently: it returns light along the path by which it came, back towards its source. Because a driver's eyes are only a short distance above the car's headlights, the returning light looks remarkably bright to the person at the wheel, while other road users, viewing it from a different angle, scarcely notice it."
+        },
+        {
+          "label": "C",
+          "text": "Nature arrived at a similar solution long ago. Many animals that are active at night, cats among them, have a reflective layer behind the retina which bounces light back through the eye, giving its light-sensitive cells a second chance to detect it. Some of this light escapes again, which is why a cat's eyes seem to glow when they are caught in a beam. In 1934 Percy Shaw, a road contractor from Halifax in the north of England, patented a road stud based on the same idea, and it soon became known by the same name: the cat's eye. According to a popular story, the idea came to him when the eyes of a real cat reflected his headlights on a dark night, but there is no way of confirming this."
+        },
+        {
+          "label": "D",
+          "text": "Shaw's design is cleverer than it first appears. Each stud consists of a flexible rubber pad held in a cast-iron base, which is sunk into the road so that only a low dome is left above the surface. Two pairs of glass lenses are fitted into the pad, one pair facing each direction of traffic, with a reflective coating behind them. When a wheel passes over the stud, the rubber is pushed down into the base, out of harm's way, so the glass is not crushed. At the same time, the lenses are wiped by the rubber around them, which cleans them with the rainwater that gathers in the base. The studs therefore clean themselves every time they are driven over, which helped them to last for years with little maintenance. Shaw set up a company to manufacture them in 1935, and demand rose sharply during the Second World War, when street lighting was switched off at night and vehicles had to travel with their headlights masked."
+        },
+        {
+          "label": "E",
+          "text": "The same principle now runs along the road itself. When lines are painted, or laid down as hot thermoplastic, tiny glass beads, many of them no larger than grains of sand, are scattered over the material while it is still soft. Roughly half of each bead sinks in, while the rest remains exposed. Light entering a bead is bent, strikes the paint behind it and is sent back towards the vehicle, so that every bead acts as a miniature retroreflector. The weakness of such markings becomes obvious in heavy rain, when a thin film of water covers the beads and the lines can almost vanish. For this reason, some markings are given a raised, ribbed surface which stands above the water, and many roads still depend on studs where clear guidance matters most."
+        },
+        {
+          "label": "F",
+          "text": "Studs can also carry information through their colour. In Britain, for instance, white studs separate lanes or mark the middle of the road, red ones mark its left-hand edge, amber ones run beside the central reservation of motorways and dual carriageways, and green ones show where slip roads and lay-bys meet the main carriageway. A newer type of stud does not depend on headlights at all. Solar-powered studs contain a small panel which charges a battery during the day, and light-emitting diodes which glow or flash after dark, revealing the line of a bend long before a car's lamps could reach it. These are considerably more expensive than ordinary studs, however, and are generally reserved for places such as sharp bends and unlit junctions."
+        },
+        {
+          "label": "G",
+          "text": "Road signs rely on yet another design. Many modern signs are covered with a sheeting that contains thousands of microscopic prisms, each shaped like the corner of a cube. Light that enters such a corner is reflected off three surfaces set at right angles to one another and leaves travelling back in the direction from which it came, across a wide range of angles. The same geometry has been put to use far beyond the roadside. Astronauts on three of the Apollo missions left panels of these corner reflectors on the surface of the Moon, and scientists still aim lasers at them from observatories on Earth, timing the returning light to measure the distance between the two bodies with remarkable precision."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Sending light back to the driver",
+        "text": "# Three kinds of reflection\n- mirror: the beam leaves at an [[1]] that matches that of the incoming light\n- matt surface: light is spread in every direction, so very little returns to the driver\n- retroreflector: light travels back to its [[2]]\n# The cat's eye\n- patented by Percy Shaw in 1934\n- glass lenses are set in a pad made of [[3]]\n- the lenses are kept clean with [[4]] collected in the base\n- became much more widely used in wartime, when street [[5]] was turned off\n# Painted lines\n- glass beads in the paint act as tiny reflectors\n- lines may become almost invisible in heavy [[6]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "angle"
+          ],
+          "explanation": "Paragraph B says a mirror sends a beam away 'at the same angle as the one at which it arrived'. In the notes, 'matches that of the incoming light' paraphrases 'the same ... as the one at which it arrived', so the missing word is 'angle'.",
+          "evidence": "A mirror sends a beam away at the same angle as the one at which it arrived"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "source"
+          ],
+          "explanation": "Paragraph B says a retroreflector 'returns light along the path by which it came, back towards its source'. 'Travels back to' paraphrases 'returns ... back towards'. 'Path' does not fit, because the note needs the place the light returns to, not the route it takes.",
+          "evidence": "it returns light along the path by which it came, back towards its source"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "rubber"
+          ],
+          "explanation": "Paragraph D says each stud has 'a flexible rubber pad' and that the glass lenses 'are fitted into the pad'. The base is made of cast iron, but the question asks about the pad, so the answer is 'rubber'.",
+          "evidence": "Each stud consists of a flexible rubber pad held in a cast-iron base"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "rainwater"
+          ],
+          "explanation": "Paragraph D explains that the rubber cleans the lenses 'with the rainwater that gathers in the base'. 'Collected' paraphrases 'gathers'.",
+          "evidence": "which cleans them with the rainwater that gathers in the base"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "lighting"
+          ],
+          "explanation": "Paragraph D says demand 'rose sharply during the Second World War, when street lighting was switched off at night'. 'Turned off' paraphrases 'switched off', and 'became much more widely used' matches 'demand rose sharply'.",
+          "evidence": "demand rose sharply during the Second World War, when street lighting was switched off at night"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "rain"
+          ],
+          "explanation": "Paragraph E says the weakness of painted markings 'becomes obvious in heavy rain', when water covers the beads and 'the lines can almost vanish'. 'Become almost invisible' paraphrases 'almost vanish'.",
+          "evidence": "The weakness of such markings becomes obvious in heavy rain, when a thin film of water covers the beads and the lines can almost vanish."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Light from a retroreflector appears brighter to the driver than to other people on the road.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B says the returning light 'looks remarkably bright to the person at the wheel', while other road users 'scarcely notice it'. The person at the wheel is the driver, so the statement agrees with the passage.",
+          "evidence": "the returning light looks remarkably bright to the person at the wheel, while other road users, viewing it from a different angle, scarcely notice it"
+        },
+        {
+          "n": 8,
+          "prompt": "It is known for certain how Percy Shaw first thought of the cat's eye.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C gives the popular story about a real cat reflecting Shaw's headlights, but adds that 'there is no way of confirming this'. So the origin of the idea is not known for certain, and the statement contradicts the passage.",
+          "evidence": "According to a popular story, the idea came to him when the eyes of a real cat reflected his headlights on a dark night, but there is no way of confirming this."
+        },
+        {
+          "n": 9,
+          "prompt": "The cat's eye was designed so that passing traffic would not break the glass.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D explains that when a wheel passes over the stud, the rubber is pushed down into the base 'out of harm's way, so the glass is not crushed'. Not breaking the glass paraphrases 'the glass is not crushed', so the statement is TRUE.",
+          "evidence": "When a wheel passes over the stud, the rubber is pushed down into the base, out of harm's way, so the glass is not crushed."
+        },
+        {
+          "n": 10,
+          "prompt": "Glass beads reflect light more effectively in thermoplastic than in ordinary paint.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E says glass beads are added both to painted lines and to lines laid down as hot thermoplastic, but it never compares how well the beads work in the two materials. There is no information either way, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 11,
+          "prompt": "Solar-powered studs are now found along most main roads.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F says solar-powered studs are 'considerably more expensive' and 'generally reserved for places such as sharp bends and unlit junctions'. Being kept for particular places contradicts the idea that they are found along most main roads.",
+          "evidence": "These are considerably more expensive than ordinary studs, however, and are generally reserved for places such as sharp bends and unlit junctions."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO statements about corner-shaped prisms are made in the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They help painted lines to remain visible in wet weather."
+        },
+        {
+          "key": "B",
+          "text": "They return light in its original direction even when it does not arrive head-on."
+        },
+        {
+          "key": "C",
+          "text": "They were first developed for use in space exploration."
+        },
+        {
+          "key": "D",
+          "text": "They have been used to calculate how far away the Moon is."
+        },
+        {
+          "key": "E",
+          "text": "They depend on a battery that is charged during the day."
+        }
+      ],
+      "items": [
+        {
+          "n": 12,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph G says light entering a corner prism 'leaves travelling back in the direction from which it came, across a wide range of angles'. 'Even when it does not arrive head-on' paraphrases 'across a wide range of angles'. Option A is wrong: it is the raised, ribbed surface in paragraph E that helps lines in rain.",
+          "evidence": "leaves travelling back in the direction from which it came, across a wide range of angles"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph G says scientists aim lasers at the corner reflectors on the Moon, 'timing the returning light to measure the distance between the two bodies'. Option C is not stated: the passage says the geometry was used in space, not that it was first developed there. Option E describes solar-powered studs in paragraph F.",
+          "evidence": "timing the returning light to measure the distance between the two bodies with remarkable precision"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "matt",
+      "meaning": "dull and not shiny"
+    },
+    {
+      "term": "thermoplastic",
+      "meaning": "a plastic material that becomes soft when heated and hard when it cools, used for road markings"
+    },
+    {
+      "term": "central reservation",
+      "meaning": "the strip of land that separates the two sides of a motorway or large road"
+    },
+    {
+      "term": "lay-by",
+      "meaning": "an area at the side of a road where vehicles can stop"
+    },
+    {
+      "term": "slip road",
+      "meaning": "a short road used to join or leave a motorway or main road"
+    }
+  ]
+}

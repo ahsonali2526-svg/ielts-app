@@ -1,0 +1,340 @@
+{
+  "kind": "listening",
+  "id": "ls-t25-p3",
+  "test": 25,
+  "part": 3,
+  "title": "Preparing a presentation on crowdfunding",
+  "blurb": "Two business students plan a presentation on how small businesses raise money through crowdfunding, discussing their sources, five case studies and the advice they will give.",
+  "topic": "business",
+  "scenario": "You will hear two business students, Amara and Leon, planning a presentation on crowdfunding for small businesses.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Amara",
+      "role": "Business studies student",
+      "gender": "female",
+      "accent": "american"
+    },
+    {
+      "id": "B",
+      "name": "Leon",
+      "role": "Business studies student",
+      "gender": "male",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "OK, Leon, the presentation's a week on Thursday, and we've got fifteen minutes. I think we've done enough reading to start planning it properly."
+    },
+    {
+      "speaker": "B",
+      "text": "Agreed. I have to say, I'm glad we went for crowdfunding. When I first saw Dr Patel's list of topics, nothing on it really grabbed me."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, it wasn't on her list at all, was it? We had to ask her specially. I'd never have thought of it if you hadn't told me about that bike repair shop."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh yeah, the one round the corner from my flat. They needed money to move into a bigger workshop, so they ran a campaign online, and I chipped in twenty pounds. I got a free service for my bike in return. That's really what made me want to find out how it all works."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd assumed there'd be loads of research on it, given how popular it's become, but there's surprisingly little."
+    },
+    {
+      "speaker": "B",
+      "text": "There isn't, is there? And the figures that are out there are a bit of a problem. Did you notice where most of the numbers on success rates come from?"
+    },
+    {
+      "speaker": "A",
+      "text": "Mostly the platforms, I think. The websites that host the campaigns."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. They obviously want to look good, so we can't really treat their figures as independent. Some of them are a few years old as well, but I don't think that matters much."
+    },
+    {
+      "speaker": "A",
+      "text": "No, and at least they include plenty of small firms, which is what we're interested in. But we should definitely point out who produced the figures, maybe on the slide itself."
+    },
+    {
+      "speaker": "B",
+      "text": "Good idea. Now, we need to explain the main types of crowdfunding early on, because I don't think everyone knows the difference between, say, giving money in return for a reward and buying shares in a company."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd thought of putting them all in a table."
+    },
+    {
+      "speaker": "B",
+      "text": "Hmm. Four types with all the details would be a lot of text on one slide. People would sit there reading it instead of listening to us."
+    },
+    {
+      "speaker": "A",
+      "text": "True. What about that animated video we found?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's good, but it's nearly four minutes long. That's more than a quarter of our time gone."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, so how about this? We invent a business, say a small café that needs ten thousand pounds for a new kitchen, and show how it could raise the money in each of the different ways. That way, everyone's following one simple story."
+    },
+    {
+      "speaker": "B",
+      "text": "I like that. Let's do it. Then the case studies. We've got five businesses, so maybe a slide each?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes. Let's start with the board game designer, since that's the one everybody remembers."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. A lot of board game campaigns end up months late getting the games to their backers, but this one actually delivered on time. The interesting thing for me was that they didn't print a single copy until the campaign was over. They used it to find out whether enough people really wanted the game before they paid for production."
+    },
+    {
+      "speaker": "A",
+      "text": "Then the village shop. When the owner retired, nobody wanted to buy it, so the residents raised the money to keep it open. And almost all of it came from people who already did their shopping there every week, rather than from strangers online."
+    },
+    {
+      "speaker": "B",
+      "text": "Which makes sense. Then the brewery. Their first campaign was a complete failure, wasn't it?"
+    },
+    {
+      "speaker": "A",
+      "text": "It was. They asked for far too much money. But they came back six months later with a much smaller target, and that time they made it easily."
+    },
+    {
+      "speaker": "B",
+      "text": "Then the children's clothing brand. People assume it must have hit its target within hours, because it was all over the news, but it actually took nearly three weeks."
+    },
+    {
+      "speaker": "A",
+      "text": "And then there was the postage. They had backers in more than twenty countries and hadn't worked out what it would cost to send everything abroad. They ended up spending a lot more than they'd planned, although, to be fair, everything still arrived on time."
+    },
+    {
+      "speaker": "B",
+      "text": "And finally the bakery. Their campaign did reach its target, but only on the very last day. What happened next was the exciting part. The buyer for a big supermarket chain saw it and got in touch, and now their bread's on sale in over a hundred stores."
+    },
+    {
+      "speaker": "A",
+      "text": "Amazing. OK, and then we finish with some advice for small businesses. What did you have in mind?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, a lot of websites suggest setting a low target, so you're more likely to reach it."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm not sure about that. If the campaign only raises the minimum, you might not have enough to actually do what you promised. I think that's a risky thing to recommend."
+    },
+    {
+      "speaker": "B",
+      "text": "Fair point. What about making a video? Nearly all the successful campaigns had one."
+    },
+    {
+      "speaker": "A",
+      "text": "They did, but everyone knows that already. I'd rather spend our time on things people might not think of, like the first few days. The campaigns that did well told their friends, family and regular customers about it in advance, so that lots of them pledged on the very first day. Strangers are far more likely to back something that's already off to a good start."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, that should definitely go in. And after the clothing brand, we've got to say something about delivery. Work out how much it'll cost to send out every reward before you even launch."
+    },
+    {
+      "speaker": "A",
+      "text": "Absolutely. Should we say anything about the number of rewards? Some campaigns offered about fifteen different options."
+    },
+    {
+      "speaker": "B",
+      "text": "I suspect that just confuses people, but we haven't really got any evidence for it, so let's leave it out."
+    },
+    {
+      "speaker": "A",
+      "text": "OK. Two pieces of advice, then. I'll start drafting the slides tonight."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why did the students choose crowdfunding as their topic?",
+          "choices": [
+            "It was on their tutor's list of suggested topics.",
+            "Leon had supported a crowdfunding campaign himself.",
+            "A great deal of research has been published on it."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The topic 'wasn't on her list at all', so A is wrong, and Amara found 'surprisingly little' research, so C is wrong. Leon gave twenty pounds to a local bike shop's campaign, and that is what made him want to find out how crowdfunding works.",
+          "evidence": "That's really what made me want to find out how it all works."
+        },
+        {
+          "n": 2,
+          "prompt": "What problem do the students mention with the figures on success rates?",
+          "choices": [
+            "Many of them are out of date.",
+            "They mostly come from the crowdfunding websites.",
+            "They do not include enough small firms."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Most of the numbers come from the platforms, which 'want to look good', so the figures are not independent. Some are a few years old, but Leon says that does not matter much (not A), and they include 'plenty of small firms' (not C).",
+          "evidence": "They obviously want to look good, so we can't really treat their figures as independent."
+        },
+        {
+          "n": 3,
+          "prompt": "How will the students explain the different types of crowdfunding?",
+          "choices": [
+            "by using an imaginary business as an example",
+            "by presenting the details in a table",
+            "by showing a short animated video"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The table would mean too much text on one slide (not B), and the video would take more than a quarter of their time (not C). They agree to invent a small café and show how it could raise money in each way: 'I like that. Let's do it.'",
+          "evidence": "We invent a business, say a small café that needs ten thousand pounds for a new kitchen"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What do the students say about each business's crowdfunding campaign? Choose FIVE answers from the box and write the correct letter, A-G, next to each business.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "It reached its target within a few hours."
+        },
+        {
+          "key": "B",
+          "text": "It succeeded at the second attempt."
+        },
+        {
+          "key": "C",
+          "text": "It was late delivering rewards to backers."
+        },
+        {
+          "key": "D",
+          "text": "It attracted interest from a major retailer."
+        },
+        {
+          "key": "E",
+          "text": "Most of its money came from existing customers."
+        },
+        {
+          "key": "F",
+          "text": "Its costs were higher than planned."
+        },
+        {
+          "key": "G",
+          "text": "It was used to test demand for a product."
+        }
+      ],
+      "items": [
+        {
+          "n": 4,
+          "prompt": "Board game designer",
+          "answer": [
+            "G"
+          ],
+          "explanation": "The designer printed nothing until the campaign was over and used it to find out whether enough people wanted the game, which means testing demand. C is the trap: many board game campaigns are late, but 'this one actually delivered on time'.",
+          "evidence": "They used it to find out whether enough people really wanted the game before they paid for production."
+        },
+        {
+          "n": 5,
+          "prompt": "Village shop",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Almost all the money came from 'people who already did their shopping there every week', who are existing customers, rather than from strangers online.",
+          "evidence": "almost all of it came from people who already did their shopping there every week"
+        },
+        {
+          "n": 6,
+          "prompt": "Brewery",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The first campaign 'was a complete failure' because the target was too high, but the brewery tried again six months later with a smaller target and succeeded, so it succeeded at the second attempt.",
+          "evidence": "But they came back six months later with a much smaller target, and that time they made it easily."
+        },
+        {
+          "n": 7,
+          "prompt": "Children's clothing brand",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Two traps come first: the brand did not hit its target within hours (A), it took nearly three weeks, and everything arrived on time (C). Because it had not worked out the cost of postage abroad, it spent 'a lot more than they'd planned'.",
+          "evidence": "They ended up spending a lot more than they'd planned"
+        },
+        {
+          "n": 8,
+          "prompt": "Bakery",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The bakery only reached its target on the last day, so A does not fit. Afterwards, the buyer for a big supermarket chain got in touch, and its bread is now sold in over a hundred stores: a major retailer became interested.",
+          "evidence": "The buyer for a big supermarket chain saw it and got in touch"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO pieces of advice will the students give at the end of their presentation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Set a target lower than the amount you really need."
+        },
+        {
+          "key": "B",
+          "text": "Make a video to go with the campaign."
+        },
+        {
+          "key": "C",
+          "text": "Tell people you know about the campaign before it starts."
+        },
+        {
+          "key": "D",
+          "text": "Offer a wide range of different rewards."
+        },
+        {
+          "key": "E",
+          "text": "Calculate the cost of delivering rewards in advance."
+        }
+      ],
+      "items": [
+        {
+          "n": 9,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Amara rejects a low target as 'risky' (A) and a video because 'everyone knows that already' (B). Her point about telling friends, family and regular customers 'in advance' is accepted: 'that should definitely go in'.",
+          "evidence": "The campaigns that did well told their friends, family and regular customers about it in advance"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Leon adds advice on delivery: work out the cost of sending every reward before launching, and Amara agrees. The number of rewards (D) is left out because they have no evidence, so they end with 'Two pieces of advice'.",
+          "evidence": "Work out how much it'll cost to send out every reward before you even launch."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "kind": "listening",
+  "id": "ls-t22-p3",
+  "test": 22,
+  "part": 3,
+  "title": "Discussing an assignment on customer loyalty schemes",
+  "blurb": "Two marketing students rethink the focus of their assignment on loyalty schemes, discuss a survey and a well-known experiment, and agree what to say about five local businesses they interviewed.",
+  "topic": "business",
+  "scenario": "You will hear two marketing students, Mei and Jonas, discussing an assignment they are writing about customer loyalty schemes.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Mei",
+      "role": "Marketing student",
+      "gender": "female",
+      "accent": "new-zealand"
+    },
+    {
+      "id": "B",
+      "name": "Jonas",
+      "role": "Marketing student",
+      "gender": "male",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Hi, Jonas. Sorry I'm late, the library was packed. Have you had a chance to look at the assignment brief again? I really want to make sure we're answering the right question this time."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I read it properly last night, and I think we'd got the wrong end of the stick. We were going to look at whether loyalty schemes pay for themselves, weren't we?"
+    },
+    {
+      "speaker": "A",
+      "text": "That was the plan. Isn't that what it's about?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not really. Dr Farrell said in the seminar that costs were last year's topic, and that the way companies use customer data is far too big a subject for two thousand words. What she actually wants is for us to look at whether these schemes change the way customers behave, or whether they just reward people who'd have shopped there anyway."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that makes more sense, actually. And it fits in nicely with your survey. What did you find in the end?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I got sixty-two replies from other students. On average, people belonged to about six schemes, which was more or less what I'd expected. And hardly anyone knew how many points they had, which didn't surprise me either."
+    },
+    {
+      "speaker": "A",
+      "text": "So what did?"
+    },
+    {
+      "speaker": "B",
+      "text": "That more than half of them had joined a scheme just to get a discount on the day they signed up, and then never used the card again. I thought the whole point was to keep people coming back."
+    },
+    {
+      "speaker": "A",
+      "text": "That would be a great way into the introduction. Now, I've been doing some reading on the psychology side. Do you remember that well-known experiment at a car wash?"
+    },
+    {
+      "speaker": "B",
+      "text": "Vaguely. Something to do with stamp cards?"
+    },
+    {
+      "speaker": "A",
+      "text": "Right. Customers were given a card to collect stamps towards a free wash. Some got a card with eight spaces on it. Others got a card with ten spaces, but two had already been stamped, so both groups needed exactly the same number of washes. And far more people in the second group went on to fill their cards."
+    },
+    {
+      "speaker": "B",
+      "text": "So it's about how often you get rewarded, then?"
+    },
+    {
+      "speaker": "A",
+      "text": "No, the rewards came just as often for both groups. The point is that people try harder when they feel they've already made some progress towards a goal. I think we should use it to explain why so many schemes give you free points the moment you join."
+    },
+    {
+      "speaker": "B",
+      "text": "Good idea. Then we need a section on the downsides for businesses, using what the five owners told us in the interviews. I suppose the obvious one is the cost of the rewards themselves."
+    },
+    {
+      "speaker": "A",
+      "text": "I thought so too, but none of them really complained about that. The owner of the bakery said it was the cheapest advertising they'd ever done."
+    },
+    {
+      "speaker": "B",
+      "text": "Fair enough. What came up most, I think, was customers who only buy when there's a double points week or some other special offer. The greengrocer said some regulars more or less disappear between promotions."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, that definitely has to go in. And what about the point the cinema manager made, about unspent points counting as money they owe in their accounts?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's true, but it's quite technical. We'd need a whole page to explain the accounting, and that's not really what the question's asking. Let's leave it out."
+    },
+    {
+      "speaker": "A",
+      "text": "Agreed. What about the queues, though? At the bakery they said that on busy Saturday mornings, scanning cards and looking up people's points holds everything up, and customers get impatient."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd include that. It's a real practical problem that people don't think about. We could also say that competitors just copy any scheme that works."
+    },
+    {
+      "speaker": "A",
+      "text": "Did anyone actually say that, though? I don't think we've got any evidence for it."
+    },
+    {
+      "speaker": "B",
+      "text": "No, you're right. So it's just those two. Right, the case studies. Shall we agree on the key point for each of the five businesses? Starting with the bakery."
+    },
+    {
+      "speaker": "A",
+      "text": "The bakery's an interesting one. They launched an app a couple of years ago, but hardly anyone downloaded it, and they very nearly gave up on the whole idea. In the end, they went back to their old cardboard stamp card, and it's far more popular."
+    },
+    {
+      "speaker": "B",
+      "text": "Then the bookshop. Theirs is unusual because you actually pay to belong. It's fifteen pounds a year, and members get ten per cent off everything."
+    },
+    {
+      "speaker": "A",
+      "text": "And people are happy to pay that?"
+    },
+    {
+      "speaker": "B",
+      "text": "Apparently they've got over four hundred members. The owner said they'd thought about letting members donate their discount to a children's reading charity, but they couldn't get it to work with the till system."
+    },
+    {
+      "speaker": "A",
+      "text": "Shame. Then the cinema. You'd expect them to give away free tickets or cheap popcorn, but they don't do any of that. When you've collected enough points, you can go on a tour of the projection room, or come to a preview screening before a film's released."
+    },
+    {
+      "speaker": "B",
+      "text": "I loved that one. And the hairdresser? Joining's free there, isn't it?"
+    },
+    {
+      "speaker": "A",
+      "text": "It is, but the clever part is that if you bring along a friend who's never been before, you both get half price on your next cut."
+    },
+    {
+      "speaker": "B",
+      "text": "Which is probably cheaper than advertising, too. And finally, the greengrocer."
+    },
+    {
+      "speaker": "A",
+      "text": "Their scheme is run together with the butcher and the florist on the same street. You get one key fob, and you collect points in all three shops."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. Why don't I write up the first three case studies tonight, and you do the last two?"
+    },
+    {
+      "speaker": "A",
+      "text": "Deal. Let's meet again on Friday to put it all together."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "According to Jonas, what does the tutor want the assignment to focus on?",
+          "choices": [
+            "whether loyalty schemes cover their own costs",
+            "whether loyalty schemes change customers' behaviour",
+            "how businesses use the data that schemes collect"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The students had planned to write about whether schemes 'pay for themselves', but the tutor said costs were last year's topic and data is 'far too big a subject'. What she 'actually wants' is whether schemes change the way customers behave.",
+          "evidence": "What she actually wants is for us to look at whether these schemes change the way customers behave"
+        },
+        {
+          "n": 2,
+          "prompt": "What surprised Jonas about the results of his survey?",
+          "choices": [
+            "the number of schemes that students belonged to",
+            "how few students knew their points balance",
+            "how many students used a scheme only once"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Belonging to about six schemes was 'more or less what I'd expected', and not knowing their points 'didn't surprise me either'. What did surprise him was that over half joined for a discount on the day and 'never used the card again'.",
+          "evidence": "That more than half of them had joined a scheme just to get a discount on the day they signed up, and then never used the card again."
+        },
+        {
+          "n": 3,
+          "prompt": "Why does Mei want to mention the car wash experiment?",
+          "choices": [
+            "to show the effect of feeling that some progress has been made",
+            "to show that customers prefer to be rewarded frequently",
+            "to show that most customers never complete a stamp card"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Jonas suggests it is about how often people are rewarded, but Mei says the rewards came 'just as often for both groups'. The point is that people try harder when they feel they have 'already made some progress'. Nothing is said about most customers failing to finish.",
+          "evidence": "The point is that people try harder when they feel they've already made some progress towards a goal."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO drawbacks of loyalty schemes for businesses do the students decide to include?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The rewards are expensive to provide."
+        },
+        {
+          "key": "B",
+          "text": "Some customers only buy when there is a special offer."
+        },
+        {
+          "key": "C",
+          "text": "Unused points must be recorded as money owed."
+        },
+        {
+          "key": "D",
+          "text": "Schemes can slow down service at busy times."
+        },
+        {
+          "key": "E",
+          "text": "Rival businesses quickly copy successful schemes."
+        }
+      ],
+      "items": [
+        {
+          "n": 4,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Customers who only buy during double points weeks or other offers 'came up most', and Mei says it 'definitely has to go in'. The cost of rewards (A) is dropped because none of the owners complained about it.",
+          "evidence": "Yes, that definitely has to go in."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Scanning cards on busy Saturday mornings 'holds everything up', and Jonas says 'I'd include that'. The accounting point (C) is too technical and left out, and copying by competitors (E) is dropped because they have no evidence for it.",
+          "evidence": "scanning cards and looking up people's points holds everything up, and customers get impatient"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching",
+      "instructions": "What do the students say about the loyalty scheme at each business? Choose FIVE answers from the box and write the correct letter, A-G, next to each business.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "It has stopped running a scheme altogether."
+        },
+        {
+          "key": "B",
+          "text": "It offers experiences rather than discounts."
+        },
+        {
+          "key": "C",
+          "text": "It went back to using a paper card."
+        },
+        {
+          "key": "D",
+          "text": "Customers can give their rewards to charity."
+        },
+        {
+          "key": "E",
+          "text": "Its scheme is shared with other local shops."
+        },
+        {
+          "key": "F",
+          "text": "Customers pay a fee to join."
+        },
+        {
+          "key": "G",
+          "text": "It rewards customers who bring in new customers."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Bakery",
+          "answer": [
+            "C"
+          ],
+          "explanation": "The bakery's app failed and they 'went back to their old cardboard stamp card'. A is the trap: they 'very nearly gave up', but the scheme still runs and is 'far more popular'.",
+          "evidence": "In the end, they went back to their old cardboard stamp card, and it's far more popular."
+        },
+        {
+          "n": 7,
+          "prompt": "Bookshop",
+          "answer": [
+            "F"
+          ],
+          "explanation": "At the bookshop 'you actually pay to belong': fifteen pounds a year. D is the trap: the owner thought about letting members donate to a charity, but 'couldn't get it to work'.",
+          "evidence": "Theirs is unusual because you actually pay to belong. It's fifteen pounds a year"
+        },
+        {
+          "n": 8,
+          "prompt": "Cinema",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The cinema gives no free tickets or cheap popcorn; instead, points pay for a tour of the projection room or a preview screening, which are experiences rather than discounts.",
+          "evidence": "When you've collected enough points, you can go on a tour of the projection room, or come to a preview screening before a film's released."
+        },
+        {
+          "n": 9,
+          "prompt": "Hairdresser",
+          "answer": [
+            "G"
+          ],
+          "explanation": "Joining the hairdresser's scheme is free, so F does not fit. Customers who 'bring along a friend who's never been before' both get half price, so it rewards bringing in new customers.",
+          "evidence": "if you bring along a friend who's never been before, you both get half price on your next cut"
+        },
+        {
+          "n": 10,
+          "prompt": "Greengrocer",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The greengrocer's scheme is 'run together with the butcher and the florist on the same street', and points are collected in all three shops, so it is shared with other local shops.",
+          "evidence": "Their scheme is run together with the butcher and the florist on the same street."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "kind": "reading",
+  "id": "gt-t11-s1",
+  "module": "general",
+  "test": 11,
+  "part": 1,
+  "title": "Leisure centre memberships and booking park sports courts",
+  "blurb": "Compare five ways to join a local leisure centre, then find out how the newly resurfaced tennis courts and football pitch in a park are booked, paid for and used.",
+  "topic": "sport",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Brookhaven Leisure Centre: Five Ways to Join",
+      "format": "advert",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Total Access. £42 a month. Our complete package gives you unlimited use of the gym, the 25-metre pool, the sauna and steam room, and more than 60 fitness classes a week. Total Access members can book a place in a class up to seven days ahead, while other members may book only three days ahead. Please note that this membership has a minimum term of twelve months."
+        },
+        {
+          "label": "B",
+          "text": "Daytime. £27 a month. Use the gym, pool and fitness classes from 10.00 am to 4.00 pm, Monday to Friday, and at any time at weekends. This option is especially popular with shift workers, retired people and parents whose children are at school during the day. There is no minimum term: you can cancel whenever you like by giving one month's notice."
+        },
+        {
+          "label": "C",
+          "text": "Swim Plus. £22 a month. Swim whenever the pool is open, then unwind in the sauna and steam room. Gym and classes are not included. If you are not a confident swimmer, ask for your free 20-minute session with one of our coaches, who will watch you swim and recommend which of our adult lessons, if any, would suit you. Lessons are charged separately."
+        },
+        {
+          "label": "D",
+          "text": "Junior Active. £14 a month, for ages 11 to 17. Includes swimming whenever the pool is open and our junior classes, such as trampolining and street dance. Members aged 14 and over may also use the gym once they have completed a one-hour induction with an instructor, but for safety reasons the gym is closed to anyone younger. A passport or birth certificate must be shown when you join."
+        },
+        {
+          "label": "E",
+          "text": "Flexi Card. No monthly fee. Pay £50 for a card that gives you ten visits, each of which can be used for the gym, a swim or a fitness class. The card is not personal: anyone in your household may use it, either with you or on their own. All ten visits must be used within six months of the date of purchase, as any that remain after this are cancelled."
+        },
+        {
+          "label": "F",
+          "style": "note",
+          "text": "Join online or at reception. A one-off joining fee of £25 is charged for Total Access, Daytime and Swim Plus memberships, but this is waived if you join online. Monthly fees are paid by direct debit. The centre is open from 6.30 am to 10.00 pm on weekdays and from 8.00 am to 8.00 pm on Saturdays and Sundays."
+        }
+      ]
+    },
+    {
+      "title": "Millbrook Park Sports Area: Booking the Tennis Courts and Football Pitch",
+      "format": "notice",
+      "paragraphs": [
+        {
+          "label": "G",
+          "text": "The four tennis courts and the five-a-side football pitch at Millbrook Park have reopened after being resurfaced. Until now, the courts could not be booked: players simply turned up and waited for their turn. From now on, both the courts and the pitch must be booked in advance, and a small charge will be made to pay for the upkeep of the new surfaces."
+        },
+        {
+          "label": "H",
+          "text": "Bookings can be made on the council's website or through the Millbrook Active app, up to seven days ahead. The courts and the pitch are booked in one-hour slots, starting on the hour. To give everyone a fair chance, each person may book no more than two hours of tennis a day. The tennis courts have no floodlights and can be booked from 8.00 am until dusk, while the floodlit pitch can be booked from 8.00 am to 10.00 pm."
+        },
+        {
+          "label": "I",
+          "text": "A tennis court costs £8 an hour, whether two or four people are playing. Under-18s may play tennis free of charge before 12.00 noon on weekdays, but they must still book a court. The pitch costs £45 an hour, or £30 an hour before 5.00 pm from Monday to Friday."
+        },
+        {
+          "label": "J",
+          "text": "Once your booking is confirmed, you will be emailed a four-digit code that opens the gate to the sports area. The code changes every Monday, so please do not pass it on to other people. Make sure the gate is closed behind you when you leave."
+        },
+        {
+          "label": "K",
+          "text": "If you cannot use your slot, please cancel it at least 24 hours in advance to receive a full refund. Later cancellations are not refunded. We do not give refunds because of bad weather, but if rain makes play impossible, you may move your booking to another day free of charge, provided that you do so before your slot begins."
+        },
+        {
+          "label": "L",
+          "text": "Rackets and balls can be borrowed from the park café in return for a £10 deposit, which is returned when you bring them back. On the artificial grass of the pitch, please wear trainers or boots with moulded rubber studs; boots with metal studs damage the surface and are not allowed. Dogs, bicycles and food are not permitted inside the sports area."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The first text describes five types of membership, A-E. Which membership mentions the following information? Choose the correct letter, A-E. You may use any letter more than once.",
+      "optionsTitle": "List of Memberships",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Total Access" },
+        { "key": "B", "text": "Daytime" },
+        { "key": "C", "text": "Swim Plus" },
+        { "key": "D", "text": "Junior Active" },
+        { "key": "E", "text": "Flexi Card" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a requirement to remain a member for a set period",
+          "answer": ["A"],
+          "explanation": "Total Access 'has a minimum term of twelve months', so members must stay for at least a year. Daytime is the trap: it mentions a minimum term only to say that there is none.",
+          "evidence": "Please note that this membership has a minimum term of twelve months."
+        },
+        {
+          "n": 2,
+          "prompt": "a free assessment by a member of staff",
+          "answer": ["C"],
+          "explanation": "Swim Plus offers a 'free 20-minute session' in which a coach will 'watch you swim and recommend' suitable lessons, which is an assessment of your ability. Junior Active mentions an induction with an instructor, but that is training in using the gym, and it is not described as free.",
+          "evidence": "ask for your free 20-minute session with one of our coaches, who will watch you swim and recommend which of our adult lessons, if any, would suit you"
+        },
+        {
+          "n": 3,
+          "prompt": "permission for other people to use the membership instead of you",
+          "answer": ["E"],
+          "explanation": "The Flexi Card 'is not personal': anyone in your household may use it 'on their own', that is, without you. No other membership allows this.",
+          "evidence": "The card is not personal: anyone in your household may use it, either with you or on their own."
+        },
+        {
+          "n": 4,
+          "prompt": "the types of people who particularly like this option",
+          "answer": ["B"],
+          "explanation": "Daytime is 'especially popular with shift workers, retired people and parents'. 'Particularly like' paraphrases 'especially popular with'. Junior Active is for an age group, but the text does not say which people like it.",
+          "evidence": "This option is especially popular with shift workers, retired people and parents whose children are at school during the day."
+        },
+        {
+          "n": 5,
+          "prompt": "a part of the centre that some members are too young to use",
+          "answer": ["D"],
+          "explanation": "In Junior Active, members aged 14 and over may use the gym, but 'the gym is closed to anyone younger'. No other membership mentions an age limit for any facility.",
+          "evidence": "for safety reasons the gym is closed to anyone younger"
+        },
+        {
+          "n": 6,
+          "prompt": "an advantage when reserving a place in a class",
+          "answer": ["A"],
+          "explanation": "Total Access members can book classes 'up to seven days ahead', while other members can book 'only three days ahead'. 'Reserving' paraphrases 'book'. Daytime includes classes too, but it gives no booking advantage.",
+          "evidence": "Total Access members can book a place in a class up to seven days ahead, while other members may book only three days ahead."
+        },
+        {
+          "n": 7,
+          "prompt": "a date after which anything not used is lost",
+          "answer": ["E"],
+          "explanation": "Flexi Card visits 'must be used within six months of the date of purchase', and any left after that 'are cancelled'. Daytime limits the hours you can use the centre, but nothing you have paid for runs out.",
+          "evidence": "All ten visits must be used within six months of the date of purchase, as any that remain after this are cancelled."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "Before the recent work, it was not possible to book the tennis courts.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph G says that 'Until now, the courts could not be booked', and players 'simply turned up'. 'The recent work' refers to the resurfacing, so the statement is TRUE.",
+          "evidence": "Until now, the courts could not be booked: players simply turned up and waited for their turn."
+        },
+        {
+          "n": 9,
+          "prompt": "A player may book a tennis court for three hours on the same day.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph H says that each person 'may book no more than two hours of tennis a day'. Three hours is more than the limit, so the statement contradicts the text.",
+          "evidence": "each person may book no more than two hours of tennis a day"
+        },
+        {
+          "n": 10,
+          "prompt": "Players whose game is prevented by rain can change their booking to another day without paying extra.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph K says there are no refunds for bad weather, but if rain makes play impossible 'you may move your booking to another day free of charge'. 'Without paying extra' paraphrases 'free of charge'.",
+          "evidence": "if rain makes play impossible, you may move your booking to another day free of charge"
+        },
+        {
+          "n": 11,
+          "prompt": "Tennis balls can be bought at the park café.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph L says only that rackets and balls 'can be borrowed' from the café for a deposit. It does not say whether the café also sells balls, so there is no information either way."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the second text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Using the sports area at Millbrook Park",
+        "text": "- After booking, players receive a [[12]] by email so that they can get through the gate.\n- Footwear on the pitch: trainers or moulded studs only; boots with [[13]] are forbidden.\n- Rackets and balls are lent by the café; borrowers leave a [[14]] deposit."
+      },
+      "items": [
+        {
+          "n": 12,
+          "answer": ["four-digit code", "code"],
+          "explanation": "Paragraph J says that once a booking is confirmed 'you will be emailed a four-digit code that opens the gate'. 'Get through the gate' paraphrases 'opens the gate'.",
+          "evidence": "you will be emailed a four-digit code that opens the gate to the sports area"
+        },
+        {
+          "n": 13,
+          "answer": ["metal studs"],
+          "explanation": "Paragraph L says 'boots with metal studs damage the surface and are not allowed'. 'Forbidden' paraphrases 'not allowed'. Do not write 'studs' alone: boots with moulded rubber studs are permitted.",
+          "evidence": "boots with metal studs damage the surface and are not allowed"
+        },
+        {
+          "n": 14,
+          "answer": ["£10", "10"],
+          "explanation": "Paragraph L says equipment can be borrowed 'in return for a £10 deposit'. The other prices in the text (£8, £30, £45) are for hiring a court or the pitch.",
+          "evidence": "Rackets and balls can be borrowed from the park café in return for a £10 deposit"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "direct debit", "meaning": "an arrangement that lets an organisation take regular payments straight from your bank account" },
+    { "term": "induction", "meaning": "a short session that introduces a new user to equipment, rules or a workplace" },
+    { "term": "dusk", "meaning": "the time in the evening just before it gets dark" }
+  ]
+}

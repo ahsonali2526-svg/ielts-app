@@ -1,0 +1,192 @@
+{
+  "kind": "listening",
+  "id": "ls-t21-p4",
+  "test": 21,
+  "part": 4,
+  "title": "Paper promises: a short history of the banknote",
+  "blurb": "An economic history lecture follows paper money from eleventh-century China through John Law's France and wartime Britain to the end of the gold link and the arrival of plastic notes.",
+  "topic": "economy",
+  "scenario": "You will hear part of a lecture on economic history about the development of paper money.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Rebecca Thorne",
+      "role": "Lecturer in economic history",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, everyone. Today we're turning to one of the oddest ideas in economic history: that a piece of paper, which costs almost nothing to make, can be swapped for food, clothes or even a house. For most of human history, money was metal. A gold or silver coin was valuable because of what it was made of."
+    },
+    {
+      "speaker": "A",
+      "text": "A banknote is different. It's only worth something because people believe the next person will accept it. So the history of paper money is really the history of how that belief was built up and how, again and again, it was thrown away."
+    },
+    {
+      "speaker": "A",
+      "text": "We start in China, which used paper money centuries before anywhere else. In the province of Sichuan, about a thousand years ago, the local coins were made of iron rather than copper. Iron wasn't worth much, so you needed vast numbers of coins to buy anything substantial, and the sheer weight of them made any large payment a real struggle."
+    },
+    {
+      "speaker": "A",
+      "text": "So merchants began leaving their coins with deposit shops in exchange for paper receipts, and before long the receipts themselves were being passed from hand to hand as money. In the early 1020s, the state took over the printing of these notes, which makes Sichuan the birthplace of paper money issued by a government."
+    },
+    {
+      "speaker": "A",
+      "text": "Later dynasties kept the idea going. Under the Ming, who came to power in 1368, the notes were large sheets printed on paper made from mulberry bark, and forgery was clearly on the authorities' minds. Printed on each note was a blunt message: anyone caught counterfeiting would be beheaded, and anyone who reported a counterfeiter would receive a generous reward."
+    },
+    {
+      "speaker": "A",
+      "text": "The trouble was that the Ming government printed notes whenever it was short of funds, and it rarely withdrew the old ones. Prices rose, the notes lost most of their value, and by the middle of the fifteenth century the experiment was effectively over. Copper coins were still used for small, everyday purchases, but bigger sums were increasingly paid in silver."
+    },
+    {
+      "speaker": "A",
+      "text": "The first European banknotes appeared in Sweden in the 1660s, but I want to concentrate on a more dramatic case: France, and a Scotsman called John Law. Law, a gambler with a gift for numbers, had a theory. France, he argued, was short of coins, and its economy was being starved as a result. Paper, on the other hand, could be printed in whatever quantity trade required."
+    },
+    {
+      "speaker": "A",
+      "text": "In 1716, with the support of the regent who governed on behalf of the child king, Louis the Fifteenth, Law opened a bank in Paris that issued notes. At first people were wary of them. The turning point came the following year, when the government announced that his notes could be used to pay taxes. Suddenly everyone had a good reason to hold them."
+    },
+    {
+      "speaker": "A",
+      "text": "Law's bank was taken over by the state, and he also gained control of the Mississippi Company, which had the right to trade with France's colony of Louisiana. People rushed to buy shares in the company, often paying with Law's notes, and more and more notes were printed to keep the boom going. In 1720 the bubble burst. Share prices collapsed, the notes became almost worthless, and Law fled the country."
+    },
+    {
+      "speaker": "A",
+      "text": "The damage lasted far longer than the crisis itself. Paper money was only part of what the French distrusted afterwards: for generations they were suspicious of banks of any kind. It's no coincidence that France didn't set up a central bank until 1800, more than a century after England had founded the Bank of England."
+    },
+    {
+      "speaker": "A",
+      "text": "So, let's cross the Channel. The Bank of England issued notes from the start, but for most of the eighteenth century they were for large amounts, and they were used mainly by merchants and the wealthy. Ordinary people dealt in coins."
+    },
+    {
+      "speaker": "A",
+      "text": "That changed in 1797. Britain was at war with France, and in February a small French force actually landed on the coast of Wales. It was quickly defeated, but the news caused panic, and people hurried to change their notes into gold. The Bank's reserves were draining away so fast that the government stepped in and ordered it to stop paying out gold for its notes."
+    },
+    {
+      "speaker": "A",
+      "text": "With so much gold being hoarded, coins grew scarce, so for the first time the Bank issued notes worth just one and two pounds. These had very simple designs, and they were easy to imitate. Forgery soared. The Bank's clerks were soon examining huge numbers of suspected forgeries, and since forging a note was a capital crime, hundreds of people were hanged over the next two decades."
+    },
+    {
+      "speaker": "A",
+      "text": "Public anger at the hangings pushed the Bank to look for designs that were harder to copy. The ban on paying out gold finally ended in 1821, when notes could be exchanged for gold once more."
+    },
+    {
+      "speaker": "A",
+      "text": "For much of the following century, the world's major currencies remained tied to gold in one way or another. Britain left the gold standard in 1931, but the last real link was cut in August 1971, when the United States announced that foreign governments could no longer exchange their dollars for gold. Since then, a note has been backed only by confidence in whoever issued it."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, a word about what notes are made of. In 1988, Australia issued a ten-dollar note to mark two hundred years since the arrival of the first European settlers, and it wasn't printed on paper at all, but on a thin, flexible plastic film, a polymer. By 1996, every Australian note was made of it, and dozens of countries have since followed, the United Kingdom among them."
+    },
+    {
+      "speaker": "A",
+      "text": "Plastic lasts much longer than paper, but the main motive, once again, was forgery. The new notes included a small transparent window, something an ordinary photocopier or home printer simply cannot reproduce."
+    },
+    {
+      "speaker": "A",
+      "text": "So, from Sichuan to Sydney, the lesson is the same: a banknote is a promise, and it's only as good as the trust behind it. Next week, we'll ask what becomes of that promise when most payments are digital."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "The history of paper money",
+        "text": "# China\n- Sichuan, about 1,000 years ago: iron coins of low value; so many were needed that their [[1]] made big purchases difficult\n- Deposit receipts circulated as money; the state took over printing in the 1020s\n- Ming notes: forgers threatened with death; people who informed on them promised a [[2]]\n- Too many notes printed, so value fell; larger payments later made in [[3]]\n# John Law in France\n- Believed a shortage of coins was harming the French economy\n- 1717: notes became popular once they were accepted as payment for [[4]]\n- 1720: share bubble collapsed and Law left France\n- Lasting result: the French mistrusted [[5]] in general for a very long time\n# Britain\n- Before 1797: notes mainly for large sums, used by merchants and the rich\n- 1797: invasion scare; the Bank could no longer turn notes into [[6]]\n- Plain designs of the new £1 and £2 notes led to a huge rise in [[7]]\n# Modern banknotes\n- 1971: the USA stopped allowing other countries' [[8]] to exchange dollars for gold\n- 1988: Australia brought in a note made of [[9]] instead of paper\n- Advantages: longer life; a see-through [[10]] that is very difficult to copy"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "weight"
+          ],
+          "explanation": "Iron was worth so little that people needed vast numbers of coins, and 'the sheer weight of them' made large payments a struggle. 'Made big purchases difficult' paraphrases 'made any large payment a real struggle'.",
+          "evidence": "the sheer weight of them made any large payment a real struggle"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "reward"
+          ],
+          "explanation": "The note warned that counterfeiters would be beheaded and that 'anyone who reported a counterfeiter' would get 'a generous reward'. 'Informed on them' paraphrases 'reported'.",
+          "evidence": "anyone who reported a counterfeiter would receive a generous reward"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "silver"
+          ],
+          "explanation": "Copper coins were still used for small purchases, but 'bigger sums were increasingly paid in silver'. 'Larger payments' paraphrases 'bigger sums', and copper is the distractor.",
+          "evidence": "but bigger sums were increasingly paid in silver"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "taxes",
+            "tax",
+            "taxation"
+          ],
+          "explanation": "People were wary of the notes at first; the 'turning point' was the government's announcement that they 'could be used to pay taxes'. 'Accepted as payment for' paraphrases this, and 'tax' or 'taxation' also fits the gap.",
+          "evidence": "when the government announced that his notes could be used to pay taxes"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "banks"
+          ],
+          "explanation": "Paper money was 'only part' of what the French distrusted: 'for generations they were suspicious of banks of any kind'. 'Mistrusted ... in general' paraphrases 'suspicious of ... of any kind'.",
+          "evidence": "for generations they were suspicious of banks of any kind"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "gold"
+          ],
+          "explanation": "After the panic, the government 'ordered it to stop paying out gold for its notes'. 'Could no longer turn notes into gold' says the same thing in different words.",
+          "evidence": "ordered it to stop paying out gold for its notes"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "forgery",
+            "forgeries"
+          ],
+          "explanation": "The new one- and two-pound notes had 'very simple designs' and were 'easy to imitate', so 'Forgery soared'. 'A huge rise' paraphrases 'soared'; the plural 'forgeries', also heard, fits the gap as well.",
+          "evidence": "These had very simple designs, and they were easy to imitate. Forgery soared."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "governments"
+          ],
+          "explanation": "In 1971 the USA announced that 'foreign governments' could no longer exchange dollars for gold. 'Other countries' governments' paraphrases 'foreign governments'.",
+          "evidence": "when the United States announced that foreign governments could no longer exchange their dollars for gold"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "plastic",
+            "polymer"
+          ],
+          "explanation": "The 1988 note 'wasn't printed on paper at all', but on 'a thin, flexible plastic film, a polymer'. Both words name the material, so either is accepted.",
+          "evidence": "but on a thin, flexible plastic film, a polymer"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "window"
+          ],
+          "explanation": "The notes included 'a small transparent window' that a photocopier or home printer 'cannot reproduce'. 'See-through' paraphrases 'transparent' and 'very difficult to copy' paraphrases 'cannot reproduce'.",
+          "evidence": "The new notes included a small transparent window, something an ordinary photocopier or home printer simply cannot reproduce."
+        }
+      ]
+    }
+  ]
+}

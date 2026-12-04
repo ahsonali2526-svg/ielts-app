@@ -1,0 +1,186 @@
+{
+  "kind": "listening",
+  "id": "ls-t22-p4",
+  "test": 22,
+  "part": 4,
+  "title": "Dances in the dark: how honeybees communicate",
+  "blurb": "A lecture on how honeybees share information, from the direction and distance coded in the waggle dance to stop signals, the tremble dance and the way a swarm chooses a new home.",
+  "topic": "nature",
+  "scenario": "You will hear part of a lecture in a biology course about the ways in which honeybees communicate with each other.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Simon Leclair",
+      "role": "Lecturer in animal behaviour",
+      "gender": "male",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon. Today I'm going to talk about communication in honeybees, one of the most closely studied examples of animal communication. A colony can contain tens of thousands of workers, and it has to make decisions as a group, about where to collect food, how to divide up the work and even where to live, without any single bee being in charge."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's begin with the best-known behaviour, the waggle dance. Its meaning was worked out by the Austrian scientist Karl von Frisch, who shared a Nobel Prize in 1973 for his work on animal behaviour."
+    },
+    {
+      "speaker": "A",
+      "text": "When a forager finds a good patch of flowers, she flies back to the hive and dances on the surface of the honeycomb. Remember that inside the hive it's almost completely dark, so the other bees can't actually watch her. Instead, they crowd round and follow her movements, keeping in touch with her body with their antennae, and they also pick up the vibrations she makes."
+    },
+    {
+      "speaker": "A",
+      "text": "The dance has two parts. In the waggle run, the bee moves forward in a straight line while shaking her body rapidly from side to side. Then she circles back to where she started, first on one side and then on the other, and repeats the run, so that the whole pattern looks rather like a figure of eight."
+    },
+    {
+      "speaker": "A",
+      "text": "The direction of the waggle run tells the other bees which way to fly. Because the comb hangs vertically, the dancer uses straight up as her reference point, and this stands for the direction of the sun. So if the food lies directly towards the sun, she waggles straight upwards. If it's forty degrees to the right of the sun, her run points forty degrees to the right of vertical."
+    },
+    {
+      "speaker": "A",
+      "text": "Remarkably, a bee that keeps dancing for a long time gradually shifts the angle of her dance as the sun moves across the sky, even though she can't see the sun from inside the hive."
+    },
+    {
+      "speaker": "A",
+      "text": "The second piece of information is distance, and this is shown by how long the waggle run lasts. The further away the food, the longer the bee waggles. As a rough guide, a run lasting about one second means the food is something like a kilometre away, although the exact relationship varies from one population of bees to another, a little like a local dialect."
+    },
+    {
+      "speaker": "A",
+      "text": "But how does a bee know how far she's flown in the first place? For a long time, it was thought that she judged it from the amount of energy she used. Then came experiments in which bees were trained to fly through narrow tunnels lined with patterns. Bees that had flown just a few metres through such a tunnel danced as though they'd travelled a much greater distance."
+    },
+    {
+      "speaker": "A",
+      "text": "It seems that what they actually measure is how much the image of their surroundings moves across their eyes as they fly, which is known as optic flow. Close patterned walls make that image move very fast, so the trip feels longer than it really is."
+    },
+    {
+      "speaker": "A",
+      "text": "The dance also carries information about quality. A forager that has found nectar with a high concentration of sugar will dance more vigorously, and repeat the circuit many more times, than one that has found something mediocre, so more of her nestmates are recruited. In this way, the colony concentrates its foragers on the best flowers, without any one bee comparing the options."
+    },
+    {
+      "speaker": "A",
+      "text": "The dance isn't the only clue. The scent of the flowers clings to the dancer's body, so her followers pick up that smell as they crowd round her. She also hands out small samples of the nectar she's collected, so recruits know what to look for once they reach the right area."
+    },
+    {
+      "speaker": "A",
+      "text": "Not everyone accepted von Frisch's interpretation. In the 1960s, a group of American researchers argued that recruits found food by smell alone, and that the dance played little or no part. In the late 1980s, researchers in Europe built a small robot bee that could perform the dance, and it did send some bees in the right direction, but the effect was fairly weak."
+    },
+    {
+      "speaker": "A",
+      "text": "The question was really settled in 2005, when a team working in Britain attached tiny transponders to bees and followed their flights by radar. Bees that had followed a dance flew out in the direction it indicated, and then searched around once they arrived, probably using scent to find the exact spot."
+    },
+    {
+      "speaker": "A",
+      "text": "Bees also have ways of discouraging each other. If a forager is attacked at a food source, for example by bees from another colony, she may go back and deliver what's called a stop signal. She butts her head against a dancer and produces a short, high-pitched vibration. A dancer that receives enough of these signals tends to stop dancing, so fewer bees are sent somewhere dangerous."
+    },
+    {
+      "speaker": "A",
+      "text": "Then there's the tremble dance, which helps the colony balance its workforce. Returning foragers pass their nectar to younger bees inside the hive, which then store it. If a forager has to wait a long time to unload, it's a sign that there aren't enough of these receivers. So she walks slowly across the comb, shaking her body, and this draws more bees into the job of receiving nectar."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, communication even helps a colony choose a new home. When a colony becomes too crowded, usually in late spring, the old queen leaves with thousands of workers, and they gather in a cluster, often on a branch. Scout bees then fly off to inspect possible nest sites, such as hollow trees, and come back and dance for the ones they've found. Over a day or two, the dancing gradually builds up in favour of the best site."
+    },
+    {
+      "speaker": "A",
+      "text": "When enough scouts are gathered at that site at the same time, they return to the swarm and make a high piping sound. The rest of the bees respond by warming up their flight muscles until they're hot enough to fly, and then the whole swarm takes off together. Next week, we'll turn to chemical signals."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Honeybee communication",
+        "text": "# The waggle dance\n- Meaning first explained by Karl von Frisch (Nobel Prize, 1973)\n- No light in the hive: followers stay in contact with the dancer by using their [[1]]\n- Angle of the waggle run from vertical = angle between the food and the [[2]]\n- Duration of the waggle run indicates [[3]]\n- Optic flow: bees flying through short, patterned [[4]] overestimated how far they had gone\n- Lively dancing, with many repeats, shows nectar that is rich in [[5]]\n- Recruits also learn the flowers' [[6]] from the dancer's body\n# Was von Frisch right?\n- 1960s: some scientists claimed smell alone guided recruits\n- 2005: [[7]] tracking showed recruits flew in the direction the dance indicated\n# Other signals\n- Stop signal: a brief [[8]], given while head-butting a dancer after danger at a food source\n- Tremble dance: shows there are too few bees available to let foragers [[9]] quickly\n- Swarming: after scouts' piping, the swarm raises the temperature of its flight [[10]] before leaving"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "antennae",
+            "antennas"
+          ],
+          "explanation": "It is almost completely dark in the hive, so the followers cannot watch the dancer. They keep 'in touch with her body with their antennae'. 'Stay in contact' paraphrases 'keeping in touch'.",
+          "evidence": "keeping in touch with her body with their antennae"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "sun"
+          ],
+          "explanation": "Straight up on the comb 'stands for the direction of the sun', so a run forty degrees to the right of vertical means food forty degrees to the right of the sun.",
+          "evidence": "If it's forty degrees to the right of the sun, her run points forty degrees to the right of vertical."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "distance"
+          ],
+          "explanation": "The second piece of information, distance, is 'shown by how long the waggle run lasts'. 'Duration' paraphrases 'how long ... lasts', and 'indicates' paraphrases 'is shown by'.",
+          "evidence": "The second piece of information is distance, and this is shown by how long the waggle run lasts."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "tunnels"
+          ],
+          "explanation": "Bees trained to fly through 'narrow tunnels lined with patterns' danced as if they had flown much further, so they overestimated the distance. Energy use was the older idea, not the experiment.",
+          "evidence": "Then came experiments in which bees were trained to fly through narrow tunnels lined with patterns."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "sugar"
+          ],
+          "explanation": "Nectar 'with a high concentration of sugar' produces more vigorous dancing with many more circuits. 'Rich in' paraphrases 'a high concentration of'.",
+          "evidence": "A forager that has found nectar with a high concentration of sugar will dance more vigorously"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "scent",
+            "smell"
+          ],
+          "explanation": "'The scent of the flowers clings to the dancer's body', and the followers 'pick up that smell' from her, so either word fits. The nectar samples are a second clue, handed out by the dancer rather than carried on her body.",
+          "evidence": "The scent of the flowers clings to the dancer's body"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "radar"
+          ],
+          "explanation": "In 2005 a team attached transponders to bees and 'followed their flights by radar', so this was radar tracking (the transponders were only the tags on the bees). The robot bee is the trap: it came earlier, in the late 1980s, and its effect was 'fairly weak', so it did not settle the question.",
+          "evidence": "attached tiny transponders to bees and followed their flights by radar"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "vibration"
+          ],
+          "explanation": "A bee attacked at a food source butts a dancer and 'produces a short, high-pitched vibration'. 'Brief' paraphrases 'short'.",
+          "evidence": "She butts her head against a dancer and produces a short, high-pitched vibration."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "unload"
+          ],
+          "explanation": "A long wait 'to unload' shows that there are not enough receiver bees, so the forager performs the tremble dance to recruit more. The notes paraphrase this as too few bees to let foragers unload quickly.",
+          "evidence": "If a forager has to wait a long time to unload, it's a sign that there aren't enough of these receivers."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "muscles"
+          ],
+          "explanation": "After the scouts' piping, the other bees warm up 'their flight muscles until they're hot enough to fly'. 'Raises the temperature of' paraphrases 'warming up'.",
+          "evidence": "The rest of the bees respond by warming up their flight muscles until they're hot enough to fly"
+        }
+      ]
+    }
+  ]
+}

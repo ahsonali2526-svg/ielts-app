@@ -1,0 +1,305 @@
+{
+  "kind": "listening",
+  "id": "ls-t20-p1",
+  "test": 20,
+  "part": 1,
+  "title": "Phoning about an improvers' Greek class",
+  "blurb": "A man who learned some Greek years ago phones a community college to find out about its evening class for improvers, from the placement check to fees, rooms and the enrolment deadline.",
+  "topic": "language",
+  "scenario": "You will hear a man phoning the adult learning office of a community college to ask about an evening Greek class.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Lena",
+      "role": "Adviser in the college's adult learning office",
+      "gender": "female",
+      "accent": "canadian"
+    },
+    {
+      "id": "B",
+      "name": "Samuel",
+      "role": "Caller interested in an evening Greek class",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, Millbrook Community College, adult learning office. Lena speaking. How can I help?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hello. I'm ringing about your evening language classes. I saw a poster in the library for Greek, and I wanted to find out a bit more before I sign up."
+    },
+    {
+      "speaker": "A",
+      "text": "Of course. Is that for complete beginners, or have you studied Greek before?"
+    },
+    {
+      "speaker": "B",
+      "text": "I have, actually, but a long time ago. I worked in Thessaloniki for a year in my twenties, and I picked up quite a lot then. My reading's not too bad, but my speaking has got very rusty. My wife and I are going back there next autumn, so I'd like to be able to hold a proper conversation."
+    },
+    {
+      "speaker": "A",
+      "text": "Then the beginners' class probably wouldn't suit you. We've got a Level 2 group called Greek for Improvers, which sounds about right. Before you can join that one, though, you'd need a quick placement check with the tutor."
+    },
+    {
+      "speaker": "B",
+      "text": "What does that involve? I'm not sure I'm up to a written exam."
+    },
+    {
+      "speaker": "A",
+      "text": "No, there's nothing written now. It used to be a short interview here at the college, but these days the tutor does it by video call. It only takes about ten minutes, and she just chats to you in Greek to see where you are."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that sounds much less frightening."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me take a few details first, and I'll pass them on to her. Could I have your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it's Samuel Ridgewell."
+    },
+    {
+      "speaker": "A",
+      "text": "Is that R-I-D-G-W-E-L-L?"
+    },
+    {
+      "speaker": "B",
+      "text": "Nearly. There's an E in the middle, after the G. So it's R-I-D-G-E-W-E-L-L."
+    },
+    {
+      "speaker": "A",
+      "text": "R-I-D-G-E-W-E-L-L. Thanks. And could I take a contact number?"
+    },
+    {
+      "speaker": "B",
+      "text": "Mobile's best. It's oh seven seven oh oh, nine oh oh, five one seven. No, sorry, I always get the end wrong. It's five seven one."
+    },
+    {
+      "speaker": "A",
+      "text": "So that's oh seven seven oh oh, nine oh oh, five seven one."
+    },
+    {
+      "speaker": "B",
+      "text": "That's it."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. Now, the class itself. The beginners meet on Tuesdays, but the improvers' group is on Thursday evenings."
+    },
+    {
+      "speaker": "B",
+      "text": "Thursday's fine. What time does it start? I don't finish work until six."
+    },
+    {
+      "speaker": "A",
+      "text": "It used to start at seven, but quite a few people struggled to get here in time, so from January it'll run from 7:30 until 9:15."
+    },
+    {
+      "speaker": "B",
+      "text": "Half past seven is much better for me."
+    },
+    {
+      "speaker": "A",
+      "text": "And the first class is on Thursday the seventh of January. Oh, hang on. There's a note here saying the college doesn't reopen until the eleventh after the Christmas break. So it'll be Thursday the fourteenth."
+    },
+    {
+      "speaker": "B",
+      "text": "The fourteenth of January. Right. And how long does the course last?"
+    },
+    {
+      "speaker": "A",
+      "text": "Ten weeks, with one week off in February for half-term."
+    },
+    {
+      "speaker": "B",
+      "text": "And what about the cost?"
+    },
+    {
+      "speaker": "A",
+      "text": "The full fee for the ten weeks is £164. We do have a reduced rate of £98, but that's only for people over sixty-five, or for anyone receiving certain benefits."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I'm sixty-three, so I'll have to wait a couple of years for that one."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm afraid so. The good news is that the coursebook's included, so there's nothing else to pay."
+    },
+    {
+      "speaker": "B",
+      "text": "That's good. And where are the classes held? I know the main building, from when my daughter did her photography course."
+    },
+    {
+      "speaker": "A",
+      "text": "Most of the evening classes are still in the main building, but the language classes have moved to the Hawthorn Building. That's H-A-W-T-H-O-R-N. It's across the courtyard from the sports hall. You'll be in Room 14."
+    },
+    {
+      "speaker": "B",
+      "text": "The Hawthorn Building, opposite the sports hall. I'm sure I'll find it."
+    },
+    {
+      "speaker": "A",
+      "text": "There's one thing the tutor asks everyone to bring. As I said, the book's provided, and she doesn't want people using translation apps on their phones in class. So she asks you to bring a small paper dictionary."
+    },
+    {
+      "speaker": "B",
+      "text": "I think I've still got my old one in the loft somewhere."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. And then there's enrolling. You can do that online once she's confirmed your level, and you pay at the same time."
+    },
+    {
+      "speaker": "B",
+      "text": "Is there a deadline?"
+    },
+    {
+      "speaker": "A",
+      "text": "There is. Enrolment for most of our courses stays open until Friday the eighteenth of December, but the language classes close earlier, because the tutors need time to sort out the groups. So for Greek, you'd need to have it done by Wednesday the sixteenth."
+    },
+    {
+      "speaker": "B",
+      "text": "The sixteenth. That doesn't give me long."
+    },
+    {
+      "speaker": "A",
+      "text": "No, but the tutor's very quick. She'll probably ring you this week to arrange the call."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. Thanks very much for your help, Lena."
+    },
+    {
+      "speaker": "A",
+      "text": "You're welcome. Goodbye."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Millbrook Community College: Evening Class Enquiry",
+        "text": "Course: Greek for Improvers (Level 2)\nPlacement check: by [[1]] call with the tutor (about 10 minutes)\n# Caller\nName: Samuel [[2]]\nMobile: [[3]]\n# Class details\nDay: [[4]]\nTime: [[5]] to 9:15 pm\nFirst class: [[6]] January\nLength: ten weeks (one week off in February)"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "video"
+          ],
+          "explanation": "Samuel is worried about a written exam, but Lena says there is 'nothing written now'. The check used to be an interview at the college, but 'these days' it is done 'by video call'. The in-person interview is the old arrangement.",
+          "evidence": "It used to be a short interview here at the college, but these days the tutor does it by video call."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "Ridgewell"
+          ],
+          "explanation": "Lena's first spelling leaves out a letter. Samuel says there is an E after the G and spells it 'R-I-D-G-E-W-E-L-L', which Lena then repeats.",
+          "evidence": "There's an E in the middle, after the G. So it's R-I-D-G-E-W-E-L-L."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "07700 900571",
+            "07700900571"
+          ],
+          "explanation": "Samuel first gives the last three digits as 'five one seven', then corrects himself: 'It's five seven one.' Lena reads back the whole number, ending in five seven one.",
+          "evidence": "So that's oh seven seven oh oh, nine oh oh, five seven one."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "Thursday",
+            "Thursdays"
+          ],
+          "explanation": "Tuesday is the day for the beginners' class, which does not suit Samuel. The improvers' group, the one he is asking about, meets on Thursday evenings.",
+          "evidence": "The beginners meet on Tuesdays, but the improvers' group is on Thursday evenings."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "7:30",
+            "7.30",
+            "19:30"
+          ],
+          "explanation": "The class used to start at seven, but from January it runs 'from 7:30 until 9:15'. Samuel confirms that 'half past seven' suits him better. Seven o'clock is the old start time.",
+          "evidence": "so from January it'll run from 7:30 until 9:15"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "14",
+            "14th",
+            "fourteenth",
+            "Thursday 14th",
+            "Thursday 14"
+          ],
+          "explanation": "Lena first says the seventh of January, then notices the college does not reopen until the eleventh, so the first class moves to 'Thursday the fourteenth'. The seventh and the eleventh are both traps.",
+          "evidence": "So it'll be Thursday the fourteenth."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Further information",
+        "text": "- Fee: £[[7]] (coursebook included)\n- Location: Room 14, the [[8]] Building, opposite the sports hall\n- Learners should bring a paper [[9]]\n- Enrol online by [[10]] December"
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "164",
+            "£164"
+          ],
+          "explanation": "The full fee is £164. The reduced rate of £98 is only for people over sixty-five or on certain benefits, and Samuel is sixty-three, so it does not apply to him.",
+          "evidence": "The full fee for the ten weeks is £164."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "Hawthorn"
+          ],
+          "explanation": "Samuel knows the main building, but Lena explains that the language classes 'have moved to the Hawthorn Building', which she spells H-A-W-T-H-O-R-N. It is across the courtyard from the sports hall. Most other evening classes are still in the main building.",
+          "evidence": "but the language classes have moved to the Hawthorn Building. That's H-A-W-T-H-O-R-N."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "dictionary"
+          ],
+          "explanation": "The coursebook is provided and phones are not to be used for translation, so the tutor asks everyone to bring 'a small paper dictionary'.",
+          "evidence": "So she asks you to bring a small paper dictionary."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "16",
+            "16th",
+            "sixteenth",
+            "Wednesday 16th",
+            "Wednesday 16"
+          ],
+          "explanation": "Enrolment for most courses stays open until Friday the eighteenth, but the language classes close earlier, so Samuel must enrol 'by Wednesday the sixteenth'. The eighteenth applies to other courses, so it is the trap.",
+          "evidence": "So for Greek, you'd need to have it done by Wednesday the sixteenth."
+        }
+      ]
+    }
+  ]
+}

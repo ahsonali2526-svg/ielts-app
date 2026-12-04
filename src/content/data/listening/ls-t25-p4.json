@@ -1,0 +1,176 @@
+{
+  "kind": "listening",
+  "id": "ls-t25-p4",
+  "test": 25,
+  "part": 4,
+  "title": "Building lighthouses where building is hardest",
+  "blurb": "An engineering history lecture on how lights were placed on sea-covered rocks, soft sandbanks and open water, and how one tall lighthouse was moved away from an eroding shore.",
+  "topic": "history",
+  "scenario": "You will hear part of a lecture on the history of engineering about how lighthouses were built in difficult places.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Daniel Reyes",
+      "role": "Lecturer in the history of engineering",
+      "gender": "male",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon. Over the last few weeks we've been looking at structures that have to survive extreme conditions, and today I want to talk about lighthouses. I won't say much about lamps and lenses. My interest is in a more basic question: how do you build anything at all in the places where ships most need a warning, which tend to be exactly the places where building is hardest?"
+    },
+    {
+      "speaker": "A",
+      "text": "Most of you will know the story of the Eddystone, off south-west England, where John Smeaton's tower of 1759 showed that a lighthouse built of stone could survive on a bare rock in the open sea. So I'll begin with what came next, which in some ways was even harder: the Bell Rock, a reef off the east coast of Scotland, near Arbroath."
+    },
+    {
+      "speaker": "A",
+      "text": "The engineer most closely linked with it is Robert Stevenson, the grandfather of the novelist Robert Louis Stevenson. Work began in 1807, and the light was first shown in 1811. The great problem was that the Bell Rock spends most of its life under the sea. It's only uncovered for a couple of hours either side of low tide, so building had to be done in short, frantic bursts, and on many days the weather stopped work altogether."
+    },
+    {
+      "speaker": "A",
+      "text": "At first, the workmen lived on a ship anchored nearby and were rowed across to the rock whenever it appeared. That wasted precious time, and many of them suffered terribly from seasickness. So Stevenson had a wooden barracks put up on the rock itself, standing on tall legs, high enough to stay above most of the waves, and the men lived there, just a few metres from the tower they were building."
+    },
+    {
+      "speaker": "A",
+      "text": "Because time on the rock was so short, as much work as possible was done on land. Every block of stone was cut and shaped in a yard at Arbroath, on the mainland, so that it would fit exactly into its place, and only then was it shipped out to the rock."
+    },
+    {
+      "speaker": "A",
+      "text": "Once the blocks arrived, they had to be moved from the boats to the tower, across rock covered in slippery seaweed. Stevenson's answer was to lay a small railway across the reef, so the stones could be pushed along on wagons. And as the tower grew taller, he designed a new kind of crane to lift the blocks into place, one that could be raised as the walls went up."
+    },
+    {
+      "speaker": "A",
+      "text": "The result has lasted remarkably well. The lighthouse is still working more than two centuries later, and it's thought to be the oldest surviving lighthouse in the world built on a rock that the sea covers."
+    },
+    {
+      "speaker": "A",
+      "text": "But stone towers have one big limitation: they need solid rock to stand on. Many of the most dangerous places for shipping, such as sandbanks and river mouths, have no rock at all, just soft sand or mud, and a heavy stone tower would simply sink into it. The answer came from an Irish engineer called Alexander Mitchell, who had lost his sight in his early twenties. In the 1830s he patented the screw pile."
+    },
+    {
+      "speaker": "A",
+      "text": "This was an iron post with a broad, flat blade wound round its lower end, rather like a giant corkscrew. Instead of being hammered in, it was turned, so that it screwed itself deep into the seabed and held on firmly. A lighthouse could then stand on a frame of these legs, and one of the first was built on the Maplin Sands, at the mouth of the River Thames."
+    },
+    {
+      "speaker": "A",
+      "text": "There was another advantage. Because the structure was an open framework rather than a solid wall, the waves passed between its legs instead of crashing against it. Screw-pile lighthouses were cheap and quick to build, and they became especially common in the United States, in Chesapeake Bay. Their weakness, it turned out, was the cold. In hard winters, huge sheets of floating ice could push them right over."
+    },
+    {
+      "speaker": "A",
+      "text": "So, from the 1870s, American engineers turned to what's called the caisson lighthouse. The base is a huge cylinder made of iron plates, which is lowered onto the seabed and sunk into it. Once it's in position, it's filled, in most cases with concrete, and that enormous weight means it can stand up to ice that would flatten a frame of iron legs. Because of their shape, these lights are often nicknamed sparkplugs."
+    },
+    {
+      "speaker": "A",
+      "text": "And what about places where nothing could be built at all, because the water's too deep or the sandbanks keep shifting? The solution there was the lightship: a vessel with a light on its mast, anchored over the danger. The first one was placed at the Nore, in the Thames Estuary, in the 1730s. The drawback was that each ship needed a crew living on board, often for weeks at a time, in some of the roughest water around the coast."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, a modern problem. Lighthouses are built close to the sea on purpose, but coastlines don't stay still. The Cape Hatteras lighthouse in North Carolina, the tallest brick lighthouse in the United States, was built in 1870 about four hundred and fifty metres from the water. Over the following century, erosion ate away the beach, and by the 1970s the sea was less than fifty metres from the tower."
+    },
+    {
+      "speaker": "A",
+      "text": "Rather than lose it, engineers decided to move it. In 1999, hydraulic jacks lifted the whole tower so that steel beams could be slid in underneath to carry its weight. Then, a few metres at a time, it was pushed along a set of rails, almost nine hundred metres inland. The move took just over three weeks, and the lighthouse now stands roughly as far from the sea as it did when it was first built."
+    },
+    {
+      "speaker": "A",
+      "text": "Next week, we'll stay by the sea and look at the engineering of harbour walls."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Lighthouses in difficult places",
+        "text": "# Bell Rock, Scotland (1807-1811)\n- Rock exposed only briefly each day, so building was possible only when the [[1]] was out\n- Workers stayed on a ship at first, then in timber [[2]] raised on stilts\n- Stones cut to shape on the mainland\n- Blocks carried from the boats to the tower on a [[3]] built over the rock\n- Stevenson invented a [[4]] that could be raised as the tower got taller\n# Screw-pile lighthouses (Alexander Mitchell, 1830s)\n- Designed for seabeds of [[5]] or loose sand, with no rock beneath\n- An iron post was twisted so that it fixed itself into the seabed\n- Open frame: waves pass through rather than hitting it\n- Main danger: being knocked down by [[6]] in very cold winters\n# Caisson lighthouses (USA, from the 1870s)\n- A large iron cylinder is sunk into the seabed and then usually packed with [[7]]\n# Lightships (first used in the 1730s)\n- Anchored where the sea is too deep or the sand moves\n- Drawback: each vessel had to be staffed by a [[8]] who stayed aboard for long periods\n# Moving a lighthouse: Cape Hatteras, USA\n- Threatened as [[9]] gradually brought the sea closer\n- 1999: lifted with jacks, then pushed inland along [[10]] laid in its path"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "tide"
+          ],
+          "explanation": "The Bell Rock is uncovered only 'for a couple of hours either side of low tide', so work could happen only when the tide was out. 'Exposed only briefly' paraphrases 'only uncovered for a couple of hours'.",
+          "evidence": "It's only uncovered for a couple of hours either side of low tide"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "barracks"
+          ],
+          "explanation": "The ship wasted time and caused seasickness, so Stevenson had 'a wooden barracks' built on the rock, 'standing on tall legs'. 'Timber' and 'raised on stilts' paraphrase 'wooden' and 'standing on tall legs'.",
+          "evidence": "So Stevenson had a wooden barracks put up on the rock itself, standing on tall legs"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "railway"
+          ],
+          "explanation": "To get the blocks from the boats to the tower over slippery seaweed, Stevenson laid 'a small railway across the reef'. 'Built over the rock' paraphrases 'lay ... across the reef'. The stones travelled on wagons, but 'a wagons' does not fit the gap, and wagons were not built over the rock.",
+          "evidence": "Stevenson's answer was to lay a small railway across the reef"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "crane"
+          ],
+          "explanation": "As the tower grew taller, Stevenson 'designed a new kind of crane', 'one that could be raised as the walls went up'. 'Invented' paraphrases 'designed a new kind of', and 'as the tower got taller' paraphrases 'as the walls went up'.",
+          "evidence": "he designed a new kind of crane to lift the blocks into place"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "mud"
+          ],
+          "explanation": "Sandbanks and river mouths have no rock, 'just soft sand or mud', and a stone tower would sink there. Screw piles were the answer for these places.",
+          "evidence": "just soft sand or mud, and a heavy stone tower would simply sink into it"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "ice"
+          ],
+          "explanation": "Waves were not the problem, because they passed between the legs. The weakness 'was the cold': in hard winters, 'huge sheets of floating ice could push them right over'. 'Knocked down' paraphrases 'push them right over'.",
+          "evidence": "In hard winters, huge sheets of floating ice could push them right over."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "concrete"
+          ],
+          "explanation": "Once the iron cylinder is in position, it is 'filled, in most cases with concrete', and the weight lets it resist ice. 'Usually packed with' paraphrases 'filled, in most cases with'. Iron is what the cylinder is made of, not what goes inside it.",
+          "evidence": "Once it's in position, it's filled, in most cases with concrete"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "crew"
+          ],
+          "explanation": "The drawback of a lightship was that it 'needed a crew living on board, often for weeks at a time'. 'Staffed by' paraphrases 'needed', and 'stayed aboard for long periods' paraphrases 'living on board, often for weeks at a time'.",
+          "evidence": "The drawback was that each ship needed a crew living on board"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "erosion"
+          ],
+          "explanation": "Cape Hatteras was built about 450 metres from the water, but 'erosion ate away the beach' until the sea was less than fifty metres away. 'Gradually brought the sea closer' paraphrases this change over a century.",
+          "evidence": "Over the following century, erosion ate away the beach"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "rails"
+          ],
+          "explanation": "Jacks lifted the tower and steel beams were slid in underneath it to carry its weight; then it was 'pushed along a set of rails' almost nine hundred metres inland. The beams went under the tower, so only the rails were laid in the path it travelled along.",
+          "evidence": "it was pushed along a set of rails, almost nine hundred metres inland"
+        }
+      ]
+    }
+  ]
+}

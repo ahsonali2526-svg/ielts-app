@@ -1,0 +1,328 @@
+{
+  "kind": "listening",
+  "id": "ls-t24-p3",
+  "test": 24,
+  "part": 3,
+  "title": "Planning an experiment on reading from screens and paper",
+  "blurb": "Two students agree how to explain why people often understand more on paper than on screens, settle the details of their own reading experiment and go through what their pilot session taught them.",
+  "topic": "education",
+  "scenario": "You will hear two students, Amara and Joel, discussing a research project comparing reading on screens with reading on paper.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Amara",
+      "role": "Student of education",
+      "gender": "female",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Joel",
+      "role": "Student of education",
+      "gender": "male",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Right, Joel, we said we'd sort out the method for our reading project today. Before we do, though, I think we need to agree on what we're going to say in the introduction about why paper seems to win."
+    },
+    {
+      "speaker": "B",
+      "text": "You mean why people often understand more when they read on paper than on a screen? There were loads of explanations in the articles we read."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. One that came up a lot was eye strain, the idea that looking at a backlit screen tires your eyes, so you take in less."
+    },
+    {
+      "speaker": "B",
+      "text": "I wasn't convinced by that, to be honest. Most of the experiments only lasted ten or fifteen minutes, and screens are so much better than they used to be. I can't see people's eyes getting tired that fast."
+    },
+    {
+      "speaker": "A",
+      "text": "Fair point. What about notifications, then? Messages popping up all the time."
+    },
+    {
+      "speaker": "B",
+      "text": "That's definitely a problem in everyday life. But in most of the studies people read on devices with everything else switched off, and paper still came out ahead. So that can't explain the results."
+    },
+    {
+      "speaker": "A",
+      "text": "True. The one I found most convincing was about where things are on the page. With a printed article, you remember that a point was near the bottom of the left-hand page, say, and that helps you find your way back to it. When you scroll, the text has no fixed place, so you lose that sense of where everything is."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I'm with you on that one. And the other one I'd keep is the idea that we've trained ourselves to skim on screens. We spend so much time scrolling through social media that we read anything on a screen quickly and less carefully, even when it's a serious text."
+    },
+    {
+      "speaker": "A",
+      "text": "And people feel more confident that they've understood, too, which makes it worse. OK, so it's those two. One of the articles also blamed screens for being too bright, but that's really just eye strain again, isn't it?"
+    },
+    {
+      "speaker": "B",
+      "text": "It is. Let's leave it out. So, the method. What were you thinking for the reading texts?"
+    },
+    {
+      "speaker": "A",
+      "text": "My first idea was to give everyone one story and one factual article, so we could compare the two. Or we could let people pick from a few texts, so they'd be reading something they actually find interesting."
+    },
+    {
+      "speaker": "B",
+      "text": "If people choose, they'll all read different things, and then we can't compare their scores. And I liked the story idea too, at first, but that big review we read found the difference between paper and screens showed up with factual texts and hardly at all with stories. With only twenty-four participants, we can't afford to split them any further."
+    },
+    {
+      "speaker": "A",
+      "text": "So we'll stick to two factual articles, both about the same length. I'll find some that aren't too technical."
+    },
+    {
+      "speaker": "B",
+      "text": "Good. Then there's time. Are we going to let people read for as long as they like?"
+    },
+    {
+      "speaker": "A",
+      "text": "I think that would be a mistake. The same review found the gap was bigger when people had a time limit. If everyone takes as long as they want, the slower readers may just catch up. So everybody gets exactly eight minutes for each article."
+    },
+    {
+      "speaker": "B",
+      "text": "Eight minutes each, then. And we'll only record their scores. There's no point timing them if they all get the same amount."
+    },
+    {
+      "speaker": "A",
+      "text": "Agreed. And then the devices. We could just ask people to use their own phones. It'd save us a lot of hassle."
+    },
+    {
+      "speaker": "B",
+      "text": "But everyone's phone is a different size, and on a small screen you'd be scrolling constantly. That would mess up the comparison. The department's got some laptops we could borrow."
+    },
+    {
+      "speaker": "A",
+      "text": "Only six, though, and they're ancient. I asked at the library, and they've got twelve tablets we can have for a whole afternoon, all exactly the same model."
+    },
+    {
+      "speaker": "B",
+      "text": "Twelve's plenty if we run two sessions. Let's book those."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. Now, the pilot. We tried everything out on four of our friends last week, so let's go through what went wrong. Start with the articles."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, the length was fine. But Mei had read the one about bees before, in a magazine, so of course she did really well on it. We'll have to swap it for something less well known."
+    },
+    {
+      "speaker": "A",
+      "text": "Definitely. And the questions?"
+    },
+    {
+      "speaker": "B",
+      "text": "Far too easy. All four of them got every single question right, whether they'd read on paper or on the tablet, so the results don't tell us anything. We need some harder ones, maybe asking people to link ideas from different parts of the article."
+    },
+    {
+      "speaker": "A",
+      "text": "Then the room. I was worried the written instructions would confuse people, but nobody had any trouble with them. The room was another story. That group study room in the library has a glass wall, and people kept walking past and waving at whoever was inside."
+    },
+    {
+      "speaker": "B",
+      "text": "Let's ask for one of the seminar rooms instead. What about the tablets? They seemed all right to me."
+    },
+    {
+      "speaker": "A",
+      "text": "They mostly were, but they weren't all set up in the same way. On one of them the text was much bigger, and another had the brightness turned right down. We'll have to check every setting before each session."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. And the last thing was when we held it. We ran it at half past five, straight after a full day of lectures, and Tom said he could hardly keep his eyes open."
+    },
+    {
+      "speaker": "A",
+      "text": "Mornings from now on, then. At least printing the paper versions was cheaper than I expected, so that's one thing we don't need to change."
+    },
+    {
+      "speaker": "B",
+      "text": "Good. I'll email our supervisor tonight, and I'll go and book the tablets first thing tomorrow."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO explanations for the advantage of reading on paper do the students agree to include?",
+      "options": [
+        {
+          "key": "A",
+          "text": "tired eyes caused by a backlit screen"
+        },
+        {
+          "key": "B",
+          "text": "interruptions from incoming messages"
+        },
+        {
+          "key": "C",
+          "text": "losing track of where information is in a text"
+        },
+        {
+          "key": "D",
+          "text": "a habit of reading quickly and less carefully on screens"
+        },
+        {
+          "key": "E",
+          "text": "screens being too bright"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Amara finds the explanation about 'where things are on the page' the most convincing: scrolling means 'you lose that sense of where everything is'. Joel agrees: 'I'm with you on that one'. Eye strain (A) is rejected because the experiments were short.",
+          "evidence": "When you scroll, the text has no fixed place, so you lose that sense of where everything is."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Joel's second choice is the idea that we have 'trained ourselves to skim on screens', and Amara confirms 'it's those two'. Notifications (B) are rejected because paper still did better when devices had everything switched off, and brightness (E) is dismissed as 'just eye strain again'.",
+          "evidence": "we read anything on a screen quickly and less carefully, even when it's a serious text"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 3,
+          "prompt": "What do the students decide about the reading texts?",
+          "choices": [
+            "Participants will read one story and one factual article.",
+            "Participants will read two factual articles.",
+            "Participants will choose which texts to read."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Joel rejects letting people choose, because then the scores cannot be compared, and he drops the story because the review found the difference 'hardly at all with stories'. Amara concludes they will 'stick to two factual articles'.",
+          "evidence": "So we'll stick to two factual articles, both about the same length."
+        },
+        {
+          "n": 4,
+          "prompt": "How will the students deal with reading time?",
+          "choices": [
+            "Each participant will read for as long as they wish.",
+            "The time each participant takes will be recorded.",
+            "Every participant will have the same time limit."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Amara rejects unlimited time because the paper advantage was bigger with a time limit, and everyone will get 'exactly eight minutes for each article'. Joel rules out B: there is 'no point timing them if they all get the same amount'.",
+          "evidence": "So everybody gets exactly eight minutes for each article."
+        },
+        {
+          "n": 5,
+          "prompt": "Which devices will the students use for the screen reading?",
+          "choices": [
+            "tablets from the library",
+            "the participants' own phones",
+            "laptops from the department"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Phones are rejected because their screens are different sizes, and the department has only six old laptops. The library's twelve identical tablets are enough for two sessions, so Joel says 'Let's book those.'",
+          "evidence": "I asked at the library, and they've got twelve tablets we can have for a whole afternoon, all exactly the same model."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching",
+      "instructions": "What problem did the students find with each part of their pilot session? Choose FIVE answers from the box and write the correct letter, A-G, next to each part.",
+      "optionsTitle": "Problems",
+      "options": [
+        {
+          "key": "A",
+          "text": "It confused some participants."
+        },
+        {
+          "key": "B",
+          "text": "It was already familiar to one participant."
+        },
+        {
+          "key": "C",
+          "text": "It caused distractions."
+        },
+        {
+          "key": "D",
+          "text": "It cost more than expected."
+        },
+        {
+          "key": "E",
+          "text": "Its settings were not consistent."
+        },
+        {
+          "key": "F",
+          "text": "It made participants tired."
+        },
+        {
+          "key": "G",
+          "text": "It hid any difference between reading on paper and on a tablet."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "the article about bees",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Mei had 'read the one about bees before, in a magazine', so the text was already familiar to her. The length is described as fine, so nothing else about the article was a problem.",
+          "evidence": "But Mei had read the one about bees before, in a magazine"
+        },
+        {
+          "n": 7,
+          "prompt": "the comprehension questions",
+          "answer": [
+            "G"
+          ],
+          "explanation": "All four friends got every question right 'whether they'd read on paper or on the tablet', so 'the results don't tell us anything': because the questions were too easy, any difference between paper and tablet reading was hidden.",
+          "evidence": "All four of them got every single question right, whether they'd read on paper or on the tablet, so the results don't tell us anything."
+        },
+        {
+          "n": 8,
+          "prompt": "the study room",
+          "answer": [
+            "C"
+          ],
+          "explanation": "The room has a glass wall, and people 'kept walking past and waving', which distracted the readers. A is the trap: Amara expected the instructions to confuse people, but 'nobody had any trouble with them'.",
+          "evidence": "That group study room in the library has a glass wall, and people kept walking past and waving at whoever was inside."
+        },
+        {
+          "n": 9,
+          "prompt": "the tablets",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The tablets 'weren't all set up in the same way': one showed bigger text and another was dimmer, so participants did not all read under the same conditions.",
+          "evidence": "They mostly were, but they weren't all set up in the same way."
+        },
+        {
+          "n": 10,
+          "prompt": "the time of the session",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The pilot ran at half past five after a full day of lectures, and Tom 'could hardly keep his eyes open', so the timing made people tired. D is the trap: printing was 'cheaper than I expected'.",
+          "evidence": "We ran it at half past five, straight after a full day of lectures, and Tom said he could hardly keep his eyes open."
+        }
+      ]
+    }
+  ]
+}

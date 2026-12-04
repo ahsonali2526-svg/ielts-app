@@ -1,0 +1,287 @@
+{
+  "kind": "reading",
+  "id": "ac-t20-p2",
+  "module": "academic",
+  "test": 20,
+  "part": 2,
+  "title": "The Sing-Song Voice: What Baby Talk Does for Infants",
+  "blurb": "Almost everyone changes their voice when speaking to a baby. Researchers ask whether baby talk helps children learn language, or whether infants would find their way into speech regardless.",
+  "topic": "language",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "The Sing-Song Voice: What Baby Talk Does for Infants",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Listen to almost anyone speaking to a baby and the change is unmistakable. The voice rises in pitch and swoops up and down; sentences become short and are often repeated; words are spoken slowly, with their vowels drawn out. Researchers call this register infant-directed speech, although most parents know it simply as baby talk. It is by no means confined to mothers: fathers, grandparents, older brothers and sisters and even strangers on a bus slip into it, frequently without realising that they have done so. For much of the twentieth century it was regarded as a charming but rather silly habit. More recently it has become the focus of a serious debate about how children acquire language, and about how much adults actually contribute to the process."
+        },
+        {
+          "label": "B",
+          "text": "What is beyond dispute is that babies like it. In a typical laboratory study, an infant sits on a parent's lap and is allowed to control what it hears: a recording plays for as long as the baby keeps looking towards a screen, and stops when the baby looks away. Measured in this way, infants listen for longer to infant-directed speech than to the same words spoken as one adult would speak to another. A large collaborative project, in which dozens of laboratories on several continents tested babies using a shared procedure, confirmed this preference and found that it was somewhat stronger in older infants than in younger ones. Babies, it seems, are drawn to the sing-song style well before they understand a word of it."
+        },
+        {
+          "label": "C",
+          "text": "Attention, however, is not the same as learning, and the harder question is whether this way of speaking actually helps. Dr Hana Szabo, a developmental psychologist, believes that it does, because the exaggerated melody marks out the structure of what is said. 'In ordinary conversation, words run into one another with no pauses between them,' she explains. 'A baby has to work out where one word ends and the next begins. Baby talk makes that job easier by putting important words at the end of a phrase and stressing them.' In one of her experiments, eleven-month-olds were taught names for unfamiliar toys. Those who heard the names in the sing-song style were more likely to look at the right toy when it was named later than those who had heard the names in an ordinary adult voice."
+        },
+        {
+          "label": "D",
+          "text": "Infants are not simply waiting to be taught, though. In a well-known experiment from the 1990s, eight-month-olds listened for just two minutes to a continuous stream of invented syllables. Certain syllables always followed one another, forming made-up 'words', while the order of the words themselves kept changing. Afterwards, the babies reacted differently to the sequences that had always occurred together than to those that had not, which suggests that they had been keeping track of how often particular sounds appeared side by side. This capacity, often called statistical learning, shows that even very young listeners extract patterns from the sounds around them. Professor Rafael Ortega, a linguist, regards it as the more important discovery. 'Babies are extraordinary pattern detectors,' he says. 'Nobody needs to teach a baby how to pick out words. Whatever adults do with their voices, the machinery for finding those patterns is already in place.'"
+        },
+        {
+          "label": "E",
+          "text": "Evidence from other cultures complicates the picture further. Anthropologists have described communities in which adults seldom address young babies directly, preferring to talk about them, or to hold them facing outwards so that they can watch other people's conversations. Children raised in these communities nonetheless grow up to be fully competent speakers of their language. Dr Kwame Asante, an anthropologist who has carried out fieldwork in rural villages on two continents, warns against treating any single style of parenting as essential. 'Much of what we know about baby talk comes from educated, fairly well-off families in a small number of wealthy countries,' he points out. 'If a practice is rare in large parts of the world and children there still learn to talk, it cannot be a requirement, however useful it may be where it occurs.'"
+        },
+        {
+          "label": "F",
+          "text": "Even in homes where baby talk is common, what seems to matter is not so much the tone of voice as the amount of genuine interaction. Dr Mei Tanaka, a speech scientist, fitted small recording devices to the clothing of toddlers and analysed a full day of sound from each household. The number of words a child simply overheard, whether from a television or from adults talking among themselves, turned out to be a poor predictor of the size of the child's vocabulary six months later. A far better one was the number of conversational turns: exchanges in which an adult responded to the child's sounds or words and the child responded in return. 'Children learn language by taking part in it, not by sitting in the audience,' Tanaka says."
+        },
+        {
+          "label": "G",
+          "text": "Where does this leave parents? Most researchers see no reason to give up baby talk, and some reason to value it, particularly in the first year, when it appears to capture and hold an infant's attention. Szabo argues that its usefulness changes as the child grows. The exaggerated style suits a baby who is still discovering which sounds matter in a language, she says, whereas a two-year-old gains more from varied vocabulary and longer sentences. Encouragingly, most parents seem to make this shift on their own, gradually speaking to their children in a more adult way without being told to. Tanaka's advice is simpler still. Whatever voice parents choose, she suggests, they should pause often enough for the child to answer."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The passage has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        },
+        {
+          "key": "G",
+          "text": "Paragraph G"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a description of a method used to discover what kind of speech infants prefer",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph B explains that a recording plays 'for as long as the baby keeps looking towards a screen' and stops when the baby looks away. This is how researchers measure which kind of speech babies prefer. Paragraph C also describes an experiment, but it tests learning, not preference.",
+          "evidence": "a recording plays for as long as the baby keeps looking towards a screen, and stops when the baby looks away"
+        },
+        {
+          "n": 2,
+          "prompt": "a reason why it is hard for babies to identify individual words",
+          "answer": [
+            "C"
+          ],
+          "explanation": "In paragraph C, Szabo says that in ordinary conversation 'words run into one another with no pauses between them', so a baby has to work out where each word begins and ends. Paragraph D describes how babies find patterns in a stream of syllables, but it does not explain why the task is difficult.",
+          "evidence": "words run into one another with no pauses between them"
+        },
+        {
+          "n": 3,
+          "prompt": "a criticism of the range of families that have been studied",
+          "answer": [
+            "E"
+          ],
+          "explanation": "In paragraph E, Asante points out that most of what is known 'comes from educated, fairly well-off families in a small number of wealthy countries'. This is a criticism of how narrow the research has been. Paragraph F describes a study of households but does not criticise which families took part.",
+          "evidence": "Much of what we know about baby talk comes from educated, fairly well-off families in a small number of wealthy countries"
+        },
+        {
+          "n": 4,
+          "prompt": "a reference to parents adjusting the way they talk as their children get older, without being advised to",
+          "answer": [
+            "G"
+          ],
+          "explanation": "Paragraph G says most parents gradually speak to their children 'in a more adult way without being told to'. Paragraph A also says people slip into baby talk 'without realising', which may tempt you, but that is about starting to use baby talk, not about adapting it as the child grows.",
+          "evidence": "most parents seem to make this shift on their own, gradually speaking to their children in a more adult way without being told to"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. You may use any letter more than once.",
+      "optionsTitle": "List of Researchers",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Hana Szabo"
+        },
+        {
+          "key": "B",
+          "text": "Rafael Ortega"
+        },
+        {
+          "key": "C",
+          "text": "Kwame Asante"
+        },
+        {
+          "key": "D",
+          "text": "Mei Tanaka"
+        }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Infants' ability to identify patterns in speech does not depend on the way adults talk to them.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Ortega says in paragraph D: 'Whatever adults do with their voices, the machinery for finding those patterns is already in place.' 'Does not depend on the way adults talk' paraphrases 'whatever adults do with their voices'. Szabo, by contrast, thinks the style of speech helps.",
+          "evidence": "Whatever adults do with their voices, the machinery for finding those patterns is already in place."
+        },
+        {
+          "n": 6,
+          "prompt": "Speech that children hear but are not involved in contributes little to the words they learn.",
+          "answer": [
+            "D"
+          ],
+          "explanation": "In paragraph F, Tanaka found that the number of words a child 'simply overheard' was 'a poor predictor' of later vocabulary. 'Hear but are not involved in' paraphrases 'overheard', and 'the words they learn' matches 'vocabulary'.",
+          "evidence": "The number of words a child simply overheard, whether from a television or from adults talking among themselves, turned out to be a poor predictor of the size of the child's vocabulary six months later."
+        },
+        {
+          "n": 7,
+          "prompt": "Something that many societies do without cannot be necessary for language development.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Asante says in paragraph E that if a practice 'is rare in large parts of the world and children there still learn to talk, it cannot be a requirement'. 'Necessary' paraphrases 'a requirement'. Ortega also plays down the role of adults, but he does not make any point about other societies.",
+          "evidence": "If a practice is rare in large parts of the world and children there still learn to talk, it cannot be a requirement"
+        },
+        {
+          "n": 8,
+          "prompt": "The way baby talk emphasises key words helps infants to divide speech into separate units.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "In paragraph C, Szabo says that a baby must work out 'where one word ends and the next begins', and baby talk helps by 'putting important words at the end of a phrase and stressing them'. 'Emphasises key words' paraphrases 'stressing' important words.",
+          "evidence": "Baby talk makes that job easier by putting important words at the end of a phrase and stressing them."
+        },
+        {
+          "n": 9,
+          "prompt": "Baby talk is better suited to infants than to children who are a little older.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "In paragraph G, Szabo argues that the exaggerated style 'suits a baby', whereas 'a two-year-old gains more from varied vocabulary and longer sentences'. Tanaka is also mentioned in paragraph G, but her advice is about pausing for the child to answer, whatever voice is used.",
+          "evidence": "The exaggerated style suits a baby who is still discovering which sounds matter in a language, she says, whereas a two-year-old gains more from varied vocabulary and longer sentences."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-H, below.",
+      "options": [
+        {
+          "key": "A",
+          "text": "attention"
+        },
+        {
+          "key": "B",
+          "text": "pauses"
+        },
+        {
+          "key": "C",
+          "text": "melody"
+        },
+        {
+          "key": "D",
+          "text": "patterns"
+        },
+        {
+          "key": "E",
+          "text": "instruction"
+        },
+        {
+          "key": "F",
+          "text": "vocabulary"
+        },
+        {
+          "key": "G",
+          "text": "volume"
+        },
+        {
+          "key": "H",
+          "text": "conversation"
+        }
+      ],
+      "optionsTitle": "List of Words",
+      "body": {
+        "kind": "text",
+        "title": "How infants find words",
+        "text": "When adults talk to each other, there are no [[10]] to show listeners where one word stops and another starts. According to Szabo, the [[11]] of baby talk helps infants by revealing how speech is organised. However, a study from the 1990s found that, after listening briefly to a stream of unfamiliar syllables, infants only eight months old could recognise [[12]] in it. For Ortega, this shows that babies can find words without any [[13]] from adults."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Szabo says in paragraph C that in ordinary conversation words 'run into one another with no pauses between them'. 'When adults talk to each other' paraphrases 'ordinary conversation'.",
+          "evidence": "In ordinary conversation, words run into one another with no pauses between them"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph C says Szabo believes 'the exaggerated melody marks out the structure of what is said'. 'Revealing how speech is organised' paraphrases 'marks out the structure'. Volume is never mentioned, and attention is what babies give, not a feature of the speech.",
+          "evidence": "the exaggerated melody marks out the structure of what is said"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph D describes how eight-month-olds heard two minutes of invented syllables and then showed that they 'extract patterns from the sounds around them'. 'Listening briefly' matches 'just two minutes'.",
+          "evidence": "even very young listeners extract patterns from the sounds around them"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "E"
+          ],
+          "explanation": "In paragraph D, Ortega says: 'Nobody needs to teach a baby how to pick out words.' 'Without any instruction' paraphrases 'nobody needs to teach'. Attention is what babies give to baby talk in paragraphs B and G, not something Ortega discusses, and conversation matters to Tanaka in paragraph F, not to Ortega.",
+          "evidence": "Nobody needs to teach a baby how to pick out words."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "register",
+      "meaning": "a style of language used in a particular situation or with a particular listener"
+    },
+    {
+      "term": "syllables",
+      "meaning": "units of sound in a word, each usually containing one vowel sound (for example, 'ba-by' has two)"
+    },
+    {
+      "term": "fieldwork",
+      "meaning": "research carried out by living or working among the people being studied, rather than in a laboratory"
+    }
+  ]
+}

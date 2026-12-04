@@ -1,0 +1,273 @@
+{
+  "kind": "reading",
+  "id": "ac-t18-p2",
+  "module": "academic",
+  "test": 18,
+  "part": 2,
+  "title": "The Underrated Sense",
+  "blurb": "Humans have long been written off as poor smellers. Researchers now ask how good our noses really are, how the sense works and what losing it costs.",
+  "topic": "health",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "The Underrated Sense",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Asked which of their senses they could most easily live without, many people choose smell. The low opinion has a long history. In the nineteenth century the French anatomist Paul Broca observed that the olfactory bulbs, which receive signals from the nose, are small in humans relative to the rest of the brain, and concluded that smell played only a minor part in human life. His judgement rested on anatomy rather than on any test of what people could actually smell, but it was repeated so often that the image of humans as poor smellers came to be treated as established fact. Only in recent decades have researchers begun to question it."
+        },
+        {
+          "label": "B",
+          "text": "Smelling begins when molecules drifting through the air reach a patch of tissue high inside the nasal cavity. Here several million sensory neurons each carry receptors of a single type, and humans have around 400 different types. Few odours trigger just one: a single substance usually activates several kinds of receptor, and each receptor responds to many substances, so it is the particular combination of receptors activated that the brain interprets, much as a handful of letters can be arranged into a great many words. Odour molecules arrive by two routes. Some are breathed in through the nostrils; others rise from the back of the mouth as we chew and swallow, and these account for much of what we experience as the flavour of food."
+        },
+        {
+          "label": "C",
+          "text": "The genetic basis of this system was uncovered in 1991, when two American scientists, Linda Buck and Richard Axel, identified a large family of genes that code for smell receptors, work for which they shared a Nobel Prize in 2004. Later comparisons produced figures that seemed to support Broca's view. Mice have roughly 1,000 working receptor genes and African elephants around 2,000, against our 400 or so. Yet the number of receptor types does not translate simply into sensitivity. In some laboratory comparisons, people have detected certain substances at lower concentrations than dogs or mice, and blindfolded volunteers have even managed to follow a trail of chocolate scent across a field on their hands and knees."
+        },
+        {
+          "label": "D",
+          "text": "How many smells can people tell apart? A figure of about 10,000, which had never been properly tested, appeared in textbooks for decades. In 2014 a widely reported study put the number at no fewer than a trillion. Other scientists soon challenged the estimate, arguing that it depended heavily on the mathematical assumptions behind it. Tomasz Wilk, a sensory scientist, believes the argument has distracted attention from a more useful question. 'Nobody walks through a world of a trillion smells,' he says. 'What matters is how reliably people can tell apart the odours they actually meet, such as fresh milk and milk that is starting to turn.'"
+        },
+        {
+          "label": "E",
+          "text": "Part of the fascination of smell lies in its close ties to emotion and memory. Signals from the nose reach regions of the brain involved in emotion and in forming memories more directly than signals from the eyes or ears, which pass first through a relay station deep in the brain. The smell of a particular soap can bring back a forgotten scene, complete with its feelings. Ana Ruiz-Ferrer, a psychologist who studies autobiographical memory, urges caution here. 'Memories brought back by smell often feel unusually vivid and emotional,' she says, 'but feeling sure about a memory and being right about it are two different things.'"
+        },
+        {
+          "label": "F",
+          "text": "A reduced sense of smell becomes more common with age, and it can also follow head injuries, viral infections and long-term sinus problems; in Parkinson's disease, it often appears years before the trembling and stiffness by which the condition is usually recognised. People without a sense of smell cannot detect smoke, leaking gas or food that has gone off, and many report taking less pleasure in eating and feeling cut off from others. Several large studies of older adults have linked a poor sense of smell with a higher risk of death within the following few years, though researchers think it is more likely to be a warning sign of declining health in general than a cause of it."
+        },
+        {
+          "label": "G",
+          "text": "For many patients the question is whether anything can be done. Treating the underlying cause sometimes helps, and many people recover by themselves, especially after viral infections. One reason for optimism is that the nerve cells in the nose, unlike most in the nervous system, go on being replaced throughout adult life. This has encouraged smell training, in which patients sniff a small set of strongly scented substances, such as rose oil, lemon and cloves, twice a day for several months. Kwame Mensah, an ear, nose and throat surgeon, recommends it to many of his patients. 'It costs almost nothing and does no harm,' he says, 'but the trials so far have been small, and I always make sure people understand that many of them would get better anyway.'"
+        },
+        {
+          "label": "H",
+          "text": "Some specialists would like smell to receive the same attention as sight and hearing. Ingrid Holm, who runs a clinic for patients with smell and taste disorders, argues that a simple smell test should be part of routine health checks for older adults. 'We test eyes and ears as a matter of course,' she says, 'and a failing nose can tell us that something else in the body needs looking at.' Rahul Desai, a specialist in public health, is less convinced. In his view, a test that frequently identifies a problem for which there is no effective treatment may simply add to patients' worries. Both agree, however, that a sense so long dismissed deserves far more study than it has received."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The passage has eight paragraphs, A-H. Which paragraph contains the following information? Choose the correct letter, A-H.",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        },
+        {
+          "key": "G",
+          "text": "Paragraph G"
+        },
+        {
+          "key": "H",
+          "text": "Paragraph H"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a comparison between the number of receptor genes in humans and in other animals",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph C gives figures for mice (roughly 1,000) and African elephants (around 2,000) 'against our 400 or so'. Paragraph B also mentions the 400 human receptor types, but it does not compare them with any other species.",
+          "evidence": "Mice have roughly 1,000 working receptor genes and African elephants around 2,000, against our 400 or so"
+        },
+        {
+          "n": 2,
+          "prompt": "a description of two different paths by which odour molecules reach the part of the nose that detects smell",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph B says 'Odour molecules arrive by two routes': through the nostrils and from the back of the mouth while we eat. 'Paths' paraphrases 'routes'.",
+          "evidence": "Odour molecules arrive by two routes. Some are breathed in through the nostrils; others rise from the back of the mouth as we chew and swallow"
+        },
+        {
+          "n": 3,
+          "prompt": "examples of everyday dangers that people who cannot smell may fail to notice",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Paragraph F lists smoke, leaking gas and food that has gone off as things people without a sense of smell 'cannot detect'. Paragraph D mentions milk that is starting to turn, but only as an example of odours people need to tell apart, not as a danger to people who have lost the sense.",
+          "evidence": "People without a sense of smell cannot detect smoke, leaking gas or food that has gone off"
+        },
+        {
+          "n": 4,
+          "prompt": "an account of how the idea that humans are poor smellers first arose",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph A explains that Broca concluded from the small size of the human olfactory bulbs that smell mattered little, and that his view was repeated until it 'came to be treated as established fact'. Paragraph C refers back to Broca's view, but does not explain where it came from.",
+          "evidence": "it was repeated so often that the image of humans as poor smellers came to be treated as established fact"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "The brain recognises an odour from the ____ of receptor types that it sets off.",
+          "answer": [
+            "combination",
+            "particular combination"
+          ],
+          "explanation": "Paragraph B says 'it is the particular combination of receptors activated that the brain interprets'. 'Sets off' paraphrases 'activated', and 'recognises' paraphrases 'interprets'. 'Particular combination' also fits the word limit and is accepted.",
+          "evidence": "it is the particular combination of receptors activated that the brain interprets"
+        },
+        {
+          "n": 6,
+          "prompt": "For many years, textbooks claimed that people could distinguish roughly ____ smells.",
+          "answer": [
+            "10,000",
+            "10000",
+            "ten thousand"
+          ],
+          "explanation": "Paragraph D says 'A figure of about 10,000 ... appeared in textbooks for decades.' 'Roughly' paraphrases 'about'. The trillion figure is wrong here because it came from a single study in 2014, not from textbooks.",
+          "evidence": "A figure of about 10,000, which had never been properly tested, appeared in textbooks for decades."
+        },
+        {
+          "n": 7,
+          "prompt": "In older people, a weak sense of smell probably does not shorten life itself but acts as a ____ that their overall health is getting worse.",
+          "answer": [
+            "warning sign"
+          ],
+          "explanation": "Paragraph F says researchers think poor smell is 'more likely to be a warning sign of declining health in general than a cause of it'. 'Overall health is getting worse' paraphrases 'declining health in general'.",
+          "evidence": "it is more likely to be a warning sign of declining health in general than a cause of it"
+        },
+        {
+          "n": 8,
+          "prompt": "There is hope for smell training because, in contrast to the majority of nerve cells, those in the nose are still ____ once a person has grown up.",
+          "answer": [
+            "replaced",
+            "being replaced"
+          ],
+          "explanation": "Paragraph G says the nerve cells in the nose, 'unlike most in the nervous system, go on being replaced throughout adult life'. 'Once a person has grown up' paraphrases 'throughout adult life'. 'Being replaced' also fits the gap and is accepted.",
+          "evidence": "the nerve cells in the nose, unlike most in the nervous system, go on being replaced throughout adult life"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A-E. NB You may use any letter more than once.",
+      "optionsTitle": "List of People",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ana Ruiz-Ferrer"
+        },
+        {
+          "key": "B",
+          "text": "Rahul Desai"
+        },
+        {
+          "key": "C",
+          "text": "Tomasz Wilk"
+        },
+        {
+          "key": "D",
+          "text": "Ingrid Holm"
+        },
+        {
+          "key": "E",
+          "text": "Kwame Mensah"
+        }
+      ],
+      "items": [
+        {
+          "n": 9,
+          "prompt": "A disagreement about a total figure has drawn attention away from a more practical issue.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "In paragraph D, Wilk says the argument over the trillion estimate 'has distracted attention from a more useful question': how well people tell apart the odours they actually meet. 'Distracted attention' is paraphrased as 'drawn attention away'.",
+          "evidence": "Tomasz Wilk, a sensory scientist, believes the argument has distracted attention from a more useful question."
+        },
+        {
+          "n": 10,
+          "prompt": "Being confident about a recollection does not mean that it is accurate.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "In paragraph E, Ruiz-Ferrer says that 'feeling sure about a memory and being right about it are two different things'. 'Confident' paraphrases 'feeling sure', and 'accurate' paraphrases 'right'.",
+          "evidence": "'but feeling sure about a memory and being right about it are two different things.'"
+        },
+        {
+          "n": 11,
+          "prompt": "Patients should be aware that they might recover without any treatment.",
+          "answer": [
+            "E"
+          ],
+          "explanation": "In paragraph G, Mensah says he makes sure people understand 'that many of them would get better anyway'. 'Get better anyway' means recovering without the treatment. Holm and Desai talk about testing, not about recovery.",
+          "evidence": "I always make sure people understand that many of them would get better anyway"
+        },
+        {
+          "n": 12,
+          "prompt": "A change in the sense of smell can be a signal that other medical problems need investigating.",
+          "answer": [
+            "D"
+          ],
+          "explanation": "In paragraph H, Holm says 'a failing nose can tell us that something else in the body needs looking at'. 'Needs looking at' is paraphrased as 'need investigating'. Desai, in the same paragraph, has doubts about testing.",
+          "evidence": "a failing nose can tell us that something else in the body needs looking at"
+        },
+        {
+          "n": 13,
+          "prompt": "Testing for a problem that cannot be cured may only make people more anxious.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "In paragraph H, Desai argues that a test which finds a problem 'for which there is no effective treatment may simply add to patients' worries'. 'More anxious' paraphrases 'add to ... worries'.",
+          "evidence": "a test that frequently identifies a problem for which there is no effective treatment may simply add to patients' worries"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "olfactory",
+      "meaning": "connected with the sense of smell"
+    },
+    {
+      "term": "nasal cavity",
+      "meaning": "the space inside the nose, behind the nostrils"
+    },
+    {
+      "term": "receptor",
+      "meaning": "a structure on a cell that reacts to a particular substance or signal"
+    },
+    {
+      "term": "sinus",
+      "meaning": "one of the air-filled spaces in the bones of the face, connected to the nose"
+    }
+  ]
+}

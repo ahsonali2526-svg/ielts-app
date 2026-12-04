@@ -1,0 +1,235 @@
+{
+  "kind": "reading",
+  "id": "gt-t11-s2",
+  "module": "general",
+  "test": 11,
+  "part": 2,
+  "title": "Rotas and tips at a restaurant and a food allergy procedure",
+  "blurb": "Find out how a restaurant group arranges shifts, pays new staff and shares out tips, then follow the steps its servers must take when a guest has a food allergy.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Copper Pot Restaurants: Rotas, Pay and Tips for New Team Members",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "text": "Welcome to Copper Pot. This guide explains how your working hours are arranged and how you are paid, including your share of the service charge and tips. Please keep it to hand during your first few weeks with us."
+        },
+        {
+          "style": "heading",
+          "text": "Your rota"
+        },
+        {
+          "text": "Rotas are published in the TeamTime app every Thursday and cover the week that starts on the following Monday. Most shifts are either a lunch shift, from 11.00 am to 4.00 pm, or an evening shift, from 5.00 pm until the restaurant closes, which is usually at about 11.00 pm. If there are regular times when you cannot work, for example because of college classes or childcare, please update your availability in the app at least two weeks in advance so that managers can plan around them."
+        },
+        {
+          "text": "You will have a paid 20-minute break on every shift. As the right moment depends on how busy the restaurant is, the duty manager will tell you when to take it."
+        },
+        {
+          "style": "heading",
+          "text": "Pay"
+        },
+        {
+          "text": "Wages are paid every four weeks directly into your bank account. Your first payment may cover a shorter period than usual, depending on the day you started. Payslips can be viewed and downloaded in the app; we do not issue paper copies."
+        },
+        {
+          "style": "heading",
+          "text": "Service charge and tips"
+        },
+        {
+          "text": "A discretionary service charge of 12.5% is added to every bill. This money, together with all tips paid by card, goes into a shared fund known as the tronc. The whole of the fund is paid out to staff, and the company keeps none of it. Everyone who works in the restaurant receives a share, including the kitchen team."
+        },
+        {
+          "text": "Shares are worked out using a points system. For each hour worked, supervisors and senior chefs earn 10 points; servers, bar staff and chefs earn 8; and kitchen porters and food runners earn 6. During your first four weeks you will earn 6 points an hour, whatever your role, while you complete your training. Your tronc payment is added to your wages."
+        },
+        {
+          "text": "Cash tips are not part of the tronc. Please put any cash left on a table into the tips jar behind the bar. The jar is emptied every Sunday night, and the money is divided equally among all front-of-house staff who worked during that week."
+        },
+        {
+          "style": "note",
+          "text": "If you have a question about your pay, please speak to Mei Lin Chen in the office, who is available from Tuesday to Friday, 10.00 am to 3.00 pm."
+        }
+      ]
+    },
+    {
+      "title": "Copper Pot Restaurants: Allergy Procedure for Front-of-House Staff",
+      "format": "instructions",
+      "paragraphs": [
+        {
+          "text": "Some food allergies can cause serious illness and, in rare cases, death. Every member of front-of-house staff must follow the procedure below for every table on every shift. If you are not sure about anything, ask the duty manager. Never guess."
+        },
+        {
+          "style": "heading",
+          "text": "Taking the order"
+        },
+        {
+          "text": "When you first greet a table, ask whether anyone has a food allergy or intolerance. Do this before you take the drinks order, as several of our drinks contain allergens such as milk or nuts."
+        },
+        {
+          "text": "If a guest has an allergy, do not rely on your memory or on the descriptions in the menu. Check each dish the guest is interested in against the allergen folder, which is kept at the server station and shows which of the fourteen major allergens every dish contains."
+        },
+        {
+          "text": "Enter the order on the till as normal, then press the red ALLERGY key and type in the guest's allergy in full. Do not use abbreviations."
+        },
+        {
+          "style": "heading",
+          "text": "In the kitchen"
+        },
+        {
+          "text": "Next, go to the kitchen and tell the head chef on duty about the allergy in person; a printed order is never enough on its own. The chef will either confirm that the dish can be made safely or suggest an alternative, which you should then offer to the guest."
+        },
+        {
+          "text": "Allergy orders are prepared in a separate area with clean equipment. When the dish is ready, it is marked with a purple flag so that everyone can see that it needs special care."
+        },
+        {
+          "style": "heading",
+          "text": "Serving"
+        },
+        {
+          "text": "The dish must be taken to the table by the server who took the order, never by a food runner. As you serve it, tell the guest which allergy it has been prepared for, so that they can check."
+        },
+        {
+          "style": "heading",
+          "text": "If a guest becomes unwell"
+        },
+        {
+          "text": "If a guest shows signs of a serious allergic reaction, such as difficulty breathing or swelling of the lips or tongue, call an ambulance immediately and then fetch the duty manager, who is trained in first aid. If the guest carries an adrenaline auto-injector, help them to use it straight away."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the first text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Each week's rota is published on the Monday when that week begins.",
+          "answer": ["FALSE"],
+          "explanation": "The guide says rotas are published 'every Thursday' and cover the week that starts on 'the following Monday', so staff see the rota several days before the week begins. Monday is when the week starts, not when the rota appears.",
+          "evidence": "Rotas are published in the TeamTime app every Thursday and cover the week that starts on the following Monday."
+        },
+        {
+          "n": 2,
+          "prompt": "Staff who are students are given first choice of shifts.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "College classes are mentioned only as an example of a reason why someone may be unable to work at certain times. The guide says managers will 'plan around' these times, but it never says students get to choose their shifts before anyone else."
+        },
+        {
+          "n": 3,
+          "prompt": "Staff can decide for themselves when to take their break.",
+          "answer": ["FALSE"],
+          "explanation": "Because the right moment depends on how busy it is, 'the duty manager will tell you when to take it'. The manager decides, not the member of staff, so the statement contradicts the text.",
+          "evidence": "the duty manager will tell you when to take it"
+        },
+        {
+          "n": 4,
+          "prompt": "Members of the kitchen team receive part of the service charge.",
+          "answer": ["TRUE"],
+          "explanation": "The service charge goes into the tronc, and 'Everyone who works in the restaurant receives a share, including the kitchen team.' Kitchen staff are left out only of the cash tips, which go to front-of-house staff.",
+          "evidence": "Everyone who works in the restaurant receives a share, including the kitchen team."
+        },
+        {
+          "n": 5,
+          "prompt": "A new server earns fewer tronc points per hour than a server who has finished training.",
+          "answer": ["TRUE"],
+          "explanation": "Servers normally earn 8 points an hour, but during the first four weeks everyone earns 6 'whatever your role'. So a new server earns fewer points than a trained one.",
+          "evidence": "During your first four weeks you will earn 6 points an hour, whatever your role, while you complete your training."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose NO MORE THAN TWO WORDS from the second text, the allergy procedure, for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "body": {
+        "kind": "flow",
+        "title": "Serving a guest who has a food allergy",
+        "steps": [
+          "Ask the table about allergies before taking the [[6]].",
+          "Look up every dish the guest is considering in the [[7]] at the server station.",
+          "Put the order through the till and type out the allergy in full.",
+          "Speak to the [[8]] about the allergy face to face.",
+          "If the dish cannot be made safely, offer the guest the [[9]] that the chef proposes.",
+          "The dish is cooked separately and identified by a [[10]].",
+          "The dish is served by the person who took the order, not by a [[11]]."
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": ["drinks order"],
+          "explanation": "Servers must ask about allergies 'before you take the drinks order', because 'several of our drinks contain allergens such as milk or nuts'. The food order comes later, so the gap needs the specific words 'drinks order'.",
+          "evidence": "Do this before you take the drinks order"
+        },
+        {
+          "n": 7,
+          "answer": ["allergen folder"],
+          "explanation": "Dishes must be checked 'against the allergen folder, which is kept at the server station'. 'Look up' paraphrases 'check'. The menu is the tempting wrong answer, but the text says not to rely on its descriptions.",
+          "evidence": "Check each dish the guest is interested in against the allergen folder, which is kept at the server station"
+        },
+        {
+          "n": 8,
+          "answer": ["head chef", "chef"],
+          "explanation": "The server must 'tell the head chef on duty about the allergy in person'. 'Face to face' paraphrases 'in person'. The duty manager is the person to ask when you are unsure, not the person who must be told about each order.",
+          "evidence": "go to the kitchen and tell the head chef on duty about the allergy in person"
+        },
+        {
+          "n": 9,
+          "answer": ["alternative"],
+          "explanation": "The chef will either confirm the dish is safe 'or suggest an alternative, which you should then offer to the guest'. 'Proposes' paraphrases 'suggest'.",
+          "evidence": "The chef will either confirm that the dish can be made safely or suggest an alternative, which you should then offer to the guest."
+        },
+        {
+          "n": 10,
+          "answer": ["purple flag"],
+          "explanation": "When an allergy dish is ready, 'it is marked with a purple flag'. 'Identified by' paraphrases 'marked with'. The red key is used on the till, not on the dish.",
+          "evidence": "When the dish is ready, it is marked with a purple flag"
+        },
+        {
+          "n": 11,
+          "answer": ["food runner", "runner"],
+          "explanation": "The dish must be taken to the table 'by the server who took the order, never by a food runner'. 'Not' paraphrases 'never'.",
+          "evidence": "The dish must be taken to the table by the server who took the order, never by a food runner."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Look at the second text, the allergy procedure. Choose TWO letters, A-E.",
+      "prompt": "Which TWO things does the procedure tell staff to do if a guest has a serious allergic reaction?",
+      "options": [
+        { "key": "A", "text": "phone for an ambulance straight away" },
+        { "key": "B", "text": "give the guest a glass of water" },
+        { "key": "C", "text": "bring the head chef to the table" },
+        { "key": "D", "text": "help the guest to use their own medicine without delay" },
+        { "key": "E", "text": "take the guest outside for some fresh air" }
+      ],
+      "items": [
+        {
+          "n": 12,
+          "answer": ["A"],
+          "explanation": "Under 'If a guest becomes unwell', staff must 'call an ambulance immediately'. 'Straight away' paraphrases 'immediately'. Option C is wrong because the person to fetch is the duty manager, not the head chef.",
+          "evidence": "call an ambulance immediately and then fetch the duty manager, who is trained in first aid"
+        },
+        {
+          "n": 13,
+          "answer": ["D"],
+          "explanation": "If the guest has an adrenaline auto-injector, staff should 'help them to use it straight away'. 'Their own medicine' refers to the auto-injector, and 'without delay' paraphrases 'straight away'. Water and fresh air (B and E) are never mentioned.",
+          "evidence": "If the guest carries an adrenaline auto-injector, help them to use it straight away."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "rota", "meaning": "a list showing who works at which times" },
+    { "term": "discretionary", "meaning": "decided by the person concerned; here, a charge the customer may choose not to pay" },
+    { "term": "tronc", "meaning": "a shared fund of tips and service charge that is divided among staff" },
+    { "term": "auto-injector", "meaning": "a pen-like device that a person can use to inject a dose of medicine into themselves quickly" }
+  ]
+}

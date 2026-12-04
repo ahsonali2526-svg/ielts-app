@@ -1,0 +1,318 @@
+{
+  "kind": "listening",
+  "id": "ls-t19-p1",
+  "test": 19,
+  "part": 1,
+  "title": "Booking a guided kayak trip",
+  "blurb": "A woman rings a kayaking company to compare its three guided trips, chooses one that suits a family of beginners and gives the details for her booking.",
+  "topic": "sport",
+  "scenario": "You will hear a woman phoning a kayaking company to book a guided trip for her family.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Joel",
+      "role": "Booking assistant at Seacliff Kayak Tours",
+      "gender": "male",
+      "accent": "canadian"
+    },
+    {
+      "id": "B",
+      "name": "Martina",
+      "role": "Customer booking a trip for her family",
+      "gender": "female",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, Seacliff Kayak Tours, Joel speaking. How can I help?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hello. I'm hoping to book a guided kayak trip for my family this summer. I've had a look at your website, but I wasn't sure which trip would suit us, so I thought I'd ring."
+    },
+    {
+      "speaker": "A",
+      "text": "Sure, I can talk you through them. We run three guided trips at the moment. Have any of you been kayaking before?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not really. My husband did a bit when he was a student, but the rest of us are complete beginners."
+    },
+    {
+      "speaker": "A",
+      "text": "That's fine, most of our customers are. The trip we run most often is the Harbour Explorer. It lasts two hours, and it stays inside the harbour wall, so the water's usually nice and calm. It's ideal if you've never been in a kayak before."
+    },
+    {
+      "speaker": "B",
+      "text": "And how much is that one?"
+    },
+    {
+      "speaker": "A",
+      "text": "It's thirty-eight pounds per person. You might see thirty-five on some of our old leaflets, but the price went up at the start of the season. That includes all the equipment, of course."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. And is there much to see?"
+    },
+    {
+      "speaker": "A",
+      "text": "Quite a lot, actually. You paddle past the fishing boats, and at the far end there's an old lighthouse. There are rocks just below it where seals like to lie in the sun, and you can usually get quite close to them. People always ask about dolphins too, but to be honest, we only see those two or three times a year."
+    },
+    {
+      "speaker": "B",
+      "text": "Seals would be lovely. What are the other trips?"
+    },
+    {
+      "speaker": "A",
+      "text": "The second one's the Sea Caves trip. That goes out of the harbour and along the cliffs, and you paddle right inside a couple of the caves. It's longer, four hours, and it costs sixty-two pounds."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds amazing. Is it much harder?"
+    },
+    {
+      "speaker": "A",
+      "text": "It's more tiring, and the sea can get quite rough out there, so there's a minimum age. It used to be twelve, but our insurance company asked us to raise it, so now nobody under fourteen can go."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that's a shame. My nephew's coming with us, and he's only thirteen."
+    },
+    {
+      "speaker": "A",
+      "text": "Ah. Well, just so you know what it involves, lunch is included on that trip. We used to stop at Gull Beach for it, but it gets so crowded in summer that these days we land on a little island about halfway round and eat there instead."
+    },
+    {
+      "speaker": "B",
+      "text": "It does sound wonderful, but we can't leave him behind. What was the third one?"
+    },
+    {
+      "speaker": "A",
+      "text": "That's the Sunset Paddle, which runs on summer evenings. It's shorter, about ninety minutes, and it's forty-five pounds. You set off an hour or so before sunset, so it's getting dark by the time you come back in."
+    },
+    {
+      "speaker": "B",
+      "text": "Is that safe, in the dark?"
+    },
+    {
+      "speaker": "A",
+      "text": "Very. Everyone stays close to the guide, and every kayak has a small light fixed to the back, so the guide can see where everybody is. We used to hand out head torches as well, but people kept dropping them in the sea."
+    },
+    {
+      "speaker": "B",
+      "text": "I can imagine. I think, with beginners, the Harbour Explorer is the sensible choice. We can always try something more adventurous another year."
+    },
+    {
+      "speaker": "A",
+      "text": "Good idea. Let me take some details, then. Can I have your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it's Martina Fairbairn."
+    },
+    {
+      "speaker": "A",
+      "text": "Is that F-A-I-R-B-A-R-N?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost. There's an I in the second half as well. F-A-I-R-B-A-I-R-N."
+    },
+    {
+      "speaker": "A",
+      "text": "F-A-I-R-B-A-I-R-N. Thanks. And when were you thinking of coming?"
+    },
+    {
+      "speaker": "B",
+      "text": "We're staying down there for most of July. Could we do Saturday the twelfth?"
+    },
+    {
+      "speaker": "A",
+      "text": "Let me have a look. I'm sorry, the morning trip on the twelfth is full, and so is the afternoon. How about the following Saturday, the nineteenth? There's plenty of space then."
+    },
+    {
+      "speaker": "B",
+      "text": "The nineteenth is fine. We're there until the end of the month."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. And how many of you will there be?"
+    },
+    {
+      "speaker": "B",
+      "text": "There's me, my husband, our daughter and my nephew. My sister did say she might join us, but she gets seasick even on a calm day, so I'm sure she won't. Let's say four."
+    },
+    {
+      "speaker": "A",
+      "text": "Four people. I'll put you on the ten o'clock trip, if that's OK. Now, a couple of things to bring. Wetsuits and buoyancy aids are all provided, and there are changing rooms."
+    },
+    {
+      "speaker": "B",
+      "text": "What about towels?"
+    },
+    {
+      "speaker": "A",
+      "text": "People often ask, but we've got plenty of those. What you will need is a pair of old trainers that can get wet, and a hat. The sun reflects off the water, and you'd be surprised how quickly people get burnt out there."
+    },
+    {
+      "speaker": "B",
+      "text": "Trainers and a hat. And where do we meet you? At your shop on the high street?"
+    },
+    {
+      "speaker": "A",
+      "text": "No, a lot of people go there by mistake, but that's only where we sell equipment. The trips start from our hut beside the harbour car park. It's painted blue, so you can't miss it. Please get there fifteen minutes early so we've got time to fit your wetsuits."
+    },
+    {
+      "speaker": "B",
+      "text": "The hut by the car park. Perfect."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. I'll email you a confirmation with a map this afternoon, and you can pay when you arrive."
+    },
+    {
+      "speaker": "B",
+      "text": "That's great. Thanks very much for your help."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "table",
+        "title": "Seacliff Kayak Tours: guided trips",
+        "headers": [
+          "Trip",
+          "Length",
+          "Price per person",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Harbour Explorer",
+            "2 hours",
+            "£[[1]]",
+            "calm water, good for beginners; [[2]] can often be seen on rocks near the lighthouse"
+          ],
+          [
+            "Sea Caves",
+            "4 hours",
+            "£62",
+            "minimum age: [[3]]; lunch is eaten on a small [[4]]"
+          ],
+          [
+            "Sunset Paddle",
+            "90 minutes",
+            "£45",
+            "a [[5]] is attached to every kayak"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "38",
+            "thirty-eight"
+          ],
+          "explanation": "Joel says the trip costs 'thirty-eight pounds per person'. Thirty-five is the old price that still appears on some leaflets, but it went up at the start of the season.",
+          "evidence": "It's thirty-eight pounds per person."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "seals"
+          ],
+          "explanation": "The rocks below the lighthouse are 'where seals like to lie in the sun', and you can 'usually' get close to them. Dolphins are the trap: they are only seen 'two or three times a year', so not often.",
+          "evidence": "There are rocks just below it where seals like to lie in the sun"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "The minimum age 'used to be twelve', but it was raised, so 'now nobody under fourteen can go'. Thirteen is the nephew's age, which is why the family cannot take this trip.",
+          "evidence": "so now nobody under fourteen can go"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "island"
+          ],
+          "explanation": "Lunch used to be at Gull Beach, but because the beach is crowded in summer, the group now lands 'on a little island' and eats there. 'Small' in the table paraphrases 'little'; the beach is the old arrangement.",
+          "evidence": "these days we land on a little island about halfway round and eat there instead"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "light"
+          ],
+          "explanation": "Each kayak 'has a small light fixed to the back', which the table paraphrases as 'attached to every kayak'. Head torches are no longer handed out because people dropped them in the sea.",
+          "evidence": "every kayak has a small light fixed to the back"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Booking form",
+        "text": "Trip: Harbour Explorer\nName: Martina [[6]]\nDate: Saturday [[7]] July, 10:00\nNumber of people: [[8]]\nEquipment provided: wetsuits, buoyancy aids, towels\nCustomers should bring: old trainers and a [[9]]\nMeeting point: blue [[10]] next to the harbour car park\nPayment: on arrival"
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": [
+            "Fairbairn"
+          ],
+          "explanation": "Joel's first spelling, F-A-I-R-B-A-R-N, is missing a letter. Martina says 'There's an I in the second half as well' and spells it F-A-I-R-B-A-I-R-N.",
+          "evidence": "There's an I in the second half as well. F-A-I-R-B-A-I-R-N."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "19",
+            "19th",
+            "nineteenth"
+          ],
+          "explanation": "Martina asks for Saturday the twelfth, but both trips that day are full. Joel offers 'the following Saturday, the nineteenth', and she accepts it.",
+          "evidence": "How about the following Saturday, the nineteenth?"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "4",
+            "four"
+          ],
+          "explanation": "Martina lists herself, her husband, her daughter and her nephew. Her sister 'might join' them, but Martina is sure she won't, so she says 'Let's say four'.",
+          "evidence": "Let's say four."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "hat"
+          ],
+          "explanation": "Towels are provided, so they are not needed. Customers must bring 'old trainers that can get wet, and a hat', because the sun reflects off the water.",
+          "evidence": "What you will need is a pair of old trainers that can get wet, and a hat."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "hut"
+          ],
+          "explanation": "The shop on the high street is the trap: people go there 'by mistake'. Trips start from the company's 'hut beside the harbour car park', which is painted blue.",
+          "evidence": "The trips start from our hut beside the harbour car park."
+        }
+      ]
+    }
+  ]
+}

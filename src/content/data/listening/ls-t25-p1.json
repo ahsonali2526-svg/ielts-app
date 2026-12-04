@@ -1,0 +1,292 @@
+{
+  "kind": "listening",
+  "id": "ls-t25-p1",
+  "test": 25,
+  "part": 1,
+  "title": "Reporting repairs in a rented flat",
+  "blurb": "A tenant phones her letting agent to report several problems in her flat and arranges a visit from a contractor.",
+  "topic": "housing",
+  "scenario": "You will hear a woman phoning a letting agency to report some problems in the flat she is renting.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Owen",
+      "role": "Letting agent at Oakhurst Lettings",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Ana",
+      "role": "Tenant of a rented flat",
+      "gender": "female",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, Oakhurst Lettings, Owen speaking. How can I help?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hello. I'm one of your tenants, and I've got a few things in my flat that need fixing. A friend told me it's better to report everything at once, rather than ringing up every time something breaks."
+    },
+    {
+      "speaker": "A",
+      "text": "Your friend's absolutely right. If we know about everything, we can send one contractor to do several jobs in a single visit. Let me open a repair request for you. Could I start with your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it's Ana Ferreira."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks, Ana. Is your surname spelt F-E-R-E-I-R-A?"
+    },
+    {
+      "speaker": "B",
+      "text": "Almost. There are two Rs in the middle, so it's F-E-R-R-E-I-R-A."
+    },
+    {
+      "speaker": "A",
+      "text": "F-E-R-R-E-I-R-A. Got it. And which of our properties are you in?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'm on Albion Road. It's flat forty. No, sorry, forty is the number of the building. I'm in flat fourteen, on the third floor."
+    },
+    {
+      "speaker": "A",
+      "text": "Albion Road, let me just find you. Yes, here you are. I can see you moved in at the beginning of last month. Right, what's the first problem?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's in the kitchen. When I first moved in, the washing machine was making a terrible banging noise, but the landlord had it replaced within a week, so that's all sorted. The problem now is the dishwasher. Every time I use it, water leaks out underneath and onto the floor."
+    },
+    {
+      "speaker": "A",
+      "text": "Is it a lot of water?"
+    },
+    {
+      "speaker": "B",
+      "text": "Enough to make quite a big puddle. I've stopped using it for now, and I've put a towel down just in case."
+    },
+    {
+      "speaker": "A",
+      "text": "That's sensible. I'll make a note of that. What's next?"
+    },
+    {
+      "speaker": "B",
+      "text": "The bathroom. There isn't a window in there, and there's a patch of black mould spreading across the ceiling above the shower. At first I thought it was just dirt, so I scrubbed it, but it keeps coming back."
+    },
+    {
+      "speaker": "A",
+      "text": "It certainly sounds like mould. Is there an extractor fan in there?"
+    },
+    {
+      "speaker": "B",
+      "text": "There is. It comes on with the light, and it makes plenty of noise, but I'm not sure it's actually taking much air out."
+    },
+    {
+      "speaker": "A",
+      "text": "I'll ask the contractor to look at the fan as well, but I'll record the main problem as mould on the ceiling. Is there anything else?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, one of the windows in the bedroom won't open. I assumed the lock was broken, but I've had a proper look and the lock's fine. It's the handle. It's come loose, so it just turns round and round without doing anything."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, I'll add that to the list. Anything else?"
+    },
+    {
+      "speaker": "B",
+      "text": "Just one more thing, and I don't know if it's your responsibility. The intercom for the main door doesn't work properly. When friends press my buzzer, it rings, but I can't hear what they're saying, and I can't let them in from upstairs, so I have to walk down three flights of stairs."
+    },
+    {
+      "speaker": "A",
+      "text": "The entry system is looked after by a separate company that the managers of the building use, but I'll pass it on to them today. Now, the contractor will need to come into the flat. Which day would suit you best?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I work from home on Mondays and Fridays. This Monday's no good, though, because I've got a training day at the office. So could we say Friday?"
+    },
+    {
+      "speaker": "A",
+      "text": "Friday's fine. Is there a particular time?"
+    },
+    {
+      "speaker": "B",
+      "text": "I've got a dental appointment on Friday morning. I should be home by twelve, but just to be on the safe side, could they come any time after 1:30?"
+    },
+    {
+      "speaker": "A",
+      "text": "After 1:30 on Friday. No problem. And if the work takes longer than expected and they need to come back on a day when you're out, is there a key they could use?"
+    },
+    {
+      "speaker": "B",
+      "text": "My cousin has a spare one, but she lives right on the other side of the city, so that's not very practical. There's a caretaker on the ground floor, though, who keeps keys for all the flats. They could pick one up from him."
+    },
+    {
+      "speaker": "A",
+      "text": "That's much easier. I'll note that a key can be collected from the caretaker. And can I take a phone number, so the contractor can ring you before they arrive?"
+    },
+    {
+      "speaker": "B",
+      "text": "Of course. It's oh seven seven double oh, nine double oh, five six two."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely, thanks. Now, while you're waiting, there's something you can do about that mould. The main cause is usually steam from the shower with nowhere to go. So after you've had a shower, leave the bathroom door open for half an hour or so. That really does make a difference."
+    },
+    {
+      "speaker": "B",
+      "text": "What about the fan? Should I leave that on as well?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, if it'll stay on. And try not to dry washing on the radiators, because that puts a lot of moisture into the air."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. And how long will the intercom take?"
+    },
+    {
+      "speaker": "A",
+      "text": "The company usually sends someone within a week, but they're very busy at the moment, so I'd allow up to two weeks for that one. If it still isn't fixed after that, give me a ring."
+    },
+    {
+      "speaker": "B",
+      "text": "Fine. And next time something goes wrong, should I just phone you?"
+    },
+    {
+      "speaker": "A",
+      "text": "You can, but it's quicker to report it on our online portal. You'll find a link on our website, and you can upload photos of the problem, which helps the contractor bring the right parts."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that's useful. I'll do that next time."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. You'll get an email confirming the appointment on Friday later today."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks very much for your help."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Oakhurst Lettings: Repair Request",
+        "text": "# Tenant\nName: Ana [[1]]\nAddress: Flat [[2]], Albion Road\n# Problems reported\nKitchen: [[3]] is leaking\nBathroom: black [[4]] on the ceiling\nBedroom: window [[5]] is broken\nMain door: intercom faulty (passed to entry system company)\n# Contractor visit\nDay: [[6]]\nTime: after [[7]] pm\nIf a return visit is needed: key from the [[8]]\nTenant's phone: 07700 900562"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Ferreira"
+          ],
+          "explanation": "Owen first suggests a spelling with one R in the middle, but Ana corrects him: there are two Rs, 'F-E-R-R-E-I-R-A'. Owen then reads the corrected spelling back.",
+          "evidence": "There are two Rs in the middle, so it's F-E-R-R-E-I-R-A."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "14",
+            "fourteen"
+          ],
+          "explanation": "Ana starts to say flat forty, then corrects herself: forty is the number of the building, not her flat. Her flat is fourteen, on the third floor.",
+          "evidence": "I'm in flat fourteen, on the third floor."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "dishwasher"
+          ],
+          "explanation": "The washing machine is the trap: it was noisy, but it has already been replaced. The current problem is the dishwasher, which lets water out underneath onto the floor ('leaking' paraphrases 'water leaks out').",
+          "evidence": "The problem now is the dishwasher."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "mould",
+            "mold"
+          ],
+          "explanation": "Ana describes 'a patch of black mould' on the ceiling above the shower. She first thought it was dirt, but Owen agrees it is mould and records 'mould on the ceiling' as the main problem. The fan is only something to check as well.",
+          "evidence": "there's a patch of black mould spreading across the ceiling above the shower"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "handle"
+          ],
+          "explanation": "Ana assumed the lock was broken, but after a proper look 'the lock's fine'. The faulty part is the handle, which has come loose and just turns round without doing anything.",
+          "evidence": "It's the handle. It's come loose"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "Friday"
+          ],
+          "explanation": "Ana works from home on Mondays and Fridays, but this Monday she has a training day at the office, so she chooses Friday. Owen confirms 'Friday's fine'.",
+          "evidence": "So could we say Friday?"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "1:30",
+            "1.30"
+          ],
+          "explanation": "Ana expects to be home by twelve after the dentist, but 'to be on the safe side' she asks for any time after 1:30, and Owen repeats it. Twelve is the distractor.",
+          "evidence": "could they come any time after 1:30?"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "caretaker"
+          ],
+          "explanation": "Ana's cousin has a spare key, but she lives on the other side of the city, so that is 'not very practical'. Owen notes that a key can be collected from the caretaker on the ground floor.",
+          "evidence": "I'll note that a key can be collected from the caretaker."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Advice for the tenant",
+        "text": "- To reduce mould: leave the bathroom [[9]] open for about 30 minutes after a shower\n- Avoid drying clothes on the radiators\n- Intercom repair: allow up to [[10]] weeks\n- Future repairs: report through the online portal and include photos"
+      },
+      "items": [
+        {
+          "n": 9,
+          "answer": [
+            "door"
+          ],
+          "explanation": "Steam from the shower has nowhere to go, so Owen's advice is to leave the bathroom door open for half an hour after showering. 'About 30 minutes' paraphrases 'half an hour or so'. The bathroom has no window, so window cannot be right.",
+          "evidence": "leave the bathroom door open for half an hour or so"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "2",
+            "two"
+          ],
+          "explanation": "The company usually comes within a week, but because they are very busy, Owen says to 'allow up to two weeks'. One week is the usual time, not what Ana should expect now.",
+          "evidence": "so I'd allow up to two weeks for that one"
+        }
+      ]
+    }
+  ]
+}

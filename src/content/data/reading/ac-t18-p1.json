@@ -1,0 +1,176 @@
+{
+  "kind": "reading",
+  "id": "ac-t18-p1",
+  "module": "academic",
+  "test": 18,
+  "part": 1,
+  "title": "Listening to the Body: The Story of the Stethoscope",
+  "blurb": "A rolled-up sheet of paper on a Paris ward in 1816 changed how doctors examine the chest. How the stethoscope was invented, improved and put to new uses.",
+  "topic": "health",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Listening to the Body: The Story of the Stethoscope",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of medical history, doctors learned about the inside of a living body only indirectly. They questioned patients, felt the pulse, studied the colour of the skin and examined urine. Ancient Greek medical writings show that some physicians also pressed an ear against a patient's chest to listen to the sounds within, a method later called immediate auscultation, from the Latin verb auscultare, 'to listen'. The practice never became routine. It was awkward for doctor and patient alike, many regarded it as indelicate, and with a large or heavily clothed patient it revealed very little."
+        },
+        {
+          "label": "B",
+          "text": "A first step towards examining the chest more systematically came from Vienna. In 1761 the physician Leopold Auenbrugger published a short book describing percussion, a technique in which the doctor taps the chest with the fingers and judges from the resulting sound whether the area beneath contains air, fluid or solid tissue. Auenbrugger was the son of an innkeeper, and he is often said to have taken the idea from watching his father tap wine barrels to find out how full they were. For decades the book attracted little attention, until a leading Paris physician, Jean-Nicolas Corvisart, published a French translation in 1808 and taught the method to his students."
+        },
+        {
+          "label": "C",
+          "text": "One of those students was René Laennec, a young doctor from Brittany who became a physician at the Necker Hospital in Paris. In 1816 he was asked to examine a young woman with symptoms of heart disease. Percussion was of little use because of her size, and her age and sex made it improper for him to place his ear on her chest. Recalling that sound travels well through solid materials, he rolled several sheets of paper into a tight tube, rested one end on her chest and put his ear to the other. He was surprised and pleased, he later wrote, to hear the beating of her heart far more clearly than he ever had with his ear alone."
+        },
+        {
+          "label": "D",
+          "text": "Over the following months Laennec experimented with tubes of different materials and sizes. A skilled woodturner, he made the instruments on his own lathe, and he settled on a hollow cylinder of wood that could be unscrewed into two sections for carrying. He named it the stethoscope, from the Greek words for 'chest' and 'to examine', and called the new method mediate auscultation, since the sound now reached the doctor through an object placed in between. Just as important as the device was the way he used it. For three years he listened to the chests of hundreds of patients on the wards and, when patients died, compared what he had heard with what was found at the post-mortem examination. In this way he linked particular sounds to particular diseases of the lungs and heart."
+        },
+        {
+          "label": "E",
+          "text": "The results appeared in 1819 in a two-volume treatise in which Laennec described and named many of the sounds that doctors still listen for, such as the crackling noises he called rales. The instrument spread rapidly across Europe and to North America, although not everyone was convinced. Some physicians dismissed it as a passing fashion, and even the doctor who translated the treatise into English in 1821 doubted whether it would ever come into general use. Laennec did not live to see its triumph. He died in 1826, aged 45, of tuberculosis, a disease of the lungs that his own work had made far easier to recognise."
+        },
+        {
+          "label": "F",
+          "text": "The single wooden tube had obvious limitations: the doctor had to bend close to the patient and could listen with only one ear. In the early 1850s, flexible tubing made it possible to connect a chest-piece to two earpieces, and binaural models appeared in both Britain and the United States. A version produced in New York by the physician George Cammann was widely adopted, and the familiar Y-shaped instrument gradually replaced the rigid tube. Chest-pieces were improved as well. A shallow open bell, pressed lightly against the skin, picks up low-pitched sounds best, while a flat diaphragm is more effective for high-pitched ones, so many modern instruments have one on each side of the chest-piece."
+        },
+        {
+          "label": "G",
+          "text": "The stethoscope also found uses that Laennec could not have foreseen. In 1905 a Russian surgeon, Nikolai Korotkov, reported that when an inflatable cuff around the upper arm is slowly let down, a stethoscope placed over the artery just below it picks up a series of tapping sounds. The points at which these sounds appear and then fade away mark the upper and lower figures of a blood pressure reading, and this listening method remained the standard way of measuring blood pressure for much of the twentieth century."
+        },
+        {
+          "label": "H",
+          "text": "Today the instrument faces new competition. Electronic stethoscopes can amplify faint sounds, filter out background noise and record what they pick up so that it can be replayed or sent to a colleague, and some are paired with software designed to flag unusual heart sounds. Pocket-sized ultrasound scanners, meanwhile, allow doctors to see the heart and lungs rather than simply hear them, and some specialists have predicted that the stethoscope will eventually become obsolete. For now, however, it remains cheap, needs no battery and can be used in seconds, and for many patients the moment a doctor reaches for it is still a sign that a proper examination has begun."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "In ancient Greece, listening directly to the chest was a standard part of a medical examination.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph A says that only 'some physicians' pressed an ear to the chest and that 'The practice never became routine.' A standard part of an examination would be routine, so the statement contradicts the passage.",
+          "evidence": "The practice never became routine."
+        },
+        {
+          "n": 2,
+          "prompt": "Auenbrugger tried out percussion on wine barrels before using it on patients.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph B says Auenbrugger is often said to have got the idea from watching his father tap wine barrels. It never says that Auenbrugger himself tested the technique on barrels before using it on people, so there is no information either way."
+        },
+        {
+          "n": 3,
+          "prompt": "Corvisart played an important part in spreading the use of percussion.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph B explains that the book was largely ignored until Corvisart translated it into French and 'taught the method to his students'. Translating and teaching the method helped to spread it, so the statement is TRUE.",
+          "evidence": "until a leading Paris physician, Jean-Nicolas Corvisart, published a French translation in 1808 and taught the method to his students"
+        },
+        {
+          "n": 4,
+          "prompt": "The young woman Laennec examined in 1816 recovered from her illness.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph C describes how Laennec examined the woman and what he heard, but it says nothing about what happened to her afterwards. Do not confuse her with the patients in paragraph D who died and were examined after death."
+        },
+        {
+          "n": 5,
+          "prompt": "Laennec checked what he heard in living patients against evidence obtained after their deaths.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph D says that when patients died, Laennec 'compared what he had heard with what was found at the post-mortem examination'. A post-mortem examination takes place after death, so the statement is TRUE.",
+          "evidence": "compared what he had heard with what was found at the post-mortem examination"
+        },
+        {
+          "n": 6,
+          "prompt": "The English translator of Laennec's treatise expected the stethoscope to become widely used.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph E says the translator 'doubted whether it would ever come into general use'. Doubting that something will be widely used is the opposite of expecting it, so the statement is FALSE.",
+          "evidence": "even the doctor who translated the treatise into English in 1821 doubted whether it would ever come into general use"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "The stethoscope after 1816",
+        "text": "# Laennec's finished instrument\n- turned from [[7]] on Laennec's own lathe\n- came apart into two pieces so it could be carried\n# Later improvements\n- bendable [[8]] allowed one chest-piece to serve two earpieces\n- for deep sounds, the [[9]] is the best part of the chest-piece to use, resting gently on the skin\n# New uses and new rivals\n- 1905: Korotkov heard tapping sounds below a [[10]] as air was released from it, giving a way to measure blood pressure\n- electronic models can [[11]] sounds for playing back later or for sharing with another doctor"
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": ["wood"],
+          "explanation": "Paragraph D says Laennec made his instruments on his own lathe and 'settled on a hollow cylinder of wood'. The paper tube in paragraph C was only his first experiment, not the finished instrument.",
+          "evidence": "he settled on a hollow cylinder of wood that could be unscrewed into two sections for carrying"
+        },
+        {
+          "n": 8,
+          "answer": ["tubing"],
+          "explanation": "Paragraph F explains that 'flexible tubing made it possible to connect a chest-piece to two earpieces'. 'Bendable' paraphrases 'flexible'.",
+          "evidence": "flexible tubing made it possible to connect a chest-piece to two earpieces"
+        },
+        {
+          "n": 9,
+          "answer": ["bell"],
+          "explanation": "Paragraph F says an open bell 'pressed lightly against the skin, picks up low-pitched sounds best'. 'Deep sounds' paraphrases 'low-pitched sounds'. The diaphragm is the tempting wrong answer, but it is better for high-pitched sounds.",
+          "evidence": "A shallow open bell, pressed lightly against the skin, picks up low-pitched sounds best"
+        },
+        {
+          "n": 10,
+          "answer": ["cuff"],
+          "explanation": "Paragraph G describes 'an inflatable cuff around the upper arm' that is 'slowly let down', with the stethoscope placed over the artery just below it. 'Air was released' paraphrases 'let down'.",
+          "evidence": "when an inflatable cuff around the upper arm is slowly let down, a stethoscope placed over the artery just below it picks up a series of tapping sounds"
+        },
+        {
+          "n": 11,
+          "answer": ["record"],
+          "explanation": "Paragraph H says electronic stethoscopes can 'record what they pick up so that it can be replayed or sent to a colleague'. They can also amplify and filter sounds, but only recording allows sounds to be played back or shared.",
+          "evidence": "record what they pick up so that it can be replayed or sent to a colleague"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO advantages of the ordinary stethoscope does the writer mention in the final paragraph?",
+      "options": [
+        { "key": "A", "text": "It costs little." },
+        { "key": "B", "text": "It gives more detailed information than an ultrasound scanner." },
+        { "key": "C", "text": "It does not need a power supply." },
+        { "key": "D", "text": "It is less likely than newer devices to spread infection." },
+        { "key": "E", "text": "It is recommended by most heart specialists." }
+      ],
+      "items": [
+        {
+          "n": 12,
+          "answer": ["A"],
+          "explanation": "Paragraph H says the stethoscope 'remains cheap', which matches 'costs little'. B is wrong because scanners let doctors see the organs, not just hear them, and E is wrong because some specialists predict the stethoscope will become obsolete.",
+          "evidence": "it remains cheap, needs no battery and can be used in seconds"
+        },
+        {
+          "n": 13,
+          "answer": ["C"],
+          "explanation": "Paragraph H says the stethoscope 'needs no battery', so it does not depend on a power supply. Infection (D) is never mentioned in the passage.",
+          "evidence": "it remains cheap, needs no battery and can be used in seconds"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "auscultation", "meaning": "listening to sounds inside the body, especially the heart and lungs, to help find out what is wrong" },
+    { "term": "lathe", "meaning": "a machine that turns a piece of wood or metal round so that it can be cut and shaped" },
+    { "term": "post-mortem examination", "meaning": "a medical examination of a body after death to find out the cause of death" },
+    { "term": "tuberculosis", "meaning": "a serious infectious disease that mainly affects the lungs" }
+  ]
+}

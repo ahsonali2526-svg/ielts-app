@@ -1,0 +1,302 @@
+{
+  "kind": "reading",
+  "id": "gt-t12-s2",
+  "module": "general",
+  "test": 12,
+  "part": 2,
+  "title": "A fire safety procedure and forklift truck training",
+  "blurb": "Follow a builders' merchant's steps for raising the alarm and leaving the site safely, then find out how staff train and qualify to drive a forklift truck.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Penhallow Building Supplies: Fire Safety Procedure",
+      "format": "policy",
+      "paragraphs": [
+        {
+          "text": "This procedure applies to everyone who works at our Ashby Road depot, including agency staff and contractors. Please read it carefully during your first week; your supervisor will ask you to confirm that you have done so."
+        },
+        {
+          "style": "heading",
+          "text": "Preventing fires"
+        },
+        {
+          "text": "Most fires at work can be avoided. Keep fire exits and escape routes clear at all times, and never wedge a fire door open, as these doors are designed to slow the spread of smoke and flames. Smoking is permitted only in the shelter beside the staff car park. Personal electrical items, such as heaters and phone chargers, must be checked by our maintenance team before they are used on site."
+        },
+        {
+          "style": "heading",
+          "text": "If you discover a fire"
+        },
+        {
+          "style": "bullet",
+          "text": "Raise the alarm at once by breaking the glass at the nearest fire alarm call point. These are the red boxes found beside every exit."
+        },
+        {
+          "style": "bullet",
+          "text": "Attempt to put out the fire only if it is small, you have been trained to use an extinguisher and you can keep a clear way out behind you. Otherwise, leave immediately."
+        },
+        {
+          "style": "bullet",
+          "text": "Leave by the nearest safe exit. Do not stop to collect personal belongings, and never use the goods lift."
+        },
+        {
+          "style": "bullet",
+          "text": "Go straight to the assembly point in the customer car park, opposite the main gate, and report to your fire warden, who will be wearing a yellow high-visibility jacket."
+        },
+        {
+          "style": "bullet",
+          "text": "Do not go back into any building until the senior fire warden tells you that it is safe to do so."
+        },
+        {
+          "style": "heading",
+          "text": "Alarm tests and fire drills"
+        },
+        {
+          "text": "The fire alarm is tested every Wednesday at 8.30 am. The test lasts for less than a minute, and you do not need to leave unless the alarm keeps sounding. In addition, a full fire drill is held twice a year without warning. Each drill is timed, and our target is for the whole site to be clear within three minutes."
+        },
+        {
+          "style": "note",
+          "text": "Visitors must sign in at the trade counter, where they will be given a badge. If the alarm sounds, the member of staff they have come to see is responsible for taking them to the assembly point."
+        }
+      ]
+    },
+    {
+      "title": "Penhallow Building Supplies: Forklift Truck Training",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "text": "Only staff who hold a current Penhallow forklift authorisation may drive a forklift truck on our premises. If your job would involve using one, you can apply for a place on our training course through your line manager. Training is free and takes place during working hours."
+        },
+        {
+          "style": "heading",
+          "text": "Who can apply"
+        },
+        {
+          "text": "Applicants must be at least 18 and must have completed their probation period. You do not need a car driving licence, but you will need to complete a brief health questionnaire. Anyone whose eyesight might affect their ability to drive safely will be sent to an optician at the company's expense."
+        },
+        {
+          "style": "heading",
+          "text": "The beginners' course"
+        },
+        {
+          "text": "The course lasts five days and takes no more than three trainees at a time, so that everyone gets plenty of time at the controls. The first morning is spent in the classroom; after that, nearly all the training is practical and takes place in our outdoor training yard. Safety boots must be worn throughout, and if you do not already have a pair, you can order them from the stores free of charge."
+        },
+        {
+          "style": "heading",
+          "text": "Assessment"
+        },
+        {
+          "text": "On the final day, each trainee takes a written test of 20 questions, followed by a practical test that includes a pre-use check of the truck as well as driving and stacking tasks. If you do not pass, your instructor will arrange extra practice, and you may take the test again within a month. Trainees who pass receive a certificate, but this alone does not allow them to drive at work. They must first complete two weeks of supervised driving in their own work area, after which their supervisor will sign their authorisation."
+        },
+        {
+          "style": "heading",
+          "text": "Keeping your authorisation"
+        },
+        {
+          "text": "An authorisation is valid for three years, after which you must attend a one-day refresher course. You may be asked to attend a refresher sooner if you are involved in an accident, if you are seen driving unsafely, or if you have not used a forklift for twelve months."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose NO MORE THAN THREE WORDS from the first text for each answer.",
+      "wordLimit": "NO MORE THAN THREE WORDS",
+      "body": {
+        "kind": "flow",
+        "title": "What to do if you discover a fire",
+        "steps": [
+          "Sound the alarm by breaking the glass at the closest fire alarm [[1]].",
+          "Use an extinguisher only if the fire is [[2]], you are trained and your way out is clear.",
+          "Leave by the nearest safe exit, without your belongings and without using the [[3]].",
+          "Go to the assembly point, which is in the [[4]].",
+          "Report to your fire warden, who can be recognised by a [[5]].",
+          "Stay outside until the senior fire warden says it is safe to go back in."
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "call point"
+          ],
+          "explanation": "The first instruction says to break 'the glass at the nearest fire alarm call point'. 'Closest' paraphrases 'nearest', and 'fire alarm' is already in the flow-chart, so the gap needs 'call point'. 'Exit' is wrong: the call points are found beside the exits, but the glass you break is in the call point.",
+          "evidence": "Raise the alarm at once by breaking the glass at the nearest fire alarm call point."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "small"
+          ],
+          "explanation": "You should try to put out a fire 'only if it is small', you have been trained to use an extinguisher and you can keep a clear way out. The other two conditions are already in the flow-chart, so the gap needs the size of the fire.",
+          "evidence": "Attempt to put out the fire only if it is small, you have been trained to use an extinguisher and you can keep a clear way out behind you."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "goods lift"
+          ],
+          "explanation": "The third instruction says 'never use the goods lift'. 'Personal belongings' is mentioned in the same instruction, but it is already covered in the flow-chart by 'without your belongings'.",
+          "evidence": "Do not stop to collect personal belongings, and never use the goods lift."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "customer car park"
+          ],
+          "explanation": "The assembly point is 'in the customer car park, opposite the main gate'. Do not confuse it with the staff car park, which is where the smoking shelter is.",
+          "evidence": "Go straight to the assembly point in the customer car park, opposite the main gate"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "yellow high-visibility jacket",
+            "high-visibility jacket"
+          ],
+          "explanation": "Your fire warden 'will be wearing a yellow high-visibility jacket', which is how you can recognise them. A hyphenated word such as 'high-visibility' counts as one word, so the full answer fits the limit.",
+          "evidence": "report to your fire warden, who will be wearing a yellow high-visibility jacket"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO statements about alarm tests and fire drills are correct, according to the first text?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The alarm is tested at the same time every week."
+        },
+        {
+          "key": "B",
+          "text": "Staff are told about fire drills in advance."
+        },
+        {
+          "key": "C",
+          "text": "Everyone must leave the building during each alarm test."
+        },
+        {
+          "key": "D",
+          "text": "A fire drill takes place every three months."
+        },
+        {
+          "key": "E",
+          "text": "The time it takes to empty the site is measured."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "answer": [
+            "A"
+          ],
+          "explanation": "The alarm is tested 'every Wednesday at 8.30 am', so the time is the same each week. Option C is wrong because staff do not need to leave 'unless the alarm keeps sounding'.",
+          "evidence": "The fire alarm is tested every Wednesday at 8.30 am."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "E"
+          ],
+          "explanation": "'Each drill is timed', with a target of clearing the site within three minutes, so the time taken to empty the site is measured. Option B is wrong because drills are held 'without warning', and D is wrong because there are only two a year.",
+          "evidence": "Each drill is timed, and our target is for the whole site to be clear within three minutes."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "short-answer",
+      "instructions": "Answer the questions below, using information from the second text. Choose NO MORE THAN THREE WORDS from the text for each answer.",
+      "wordLimit": "NO MORE THAN THREE WORDS",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "Who should staff contact if they want to apply for forklift training?",
+          "answer": [
+            "line manager",
+            "your line manager",
+            "their line manager"
+          ],
+          "explanation": "The first paragraph says you can apply for a place 'through your line manager'. Your supervisor is mentioned later, but the supervisor signs the authorisation after the course; the supervisor does not take applications.",
+          "evidence": "you can apply for a place on our training course through your line manager"
+        },
+        {
+          "n": 9,
+          "prompt": "Who will see an applicant whose eyesight might make their driving unsafe?",
+          "answer": [
+            "optician",
+            "an optician"
+          ],
+          "explanation": "Under 'Who can apply', anyone whose eyesight might affect their ability to drive safely 'will be sent to an optician at the company's expense'. Every applicant completes the health questionnaire, so it is not the answer.",
+          "evidence": "Anyone whose eyesight might affect their ability to drive safely will be sent to an optician at the company's expense."
+        },
+        {
+          "n": 10,
+          "prompt": "Where does most of the practical training happen?",
+          "answer": [
+            "training yard",
+            "outdoor training yard",
+            "the training yard"
+          ],
+          "explanation": "After the first morning, 'nearly all the training is practical and takes place in our outdoor training yard'. 'Most' paraphrases 'nearly all'. The classroom is used only on the first morning.",
+          "evidence": "nearly all the training is practical and takes place in our outdoor training yard"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "What happens to a trainee who fails the assessment?",
+          "choices": [
+            "They are given additional practice before taking the test again.",
+            "They have to repeat the whole five-day course.",
+            "They are assessed again by a different instructor.",
+            "They must wait twelve months before they can try again."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "If you do not pass, 'your instructor will arrange extra practice, and you may take the test again within a month'. Nothing is said about repeating the course or changing instructor. 'Twelve months' appears in the text, but it refers to not having used a forklift.",
+          "evidence": "If you do not pass, your instructor will arrange extra practice, and you may take the test again within a month."
+        },
+        {
+          "n": 12,
+          "prompt": "What must a trainee who passes the assessment do before driving a forklift at work?",
+          "choices": [
+            "collect a certificate from the stores",
+            "pass a second written test",
+            "drive under supervision for two weeks",
+            "attend a one-day course"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The certificate 'alone does not allow them to drive at work'; they 'must first complete two weeks of supervised driving'. The one-day course in D is the refresher taken after three years, and the stores are where safety boots are ordered.",
+          "evidence": "They must first complete two weeks of supervised driving in their own work area, after which their supervisor will sign their authorisation."
+        },
+        {
+          "n": 13,
+          "prompt": "A driver may have to attend a refresher course before three years have passed if they",
+          "choices": [
+            "move to a different work area.",
+            "change their line manager.",
+            "fail a health questionnaire.",
+            "have not driven a forklift for a year."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "A refresher may be needed sooner 'if you have not used a forklift for twelve months', which is the same as a year. A work area, a line manager and a health questionnaire are all mentioned in the text, but none of them is given as a reason for an early refresher.",
+          "evidence": "or if you have not used a forklift for twelve months"
+        }
+      ]
+    }
+  ]
+}

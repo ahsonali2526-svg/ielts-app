@@ -1,0 +1,197 @@
+{
+  "kind": "reading",
+  "id": "gt-t14-s3",
+  "module": "general",
+  "test": 14,
+  "part": 3,
+  "title": "Riding Across the River: The Story of the Transporter Bridge",
+  "blurb": "Read the history of the transporter bridge, a strange hanging ferry that let ships pass beneath it, from its invention to the few that survive today.",
+  "topic": "history",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Riding Across the River: The Story of the Transporter Bridge",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Any town built near the mouth of a river faces an awkward choice. People and goods need to move between the two banks, but the river must also stay open to shipping, and in the nineteenth century many vessels had tall masts or funnels. A low fixed bridge would block them. A high one would need long sloping approaches on each side so that horses and carts could climb up to it, and in a busy port this meant clearing streets and warehouses from valuable land close to the water. Opening bridges, which swing or lift out of the way, were one answer, but every time a ship went through, road traffic had to stop. Ferries avoided all of these problems, but they were slow to load and could be pushed off course by tides and currents."
+        },
+        {
+          "label": "B",
+          "text": "In 1873 an engineer named Charles Smith proposed a different solution. A high bridge resting on columns would carry a moving frame along its top, and from this frame a platform for passengers and vehicles would hang on ropes or chains, level with the roads on each bank. The platform could then be drawn from one side of the river to the other while ships sailed freely beneath the high structure. Smith did not live to see his idea put into practice: he died in 1882, more than ten years before the first bridge of this kind was opened."
+        },
+        {
+          "label": "C",
+          "text": "That bridge stands near Bilbao, in northern Spain, where the River Nervión meets the sea. Opened in 1893, it links the town of Portugalete with Las Arenas on the opposite bank. It was designed by the Basque architect Alberto de Palacio together with Ferdinand Arnodin, a French engineer with long experience of building suspension bridges and the steel cables that support them. Its slender iron towers carry a horizontal beam high enough for sailing ships to pass beneath. A trolley runs along this beam on wheels, and below it a gondola hangs on cables. Today the gondola carries cars and foot passengers across the river in about a minute and a half."
+        },
+        {
+          "label": "D",
+          "text": "The Bilbao bridge was soon copied, and over the next twenty years or so similar bridges appeared in France, Germany, Britain, Argentina and the United States. In France they were built at Rouen, Nantes and Marseille, among other places. Britain's first, linking Widnes and Runcorn across the River Mersey, opened in 1905, and Newport in Wales and Middlesbrough on the River Tees each gained one within the following six years. At Rendsburg, in northern Germany, engineers combined two kinds of crossing over the Kiel Canal: a gondola was hung beneath a tall railway bridge, so that trains crossed high above while road users and pedestrians travelled just above the water."
+        },
+        {
+          "label": "E",
+          "text": "Yet fewer than two dozen transporter bridges were ever built, and within a few decades the idea had largely been abandoned. The main reason was the motor vehicle. A gondola could carry only a limited load, and as the number of cars and lorries grew, queues formed on both banks. At the same time, advances in engineering made it practical to build high-level road bridges and tunnels that could carry far more traffic. The Widnes and Runcorn bridge was demolished in 1961, soon after a new road bridge across the Mersey opened nearby. Some transporter bridges did not even reach old age: those at Rouen and Marseille were destroyed during the Second World War."
+        },
+        {
+          "label": "F",
+          "text": "Even the first transporter bridge came close to being lost. During the Spanish Civil War its upper beam was blown up, and several years passed before the crossing was back in service. Since then, however, it has kept working, and it now runs throughout the day and night, all year round. In 2006 UNESCO added it to its list of World Heritage Sites, praising it as an outstanding example of the iron architecture of the Industrial Revolution and recognising that it had served as the model for many of the bridges that followed it."
+        },
+        {
+          "label": "G",
+          "text": "The bridges that survive have become well-loved landmarks, but keeping them going is expensive. Their metal structures need regular painting and inspection, and the modest numbers of vehicles and passengers they carry bring in little money. Several have spent long periods closed for repairs, often paid for by grants intended for historic buildings. Their supporters argue that the cost is justified: the bridges draw tourists, they remind local people that their towns were once busy industrial ports, and at Bilbao visitors can even walk along the top of the structure and enjoy the view."
+        },
+        {
+          "label": "H",
+          "text": "Today the transporter bridge can look like a curiosity, an invention that arrived just before the age of the motor car made it out of date. But it solved a real problem neatly, using very little land and leaving the river open to shipping, and for decades it carried workers to and from the docks day after day. For anyone who rides across in a gondola now, gliding a few metres above the water while ships pass underneath, it still offers one of the most unusual journeys any bridge can provide."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has eight paragraphs, A-H. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        { "key": "i", "text": "A design that its inventor never saw built" },
+        { "key": "ii", "text": "Why ships preferred transporter bridges" },
+        { "key": "iii", "text": "Surviving war damage to gain worldwide recognition" },
+        { "key": "iv", "text": "The first example and how it works" },
+        { "key": "v", "text": "A plan to replace an old bridge with a tunnel" },
+        { "key": "vi", "text": "Overtaken by the growth of road traffic" },
+        { "key": "vii", "text": "Costly to maintain, but defended by supporters" },
+        { "key": "viii", "text": "An idea spreads to several countries" },
+        { "key": "ix", "text": "How the gondola was improved for cars" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": ["i"],
+          "explanation": "Paragraph B describes the solution Charles Smith proposed in 1873 and ends by saying he 'did not live to see his idea put into practice'. Heading i covers both the design and the fact that its inventor never saw it built.",
+          "evidence": "Smith did not live to see his idea put into practice"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": ["iv"],
+          "explanation": "Paragraph C introduces the bridge near Bilbao, the first transporter bridge ('That bridge'), and explains its towers, beam, trolley and gondola. Heading ix is tempting because cars are mentioned, but the paragraph says nothing about improving the gondola.",
+          "evidence": "A trolley runs along this beam on wheels, and below it a gondola hangs on cables."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": ["viii"],
+          "explanation": "Paragraph D lists the countries where similar bridges appeared after Bilbao: France, Germany, Britain, Argentina and the United States. The whole paragraph is about the idea spreading.",
+          "evidence": "over the next twenty years or so similar bridges appeared in France, Germany, Britain, Argentina and the United States"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": ["vi"],
+          "explanation": "Paragraph E explains that 'The main reason was the motor vehicle': gondolas could not cope with growing numbers of cars and lorries. Tunnels are mentioned, but heading v is wrong because no plan to replace a particular bridge with a tunnel is described.",
+          "evidence": "The main reason was the motor vehicle. A gondola could carry only a limited load, and as the number of cars and lorries grew, queues formed on both banks."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": ["iii"],
+          "explanation": "Paragraph F tells how the Bilbao bridge was blown up in the Spanish Civil War, was repaired and later became a UNESCO World Heritage Site. 'Worldwide recognition' paraphrases the UNESCO listing.",
+          "evidence": "In 2006 UNESCO added it to its list of World Heritage Sites"
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": ["vii"],
+          "explanation": "Paragraph G says keeping the bridges going 'is expensive', explains why, and then gives the supporters' case that 'the cost is justified'. Heading vii covers both halves: the cost and the defence. Heading iii is wrong because G mentions repairs, not war damage or worldwide recognition.",
+          "evidence": "Their supporters argue that the cost is justified"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "According to the writer, what was the main disadvantage of building a high fixed bridge in a port?",
+          "choices": [
+            "Ships with tall masts or funnels could not pass under it.",
+            "Road traffic had to stop whenever a vessel went through.",
+            "Buildings near the water had to be removed to make room for it.",
+            "Strong tides and currents made it difficult to build."
+          ],
+          "answer": ["C"],
+          "explanation": "A high bridge needed long approaches, and 'in a busy port this meant clearing streets and warehouses from valuable land close to the water'. Option A describes a low bridge, B describes opening bridges, and D describes a problem for ferries.",
+          "evidence": "in a busy port this meant clearing streets and warehouses from valuable land close to the water"
+        },
+        {
+          "n": 8,
+          "prompt": "What does the writer say about Ferdinand Arnodin?",
+          "choices": [
+            "He was the first person to suggest the idea of a transporter bridge.",
+            "He designed the Bilbao bridge without help from anyone else.",
+            "He died before the first bridge of its kind was opened.",
+            "He had considerable experience of a particular type of bridge."
+          ],
+          "answer": ["D"],
+          "explanation": "Arnodin is described as 'a French engineer with long experience of building suspension bridges'. Option A describes Charles Smith, who proposed the idea in 1873, and option C is also true of Smith, who died in 1882. Option B is wrong because Arnodin worked 'together with' Alberto de Palacio.",
+          "evidence": "Ferdinand Arnodin, a French engineer with long experience of building suspension bridges and the steel cables that support them"
+        },
+        {
+          "n": 9,
+          "prompt": "What is the writer's overall view of the transporter bridge?",
+          "choices": [
+            "It was a clever response to a genuine need, even though it soon became out of date.",
+            "It was never a practical solution and is now of interest only to tourists.",
+            "It was replaced too quickly and should be used more widely again.",
+            "It was less important to the docks than other types of crossing."
+          ],
+          "answer": ["A"],
+          "explanation": "In paragraph H the writer admits it was made 'out of date' by the motor car 'But it solved a real problem neatly'. Option B contradicts this praise, nothing suggests building more of them (C), and the writer says it carried dock workers 'for decades', not that it mattered less (D).",
+          "evidence": "But it solved a real problem neatly, using very little land and leaving the river open to shipping"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the text for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Decline and survival",
+        "text": "Only a small number of transporter bridges were built. Because each [[10]] could take only a limited weight, the rise in road traffic led to long [[11]] on both sides of the river, and new high-level bridges and [[12]] could carry far more vehicles. The bridges that remain are costly to look after, as their structures must be inspected and given regular [[13]]."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": ["gondola"],
+          "explanation": "Paragraph E says 'A gondola could carry only a limited load'. 'Weight' paraphrases 'load'. The trolley runs along the beam, but it is the gondola that carries the vehicles.",
+          "evidence": "A gondola could carry only a limited load"
+        },
+        {
+          "n": 11,
+          "answer": ["queues"],
+          "explanation": "As the number of cars and lorries grew, 'queues formed on both banks'. 'On both sides of the river' paraphrases 'on both banks'.",
+          "evidence": "as the number of cars and lorries grew, queues formed on both banks"
+        },
+        {
+          "n": 12,
+          "answer": ["tunnels"],
+          "explanation": "Engineering advances made it practical 'to build high-level road bridges and tunnels that could carry far more traffic'. The summary already gives 'high-level bridges', so the missing word is 'tunnels'.",
+          "evidence": "high-level road bridges and tunnels that could carry far more traffic"
+        },
+        {
+          "n": 13,
+          "answer": ["painting"],
+          "explanation": "Paragraph G says the bridges' metal structures 'need regular painting and inspection'. Inspection is already in the summary, so the gap needs 'painting'. 'Repairs' are mentioned too, but the text does not say they are regular: it says some bridges have been closed for long periods.",
+          "evidence": "Their metal structures need regular painting and inspection"
+        }
+      ]
+    }
+  ]
+}

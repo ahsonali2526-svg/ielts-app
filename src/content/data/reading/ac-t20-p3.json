@@ -1,0 +1,274 @@
+{
+  "kind": "reading",
+  "id": "ac-t20-p3",
+  "module": "academic",
+  "test": 20,
+  "part": 3,
+  "title": "Letting Go: The Case for Forgetting",
+  "blurb": "Forgetting is usually treated as a flaw in the mind. The writer argues that it is an essential part of how memory works, for individuals, for learners and for whole societies.",
+  "topic": "psychology",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Letting Go: The Case for Forgetting",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "We tend to speak of forgetting as a failure. We apologise for forgotten names, worry when we cannot recall where we left our keys and buy supplements that promise a sharper mind. Behind these habits lies a familiar picture of memory as a storehouse: experiences are filed away, and forgetting is what happens when the files are damaged or mislaid. It is an appealing picture, and an old one, but I want to suggest that it is fundamentally misleading. A memory that kept everything would not be a better memory. It might not be a memory worth having at all."
+        },
+        {
+          "label": "B",
+          "text": "The scientific study of forgetting began in the 1880s, when the German psychologist Hermann Ebbinghaus memorised long lists of meaningless syllables and measured how much more quickly he could relearn them after different intervals. His results showed that a large share of what is learned is lost quickly, within the first hours and days, after which the rate of loss slows considerably. This pattern, which came to be known as the forgetting curve, has been reproduced many times, and it is usually presented as a measure of the brain's limitations. Yet it can be read another way. Most of the information that reaches us is of no lasting use, and a system that promptly discarded the bulk of it, while holding on to whatever was encountered repeatedly, would be behaving exactly as a well-designed system should."
+        },
+        {
+          "label": "C",
+          "text": "Consider what life would be like without forgetting. There are accounts of people with extraordinarily detailed memories, and they rarely describe a gift. One much-studied case from the twentieth century concerned a man who could reproduce long tables of numbers years after seeing them once, yet who found it hard to follow the meaning of a story, because each word called up a crowd of vivid and irrelevant images. The writer Jorge Luis Borges imagined a similar condition in a short story about a young man who, after an accident, remembers every leaf of every tree he has ever seen. Borges's character can barely think, the narrator suggests, because to think is to forget differences, to generalise and to abstract."
+        },
+        {
+          "label": "D",
+          "text": "This is more than a literary insight. Laboratory research increasingly treats forgetting as an active process rather than a passive fading. When people deliberately try to push an unwanted memory out of mind, or when two memories compete, the brain appears to weaken the less useful trace so that the more useful one can be retrieved. Forgetting where you parked yesterday is precisely what allows you to find your car today; if every previous parking space came to mind with equal force, the right one would be lost among them. On this view, much of what we call forgetting is not loss but selection. Memory is continually being edited so that it remains a reliable guide to the present."
+        },
+        {
+          "label": "E",
+          "text": "The same logic applies to learning, with a twist. It is natural to assume that the best way to study is the one that produces the fewest errors and the strongest sense of fluency. Rereading a chapter until it feels familiar is a common example. Yet familiarity is a poor guide to what will be remembered. A large body of research has found that material is retained better when study sessions are spaced out, so that some forgetting occurs between them, and when learners have to retrieve information from memory rather than simply look at it again. Psychologists use the phrase 'desirable difficulties' for conditions of this kind: they make learning feel slower and harder at the time, but more durable in the long run. Partial forgetting, in other words, is not the enemy of learning but one of its ingredients."
+        },
+        {
+          "label": "F",
+          "text": "If forgetting has these uses, we should be wary of technologies that promise to abolish it. Phones now store more of daily life than any earlier generation could have imagined. Supporters argue that an external archive frees the mind for more creative work, and there is some truth in this: few people need to memorise telephone numbers any more. But an archive is not a memory. It does not decide what matters, and it does not allow what has ceased to be relevant to fade. The danger is not that we will remember too much, but that the past will become harder to leave behind. An embarrassing remark, a quarrel, a stage of life we have outgrown: all remain as sharp in the record as on the day they happened."
+        },
+        {
+          "label": "G",
+          "text": "Societies, like individuals, depend on a degree of forgetting. In many countries the law allows certain minor convictions to be treated as spent after a set period, so that a person is not defined for ever by a single mistake, and some jurisdictions now give individuals a limited right to request that outdated information about them be removed from search results. Such arrangements are sometimes criticised as attempts to rewrite history. I would argue that they are closer to the opposite: an acknowledgement that people change, and that a record which never fades can be unjust as well as inaccurate."
+        },
+        {
+          "label": "H",
+          "text": "None of this means that forgetting is always welcome. Diseases that destroy memory are devastating precisely because they take away what a person needs in order to remain themselves. The point is rather that remembering and forgetting should not be thought of as opposites, one good and the other bad. They are two halves of a single system whose purpose is not to preserve the past but to help us act in the present. Judged by that standard, a mind that lets go of most of what it encounters is not failing. It is doing its job."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has eight paragraphs, A-H. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "Forgetting as a means of choosing"
+        },
+        {
+          "key": "ii",
+          "text": "Products that claim to improve memory"
+        },
+        {
+          "key": "iii",
+          "text": "An early finding seen from a different angle"
+        },
+        {
+          "key": "iv",
+          "text": "Why effort can make knowledge last"
+        },
+        {
+          "key": "v",
+          "text": "Legal ways of letting the past fade"
+        },
+        {
+          "key": "vi",
+          "text": "The burden of remembering too much"
+        },
+        {
+          "key": "vii",
+          "text": "How the brain physically stores experience"
+        },
+        {
+          "key": "viii",
+          "text": "Storage that cannot tell what is important"
+        },
+        {
+          "key": "ix",
+          "text": "The difficulty of measuring memory accurately"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph B describes Ebbinghaus's research from the 1880s and the forgetting curve, then says 'it can be read another way': as the behaviour of a well-designed system rather than a limitation. That is an early finding seen from a different angle. Heading ix may tempt because the paragraph describes measurement, but the writer never says that measuring memory is difficult.",
+          "evidence": "it is usually presented as a measure of the brain's limitations. Yet it can be read another way."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph C gives two examples, one real and one from fiction, of people who remember far too much and suffer for it: one cannot follow a story, the other 'can barely think'. The main idea is that remembering everything is a burden, not a gift.",
+          "evidence": "There are accounts of people with extraordinarily detailed memories, and they rarely describe a gift."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": [
+            "i"
+          ],
+          "explanation": "Paragraph D argues that the brain weakens 'the less useful trace' so that the useful one can be found, and concludes that forgetting 'is not loss but selection'. 'A means of choosing' paraphrases 'selection'. Heading vii is a distractor: the paragraph is about why memories are weakened, not how they are physically stored.",
+          "evidence": "much of what we call forgetting is not loss but selection"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph E explains that spacing study and retrieving information make learning 'feel slower and harder at the time, but more durable in the long run'. 'Effort' sums up these 'desirable difficulties', and 'make knowledge last' paraphrases 'more durable'.",
+          "evidence": "they make learning feel slower and harder at the time, but more durable in the long run"
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": [
+            "viii"
+          ],
+          "explanation": "Paragraph F's key point is that a digital archive 'does not decide what matters' and does not let irrelevant things fade. That is storage that cannot tell what is important. Heading ii may tempt because phones are products, but they are not said to improve memory; the supplements that promise this appear in paragraph A.",
+          "evidence": "But an archive is not a memory. It does not decide what matters"
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": [
+            "v"
+          ],
+          "explanation": "Paragraph G describes laws that treat minor convictions as 'spent' and a right to have outdated information removed from search results. Both are legal arrangements that let the past fade. Paragraph F also discusses leaving the past behind, but there the subject is personal digital records, not the law.",
+          "evidence": "In many countries the law allows certain minor convictions to be treated as spent after a set period"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "The view of memory as a place where experiences are kept is a relatively recent one.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph A the writer calls the storehouse picture 'an appealing picture, and an old one'. Describing it as recent contradicts the writer. Note that the writer does criticise the picture, but that does not make it new.",
+          "evidence": "It is an appealing picture, and an old one"
+        },
+        {
+          "n": 8,
+          "prompt": "Ebbinghaus himself saw his results as evidence of a weakness in the brain.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B says the forgetting curve 'is usually presented as a measure of the brain's limitations', but it does not say who presents it that way. The writer tells us what Ebbinghaus did and found, never what he concluded about the brain, so we cannot know."
+        },
+        {
+          "n": 9,
+          "prompt": "Borges's story reflects something true about the way the mind works.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph D begins 'This is more than a literary insight', referring back to Borges's idea that thinking requires forgetting. The writer then supports it with laboratory research. So the writer believes the story captures something real about the mind.",
+          "evidence": "This is more than a literary insight."
+        },
+        {
+          "n": 10,
+          "prompt": "A feeling of familiarity with material is a good sign that it will be remembered later.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "Paragraph E states that 'familiarity is a poor guide to what will be remembered'. The statement says the opposite. The example of rereading until a chapter 'feels familiar' is given as a common but misleading method.",
+          "evidence": "Yet familiarity is a poor guide to what will be remembered."
+        },
+        {
+          "n": 11,
+          "prompt": "Relying on devices to store information has some genuine advantages.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph F the writer reports that supporters say an external archive frees the mind, and adds 'there is some truth in this', giving the example that few people now need to memorise telephone numbers. Although the writer goes on to warn about archives, this concession agrees with the statement.",
+          "evidence": "Supporters argue that an external archive frees the mind for more creative work, and there is some truth in this"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 12,
+          "prompt": "The writer refers to the man who could reproduce tables of numbers in order to show that",
+          "choices": [
+            "an unusually complete memory can get in the way of understanding.",
+            "a remarkable memory for figures is often combined with a weak memory for words.",
+            "people with exceptional memories are more common than is usually thought.",
+            "a highly detailed memory can be developed through regular practice."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "In paragraph C the man could recall number tables years later 'yet ... found it hard to follow the meaning of a story', because each word brought up irrelevant images. His memory interfered with understanding. Option B is tempting, but his problem was too many images, not a poor memory for words.",
+          "evidence": "yet who found it hard to follow the meaning of a story, because each word called up a crowd of vivid and irrelevant images"
+        },
+        {
+          "n": 13,
+          "prompt": "What does the example of finding a parked car illustrate?",
+          "choices": [
+            "how people can push unpleasant memories out of their minds on purpose",
+            "why memories of places tend to last longer than memories of events",
+            "how everyday forgetfulness becomes more frequent with age",
+            "why it is helpful to lose memories that are out of date"
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph D says that forgetting yesterday's parking space 'is precisely what allows you to find your car today', because otherwise all the old spaces would compete with the right one. Option A describes a different situation mentioned earlier in the paragraph, deliberately pushing out an unwanted memory, which the car example is not about.",
+          "evidence": "Forgetting where you parked yesterday is precisely what allows you to find your car today"
+        },
+        {
+          "n": 14,
+          "prompt": "What is the writer's main conclusion in the final paragraph?",
+          "choices": [
+            "Most people would benefit from trying to forget more than they do.",
+            "Illnesses that damage memory are less serious than is often assumed.",
+            "Remembering and forgetting work together to serve our present needs.",
+            "Digital records will eventually take over many functions of human memory."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph H says remembering and forgetting are 'two halves of a single system' meant 'to help us act in the present'. 'Work together' paraphrases 'two halves of a single system'. Option A over-generalises: the writer opens the paragraph by saying forgetting is not 'always welcome', and option B contradicts the description of such diseases as 'devastating'.",
+          "evidence": "They are two halves of a single system whose purpose is not to preserve the past but to help us act in the present."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "trace",
+      "meaning": "here, the record of a past experience that is stored in the brain"
+    },
+    {
+      "term": "fluency",
+      "meaning": "here, the feeling that something is easy to read, understand or recall"
+    },
+    {
+      "term": "spent",
+      "meaning": "of a criminal conviction: no longer needing to be declared after a fixed period has passed"
+    },
+    {
+      "term": "jurisdictions",
+      "meaning": "areas, such as countries or states, that have their own legal systems"
+    }
+  ]
+}

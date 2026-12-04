@@ -1,0 +1,246 @@
+{
+  "kind": "reading",
+  "id": "gt-t12-s3",
+  "module": "general",
+  "test": 12,
+  "part": 3,
+  "title": "Masters of the Air: The Common Swift",
+  "blurb": "Meet the bird that eats, drinks and may even sleep on the wing, and find out why it now needs a little help from the people whose roofs it shares.",
+  "topic": "nature",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Masters of the Air: The Common Swift",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "On summer evenings in towns across Europe, groups of dark, narrow-winged birds race round the rooftops, shrieking as they go. These are common swifts, and their noisy 'screaming parties' are, for many people, one of the surest signs that summer has arrived. The birds spend the winter in Africa, south of the Sahara, and arrive in northern Europe in late April or May; most have left again by the end of August. Few of the people who hear them, however, realise how extraordinary they are. A swift weighs only about 40 grams, yet it spends more of its life in the air than almost any other bird."
+        },
+        {
+          "label": "B",
+          "text": "Swifts are often confused with swallows and house martins, which also catch insects in flight and also return to Europe in spring. The resemblance is only on the surface. Swifts are not closely related to swallows at all; in fact, they are much closer relatives of the hummingbirds of the Americas. What the two groups share is a way of life, not a family history: any bird that feeds on insects in the air benefits from long, narrow wings and a short beak that opens wide. Swifts can be told apart by their dark brown colouring, broken only by a pale patch on the throat, and by their stiff, curved wings, which beat rapidly between long glides."
+        },
+        {
+          "label": "C",
+          "text": "The bird's scientific name, Apus apus, comes from a Greek word meaning 'without feet'. Swifts do have feet, but they are tiny, and all four toes can point forwards, which allows the birds to cling to walls and other vertical surfaces. Such feet are of little use for walking or for perching on branches or wires, and a swift almost never lands on the ground by choice. Instead, it does nearly everything in the air. It feeds on the wing, drinks by skimming the surface of lakes and rivers, gathers material for its nest as it flies, and even mates in flight."
+        },
+        {
+          "label": "D",
+          "text": "Just how long a swift can stay aloft was unknown until fairly recently. When researchers fitted a small number of birds with lightweight data loggers, they discovered that some individuals remained airborne for around ten months, from the time they left their nests at the end of one summer until they returned the following spring, without landing once. How the birds rest during this time is still something of a mystery. Birdwatchers have long noticed that at dusk and dawn swifts often climb steeply until they are almost out of sight, and many scientists believe that they sleep in short bursts while gliding slowly back down, perhaps letting each side of the brain rest in turn, as some other birds are known to do."
+        },
+        {
+          "label": "E",
+          "text": "Swifts come down to a solid surface only in order to breed. Originally they nested in holes in cliffs and old trees, and in some parts of Europe a few still do, but most now depend on buildings, squeezing through narrow gaps under roof tiles or into holes in old walls and church towers. The nest itself is a shallow cup made of feathers, seeds and other fragments that the bird catches as they drift through the air, held together with its own saliva. Pairs return to the same nest site year after year, and the bond between partners is thought to be kept up largely through their shared loyalty to that site. Two or three eggs are laid, and both parents take turns to keep them warm."
+        },
+        {
+          "label": "F",
+          "text": "Raising the young depends on a steady supply of flying insects and of small spiders carried on the wind. The parents gather this food in their throats, sticking it together with saliva into a ball that may contain hundreds of insects, which they carry back to the nest. When cold, wet weather makes insects scarce, the adults may fly long distances to get round the bad weather, leaving their chicks alone for a day or more. The young survive these periods by entering a state called torpor, in which their body temperature falls and they use far less energy. Depending on how well they are fed, the chicks stay in the nest for between five and eight weeks, and in the final days they can be seen doing 'press-ups' on their wings to build up their muscles. Once a young swift leaves the nest, it receives no further help from its parents. From its very first flight, it must find every meal for itself."
+        },
+        {
+          "label": "G",
+          "text": "In many countries, swift numbers have fallen sharply in recent decades. One cause is a decline in flying insects; another is the loss of nest sites. When old buildings are repaired or replaced, the gaps that swifts use are often sealed, and a pair that returns to find it can no longer get in may not breed at all that year. Encouragingly, the solutions are simple. Specially designed nest boxes can be fixed under the edge of a roof, and 'swift bricks', hollow blocks with a small entrance hole, can be built into the walls of new houses at very little extra cost. Because young swifts find nest sites partly by listening for other swifts, some householders play recordings of swift calls near new boxes to attract them."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "The long journey south"
+        },
+        {
+          "key": "ii",
+          "text": "A case of mistaken identity"
+        },
+        {
+          "key": "iii",
+          "text": "A falling population and some easy remedies"
+        },
+        {
+          "key": "iv",
+          "text": "Competing with other birds for a place to nest"
+        },
+        {
+          "key": "v",
+          "text": "A bird that does almost everything in flight"
+        },
+        {
+          "key": "vi",
+          "text": "The challenges of bringing up a family"
+        },
+        {
+          "key": "vii",
+          "text": "Swifts in poetry and popular belief"
+        },
+        {
+          "key": "viii",
+          "text": "Proof of non-stop flight and an unanswered question"
+        },
+        {
+          "key": "ix",
+          "text": "Where and how swifts build their homes"
+        },
+        {
+          "key": "x",
+          "text": "How swifts find enough food to survive the winter"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": [
+            "ii"
+          ],
+          "explanation": "Paragraph B is about how swifts are 'often confused with swallows and house martins' even though they are not closely related, and how to tell them apart. That is a case of mistaken identity. The paragraph mentions feeding, but only to explain why the birds look alike.",
+          "evidence": "Swifts are often confused with swallows and house martins"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": [
+            "v"
+          ],
+          "explanation": "Paragraph C explains that a swift's feet are of little use on the ground, so 'it does nearly everything in the air': feeding, drinking, collecting nest material and mating. The name 'without feet' is a detail that leads to this main idea.",
+          "evidence": "Instead, it does nearly everything in the air."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": [
+            "viii"
+          ],
+          "explanation": "Paragraph D first reports that data loggers showed some swifts stayed airborne for ten months 'without landing once', and then says that how they rest 'is still something of a mystery'. The heading covers both halves: the proof and the unanswered question.",
+          "evidence": "How the birds rest during this time is still something of a mystery."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "Paragraph E describes where swifts nest (cliffs, trees and now mostly buildings) and how the nest is made from airborne fragments 'held together with its own saliva'. Heading iv is a trap: the paragraph never mentions competition with other birds.",
+          "evidence": "The nest itself is a shallow cup made of feathers, seeds and other fragments that the bird catches as they drift through the air, held together with its own saliva."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph F follows the young from feeding to leaving the nest, including the danger when bad weather 'makes insects scarce' and the chicks are left alone. The paragraph says nothing about migration, so heading i does not fit, and the food described is for the chicks in summer, not for surviving the winter.",
+          "evidence": "Raising the young depends on a steady supply of flying insects and of small spiders carried on the wind."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph G says swift numbers 'have fallen sharply' and then that 'the solutions are simple': nest boxes, swift bricks and recorded calls. 'Easy remedies' paraphrases 'simple solutions'.",
+          "evidence": "In many countries, swift numbers have fallen sharply in recent decades."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Swifts look like swallows because the two birds belong to the same family.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B says swifts 'are not closely related to swallows at all' and that what they share is 'a way of life, not a family history'. The statement gives the opposite reason for the resemblance.",
+          "evidence": "Swifts are not closely related to swallows at all"
+        },
+        {
+          "n": 8,
+          "prompt": "Swifts are able to drink without landing.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C lists the things a swift does in the air, including that it 'drinks by skimming the surface of lakes and rivers'. Skimming the surface while flying means it does not land.",
+          "evidence": "drinks by skimming the surface of lakes and rivers"
+        },
+        {
+          "n": 9,
+          "prompt": "The data loggers also showed how high the swifts were flying.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D says the loggers showed that some swifts stayed airborne for about ten months. The high climbs at dusk and dawn are something birdwatchers 'have long noticed', not a logger finding, and the text never says whether the loggers recorded height, so there is no information on this."
+        },
+        {
+          "n": 10,
+          "prompt": "Young swifts are fed by their parents for a short time after leaving the nest.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F states that once a young swift leaves the nest, 'it receives no further help from its parents' and must find every meal for itself. This contradicts the idea of being fed after leaving.",
+          "evidence": "Once a young swift leaves the nest, it receives no further help from its parents."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the text for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Helping swifts to nest",
+        "text": "Fewer swifts breed today partly because the openings they nest in are frequently [[11]] when older buildings are repaired. Nest boxes can be attached beneath roofs, and hollow 'swift bricks' can be included in the walls of new [[12]] for little extra money. To draw young birds to a new box, some people play recorded swift [[13]] close to it."
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": [
+            "sealed"
+          ],
+          "explanation": "Paragraph G says that when old buildings are repaired or replaced, 'the gaps that swifts use are often sealed'. 'Openings' paraphrases 'gaps' and 'frequently' paraphrases 'often'. 'Repaired' cannot fill the gap, because that word already describes the buildings in the summary.",
+          "evidence": "When old buildings are repaired or replaced, the gaps that swifts use are often sealed"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "houses"
+          ],
+          "explanation": "Swift bricks 'can be built into the walls of new houses at very little extra cost'. 'For little extra money' paraphrases 'at very little extra cost'. 'Buildings' is wrong because the text uses that word for old buildings that are repaired.",
+          "evidence": "can be built into the walls of new houses at very little extra cost"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "calls"
+          ],
+          "explanation": "Some householders 'play recordings of swift calls near new boxes to attract them'. 'Draw' paraphrases 'attract', and 'close to it' paraphrases 'near new boxes'.",
+          "evidence": "some householders play recordings of swift calls near new boxes to attract them"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "saliva",
+      "meaning": "the liquid produced in the mouth"
+    },
+    {
+      "term": "torpor",
+      "meaning": "a state like a very deep sleep in which an animal's body slows down to save energy"
+    },
+    {
+      "term": "data loggers",
+      "meaning": "small electronic devices that record information automatically over a period of time"
+    }
+  ]
+}

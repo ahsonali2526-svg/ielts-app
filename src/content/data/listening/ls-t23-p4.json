@@ -1,0 +1,188 @@
+{
+  "kind": "listening",
+  "id": "ls-t23-p4",
+  "test": 23,
+  "part": 4,
+  "title": "Keeping cool in the desert: traditional architecture",
+  "blurb": "A lecture on how traditional buildings in hot deserts stayed cool without power, from thick earth walls and courtyards to windcatchers, ice houses and the work of Hassan Fathy.",
+  "topic": "housing",
+  "scenario": "You will hear part of a lecture on traditional desert architecture and passive cooling, given to students on an architecture course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Nadia Karimi",
+      "role": "Lecturer in architecture",
+      "gender": "female",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, everyone. Last week we looked at how buildings in cold climates hold on to heat. Today I want to ask the opposite question: how people in hot deserts kept their homes cool for thousands of years, long before electricity. The techniques I'll describe are what we now call passive cooling, because they rely on the design of the building itself, not on machines or fuel."
+    },
+    {
+      "speaker": "A",
+      "text": "It helps to start with the climate. Hot deserts aren't simply hot. The air is very dry, and because there's little cloud or moisture to hold the warmth in, temperatures fall sharply after sunset. The difference between the middle of the day and the middle of the night can easily be twenty degrees Celsius or more. Traditional builders made very clever use of that swing."
+    },
+    {
+      "speaker": "A",
+      "text": "Take walls first. In much of North Africa and the Middle East, houses were built from mud brick, rammed earth or stone, with walls that might be half a metre thick or more. Material like this absorbs heat slowly, so the warmth of the afternoon sun can take many hours to work its way through to the inside surface. Engineers call this effect thermal lag."
+    },
+    {
+      "speaker": "A",
+      "text": "The result is that the rooms stay comfortable through the hottest part of the day, and the stored heat only reaches the interior in the evening, when the air outside has cooled and a little warmth is actually welcome."
+    },
+    {
+      "speaker": "A",
+      "text": "But this only works where nights are cool. In coastal areas the air is much more humid, and the temperature barely drops after dark. There, heavy walls would simply go on giving off heat into the rooms all night, which is the last thing you want, and builders tended to choose lighter structures that let the breeze through instead."
+    },
+    {
+      "speaker": "A",
+      "text": "The outer surface mattered too. A dark wall absorbs a great deal of solar energy. So walls, and often roofs, were finished with a coat of lime, which dries to a brilliant white and reflects much of the sunlight straight back."
+    },
+    {
+      "speaker": "A",
+      "text": "Now let's zoom out to the whole town. Seen from the air, an old desert town is strikingly tightly packed. Houses were built right up against one another, so most of them shared their side and back walls with the neighbours. That meant each home had very little of its outside surface exposed to the sun."
+    },
+    {
+      "speaker": "A",
+      "text": "The streets between them were kept narrow and often winding, so that for most of the day they were in shade. In the old town of Ghadames, in Libya, many of the lanes are actually roofed over, so people move around the town through cool, shaded passageways."
+    },
+    {
+      "speaker": "A",
+      "text": "Inside the house, the key space was usually the courtyard. Rooms faced inwards onto it, rather than out onto the street. During the night, air cools quickly on the flat roofs, and because cool air is heavier than warm air, it flows down into the courtyard and settles there, rather like water filling a basin."
+    },
+    {
+      "speaker": "A",
+      "text": "The high walls around the courtyard then shade it for much of the morning, so the cool air can stay there well into the day. Many courtyards also had a tree, or a small pool or fountain, which added shade and moisture."
+    },
+    {
+      "speaker": "A",
+      "text": "The windows that did face the street were small, and in many cities they were covered with carved wooden screens, known in Arabic as mashrabiya. These let air move freely, and they cut out the glare of the sun. They also meant that people inside could look out while passers-by couldn't see in, so families had privacy as well as shade."
+    },
+    {
+      "speaker": "A",
+      "text": "Which brings me to perhaps the most famous device of all, the windcatcher. In Iran it's called a badgir, and the old city of Yazd has so many of them that they dominate the skyline. One in a historic garden there stands over thirty metres tall."
+    },
+    {
+      "speaker": "A",
+      "text": "The idea is simple. A tower rises above the roof, with openings at the top. Up there the wind is stronger and carries less dust than at street level, so the tower catches it and directs it down into the rooms below."
+    },
+    {
+      "speaker": "A",
+      "text": "But what happens on a still day? The tower still helps. The sun heats the tower, the warm air inside it rises and escapes through the openings, and that draws fresh air through the house from below. In other words, the tower behaves like a chimney."
+    },
+    {
+      "speaker": "A",
+      "text": "In some houses, builders went one step further. The air coming down the tower was made to pass over a pool, or over large unglazed clay jars filled with water. Water seeps through the walls of the jars and evaporates, and evaporation takes heat from the surrounding air. This kind of cooling works best in exactly the conditions you find in a desert, where the air is dry."
+    },
+    {
+      "speaker": "A",
+      "text": "The same climate even allowed people to make ice. In Iran, builders constructed ice houses called yakhchal. On winter nights, water was let into long, shallow channels, shaded from the sun by a tall wall, and it froze. The ice was then cut into blocks and stored in a deep pit dug into the ground beneath a huge domed roof, where it could last well into the summer."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, are these ideas only history? In the late 1940s, the Egyptian architect Hassan Fathy built the village of New Gourna, near Luxor, using mud brick made on the spot, along with domes, vaults and courtyards. He was also a great champion of the windcatcher, which in Egypt is called the malqaf."
+    },
+    {
+      "speaker": "A",
+      "text": "His work was not widely copied at the time. Today, many new buildings in the same regions are sealed glass towers that would be almost impossible to live in without machines running day and night to cool them, which is exactly what passive cooling was meant to avoid. Which is why many architects are now looking again at these traditional methods, and that's what we'll turn to next week."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Passive cooling in traditional desert buildings",
+        "text": "# Background\n- Hot deserts: dry air and a large difference between day and night temperatures\n# Thick walls (mud brick, rammed earth, stone)\n- Heat travels through slowly: this delay is called thermal [[1]]\n- Stored heat enters the rooms in the evening, when it is welcome\n- Not suitable in [[2]] regions, where humidity is high and nights stay warm\n- Outside often covered with white [[3]] to reflect the sun\n# Town layout\n- Homes packed closely; neighbours have [[4]] in common, so little surface faces the sun\n- Narrow, shaded streets; some covered over, e.g. in Ghadames, Libya\n# Courtyards and windows\n- Courtyard acts like a [[5]], holding cool night air until well into the day\n- Carved wooden screens (mashrabiya): residents could see out without being seen, giving them [[6]]\n# Windcatchers (badgir), e.g. Yazd, Iran\n- Tower takes in stronger, less dusty air above the roof\n- On windless days, works like a [[7]], drawing warm air up and out\n- Air sometimes cooled further as water evaporated through jars of unglazed [[8]]\n# Ice houses (yakhchal)\n- Water froze on winter nights in shallow, shaded channels\n- Ice kept until summer in an underground [[9]] below a dome\n# Today\n- Hassan Fathy: New Gourna, near Luxor (late 1940s)\n- Many modern glass buildings in hot regions rely on cooling [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "lag"
+          ],
+          "explanation": "The afternoon heat 'can take many hours to work its way through' thick walls, and 'Engineers call this effect thermal lag'. The notes' 'delay' paraphrases the many hours the heat takes.",
+          "evidence": "Engineers call this effect thermal lag."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "coastal"
+          ],
+          "explanation": "Thick walls only help where nights are cool. 'In coastal areas' the air is more humid and the temperature 'barely drops after dark', so the walls would keep releasing heat all night.",
+          "evidence": "In coastal areas the air is much more humid, and the temperature barely drops after dark."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "lime"
+          ],
+          "explanation": "Walls and roofs were 'finished with a coat of lime', which dries to a brilliant white and reflects the sunlight. 'Covered with' paraphrases 'finished with a coat of'.",
+          "evidence": "were finished with a coat of lime, which dries to a brilliant white"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "walls"
+          ],
+          "explanation": "Houses were built 'right up against one another', so most 'shared their side and back walls' with neighbouring houses, which is what 'in common' means in the notes. As a result, little of each house was 'exposed to the sun'.",
+          "evidence": "so most of them shared their side and back walls with the neighbours"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "basin"
+          ],
+          "explanation": "Cool night air is heavier than warm air, so it 'flows down into the courtyard and settles there, rather like water filling a basin'. The shaded courtyard keeps it until well into the day.",
+          "evidence": "rather like water filling a basin"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "privacy"
+          ],
+          "explanation": "People inside the mashrabiya screens could look out while passers-by 'couldn't see in', so families 'had privacy as well as shade'. Shade is mentioned too, but the notes describe seeing out without being seen, which is privacy.",
+          "evidence": "so families had privacy as well as shade"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "chimney"
+          ],
+          "explanation": "On 'a still day' (windless), the sun warms the tower, warm air rises and escapes at the top, and fresh air is drawn through the house: 'the tower behaves like a chimney'.",
+          "evidence": "In other words, the tower behaves like a chimney."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "clay"
+          ],
+          "explanation": "Air was passed over a pool or over 'large unglazed clay jars filled with water'; water seeping through the walls of the jars evaporates and cools the air. The notes ask what the unglazed jars were made of, which is clay.",
+          "evidence": "over large unglazed clay jars filled with water"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "pit"
+          ],
+          "explanation": "The ice was 'stored in a deep pit dug into the ground beneath a huge domed roof'. 'Underground' paraphrases 'dug into the ground'; the shallow channels are where the ice was made, not kept.",
+          "evidence": "stored in a deep pit dug into the ground beneath a huge domed roof"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "machines"
+          ],
+          "explanation": "Many new buildings are 'sealed glass towers' that would be almost impossible to live in 'without machines running day and night to cool them', so they rely on cooling machines. The lecturer adds that this is what passive cooling, which relies on design rather than 'machines or fuel', was meant to avoid.",
+          "evidence": "without machines running day and night to cool them"
+        }
+      ]
+    }
+  ]
+}

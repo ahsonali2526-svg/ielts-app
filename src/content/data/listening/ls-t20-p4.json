@@ -1,0 +1,178 @@
+{
+  "kind": "listening",
+  "id": "ls-t20-p4",
+  "test": 20,
+  "part": 4,
+  "title": "Quiet sleep and active sleep: two kinds of sleep in animals",
+  "blurb": "A zoology lecture on REM and non-REM sleep, tracing the two kinds of sleep from humans and cats to birds, lizards, fish, octopuses and spiders, and asking what the active kind might be for.",
+  "topic": "nature",
+  "scenario": "You will hear part of a zoology lecture about the two main kinds of sleep and how widely they are found in the animal kingdom.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Imani Brooks",
+      "role": "Lecturer in zoology",
+      "gender": "female",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning. Last week we looked at the behavioural signs that biologists use to decide whether an animal is asleep at all. Today I want to go a step further. In humans, sleep isn't one single state. It comes in two quite different kinds, and the question I want to explore is how widely those two kinds are found across the animal kingdom."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start with ourselves. For most of the night we're in what's called non-REM sleep. Brain activity slows down, and recordings show large, slow waves, which is why the deepest stage is also known as slow-wave sleep. But several times a night we switch into a very different state, first described in the 1950s. It's known as REM sleep, after the rapid eye movements that go with it."
+    },
+    {
+      "speaker": "A",
+      "text": "In REM sleep the brain becomes highly active, and its electrical patterns look much more like those of someone who's awake. This is when most vivid dreams happen. And yet, at the same time, almost all the muscles in the body go completely limp. Only the eyes and the muscles we need for breathing carry on as normal."
+    },
+    {
+      "speaker": "A",
+      "text": "Why would that be? Experiments on cats in the 1960s gave a strong clue. Researchers damaged a tiny area in the brainstem that normally switches the muscles off during REM sleep. The cats still entered REM sleep, but now they lifted their heads, got up and appeared to stalk and pounce on prey that simply wasn't there. In other words, this paralysis seems to stop sleepers from acting out their dreams."
+    },
+    {
+      "speaker": "A",
+      "text": "Among mammals, the amount of REM sleep varies enormously. Whales and dolphins show very little of it, if any. At the other extreme is the platypus. Recordings suggest that it may spend up to eight hours a day in a REM-like state, which is more than any other animal that's been measured."
+    },
+    {
+      "speaker": "A",
+      "text": "Age matters, too. In adult humans, REM makes up about a fifth of a night's sleep, but newborn babies spend about half of their sleep in REM. Many researchers think this is connected with the rapid growth of the brain early in life, although that's still being debated."
+    },
+    {
+      "speaker": "A",
+      "text": "What about birds? Birds also have both kinds of sleep, which is interesting, because birds and mammals developed their large brains separately. There are differences, though. In birds, each period of REM sleep is very short, usually lasting no more than a few seconds. But you can sometimes see it happen. As the muscles in the neck relax, a sleeping bird's head will slowly droop forwards or to one side, until the bird stirs and lifts it again."
+    },
+    {
+      "speaker": "A",
+      "text": "For a long time, these two kinds of sleep were thought to be found only in mammals and birds. Then, in 2016, a team in Germany recorded the brain activity of the bearded dragon, a lizard from Australia, and found both states. What surprised them was the speed. In humans, one complete cycle through the two states takes roughly an hour and a half. In the bearded dragon, a complete cycle lasted only about eighty seconds."
+    },
+    {
+      "speaker": "A",
+      "text": "Fish came next. Zebrafish are small freshwater fish that are widely used in research, and their young have a very useful feature: they're transparent. In 2019, a team in California used a special microscope to watch activity in the brains and bodies of young zebrafish while they slept, and found two states that closely matched slow-wave and REM sleep."
+    },
+    {
+      "speaker": "A",
+      "text": "In the REM-like state, the fishes' muscles relaxed and their hearts slowed down, just as ours do. The one thing that was missing was any movement of the eyes, so the researchers gave the state a different name. Even so, if fish and humans share these two kinds of sleep, they may have first appeared at least four hundred and fifty million years ago."
+    },
+    {
+      "speaker": "A",
+      "text": "The most surprising evidence, though, comes from animals without backbones. Take the octopus. When an octopus sleeps, it usually turns pale and stays still, and its pupils narrow to slits. But every so often, this quiet sleep is interrupted by a short burst of what's been called active sleep, lasting about a minute at most. The eyes move, the arms twitch, and waves of colour pass over the animal."
+    },
+    {
+      "speaker": "A",
+      "text": "A study published in 2023 filmed sleeping octopuses in very fine detail and found that the patterns appearing on their skin during active sleep were the same ones the animals display when they're awake, for instance when they're camouflaging themselves. Some scientists have wondered whether the octopus is replaying its day, though of course we can't ask it."
+    },
+    {
+      "speaker": "A",
+      "text": "Even some spiders may have something similar. Very young jumping spiders are almost see-through, and in 2022 researchers filming them at night could actually watch the light-sensitive parts of their eyes moving inside their heads in regular bursts, while their legs twitched and curled. Whether that counts as REM sleep is still an open question."
+    },
+    {
+      "speaker": "A",
+      "text": "So what is all this activity for? One idea is that sleep, of both kinds, helps the brain to strengthen what was learned during the day. As a rat runs through a maze, particular brain cells fire at particular points along the route. Later, while the rat sleeps, the same cells fire again in the same order, as though the route is being rehearsed. Something similar has been found in zebra finches, small songbirds whose brain cells fire in singing-like patterns while they sleep."
+    },
+    {
+      "speaker": "A",
+      "text": "There's evidence that this matters in practice, too. Honeybees tell each other where to find food by means of a waggle dance, and the angle of the dance shows other bees which direction to fly in. When researchers kept bees from sleeping, the angles in their dances became less precise, which could send their nestmates off course. Next week, we'll look at what happens when sleep is lost altogether."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Two kinds of sleep in animals",
+        "text": "# Sleep in humans\n- Non-REM sleep: large, slow brain waves\n- REM sleep: brain activity resembles waking, but most [[1]] are temporarily unable to move\n- 1960s: cats with damage to part of the brainstem behaved as if hunting imaginary [[2]] in their sleep\n# Variation among mammals\n- Whales and dolphins: little or no REM\n- The [[3]] may have more REM sleep than any other species recorded\n- REM: roughly 20% of an adult's sleep, but around [[4]] of a newborn baby's\n# Birds and reptiles\n- Birds: REM periods last only seconds; as neck muscles relax, the [[5]] gradually sinks\n- The bearded dragon, a type of [[6]], goes through both states in less than a minute and a half\n# Fish\n- Young zebrafish are easy to study because they are [[7]]\n- REM-like state: muscles relax and heart rate falls, but the [[8]] stay still\n# Animals without backbones\n- Octopus: quiet sleep (pale, motionless) interrupted by brief active sleep\n- During active sleep, patterns on the [[9]] match those shown when awake, e.g. for camouflage\n- Young jumping spiders: regular bursts of eye movement and leg twitching at night\n# Possible purpose\n- Rats and zebra finches: activity from the day is repeated in the brain during sleep\n- Bees deprived of sleep dance less accurately, so other bees may fly in the wrong [[10]] to find food"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "muscles"
+          ],
+          "explanation": "In REM sleep the brain looks awake, yet 'almost all the muscles in the body go completely limp'. 'Temporarily unable to move' paraphrases 'go completely limp'. The eyes are an exception, so they cannot be the answer.",
+          "evidence": "almost all the muscles in the body go completely limp"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "prey"
+          ],
+          "explanation": "When the brainstem area was damaged, the cats seemed to 'stalk and pounce on prey that simply wasn't there'. 'Imaginary' paraphrases 'that simply wasn't there', and 'hunting' paraphrases 'stalk and pounce'.",
+          "evidence": "appeared to stalk and pounce on prey that simply wasn't there"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "platypus"
+          ],
+          "explanation": "Whales and dolphins are at the low extreme. At 'the other extreme' is the platypus, which may have more REM-like sleep 'than any other animal that's been measured'.",
+          "evidence": "At the other extreme is the platypus."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "half",
+            "50%"
+          ],
+          "explanation": "Adults spend 'about a fifth' of their sleep in REM, which the notes give as 20%. Newborn babies spend 'about half' of their sleep in REM, so fifth is the trap. Because the notes use a percentage for adults, '50%' is also accepted.",
+          "evidence": "newborn babies spend about half of their sleep in REM"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "head"
+          ],
+          "explanation": "In birds, as the neck muscles relax, the 'head will slowly droop'. 'Gradually sinks' paraphrases 'slowly droop'.",
+          "evidence": "a sleeping bird's head will slowly droop forwards or to one side"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "lizard"
+          ],
+          "explanation": "The bearded dragon is described as 'a lizard from Australia'. Its complete cycle takes about eighty seconds, which the notes paraphrase as 'less than a minute and a half'.",
+          "evidence": "the bearded dragon, a lizard from Australia"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "transparent",
+            "see-through"
+          ],
+          "explanation": "Young zebrafish have 'a very useful feature': they are transparent, so researchers could watch activity in their brains and bodies through a microscope. 'See-through', the word the lecturer later uses for young spiders, means the same and is also accepted.",
+          "evidence": "their young have a very useful feature: they're transparent"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "eyes"
+          ],
+          "explanation": "In the REM-like state the muscles relaxed and the heart slowed, as in humans, but 'the one thing that was missing was any movement of the eyes'. Muscles and heart are mentioned but do change, so they do not fit 'stay still'.",
+          "evidence": "The one thing that was missing was any movement of the eyes"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "skin"
+          ],
+          "explanation": "The 2023 study found that 'the patterns appearing on their skin during active sleep' were the same as those used when awake, such as for camouflage. The notes ask where the patterns appear, so 'colour' does not fit the gap.",
+          "evidence": "the patterns appearing on their skin during active sleep were the same ones the animals display when they're awake"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "direction"
+          ],
+          "explanation": "The angle of the waggle dance tells other bees 'which direction to fly in'. In sleep-deprived bees these angles 'became less precise', which 'could send their nestmates off course', in other words in the wrong direction.",
+          "evidence": "the angle of the dance shows other bees which direction to fly in"
+        }
+      ]
+    }
+  ]
+}

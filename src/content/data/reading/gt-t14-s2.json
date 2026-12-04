@@ -1,0 +1,209 @@
+{
+  "kind": "reading",
+  "id": "gt-t14-s2",
+  "module": "general",
+  "test": 14,
+  "part": 2,
+  "title": "A flexible working policy and a guide to shared desks",
+  "blurb": "Compare four flexible working arrangements and follow the request process, then work out how to book and use a shared desk in a new office.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Calderbrook Housing Association: Flexible Working Policy",
+      "format": "policy",
+      "paragraphs": [
+        {
+          "text": "Calderbrook supports staff who want to change their working pattern to fit better with their lives outside work. This policy describes the four arrangements we offer and explains how to apply. It covers every employee who has completed their probationary period, although some roles, such as those in the out-of-hours repairs team, may suit only some of the options."
+        },
+        { "style": "heading", "text": "Flexitime" },
+        {
+          "text": "You choose when to start, between 7.30 and 10.00 am, and when to finish, between 4.00 and 7.00 pm, provided that you are at work during the core hours of 10.00 am to 4.00 pm and take a lunch break of at least 30 minutes. Your hours are recorded on the TimeTrack system. If you work more than your contracted hours, you may carry up to fifteen extra hours into the following month and use them to take up to two flexi days off, which must be agreed with your manager in advance."
+        },
+        { "style": "heading", "text": "Compressed hours" },
+        {
+          "text": "You work your full weekly hours over fewer days, either as a four-day week or as a nine-day fortnight. Your day off must fall on the same day of the week each time, so that colleagues can plan around it. If a public holiday falls on your regular day off, you will not receive another day off in its place. Because the working days are longer, this option is not open to staff who drive as part of their job."
+        },
+        { "style": "heading", "text": "Job sharing" },
+        {
+          "text": "Two employees share the duties of one full-time post, each working part of the week and receiving pay and holiday in proportion to their hours. Job sharers should overlap for at least two hours a week so that work can be handed over. If one partner leaves, the other will be offered the chance to take on the whole post before it is advertised."
+        },
+        { "style": "heading", "text": "Term-time working" },
+        {
+          "text": "You take unpaid leave during some or all of the school holidays. Your salary for the year is calculated on the weeks you actually work and then divided into twelve equal monthly payments, so your income does not drop during the holidays. You do not need to be a parent to choose this arrangement."
+        },
+        { "style": "heading", "text": "How to apply" },
+        {
+          "text": "Complete the flexible working request form on the staff intranet, describing the pattern you would like and how any effect on your team could be managed. Send the form to your line manager, who will arrange to meet you within 14 days of receiving it. You may bring a colleague with you to this meeting if you wish. You will receive a written decision within four weeks of the date on which you submitted your form."
+        },
+        {
+          "text": "Most new arrangements begin with a trial period of three months, after which you and your manager will review how well the arrangement is working. If your request is turned down, you may appeal to your head of department within ten working days of receiving the decision."
+        },
+        {
+          "style": "note",
+          "text": "You may make only one flexible working request in any twelve-month period."
+        }
+      ]
+    },
+    {
+      "title": "Calderbrook Housing Association: Working at Wharf House",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "text": "When we move to our new office at Wharf House, most staff will no longer have a desk of their own. Instead, desks will be shared and booked in advance. There will be 120 desks for our 170 office-based staff, which is enough because fewer than 110 of us are normally in the office on any one day."
+        },
+        { "style": "heading", "text": "Booking a desk" },
+        {
+          "text": "Book through the DeskSpace app, which works on your phone or laptop, up to ten working days ahead. The app shows which colleagues have booked nearby desks, so that teams can sit together. Members of the Customer Contact team have their own area on the ground floor and do not need to book."
+        },
+        { "style": "heading", "text": "When you arrive" },
+        {
+          "text": "Scan the code on the small screen fixed to your desk to confirm that you are there. If you have not checked in by 10.30 am, your booking will be cancelled automatically and the desk will be released for others to use. Coats and bags should be kept in a locker rather than at your desk. Lockers open with your staff pass, and you may use any free locker each day."
+        },
+        { "style": "heading", "text": "During the day" },
+        {
+          "text": "The second floor is a quiet zone. Please keep conversations there short, and make phone and video calls from a soundproof booth. There are six booths on the floor, and each can be used without booking for up to an hour at a time. Meeting rooms must be booked through DeskSpace in the same way as desks."
+        },
+        { "style": "heading", "text": "Before you leave" },
+        {
+          "text": "Clear the desk completely and wipe the keyboard and desk surface with the cleaning wipes provided, but leave the monitor and its cables connected. Anything left on a desk overnight will be taken to the post room, where it can be collected for up to a week."
+        },
+        {
+          "style": "note",
+          "text": "If you need special equipment, such as an adjustable chair or a larger screen, please contact the Facilities team, who can set aside a suitable desk for you permanently."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of working arrangements below. Match each statement with the correct arrangement, A, B, C or D. You may use any letter more than once.",
+      "optionsTitle": "List of Working Arrangements",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Flexitime" },
+        { "key": "B", "text": "Compressed hours" },
+        { "key": "C", "text": "Job sharing" },
+        { "key": "D", "text": "Term-time working" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Employees in certain jobs are not allowed to choose this option.",
+          "answer": ["B"],
+          "explanation": "Compressed hours are 'not open to staff who drive as part of their job'. The introduction mentions the repairs team, but it says only that some roles may suit some options; it does not link this to one arrangement.",
+          "evidence": "this option is not open to staff who drive as part of their job"
+        },
+        {
+          "n": 2,
+          "prompt": "Salary is paid in a way that prevents a fall in income during holiday periods.",
+          "answer": ["D"],
+          "explanation": "In term-time working, the year's salary is 'divided into twelve equal monthly payments, so your income does not drop during the holidays'. Job sharers are paid in proportion to their hours, but nothing is said about holiday periods and income.",
+          "evidence": "then divided into twelve equal monthly payments, so your income does not drop during the holidays"
+        },
+        {
+          "n": 3,
+          "prompt": "Time worked in addition to normal hours can be used later.",
+          "answer": ["A"],
+          "explanation": "Under flexitime you may 'carry up to fifteen extra hours into the following month' and use them for flexi days. 'In addition to normal hours' paraphrases 'more than your contracted hours'.",
+          "evidence": "If you work more than your contracted hours, you may carry up to fifteen extra hours into the following month"
+        },
+        {
+          "n": 4,
+          "prompt": "An employee may be able to take on a full-time role without other people applying for it.",
+          "answer": ["C"],
+          "explanation": "If one job sharer leaves, the other is offered the whole post 'before it is advertised', so no one else has the chance to apply first.",
+          "evidence": "If one partner leaves, the other will be offered the chance to take on the whole post before it is advertised."
+        },
+        {
+          "n": 5,
+          "prompt": "Employees lose out when a public holiday falls on a day they would not be working.",
+          "answer": ["B"],
+          "explanation": "With compressed hours, if a public holiday falls on your regular day off, 'you will not receive another day off in its place'. No other arrangement mentions public holidays.",
+          "evidence": "If a public holiday falls on your regular day off, you will not receive another day off in its place."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below, using information from the section 'How to apply' in the first text. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "The form for making a request can be found on the ____.",
+          "answer": ["staff intranet", "intranet"],
+          "explanation": "You 'Complete the flexible working request form on the staff intranet'. The form is then sent to your line manager, but the manager is not where you find it.",
+          "evidence": "Complete the flexible working request form on the staff intranet"
+        },
+        {
+          "n": 7,
+          "prompt": "Employees who would like support at the meeting with their manager can bring a ____.",
+          "answer": ["colleague"],
+          "explanation": "The policy says 'You may bring a colleague with you to this meeting if you wish'. 'Would like support' paraphrases 'if you wish'.",
+          "evidence": "You may bring a colleague with you to this meeting if you wish."
+        },
+        {
+          "n": 8,
+          "prompt": "A new working pattern is usually tested for ____ before it is reviewed.",
+          "answer": ["three months", "3 months"],
+          "explanation": "'Most new arrangements begin with a trial period of three months', after which they are reviewed. 'Usually' paraphrases 'most'. Four weeks is the time allowed for the decision, not the trial.",
+          "evidence": "Most new arrangements begin with a trial period of three months"
+        },
+        {
+          "n": 9,
+          "prompt": "Employees who disagree with a refusal can ask their ____ to consider the case.",
+          "answer": ["head of department"],
+          "explanation": "If your request is turned down, 'you may appeal to your head of department'. The line manager is the person who made the original decision, so it is not the line manager who hears the appeal.",
+          "evidence": "If your request is turned down, you may appeal to your head of department"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the second text, the guide to Wharf House, for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "flow",
+        "title": "A day at a shared desk in Wharf House",
+        "steps": [
+          "Reserve a desk using the [[10]], no more than ten working days before you plan to come in.",
+          "On arrival, scan the code on the desk's screen. Desks that nobody has checked in to by [[11]] become available to other staff.",
+          "Put your coat and bags in a [[12]], which you open with your staff pass.",
+          "If you are working on the second floor, make any phone or video calls from a [[13]].",
+          "Before going home, clear and clean the desk, but leave the monitor connected."
+        ]
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": ["DeskSpace app", "DeskSpace"],
+          "explanation": "The guide says 'Book through the DeskSpace app' up to ten working days ahead. Meeting rooms are booked the same way, but the step here is about desks.",
+          "evidence": "Book through the DeskSpace app, which works on your phone or laptop, up to ten working days ahead."
+        },
+        {
+          "n": 11,
+          "answer": ["10.30 am", "10.30"],
+          "explanation": "'If you have not checked in by 10.30 am, your booking will be cancelled automatically and the desk will be released'. 'Become available to other staff' paraphrases 'released for others to use'.",
+          "evidence": "If you have not checked in by 10.30 am, your booking will be cancelled automatically and the desk will be released for others to use."
+        },
+        {
+          "n": 12,
+          "answer": ["locker"],
+          "explanation": "'Coats and bags should be kept in a locker rather than at your desk', and lockers open with your staff pass. The post room is only for things left on desks overnight.",
+          "evidence": "Coats and bags should be kept in a locker rather than at your desk. Lockers open with your staff pass"
+        },
+        {
+          "n": 13,
+          "answer": ["soundproof booth", "booth"],
+          "explanation": "On the second floor, staff should 'make phone and video calls from a soundproof booth'. Meeting rooms are mentioned next, but they are not where the guide tells you to make calls.",
+          "evidence": "make phone and video calls from a soundproof booth"
+        }
+      ]
+    }
+  ]
+}

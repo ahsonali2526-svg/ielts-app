@@ -1,0 +1,395 @@
+{
+  "kind": "listening",
+  "id": "ls-t23-p2",
+  "test": 23,
+  "part": 2,
+  "title": "A briefing for new summer staff at Wildmoor Adventure Park",
+  "blurb": "The operations manager of a theme park briefs new seasonal staff on visitor complaints, training, lost children, breaks and late opening, then shows them where the staff buildings are.",
+  "topic": "work",
+  "scenario": "You will hear the operations manager of a theme park talking to a group of new summer staff on their first day.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Ben",
+      "role": "Operations manager at Wildmoor Adventure Park",
+      "gender": "male",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Morning, everyone, and welcome to Wildmoor Adventure Park. I'm Ben, the operations manager, and for the next ten weeks you'll be the people our visitors see and talk to every day. Before you go off with your team leaders, I want to run through a few things that'll make your first week a lot easier, and then I'll show you where the main staff buildings are, using the plan in your welcome pack."
+    },
+    {
+      "speaker": "A",
+      "text": "First, a bit of background. Every autumn we read through all the comments visitors have left us. Now, you'd probably expect the biggest complaint to be the queues, and yes, on a busy day the wait for the Log Flume can be well over an hour. But people mostly accept that. It's a theme park, after all. Food prices came up as well, though not as often as you might think."
+    },
+    {
+      "speaker": "A",
+      "text": "What really upset people last summer was being given the wrong idea of how long they'd be standing there. A sign at the start of a queue that says forty minutes, when it's actually ninety: that's what people write to us about. So whenever you're working on a ride, keeping the waiting-time board accurate is part of your job. Check it and change it every half an hour."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, tomorrow. Your first full day is all training. I know some of you are itching to get out onto the rides, and you will, just not yet. You'll be shown how the tills work, but that only takes about an hour. Most of the day is about what to do if something goes wrong: how to get people off a ride that's stopped, what happens if there's a fire, and where the assembly points are. Nobody works on their own until they've passed that part."
+    },
+    {
+      "speaker": "A",
+      "text": "Something that happens every single day here is children getting separated from their families. If a lost child comes up to you, your instinct will be to walk them over to the lost children point. Please don't. Parents almost always go back to the place where they last saw their child, so if you move, you make it harder for them."
+    },
+    {
+      "speaker": "A",
+      "text": "So stay exactly where you are, keep the child with you, and call it in on your radio. Guest Services will send someone to you, and they'll put out an announcement if it's needed. You don't make announcements yourselves."
+    },
+    {
+      "speaker": "A",
+      "text": "A quick word on breaks. You get thirty minutes for lunch and two fifteen-minute breaks a day. You don't choose when to take them, because your team leader has to find someone to cover for you, so they'll let you know. And while you're in uniform, please don't eat or drink anywhere a visitor can see you, even if it's tempting to grab something from one of the kiosks. Use the staff canteen. Meals there are half price for staff."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, our fireworks evenings. On Saturdays in August the park stays open until ten at night. Working those evenings is voluntary, and I should be honest with you: it's the same hourly rate as usual, not extra pay. Some of you have asked whether you'd get the next day off, and that depends on the rota, so I can't promise it. What we do provide is a minibus that takes staff home for free, anywhere within twenty kilometres, because the last public bus leaves at nine."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, have a look at the plan. We're here in the training room, on the east side of the park, just north of the staff car park. Tomorrow morning, the first thing you'll do is collect your uniform. The uniform store is right next door to this building, to the west, between us and the lake. Please don't go to the building just to the west of the staff car park. That's the maintenance workshop, and they won't be pleased to see you."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the staff canteen. Along the north side of the lake there are three buildings in a row. The canteen is the one at the eastern end, so it's the closest of the three to the Log Flume."
+    },
+    {
+      "speaker": "A",
+      "text": "Then there's the first aid centre. If someone's seriously hurt, the first aiders will come to you, but visitors with small cuts or blisters can walk there themselves. It's close to the main entrance. As you come in and walk up Main Avenue, it's the first building on your left, between the avenue and the Carousel."
+    },
+    {
+      "speaker": "A",
+      "text": "The lost children point, which I mentioned earlier, is also on the north side of the lake. It's the middle building of the three, so if you stand at the top of Main Avenue and look straight across the water, it's the one directly opposite you."
+    },
+    {
+      "speaker": "A",
+      "text": "And lastly, the staff lockers. They're over on the west side of the park, between the Big Wheel and the Carousel. There are two buildings there, one behind the other. The lockers are in the one further from the lake. The one right next to the lakeside path is just a storeroom."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that's everything from me. Your team leaders are waiting outside, so grab your packs, and I'll see you at lunch."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What did visitors complain about most last summer?",
+          "choices": [
+            "the length of the queues for rides",
+            "the price of food and drink",
+            "inaccurate information about waiting times"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Ben says queues are 'mostly' accepted and food prices came up 'not as often as you might think'. What 'really upset people' was being told the wrong waiting time, for example a sign saying forty minutes when the wait was ninety.",
+          "evidence": "What really upset people last summer was being given the wrong idea of how long they'd be standing there."
+        },
+        {
+          "n": 2,
+          "prompt": "What will most of the first day of training be about?",
+          "choices": [
+            "operating the rides",
+            "dealing with emergencies",
+            "using the tills"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Learning the tills 'only takes about an hour', and staff will not work on the rides yet. 'Most of the day' covers what to do if something goes wrong: stopped rides, fire and assembly points, which are emergency procedures.",
+          "evidence": "Most of the day is about what to do if something goes wrong"
+        },
+        {
+          "n": 3,
+          "prompt": "What should staff do if a lost child comes to them?",
+          "choices": [
+            "remain in the same place and use the radio",
+            "take the child to the lost children point",
+            "make an announcement to find the parents"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Ben says not to walk the child to the lost children point (B), because parents return to where they last saw the child. Announcements (C) are made by Guest Services, not by staff. Staff must stay where they are and radio for help.",
+          "evidence": "So stay exactly where you are, keep the child with you, and call it in on your radio."
+        },
+        {
+          "n": 4,
+          "prompt": "What does the speaker say about breaks?",
+          "choices": [
+            "Staff can decide when to take them.",
+            "Meals in the staff canteen are free.",
+            "Staff in uniform must not eat in public areas."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Team leaders decide when breaks are taken ('You don't choose when to take them'), so A is wrong, and canteen meals are half price, not free, so B is wrong. Staff must not eat or drink where visitors can see them while in uniform.",
+          "evidence": "while you're in uniform, please don't eat or drink anywhere a visitor can see you"
+        },
+        {
+          "n": 5,
+          "prompt": "What is provided for staff who work on fireworks evenings?",
+          "choices": [
+            "a higher rate of pay",
+            "free transport home",
+            "a day off afterwards"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Ben admits it is 'the same hourly rate as usual, not extra pay', and he cannot promise a day off. What the park does provide is a free minibus home, because the last public bus leaves at nine.",
+          "evidence": "What we do provide is a minibus that takes staff home for free"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 70,
+        "compass": true,
+        "features": [
+          {
+            "kind": "road",
+            "points": [
+              [
+                0,
+                64
+              ],
+              [
+                100,
+                64
+              ]
+            ],
+            "label": "Mill Lane"
+          },
+          {
+            "kind": "area",
+            "fill": "water",
+            "shape": "ellipse",
+            "x": 37,
+            "y": 23,
+            "w": 26,
+            "h": 14,
+            "label": "Lake"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                33,
+                20
+              ],
+              [
+                67,
+                20
+              ],
+              [
+                67,
+                40
+              ],
+              [
+                33,
+                40
+              ],
+              [
+                33,
+                20
+              ]
+            ],
+            "label": "Lakeside path"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                50,
+                58
+              ],
+              [
+                50,
+                40
+              ]
+            ],
+            "label": "Main Avenue"
+          },
+          {
+            "kind": "point",
+            "icon": "entrance",
+            "x": 50,
+            "y": 59,
+            "label": "Main entrance"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 6,
+            "w": 14,
+            "h": 10,
+            "label": "Big Wheel"
+          },
+          {
+            "kind": "building",
+            "x": 80,
+            "y": 6,
+            "w": 14,
+            "h": 10,
+            "label": "Log Flume"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 44,
+            "w": 14,
+            "h": 10,
+            "label": "Carousel"
+          },
+          {
+            "kind": "building",
+            "x": 84,
+            "y": 23,
+            "w": 11,
+            "h": 13,
+            "label": "Training room"
+          },
+          {
+            "kind": "area",
+            "fill": "car-park",
+            "x": 77,
+            "y": 46,
+            "w": 17,
+            "h": 10,
+            "label": "Staff car park"
+          },
+          {
+            "kind": "you-are-here",
+            "x": 89.5,
+            "y": 34
+          },
+          {
+            "kind": "building",
+            "x": 24,
+            "y": 46,
+            "w": 11,
+            "h": 8,
+            "letter": "A"
+          },
+          {
+            "kind": "building",
+            "x": 62,
+            "y": 46,
+            "w": 11,
+            "h": 8,
+            "letter": "B"
+          },
+          {
+            "kind": "building",
+            "x": 20,
+            "y": 26,
+            "w": 10,
+            "h": 8,
+            "letter": "C"
+          },
+          {
+            "kind": "building",
+            "x": 70,
+            "y": 26,
+            "w": 10,
+            "h": 8,
+            "letter": "D"
+          },
+          {
+            "kind": "building",
+            "x": 28,
+            "y": 6,
+            "w": 11,
+            "h": 8,
+            "letter": "E"
+          },
+          {
+            "kind": "building",
+            "x": 44.5,
+            "y": 6,
+            "w": 11,
+            "h": 8,
+            "letter": "F"
+          },
+          {
+            "kind": "building",
+            "x": 61,
+            "y": 6,
+            "w": 11,
+            "h": 8,
+            "letter": "G"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 26,
+            "w": 10,
+            "h": 8,
+            "letter": "H"
+          }
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Uniform store",
+          "answer": [
+            "D"
+          ],
+          "explanation": "We are in the training room, and the uniform store is 'right next door', to the west, 'between us and the lake'. That is D. B, west of the staff car park, is the maintenance workshop.",
+          "evidence": "The uniform store is right next door to this building, to the west, between us and the lake."
+        },
+        {
+          "n": 7,
+          "prompt": "Staff canteen",
+          "answer": [
+            "G"
+          ],
+          "explanation": "Of the three buildings on the north side of the lake (E, F and G), the canteen is 'the one at the eastern end', closest to the Log Flume, which is G.",
+          "evidence": "The canteen is the one at the eastern end, so it's the closest of the three to the Log Flume."
+        },
+        {
+          "n": 8,
+          "prompt": "First aid centre",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Walking up Main Avenue from the entrance, the first aid centre is 'the first building on your left, between the avenue and the Carousel', which is A. B is on the right of the avenue, and H and C, though also on the west side, are further north, beyond the Carousel.",
+          "evidence": "it's the first building on your left, between the avenue and the Carousel"
+        },
+        {
+          "n": 9,
+          "prompt": "Lost children point",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The lost children point is 'the middle building of the three' on the north side of the lake, directly opposite the top of Main Avenue across the water. That is F.",
+          "evidence": "It's the middle building of the three"
+        },
+        {
+          "n": 10,
+          "prompt": "Staff lockers",
+          "answer": [
+            "H"
+          ],
+          "explanation": "Between the Big Wheel and the Carousel there are two buildings, H and C. The lockers are in 'the one further from the lake', which is H; C, next to the lakeside path, is a storeroom.",
+          "evidence": "The lockers are in the one further from the lake."
+        }
+      ]
+    }
+  ]
+}

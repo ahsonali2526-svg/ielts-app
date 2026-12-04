@@ -1,0 +1,311 @@
+{
+  "kind": "listening",
+  "id": "ls-t24-p1",
+  "test": 24,
+  "part": 1,
+  "title": "Booking a place at a summer sports camp",
+  "blurb": "A mother phones a children's sports camp to book her son a week in the summer holidays, choosing his afternoon activity and arranging early drop-off.",
+  "topic": "sport",
+  "scenario": "You will hear a woman phoning a sports camp to book a place for her son during the summer holidays.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Owen",
+      "role": "Bookings coordinator at Brightwater Sports Camps",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Sofia",
+      "role": "Parent booking a place for her son",
+      "gender": "female",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, Brightwater Sports Camps, Owen speaking. How can I help?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hi. I'd like to book my son onto your summer camp, if there's still room. I tried to do it on the website, but I couldn't get the booking form to work."
+    },
+    {
+      "speaker": "A",
+      "text": "Sorry about that, the online form's being repaired at the moment. I can take the booking over the phone instead. Could I start with your son's name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure. His first name's Mateo, M-A-T-E-O, and the surname is Lindqvist."
+    },
+    {
+      "speaker": "A",
+      "text": "Lindqvist. Is that L-I-N-D, then Q-W-I-S-T?"
+    },
+    {
+      "speaker": "B",
+      "text": "Nearly. It's a V, not a W. So that's L-I-N-D-Q-V-I-S-T. It's Swedish, from my husband's side of the family."
+    },
+    {
+      "speaker": "A",
+      "text": "Got it, thanks. And which week were you thinking of? We run three weeks this summer, each one Monday to Friday."
+    },
+    {
+      "speaker": "B",
+      "text": "Ideally the first one, the week starting the twenty-sixth of July."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me have a look. Ah, I'm afraid that week's completely full. The week starting the second of August still has quite a few places, though."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a shame. We're away that week, visiting my parents. What about the last one?"
+    },
+    {
+      "speaker": "A",
+      "text": "That's the week starting Monday the ninth of August, and yes, there's plenty of space. Shall I put him down for that one?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, please. The ninth it is."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the camp's for children aged seven to twelve, and we go by their age on the first day. How old will Mateo be then?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, he's nine at the moment, but his birthday's on the fourth of August, so by then he'll have just turned ten. He's already counting the days."
+    },
+    {
+      "speaker": "A",
+      "text": "Ten, then. That puts him in our older group. Does he have any allergies or medical conditions we should know about?"
+    },
+    {
+      "speaker": "B",
+      "text": "No allergies, although he'll tell you he's allergic to vegetables. But he does have mild asthma. It doesn't stop him doing anything, but he has to keep his inhaler with him when he's running around."
+    },
+    {
+      "speaker": "A",
+      "text": "That's no problem. All our coaches are trained in first aid. If you make sure the inhaler's in his bag every day, with his name on it, we'll keep an eye on him."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll do that."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the afternoon activity. In the mornings everyone does a mix of different sports, and then in the afternoons each child chooses one activity for the whole week. The choices are football, tennis, or the climbing wall."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, he'll want football. He talks about nothing else."
+    },
+    {
+      "speaker": "A",
+      "text": "Unfortunately football filled up for that week almost straight away. There's still room in tennis, though."
+    },
+    {
+      "speaker": "B",
+      "text": "Hmm. He did tennis at another camp last year and said it was boring, so I'd rather not. He's never tried climbing, but he's always up trees in the park. Let's go for that."
+    },
+    {
+      "speaker": "A",
+      "text": "Climbing it is. It's very popular with the older group, and the instructors are great with beginners, so he'll be in good hands."
+    },
+    {
+      "speaker": "B",
+      "text": "He'll love it. Is there anything he needs to bring with him?"
+    },
+    {
+      "speaker": "A",
+      "text": "A water bottle and a sun hat, obviously. We provide the helmets and harnesses, so please don't go out and buy anything like that. But he must wear trainers. We don't allow football boots or sandals on the wall."
+    },
+    {
+      "speaker": "B",
+      "text": "Trainers. That's easy enough."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, we need an emergency contact, someone we can call if we can't get hold of you."
+    },
+    {
+      "speaker": "B",
+      "text": "That would be my husband, Anders. His mobile is oh seven nine five four, three one eight, double six two."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me read that back. Oh seven nine five four, three one eight, six two six?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, the end is double six, and then two."
+    },
+    {
+      "speaker": "A",
+      "text": "Sorry. Oh seven nine five four, three one eight, double six two. Thanks. Now, the camp day runs from 9:00 until 3:30. Will you need our early drop-off?"
+    },
+    {
+      "speaker": "B",
+      "text": "I think so. I start work at 8:30. What time does it open?"
+    },
+    {
+      "speaker": "A",
+      "text": "Last year it opened at 8:15, but so many parents asked for something earlier that we've changed it. This year it starts at 8:00."
+    },
+    {
+      "speaker": "B",
+      "text": "Eight o'clock would be perfect. Is there an extra charge for that?"
+    },
+    {
+      "speaker": "A",
+      "text": "It's four pounds a day. So let's work out the total. A single day at the camp costs £36, but if you book the whole week, it's £165, which saves you fifteen pounds."
+    },
+    {
+      "speaker": "B",
+      "text": "And then the early drop-off on top of that, for all five days."
+    },
+    {
+      "speaker": "A",
+      "text": "That's right, so that's another twenty pounds, which makes £185 altogether. I'll email you a link to pay, and we need the payment within seven days to hold the place."
+    },
+    {
+      "speaker": "B",
+      "text": "That's fine."
+    },
+    {
+      "speaker": "A",
+      "text": "Last question, and it's just for our records. How did you hear about the camp?"
+    },
+    {
+      "speaker": "B",
+      "text": "Let me think. I'm fairly sure I heard something about it on the local radio, but I wasn't really listening. It was the leaflet that came home in Mateo's school bag that made me pick up the phone."
+    },
+    {
+      "speaker": "A",
+      "text": "A leaflet from school. Great, that's everything I need. You'll get a confirmation email within the hour."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant. Thank you so much for your help."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Brightwater Sports Camps: Summer Booking",
+        "text": "# Child\nName: Mateo [[1]]\nWeek booked: starting Monday [[2]] August\nAge on first day of camp: [[3]]\nHealth: mild asthma (must have his [[4]] with him)\n# Activities\nAfternoon activity: [[5]]\nTo bring: water bottle, sun hat, [[6]]\n# Contact\nEmergency contact: father (Anders), mobile [[7]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Lindqvist"
+          ],
+          "explanation": "Owen suggests a spelling with a W, but Sofia corrects him: 'It's a V, not a W' and spells the name 'L-I-N-D-Q-V-I-S-T'. The version with W is the trap.",
+          "evidence": "So that's L-I-N-D-Q-V-I-S-T."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "9",
+            "9th",
+            "ninth"
+          ],
+          "explanation": "Sofia wanted the week of 26 July, but it is full, and the family is away the week starting 2 August. She books the last week, which starts on 'Monday the ninth of August', and confirms 'The ninth it is.'",
+          "evidence": "That's the week starting Monday the ninth of August, and yes, there's plenty of space."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "10",
+            "ten"
+          ],
+          "explanation": "The camp goes by a child's age on the first day. Mateo is nine now, but his birthday is on 4 August, before the camp starts on 9 August, so he will 'have just turned ten'. Nine is the distractor.",
+          "evidence": "so by then he'll have just turned ten"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "inhaler"
+          ],
+          "explanation": "Mateo has no allergies (the joke about vegetables does not count), but he has mild asthma and 'has to keep his inhaler with him'. 'Must have ... with him' paraphrases 'has to keep ... with him'.",
+          "evidence": "he has to keep his inhaler with him when he's running around"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "climbing"
+          ],
+          "explanation": "Mateo would choose football, but it is full that week, and Sofia rejects tennis because he found it boring last year. She chooses climbing, and Owen confirms 'Climbing it is.'",
+          "evidence": "He's never tried climbing, but he's always up trees in the park. Let's go for that."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "trainers"
+          ],
+          "explanation": "Besides a water bottle and a sun hat, he 'must wear trainers'. Helmets and harnesses are the trap: the camp provides them, so parents should not buy them.",
+          "evidence": "But he must wear trainers."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "07954 318662",
+            "07954318662"
+          ],
+          "explanation": "Owen reads the number back with the ending 'six two six', but Sofia corrects him: 'the end is double six, and then two'. Owen's corrected version is oh seven nine five four, three one eight, double six two.",
+          "evidence": "Oh seven nine five four, three one eight, double six two."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Booking notes",
+        "text": "- Camp hours: 9:00 to 3:30\n- Early drop-off available from [[8]] am, at £4 per day\n- Total cost (whole week plus early drop-off): £[[9]]\n- Payment due within seven days\n- Found out about the camp from a [[10]] sent home from school"
+      },
+      "items": [
+        {
+          "n": 8,
+          "answer": [
+            "8",
+            "8:00",
+            "8.00",
+            "eight"
+          ],
+          "explanation": "Early drop-off opened at 8:15 last year, but parents wanted something earlier, so 'This year it starts at 8:00.' Sofia's 8:30 is when she starts work, not when drop-off opens.",
+          "evidence": "This year it starts at 8:00."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "185"
+          ],
+          "explanation": "A full week costs £165, and early drop-off at £4 a day for five days adds another twenty pounds, which 'makes £185 altogether'. £36 is the price of a single day and £165 is the week without early drop-off.",
+          "evidence": "so that's another twenty pounds, which makes £185 altogether"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "leaflet"
+          ],
+          "explanation": "Sofia may have heard something on the local radio, but she 'wasn't really listening'. It was the leaflet in her son's school bag that made her phone, and Owen notes 'A leaflet from school.'",
+          "evidence": "It was the leaflet that came home in Mateo's school bag that made me pick up the phone."
+        }
+      ]
+    }
+  ]
+}

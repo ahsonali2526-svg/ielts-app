@@ -1,0 +1,1376 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-weather",
+  "title": "Weather and climate",
+  "description": "Seventy words and expressions for describing the weather in Speaking, reporting rainfall, sunshine and temperature figures in Task 1, and discussing extreme weather, forecasting and climate in Task 2, with collocations, word families and notes on the slips learners often make.",
+  "category": "topic",
+  "topic": "environment",
+  "items": [
+    {
+      "id": "forecast",
+      "term": "forecast",
+      "pos": "noun",
+      "ipa": "/ˈfɔːkɑːst/",
+      "definition": "a statement about what the weather is likely to be like over the next few hours or days",
+      "example": "According to the forecast, the storm will reach the coast on Friday, so the outdoor festival has been moved indoors.",
+      "collocations": [
+        "the weather forecast",
+        "an accurate forecast",
+        "a five-day forecast",
+        "the forecast is for rain"
+      ],
+      "family": [
+        "forecast (v)",
+        "forecaster (n)"
+      ],
+      "band": 5,
+      "note": "The past form of the verb is usually 'forecast', not 'forecasted': 'Heavy snow was forecast for the weekend.' The noun is also used for economic predictions.",
+      "tags": [
+        "forecasting"
+      ]
+    },
+    {
+      "id": "meteorologist",
+      "term": "meteorologist",
+      "pos": "noun",
+      "ipa": "/ˌmiːtiəˈrɒlədʒɪst/",
+      "definition": "a scientist who studies the atmosphere, often in order to predict the weather",
+      "example": "Meteorologists can now predict the path of a tropical storm several days in advance, giving coastal towns valuable time to prepare.",
+      "collocations": [
+        "meteorologists predict",
+        "meteorologists warn that",
+        "a senior meteorologist"
+      ],
+      "family": [
+        "meteorology (n)",
+        "meteorological (adj)"
+      ],
+      "band": 7,
+      "note": "Stress the fourth syllable: me-te-o-ROL-o-gist. It shares its Greek root with 'meteor' (meaning 'high in the air'), but it is the science of weather, not of meteors.",
+      "tags": [
+        "forecasting"
+      ]
+    },
+    {
+      "id": "humid",
+      "term": "humid",
+      "pos": "adjective",
+      "ipa": "/ˈhjuːmɪd/",
+      "definition": "(of the air or weather) containing a lot of water vapour, which often makes heat feel heavier and more uncomfortable",
+      "example": "I find the summers in my city hard to bear, not because of the heat itself but because it's so humid that your clothes stick to you.",
+      "antonyms": [
+        "dry"
+      ],
+      "collocations": [
+        "hot and humid",
+        "humid conditions",
+        "a humid climate"
+      ],
+      "family": [
+        "humidity (n)"
+      ],
+      "band": 6,
+      "note": "The noun 'humidity' is common in forecasts and Task 1: 'Humidity reached 90 per cent in August.'",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "muggy",
+      "term": "muggy",
+      "pos": "adjective",
+      "ipa": "/ˈmʌɡi/",
+      "definition": "unpleasantly warm and damp, with no fresh air",
+      "example": "It's been really muggy all week, so I've been sleeping with the windows wide open.",
+      "synonyms": [
+        "close",
+        "sticky"
+      ],
+      "collocations": [
+        "a muggy day",
+        "warm and muggy",
+        "muggy weather"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Informal: good for Speaking, but use 'humid' in writing.",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "drizzle",
+      "term": "drizzle",
+      "pos": "noun",
+      "ipa": "/ˈdrɪzl/",
+      "definition": "light rain that falls in very small drops",
+      "example": "People here rarely bother with umbrellas, because most of our rain is a fine drizzle rather than a heavy downpour.",
+      "collocations": [
+        "light drizzle",
+        "a fine drizzle",
+        "persistent drizzle"
+      ],
+      "family": [
+        "drizzle (v)",
+        "drizzly (adj)"
+      ],
+      "band": 6,
+      "note": "Usually uncountable ('There was drizzle all day'), though 'a fine drizzle' is common. As a verb: 'It's drizzling.'",
+      "tags": [
+        "rain"
+      ]
+    },
+    {
+      "id": "downpour",
+      "term": "downpour",
+      "pos": "noun",
+      "ipa": "/ˈdaʊnpɔː(r)/",
+      "definition": "a sudden heavy fall of rain, usually lasting a short time",
+      "example": "A single afternoon downpour was enough to flood several underpasses, which shows how poorly the drains cope.",
+      "synonyms": [
+        "cloudburst"
+      ],
+      "collocations": [
+        "a heavy downpour",
+        "a sudden downpour",
+        "get caught in a downpour"
+      ],
+      "band": 7,
+      "note": "Countable: 'a downpour', 'several downpours'. Compare 'drizzle', which is light and steady.",
+      "tags": [
+        "rain"
+      ]
+    },
+    {
+      "id": "torrential",
+      "term": "torrential",
+      "pos": "adjective",
+      "ipa": "/təˈrenʃl/",
+      "definition": "(of rain) falling very heavily and in large amounts",
+      "example": "Torrential rain over three days caused rivers to burst their banks across the region.",
+      "collocations": [
+        "torrential rain",
+        "torrential downpours",
+        "torrential storms"
+      ],
+      "family": [
+        "torrent (n)"
+      ],
+      "band": 7,
+      "note": "Used almost only with rain. 'Burst their banks' is the usual phrase for rivers that overflow.",
+      "tags": [
+        "rain"
+      ]
+    },
+    {
+      "id": "shower",
+      "term": "shower",
+      "pos": "noun",
+      "ipa": "/ˈʃaʊə(r)/",
+      "definition": "a short period of rain, often light, that may be followed by sunshine",
+      "example": "The forecast for the weekend is mostly sunny with the odd shower in the afternoon, so take a light jacket.",
+      "collocations": [
+        "scattered showers",
+        "heavy showers",
+        "a passing shower"
+      ],
+      "band": 5,
+      "note": "In forecasts, 'showers' are short and patchy while 'rain' is more continuous. 'Scattered showers' will affect some places but not others.",
+      "tags": [
+        "rain"
+      ]
+    },
+    {
+      "id": "overcast",
+      "term": "overcast",
+      "pos": "adjective",
+      "ipa": "/ˌəʊvəˈkɑːst/",
+      "definition": "(of the sky or weather) completely covered with grey cloud",
+      "example": "Even on overcast days the sun's rays can still burn your skin, which is why doctors recommend sunscreen all year round.",
+      "synonyms": [
+        "cloudy",
+        "grey"
+      ],
+      "antonyms": [
+        "clear"
+      ],
+      "collocations": [
+        "an overcast sky",
+        "dull and overcast",
+        "overcast conditions"
+      ],
+      "band": 7,
+      "note": "More precise than 'cloudy': 'overcast' means there are no breaks in the cloud at all.",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "poor-visibility",
+      "term": "poor visibility",
+      "pos": "noun",
+      "ipa": "/ˌpɔː ˌvɪzəˈbɪləti/",
+      "definition": "a situation in which it is difficult to see far, for example because of fog, heavy rain or smoke",
+      "example": "Flights were delayed for most of the morning because of poor visibility at the airport.",
+      "collocations": [
+        "drive in poor visibility",
+        "in poor visibility",
+        "poor visibility causes delays"
+      ],
+      "band": 7,
+      "note": "Uncountable. Forecasts give visibility as a distance: 'Visibility is down to 100 metres.'",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "fog",
+      "term": "fog",
+      "pos": "noun",
+      "ipa": "/fɒɡ/",
+      "definition": "a thick cloud close to the ground that makes it difficult to see",
+      "example": "In winter the fog is sometimes so thick that schools delay the start of the day to keep children safe on the roads.",
+      "collocations": [
+        "thick fog",
+        "dense fog",
+        "the fog lifts",
+        "fog patches"
+      ],
+      "family": [
+        "foggy (adj)"
+      ],
+      "band": 5,
+      "note": "'Mist' is thinner than fog. 'Smog' is a mixture of fog and air pollution, which is useful in essays about cities.",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "frost",
+      "term": "frost",
+      "pos": "noun",
+      "ipa": "/frɒst/",
+      "definition": "a thin white layer of ice that forms on surfaces when the air is very cold, usually at night",
+      "example": "An unexpected frost in late spring can destroy a whole season's fruit in a single night.",
+      "collocations": [
+        "a hard frost",
+        "a heavy frost",
+        "ground frost",
+        "an early frost"
+      ],
+      "family": [
+        "frosty (adj)"
+      ],
+      "band": 6,
+      "note": "Countable when you mean one occurrence ('a late frost'); uncountable for the layer of ice: 'The cars were covered in frost.'",
+      "tags": [
+        "cold"
+      ]
+    },
+    {
+      "id": "below-freezing",
+      "term": "below freezing",
+      "pos": "phrase",
+      "ipa": "/bɪˌləʊ ˈfriːzɪŋ/",
+      "definition": "colder than zero degrees Celsius, the point at which water turns into ice",
+      "example": "Temperatures stayed below freezing for almost two weeks, and many older homes struggled to stay warm.",
+      "collocations": [
+        "fall below freezing",
+        "stay below freezing",
+        "well below freezing"
+      ],
+      "band": 6,
+      "note": "Informally, 'freezing' alone just means very cold: 'It's freezing in here!' 'Below freezing' is the precise, factual phrase.",
+      "tags": [
+        "cold"
+      ]
+    },
+    {
+      "id": "sub-zero",
+      "term": "sub-zero",
+      "pos": "adjective",
+      "ipa": "/ˌsʌb ˈzɪərəʊ/",
+      "definition": "(of temperatures) below the point at which water turns into ice",
+      "example": "People sleeping on the streets are especially at risk during long periods of sub-zero temperatures.",
+      "collocations": [
+        "sub-zero temperatures",
+        "sub-zero conditions",
+        "sub-zero nights"
+      ],
+      "band": 7,
+      "note": "Used before a noun, and hyphenated in British English.",
+      "tags": [
+        "cold"
+      ]
+    },
+    {
+      "id": "blizzard",
+      "term": "blizzard",
+      "pos": "noun",
+      "ipa": "/ˈblɪzəd/",
+      "definition": "a severe snowstorm with strong winds that make it very hard to see",
+      "example": "A two-day blizzard left hundreds of villages cut off, with roads blocked by drifts of snow several metres deep.",
+      "collocations": [
+        "a severe blizzard",
+        "blizzard conditions",
+        "be caught in a blizzard"
+      ],
+      "band": 7,
+      "note": "The wind is essential: heavy snow without strong wind is simply 'a snowstorm' or 'heavy snowfall'.",
+      "tags": [
+        "storms"
+      ]
+    },
+    {
+      "id": "hail",
+      "term": "hail",
+      "pos": "noun",
+      "ipa": "/heɪl/",
+      "definition": "small balls of ice that fall from the sky like rain",
+      "example": "Hail the size of golf balls damaged hundreds of cars and greenhouses in a storm that lasted barely ten minutes.",
+      "collocations": [
+        "hail damage",
+        "large hail",
+        "a hail shower"
+      ],
+      "family": [
+        "hailstone (n)",
+        "hailstorm (n)",
+        "hail (v)"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'There was hail', not 'a hail'. One ball is 'a hailstone'.",
+      "tags": [
+        "storms"
+      ]
+    },
+    {
+      "id": "thunderstorm",
+      "term": "thunderstorm",
+      "pos": "noun",
+      "ipa": "/ˈθʌndəstɔːm/",
+      "definition": "a storm with flashes of lightning, loud rumbling noises in the sky and usually heavy rain",
+      "example": "When I was little I was terrified of thunderstorms, but now I actually enjoy watching the lightning from my window.",
+      "collocations": [
+        "a violent thunderstorm",
+        "severe thunderstorms",
+        "a thunderstorm breaks"
+      ],
+      "family": [
+        "thunder (n, v)",
+        "thundery (adj)"
+      ],
+      "band": 5,
+      "note": "Thunder is the noise; lightning is the flash. Spelling: 'lightning', not 'lightening'.",
+      "tags": [
+        "storms"
+      ]
+    },
+    {
+      "id": "gale",
+      "term": "gale",
+      "pos": "noun",
+      "ipa": "/ɡeɪl/",
+      "definition": "a very strong wind",
+      "example": "Ferry services were cancelled for two days as gales swept across the islands.",
+      "collocations": [
+        "gale-force winds",
+        "a severe gale",
+        "gales sweep across"
+      ],
+      "band": 7,
+      "note": "'Gale-force winds' is the most common form in news reports and a good high-band phrase.",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "breeze",
+      "term": "breeze",
+      "pos": "noun",
+      "ipa": "/briːz/",
+      "definition": "a light, pleasant wind",
+      "example": "One thing I love about living near the sea is the cool evening breeze after a hot day.",
+      "collocations": [
+        "a gentle breeze",
+        "a sea breeze",
+        "a cool breeze"
+      ],
+      "family": [
+        "breezy (adj)"
+      ],
+      "band": 5,
+      "note": "Informally, 'a breeze' also means something very easy: 'The first part of the test was a breeze.'",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "gust",
+      "term": "gust",
+      "pos": "noun",
+      "ipa": "/ɡʌst/",
+      "definition": "a sudden strong movement of wind that lasts only a moment",
+      "example": "Gusts of up to 100 kilometres an hour brought down trees and power lines across the north of the country.",
+      "collocations": [
+        "a gust of wind",
+        "strong gusts",
+        "gusts of up to"
+      ],
+      "family": [
+        "gusty (adj)",
+        "gust (v)"
+      ],
+      "band": 7,
+      "note": "Forecasts give the average wind speed and the gusts separately: the gusts are the brief peaks.",
+      "tags": [
+        "wind"
+      ]
+    },
+    {
+      "id": "heatwave",
+      "term": "heatwave",
+      "pos": "noun",
+      "ipa": "/ˈhiːtweɪv/",
+      "definition": "a period of unusually hot weather that lasts for several days or weeks",
+      "example": "During last summer's heatwave, the city opened air-conditioned libraries as cooling centres for elderly residents.",
+      "collocations": [
+        "a prolonged heatwave",
+        "during a heatwave",
+        "a summer heatwave"
+      ],
+      "band": 6,
+      "note": "Usually one word in British English, sometimes written as two ('heat wave').",
+      "tags": [
+        "heat"
+      ]
+    },
+    {
+      "id": "scorching",
+      "term": "scorching",
+      "pos": "adjective",
+      "ipa": "/ˈskɔːtʃɪŋ/",
+      "definition": "extremely hot",
+      "example": "It was scorching on the day of my graduation, and we were all sweating in our heavy gowns.",
+      "synonyms": [
+        "boiling",
+        "baking"
+      ],
+      "collocations": [
+        "a scorching day",
+        "scorching heat",
+        "scorching temperatures"
+      ],
+      "band": 7,
+      "note": "Very natural in Speaking. 'Scorching hot' is also common.",
+      "tags": [
+        "heat"
+      ]
+    },
+    {
+      "id": "sweltering",
+      "term": "sweltering",
+      "pos": "adjective",
+      "ipa": "/ˈsweltərɪŋ/",
+      "definition": "so hot that you feel uncomfortable",
+      "example": "Workers on building sites face sweltering conditions in summer, so some countries have banned outdoor work in the middle of the day.",
+      "collocations": [
+        "sweltering heat",
+        "sweltering conditions",
+        "a sweltering afternoon"
+      ],
+      "band": 7,
+      "note": "It stresses discomfort, so it suits problem and solution essays better than 'scorching', which simply means very hot.",
+      "tags": [
+        "heat"
+      ]
+    },
+    {
+      "id": "mild",
+      "term": "mild",
+      "pos": "adjective",
+      "ipa": "/maɪld/",
+      "definition": "(of weather) not very cold, or less cold than usual",
+      "example": "We had such a mild winter that some trees started flowering in January.",
+      "antonyms": [
+        "harsh",
+        "severe"
+      ],
+      "collocations": [
+        "a mild winter",
+        "mild weather",
+        "a mild climate"
+      ],
+      "band": 5,
+      "note": "Usually describes winter weather or a climate. Summer weather that is not too hot is more often 'pleasant' or 'warm'.",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "chilly",
+      "term": "chilly",
+      "pos": "adjective",
+      "ipa": "/ˈtʃɪli/",
+      "definition": "cold in a way that is uncomfortable, though not extremely cold",
+      "example": "Mornings can be quite chilly in autumn, so I always carry a jumper even if the afternoon turns out warm.",
+      "collocations": [
+        "a chilly morning",
+        "a chilly wind",
+        "feel chilly"
+      ],
+      "family": [
+        "chill (n, v)"
+      ],
+      "band": 5,
+      "note": "Weaker than 'cold' and much weaker than 'freezing'. It also describes an unfriendly reaction: 'a chilly reception'.",
+      "tags": [
+        "cold"
+      ]
+    },
+    {
+      "id": "bitterly-cold",
+      "term": "bitterly cold",
+      "pos": "collocation",
+      "ipa": "/ˌbɪtəli ˈkəʊld/",
+      "definition": "so cold that it is painful to be outside, often because of a sharp wind",
+      "example": "It was bitterly cold when we visited the mountains, and the wind made it feel even worse.",
+      "collocations": [
+        "a bitterly cold wind",
+        "bitterly cold weather",
+        "turn bitterly cold"
+      ],
+      "band": 7,
+      "note": "'Bitterly' intensifies only certain words, such as 'bitterly cold' and 'bitterly disappointed'. Do not say 'bitterly hot'.",
+      "tags": [
+        "cold"
+      ]
+    },
+    {
+      "id": "crisp",
+      "term": "crisp",
+      "pos": "adjective",
+      "ipa": "/krɪsp/",
+      "definition": "(of weather) cold, dry and fresh in a pleasant way",
+      "example": "My favourite time of year is autumn, when the air is crisp and the leaves start to change colour.",
+      "collocations": [
+        "a crisp autumn morning",
+        "crisp air",
+        "crisp winter days"
+      ],
+      "band": 7,
+      "note": "Always positive about weather. It also describes food that is firm and breaks easily, such as a fresh apple.",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "changeable",
+      "term": "changeable",
+      "pos": "adjective",
+      "ipa": "/ˈtʃeɪndʒəbl/",
+      "definition": "(of weather) likely to alter often and suddenly",
+      "example": "The weather here is so changeable that you can experience sunshine, rain and hail in one afternoon.",
+      "synonyms": [
+        "unsettled",
+        "variable"
+      ],
+      "collocations": [
+        "changeable weather",
+        "highly changeable",
+        "changeable conditions"
+      ],
+      "band": 7,
+      "note": "Spelling keeps the 'e' (change + able) so that the 'g' stays soft.",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "unseasonably",
+      "term": "unseasonably",
+      "pos": "adverb",
+      "ipa": "/ʌnˈsiːznəbli/",
+      "definition": "in a way that is not usual for the time of year",
+      "example": "An unseasonably warm February tricked many plants into flowering early, only for a cold snap to kill the buds.",
+      "collocations": [
+        "unseasonably warm",
+        "unseasonably cold",
+        "unseasonably dry"
+      ],
+      "family": [
+        "unseasonable (adj)",
+        "season (n)"
+      ],
+      "band": 8,
+      "note": "Almost always placed before a weather adjective. It is a precise way to say 'unusually for this time of year'.",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "rainfall",
+      "term": "rainfall",
+      "pos": "noun",
+      "ipa": "/ˈreɪnfɔːl/",
+      "definition": "the amount of rain that falls in a particular place over a period of time",
+      "example": "The chart shows that average monthly rainfall in the city peaks at around 200 millimetres in July.",
+      "collocations": [
+        "average annual rainfall",
+        "heavy rainfall",
+        "rainfall levels",
+        "low rainfall"
+      ],
+      "band": 6,
+      "note": "Uncountable and common in Task 1. Use 'rainfall' for amounts and 'rain' for the weather you feel: 'Rainfall was low', 'It's raining'.",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "precipitation",
+      "term": "precipitation",
+      "pos": "noun",
+      "ipa": "/prɪˌsɪpɪˈteɪʃn/",
+      "definition": "water that falls from the sky in any form, including rain, snow, sleet and hail",
+      "example": "In the mountain region, most precipitation falls as snow between November and March.",
+      "collocations": [
+        "annual precipitation",
+        "levels of precipitation",
+        "heavy precipitation"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Technical and formal, so it suits Task 1 reports and science essays; in Speaking just say 'rain' or 'snow'.",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "on-record",
+      "term": "on record",
+      "pos": "phrase",
+      "ipa": "/ɒn ˈrekɔːd/",
+      "definition": "officially noted or measured, especially among all the measurements taken over many years",
+      "example": "This July was the hottest on record, beating the previous highest temperature by almost two degrees.",
+      "collocations": [
+        "the hottest on record",
+        "the wettest year on record",
+        "since records began"
+      ],
+      "band": 7,
+      "note": "Used after a superlative: 'the driest summer on record'. 'Since records began' is a close alternative.",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "record-breaking",
+      "term": "record-breaking",
+      "pos": "adjective",
+      "ipa": "/ˈrekɔːd breɪkɪŋ/",
+      "definition": "higher or more extreme than anything measured before",
+      "example": "Record-breaking temperatures across the region led to health warnings for outdoor workers and the elderly.",
+      "collocations": [
+        "record-breaking heat",
+        "a record-breaking summer",
+        "record-breaking rainfall"
+      ],
+      "band": 6,
+      "note": "Used before a noun. After a verb, say 'broke records': 'Temperatures broke records in several cities.'",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "climate-change",
+      "term": "climate change",
+      "pos": "noun",
+      "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+      "definition": "long-term shifts in the Earth's temperatures and weather patterns, now mainly caused by human activity such as burning fossil fuels",
+      "example": "A single hot summer does not prove that climate change is happening, but a steady rise in temperatures over several decades is strong evidence.",
+      "collocations": [
+        "tackle climate change",
+        "the effects of climate change",
+        "adapt to climate change"
+      ],
+      "band": 5,
+      "note": "Weather is what happens day to day; climate is the average over many years. 'Climate change' is now preferred to 'global warming' because it includes floods, droughts and storms, not only rising temperatures.",
+      "tags": [
+        "climate"
+      ]
+    },
+    {
+      "id": "natural-disaster",
+      "term": "natural disaster",
+      "pos": "noun",
+      "ipa": "/ˌnætʃrəl dɪˈzɑːstə(r)/",
+      "definition": "a sudden natural event, such as a flood, earthquake or storm, that causes great damage or loss of life",
+      "example": "Poorer countries usually suffer more from natural disasters, not because their storms are stronger but because their buildings and emergency services are weaker.",
+      "collocations": [
+        "be hit by a natural disaster",
+        "natural disaster relief",
+        "prone to natural disasters"
+      ],
+      "band": 6,
+      "note": "Some writers avoid this term, arguing that the hazard is natural but the disaster is made worse by human choices, such as building on flood plains. Mentioning this shows depth in Task 2.",
+      "tags": [
+        "extreme-events"
+      ]
+    },
+    {
+      "id": "hurricane",
+      "term": "hurricane",
+      "pos": "noun",
+      "ipa": "/ˈhʌrɪkən/",
+      "definition": "a violent tropical storm with extremely strong winds, especially one that forms over the Atlantic or the north-east Pacific",
+      "example": "When the hurricane made landfall, more than a million homes lost power.",
+      "collocations": [
+        "a hurricane hits",
+        "hurricane season",
+        "a hurricane makes landfall"
+      ],
+      "band": 6,
+      "note": "The same kind of storm is called a 'typhoon' in the north-west Pacific and a 'cyclone' in the Indian Ocean and the South Pacific.",
+      "tags": [
+        "extreme-events"
+      ]
+    },
+    {
+      "id": "tornado",
+      "term": "tornado",
+      "pos": "noun",
+      "ipa": "/tɔːˈneɪdəʊ/",
+      "definition": "a narrow, violently spinning column of air that reaches down from a storm cloud to the ground",
+      "example": "A tornado can flatten one street completely while leaving the next one almost untouched.",
+      "collocations": [
+        "a tornado strikes",
+        "tornado warnings",
+        "a powerful tornado"
+      ],
+      "band": 6,
+      "note": "Plural 'tornadoes' (also 'tornados'). Much smaller than a hurricane, but its winds can be even stronger.",
+      "tags": [
+        "extreme-events"
+      ]
+    },
+    {
+      "id": "flash-flood",
+      "term": "flash flood",
+      "pos": "noun",
+      "ipa": "/ˈflæʃ flʌd/",
+      "definition": "a sudden rush of water over land, caused by very heavy rain in a short time and often arriving with little warning",
+      "example": "Paving over gardens makes flash floods more likely, because rainwater has nowhere to soak into the ground.",
+      "collocations": [
+        "a flash flood warning",
+        "be swept away by flash floods",
+        "deadly flash floods"
+      ],
+      "band": 7,
+      "note": "Common in dry, hilly areas as well as in cities, because hard ground lets water run off quickly.",
+      "tags": [
+        "extreme-events"
+      ]
+    },
+    {
+      "id": "flooding",
+      "term": "flooding",
+      "pos": "noun",
+      "ipa": "/ˈflʌdɪŋ/",
+      "definition": "a situation in which water covers land that is usually dry",
+      "example": "Building homes on low-lying land near rivers leaves residents exposed to flooding every few years.",
+      "collocations": [
+        "severe flooding",
+        "widespread flooding",
+        "be affected by flooding"
+      ],
+      "family": [
+        "flood (n, v)"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'There was serious flooding', not 'a flooding'. Use 'a flood' for a single event. Walls and barriers built against it are 'flood defences'.",
+      "tags": [
+        "extreme-events"
+      ]
+    },
+    {
+      "id": "landslide",
+      "term": "landslide",
+      "pos": "noun",
+      "ipa": "/ˈlændslaɪd/",
+      "definition": "a mass of earth, rock and mud that suddenly falls down the side of a hill or mountain",
+      "example": "After days of heavy rain, a landslide buried the only road into the valley, cutting off several villages.",
+      "collocations": [
+        "trigger a landslide",
+        "be buried by a landslide",
+        "landslide risk"
+      ],
+      "band": 6,
+      "note": "In politics, 'a landslide' also means a very large election win.",
+      "tags": [
+        "extreme-events"
+      ]
+    },
+    {
+      "id": "wildfire",
+      "term": "wildfire",
+      "pos": "noun",
+      "ipa": "/ˈwaɪldfaɪə(r)/",
+      "definition": "a large blaze that spreads quickly and out of control through forest, bush or grassland",
+      "example": "In many regions, longer, hotter summers have made wildfires more frequent, and firefighting teams now work for much of the year.",
+      "collocations": [
+        "fight a wildfire",
+        "wildfires rage",
+        "wildfire season"
+      ],
+      "band": 6,
+      "note": "Also 'bushfire' in Australia and 'forest fire' more generally. 'Spread like wildfire' is an idiom for news or rumours that travel fast.",
+      "tags": [
+        "extreme-events"
+      ]
+    },
+    {
+      "id": "monsoon",
+      "term": "monsoon",
+      "pos": "noun",
+      "ipa": "/ˌmɒnˈsuːn/",
+      "definition": "the season of heavy rain in South and South-East Asia and some other regions, or the wind that brings this rain",
+      "example": "Farmers in the region depend on the monsoon, so a late or weak one can lead to poor harvests and higher food prices.",
+      "collocations": [
+        "monsoon rains",
+        "the monsoon season",
+        "a weak monsoon"
+      ],
+      "band": 7,
+      "note": "Usually with 'the': 'The monsoon arrives in June.' It is a seasonal pattern, not a single storm.",
+      "tags": [
+        "seasons"
+      ]
+    },
+    {
+      "id": "the-rainy-season",
+      "term": "the rainy season",
+      "pos": "noun",
+      "ipa": "/ðə ˈreɪni ˌsiːzn/",
+      "definition": "the part of the year when most of the year's wet weather comes in a tropical or subtropical region",
+      "example": "Many of the dirt roads in the countryside become impassable during the rainy season.",
+      "antonyms": [
+        "the dry season"
+      ],
+      "collocations": [
+        "during the rainy season",
+        "the start of the rainy season",
+        "a long rainy season"
+      ],
+      "band": 5,
+      "note": "In tropical places people often talk about two seasons, 'the rainy season' and 'the dry season', instead of four.",
+      "tags": [
+        "seasons"
+      ]
+    },
+    {
+      "id": "rising-sea-levels",
+      "term": "rising sea levels",
+      "pos": "noun",
+      "ipa": "/ˌraɪzɪŋ ˈsiː levlz/",
+      "definition": "the gradual increase in the height of the sea, mainly caused by melting ice and the expansion of warming ocean water",
+      "example": "Several low-lying island nations warn that rising sea levels could make their homes uninhabitable within this century.",
+      "collocations": [
+        "the threat of rising sea levels",
+        "cope with rising sea levels",
+        "protect coasts from rising sea levels"
+      ],
+      "band": 6,
+      "note": "Usually plural in this phrase. 'Sea level' alone is singular: 'The town is two metres above sea level.'",
+      "tags": [
+        "climate"
+      ]
+    },
+    {
+      "id": "storm-surge",
+      "term": "storm surge",
+      "pos": "noun",
+      "ipa": "/ˈstɔːm sɜːdʒ/",
+      "definition": "a sudden rise in the sea along a coast caused by the strong winds and low pressure of a hurricane or cyclone",
+      "example": "Most of the deaths during the cyclone were caused not by the wind but by the storm surge that flooded coastal villages.",
+      "collocations": [
+        "a deadly storm surge",
+        "storm surge barriers",
+        "storm surge flooding"
+      ],
+      "band": 8,
+      "note": "A technical term often used in news reports about hurricanes and cyclones.",
+      "tags": [
+        "extreme-events"
+      ]
+    },
+    {
+      "id": "early-warning-system",
+      "term": "early warning system",
+      "pos": "noun",
+      "ipa": "/ˌɜːli ˈwɔːnɪŋ sɪstəm/",
+      "definition": "equipment and procedures that detect a danger, such as a storm or flood, and alert people in time to act",
+      "example": "Investing in an early warning system costs far less than rebuilding after a disaster, and it saves lives.",
+      "collocations": [
+        "set up an early warning system",
+        "an effective early warning system",
+        "a flood early warning system"
+      ],
+      "band": 7,
+      "note": "A strong solution phrase in problem and solution essays about extreme weather.",
+      "tags": [
+        "preparing"
+      ]
+    },
+    {
+      "id": "evacuate",
+      "term": "evacuate",
+      "pos": "verb",
+      "ipa": "/ɪˈvækjueɪt/",
+      "definition": "to move people from a dangerous place to somewhere safe",
+      "example": "Thousands of residents were evacuated from the coast before the storm arrived, which almost certainly saved lives.",
+      "collocations": [
+        "evacuate residents",
+        "be forced to evacuate",
+        "evacuate a building",
+        "an evacuation order"
+      ],
+      "family": [
+        "evacuation (n)",
+        "evacuee (n)"
+      ],
+      "band": 7,
+      "note": "You evacuate people or a place: 'Residents were evacuated', 'The town was evacuated.'",
+      "tags": [
+        "preparing"
+      ]
+    },
+    {
+      "id": "weather-the-storm",
+      "term": "weather the storm",
+      "pos": "idiom",
+      "ipa": "/ˌweðə ðə ˈstɔːm/",
+      "definition": "to get through a difficult period without serious harm",
+      "example": "Family farms with some savings managed to weather the storm of two bad harvests, but many others had to sell their land.",
+      "collocations": [
+        "weather the economic storm",
+        "be able to weather the storm",
+        "help businesses weather the storm"
+      ],
+      "band": 7,
+      "note": "A metaphor, not about real weather: 'weather' here is a verb meaning 'survive'.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "under-the-weather",
+      "term": "under the weather",
+      "pos": "idiom",
+      "ipa": "/ˌʌndə ðə ˈweðə(r)/",
+      "definition": "slightly ill",
+      "example": "I was feeling a bit under the weather on the day of my speaking test, but I managed to stay focused.",
+      "collocations": [
+        "feel under the weather",
+        "a bit under the weather"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "Informal and only for mild illness; don't use it for anything serious.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "come-rain-or-shine",
+      "term": "come rain or shine",
+      "pos": "idiom",
+      "ipa": "/ˌkʌm ˌreɪn ɔː ˈʃaɪn/",
+      "definition": "whatever the weather or the situation; always",
+      "example": "My grandfather walks to the market every morning, come rain or shine.",
+      "collocations": [
+        "every day, come rain or shine",
+        "open all year, come rain or shine"
+      ],
+      "band": 7,
+      "note": "Usually at the end of a sentence. Good for describing routines in Speaking Part 1.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "pouring-rain",
+      "term": "pouring rain",
+      "pos": "noun",
+      "ipa": "/ˌpɔːrɪŋ ˈreɪn/",
+      "definition": "water falling from the sky very heavily and without a break",
+      "example": "We waited for nearly an hour in the pouring rain because the bus never arrived.",
+      "collocations": [
+        "in the pouring rain",
+        "stand in the pouring rain"
+      ],
+      "band": 6,
+      "note": "In everyday British speech you will also hear 'It's pouring', 'It's pouring down' and 'It's pouring with rain'.",
+      "tags": [
+        "rain"
+      ]
+    },
+    {
+      "id": "soaked-to-the-skin",
+      "term": "soaked to the skin",
+      "pos": "idiom",
+      "ipa": "/ˌsəʊkt tə ðə ˈskɪn/",
+      "definition": "completely wet, with your clothes wet right through",
+      "example": "I forgot my umbrella and got soaked to the skin on the way to my interview.",
+      "collocations": [
+        "get soaked to the skin",
+        "come home soaked to the skin"
+      ],
+      "band": 6,
+      "note": "'Soaked' alone is also very common: 'I got soaked.' 'Drenched' is a stronger synonym.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "temperate",
+      "term": "temperate",
+      "pos": "adjective",
+      "ipa": "/ˈtempərət/",
+      "definition": "(of a climate or region) never very hot or very cold",
+      "example": "Countries with a temperate climate tend to have four distinct seasons, with warm summers and cool winters.",
+      "collocations": [
+        "a temperate climate",
+        "temperate regions",
+        "temperate forests"
+      ],
+      "band": 7,
+      "note": "A geography term for the zones between the tropics and the polar regions. Don't confuse it with 'temperature'.",
+      "tags": [
+        "climate"
+      ]
+    },
+    {
+      "id": "tropical",
+      "term": "tropical",
+      "pos": "adjective",
+      "ipa": "/ˈtrɒpɪkl/",
+      "definition": "relating to the hot regions near the equator, or typical of them",
+      "example": "The island has a tropical climate, so it is warm all year and rain usually comes in short, heavy bursts.",
+      "collocations": [
+        "a tropical climate",
+        "a tropical storm",
+        "tropical rainforest"
+      ],
+      "family": [
+        "the tropics (n)"
+      ],
+      "band": 6,
+      "note": "The region itself is 'the tropics'. 'A tropical storm' is weaker than a hurricane.",
+      "tags": [
+        "climate"
+      ]
+    },
+    {
+      "id": "weather-patterns",
+      "term": "weather patterns",
+      "pos": "noun",
+      "ipa": "/ˈweðə pætnz/",
+      "definition": "the typical way that rain, wind and temperature behave in a place over a period of time",
+      "example": "Changing weather patterns mean that farmers can no longer rely on the rains arriving at the same time each year.",
+      "collocations": [
+        "changing weather patterns",
+        "disrupt weather patterns",
+        "unpredictable weather patterns"
+      ],
+      "band": 6,
+      "note": "Usually plural. A useful general phrase when you need to talk about the effects of a changing climate without technical detail.",
+      "tags": [
+        "climate"
+      ]
+    },
+    {
+      "id": "urban-heat-island",
+      "term": "urban heat island",
+      "pos": "noun",
+      "ipa": "/ˌɜːbən ˈhiːt aɪlənd/",
+      "definition": "a city or built-up area that is noticeably warmer than the countryside around it, because buildings and roads absorb and hold heat",
+      "example": "Planting trees and painting roofs white are two cheap ways to reduce the urban heat island effect.",
+      "collocations": [
+        "the urban heat island effect",
+        "reduce the urban heat island effect"
+      ],
+      "band": 8,
+      "note": "Usually in the phrase 'the urban heat island effect'. Excellent for Task 2 essays linking city planning and climate.",
+      "tags": [
+        "climate"
+      ]
+    },
+    {
+      "id": "cold-snap",
+      "term": "cold snap",
+      "pos": "noun",
+      "ipa": "/ˈkəʊld snæp/",
+      "definition": "a short, sudden period of freezing or near-freezing weather",
+      "example": "A cold snap in early December caught many households unprepared, and heating bills rose sharply.",
+      "synonyms": [
+        "cold spell"
+      ],
+      "collocations": [
+        "a sudden cold snap",
+        "a brief cold snap",
+        "during the cold snap"
+      ],
+      "band": 7,
+      "note": "Common in news reports. 'Snap' suggests something sudden and short; 'cold spell' is a close alternative.",
+      "tags": [
+        "cold"
+      ]
+    },
+    {
+      "id": "dry-spell",
+      "term": "dry spell",
+      "pos": "noun",
+      "ipa": "/ˌdraɪ ˈspel/",
+      "definition": "a period of time with little or no rain",
+      "example": "After a long dry spell the ground becomes so hard that, when rain does fall, much of it simply runs off.",
+      "collocations": [
+        "a long dry spell",
+        "a prolonged dry spell",
+        "a dry spell lasting weeks"
+      ],
+      "band": 7,
+      "note": "Less serious than 'drought'. Informally it also means any period without success: 'a dry spell in sales'.",
+      "tags": [
+        "rain"
+      ]
+    },
+    {
+      "id": "brighten-up",
+      "term": "brighten up",
+      "pos": "phrasal verb",
+      "ipa": "/ˌbraɪtn ˈʌp/",
+      "definition": "(of the weather) to become sunnier and less cloudy",
+      "example": "It was raining when we set off, but it brightened up by lunchtime, so we had our picnic after all.",
+      "collocations": [
+        "brighten up later",
+        "expected to brighten up",
+        "brighten up in the afternoon"
+      ],
+      "band": 6,
+      "note": "Intransitive for weather ('it brightened up'). With an object it means to make something more cheerful: 'brighten up a room'.",
+      "tags": [
+        "forecasting"
+      ]
+    },
+    {
+      "id": "outlook",
+      "term": "outlook",
+      "pos": "noun",
+      "ipa": "/ˈaʊtlʊk/",
+      "definition": "a description of what the weather is expected to be like over the coming days or weeks",
+      "example": "The outlook for next week is unsettled, with strong winds and showers expected along the coast.",
+      "collocations": [
+        "the outlook for the weekend",
+        "the long-range outlook",
+        "a bright outlook"
+      ],
+      "band": 7,
+      "note": "Also used for the economy or a situation in general: 'The economic outlook is uncertain.'",
+      "tags": [
+        "forecasting"
+      ]
+    },
+    {
+      "id": "weather-warning",
+      "term": "weather warning",
+      "pos": "noun",
+      "ipa": "/ˈweðə wɔːnɪŋ/",
+      "definition": "an official message telling the public that dangerous conditions, such as storms, floods or extreme heat, are expected",
+      "example": "Despite a weather warning for strong winds, a group of hikers set out to climb the mountain and had to be rescued.",
+      "collocations": [
+        "issue a weather warning",
+        "an amber weather warning",
+        "a weather warning is in place"
+      ],
+      "band": 6,
+      "note": "Many countries use colour-coded levels, such as yellow, amber and red, with red the most serious.",
+      "tags": [
+        "forecasting"
+      ]
+    },
+    {
+      "id": "degrees-celsius",
+      "term": "degrees Celsius",
+      "pos": "noun",
+      "ipa": "/dɪˌɡriːz ˈselsiəs/",
+      "definition": "the units of a temperature scale on which water freezes at 0 and boils at 100",
+      "example": "The graph shows that the average summer temperature in the town rose from 24 degrees Celsius in 1990 to just over 26 degrees by 2020.",
+      "collocations": [
+        "reach 40 degrees Celsius",
+        "a rise of two degrees Celsius",
+        "minus five degrees Celsius"
+      ],
+      "band": 5,
+      "note": "Capital C, and no 's' on 'Celsius'. Written '°C' in charts. In speech people often just say 'thirty degrees'.",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "hours-of-sunshine",
+      "term": "hours of sunshine",
+      "pos": "noun",
+      "ipa": "/ˌaʊəz əv ˈsʌnʃaɪn/",
+      "definition": "the length of time in a day, month or year when the sun shines directly, used to compare places or seasons",
+      "example": "Coastal resorts in the south enjoy an average of nine hours of sunshine a day in July, compared with just two in December.",
+      "collocations": [
+        "average hours of sunshine",
+        "daily hours of sunshine",
+        "hours of sunshine per month"
+      ],
+      "band": 6,
+      "note": "A common Task 1 category. 'Sunshine' is uncountable, so say 'hours of sunshine', never 'sunshines'.",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "disruption",
+      "term": "disruption",
+      "pos": "noun",
+      "ipa": "/dɪsˈrʌpʃn/",
+      "definition": "problems that stop a service, event or activity from continuing normally",
+      "example": "Heavy snow caused widespread disruption to trains and flights, and many schools closed for the day.",
+      "collocations": [
+        "cause widespread disruption",
+        "travel disruption",
+        "minimise disruption"
+      ],
+      "family": [
+        "disrupt (v)",
+        "disruptive (adj)"
+      ],
+      "band": 6,
+      "note": "Usually uncountable: 'severe disruption'. Use 'disruption to' something: 'disruption to supply chains'.",
+      "tags": [
+        "impact"
+      ]
+    },
+    {
+      "id": "snowfall",
+      "term": "snowfall",
+      "pos": "noun",
+      "ipa": "/ˈsnəʊfɔːl/",
+      "definition": "the amount of snow that falls in a particular place or period, or an occasion when snow falls",
+      "example": "Ski resorts at lower altitudes have seen their average snowfall shrink over the past few decades.",
+      "collocations": [
+        "heavy snowfall",
+        "annual snowfall",
+        "light snowfall"
+      ],
+      "band": 6,
+      "note": "Like 'rainfall', it is useful for comparing amounts in Task 1.",
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "id": "icy",
+      "term": "icy",
+      "pos": "adjective",
+      "ipa": "/ˈaɪsi/",
+      "definition": "covered with ice, or extremely cold",
+      "example": "Hospitals see a rise in broken wrists and ankles whenever the pavements are icy.",
+      "collocations": [
+        "icy roads",
+        "icy conditions",
+        "an icy wind"
+      ],
+      "family": [
+        "ice (n)"
+      ],
+      "band": 5,
+      "note": "It can also describe an unfriendly manner: 'an icy stare'.",
+      "tags": [
+        "cold"
+      ]
+    },
+    {
+      "id": "wind-chill",
+      "term": "wind chill",
+      "pos": "noun",
+      "ipa": "/ˈwɪnd tʃɪl/",
+      "definition": "the effect of wind in making the air feel colder than the measured temperature",
+      "example": "The thermometer showed minus five, but with the wind chill it felt closer to minus fifteen.",
+      "collocations": [
+        "the wind chill factor",
+        "with the wind chill",
+        "a wind chill warning"
+      ],
+      "band": 8,
+      "note": "Forecasts often say 'it will feel like minus ten': that figure includes the wind chill.",
+      "tags": [
+        "cold"
+      ]
+    },
+    {
+      "id": "exposed-to-the-elements",
+      "term": "exposed to the elements",
+      "pos": "phrase",
+      "ipa": "/ɪkˌspəʊzd tə ði ˈelɪmənts/",
+      "definition": "not protected from wind, rain, cold and other bad weather",
+      "example": "Bus stops without shelters leave passengers exposed to the elements while they wait.",
+      "collocations": [
+        "be exposed to the elements",
+        "protected from the elements",
+        "brave the elements"
+      ],
+      "band": 8,
+      "note": "'The elements' here means the weather, especially bad weather, and always takes 'the'.",
+      "tags": [
+        "impact"
+      ]
+    },
+    {
+      "id": "inclement",
+      "term": "inclement",
+      "pos": "adjective",
+      "ipa": "/ɪnˈklemənt/",
+      "definition": "(of weather) unpleasant, especially cold, wet or stormy",
+      "example": "Outdoor events at the festival will be moved indoors in the event of inclement weather.",
+      "collocations": [
+        "inclement weather",
+        "in the event of inclement weather",
+        "due to inclement weather"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Very formal; it appears mainly in notices and official announcements. In Speaking, say 'bad weather'. Stress the second syllable: in-CLEM-ent.",
+      "tags": [
+        "describing-weather"
+      ]
+    },
+    {
+      "id": "gloomy",
+      "term": "gloomy",
+      "pos": "adjective",
+      "ipa": "/ˈɡluːmi/",
+      "definition": "dark and grey, with little light, in a way that can make people feel sad",
+      "example": "Long, gloomy winters can affect people's mood, which is one reason some offices install special bright lamps.",
+      "collocations": [
+        "a gloomy day",
+        "gloomy weather",
+        "a gloomy sky"
+      ],
+      "family": [
+        "gloom (n)"
+      ],
+      "band": 6,
+      "note": "It also describes a pessimistic attitude: 'a gloomy forecast for the economy'. Useful for linking weather and mood in Speaking.",
+      "tags": [
+        "describing-weather"
+      ]
+    }
+  ]
+}

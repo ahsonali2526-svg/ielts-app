@@ -1,0 +1,317 @@
+{
+  "kind": "reading",
+  "id": "gt-t13-s2",
+  "module": "general",
+  "test": 13,
+  "part": 2,
+  "title": "A guide to writing a CV and a customer support vacancy",
+  "blurb": "Pick out a careers adviser's tips on what a CV should and should not contain, then follow the steps for applying to a part-time customer support job.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Mereford Careers Hub: Writing a CV That Gets You Noticed",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "text": "Most employers spend very little time on their first look at each CV, so yours needs to show quickly why you are worth meeting. Remember that a CV is not meant to win you the job by itself. Its purpose is to get you an interview."
+        },
+        {
+          "style": "heading",
+          "text": "Length and layout"
+        },
+        {
+          "text": "Two sides of A4 is right for most people. If you are leaving school or college and have little work experience, one side is usually enough. Choose a clear, plain font and leave plenty of white space. Avoid tables, text boxes and columns: many larger employers use software to sort applications, and it may not read these correctly, which means that some of your details could be lost."
+        },
+        {
+          "style": "heading",
+          "text": "What to include"
+        },
+        {
+          "style": "bullet",
+          "text": "Contact details: your name, phone number, email address and the town where you live. You do not need to give your full address, your date of birth or a photograph."
+        },
+        {
+          "style": "bullet",
+          "text": "A short profile: three or four lines at the top that sum up what you can offer. Rewrite it for every job you apply for, so that it matches what that employer is looking for."
+        },
+        {
+          "style": "bullet",
+          "text": "Work history: list your jobs starting with the most recent. Under each one, focus on what you achieved rather than simply listing your duties, and use figures where you can, for example 'cut customer waiting times by a third'."
+        },
+        {
+          "style": "bullet",
+          "text": "Education and training: again, put the most recent first. If you have a degree, there is no need to list every exam you took at school."
+        },
+        {
+          "style": "heading",
+          "text": "Gaps and changes of direction"
+        },
+        {
+          "text": "If there are months or years when you were not working, do not try to hide them, as employers will notice. One honest line, such as 'career break to care for a parent', is enough. If you are changing career, put a section headed 'Key skills' before your work history, so that the employer sees first what you can bring from your earlier jobs."
+        },
+        {
+          "style": "heading",
+          "text": "Before you send it"
+        },
+        {
+          "text": "Save your CV as a PDF, unless the advert asks for a Word document, and include your name in the file name. You do not need to write 'references available on request': employers will assume this. Finally, ask someone you trust to read it through, because it is hard to spot your own mistakes. Our advisers offer free 30-minute CV checks. Book online, and bring a copy of an advert for a job you would like to apply for."
+        }
+      ]
+    },
+    {
+      "title": "Vacancy: Customer Support Adviser (Part-time), Greywell Home Energy",
+      "format": "job-ad",
+      "paragraphs": [
+        {
+          "text": "Greywell Home Energy supplies gas and electricity to homes across the region. We are looking for friendly, patient people to join our customer support team in Mereford, helping customers with questions about their bills, meter readings and moving house."
+        },
+        {
+          "style": "heading",
+          "text": "The role"
+        },
+        {
+          "style": "bullet",
+          "text": "Hours: 20 hours a week, worked over four days between Monday and Friday. You can choose either a morning pattern (8.00 am to 1.00 pm) or an afternoon pattern (1.00 pm to 6.00 pm)."
+        },
+        {
+          "style": "bullet",
+          "text": "Pay: £12.90 an hour, rising to £13.40 an hour once you have completed your training."
+        },
+        {
+          "style": "bullet",
+          "text": "Training and location: your first three weeks will be spent on a training course at our Mereford office. After that, you can spend up to three of your four working days at home, as long as you have a quiet room and a reliable internet connection. We will provide a laptop and a headset."
+        },
+        {
+          "style": "heading",
+          "text": "What we are looking for"
+        },
+        {
+          "text": "You do not need experience of the energy industry. We are more interested in how you deal with people, so experience in any role that involves serving customers, for example in a shop, a hotel or a care home, will be useful. You will also need good basic computer skills and clear written English, because around a third of our enquiries arrive by email or online chat."
+        },
+        {
+          "style": "heading",
+          "text": "How to apply"
+        },
+        {
+          "text": "Apply through the Careers section of our website, attaching your CV and a covering letter that fits on a single page. In your letter, tell us which working pattern you would prefer, and describe a time when you helped someone to solve a problem. Applications close at 11.59 pm on Sunday."
+        },
+        {
+          "text": "If you are shortlisted, we will contact you to arrange a telephone interview lasting about 20 minutes. Successful candidates are then invited to an assessment morning at our office, where you will take part in a role-play call with a 'customer' played by one of our team leaders, and write a reply to a customer's email. We aim to make offers within a week of the assessment morning, and all offers depend on two satisfactory references."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-I, below. Choose the correct letter, A-I, for each answer.",
+      "options": [
+        {
+          "key": "A",
+          "text": "experience"
+        },
+        {
+          "key": "B",
+          "text": "software"
+        },
+        {
+          "key": "C",
+          "text": "profile"
+        },
+        {
+          "key": "D",
+          "text": "achievements"
+        },
+        {
+          "key": "E",
+          "text": "explained"
+        },
+        {
+          "key": "F",
+          "text": "photograph"
+        },
+        {
+          "key": "G",
+          "text": "responsibilities"
+        },
+        {
+          "key": "H",
+          "text": "hidden"
+        },
+        {
+          "key": "I",
+          "text": "qualifications"
+        }
+      ],
+      "optionsTitle": "List of Words",
+      "body": {
+        "kind": "text",
+        "title": "Advice on writing a CV",
+        "text": "Most people should keep their CV to two pages, although one page is usually enough for those with little work [[1]]. Tables and columns are best avoided, because the [[2]] that some employers use to sort applications may not read them. A brief [[3]] at the top should say what the applicant can offer, and it should be changed for each job. In the work history, applicants should describe their [[4]] instead of just listing their duties. Any periods without work should be [[5]] honestly in a few words."
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "A"
+          ],
+          "explanation": "The guide says one side is enough for people who 'have little work experience'. 'Qualifications' does not fit, because the guide links the shorter CV to experience of work, not to exams.",
+          "evidence": "If you are leaving school or college and have little work experience, one side is usually enough."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Larger employers 'use software to sort applications, and it may not read these correctly'. 'These' refers to tables, text boxes and columns, so the word you need is 'software'.",
+          "evidence": "many larger employers use software to sort applications, and it may not read these correctly"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "C"
+          ],
+          "explanation": "The guide describes 'A short profile: three or four lines at the top', which should be rewritten for every job. 'Brief' paraphrases 'short' and 'changed' paraphrases 'rewrite'.",
+          "evidence": "A short profile: three or four lines at the top that sum up what you can offer."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Applicants should 'focus on what you achieved rather than simply listing your duties', so they describe their achievements. 'Responsibilities' is the trap: it means much the same as 'duties', which the guide says not simply to list.",
+          "evidence": "focus on what you achieved rather than simply listing your duties"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Gaps should not be hidden: the guide says one honest line giving the reason, such as a career break to care for a parent, is enough. Giving the reason in a few words means the gap is explained. 'Hidden' says the opposite of the advice.",
+          "evidence": "One honest line, such as 'career break to care for a parent', is enough."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "What does the guide advise people who are changing career to do?",
+          "choices": [
+            "leave out jobs that have nothing to do with the new career",
+            "show what skills they can transfer before describing their jobs",
+            "give their reasons for the change in their profile",
+            "keep their CV to a single page"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Career changers should put a section headed 'Key skills' before their work history, so the employer first sees what they can bring from earlier jobs. Those are transferable skills. The guide does not tell them to leave jobs out, to write about the change in their profile or to change the length of the CV.",
+          "evidence": "If you are changing career, put a section headed 'Key skills' before your work history"
+        },
+        {
+          "n": 7,
+          "prompt": "What does the guide say about references?",
+          "choices": [
+            "Applicants should name two referees at the end of the CV.",
+            "Applicants should state that references can be provided.",
+            "It is unnecessary to mention them on a CV.",
+            "Careers advisers can give a reference if needed."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The guide says there is no need to write 'references available on request', because employers will assume this. So references do not need to be mentioned at all. Option B is the very phrase the guide tells you to leave out, and the text never asks for referees' names.",
+          "evidence": "You do not need to write 'references available on request': employers will assume this."
+        },
+        {
+          "n": 8,
+          "prompt": "What is true about working from home in this job?",
+          "choices": [
+            "It is possible for part of the week once training is over.",
+            "It is allowed from the first day of employment.",
+            "It is required on at least three days a week.",
+            "Staff must supply their own laptop and headset."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "After the three-week training course, staff 'can spend up to three of your four working days at home'. That is only part of the week and only after training, so B and C are wrong, and D is wrong because the company provides the laptop and headset.",
+          "evidence": "After that, you can spend up to three of your four working days at home"
+        },
+        {
+          "n": 9,
+          "prompt": "What does the advert say about applicants' previous experience?",
+          "choices": [
+            "Experience in the energy industry is essential.",
+            "Only experience in shops or hotels is relevant.",
+            "Applicants must have answered customer emails before.",
+            "Experience of any job that involves customers will help."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The advert says 'experience in any role that involves serving customers' will be useful. Energy industry experience is not needed, so A is wrong; shops and hotels are only examples, so B is wrong; and emails are mentioned only as a reason for needing clear written English, so C is wrong.",
+          "evidence": "experience in any role that involves serving customers, for example in a shop, a hotel or a care home, will be useful"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the second text for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "flow",
+        "title": "Applying to Greywell Home Energy",
+        "steps": [
+          "Send a CV and a covering letter, no longer than one [[10]], through the company website.",
+          "In the letter, say which working [[11]] you would like and give an example of helping someone to solve a problem.",
+          "If shortlisted, have an interview by [[12]], which lasts around 20 minutes.",
+          "At an assessment morning, do a role-play call and write a reply to a customer's [[13]].",
+          "Wait for a decision, usually within a week; any offer depends on two satisfactory references."
+        ]
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "page"
+          ],
+          "explanation": "Applicants attach 'a covering letter that fits on a single page'. 'No longer than one page' paraphrases 'fits on a single page'. Do not confuse this with the CV guide in the first text, which talks about sides of A4.",
+          "evidence": "a covering letter that fits on a single page"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "pattern"
+          ],
+          "explanation": "The letter must 'tell us which working pattern you would prefer'. The advert describes a morning pattern and an afternoon pattern, and applicants choose between them.",
+          "evidence": "tell us which working pattern you would prefer"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "telephone"
+          ],
+          "explanation": "Shortlisted applicants have 'a telephone interview lasting about 20 minutes'. An interview by telephone is the same thing. The role-play call happens later, at the assessment morning.",
+          "evidence": "we will contact you to arrange a telephone interview lasting about 20 minutes"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "email",
+            "e-mail"
+          ],
+          "explanation": "At the assessment morning, candidates 'write a reply to a customer's email'. The role-play call is spoken, so the written task is the email reply.",
+          "evidence": "write a reply to a customer's email"
+        }
+      ]
+    }
+  ]
+}

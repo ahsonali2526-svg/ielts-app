@@ -1,0 +1,207 @@
+{
+  "kind": "reading",
+  "id": "gt-t14-s1",
+  "module": "general",
+  "test": 14,
+  "part": 1,
+  "title": "Rail passes, an island ferry and a connecting coach",
+  "blurb": "Compare five rail passes and discounts, then find the rules for an island car ferry and the coach that meets it.",
+  "topic": "transport",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Marrowdale Rail: Choosing the Right Pass",
+      "format": "advert",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Day Ranger. Adults £26, children aged 5-15 £13. Enjoy unlimited travel on all Marrowdale Rail trains for one day. The Ranger is valid after 9.30 am from Monday to Friday, and all day at weekends and on public holidays. Buy it from any staffed ticket office or ticket machine. If you start your journey at a station that has neither, you can buy a Ranger from the conductor once you are on the train, without paying any extra charge."
+        },
+        {
+          "label": "B",
+          "text": "Three-in-Seven Rover. £62. Travel at any time of day on any three days within a period of seven days in a row. On each day you choose to travel, write the date in one of the three boxes on the back of the Rover before you get on your first train. Dates must be written in ink: a box completed in pencil, or a date that has been crossed out and changed, makes the whole Rover invalid. Please look after your Rover carefully, as a lost or stolen pass cannot be replaced."
+        },
+        {
+          "label": "C",
+          "text": "Two Together Card. £30 a year. Two named adults can save a third on off-peak fares when they make the same journey together. Both names are printed on the card, and both people must be present for the discount to apply, so neither cardholder can use it on their own. Like the Day Ranger, the card cannot be used before 9.30 am on weekdays. You may be asked to show proof of identity when your ticket is checked."
+        },
+        {
+          "label": "D",
+          "text": "Coast and Valley Explorer. £44. Valid on any two days in a row, this pass covers all Marrowdale Rail trains west of Fenwick Junction, together with Seaways bus routes 40 and 41, which follow the coast road and stop at several villages that have no railway station. Explorer holders also receive 25% off tickets for the Kelda Valley Steam Railway. The pass is on sale only between the last weekend in May and the end of September."
+        },
+        {
+          "label": "E",
+          "text": "Young Person's Railcard. £35 a year. If you are aged 16-25, or a full-time student of any age, you can save a third on most standard fares. Apply online and upload a recent passport-style photograph, which will be printed on your card. Please note that a minimum fare of £12 applies to journeys starting before 10.00 am on weekdays."
+        }
+      ]
+    },
+    {
+      "title": "Tarran Ferries: Port Callan to Lunsay",
+      "format": "notice",
+      "paragraphs": [
+        {
+          "label": "F",
+          "text": "Tarran Ferries runs the only car ferry between Port Callan on the mainland and the island of Lunsay. The crossing takes 55 minutes. From April to October there are five return sailings every day. From November to March there are three return sailings a day, from Monday to Saturday only."
+        },
+        {
+          "label": "G",
+          "text": "Cars, vans and motorbikes must be booked in advance, either online or by phone, and vehicle space on summer sailings often sells out several weeks ahead. Foot passengers and cyclists do not need to book: simply buy a ticket at the terminal kiosk or from the purser once you are on board. Bicycles are carried free of charge."
+        },
+        {
+          "label": "H",
+          "text": "Drivers must check in at the vehicle lanes at least 30 minutes before departure. If you arrive after this time, your space may be given to a vehicle on the waiting list, and you will be offered a later sailing if there is room. Foot passengers should be at the terminal 15 minutes before departure. Passengers are not allowed to stay in their vehicles during the crossing."
+        },
+        {
+          "label": "I",
+          "text": "Dogs are welcome on the open deck and in the pet lounge, but only assistance dogs are allowed in the café and the main passenger lounge. In strong winds, sailings may be cancelled at short notice. If this happens, we will send a text message to every driver with a booking and post updates on our website. You may then either move your booking to another sailing at no extra cost or ask for a full refund."
+        }
+      ]
+    },
+    {
+      "title": "Northway Coaches: X9 Hallbridge to Port Callan Ferry Terminal",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "label": "J",
+          "text": "The X9 runs between Hallbridge bus station and the Port Callan ferry terminal, and every departure is timed to connect with a sailing to or from Lunsay. The journey takes about 1 hour 20 minutes. A single ticket costs £11 and a return costs £18; return tickets are valid for one month. Marrowdale Rail passes and railcards cannot be used on this service. You can buy tickets in advance on the Northway app, or from the driver, who accepts contactless payment only. If a ferry arrives late, the coach will wait for up to 30 minutes before leaving for Hallbridge."
+        },
+        {
+          "label": "K",
+          "text": "Each passenger may bring one large suitcase, which the driver will put in the hold, and one small bag to keep with them during the journey. There is room for two bicycles on a rack at the back of the coach; these spaces must be reserved on the app at least 24 hours before you travel. Each coach has one space for a wheelchair user, and we recommend calling our customer team before your journey so that we can make sure it is free."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "Look at the five passes and railcards, A-E, in the first text. Which pass or railcard mentions the following information? Choose the correct letter, A-E. You may use any letter more than once.",
+      "optionsTitle": "List of Passes and Railcards",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Day Ranger" },
+        { "key": "B", "text": "Three-in-Seven Rover" },
+        { "key": "C", "text": "Two Together Card" },
+        { "key": "D", "text": "Coast and Valley Explorer" },
+        { "key": "E", "text": "Young Person's Railcard" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a picture of the holder appears on it",
+          "answer": ["E"],
+          "explanation": "For the Young Person's Railcard you upload a photograph, 'which will be printed on your card'. The Two Together Card is the trap: you may have to show proof of identity, but no photo appears on the card itself.",
+          "evidence": "upload a recent passport-style photograph, which will be printed on your card"
+        },
+        {
+          "n": 2,
+          "prompt": "a rule about what you must use to fill it in",
+          "answer": ["B"],
+          "explanation": "On the Rover, 'Dates must be written in ink', and a box completed in pencil makes the pass invalid. 'Use to fill it in' refers to the pen or pencil. No other pass asks the holder to write anything.",
+          "evidence": "Dates must be written in ink: a box completed in pencil, or a date that has been crossed out and changed, makes the whole Rover invalid."
+        },
+        {
+          "n": 3,
+          "prompt": "travel to places that cannot be reached by train",
+          "answer": ["D"],
+          "explanation": "The Explorer includes two bus routes that 'stop at several villages that have no railway station'. The Day Ranger covers all Marrowdale Rail trains, but it does not include any buses.",
+          "evidence": "Seaways bus routes 40 and 41, which follow the coast road and stop at several villages that have no railway station"
+        },
+        {
+          "n": 4,
+          "prompt": "a discount that cannot be used by a person travelling alone",
+          "answer": ["C"],
+          "explanation": "On the Two Together Card, 'both people must be present for the discount to apply, so neither cardholder can use it on their own'. 'On their own' is paraphrased by 'travelling alone'.",
+          "evidence": "both people must be present for the discount to apply, so neither cardholder can use it on their own"
+        },
+        {
+          "n": 5,
+          "prompt": "the possibility of buying it after boarding a train",
+          "answer": ["A"],
+          "explanation": "If your station has no ticket office or machine, 'you can buy a Ranger from the conductor once you are on the train'. 'After boarding' paraphrases 'once you are on the train'. The Railcard is bought online, not on the train.",
+          "evidence": "you can buy a Ranger from the conductor once you are on the train, without paying any extra charge"
+        },
+        {
+          "n": 6,
+          "prompt": "a warning that a lost pass will not be replaced",
+          "answer": ["B"],
+          "explanation": "The Rover text ends: 'a lost or stolen pass cannot be replaced'. None of the other passes says anything about losing it.",
+          "evidence": "a lost or stolen pass cannot be replaced"
+        },
+        {
+          "n": 7,
+          "prompt": "a limit on the time of year when it can be bought",
+          "answer": ["D"],
+          "explanation": "The Explorer 'is on sale only between the last weekend in May and the end of September'. The other passes have time limits on the time of day (9.30 am, 10.00 am), not on the time of year.",
+          "evidence": "The pass is on sale only between the last weekend in May and the end of September."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text, the ferry information? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "The ferry to Lunsay sails on every day of the week throughout the year.",
+          "answer": ["FALSE"],
+          "explanation": "From November to March the ferry sails 'from Monday to Saturday only', so there are no Sunday sailings for five months of the year. The statement is contradicted.",
+          "evidence": "From November to March there are three return sailings a day, from Monday to Saturday only."
+        },
+        {
+          "n": 9,
+          "prompt": "Vehicle bookings for summer sailings can be made up to a year in advance.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph G says that summer vehicle space 'often sells out several weeks ahead', but it never says how far in advance bookings can be made, so there is no information about a year."
+        },
+        {
+          "n": 10,
+          "prompt": "Foot passengers are able to pay for the crossing after they have boarded the ferry.",
+          "answer": ["TRUE"],
+          "explanation": "Foot passengers can buy a ticket at the kiosk 'or from the purser once you are on board'. 'After they have boarded' paraphrases 'once you are on board'.",
+          "evidence": "simply buy a ticket at the terminal kiosk or from the purser once you are on board"
+        },
+        {
+          "n": 11,
+          "prompt": "Drivers whose sailing is cancelled must travel on the next ferry with space.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph I gives drivers a choice: they may 'either move your booking to another sailing at no extra cost or ask for a full refund'. They do not have to take the next ferry, so the statement contradicts the text.",
+          "evidence": "You may then either move your booking to another sailing at no extra cost or ask for a full refund."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the third text, the coach information, for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Taking the X9 coach",
+        "text": "# Tickets\n- Paying the driver: [[12]] only, no cash\n- If the ferry is late, the coach waits a maximum of [[13]]\n# Luggage\n- Large suitcases are carried in the [[14]]\n- Bicycle spaces: reserve on the app at least 24 hours ahead"
+      },
+      "items": [
+        {
+          "n": 12,
+          "answer": ["contactless", "contactless payment"],
+          "explanation": "Paragraph J says the driver 'accepts contactless payment only'. 'App' is wrong here: the app is for buying in advance, not for paying the driver.",
+          "evidence": "or from the driver, who accepts contactless payment only"
+        },
+        {
+          "n": 13,
+          "answer": ["30 minutes", "thirty minutes"],
+          "explanation": "If a ferry arrives late, 'the coach will wait for up to 30 minutes'. 'A maximum of' paraphrases 'up to'. Do not confuse this with the 1 hour 20 minutes the journey takes.",
+          "evidence": "If a ferry arrives late, the coach will wait for up to 30 minutes before leaving for Hallbridge."
+        },
+        {
+          "n": 14,
+          "answer": ["hold"],
+          "explanation": "Paragraph K says a large suitcase is one 'which the driver will put in the hold'. The rack at the back of the coach is for bicycles, not suitcases.",
+          "evidence": "one large suitcase, which the driver will put in the hold"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "kind": "listening",
+  "id": "ls-t19-p4",
+  "test": 19,
+  "part": 4,
+  "title": "Shadows, water and fire: telling the time before clocks",
+  "blurb": "A lecture on how people measured time before mechanical clocks, from Egyptian sundials and star-watching to water clocks, candles, incense and the sandglass.",
+  "topic": "history",
+  "scenario": "You will hear part of a lecture in a history of science course about how people measured time before mechanical clocks were invented.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Alison Parry",
+      "role": "Lecturer in the history of science",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, everyone. Today we're going back to a time before anyone had a clock on the wall, to look at how people measured the passing of the day. Mechanical clocks only appeared in Europe towards the end of the thirteenth century, but people had been dividing up their days for thousands of years before that, using shadows, water, fire and, eventually, sand."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's begin with the sun. Some of the earliest known sundials and shadow clocks come from Egypt, from around fifteen hundred BC. The Egyptians divided the daylight into twelve hours, but these weren't hours as we know them. Because the period of daylight is longer in summer than in winter, an Egyptian hour in summer was considerably longer than one in winter. Historians call these seasonal hours."
+    },
+    {
+      "speaker": "A",
+      "text": "A sundial is simple and cheap, but its weakness is obvious. It's useless at night, and on an overcast day, when there's no shadow to read, it can't tell you anything at all."
+    },
+    {
+      "speaker": "A",
+      "text": "So how did the Egyptians manage at night? Their priests needed to know the hour for certain rituals, and they relied on the sky. They divided the night into twelve hours as well, and they kept track of them by watching particular groups of stars rise above the eastern horizon, one after another, as the night went on."
+    },
+    {
+      "speaker": "A",
+      "text": "But there was another answer to the problem of night and cloud, and that was the water clock. The oldest one that survives today was found at the temple of Karnak, in Egypt, and it dates from about fourteen hundred BC. It's a stone vessel, carved out of alabaster, with a tiny hole near the bottom. You filled it with water, and as the water slowly dripped out, you read the time from marks on the inside."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, there's a clever detail here. As the water level in a vessel drops, there's less pressure pushing the water out through the hole, so it trickles out more and more slowly. The Karnak clock has sides that slope outwards towards the top, and most historians believe this shape was chosen to make up for that slowing down, so that the level inside would fall at a more even rate."
+    },
+    {
+      "speaker": "A",
+      "text": "The Greeks took up the water clock with enthusiasm. In fact, the Greek word for it, clepsydra, literally means 'water thief'. One of its best-known uses was in the law courts of Athens, where it was used to limit speeches. Each side was given a set amount of water, and when it had all run out, the speaker had to stop talking, which is a rule some of my colleagues might like to see in staff meetings."
+    },
+    {
+      "speaker": "A",
+      "text": "The most important improvement came from an engineer called Ctesibius, who worked in Alexandria in the third century BC. In his design, water flowed into a container at a steady rate, rather than out of it. Resting on the water was a float, and as the water rose, the float went up with it, lifting a pointer that showed the hour on a scale. Ancient descriptions of his clocks even mention moving figures and sound effects."
+    },
+    {
+      "speaker": "A",
+      "text": "Water clocks remained in use for many centuries, including in the monasteries of medieval Europe, where monks needed to know when to gather for prayers during the night. They did have one serious drawback in northern Europe, though. In a cold monastery in winter, the water could simply freeze."
+    },
+    {
+      "speaker": "A",
+      "text": "That brings us to fire. Burning something at a steady rate is another way of measuring time, and candles were widely used for this. One well-known example comes from England in the ninth century. According to Asser, the biographer of King Alfred the Great, the king had six candles made which together lasted for twenty-four hours, each one marked off in inches."
+    },
+    {
+      "speaker": "A",
+      "text": "Alfred soon found that draughts blowing through doors and windows made the candles burn unevenly, so he had a lantern made of wood, with windows of horn scraped so thin that the light could shine through. It's a nice illustration of the fact that a timekeeper is only as good as the conditions it's kept in."
+    },
+    {
+      "speaker": "A",
+      "text": "In China, and later in Japan, people used incense in a similar way. Incense burns slowly and evenly, so a trail of incense powder laid along a carefully designed path could measure several hours. Some versions even worked as an alarm. Threads were stretched across the trail, with a small metal ball tied to each end."
+    },
+    {
+      "speaker": "A",
+      "text": "When the glowing incense reached a thread, it burnt through it, and the balls dropped onto a metal plate below with a loud clatter. So you could, in effect, set it to wake you up."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, the sandglass, or hourglass. Interestingly, this isn't an ancient invention at all. The first clear evidence for it in Europe is a painting made in Siena, in Italy, in thirteen thirty-eight, which is roughly the same period as the first mechanical clocks."
+    },
+    {
+      "speaker": "A",
+      "text": "So why did it survive alongside them? The answer is the sea. A sandglass isn't affected by the rolling of a ship or by the cold, and early mechanical clocks were hopeless on board. Sailors used small sandglasses together with a rope that had knots tied in it at regular intervals."
+    },
+    {
+      "speaker": "A",
+      "text": "They threw a piece of wood attached to the rope over the side and counted how many knots ran out before the sand ran through. That told them the ship's speed, and it's why a ship's speed is still measured in knots today."
+    },
+    {
+      "speaker": "A",
+      "text": "Next week, we'll look at the mechanical clock itself, and why the monasteries I mentioned earlier played such an important part in its development."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Timekeeping before mechanical clocks",
+        "text": "# Telling the time by day and by night (Egypt)\n- Sundials and shadow clocks from c. 1500 BC\n- Daylight split into twelve 'seasonal' hours, longer in summer\n- Sundials gave no reading in darkness or under [[1]] skies\n- At night, priests judged the hour by the appearance of certain [[2]] in the east\n# Water clocks\n- Earliest surviving example (Karnak, c. 1400 BC) is made of [[3]]\n- Its outward-sloping sides compensated for the loss of [[4]] as the water level fell\n- Athens: courts used it to control the length of [[5]]\n- Ctesibius (Alexandria): water flowed in, and a rising [[6]] moved a pointer\n- Medieval monasteries: in cold weather the water might [[7]]\n# Fire\n- King Alfred: marked candles inside a lantern with thin panels of [[8]] to keep out draughts\n- China and Japan: incense alarms; when the fire reached one of the [[9]] laid across the incense, metal balls fell noisily\n# Sandglass\n- First clear evidence in Europe: a painting from 1338\n- At sea, used with a knotted rope to work out a ship's [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "overcast"
+          ],
+          "explanation": "A sundial is 'useless at night', and 'on an overcast day' there is no shadow to read. 'In darkness' paraphrases 'at night', and the gap needs the word for a cloudy sky: overcast.",
+          "evidence": "It's useless at night, and on an overcast day, when there's no shadow to read, it can't tell you anything at all."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "stars"
+          ],
+          "explanation": "The priests tracked the night hours 'by watching particular groups of stars rise above the eastern horizon'. 'The appearance of certain ... in the east' paraphrases this.",
+          "evidence": "by watching particular groups of stars rise above the eastern horizon"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "alabaster"
+          ],
+          "explanation": "The Karnak water clock, the oldest that survives, is a stone vessel 'carved out of alabaster'. 'Made of' paraphrases 'carved out of'.",
+          "evidence": "It's a stone vessel, carved out of alabaster, with a tiny hole near the bottom."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "pressure"
+          ],
+          "explanation": "As the level drops, 'there's less pressure pushing the water out', so it flows more slowly. The sloping sides 'make up for that slowing down', so they compensate for the loss of pressure. 'Level' does not fit: the level is already in the notes, and it is the pressure that is lost.",
+          "evidence": "there's less pressure pushing the water out through the hole"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "speeches"
+          ],
+          "explanation": "In the Athenian law courts the water clock 'was used to limit speeches': when the water ran out, the speaker had to stop. 'Control the length of' paraphrases 'limit'. 'Speakers' does not fit: it is the speeches that have a length, and the notes need what was limited.",
+          "evidence": "where it was used to limit speeches"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "float"
+          ],
+          "explanation": "In Ctesibius's design, water flowed in and a float went up with it, 'lifting a pointer'. A pointer is mentioned too, but it is already in the notes; the rising object is the float.",
+          "evidence": "Resting on the water was a float, and as the water rose, the float went up with it, lifting a pointer"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "freeze"
+          ],
+          "explanation": "The 'serious drawback' in northern Europe was that 'in a cold monastery in winter, the water could simply freeze'. 'Might' needs the base form, freeze.",
+          "evidence": "In a cold monastery in winter, the water could simply freeze."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "horn"
+          ],
+          "explanation": "Draughts made Alfred's candles burn unevenly, so the lantern had 'windows of horn scraped so thin that the light could shine through'. The frame was wood, but the thin panels were horn.",
+          "evidence": "with windows of horn scraped so thin that the light could shine through"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "threads"
+          ],
+          "explanation": "'Threads were stretched across the trail', and when the incense 'burnt through' one, the metal balls dropped onto a plate. 'Laid across the incense' paraphrases 'stretched across the trail', and 'one of the' shows that the plural form is needed.",
+          "evidence": "Threads were stretched across the trail, with a small metal ball tied to each end."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "speed"
+          ],
+          "explanation": "Sailors counted the knots that ran out while the sand ran through, and 'That told them the ship's speed'. Knots are the trap: they are on the rope, and 'knotted rope' is already in the notes.",
+          "evidence": "That told them the ship's speed"
+        }
+      ]
+    }
+  ]
+}

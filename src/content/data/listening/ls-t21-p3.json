@@ -1,0 +1,336 @@
+{
+  "kind": "listening",
+  "id": "ls-t21-p3",
+  "test": 21,
+  "part": 3,
+  "title": "Planning a field trip to an eroding coastline",
+  "blurb": "Two geography students choose a stretch of coast for their erosion field trip, sort out travel and safety, and agree what each of their data-collection methods is for.",
+  "topic": "environment",
+  "scenario": "You will hear two geography students, Amira and Jonah, planning a field trip to study coastal erosion.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Amira",
+      "role": "Second-year geography student",
+      "gender": "female",
+      "accent": "new-zealand"
+    },
+    {
+      "id": "B",
+      "name": "Jonah",
+      "role": "Second-year geography student",
+      "gender": "male",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Right, Jonah, our field trip plan has to be with Dr Lindqvist by Friday, so we'd better make some decisions today. Shall we start with the site?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure. I know you liked the idea of Durnley Cliffs. They're spectacular, and they're losing something like a metre a year."
+    },
+    {
+      "speaker": "A",
+      "text": "I did, but have you seen the council website? After the rockfall in January, the whole beach below the cliffs has been closed to the public. So that's out."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a shame. What about the town beach at Kelmouth, then? It's the easiest to get to, and it's got a sea wall, so we could look at the defences."
+    },
+    {
+      "speaker": "A",
+      "text": "We could, but Ellie's group is already doing Kelmouth, and Dr Lindqvist said she didn't want two reports on the same beach. Which leaves Polgate Bay."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm actually quite keen on Polgate. It's not the most dramatic place, and it's further away than Kelmouth. But the council has recorded the position of the cliff edge there every year since 2008, and it's all online. So we'd be able to set our own measurements against a long run of earlier ones."
+    },
+    {
+      "speaker": "A",
+      "text": "That's exactly what sold it to me, too. OK, Polgate it is. Now, how are we getting there? Did you ask about the department minibus?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did, and it's booked for the whole of that week by the first-years. I also looked at hiring a car, but neither of us is old enough for the hire companies."
+    },
+    {
+      "speaker": "A",
+      "text": "My cousin offered to drive us, but only at the weekend, and we have to go midweek because of the tides."
+    },
+    {
+      "speaker": "B",
+      "text": "Then it'll have to be public transport. There's a train that gets into Polgate at 8:40, and a bus from the station that stops right at the top of the beach path. We'd be on the sand well before half past nine."
+    },
+    {
+      "speaker": "A",
+      "text": "Fine, the train and then the bus. Next, safety. We have to include a risk assessment in the plan. You were worried about the tide, weren't you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, yes. You hear about people getting cut off all the time."
+    },
+    {
+      "speaker": "A",
+      "text": "Not at Polgate, though. The beach is wide, and there are steps up the cliff at both ends. Low tide that day is at 11:30, so if we start at 9:30 and stop at 1:30, we'll have two hours either side of it."
+    },
+    {
+      "speaker": "B",
+      "text": "And what about falling rocks? We'll be working right under the cliff."
+    },
+    {
+      "speaker": "A",
+      "text": "That's why we'll wear hard hats and stay five metres back from the foot of the cliff. No, what really worries me is something Ellie told me. After heavy rain, the clay at the bottom of the cliff turns into deep, sticky mud. Someone in her year sank in up to the knees and had to be pulled out."
+    },
+    {
+      "speaker": "B",
+      "text": "Wow. So that's the thing to watch out for. We'll keep off the clay completely, especially if it's rained the day before."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. Now, what else needs doing before we go? I thought we might need permission to work on the beach."
+    },
+    {
+      "speaker": "B",
+      "text": "I looked into that. The beach is public land all the way along, so we don't need to ask anyone. But the council's figures on the website stop in 2020. Apparently the newer ones haven't been published, so I'll email their coastal team this week and ask if they'll send them to us."
+    },
+    {
+      "speaker": "A",
+      "text": "Good idea. What about the GPS units? I've never used one."
+    },
+    {
+      "speaker": "B",
+      "text": "Neither have I, but the technician says they're so simple that there's no point practising. He'll give us a quick demonstration when we pick them up."
+    },
+    {
+      "speaker": "A",
+      "text": "OK. One thing I definitely want to do is go through the old aerial photographs in the library's map room. There are some of Polgate from the 1940s. If we study them beforehand, we'll know which parts of the cliff have changed most, and where it's worth measuring."
+    },
+    {
+      "speaker": "B",
+      "text": "Definitely. Should we buy proper waterproofs, too?"
+    },
+    {
+      "speaker": "A",
+      "text": "No need. We've both still got the ones we bought for last year's trip. Right, the methods. Let's go through what each one is actually for, because Dr Lindqvist will ask. The main one is the cliff-top survey."
+    },
+    {
+      "speaker": "B",
+      "text": "The council has a row of metal posts set into the ground along the top of the cliff. We run a tape from each post to the edge, and compare the distance with their figures. That tells us how far the edge has crept back since their last survey. And before you ask, anyone's allowed to measure from the posts."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Then the beach profiles, with the ranging poles and the clinometer."
+    },
+    {
+      "speaker": "B",
+      "text": "Those take ages, though. Could we just do them if there's time at the end?"
+    },
+    {
+      "speaker": "A",
+      "text": "I don't think we can leave them out. The beach is the cliff's first line of defence. Where it's wide and gently sloping, the waves lose their energy before they reach the cliff. Where it's narrow and steep, they hit the cliff much harder. So the profiles show us how well the beach is shielding each section."
+    },
+    {
+      "speaker": "B",
+      "text": "Fair point. Then there's the pebble survey. I could do that on my own while you're on the cliff top."
+    },
+    {
+      "speaker": "A",
+      "text": "It really needs two of us, one measuring and one writing things down. But it's worth it. If the pebbles get smaller and rounder as you go east along the bay, that tells us material is being carried east by the waves."
+    },
+    {
+      "speaker": "B",
+      "text": "And then the drone. The department's happy to lend it to us, and we don't need any special permission, because Polgate's nowhere near an airport. The catch is that it can't be flown in strong winds, so whether we use it at all will come down to the forecast on the day."
+    },
+    {
+      "speaker": "A",
+      "text": "Fingers crossed, then. And last, the field sketch. Dr Lindqvist said photographs are fine on their own, so I'd say we only do a sketch if we've got some time to spare before we leave."
+    },
+    {
+      "speaker": "B",
+      "text": "Agreed. I'll start writing it all up tonight."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why do the students choose Polgate Bay?",
+          "choices": [
+            "It is the easiest site for them to reach.",
+            "Earlier measurements of the cliff are available.",
+            "The cliffs there are eroding the fastest."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The council has recorded the cliff edge at Polgate every year since 2008, so the students can compare their measurements with 'a long run of earlier ones', and Amira says this is 'exactly what sold it'. Kelmouth is the easiest to reach, and the fast-eroding Durnley Cliffs are closed.",
+          "evidence": "So we'd be able to set our own measurements against a long run of earlier ones."
+        },
+        {
+          "n": 2,
+          "prompt": "How will the students travel to the site?",
+          "choices": [
+            "in the department minibus",
+            "in a relative's car",
+            "by train and bus"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The minibus is booked by the first-years, and Amira's cousin can only drive at the weekend, but they must go midweek. They agree on public transport: 'the train and then the bus'.",
+          "evidence": "Fine, the train and then the bus."
+        },
+        {
+          "n": 3,
+          "prompt": "According to Amira, what is the main danger at Polgate Bay?",
+          "choices": [
+            "getting stuck in soft ground",
+            "being cut off by the tide",
+            "being hit by falling rocks"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Amira says the tide is not a problem at Polgate, and hard hats and keeping back from the cliff deal with falling rocks. What 'really worries' her is the clay turning into deep mud that people can sink into.",
+          "evidence": "After heavy rain, the clay at the bottom of the cliff turns into deep, sticky mud."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO things will the students do before the trip?",
+      "options": [
+        {
+          "key": "A",
+          "text": "get permission to work on the beach"
+        },
+        {
+          "key": "B",
+          "text": "ask the council for its most recent data"
+        },
+        {
+          "key": "C",
+          "text": "practise using the GPS equipment"
+        },
+        {
+          "key": "D",
+          "text": "examine old photographs taken from the air"
+        },
+        {
+          "key": "E",
+          "text": "buy waterproof clothing"
+        }
+      ],
+      "items": [
+        {
+          "n": 4,
+          "answer": [
+            "B"
+          ],
+          "explanation": "The council's online figures stop in 2020, so Jonah will email its coastal team to ask for the newer ones. Permission (A) is not needed because the beach is public land.",
+          "evidence": "so I'll email their coastal team this week and ask if they'll send them to us"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Amira 'definitely' wants to study the aerial photographs from the 1940s beforehand, and Jonah agrees. The GPS units are too simple to need practice (C), and they already own waterproofs (E).",
+          "evidence": "One thing I definitely want to do is go through the old aerial photographs in the library's map room."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching",
+      "instructions": "What do the students say about each method? Choose FIVE answers from the box and write the correct letter, A-G, next to each method.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "It will show how far the cliff has retreated."
+        },
+        {
+          "key": "B",
+          "text": "It will show how well the cliff is protected from the sea."
+        },
+        {
+          "key": "C",
+          "text": "It will show which way material moves along the coast."
+        },
+        {
+          "key": "D",
+          "text": "It depends on the weather conditions."
+        },
+        {
+          "key": "E",
+          "text": "It will only be done if there is enough time."
+        },
+        {
+          "key": "F",
+          "text": "It needs official permission."
+        },
+        {
+          "key": "G",
+          "text": "One student can do it alone."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Cliff-top survey",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Measuring from the posts to the edge 'tells us how far the edge has crept back', which is how far the cliff has retreated. F is wrong because anyone is allowed to measure from the posts.",
+          "evidence": "That tells us how far the edge has crept back since their last survey."
+        },
+        {
+          "n": 7,
+          "prompt": "Beach profiles",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Jonah suggests doing them only if there is time, but Amira refuses: the beach is 'the cliff's first line of defence', and the profiles show how well it shields each section. So E is the trap.",
+          "evidence": "So the profiles show us how well the beach is shielding each section."
+        },
+        {
+          "n": 8,
+          "prompt": "Pebble survey",
+          "answer": [
+            "C"
+          ],
+          "explanation": "If the pebbles get smaller and rounder going east, material is 'being carried east by the waves', so the survey shows the direction of movement. Jonah offers to do it alone, but Amira says it needs two people, so G is wrong.",
+          "evidence": "that tells us material is being carried east by the waves"
+        },
+        {
+          "n": 9,
+          "prompt": "Drone photographs",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The drone cannot be flown in strong winds, so using it 'will come down to the forecast on the day'. No special permission is needed, so F is wrong.",
+          "evidence": "so whether we use it at all will come down to the forecast on the day"
+        },
+        {
+          "n": 10,
+          "prompt": "Field sketch",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Photographs are enough on their own, so Amira suggests a sketch only 'if we've got some time to spare', which means only if there is enough time.",
+          "evidence": "I'd say we only do a sketch if we've got some time to spare before we leave"
+        }
+      ]
+    }
+  ]
+}

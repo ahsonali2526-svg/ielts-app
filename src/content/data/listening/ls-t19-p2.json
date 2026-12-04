@@ -1,0 +1,239 @@
+{
+  "kind": "listening",
+  "id": "ls-t19-p2",
+  "test": 19,
+  "part": 2,
+  "title": "Volunteering at Thornbeck Water Nature Reserve",
+  "blurb": "The volunteer coordinator at a lakeside nature reserve tells newcomers how the reserve began, what this year's priority is and what each of the volunteer teams does.",
+  "topic": "nature",
+  "scenario": "You will hear the volunteer coordinator at a nature reserve talking to a group of people who are interested in becoming volunteers.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Fergal Quinn",
+      "role": "Volunteer coordinator at Thornbeck Water Nature Reserve",
+      "gender": "male",
+      "accent": "irish"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone, and thanks for coming out on such a grey day. My name's Fergal, and I coordinate the volunteers here at Thornbeck Water. I'm going to tell you a little about the reserve, then explain what volunteering involves, and finally I'll go through the different teams you could join. There'll be tea and biscuits in the visitor centre afterwards, so you can ask me anything then."
+    },
+    {
+      "speaker": "A",
+      "text": "First, a bit of background. Most visitors assume the lakes here are natural, and some people have heard a story that the river was dammed at some point to supply the town with water. Neither is true, I'm afraid. Until the late nineteen-eighties, this whole site was a gravel quarry, and before that it was farmland. The fields did flood after heavy rain, but the water always drained away again."
+    },
+    {
+      "speaker": "A",
+      "text": "When the digging stopped, the deep pits it left behind gradually filled up with groundwater, and that's how the lakes came about. Nature moved in remarkably quickly, and the reserve was officially opened about ten years later."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, what will you actually be doing? Over the last couple of years we've done some exciting building work. Thanks to a grant, we finished a new bird hide on the east lake last autumn, and if you haven't been in it yet, it's well worth a look. A nature trail for families is something we'd love to create too, but realistically that won't happen until next year at the earliest."
+    },
+    {
+      "speaker": "A",
+      "text": "This year, the thing we really need your help with is a plant called Himalayan balsam. It's tall, with pink flowers, and it was originally brought to Britain as a garden plant. The trouble is that it spreads very quickly along riverbanks and crowds out our native plants. Pulling it up before it sets seed is our number one priority for the season."
+    },
+    {
+      "speaker": "A",
+      "text": "People often ask how much time they'll need to give. We don't expect you to come every week. Some of our volunteers do, and that's wonderful, but it's certainly not a requirement. When the programme started, we asked people to commit to two sessions a month, but we found that put a lot of people off. So now all we ask is that you come at least once a month."
+    },
+    {
+      "speaker": "A",
+      "text": "As for what to bring, we supply all the tools, and gloves as well, so please don't buy your own. Waterproof boots are useful, but if you haven't got any, we keep a cupboard of spare pairs in most sizes. The one thing we can't provide is food. The café is only open at weekends, and all our volunteer sessions are on weekdays, so do bring a packed lunch."
+    },
+    {
+      "speaker": "A",
+      "text": "And getting here. We used to pay volunteers' travel expenses, but sadly that had to stop last year when our funding was cut. What we've got instead is a minibus that picks people up outside the railway station at nine o'clock on volunteer days, and that's completely free. If you'd rather drive, please use the main visitor car park. The staff car park is tiny, and it's usually full by eight."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, let me tell you about the teams. Most people try two or three before they settle on one. Reed cutting is the first. We cut back part of the reed beds each year so they don't slowly turn into dry land. But we can only do it between September and February, because from March onwards birds are nesting in the reeds and we mustn't disturb them. I won't pretend it's easy work: it's wet, muddy and hard on the back."
+    },
+    {
+      "speaker": "A",
+      "text": "Then there's our bird survey, which happens once a month all year round. Please don't worry if you can't tell one duck from another. You'll always be paired with one of our experienced counters, and we lend out binoculars, so there's no need to buy any. The only catch is the timing. Birds are most active in the first hours of daylight, so in summer the survey starts early, at half past five in the morning. In winter it's later, of course, but it's still before most people have had breakfast."
+    },
+    {
+      "speaker": "A",
+      "text": "Our path team keeps the footpaths and boardwalks safe for visitors. It's always been a popular choice, and at the moment the team has more people than we have tools for, so I'm afraid we've had to close the list for now. I'll let you know as soon as places come up."
+    },
+    {
+      "speaker": "A",
+      "text": "The wildflower meadow team is a bit different. People imagine them out in the field all day, but most of their work happens in the potting shed: cleaning seeds, sowing them in trays and labelling the young plants. It's mostly done sitting at a bench, so if you've got a bad knee, or you'd simply rather not do any heavy lifting, this is the one for you."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, helping with school visits. Classes come to us on most weekdays, and volunteers help the teachers with pond dipping and hunting for insects. Because you'll be working with children, everyone has to complete a half-day course with us before they start, covering safety near water and how we look after young visitors. The next one runs on the fourteenth of March, and there are still places."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that's everything from me. If you'd like to sign up, there are forms on the table by the door, and you can tick the teams you're interested in. Now, let's go and get that tea."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "According to the speaker, how were the lakes on the reserve formed?",
+          "choices": [
+            "A river was dammed to supply a town with water.",
+            "Gravel was dug out and the pits filled with water.",
+            "Low-lying farmland was flooded by heavy rain."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Fergal says the lakes are not natural and the dam story is not true. The site was a gravel quarry, and the pits 'gradually filled up with groundwater'. The dam (A) is the story he rejects with 'Neither is true', and the farmland that flooded (C) always drained again, so it did not create the lakes.",
+          "evidence": "the deep pits it left behind gradually filled up with groundwater, and that's how the lakes came about"
+        },
+        {
+          "n": 2,
+          "prompt": "What is the main focus of the volunteers' work this year?",
+          "choices": [
+            "removing a plant that is spreading along the river",
+            "building a new bird hide",
+            "creating a nature trail for families"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The hide (B) was finished last autumn, and the trail (C) will not happen 'until next year at the earliest'. 'Our number one priority' this year is pulling up Himalayan balsam, which 'spreads very quickly along riverbanks'.",
+          "evidence": "Pulling it up before it sets seed is our number one priority for the season."
+        },
+        {
+          "n": 3,
+          "prompt": "How often are volunteers asked to come to the reserve?",
+          "choices": [
+            "at least once a week",
+            "at least twice a month",
+            "at least once a month"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Coming every week is 'certainly not a requirement', and the original request of two sessions a month was dropped because it put people off. Now volunteers come 'at least once a month'.",
+          "evidence": "So now all we ask is that you come at least once a month."
+        },
+        {
+          "n": 4,
+          "prompt": "What does the speaker ask volunteers to bring?",
+          "choices": [
+            "their own gloves",
+            "something to eat",
+            "waterproof boots"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Gloves are supplied and spare boots can be borrowed, but 'The one thing we can't provide is food', because the café is closed on volunteer days. So volunteers should bring a packed lunch.",
+          "evidence": "The one thing we can't provide is food."
+        },
+        {
+          "n": 5,
+          "prompt": "What does the speaker say about travelling to the reserve?",
+          "choices": [
+            "Volunteers can claim back their travel costs.",
+            "Volunteers may use the staff car park.",
+            "A free minibus runs from the station."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Travel expenses stopped last year (A), and drivers should use the visitor car park, not the staff one (B). Instead, a minibus picks people up at the railway station, and it is 'completely free'.",
+          "evidence": "What we've got instead is a minibus that picks people up outside the railway station at nine o'clock on volunteer days, and that's completely free."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What does the speaker say about each volunteer team? Choose FIVE answers from the box and write the correct letter, A-G, next to each team.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "Its work can only be done at certain times of the year."
+        },
+        {
+          "key": "B",
+          "text": "New members must attend a training session before starting."
+        },
+        {
+          "key": "C",
+          "text": "It suits people who want to avoid heavy work."
+        },
+        {
+          "key": "D",
+          "text": "Its work starts very early in the morning."
+        },
+        {
+          "key": "E",
+          "text": "It is not accepting new members at present."
+        },
+        {
+          "key": "F",
+          "text": "Its members usually work on their own."
+        },
+        {
+          "key": "G",
+          "text": "Members need to provide their own equipment."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Reed cutting",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Reeds can only be cut 'between September and February', because birds nest there from March. The work is 'hard on the back', so C does not fit.",
+          "evidence": "But we can only do it between September and February, because from March onwards birds are nesting in the reeds"
+        },
+        {
+          "n": 7,
+          "prompt": "Bird survey",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Birds are most active in the first hours of daylight, so in summer the survey 'starts early, at half past five in the morning'. It runs all year, volunteers are always paired with an expert (not F) and binoculars are lent (not G).",
+          "evidence": "so in summer the survey starts early, at half past five in the morning"
+        },
+        {
+          "n": 8,
+          "prompt": "Path team",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The path team has 'more people than we have tools for', so the list has been closed 'for now': it is not taking new members at present.",
+          "evidence": "so I'm afraid we've had to close the list for now"
+        },
+        {
+          "n": 9,
+          "prompt": "Wildflower meadow team",
+          "answer": [
+            "C"
+          ],
+          "explanation": "The work is 'mostly done sitting at a bench', and Fergal recommends it for anyone who would 'rather not do any heavy lifting'. People imagine field work all day, but most of it is in the potting shed.",
+          "evidence": "or you'd simply rather not do any heavy lifting, this is the one for you"
+        },
+        {
+          "n": 10,
+          "prompt": "School visits",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Because volunteers work with children, everyone must 'complete a half-day course with us before they start', which matches a training session before starting.",
+          "evidence": "everyone has to complete a half-day course with us before they start"
+        }
+      ]
+    }
+  ]
+}

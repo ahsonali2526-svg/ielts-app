@@ -11,7 +11,9 @@ import {
   ScrollText, Share2, Shirt, ShoppingBag, Smartphone, Smile, Sofa, Sparkles, Split, Sprout, Store, Sunrise, Telescope,
   TreePine, Trees, Tv, User, Users, UtensilsCrossed, Waves, Wrench, Film, CalendarCheck, CalendarDays, FlaskConical,
   Volume2, Meh, Candy, Scan, Library, Sandwich, Ticket, Handshake, Lightbulb, Star, Bot, Wallet, Watch, Rabbit,
-  CarFront, Scissors, Flower, Hammer, Tent, FishingHook, Bridge, Gavel, PlaneTakeoff,
+  CarFront, Scissors, Flower, Hammer, Tent, FishingHook, Bridge, Gavel, PlaneTakeoff, Crown, Umbrella, Pencil,
+  Headphones, ToyBrick, AlarmClock, Armchair, TreePalm, Shell, Sun, FerrisWheel, Tractor, Squirrel, Puzzle,
+  Flower2, BedSingle, Bird, CakeSlice, CloudMoon, BookA, NotebookPen,
   type LucideIcon,
 } from 'lucide-react';
 import { CUE_CATEGORIES, type CueCardEntry, type Part1Entry } from '@/content';
@@ -68,6 +70,15 @@ const LOOKS: Record<string, readonly [LucideIcon, TopicKey]> = {
   driving: [CarFront, 'transport'], hairstyles: [Scissors, 'lifestyle'], smells: [Flower, 'lifestyle'],
   'fixing-things': [Hammer, 'technology'], camping: [Tent, 'travel'], fishing: [FishingHook, 'nature'],
   bridges: [Bridge, 'cities'], rules: [Gavel, 'society'], flying: [PlaneTakeoff, 'travel'],
+  hats: [Crown, 'lifestyle'], umbrellas: [Umbrella, 'nature'], 'letters-and-postcards': [Mail, 'communication'],
+  'pens-and-stationery': [Pencil, 'education'], headphones: [Headphones, 'technology'], toys: [ToyBrick, 'family'],
+  'being-on-time': [AlarmClock, 'work'], 'making-plans': [CalendarCheck, 'lifestyle'], relaxing: [Armchair, 'health'],
+  islands: [TreePalm, 'travel'], beaches: [Shell, 'travel'], deserts: [Sun, 'environment'], cafes: [Coffee, 'food'],
+  'theme-parks': [FerrisWheel, 'lifestyle'], farms: [Tractor, 'environment'], gyms: [Dumbbell, 'health'],
+  'wild-animals': [Squirrel, 'nature'], puzzles: [Puzzle, 'psychology'],
+  flowers: [Flower2, 'nature'], napping: [BedSingle, 'health'], birds: [Bird, 'nature'], fireworks: [Sparkles, 'culture'],
+  'cakes-and-desserts': [CakeSlice, 'food'], dreams: [CloudMoon, 'psychology'], dictionaries: [BookA, 'language'],
+  't-shirts': [Shirt, 'lifestyle'], diaries: [NotebookPen, 'communication'],
 };
 
 /** Words in a topic name that point at a look, for ids the table does not know yet. */

@@ -1,0 +1,353 @@
+{
+  "kind": "listening",
+  "id": "ls-t19-p3",
+  "test": 19,
+  "part": 3,
+  "title": "Discussing a case study of a family bakery's growth",
+  "blurb": "Two business students work through a case study of a family bakery that grew from one shop into a small chain, deciding what went wrong, what each change achieved and what to recommend.",
+  "topic": "business",
+  "scenario": "You will hear two business students, Hana and Tobias, discussing a case study about a family bakery for an assignment.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Hana",
+      "role": "Business studies student",
+      "gender": "female",
+      "accent": "new-zealand"
+    },
+    {
+      "id": "B",
+      "name": "Tobias",
+      "role": "Business studies student",
+      "gender": "male",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "So, Tobias, have you finished reading the Dallow's Bakery case? I thought we could sort out the main points for our report today."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I read it twice, actually. It's a good one. I liked the fact that it's a real small business, not some giant company we'll never work for."
+    },
+    {
+      "speaker": "A",
+      "text": "Me too. So let's start with why they expanded in the first place. For twenty-five years it was just Rosa and Piet with one shop in the town centre. What changed?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I assumed it was their daughter, Lena. She'd just come back from university with a business degree, so I thought she'd pushed them into it."
+    },
+    {
+      "speaker": "A",
+      "text": "That's what I thought at first, but if you read it closely, Lena was actually against the idea to begin with. She thought it was too risky."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, right. So was it the supermarket? A big one opened on the edge of town around the same time, didn't it?"
+    },
+    {
+      "speaker": "A",
+      "text": "It did, but the case says their sales hardly changed. No, the turning point was when a regional hotel group got in touch and asked if Dallow's could supply bread to all six of its hotels. That's what got them thinking bigger."
+    },
+    {
+      "speaker": "B",
+      "text": "Of course. And that's where the trouble started. I'd underlined the bit about the bread. Weren't there complaints that it wasn't as good as before?"
+    },
+    {
+      "speaker": "A",
+      "text": "I don't think so. The reviews stayed positive the whole way through. The first real problem was money. The hotels only paid sixty days after each delivery, but the flour and the new oven had to be paid for straight away."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I remember now. At one point they couldn't pay their flour supplier on time and had to borrow from Rosa's brother. And the staff problems came later, didn't they, with the night shifts?"
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly, that was a couple of years after. OK, the question about mistakes. What do you think their biggest one was?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd say prices. Their costs went up a lot, and I'm not sure they passed that on to customers."
+    },
+    {
+      "speaker": "A",
+      "text": "They did, though. They put prices up in twenty nineteen, and the case says customers hardly noticed. What about the shop on Mill Lane? You said it was in a quiet street."
+    },
+    {
+      "speaker": "B",
+      "text": "It is, but it turned out to be their most profitable branch, because of all the office workers nearby. So I can't really argue the locations were the problem."
+    },
+    {
+      "speaker": "A",
+      "text": "No. For me, it's the speed. They opened three new shops in just eighteen months, before they'd sorted out how to manage more than one."
+    },
+    {
+      "speaker": "B",
+      "text": "I agree with that. They were stretched far too thin. Let's call that the main mistake."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Is there anything about the case itself that we should comment on? The lecturer likes us to be critical of the source."
+    },
+    {
+      "speaker": "B",
+      "text": "I wondered whether the figures were a bit old, but they go up to twenty twenty-two, so that's fine."
+    },
+    {
+      "speaker": "A",
+      "text": "True. What bothers me more is that almost everything comes from interviews with the family. We never hear from the staff or the customers directly, so it's really only their side of the story."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a fair point. We should mention that. Now, the table of changes they made. Shall we go through what each one achieved?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes. First, the central bakery unit, where all the baking for the shops is now done in one place."
+    },
+    {
+      "speaker": "B",
+      "text": "I thought the idea was to bake more for the weekends, when the shops are busiest."
+    },
+    {
+      "speaker": "A",
+      "text": "That was the plan, but weekend sales stayed about the same. What it really did was save on power. Running one big modern oven instead of an oven in every shop cut their electricity costs by about a third."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. Then there's the ordering app. I assumed that would bring in a younger crowd."
+    },
+    {
+      "speaker": "A",
+      "text": "You'd think so, but most of the people using it were existing customers. The real benefit was that, with orders coming in the night before, they knew how much to bake, so far less bread got thrown away at the end of the day."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. Next, closing all the shops on Mondays. That was meant to give the staff a proper break."
+    },
+    {
+      "speaker": "A",
+      "text": "It was, but staff turnover didn't change much. What it mostly did was upset their older customers, the ones who'd come in for a loaf every single day. Some of them even wrote to the local paper about it."
+    },
+    {
+      "speaker": "B",
+      "text": "Ouch. And the last one is the apprenticeship scheme for young bakers. That's the success story, isn't it?"
+    },
+    {
+      "speaker": "A",
+      "text": "Definitely. Most of the apprentices are still there five years on. Before that, they were losing bakers every few months."
+    },
+    {
+      "speaker": "B",
+      "text": "Good. So, finally, our recommendations. What about selling their bread through the supermarket?"
+    },
+    {
+      "speaker": "A",
+      "text": "I'd rather not. Their whole image is about being a local, independent bakery. And Lena tried a delivery service once, but the fees charged by the delivery apps ate up all the profit."
+    },
+    {
+      "speaker": "B",
+      "text": "Fair enough. Then I think the Monday closures are worth looking at again. Not every shop, but the town-centre one could open on Mondays again, since that's where most of the regulars go."
+    },
+    {
+      "speaker": "A",
+      "text": "Agreed, let's recommend that. And what about the central unit? It's empty on Saturday afternoons, once the weekend baking is done."
+    },
+    {
+      "speaker": "B",
+      "text": "That's true. Running baking classes there on Saturdays would earn extra money and bring people closer to the brand. A café was suggested in the case too, but they've tried that before and it lost money."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, so classes and Monday opening. Let's put those two in. I'll start writing up the first section tonight."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. I'll do the table of changes, then."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What first made the Dallow family decide to expand the bakery?",
+          "choices": [
+            "their daughter's ideas after she finished university",
+            "competition from a new supermarket",
+            "a request from a hotel group"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Tobias suggests Lena, but she 'was actually against the idea to begin with'. The supermarket made little difference to sales. 'The turning point' was the hotel group asking Dallow's to supply its hotels.",
+          "evidence": "No, the turning point was when a regional hotel group got in touch and asked if Dallow's could supply bread to all six of its hotels."
+        },
+        {
+          "n": 2,
+          "prompt": "What was the first problem caused by the expansion?",
+          "choices": [
+            "Customers complained about the quality of the bread.",
+            "The bakery was short of money to pay its bills.",
+            "Staff left because of the long working hours."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Hana says 'The first real problem was money': the hotels paid after sixty days, but flour and the oven had to be paid for immediately. The reviews stayed positive (not A), and staff problems 'came later' (not C).",
+          "evidence": "The first real problem was money."
+        },
+        {
+          "n": 3,
+          "prompt": "What do the students agree was the family's biggest mistake?",
+          "choices": [
+            "opening several shops in a short time",
+            "choosing shop locations with too few customers",
+            "failing to raise their prices"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Prices were raised in 2019, and the quiet Mill Lane shop became the most profitable branch, so B and C are rejected. Both agree the problem was speed: three new shops 'in just eighteen months'.",
+          "evidence": "They opened three new shops in just eighteen months, before they'd sorted out how to manage more than one."
+        },
+        {
+          "n": 4,
+          "prompt": "What criticism does Hana make of the case study?",
+          "choices": [
+            "Its figures are out of date.",
+            "It does not explain the bakery's finances clearly.",
+            "It mainly presents the family's point of view."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Tobias worries about old figures but decides they are recent enough. Hana is more concerned that most of the case comes from 'interviews with the family', so 'it's really only their side of the story'.",
+          "evidence": "What bothers me more is that almost everything comes from interviews with the family."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What was the main result of each change that the bakery made? Choose FOUR answers from the box and write the correct letter, A-F, next to each change.",
+      "optionsTitle": "Results",
+      "options": [
+        {
+          "key": "A",
+          "text": "It reduced food waste."
+        },
+        {
+          "key": "B",
+          "text": "It attracted younger customers."
+        },
+        {
+          "key": "C",
+          "text": "It helped the business to keep its staff."
+        },
+        {
+          "key": "D",
+          "text": "It lowered energy costs."
+        },
+        {
+          "key": "E",
+          "text": "It annoyed loyal customers."
+        },
+        {
+          "key": "F",
+          "text": "It increased sales at weekends."
+        }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "prompt": "a central bakery unit",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The plan was to bake more for weekends, but 'weekend sales stayed about the same' (not F). The real effect was saving power: one big oven 'cut their electricity costs by about a third'.",
+          "evidence": "What it really did was save on power."
+        },
+        {
+          "n": 6,
+          "prompt": "an ordering app",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Tobias expects younger customers (B), but most users were 'existing customers'. Because orders arrived the night before, 'far less bread got thrown away', which means less waste.",
+          "evidence": "so far less bread got thrown away at the end of the day"
+        },
+        {
+          "n": 7,
+          "prompt": "closing on Mondays",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The closure was meant to help staff, but 'staff turnover didn't change much', so C does not fit. It 'upset their older customers', the daily regulars, which matches annoying loyal customers.",
+          "evidence": "What it mostly did was upset their older customers, the ones who'd come in for a loaf every single day."
+        },
+        {
+          "n": 8,
+          "prompt": "an apprenticeship scheme",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Most apprentices 'are still there five years on', whereas before the scheme the bakery was 'losing bakers every few months'. So it helped the business keep its staff.",
+          "evidence": "Most of the apprentices are still there five years on."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO recommendations do the students decide to make?",
+      "options": [
+        {
+          "key": "A",
+          "text": "selling the bread in a supermarket"
+        },
+        {
+          "key": "B",
+          "text": "opening one shop on Mondays again"
+        },
+        {
+          "key": "C",
+          "text": "starting a home delivery service"
+        },
+        {
+          "key": "D",
+          "text": "running baking classes"
+        },
+        {
+          "key": "E",
+          "text": "opening a café"
+        }
+      ],
+      "items": [
+        {
+          "n": 9,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Tobias suggests the town-centre shop 'could open on Mondays again', and Hana says 'let's recommend that'. The supermarket (A) would damage the local image, and delivery (C) failed because of the apps' fees.",
+          "evidence": "the town-centre one could open on Mondays again, since that's where most of the regulars go"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "D"
+          ],
+          "explanation": "The central unit is empty on Saturday afternoons, once the weekend baking is done, so they choose Saturday baking classes there. A café (E) is rejected because it 'lost money' before. Hana sums up: 'classes and Monday opening'.",
+          "evidence": "Running baking classes there on Saturdays would earn extra money and bring people closer to the brand."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "kind": "listening",
+  "id": "ls-t20-p2",
+  "test": 20,
+  "part": 2,
+  "title": "A preview for teachers at Merrow Bay Maritime Museum",
+  "blurb": "The head of learning at a redeveloped maritime museum explains to teachers what has changed, how school visits now work and where each gallery is on the new ground floor.",
+  "topic": "history",
+  "scenario": "You will hear the head of the learning team at a maritime museum talking to a group of teachers at a preview of the museum's new galleries.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Niall",
+      "role": "Head of the learning team at Merrow Bay Maritime Museum",
+      "gender": "male",
+      "accent": "irish"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, everyone, and thank you for coming to our preview for teachers. I'm Niall, and I run the learning team here at the Merrow Bay Maritime Museum. Many of you brought classes to the old museum before it closed for its two-year redevelopment, so this afternoon I'd like to tell you what's different, explain how school visits work now, and then take you round the new ground floor using the plan in your pack."
+    },
+    {
+      "speaker": "A",
+      "text": "So, what's changed? Well, people tend to expect us to say that we've got more on show, but in fact there are fewer objects in the galleries than before. We decided it was better to show some things properly than everything at once. And entry for schools is still free, just as it always has been. The real difference is the way the galleries are organised."
+    },
+    {
+      "speaker": "A",
+      "text": "The old museum took you through the story of the port century by century, which meant that if your class was studying, say, emigration, the material was scattered all over the building. Now each gallery is devoted to a single subject, and everything connected with it is together in one place."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, booking. You still need to book at least three weeks ahead, but the process is a lot simpler. We've dropped the deposit, and we no longer need a list of pupils' names. You don't need to tell us how many adults are coming, either: bring as many helpers as you like. What we do need to know, when you book, is the age of the children, because every workshop is now written for a particular age group, and we can't change it on the day."
+    },
+    {
+      "speaker": "A",
+      "text": "Our most popular workshop is called Below Deck, and it's about daily life for sailors. For years, the highlight was tasting a piece of ship's biscuit, the hard bread that sailors lived on, but we've had to stop that because of food allergies. The youngest children can still dress up in sailors' clothes, but that's only in the version for under-sevens. What every group does, whatever the age, is learn to tie three of the knots that sailors used every day."
+    },
+    {
+      "speaker": "A",
+      "text": "And lunch. In the old days, schools ate on the benches along the quay, but the quay wall is being rebuilt this year, so the benches have gone. And I'm afraid the café really is too small for a whole class. So when you book a visit, we reserve the Learning Room for you for half an hour at midday, and that's where your group can eat their packed lunches."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, please open your pack at the ground-floor plan. At the moment we're in the entrance lobby, just through the main doors from Quay Road, and directly ahead of you is the Great Hall, where our collection of ships' figureheads is displayed. The back of the building looks out over the harbour. In the front left-hand corner is the café, and in the front right-hand corner, reception and the shop."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start on the left-hand side. Go into the Great Hall and turn left, and the room in front of you, on the left of the hall, is the Emigration Gallery. It's full of letters and diaries from families who sailed from this port to start new lives abroad, and it works really well for history projects."
+    },
+    {
+      "speaker": "A",
+      "text": "Carry on through that gallery towards the back of the building, and you'll come out in the far left-hand corner, which is the Engine Room. There's a full-size steam engine from a harbour tug in there, and a volunteer starts it up every hour, so it does get rather noisy."
+    },
+    {
+      "speaker": "A",
+      "text": "Along the back wall, between the two corners, there are two smaller rooms. The one on the left, beside the Engine Room, is for temporary exhibitions, and it's closed at the moment while we set up the next one. The Shipwrecks Gallery is the other one, to the right of that."
+    },
+    {
+      "speaker": "A",
+      "text": "Then, in the far right-hand corner at the back, there's the Fishing Gallery. Children love the trawler's wheelhouse in there, which they can climb into and pretend to steer."
+    },
+    {
+      "speaker": "A",
+      "text": "Coming back down the right-hand side of the building, the room to the right of the Great Hall is the Learning Room, which I mentioned earlier. That's where the workshops take place, as well as lunch."
+    },
+    {
+      "speaker": "A",
+      "text": "Our ship models are in the small room immediately to the right of the main doors as you come in, next to reception. Some of the models in there were made by sailors themselves during long voyages, and they're incredibly detailed."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, for the youngest visitors, there's the Little Deck play area. That's the small room on the other side of the entrance, between the doors and the café. Please do make sure children are supervised in there at all times."
+    },
+    {
+      "speaker": "A",
+      "text": "That's the plan. In a moment we'll walk round together, and you'll be able to try the Below Deck workshop for yourselves. Any questions before we start?"
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "According to Niall, what is the main change in the redeveloped museum?",
+          "choices": [
+            "More objects are on display than before.",
+            "Each gallery now deals with one subject.",
+            "School groups no longer have to pay for entry."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "There are actually 'fewer objects' on show, so A is wrong, and entry for schools has always been free, so C is not a change. 'The real difference' is that the galleries are now organised by subject instead of by century.",
+          "evidence": "Now each gallery is devoted to a single subject, and everything connected with it is together in one place."
+        },
+        {
+          "n": 2,
+          "prompt": "What information must teachers give when they book a visit?",
+          "choices": [
+            "a list of the pupils' names",
+            "the number of adults in the group",
+            "the age of the pupils"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The museum 'no longer' needs pupils' names, and teachers 'don't need to tell us how many adults are coming'. What they must give is the age of the children, because each workshop is written for one age group.",
+          "evidence": "What we do need to know, when you book, is the age of the children"
+        },
+        {
+          "n": 3,
+          "prompt": "In the Below Deck workshop, all pupils",
+          "choices": [
+            "learn how to tie sailors' knots.",
+            "taste food that sailors used to eat.",
+            "wear sailors' clothes."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Tasting ship's biscuit has stopped because of allergies, and dressing up is only in the version for under-sevens. 'What every group does, whatever the age' is learn to tie three knots.",
+          "evidence": "What every group does, whatever the age, is learn to tie three of the knots that sailors used every day."
+        },
+        {
+          "n": 4,
+          "prompt": "Where will school groups eat their packed lunches?",
+          "choices": [
+            "on benches beside the quay",
+            "in the Learning Room",
+            "in the museum café"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The quayside benches have gone while the wall is rebuilt, and the café is 'too small for a whole class'. Instead, the Learning Room is reserved for each group at midday.",
+          "evidence": "we reserve the Learning Room for you for half an hour at midday, and that's where your group can eat their packed lunches"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 80,
+        "features": [
+          {
+            "kind": "area",
+            "fill": "water",
+            "x": 4,
+            "y": 4,
+            "w": 92,
+            "h": 8,
+            "label": "Harbour"
+          },
+          {
+            "kind": "road",
+            "points": [
+              [
+                0,
+                76
+              ],
+              [
+                100,
+                76
+              ]
+            ],
+            "label": "Quay Road"
+          },
+          {
+            "kind": "building",
+            "x": 34,
+            "y": 34,
+            "w": 32,
+            "h": 20,
+            "label": "Great Hall"
+          },
+          {
+            "kind": "building",
+            "x": 5,
+            "y": 58,
+            "w": 22,
+            "h": 9,
+            "label": "Café"
+          },
+          {
+            "kind": "building",
+            "x": 73,
+            "y": 58,
+            "w": 22,
+            "h": 9,
+            "label": "Reception and shop"
+          },
+          {
+            "kind": "building",
+            "x": 5,
+            "y": 16,
+            "w": 22,
+            "h": 14,
+            "letter": "D"
+          },
+          {
+            "kind": "building",
+            "x": 31,
+            "y": 16,
+            "w": 17,
+            "h": 14,
+            "letter": "A"
+          },
+          {
+            "kind": "building",
+            "x": 52,
+            "y": 16,
+            "w": 17,
+            "h": 14,
+            "letter": "G"
+          },
+          {
+            "kind": "building",
+            "x": 73,
+            "y": 16,
+            "w": 22,
+            "h": 14,
+            "letter": "B"
+          },
+          {
+            "kind": "building",
+            "x": 5,
+            "y": 36,
+            "w": 22,
+            "h": 16,
+            "letter": "H"
+          },
+          {
+            "kind": "building",
+            "x": 73,
+            "y": 36,
+            "w": 22,
+            "h": 16,
+            "letter": "C"
+          },
+          {
+            "kind": "building",
+            "x": 31,
+            "y": 58,
+            "w": 12,
+            "h": 9,
+            "letter": "F"
+          },
+          {
+            "kind": "building",
+            "x": 57,
+            "y": 58,
+            "w": 12,
+            "h": 9,
+            "letter": "E"
+          },
+          {
+            "kind": "point",
+            "icon": "entrance",
+            "x": 50,
+            "y": 71,
+            "label": "Main entrance"
+          },
+          {
+            "kind": "you-are-here",
+            "x": 50,
+            "y": 64
+          }
+        ]
+      },
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Emigration Gallery",
+          "answer": [
+            "H"
+          ],
+          "explanation": "Facing into the building, you go into the Great Hall and turn left: the room 'on the left of the hall' is H. F, also on the left, is the small play area by the entrance, not beside the hall.",
+          "evidence": "Go into the Great Hall and turn left, and the room in front of you, on the left of the hall, is the Emigration Gallery."
+        },
+        {
+          "n": 6,
+          "prompt": "Engine Room",
+          "answer": [
+            "D"
+          ],
+          "explanation": "From the Emigration Gallery (H) you carry on towards the back of the building and come out 'in the far left-hand corner', which is D.",
+          "evidence": "you'll come out in the far left-hand corner, which is the Engine Room"
+        },
+        {
+          "n": 7,
+          "prompt": "Shipwrecks Gallery",
+          "answer": [
+            "G"
+          ],
+          "explanation": "There are two smaller rooms between the back corners. The left one, A, beside the Engine Room, is for temporary exhibitions and is closed. The Shipwrecks Gallery is 'the other one, to the right of that', so G.",
+          "evidence": "The Shipwrecks Gallery is the other one, to the right of that."
+        },
+        {
+          "n": 8,
+          "prompt": "Fishing Gallery",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The Fishing Gallery is 'in the far right-hand corner at the back', which is B. C, below it on the right of the Great Hall, is the Learning Room.",
+          "evidence": "in the far right-hand corner at the back, there's the Fishing Gallery"
+        },
+        {
+          "n": 9,
+          "prompt": "Ship models",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The ship models are in 'the small room immediately to the right of the main doors', next to reception, which is E. C is the Learning Room, which is beside the Great Hall, not the doors.",
+          "evidence": "Our ship models are in the small room immediately to the right of the main doors as you come in, next to reception."
+        },
+        {
+          "n": 10,
+          "prompt": "Little Deck play area",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The play area is the small room 'on the other side of the entrance', that is, to the left of the doors, 'between the doors and the café'. That is F.",
+          "evidence": "That's the small room on the other side of the entrance, between the doors and the café."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1406 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-law",
+  "title": "Law, rights and rules",
+  "description": "Seventy words and expressions for discussing laws, rights and the courts in Writing Task 2 and Speaking Part 3: how laws are made and changed, following and bending rules, civil disputes and the principles behind a fair legal system, with collocations, word families and notes on common slips.",
+  "category": "topic",
+  "topic": "government",
+  "items": [
+    {
+      "id": "the-rule-of-law",
+      "term": "the rule of law",
+      "pos": "noun",
+      "ipa": "/ðə ˌruːl əv ˈlɔː/",
+      "definition": "the principle that everyone, including governments and powerful people, must obey the same laws",
+      "example": "Foreign companies are more willing to invest in a country where the rule of law is respected and agreements are enforced fairly.",
+      "collocations": [
+        "uphold the rule of law",
+        "respect for the rule of law",
+        "undermine the rule of law"
+      ],
+      "band": 7,
+      "note": "Always with 'the'. It names a principle of fairness, not a particular regulation, so do not write 'a rule of law' when you mean 'a law'.",
+      "tags": [
+        "principles"
+      ]
+    },
+    {
+      "id": "the-legal-system",
+      "term": "the legal system",
+      "pos": "noun",
+      "ipa": "/ðə ˈliːɡl ˌsɪstəm/",
+      "definition": "all the laws of a country together with the courts and the people who apply them",
+      "example": "Many people find the legal system so slow and expensive that they never challenge decisions which have treated them unfairly.",
+      "collocations": [
+        "a fair legal system",
+        "confidence in the legal system",
+        "reform the legal system"
+      ],
+      "family": [
+        "legal (adj)",
+        "legally (adv)"
+      ],
+      "band": 6,
+      "note": "Compare 'the justice system', which usually means the courts, police and prisons that deal with crime. 'The legal system' also covers civil matters such as contracts, property and family disputes.",
+      "tags": [
+        "institutions"
+      ]
+    },
+    {
+      "id": "civil-liberties",
+      "term": "civil liberties",
+      "pos": "noun",
+      "ipa": "/ˌsɪvl ˈlɪbətiz/",
+      "definition": "the basic freedoms people have in a society, such as the freedom to speak, meet others and practise a religion without government interference",
+      "example": "Critics argue that putting facial recognition cameras in every public space would threaten civil liberties for very little gain in safety.",
+      "collocations": [
+        "protect civil liberties",
+        "an erosion of civil liberties",
+        "civil liberties groups"
+      ],
+      "band": 7,
+      "note": "Plural in this sense. A useful counterweight in essays about surveillance and security: 'a balance between public safety and civil liberties'.",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "human-rights",
+      "term": "human rights",
+      "pos": "noun",
+      "ipa": "/ˌhjuːmən ˈraɪts/",
+      "definition": "the basic freedoms and protections that every person should have simply because they are a person, such as freedom from slavery and access to education",
+      "example": "Access to clean water is increasingly described as a human right rather than a service people should have to pay for.",
+      "collocations": [
+        "human rights abuses",
+        "violate human rights",
+        "a human rights organisation"
+      ],
+      "band": 6,
+      "note": "Use the plural for general statements; the singular 'a human right' names one particular right: 'Education is a human right.'",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "legal-obligation",
+      "term": "legal obligation",
+      "pos": "noun",
+      "ipa": "/ˌliːɡl ˌɒblɪˈɡeɪʃn/",
+      "definition": "something that the law says a person or organisation must do",
+      "example": "Employers have a legal obligation to provide a safe workplace, but many small firms are unsure what this involves in practice.",
+      "collocations": [
+        "have a legal obligation to do sth",
+        "meet a legal obligation",
+        "a moral and legal obligation"
+      ],
+      "family": [
+        "oblige (v)",
+        "obligatory (adj)"
+      ],
+      "band": 7,
+      "note": "Contrast it with 'moral obligation', a duty based on what is right rather than on the law. In an essay you can argue that something is 'a moral obligation but should not be a legal one'.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "lawyer",
+      "term": "lawyer",
+      "pos": "noun",
+      "ipa": "/ˈlɔːjə(r)/",
+      "definition": "a person whose job is to give advice about the law and to represent people in legal matters",
+      "example": "My cousin is training to be a lawyer, and the hardest part, apparently, is reading hundreds of pages of documents every week.",
+      "collocations": [
+        "consult a lawyer",
+        "a qualified lawyer",
+        "a human rights lawyer"
+      ],
+      "family": [
+        "law (n)"
+      ],
+      "band": 5,
+      "note": "'Lawyer' is the general word. Many systems use more specific titles too, such as 'solicitor' and 'barrister' in England and Wales or 'attorney' in the US, but 'lawyer' is always safe in IELTS.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "judge",
+      "term": "judge",
+      "pos": "noun",
+      "ipa": "/dʒʌdʒ/",
+      "definition": "the person in charge of a court case who makes decisions on legal questions",
+      "example": "In some countries judges are elected by the public, while in others they are appointed, and each approach has its supporters.",
+      "collocations": [
+        "an independent judge",
+        "the judge ruled that",
+        "appear before a judge"
+      ],
+      "family": [
+        "judge (v)",
+        "judgement (n)",
+        "judicial (adj)"
+      ],
+      "band": 5,
+      "note": "As a verb, 'judge' also means to form an opinion: 'It is too early to judge whether the new rules have worked.'",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "court",
+      "term": "court",
+      "pos": "noun",
+      "ipa": "/kɔːt/",
+      "definition": "the place where legal cases are heard and decided, or the judge and officials who decide them",
+      "example": "If a landlord refuses to return a deposit, tenants can take the matter to court.",
+      "collocations": [
+        "go to court",
+        "take sb to court",
+        "a court case",
+        "in court"
+      ],
+      "band": 5,
+      "note": "No article in 'go to court' and 'in court' when you mean the legal process: 'The case is still in court.'",
+      "tags": [
+        "institutions"
+      ]
+    },
+    {
+      "id": "lawmaker",
+      "term": "lawmaker",
+      "pos": "noun",
+      "ipa": "/ˈlɔːmeɪkə(r)/",
+      "definition": "a person, especially a politician, who is responsible for writing and voting on legislation",
+      "example": "Lawmakers often struggle to keep up with technology, so rules on online privacy tend to arrive years after the problems they address.",
+      "synonyms": [
+        "legislator"
+      ],
+      "collocations": [
+        "lawmakers voted to",
+        "urge lawmakers to",
+        "lawmakers in several countries"
+      ],
+      "band": 6,
+      "note": "Neutral and slightly journalistic. 'Legislator' is more formal; 'politician' is wider and does not focus on making laws.",
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "outlaw",
+      "term": "outlaw",
+      "pos": "verb",
+      "ipa": "/ˈaʊtlɔː/",
+      "definition": "to make something illegal",
+      "example": "Several cities have outlawed the use of leaf blowers early in the morning because of complaints about noise.",
+      "synonyms": [
+        "ban",
+        "prohibit"
+      ],
+      "collocations": [
+        "outlaw a practice",
+        "be outlawed in",
+        "a move to outlaw"
+      ],
+      "family": [
+        "outlaw (n)"
+      ],
+      "band": 7,
+      "note": "As a noun, 'an outlaw' is an old-fashioned word for a criminal on the run, found mainly in stories. In essays, use the verb.",
+      "tags": [
+        "making-laws"
+      ]
+    },
+    {
+      "id": "legalise",
+      "term": "legalise",
+      "pos": "verb",
+      "ipa": "/ˈliːɡəlaɪz/",
+      "definition": "to change the law so that something which was not allowed becomes allowed",
+      "example": "When the country legalised street food stalls, many traders who had worked in fear of fines were able to register and pay tax.",
+      "collocations": [
+        "legalise a practice",
+        "calls to legalise",
+        "a decision to legalise"
+      ],
+      "family": [
+        "legalisation (n)",
+        "legal (adj)"
+      ],
+      "band": 7,
+      "note": "British spelling 'legalise' (American: legalize). The opposite idea is 'outlaw' or 'ban'.",
+      "tags": [
+        "making-laws"
+      ]
+    },
+    {
+      "id": "decriminalise",
+      "term": "decriminalise",
+      "pos": "verb",
+      "ipa": "/ˌdiːˈkrɪmɪnəlaɪz/",
+      "definition": "to change the law so that an activity is no longer a crime, although it may still be controlled or punished with a fine",
+      "example": "Supporters of decriminalising begging argue that poverty should be treated as a social problem rather than a criminal one.",
+      "collocations": [
+        "decriminalise begging",
+        "calls to decriminalise",
+        "a move to decriminalise"
+      ],
+      "family": [
+        "decriminalisation (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Not the same as 'legalise': legalising makes something fully lawful, while decriminalising only removes criminal punishment, so the activity may still bring a fine.",
+      "tags": [
+        "making-laws"
+      ]
+    },
+    {
+      "id": "above-the-law",
+      "term": "above the law",
+      "pos": "phrase",
+      "ipa": "/əˌbʌv ðə ˈlɔː/",
+      "definition": "not having to follow the rules that apply to everyone else",
+      "example": "When wealthy people avoid punishment by hiring expensive lawyers, it creates the impression that some citizens are above the law.",
+      "collocations": [
+        "be above the law",
+        "think you are above the law",
+        "no one is above the law"
+      ],
+      "band": 7,
+      "note": "Usually critical or negative: 'No one, however powerful, should be above the law.'",
+      "tags": [
+        "principles"
+      ]
+    },
+    {
+      "id": "grey-area",
+      "term": "grey area",
+      "pos": "noun",
+      "ipa": "/ˌɡreɪ ˈeəriə/",
+      "definition": "a situation in which the rules are unclear, so it is difficult to know what is allowed",
+      "example": "Selling homemade food online is still a legal grey area in many places, because the rules were written long before the internet existed.",
+      "collocations": [
+        "a legal grey area",
+        "fall into a grey area",
+        "a moral grey area"
+      ],
+      "band": 7,
+      "note": "British spelling 'grey' (American: gray). Countable: 'a grey area', 'several grey areas'.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "legally-binding",
+      "term": "legally binding",
+      "pos": "adjective",
+      "ipa": "/ˌliːɡəli ˈbaɪndɪŋ/",
+      "definition": "(of an agreement or decision) that must be obeyed according to law",
+      "example": "International climate agreements are often criticised because many of their targets are not legally binding, so countries face no penalty for missing them.",
+      "collocations": [
+        "a legally binding agreement",
+        "legally binding targets",
+        "make sth legally binding"
+      ],
+      "band": 7,
+      "note": "Often contrasted with 'voluntary': 'voluntary guidelines' versus 'legally binding rules'.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "breach",
+      "term": "breach",
+      "pos": "noun",
+      "ipa": "/briːtʃ/",
+      "definition": "an act of breaking a law, rule, agreement or promise",
+      "example": "Sharing customers' details without their permission is a serious breach of privacy rules and can lead to heavy fines.",
+      "collocations": [
+        "a breach of the rules",
+        "in breach of",
+        "a breach of contract"
+      ],
+      "family": [
+        "breach (v)"
+      ],
+      "band": 7,
+      "note": "Usually followed by 'of'. The verb is formal: 'breach an agreement'. 'Be in breach of' means you are currently breaking it.",
+      "tags": [
+        "breaking-rules"
+      ]
+    },
+    {
+      "id": "liable",
+      "term": "liable",
+      "pos": "adjective",
+      "ipa": "/ˈlaɪəbl/",
+      "definition": "legally responsible for paying the cost of something, or for damage or harm that has been caused",
+      "example": "If a self-driving car causes an accident, it is still unclear whether the owner or the manufacturer should be held liable.",
+      "collocations": [
+        "be held liable",
+        "liable for damages",
+        "legally liable"
+      ],
+      "family": [
+        "liability (n)"
+      ],
+      "band": 8,
+      "note": "'Liable for' means legally responsible. 'Liable to do sth' means 'likely to': 'Low roads are liable to flood.' Don't mix the two patterns.",
+      "tags": [
+        "civil-law"
+      ]
+    },
+    {
+      "id": "compensation",
+      "term": "compensation",
+      "pos": "noun",
+      "ipa": "/ˌkɒmpenˈseɪʃn/",
+      "definition": "money paid to someone because they have suffered loss, injury or damage",
+      "example": "Passengers whose flights are badly delayed can claim compensation under the rules of many countries and airlines.",
+      "collocations": [
+        "claim compensation",
+        "pay compensation",
+        "receive compensation for",
+        "a compensation scheme"
+      ],
+      "family": [
+        "compensate (v)"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'They received compensation', not 'a compensation'. The verb takes 'for': 'compensate sb for a loss'.",
+      "tags": [
+        "civil-law"
+      ]
+    },
+    {
+      "id": "sue",
+      "term": "sue",
+      "pos": "verb",
+      "ipa": "/suː/",
+      "definition": "to take legal action against a person or organisation in order to get money from them because they have harmed you",
+      "example": "A growing number of patients sue hospitals after treatment goes wrong, which some doctors say makes the profession overly cautious.",
+      "collocations": [
+        "sue sb for damages",
+        "threaten to sue",
+        "sue for compensation"
+      ],
+      "band": 6,
+      "note": "Transitive: 'sue the company', not 'sue to the company'. The reason follows 'for': 'sue for negligence'.",
+      "tags": [
+        "civil-law"
+      ]
+    },
+    {
+      "id": "lawsuit",
+      "term": "lawsuit",
+      "pos": "noun",
+      "ipa": "/ˈlɔːsuːt/",
+      "definition": "a case brought to court in which one person or organisation asks for a decision against another, usually to obtain money",
+      "example": "The airline faced a lawsuit from residents who claimed that night flights were damaging their health.",
+      "synonyms": [
+        "legal action",
+        "case"
+      ],
+      "collocations": [
+        "file a lawsuit",
+        "face a lawsuit",
+        "win a lawsuit"
+      ],
+      "band": 6,
+      "note": "Used mainly for civil cases between people or companies, not for criminal trials. 'Bring a lawsuit against' is a formal alternative to 'file'. More common in American English; British English often says 'legal action' or 'bring a claim'.",
+      "tags": [
+        "civil-law"
+      ]
+    },
+    {
+      "id": "take-legal-action",
+      "term": "take legal action",
+      "pos": "phrase",
+      "ipa": "/ˌteɪk ˌliːɡl ˈækʃn/",
+      "definition": "to start a formal process against someone through the courts",
+      "example": "Residents took legal action against the council after it approved a factory right next to a primary school.",
+      "collocations": [
+        "take legal action against sb",
+        "threaten legal action",
+        "face legal action"
+      ],
+      "band": 6,
+      "note": "'Legal action' is uncountable here: 'take legal action', not 'take a legal action'.",
+      "tags": [
+        "civil-law"
+      ]
+    },
+    {
+      "id": "settle-out-of-court",
+      "term": "settle out of court",
+      "pos": "phrase",
+      "ipa": "/ˌsetl ˌaʊt əv ˈkɔːt/",
+      "definition": "to end a legal disagreement by reaching a private agreement, usually involving a payment, before a judge makes a decision",
+      "example": "Most companies prefer to settle out of court because a public hearing could damage their reputation.",
+      "collocations": [
+        "agree to settle out of court",
+        "an out-of-court settlement",
+        "settle the case"
+      ],
+      "family": [
+        "settlement (n)"
+      ],
+      "band": 7,
+      "note": "The noun phrase is 'an out-of-court settlement'. Settling does not usually mean admitting fault, which is one reason companies choose it.",
+      "tags": [
+        "civil-law"
+      ]
+    },
+    {
+      "id": "legal-aid",
+      "term": "legal aid",
+      "pos": "noun",
+      "ipa": "/ˌliːɡl ˈeɪd/",
+      "definition": "money from the government that pays for a lawyer for people who cannot afford one",
+      "example": "Cuts to legal aid mean that many low-income families now go to court with no one to represent them.",
+      "collocations": [
+        "be eligible for legal aid",
+        "cuts to legal aid",
+        "legal aid funding"
+      ],
+      "band": 7,
+      "note": "Uncountable. The details differ from country to country, but some form of state help with legal costs exists in many of them.",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "id": "access-to-justice",
+      "term": "access to justice",
+      "pos": "noun",
+      "ipa": "/ˌækses tə ˈdʒʌstɪs/",
+      "definition": "the ability of ordinary people to use the courts and get legal help to protect their rights",
+      "example": "High legal fees are a barrier to access to justice, especially for people in rural areas who live far from a court.",
+      "collocations": [
+        "improve access to justice",
+        "a barrier to access to justice",
+        "equal access to justice"
+      ],
+      "band": 7,
+      "note": "A strong phrase for essays about fairness because it links money and distance with rights. Note 'access to', never 'access of'.",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "id": "equality-before-the-law",
+      "term": "equality before the law",
+      "pos": "noun",
+      "ipa": "/iˌkwɒləti bɪˌfɔː ðə ˈlɔː/",
+      "definition": "the principle that the legal system must treat every person in the same way, whatever their wealth, status or background",
+      "example": "Equality before the law means little if wealthy people can always afford far better lawyers than everyone else.",
+      "synonyms": [
+        "equal treatment under the law"
+      ],
+      "collocations": [
+        "the principle of equality before the law",
+        "guarantee equality before the law"
+      ],
+      "band": 7,
+      "note": "Here 'before' means 'in the eyes of', not 'earlier than'.",
+      "tags": [
+        "principles"
+      ]
+    },
+    {
+      "id": "due-process",
+      "term": "due process",
+      "pos": "noun",
+      "ipa": "/ˌdjuː ˈprəʊses/",
+      "definition": "the correct legal procedures that must be followed so that a person is treated fairly, for example the right to be heard before a decision is made",
+      "example": "Freezing someone's bank account without a hearing ignores due process, however strong the suspicion against them.",
+      "collocations": [
+        "due process of law",
+        "without due process",
+        "respect due process"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Uncountable and formal. 'Due' is pronounced /djuː/ in British English.",
+      "tags": [
+        "principles"
+      ]
+    },
+    {
+      "id": "ruling",
+      "term": "ruling",
+      "pos": "noun",
+      "ipa": "/ˈruːlɪŋ/",
+      "definition": "an official decision made by a court or by an organisation with authority",
+      "example": "A recent court ruling forced the city to provide step-free access at every metro station.",
+      "collocations": [
+        "a court ruling",
+        "a landmark ruling",
+        "appeal against a ruling"
+      ],
+      "family": [
+        "rule (v)"
+      ],
+      "band": 7,
+      "note": "The verb is 'rule': 'The court ruled that the ban was unfair.' 'Make a ruling' and 'issue a ruling' are both common.",
+      "tags": [
+        "courts"
+      ]
+    },
+    {
+      "id": "set-a-precedent",
+      "term": "set a precedent",
+      "pos": "phrase",
+      "ipa": "/ˌset ə ˈpresɪdənt/",
+      "definition": "to do something that will be used as an example or a rule for similar situations in the future",
+      "example": "If the court allows the developer to ignore planning rules, it will set a dangerous precedent for other builders.",
+      "collocations": [
+        "set a dangerous precedent",
+        "set a precedent for",
+        "without precedent"
+      ],
+      "family": [
+        "precedent (n)",
+        "unprecedented (adj)"
+      ],
+      "band": 7,
+      "note": "'Precedent' is pronounced with /s/: /ˈpresɪdənt/, while 'president' has /z/.",
+      "tags": [
+        "courts"
+      ]
+    },
+    {
+      "id": "constitution",
+      "term": "constitution",
+      "pos": "noun",
+      "ipa": "/ˌkɒnstɪˈtjuːʃn/",
+      "definition": "the set of basic laws and principles that describes how a country is governed and what rights its people have",
+      "example": "In some countries the right to a healthy environment is written into the constitution, which allows citizens to challenge polluting projects in court.",
+      "collocations": [
+        "under the constitution",
+        "amend the constitution",
+        "a written constitution"
+      ],
+      "family": [
+        "constitutional (adj)",
+        "unconstitutional (adj)"
+      ],
+      "band": 7,
+      "note": "Use 'under the constitution' for what it allows: 'Freedom of religion is protected under the constitution.' A law that breaks it is 'unconstitutional'.",
+      "tags": [
+        "principles"
+      ]
+    },
+    {
+      "id": "enshrine",
+      "term": "enshrine",
+      "pos": "verb",
+      "ipa": "/ɪnˈʃraɪn/",
+      "definition": "to protect a right or principle formally, especially by writing it into law",
+      "example": "Campaigners want the right to ignore work emails after hours to be enshrined in law.",
+      "collocations": [
+        "enshrined in law",
+        "enshrined in the constitution",
+        "enshrine a right"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Almost always passive: 'be enshrined in'. An effective verb for high-band essays about rights.",
+      "tags": [
+        "making-laws"
+      ]
+    },
+    {
+      "id": "obey",
+      "term": "obey",
+      "pos": "verb",
+      "ipa": "/əˈbeɪ/",
+      "definition": "to do what a law, rule or person in authority tells you to do",
+      "example": "Most drivers obey the speed limit near schools, but a few still treat the street like an open road.",
+      "antonyms": [
+        "disobey"
+      ],
+      "collocations": [
+        "obey the law",
+        "obey the rules",
+        "obey orders"
+      ],
+      "family": [
+        "obedience (n)",
+        "obedient (adj)",
+        "disobey (v)"
+      ],
+      "band": 5,
+      "note": "Transitive: 'obey the rules', not 'obey to the rules'.",
+      "tags": [
+        "following-rules"
+      ]
+    },
+    {
+      "id": "civil-disobedience",
+      "term": "civil disobedience",
+      "pos": "noun",
+      "ipa": "/ˌsɪvl ˌdɪsəˈbiːdiəns/",
+      "definition": "refusing, in a peaceful way, to obey certain laws as a form of protest against government policy",
+      "example": "Historians often point out that some rights we now take for granted were won through acts of civil disobedience.",
+      "collocations": [
+        "an act of civil disobedience",
+        "a campaign of civil disobedience",
+        "peaceful civil disobedience"
+      ],
+      "band": 7,
+      "note": "Uncountable. It always implies non-violence and a political aim, unlike rioting or ordinary law-breaking.",
+      "tags": [
+        "protest"
+      ]
+    },
+    {
+      "id": "abide-by",
+      "term": "abide by",
+      "pos": "phrasal verb",
+      "ipa": "/əˈbaɪd baɪ/",
+      "definition": "to accept and follow a rule, decision or agreement",
+      "example": "Everyone who uses the shared kitchen at work is expected to abide by a few simple rules about cleaning up.",
+      "synonyms": [
+        "comply with",
+        "follow"
+      ],
+      "collocations": [
+        "abide by the rules",
+        "abide by a decision",
+        "agree to abide by"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Formal; in speaking, 'stick to' or 'follow' sounds more natural. The past form is 'abided by'.",
+      "tags": [
+        "following-rules"
+      ]
+    },
+    {
+      "id": "adhere-to",
+      "term": "adhere to",
+      "pos": "phrasal verb",
+      "ipa": "/ədˈhɪə tə/",
+      "definition": "to act exactly in the way a rule, standard or plan says",
+      "example": "Restaurants that fail to adhere to hygiene standards can be closed until they improve.",
+      "collocations": [
+        "adhere to guidelines",
+        "strictly adhere to",
+        "adhere to standards"
+      ],
+      "family": [
+        "adherence (n)"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Stronger than 'follow': it stresses exact, careful compliance. Use 'to', not 'with': 'adhere to the rules'.",
+      "tags": [
+        "following-rules"
+      ]
+    },
+    {
+      "id": "flout",
+      "term": "flout",
+      "pos": "verb",
+      "ipa": "/flaʊt/",
+      "definition": "to break a rule or law openly and deliberately, without seeming to care",
+      "example": "Some drivers openly flout the ban on using phones at the wheel because they know they are unlikely to be caught.",
+      "synonyms": [
+        "defy",
+        "disregard"
+      ],
+      "collocations": [
+        "flout the rules",
+        "openly flout",
+        "flout regulations"
+      ],
+      "band": 8,
+      "note": "Often confused with 'flaunt' (to show off something you own). You flout a rule but flaunt your wealth.",
+      "tags": [
+        "breaking-rules"
+      ]
+    },
+    {
+      "id": "bend-the-rules",
+      "term": "bend the rules",
+      "pos": "idiom",
+      "ipa": "/ˌbend ðə ˈruːlz/",
+      "definition": "to allow something that is not strictly permitted, usually because the situation seems to justify it",
+      "example": "Teachers sometimes bend the rules and let a student hand in work late if there has been a family emergency.",
+      "collocations": [
+        "bend the rules for sb",
+        "be willing to bend the rules",
+        "bend the rules slightly"
+      ],
+      "band": 6,
+      "note": "Softer than 'break the rules': it suggests a small and often kind exception. Useful in Speaking Part 3 questions about flexibility.",
+      "tags": [
+        "breaking-rules"
+      ]
+    },
+    {
+      "id": "penalty",
+      "term": "penalty",
+      "pos": "noun",
+      "ipa": "/ˈpenəlti/",
+      "definition": "a punishment, often a payment of money, for breaking a law, rule or agreement",
+      "example": "Companies that miss the deadline for publishing their gender pay gap figures should face financial penalties.",
+      "collocations": [
+        "a heavy penalty",
+        "face a penalty",
+        "impose a penalty",
+        "a late payment penalty"
+      ],
+      "family": [
+        "penalise (v)"
+      ],
+      "band": 6,
+      "note": "Wider than 'fine': a penalty can be money, a ban or a loss of points. The British verb is 'penalise' (American: penalize).",
+      "tags": [
+        "breaking-rules"
+      ]
+    },
+    {
+      "id": "the-legal-age",
+      "term": "the legal age",
+      "pos": "noun",
+      "ipa": "/ðə ˌliːɡl ˈeɪdʒ/",
+      "definition": "the point in life at which a person is allowed by law to do something, such as drive, vote or marry",
+      "example": "Some people believe the legal age for riding an electric scooter should be raised, as teenagers are involved in many accidents.",
+      "collocations": [
+        "below the legal age",
+        "raise the legal age",
+        "the legal age for driving"
+      ],
+      "band": 6,
+      "note": "Followed by 'for' + noun or 'to' + verb: 'the legal age for voting' or 'the legal age to vote'.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "underage",
+      "term": "underage",
+      "pos": "adjective",
+      "ipa": "/ˌʌndərˈeɪdʒ/",
+      "definition": "younger than the age at which a particular activity is allowed by law",
+      "example": "Shops that sell energy drinks to underage customers may soon face fines in some areas.",
+      "collocations": [
+        "underage drinking",
+        "underage customers",
+        "underage users"
+      ],
+      "band": 6,
+      "note": "Usually one word before a noun ('underage drinking'). After a verb you may also see two words: 'They were under age.'",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "intellectual-property",
+      "term": "intellectual property",
+      "pos": "noun",
+      "ipa": "/ˌɪntəˌlektʃuəl ˈprɒpəti/",
+      "definition": "ideas, inventions, designs or creative works that belong to someone and are protected by law, for example by copyright or a patent",
+      "example": "Software companies spend large sums protecting their intellectual property from being copied by competitors.",
+      "collocations": [
+        "protect intellectual property",
+        "intellectual property rights",
+        "theft of intellectual property"
+      ],
+      "band": 7,
+      "note": "Uncountable. Often shortened to IP in business writing, but write it in full in an IELTS essay.",
+      "tags": [
+        "civil-law"
+      ]
+    },
+    {
+      "id": "the-right-to-privacy",
+      "term": "the right to privacy",
+      "pos": "noun",
+      "ipa": "/ðə ˌraɪt tə ˈprɪvəsi/",
+      "definition": "the legal principle that people can keep their personal life and information from being watched or shared without permission",
+      "example": "Parents who post every detail of their children's lives online may be ignoring the children's own right to privacy.",
+      "collocations": [
+        "respect sb's right to privacy",
+        "violate the right to privacy",
+        "a threat to the right to privacy"
+      ],
+      "band": 6,
+      "note": "British English usually has a short 'i', /ˈprɪvəsi/; /ˈpraɪvəsi/ is standard in American English and also heard in Britain.",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "data-protection",
+      "term": "data protection",
+      "pos": "noun",
+      "ipa": "/ˈdeɪtə prəˌtekʃn/",
+      "definition": "laws and practices that control how personal information is collected, stored and used",
+      "example": "Under data protection rules, a gym should not keep members' fingerprints once they have cancelled their membership.",
+      "collocations": [
+        "data protection laws",
+        "comply with data protection rules",
+        "a data protection officer"
+      ],
+      "band": 6,
+      "note": "Used mainly before another noun: 'data protection law', 'data protection rules'. In British English 'data' can take a singular or plural verb; singular is more common.",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "dispute",
+      "term": "dispute",
+      "pos": "noun",
+      "ipa": "/dɪˈspjuːt/",
+      "definition": "a serious disagreement, especially one between people or groups that needs to be settled formally",
+      "example": "A long dispute between neighbours over a shared fence ended up costing both families far more than the fence itself.",
+      "collocations": [
+        "settle a dispute",
+        "a legal dispute",
+        "a dispute over sth",
+        "a pay dispute"
+      ],
+      "family": [
+        "dispute (v)",
+        "disputed (adj)"
+      ],
+      "band": 6,
+      "note": "Use 'over' or 'about' for the subject: 'a dispute over land'. The noun is also heard with the stress on the first syllable in British English.",
+      "tags": [
+        "civil-law"
+      ]
+    },
+    {
+      "id": "curfew",
+      "term": "curfew",
+      "pos": "noun",
+      "ipa": "/ˈkɜːfjuː/",
+      "definition": "a rule that people, or a particular group of people, must stay indoors between certain times, usually at night",
+      "example": "Some towns have considered a night-time curfew for teenagers, but critics say it punishes the many for the behaviour of a few.",
+      "collocations": [
+        "impose a curfew",
+        "lift a curfew",
+        "a night-time curfew",
+        "break a curfew"
+      ],
+      "band": 7,
+      "note": "Also used informally for family rules: 'My parents gave me an eleven o'clock curfew.'",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "code-of-conduct",
+      "term": "code of conduct",
+      "pos": "noun",
+      "ipa": "/ˌkəʊd əv ˈkɒndʌkt/",
+      "definition": "a set of written rules that explains how members of an organisation or profession are expected to behave",
+      "example": "Every new employee has to sign the company's code of conduct, which covers everything from social media use to accepting gifts.",
+      "collocations": [
+        "draw up a code of conduct",
+        "breach the code of conduct",
+        "a professional code of conduct"
+      ],
+      "band": 6,
+      "note": "The noun 'conduct' is stressed on the first syllable, /ˈkɒndʌkt/; the verb is /kənˈdʌkt/.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "lay-down-the-law",
+      "term": "lay down the law",
+      "pos": "idiom",
+      "ipa": "/ˌleɪ ˌdaʊn ðə ˈlɔː/",
+      "definition": "to tell people firmly, and often angrily, what they must do",
+      "example": "When my brother and I kept arguing over the computer, our father finally laid down the law and gave us one hour each.",
+      "collocations": [
+        "lay down the law to sb",
+        "finally lay down the law"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Informal and about personal authority, not about making real laws. The past form is 'laid down the law'.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "by-the-book",
+      "term": "by the book",
+      "pos": "idiom",
+      "ipa": "/ˌbaɪ ðə ˈbʊk/",
+      "definition": "strictly according to the rules",
+      "example": "Our new manager does everything by the book, which is reassuring but makes even simple requests painfully slow.",
+      "collocations": [
+        "do things by the book",
+        "go by the book",
+        "play it by the book"
+      ],
+      "band": 7,
+      "note": "It can be positive (careful and honest) or negative (inflexible), so make your attitude clear from the context.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "overturn",
+      "term": "overturn",
+      "pos": "verb",
+      "ipa": "/ˌəʊvəˈtɜːn/",
+      "definition": "to officially change a legal decision so that it no longer has effect",
+      "example": "The ban on street performers was overturned after a judge decided that it restricted freedom of expression.",
+      "synonyms": [
+        "reverse",
+        "quash"
+      ],
+      "collocations": [
+        "overturn a decision",
+        "overturn a ban",
+        "overturn a ruling"
+      ],
+      "band": 7,
+      "note": "It is not a Task 1 trend verb. Literally it also means to turn over: 'The lorry overturned on the bend.'",
+      "tags": [
+        "courts"
+      ]
+    },
+    {
+      "id": "repeal",
+      "term": "repeal",
+      "pos": "verb",
+      "ipa": "/rɪˈpiːl/",
+      "definition": "to officially end a law so that it no longer applies",
+      "example": "Campaigners are calling on the government to repeal a law that prevents small farmers from swapping and selling their own seeds.",
+      "collocations": [
+        "repeal a law",
+        "repeal legislation",
+        "calls to repeal"
+      ],
+      "family": [
+        "repeal (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Use 'repeal' for whole laws made by a parliament, 'overturn' for court decisions and 'lift' for bans.",
+      "tags": [
+        "making-laws"
+      ]
+    },
+    {
+      "id": "infringe",
+      "term": "infringe",
+      "pos": "verb",
+      "ipa": "/ɪnˈfrɪndʒ/",
+      "definition": "to break a law or to limit someone's legal rights",
+      "example": "Critics claim that compulsory identity checks at football stadiums would infringe fans' privacy.",
+      "collocations": [
+        "infringe sb's rights",
+        "infringe on sb's privacy",
+        "infringe copyright"
+      ],
+      "family": [
+        "infringement (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Transitive ('infringe copyright'), or with 'on' or 'upon' when it means limiting a freedom: 'infringe on personal liberty'.",
+      "tags": [
+        "breaking-rules"
+      ]
+    },
+    {
+      "id": "be-entitled-to",
+      "term": "be entitled to",
+      "pos": "phrase",
+      "ipa": "/bi ɪnˈtaɪtld tə/",
+      "definition": "to have the right to have or do something",
+      "example": "Part-time workers should be entitled to the same holiday pay, in proportion to their hours, as full-time staff.",
+      "collocations": [
+        "be entitled to compensation",
+        "be legally entitled to",
+        "be entitled to do sth"
+      ],
+      "family": [
+        "entitlement (n)"
+      ],
+      "band": 6,
+      "note": "Followed by a noun or an infinitive: 'entitled to free care', 'entitled to vote'. Do not write 'entitled for'.",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "the-letter-of-the-law",
+      "term": "the letter of the law",
+      "pos": "idiom",
+      "ipa": "/ðə ˌletər əv ðə ˈlɔː/",
+      "definition": "the exact wording of a rule or statute, as opposed to the general purpose it was meant to achieve",
+      "example": "The company followed the letter of the law but clearly ignored its spirit by moving profits abroad to reduce its tax bill.",
+      "collocations": [
+        "obey the letter of the law",
+        "stick to the letter of the law",
+        "the spirit of the law"
+      ],
+      "band": 8,
+      "note": "Usually contrasted with 'the spirit of the law': a neat way to argue that something is legal but still wrong.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "ignorance-of-the-law-is-no-excuse",
+      "term": "ignorance of the law is no excuse",
+      "pos": "phrase",
+      "definition": "a principle meaning that people cannot avoid punishment by saying they did not know a rule existed",
+      "example": "The tourists said they had not seen the sign, but the officer reminded them that ignorance of the law is no excuse.",
+      "collocations": [
+        "remind sb that ignorance of the law is no excuse",
+        "as the saying goes, ignorance of the law is no excuse",
+        "plead ignorance"
+      ],
+      "band": 7,
+      "note": "A fixed saying used to justify fining or punishing someone. In an essay you could question it when laws are complicated or badly publicised.",
+      "tags": [
+        "principles"
+      ]
+    },
+    {
+      "id": "be-against-the-law",
+      "term": "be against the law",
+      "pos": "phrase",
+      "ipa": "/bi əˌɡenst ðə ˈlɔː/",
+      "definition": "to be forbidden by the rules of a country",
+      "example": "In some places it is against the law to leave a young child alone in a parked car.",
+      "synonyms": [
+        "illegal",
+        "unlawful"
+      ],
+      "collocations": [
+        "it is against the law to do sth",
+        "be strictly against the law"
+      ],
+      "band": 5,
+      "note": "A natural spoken alternative to 'illegal'. Note the pattern 'It's against the law to...', not 'It's against the law that...'.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "within-your-rights",
+      "term": "within your rights",
+      "pos": "phrase",
+      "ipa": "/wɪˌðɪn jə ˈraɪts/",
+      "definition": "legally or morally allowed to do something",
+      "example": "As a tenant, you are within your rights to ask the landlord for a written contract before you move in.",
+      "collocations": [
+        "be well within your rights to do sth",
+        "act within your rights"
+      ],
+      "band": 7,
+      "note": "'Well within' adds emphasis. Change the pronoun to fit: 'They were within their rights to refuse.'",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "legal-battle",
+      "term": "legal battle",
+      "pos": "noun",
+      "ipa": "/ˌliːɡl ˈbætl/",
+      "definition": "a long and difficult effort to win a case or a disagreement in court",
+      "example": "After a five-year legal battle, the villagers finally won the right to keep their land.",
+      "collocations": [
+        "a lengthy legal battle",
+        "win a legal battle",
+        "a legal battle over sth"
+      ],
+      "band": 6,
+      "note": "Journalistic in tone; useful in essays to show that court cases cost time and money as well as fees.",
+      "tags": [
+        "courts"
+      ]
+    },
+    {
+      "id": "legal-advice",
+      "term": "legal advice",
+      "pos": "noun",
+      "ipa": "/ˌliːɡl ədˈvaɪs/",
+      "definition": "professional guidance about what the law says and what someone should do in a particular situation",
+      "example": "Before signing a contract to rent a shop, it is wise to get some legal advice.",
+      "collocations": [
+        "seek legal advice",
+        "free legal advice",
+        "take legal advice"
+      ],
+      "band": 5,
+      "note": "'Advice' is uncountable: 'some legal advice' or 'a piece of legal advice', never 'a legal advice' or 'advices'.",
+      "tags": [
+        "justice"
+      ]
+    },
+    {
+      "id": "legitimate",
+      "term": "legitimate",
+      "pos": "adjective",
+      "ipa": "/lɪˈdʒɪtɪmət/",
+      "definition": "allowed by law, or fair and reasonable",
+      "example": "Protesting peacefully outside parliament is a legitimate way of expressing opposition to a new law.",
+      "antonyms": [
+        "illegitimate"
+      ],
+      "collocations": [
+        "a legitimate reason",
+        "a legitimate concern",
+        "a legitimate business"
+      ],
+      "family": [
+        "legitimacy (n)",
+        "legitimately (adv)"
+      ],
+      "band": 7,
+      "note": "Two meanings: lawful ('a legitimate business') and reasonable ('a legitimate concern'). The second is very useful when conceding a point in an essay.",
+      "tags": [
+        "principles"
+      ]
+    },
+    {
+      "id": "rights-and-responsibilities",
+      "term": "rights and responsibilities",
+      "pos": "phrase",
+      "ipa": "/ˌraɪts ən rɪˌspɒnsəˈbɪlətiz/",
+      "definition": "the things people are allowed to do together with the duties they must carry out",
+      "example": "Schools should teach young people about their rights and responsibilities as citizens, not only about how laws are made.",
+      "collocations": [
+        "the rights and responsibilities of citizens",
+        "balance rights and responsibilities"
+      ],
+      "band": 6,
+      "note": "A fixed pair in this order. Essays often argue that the two go together: 'With rights come responsibilities.'",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "unlawful",
+      "term": "unlawful",
+      "pos": "adjective",
+      "ipa": "/ʌnˈlɔːfl/",
+      "definition": "not allowed by law",
+      "example": "The court found that dismissing the worker for joining a trade union was unlawful.",
+      "synonyms": [
+        "illegal"
+      ],
+      "antonyms": [
+        "lawful"
+      ],
+      "collocations": [
+        "unlawful dismissal",
+        "declare sth unlawful",
+        "unlawful discrimination"
+      ],
+      "band": 7,
+      "note": "More formal than 'illegal' and common for actions that break civil or employment law: 'unlawful dismissal' sounds natural, 'illegal dismissal' less so.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "fundamental-rights",
+      "term": "fundamental rights",
+      "pos": "noun",
+      "ipa": "/ˌfʌndəˌmentl ˈraɪts/",
+      "definition": "the most basic freedoms and protections that a legal system guarantees, such as equality and freedom of thought",
+      "example": "Any measure that limits fundamental rights, such as freedom of movement, should be clearly justified and temporary.",
+      "collocations": [
+        "protect fundamental rights",
+        "a violation of fundamental rights",
+        "fundamental rights and freedoms"
+      ],
+      "band": 7,
+      "note": "A stronger, more formal alternative to 'basic rights'.",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "proportionate",
+      "term": "proportionate",
+      "pos": "adjective",
+      "ipa": "/prəˈpɔːʃənət/",
+      "definition": "reasonable and fair because it matches the size or seriousness of the problem it deals with",
+      "example": "Closing every park in the city because of litter in one of them would hardly be a proportionate response.",
+      "antonyms": [
+        "disproportionate"
+      ],
+      "collocations": [
+        "a proportionate response",
+        "proportionate measures",
+        "be proportionate to sth"
+      ],
+      "family": [
+        "proportion (n)",
+        "proportionately (adv)"
+      ],
+      "band": 7,
+      "note": "Followed by 'to': 'The fine should be proportionate to the harm caused.' Its opposite, 'disproportionate', is very common when criticising a rule as too harsh.",
+      "tags": [
+        "principles"
+      ]
+    },
+    {
+      "id": "take-the-law-into-your-own-hands",
+      "term": "take the law into your own hands",
+      "pos": "idiom",
+      "definition": "to punish someone yourself instead of waiting for the police or the courts to act",
+      "example": "When residents feel the police ignore their complaints, there is a risk that some will take the law into their own hands.",
+      "collocations": [
+        "be tempted to take the law into your own hands",
+        "people taking the law into their own hands"
+      ],
+      "band": 7,
+      "note": "Always negative: it describes unofficial and often violent punishment. Change the pronoun to fit: 'they took the law into their own hands'.",
+      "tags": [
+        "idioms"
+      ]
+    },
+    {
+      "id": "the-right-to-protest",
+      "term": "the right to protest",
+      "pos": "noun",
+      "ipa": "/ðə ˌraɪt tə ˈprəʊtest/",
+      "definition": "the legal freedom of people to gather and show publicly that they disagree with something",
+      "example": "Banning all marches during the summit would undermine the right to protest, even if it made policing easier.",
+      "collocations": [
+        "defend the right to protest",
+        "restrictions on the right to protest",
+        "exercise the right to protest"
+      ],
+      "band": 7,
+      "note": "The noun 'protest' is stressed on the first syllable, /ˈprəʊtest/; the verb is usually /prəˈtest/.",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "court-order",
+      "term": "court order",
+      "pos": "noun",
+      "ipa": "/ˈkɔːt ɔːdə(r)/",
+      "definition": "an official instruction from a judge that a person or organisation must obey",
+      "example": "The factory was forced to stop working at night by a court order obtained by local residents.",
+      "collocations": [
+        "obtain a court order",
+        "issue a court order",
+        "comply with a court order"
+      ],
+      "band": 6,
+      "note": "'Under a court order' is also common: 'The website was closed under a court order.'",
+      "tags": [
+        "courts"
+      ]
+    },
+    {
+      "id": "be-subject-to",
+      "term": "be subject to",
+      "pos": "phrase",
+      "ipa": "/bi ˈsʌbdʒɪkt tə/",
+      "definition": "to be controlled or affected by a law, rule or condition",
+      "example": "Private schools should be subject to the same inspections as state schools.",
+      "collocations": [
+        "be subject to approval",
+        "be subject to regulation",
+        "be subject to change"
+      ],
+      "band": 7,
+      "note": "Stress 'subject' on the first syllable here. 'Subject to' can also mean 'depending on': 'subject to availability'.",
+      "tags": [
+        "rules"
+      ]
+    },
+    {
+      "id": "equal-rights",
+      "term": "equal rights",
+      "pos": "noun",
+      "ipa": "/ˌiːkwəl ˈraɪts/",
+      "definition": "the same legal freedoms and protections for all people, whatever their sex, race, religion or other differences",
+      "example": "The campaign for equal rights in the workplace led to laws requiring men and women to be paid the same for the same work.",
+      "collocations": [
+        "campaign for equal rights",
+        "equal rights for women",
+        "equal rights legislation"
+      ],
+      "band": 6,
+      "note": "Plural. Compare 'equal opportunities', which is about fair chances, for example in education and jobs.",
+      "tags": [
+        "rights"
+      ]
+    },
+    {
+      "id": "mediation",
+      "term": "mediation",
+      "pos": "noun",
+      "ipa": "/ˌmiːdiˈeɪʃn/",
+      "definition": "a way of settling a disagreement in which a neutral person helps both sides reach an agreement without going to court",
+      "example": "Family disputes are often settled more cheaply and calmly through mediation than through a court case.",
+      "collocations": [
+        "go to mediation",
+        "through mediation",
+        "a mediation service"
+      ],
+      "family": [
+        "mediate (v)",
+        "mediator (n)"
+      ],
+      "band": 7,
+      "note": "Unlike a judge, a mediator does not decide who is right: both sides must agree on the outcome.",
+      "tags": [
+        "civil-law"
+      ]
+    },
+    {
+      "id": "jurisdiction",
+      "term": "jurisdiction",
+      "pos": "noun",
+      "ipa": "/ˌdʒʊərɪsˈdɪkʃn/",
+      "definition": "the official power to make legal decisions, or the area in which a particular set of laws or a court has that power",
+      "example": "Online platforms based abroad often claim that they fall outside the jurisdiction of national courts.",
+      "collocations": [
+        "fall outside sb's jurisdiction",
+        "have jurisdiction over",
+        "within the jurisdiction of"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal. Useful for essays about the internet and global companies, where laws stop at borders but services do not.",
+      "tags": [
+        "courts"
+      ]
+    },
+    {
+      "id": "fall-foul-of",
+      "term": "fall foul of",
+      "pos": "idiom",
+      "ipa": "/ˌfɔːl ˈfaʊl əv/",
+      "definition": "to get into trouble because you have broken a rule or law, often without intending to",
+      "example": "Many small businesses fall foul of tax rules simply because the paperwork is so complicated.",
+      "collocations": [
+        "fall foul of the law",
+        "fall foul of the rules",
+        "fall foul of the authorities"
+      ],
+      "band": 8,
+      "note": "Mainly British. The past form is 'fell foul of'. Follow it with the rule or the authority that you are in trouble with.",
+      "tags": [
+        "breaking-rules"
+      ]
+    }
+  ]
+}

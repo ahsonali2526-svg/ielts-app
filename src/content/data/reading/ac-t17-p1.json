@@ -1,0 +1,229 @@
+{
+  "kind": "reading",
+  "id": "ac-t17-p1",
+  "module": "academic",
+  "test": 17,
+  "part": 1,
+  "title": "Pressed into Clay: The Story of Cuneiform",
+  "blurb": "How a script made by pressing reeds into wet clay began as bookkeeping, kept merchants honest for three thousand years, was forgotten, and was finally read again.",
+  "topic": "history",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Pressed into Clay: The Story of Cuneiform",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In the middle of the nineteenth century, diplomats and travellers digging into ancient mounds in what is now Iraq began sending crates of inscribed stone and clay back to the museums of Europe. Much of it was covered in rows of tiny marks shaped like wedges, and nobody alive could read them. The script, now called cuneiform from the Latin cuneus, meaning 'wedge', had fallen out of use around eighteen centuries earlier; the last securely dated example, an astronomical record, was written in the first century AD. Over more than three thousand years, cuneiform was used for several quite different languages, among them Sumerian, Akkadian and Hittite, and it recorded everything from receipts and school exercises to royal letters, laws and long poems."
+        },
+        {
+          "label": "B",
+          "text": "The oldest examples come from Uruk, a city in southern Mesopotamia, and date from towards the end of the fourth millennium BC. They are neither poems nor royal proclamations but administrative records: lists of barley, beer, livestock and workers' rations, made by officials who needed to keep track of what entered and left the city's stores. Some scholars believe that the system grew out of an older practice of counting goods with small clay tokens. Whatever its origins, writing in Mesopotamia appears to have begun as a tool of bookkeeping, and only gradually was it adapted to record personal names, prayers and stories."
+        },
+        {
+          "label": "C",
+          "text": "The materials could hardly have been simpler. Clay was plentiful in the valleys of the Tigris and Euphrates, and a scribe needed only a lump of it, cleaned of grit and shaped into a tablet, often small enough to rest in one palm. The writing tool was a stylus cut from a reed. At first, signs were drawn as pictures with a pointed tip, so that the sign for an ox looked something like an ox's head. Drawing curves in damp clay, however, drags the surface and leaves ragged edges. Scribes therefore began to press the cut end of the reed into the clay instead, building each sign from a few short impressions. This was quicker and neater, but because straight wedges cannot easily imitate curves, the signs gradually lost almost all resemblance to the objects they had once depicted."
+        },
+        {
+          "label": "D",
+          "text": "A finished tablet was normally left to dry in the sun. Sun-dried clay survives years of handling, yet it can be softened again with water, and tablets used for school exercises could be soaked and reshaped so that the clay was used again. Texts meant to last, such as copies made for a royal library, were sometimes fired in a kiln, which turns clay into something close to pottery. Ironically, many collections owe their survival to disaster: when an enemy set fire to a palace, the heat could bake the tablets stored inside."
+        },
+        {
+          "label": "E",
+          "text": "Because clay keeps the shape of whatever is pressed into it, Mesopotamians developed ingenious ways of protecting documents against fraud. A contract or a letter could be wrapped in a thin envelope of clay, which was then sealed by rolling a cylinder seal across it: a small stone cylinder carved with a design that left a continuous raised picture in the soft surface. Since every seal was different, the impression served much the same purpose as a signature does today. If the parties later disagreed about an agreement, the envelope could be broken open in front of witnesses and the text inside checked. At one trading settlement in central Anatolia, in modern Turkey, archaeologists have recovered more than twenty thousand tablets left by merchants from the city of Assur nearly four thousand years ago, some still inside their envelopes."
+        },
+        {
+          "label": "F",
+          "text": "Learning to write took years. Pupils, most of them boys from prosperous families, attended a school known in Sumerian as the 'tablet house', where they spent a long time copying lists of signs and words before moving on to model letters, contracts and literary works. Mathematics was an important part of the training, and scribes calculated in a number system based on sixty rather than ten. Traces of that system survive in the sixty minutes of an hour and the sixty seconds of a minute."
+        },
+        {
+          "label": "G",
+          "text": "Reading cuneiform again took most of the nineteenth century. The key was a long inscription carved high on a cliff at Behistun in western Iran on the orders of the Persian king Darius I, who ruled in the late sixth and early fifth centuries BC. It gives the same account in three languages, all written in cuneiform: Old Persian, Elamite and Babylonian. Old Persian, which uses only a few dozen signs, was worked out first and then served as a guide to the Babylonian version. This proved far more difficult, because Babylonian uses hundreds of signs, many of which can stand for more than one sound or word. Doubts persisted until 1857, when a learned society in London sent copies of a recently discovered inscription to four scholars, who translated it without consulting one another. Their sealed translations agreed so closely that the sceptics were largely silenced."
+        },
+        {
+          "label": "H",
+          "text": "Even now, reading cuneiform is the work of a small number of specialists, and there is far more material than they can manage. Museums hold hundreds of thousands of tablets, many broken into fragments, and a large proportion have never been published. The pace is increasing, however. Tablets are now scanned in three dimensions, so that experts on the other side of the world can study them without travelling, and computer programs compare thousands of fragments to suggest which pieces once belonged to the same tablet, a task that used to depend on a scholar's memory."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Cuneiform was still being written when the first tablets reached European museums.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A says the script 'had fallen out of use around eighteen centuries earlier' than the middle of the nineteenth century, when the tablets started arriving in Europe. So it was no longer being written at that time. The fact that nobody could read the tablets may tempt you towards TRUE, but it actually supports FALSE.",
+          "evidence": "had fallen out of use around eighteen centuries earlier"
+        },
+        {
+          "n": 2,
+          "prompt": "The earliest cuneiform texts were mainly concerned with keeping track of goods.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B describes the oldest examples as 'administrative records' listing barley, beer, livestock and workers' rations, made by officials who needed 'to keep track of what entered and left the city's stores'. This matches the statement, and the paragraph adds that writing began 'as a tool of bookkeeping'.",
+          "evidence": "They are neither poems nor royal proclamations but administrative records"
+        },
+        {
+          "n": 3,
+          "prompt": "Reeds suitable for making a stylus had to be brought into Mesopotamia from other regions.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C says clay was plentiful in the river valleys and that the stylus was 'cut from a reed', but it never says where the reeds came from. Because the passage stresses that the clay was local, you may be tempted to decide about the reeds as well, but there is no information on this."
+        },
+        {
+          "n": 4,
+          "prompt": "The change to pressing signs into the clay made them harder to recognise as pictures.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C explains that scribes began to press the reed into the clay instead of drawing, and that, because straight wedges cannot easily imitate curves, 'the signs gradually lost almost all resemblance to the objects they had once depicted'. Losing their resemblance to objects means they became harder to recognise as pictures.",
+          "evidence": "because straight wedges cannot easily imitate curves, the signs gradually lost almost all resemblance to the objects they had once depicted"
+        },
+        {
+          "n": 5,
+          "prompt": "Once a tablet had dried in the sun, its clay could not be used again.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph D says sun-dried clay 'can be softened again with water' and that school tablets 'could be soaked and reshaped so that the clay was used again'. This contradicts the statement. Do not confuse sun-dried tablets with fired ones, which become 'something close to pottery'.",
+          "evidence": "tablets used for school exercises could be soaked and reshaped so that the clay was used again"
+        },
+        {
+          "n": 6,
+          "prompt": "Families had to pay high fees to send their sons to a 'tablet house'.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F says most pupils were boys 'from prosperous families', which may suggest that schooling was expensive. However, the passage says nothing about fees or what families paid, so there is no information on this."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Protecting and reading clay tablets",
+        "text": "# Guarding against fraud\n- letters and contracts could be enclosed in a clay [[7]]\n- a cylinder seal rolled across the clay acted like a modern [[8]]\n- in a dispute, the outer layer was broken while [[9]] watched\n# Deciphering the script\n- an inscription in three languages was carved on a [[10]] in western Iran\n- Babylonian was harder to decipher than Old Persian because it has hundreds of [[11]]"
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "envelope"
+          ],
+          "explanation": "Paragraph E says a contract or letter 'could be wrapped in a thin envelope of clay'. 'Enclosed in' paraphrases 'wrapped in'. The cylinder seal is used afterwards to seal this envelope, so it is not the answer here.",
+          "evidence": "A contract or a letter could be wrapped in a thin envelope of clay"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "signature"
+          ],
+          "explanation": "Paragraph E says the seal impression 'served much the same purpose as a signature does today'. 'Acted like a modern' paraphrases 'served much the same purpose as ... today'.",
+          "evidence": "the impression served much the same purpose as a signature does today"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "witnesses"
+          ],
+          "explanation": "Paragraph E says the envelope 'could be broken open in front of witnesses'. 'While witnesses watched' paraphrases 'in front of witnesses'. The 'parties' are the people who disagreed, not the people watching.",
+          "evidence": "the envelope could be broken open in front of witnesses"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "cliff"
+          ],
+          "explanation": "Paragraph G says the Behistun inscription was 'carved high on a cliff' in western Iran and gives the same account in three languages. Only one word is allowed, so the answer is 'cliff'.",
+          "evidence": "a long inscription carved high on a cliff at Behistun in western Iran"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "signs"
+          ],
+          "explanation": "Paragraph G says Old Persian 'uses only a few dozen signs' but Babylonian 'uses hundreds of signs', which made it 'far more difficult'. Many of these signs can also stand for more than one sound, but the gap needs the thing there are hundreds of.",
+          "evidence": "This proved far more difficult, because Babylonian uses hundreds of signs"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO ways in which modern technology is helping specialists who study cuneiform are mentioned in the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "translating whole texts automatically"
+        },
+        {
+          "key": "B",
+          "text": "allowing experts to examine tablets held in distant collections"
+        },
+        {
+          "key": "C",
+          "text": "working out when each tablet was written"
+        },
+        {
+          "key": "D",
+          "text": "identifying pieces that come from the same tablet"
+        },
+        {
+          "key": "E",
+          "text": "repairing tablets that have been damaged"
+        }
+      ],
+      "items": [
+        {
+          "n": 12,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph H says tablets are scanned in three dimensions 'so that experts on the other side of the world can study them without travelling'. This is option B. Option A is not mentioned: computers help to join fragments, but the passage never says they translate texts.",
+          "evidence": "so that experts on the other side of the world can study them without travelling"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph H says computer programs 'suggest which pieces once belonged to the same tablet'. This is option D. Option E may tempt, but suggesting which fragments match is not the same as physically repairing a tablet.",
+          "evidence": "computer programs compare thousands of fragments to suggest which pieces once belonged to the same tablet"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Mesopotamia",
+      "meaning": "the ancient name for the land between the Tigris and Euphrates rivers, mostly in modern Iraq"
+    },
+    {
+      "term": "stylus",
+      "meaning": "a pointed or shaped tool used for writing on a soft surface"
+    },
+    {
+      "term": "kiln",
+      "meaning": "a very hot oven used for baking clay or pottery"
+    },
+    {
+      "term": "Anatolia",
+      "meaning": "the large peninsula of land that forms most of modern Turkey"
+    }
+  ]
+}

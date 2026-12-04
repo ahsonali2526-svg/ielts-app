@@ -1,0 +1,338 @@
+{
+  "kind": "listening",
+  "id": "ls-t24-p2",
+  "test": 24,
+  "part": 2,
+  "title": "A first-day briefing at the rebuilt Harbourgate Centre",
+  "blurb": "The manager of a shopping centre that has just reopened after rebuilding prepares new customer service staff for shoppers' questions and shows them where everything is on the ground floor.",
+  "topic": "business",
+  "scenario": "You will hear the manager of a shopping centre talking to a group of new customer service assistants on their first day at work.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Tessa",
+      "role": "Manager of Harbourgate Shopping Centre",
+      "gender": "female",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Morning, everyone, and welcome to your first day. I'm Tessa, the centre manager here at Harbourgate. As you know, we reopened just over two weeks ago after eighteen months of rebuilding, and it's been far busier than we expected, which is exactly why we've taken on extra customer service staff. Shoppers will ask you all sorts of things, so I'll go through the questions we hear most often, and then I'll show you where everything is."
+    },
+    {
+      "speaker": "A",
+      "text": "The first thing people want to know is why we closed at all, and you'll hear plenty of theories. Some of our regulars are convinced it was because the big chains wanted larger shops. It's true that a few units are bigger now, but that was decided later, once the work had already been planned. Others will tell you it was the heating. It was certainly old, and we have replaced it, but that wasn't the reason either."
+    },
+    {
+      "speaker": "A",
+      "text": "What actually happened is that a routine survey found the concrete panels in the roof were weakening, and the engineers said they weren't safe to leave in place. Once the roof had to come off, it made sense to rebuild the whole interior at the same time. So if anyone asks, that's the answer: it was the roof."
+    },
+    {
+      "speaker": "A",
+      "text": "Second, parking. In the old centre, parking was only free on Sundays. Now it is free for three hours, for everybody, every day of the week. Some centres only give free parking if you can show a receipt from one of the shops, and we did consider that, but in a trial it caused long queues at the pay machines, so we dropped the idea. After three hours there's a charge, which is shown on the boards at the car park entrance."
+    },
+    {
+      "speaker": "A",
+      "text": "Third, the quiet hour. This is an hour when we turn the music off, dim the lights and ask the shops to keep announcements to a minimum, for people who find busy, noisy places difficult. Before the closure it ran on Sunday mornings, but that clashed with the farmers' market outside, which is anything but quiet."
+    },
+    {
+      "speaker": "A",
+      "text": "We thought about holding it on weekday mornings, before the shops open, but very few shops could get their staff in that early. So now it takes place on Tuesday evenings, from six until seven. Please do mention it to shoppers, because we'd like more people to know about it."
+    },
+    {
+      "speaker": "A",
+      "text": "And lastly, the Harbourgate app, which shoppers keep asking for help with. It does include some special offers, but to be honest they're the same ones you'll see in the shop windows, so don't sell it on that. And you can't book anything through it, not even the quiet hour, because there's no need to book."
+    },
+    {
+      "speaker": "A",
+      "text": "Where it really helps is with parking. It shows, minute by minute, how many spaces are free on each level of the car park, which saves people driving round and round on a busy Saturday."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, let's look at the plan in your welcome pack. We're standing just inside the main entrance, on Bridge Street, so the street is behind you and the escalators are straight ahead, in the middle of the centre."
+    },
+    {
+      "speaker": "A",
+      "text": "Customer services is where you'll be based for most of your shifts. In the old centre it was tucked away upstairs, and lots of shoppers never found it. Now it couldn't be easier: it's the first unit on your right as you come in. Opposite it, the unit immediately to your left is a shoe shop."
+    },
+    {
+      "speaker": "A",
+      "text": "If you carry on along the front past customer services, you'll come to the post office, which is in the corner unit on the right. It's a full post office, so people can send parcels and pay bills there as well as buy stamps."
+    },
+    {
+      "speaker": "A",
+      "text": "Parents often ask about the family room, where they can change a baby or feed them in peace. To get there, turn left as you come in and walk past the shoe shop. The family room is just beyond it, in the corner. It's got comfortable chairs and a microwave for warming bottles."
+    },
+    {
+      "speaker": "A",
+      "text": "At the back of the centre, on the left-hand side, is the supermarket, which takes up the whole corner. The pharmacy used to be near the entrance, but it's moved into the unit right beside the supermarket, so people can pick up their prescriptions while they're doing their food shopping."
+    },
+    {
+      "speaker": "A",
+      "text": "Something that's completely new is the click-and-collect lockers, where shoppers pick up things they've ordered online. They aren't in a shop unit at all. If you walk straight ahead towards the escalators, you'll see two kiosks in the walkway, one on each side. The kiosk to the left of the escalators is a flower stall. The lockers are in the one on the right."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, the back of the centre on the right-hand side. The car park lifts are in the corner there. The unit on the corner of the main walkway, nearest the escalators, is a new café, and between the café and the lifts you'll find the key-cutting and watch-repair shop, which is very handy for people coming in from the car park."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that's the tour on paper. In a minute we'll walk round it together, and then you'll spend the rest of the morning working alongside one of the team on the desk."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why did the shopping centre close for rebuilding?",
+          "choices": [
+            "The heating system needed to be replaced.",
+            "The roof was found to be unsafe.",
+            "The large chains wanted bigger shops."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Tessa rejects both popular theories: the bigger units were 'decided later', and the old heating 'wasn't the reason either'. A survey found the roof panels 'weren't safe to leave in place', so the answer is the roof.",
+          "evidence": "a routine survey found the concrete panels in the roof were weakening, and the engineers said they weren't safe to leave in place"
+        },
+        {
+          "n": 2,
+          "prompt": "What is the parking arrangement at the centre now?",
+          "choices": [
+            "It is free for everyone for up to three hours.",
+            "It is free for shoppers who show a receipt.",
+            "It is free only on Sundays."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Free parking only on Sundays was the arrangement in the old centre, and the receipt scheme was dropped after a trial caused queues. Parking is now free for three hours 'for everybody, every day of the week'.",
+          "evidence": "Now it is free for three hours, for everybody, every day of the week."
+        },
+        {
+          "n": 3,
+          "prompt": "When does the quiet hour take place?",
+          "choices": [
+            "on Sunday mornings",
+            "on weekday mornings before the shops open",
+            "on Tuesday evenings"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Sunday mornings was the old time, but it clashed with the farmers' market, and weekday mornings were considered and rejected because shops could not get staff in early enough. It now runs 'on Tuesday evenings, from six until seven'.",
+          "evidence": "So now it takes place on Tuesday evenings, from six until seven."
+        },
+        {
+          "n": 4,
+          "prompt": "According to the speaker, what is the most useful feature of the centre's app?",
+          "choices": [
+            "It shows how many parking spaces are available.",
+            "It offers discounts that are not available in the shops.",
+            "It allows shoppers to book a place in the quiet hour."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The app's offers are 'the same ones you'll see in the shop windows', so B is wrong, and nothing can be booked through it, so C is wrong. 'Where it really helps' is in showing how many spaces are free in the car park.",
+          "evidence": "It shows, minute by minute, how many spaces are free on each level of the car park"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-I, for each place.",
+      "map": {
+        "height": 70,
+        "features": [
+          {
+            "kind": "road",
+            "points": [
+              [
+                0,
+                66
+              ],
+              [
+                100,
+                66
+              ]
+            ],
+            "label": "Bridge Street"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 8,
+            "w": 24,
+            "h": 20,
+            "label": "Supermarket"
+          },
+          {
+            "kind": "building",
+            "x": 84,
+            "y": 8,
+            "w": 10,
+            "h": 18,
+            "label": "Car park lifts"
+          },
+          {
+            "kind": "building",
+            "x": 45,
+            "y": 31,
+            "w": 10,
+            "h": 8,
+            "label": "Escalators"
+          },
+          {
+            "kind": "building",
+            "x": 8,
+            "y": 44,
+            "w": 16,
+            "h": 14,
+            "letter": "B"
+          },
+          {
+            "kind": "building",
+            "x": 28,
+            "y": 44,
+            "w": 14,
+            "h": 14,
+            "letter": "A"
+          },
+          {
+            "kind": "building",
+            "x": 58,
+            "y": 44,
+            "w": 14,
+            "h": 14,
+            "letter": "C"
+          },
+          {
+            "kind": "building",
+            "x": 76,
+            "y": 44,
+            "w": 16,
+            "h": 14,
+            "letter": "D"
+          },
+          {
+            "kind": "building",
+            "x": 33,
+            "y": 10,
+            "w": 10,
+            "h": 16,
+            "letter": "E"
+          },
+          {
+            "kind": "building",
+            "x": 57,
+            "y": 10,
+            "w": 11,
+            "h": 16,
+            "letter": "F"
+          },
+          {
+            "kind": "building",
+            "x": 71,
+            "y": 10,
+            "w": 10,
+            "h": 16,
+            "letter": "G"
+          },
+          {
+            "kind": "building",
+            "x": 57,
+            "y": 32,
+            "w": 8,
+            "h": 6,
+            "letter": "H"
+          },
+          {
+            "kind": "building",
+            "x": 35,
+            "y": 32,
+            "w": 8,
+            "h": 6,
+            "letter": "I"
+          },
+          {
+            "kind": "point",
+            "icon": "entrance",
+            "x": 50,
+            "y": 61,
+            "label": "Main entrance"
+          },
+          {
+            "kind": "you-are-here",
+            "x": 50,
+            "y": 55
+          }
+        ]
+      },
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Customer services",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Facing into the centre from the main entrance, customer services is 'the first unit on your right as you come in', which is C. A, opposite it on the left, is the shoe shop, and the old upstairs desk is not on this plan.",
+          "evidence": "it's the first unit on your right as you come in"
+        },
+        {
+          "n": 6,
+          "prompt": "Post office",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Carrying on along the front past customer services (C) brings you to the corner unit on the right, which is D.",
+          "evidence": "you'll come to the post office, which is in the corner unit on the right"
+        },
+        {
+          "n": 7,
+          "prompt": "Family room",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Turning left from the entrance, you pass the shoe shop (A), and the family room is 'just beyond it, in the corner', so it is B at the front left.",
+          "evidence": "The family room is just beyond it, in the corner."
+        },
+        {
+          "n": 8,
+          "prompt": "Pharmacy",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The pharmacy has moved from near the entrance to 'the unit right beside the supermarket', which fills the back left-hand corner. The only unit beside it is E.",
+          "evidence": "it's moved into the unit right beside the supermarket"
+        },
+        {
+          "n": 9,
+          "prompt": "Click-and-collect lockers",
+          "answer": [
+            "H"
+          ],
+          "explanation": "The lockers are in one of the two kiosks in the walkway beside the escalators. The kiosk on the left (I) is a flower stall, so the lockers are in the one on the right, H.",
+          "evidence": "The kiosk to the left of the escalators is a flower stall. The lockers are in the one on the right."
+        },
+        {
+          "n": 10,
+          "prompt": "Key cutting",
+          "answer": [
+            "G"
+          ],
+          "explanation": "At the back on the right, the lifts are in the corner and the café is the unit nearest the escalators (F). The key-cutting shop is 'between the café and the lifts', which is G.",
+          "evidence": "between the café and the lifts you'll find the key-cutting and watch-repair shop"
+        }
+      ]
+    }
+  ]
+}

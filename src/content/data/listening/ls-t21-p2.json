@@ -1,0 +1,318 @@
+{
+  "kind": "listening",
+  "id": "ls-t21-p2",
+  "test": 21,
+  "part": 2,
+  "title": "The Penmarrow Food Festival moves to the park",
+  "blurb": "On a local radio programme, the director of a town food festival explains this year's changes and gives listeners a tour of the five areas on the new site.",
+  "topic": "food",
+  "scenario": "You will hear a local radio presenter talking to the director of a town food festival about this year's event.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Owen",
+      "role": "Presenter on a local radio station",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Niamh",
+      "role": "Director of the Penmarrow Food Festival",
+      "gender": "female",
+      "accent": "irish"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "And now, with just over two weeks to go until the Penmarrow Food Festival, I'm delighted to welcome the festival director, Niamh Brennan, to the studio. Good morning, Niamh."
+    },
+    {
+      "speaker": "B",
+      "text": "Morning, Owen, and thanks for having me. It's a busy time of year for us, as you can imagine, but a happy one."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the big news is that the festival's moving. For as long as I can remember, it's been held in the Station Road car park. Why the change? Was it the rain last year?"
+    },
+    {
+      "speaker": "B",
+      "text": "Everyone asks me that! It's true that we had a very wet Sunday last year, and the car park turned into something of a lake. But we'd have coped with that. The real reason is that the land has been sold, and building work on a new block of flats starts there in the spring. So we simply had to find somewhere else."
+    },
+    {
+      "speaker": "A",
+      "text": "And where's that?"
+    },
+    {
+      "speaker": "B",
+      "text": "Victoria Park, down by the river. It's a beautiful setting, and honestly, I think people will prefer it. There's far more shade, and the children have room to run about."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's talk about tickets. They've changed too, haven't they?"
+    },
+    {
+      "speaker": "B",
+      "text": "A little. Children under twelve still get in free, as they always have, and you can still pay at the gate if you'd rather not book online. The difference is that last year you needed a separate ticket for each day. This year, one ticket, which costs £8, gets you in on both the Saturday and the Sunday."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds like good value. I gather there's also a new rule for the stallholders."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, and I'm really proud of this one. Last year we filled forty bins with paper plates and plastic forks. So this time, no stall is allowed to hand out disposable plates or cutlery. Everything's served on proper plates, and you pay a pound deposit, which you get back when you return them to the washing-up station."
+    },
+    {
+      "speaker": "A",
+      "text": "And are the traders happy about that?"
+    },
+    {
+      "speaker": "B",
+      "text": "Most of them, yes. We've also asked every stall to offer at least one dish for under £5, so that families aren't priced out, but that's a request, not a rule. And most of our traders cook with local produce anyway, although we've never made that a condition."
+    },
+    {
+      "speaker": "A",
+      "text": "Tell us about the cookery demonstrations. They're always one of the highlights."
+    },
+    {
+      "speaker": "B",
+      "text": "They'll be in the big marquee again, at the same times as last year, and we've got some wonderful chefs coming. But here's the new part. We've set up ten small cooking stations in front of the stage, so at every session, ten people from the audience can cook the dish alongside the chef, step by step."
+    },
+    {
+      "speaker": "A",
+      "text": "How do people get one of those places?"
+    },
+    {
+      "speaker": "B",
+      "text": "Just arrive early for the session you want: first come, first served. People have also asked whether the pupils from Penmarrow Primary School will be cooking on stage, but they'll be running a smoothie stall instead. No demonstrations from them this year."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, getting there. Parking in town on festival weekend has always been, shall we say, a challenge."
+    },
+    {
+      "speaker": "B",
+      "text": "It has, and Victoria Park has no car park of its own. There are bike racks at the main gate, but only enough for about fifty bikes. The train would normally be a good option, but there's engineering work on the line that weekend, so only one train an hour."
+    },
+    {
+      "speaker": "A",
+      "text": "So what would you recommend?"
+    },
+    {
+      "speaker": "B",
+      "text": "Honestly, the park and ride. Leave your car at the leisure centre on the ring road, and a free bus will take you to the main gate every ten minutes. It's by far the least stressful way to get there."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's take a quick tour of the site, then. What can people expect when they arrive?"
+    },
+    {
+      "speaker": "B",
+      "text": "There are five main areas. As you come in through the main gate, the first one you reach is the Riverside Market. That's where our local producers are: cheese, bread, honey, smoked fish. Most of them will be handing out little samples, and you don't pay a penny for those, so it's worth coming hungry."
+    },
+    {
+      "speaker": "A",
+      "text": "That sounds dangerous. What's next?"
+    },
+    {
+      "speaker": "B",
+      "text": "Next to the market is the Little Chefs tent, for children aged five to eleven. They can make their own pizzas or decorate biscuits. The sessions cost nothing, but they're so popular that you'll need to reserve a place on our website before the day. Last year we had to turn a lot of disappointed children away."
+    },
+    {
+      "speaker": "A",
+      "text": "And for the grown-ups?"
+    },
+    {
+      "speaker": "B",
+      "text": "Spice Street, where you'll find all the hot food stalls, from Korean barbecue to Ethiopian stews. We used to have a band there in the evenings, but the houses across the river complained, so it'll be quieter this year. What makes Spice Street special is the hours. Everything else on the site shuts at six, but Spice Street keeps serving until nine."
+    },
+    {
+      "speaker": "A",
+      "text": "Is it a good place for people with food allergies?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not really, because so many kitchens are working side by side. For that, I'd point you to The Bakehouse. Every stall there is completely free from gluten and nuts, so it's ideal for anyone with an allergy, and for parents of children with allergies, who often tell us they find food festivals stressful."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally?"
+    },
+    {
+      "speaker": "B",
+      "text": "Finally, the Garden Stage, which is where the talks are, on both days: farmers, food writers, a beekeeper. On the Sunday afternoon it also hosts the Great Penmarrow Bake Off. Anyone can enter a cake, and the best ones win prizes, including dinner for two at the Harbour Hotel."
+    },
+    {
+      "speaker": "A",
+      "text": "Niamh Brennan, thank you very much. The Penmarrow Food Festival is in Victoria Park on the 19th and 20th of June."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks, Owen. See you there."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why has the festival moved to a new site?",
+          "choices": [
+            "The old site was badly affected by rain.",
+            "The old site is going to be built on.",
+            "The organisers wanted a site with more shade."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Niamh admits the car park flooded, but says 'we'd have coped with that'. The real reason is that the land has been sold and flats are going to be built there. Shade is a benefit of the new park, not the reason for moving.",
+          "evidence": "The real reason is that the land has been sold, and building work on a new block of flats starts there in the spring."
+        },
+        {
+          "n": 2,
+          "prompt": "What is different about tickets this year?",
+          "choices": [
+            "Children under twelve can now get in free.",
+            "Tickets can no longer be bought at the gate.",
+            "One ticket is valid for both days of the festival."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Children 'still' get in free 'as they always have', so A is not new, and you 'can still pay at the gate', so B is wrong. The change is that one ticket now covers 'both the Saturday and the Sunday'.",
+          "evidence": "This year, one ticket, which costs £8, gets you in on both the Saturday and the Sunday."
+        },
+        {
+          "n": 3,
+          "prompt": "What must all stallholders do this year?",
+          "choices": [
+            "avoid giving out disposable plates and cutlery",
+            "sell at least one dish for under £5",
+            "cook only with local produce"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The new rule is that no stall may hand out disposable plates or cutlery. The cheap dish is only 'a request, not a rule', and local produce has 'never' been a condition.",
+          "evidence": "So this time, no stall is allowed to hand out disposable plates or cutlery."
+        },
+        {
+          "n": 4,
+          "prompt": "What is new about the cookery demonstrations?",
+          "choices": [
+            "They will take place in a different location.",
+            "Some of them will be given by local schoolchildren.",
+            "Some members of the audience will be able to cook too."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The demonstrations are 'in the big marquee again', so A is wrong, and the primary school pupils will run a smoothie stall, not demonstrations. The 'new part' is that ten audience members can cook the dish alongside the chef.",
+          "evidence": "ten people from the audience can cook the dish alongside the chef, step by step"
+        },
+        {
+          "n": 5,
+          "prompt": "What is the best way to travel to the festival, according to Niamh?",
+          "choices": [
+            "by car and then by bus",
+            "by bicycle",
+            "by train"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "There is space for only about fifty bikes, and engineering work means just one train an hour. Niamh recommends the park and ride: leave the car at the leisure centre on the ring road and take the free bus.",
+          "evidence": "Leave your car at the leisure centre on the ring road, and a free bus will take you to the main gate every ten minutes."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What does the speaker say about each area of the festival? Choose FIVE answers from the box and write the correct letter, A-G, next to each area.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "Free samples of food are handed out."
+        },
+        {
+          "key": "B",
+          "text": "Places must be booked in advance."
+        },
+        {
+          "key": "C",
+          "text": "It stays open later than the rest of the site."
+        },
+        {
+          "key": "D",
+          "text": "It is only open on one of the two days."
+        },
+        {
+          "key": "E",
+          "text": "It is suitable for people with food allergies."
+        },
+        {
+          "key": "F",
+          "text": "Visitors have the chance to win prizes."
+        },
+        {
+          "key": "G",
+          "text": "There will be live music in the evenings."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Riverside Market",
+          "answer": [
+            "A"
+          ],
+          "explanation": "The producers will be 'handing out little samples', and 'you don't pay a penny for those', so visitors are given free samples.",
+          "evidence": "Most of them will be handing out little samples, and you don't pay a penny for those"
+        },
+        {
+          "n": 7,
+          "prompt": "Little Chefs tent",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The sessions are free, but you 'need to reserve a place on our website before the day', which means booking in advance. A is the trap: the children make their own pizzas and biscuits, but nobody hands out free samples there.",
+          "evidence": "you'll need to reserve a place on our website before the day"
+        },
+        {
+          "n": 8,
+          "prompt": "Spice Street",
+          "answer": [
+            "C"
+          ],
+          "explanation": "The rest of the site shuts at six, but Spice Street serves until nine. G is the trap: the evening band has been dropped after complaints, and Niamh also says it is not a good place for people with allergies.",
+          "evidence": "Everything else on the site shuts at six, but Spice Street keeps serving until nine."
+        },
+        {
+          "n": 9,
+          "prompt": "The Bakehouse",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Every stall at The Bakehouse is free from gluten and nuts, so it is 'ideal for anyone with an allergy'. Niamh recommends it after saying Spice Street is not suitable.",
+          "evidence": "Every stall there is completely free from gluten and nuts, so it's ideal for anyone with an allergy"
+        },
+        {
+          "n": 10,
+          "prompt": "Garden Stage",
+          "answer": [
+            "F"
+          ],
+          "explanation": "In the Bake Off, 'the best ones win prizes'. D is the trap: the Bake Off is only on Sunday, but the Garden Stage itself has talks 'on both days'.",
+          "evidence": "Anyone can enter a cake, and the best ones win prizes"
+        }
+      ]
+    }
+  ]
+}

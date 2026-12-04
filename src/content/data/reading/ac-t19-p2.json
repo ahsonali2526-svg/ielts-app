@@ -1,0 +1,240 @@
+{
+  "kind": "reading",
+  "id": "ac-t19-p2",
+  "module": "academic",
+  "test": 19,
+  "part": 2,
+  "title": "Leaning into the Curve: The Uneven Career of the Tilting Train",
+  "blurb": "Trains that lean into bends promised faster journeys without new track. Engineers, a motion-sickness researcher and an economist weigh up what tilting really delivers and where it makes sense.",
+  "topic": "transport",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Leaning into the Curve: The Uneven Career of the Tilting Train",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Many of the world's main railway lines were laid out in the nineteenth century, when trains were slow and engineers followed river valleys and the contours of hills to keep costs down. Their curves suited the speeds of the age, but they hold back modern trains severely. One obvious solution is to build new, straighter lines, yet a high-speed line can take decades to plan and construct and costs enormous sums, especially in hilly country. Since the 1960s, engineers in several countries have pursued a cheaper alternative: trains whose bodies lean into a bend, much as a cyclist does, allowing them to travel faster on the track that already exists."
+        },
+        {
+          "label": "B",
+          "text": "What really limits a train's speed on a curve? A train rounding a bend tends to carry on in a straight line, so passengers feel pushed towards the outside of the curve. Track engineers counter this by raising the outer rail above the inner one, an arrangement known as cant. But cant cannot simply be increased without limit. Slow freight trains, and passenger trains that have to stop on a curve, would then lean inwards uncomfortably and press heavily on the lower rail, wearing it out. As a result, fast trains on lines shared with slower traffic usually take curves with less cant than they need. Surprisingly, the speed limit on many curves is set not by any risk of derailment but by the comfort of passengers, who begin to complain long before the train is in danger."
+        },
+        {
+          "label": "C",
+          "text": "A tilting train leans its carriage bodies inwards on the bend, so that passengers feel much less of the sideways force. 'The wheels do not hold the rails any more firmly,' says Tomás Ferreira, a rolling-stock engineer. 'The force is still there; we simply hide it from the people inside.' Some trains achieve this passively: the body hangs from supports above its centre of gravity and naturally swings so that it leans into the bend, like a pendulum. Passive systems are simple, but they can tilt only a few degrees. Active systems use sensors and powered mechanisms to tilt the body by up to about eight degrees. Early versions had a serious flaw: the sensors on each carriage detected a curve only once the carriage had entered it, so the tilt arrived late and passengers were jolted. Later designs avoided this by having the leading vehicle pass information back to those behind, or by giving the train a stored record of every curve on the route, so that it begins to lean just before each bend."
+        },
+        {
+          "label": "D",
+          "text": "The history of the technology has been uneven. Italian engineers put an actively tilting train into regular passenger service in the 1970s, and an improved model linking Rome and Milan followed in 1988. Britain's ambitious Advanced Passenger Train, by contrast, was withdrawn soon after it began carrying passengers in 1981, following a series of technical problems, and the project was eventually abandoned. Tilting trains have since operated in many countries, from Finland to Japan. Because a leaning carriage must not strike platforms, bridges or trains on the neighbouring track, their bodies are usually narrower towards the roof, which leaves slightly less room inside for passengers and their luggage."
+        },
+        {
+          "label": "E",
+          "text": "For some passengers, the problem is not speed but nausea. Dr Ingrid Varga, who studies human responses to vehicle motion, explains that inside a tilting carriage the eyes and the balance organs of the inner ear send conflicting messages. 'Your eyes see a room that stays level in relation to you, while your inner ear detects a slow rolling movement,' she says. 'Many people's brains interpret that mismatch as a sign that something is wrong.' Passengers who are reading, or who cannot see out of a window, are particularly affected. Varga's experiments suggest that the answer is to compensate for only part of the sideways force, perhaps around two-thirds, rather than all of it. 'Passengers need to feel a little of the curve,' she argues. 'When they do, complaints fall sharply, and the train gives up only a small part of its time advantage.'"
+        },
+        {
+          "label": "F",
+          "text": "Others point to costs that are easily overlooked. Kenji Arakawa, who spent much of his career managing track maintenance, notes that a tilting train taking a curve at higher speed still places greater sideways loads on the rails. In his experience, routes used by tilting trains need more frequent inspection and repair, and running faster can mean that signals have to be repositioned and level crossings upgraded or removed. 'Tilting is often presented as a way of getting faster journeys without touching the infrastructure,' Arakawa says. 'It rarely works out like that.'"
+        },
+        {
+          "label": "G",
+          "text": "Whether tilting is worthwhile therefore depends on where it is used. Professor Ama Mensah, a transport economist, argues that no general answer is possible. 'On a winding line through thinly populated country, where a new route could never pay for itself, tilting can offer the best value available,' she says. 'On a busy corridor between large cities, the money is usually better spent on a dedicated high-speed line, whose gentle curves make tilting unnecessary.'"
+        },
+        {
+          "label": "H",
+          "text": "None of this means that the idea has had its day. Ferreira believes that cheaper sensors and accurate digital maps of the track could make tilting smoother and more reliable than ever. Varga is more cautious, pointing out that even a perfectly timed tilt will still trouble some passengers. What seems clear is that the tilting train was never the revolution its early supporters hoped for, nor the failure its critics describe. It is a specialised tool, well suited to a particular kind of problem."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The passage has eight paragraphs, A-H. Which paragraph contains the following information? Choose the correct letter, A-H.",
+      "optionsTitle": "Paragraphs",
+      "options": [
+        { "key": "A", "text": "Paragraph A" },
+        { "key": "B", "text": "Paragraph B" },
+        { "key": "C", "text": "Paragraph C" },
+        { "key": "D", "text": "Paragraph D" },
+        { "key": "E", "text": "Paragraph E" },
+        { "key": "F", "text": "Paragraph F" },
+        { "key": "G", "text": "Paragraph G" },
+        { "key": "H", "text": "Paragraph H" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a reason why the outer rail on a curve cannot be raised as high as fast trains would need",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph B explains that more cant would make slow freight trains and stopped trains 'lean inwards uncomfortably and press heavily on the lower rail, wearing it out'. Cant is the raising of the outer rail, so this is the reason it is limited.",
+          "evidence": "Slow freight trains, and passenger trains that have to stop on a curve, would then lean inwards uncomfortably and press heavily on the lower rail, wearing it out."
+        },
+        {
+          "n": 2,
+          "prompt": "an explanation of why tilting trains have less space inside",
+          "answer": [
+            "D"
+          ],
+          "explanation": "At the end of paragraph D, the bodies of tilting trains are said to be 'narrower towards the roof' so that they do not strike platforms or bridges, which 'leaves slightly less room inside'. 'Less space' paraphrases 'less room'.",
+          "evidence": "their bodies are usually narrower towards the roof, which leaves slightly less room inside for passengers and their luggage"
+        },
+        {
+          "n": 3,
+          "prompt": "a comparison between a tilting train and a person using another means of transport",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph A says tilting trains lean into a bend 'much as a cyclist does'. A cyclist is a person using another means of transport. Paragraph C compares the swinging body to a pendulum, but a pendulum is not a person or a means of transport.",
+          "evidence": "trains whose bodies lean into a bend, much as a cyclist does"
+        },
+        {
+          "n": 4,
+          "prompt": "a prediction about how developments in technology could affect tilting trains",
+          "answer": [
+            "H"
+          ],
+          "explanation": "In paragraph H, Ferreira believes that 'cheaper sensors and accurate digital maps of the track could make tilting smoother and more reliable than ever'. This looks forward to the future, so it is a prediction. Paragraph C describes stored records of curves too, but as something that has already been done, not a prediction.",
+          "evidence": "Ferreira believes that cheaper sensors and accurate digital maps of the track could make tilting smoother and more reliable than ever."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B, C or D. NB You may use any letter more than once.",
+      "optionsTitle": "List of People",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Tomás Ferreira" },
+        { "key": "B", "text": "Ingrid Varga" },
+        { "key": "C", "text": "Kenji Arakawa" },
+        { "key": "D", "text": "Ama Mensah" }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Faster running on curves can increase the work needed to keep a line in good condition.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "In paragraph F, Arakawa says that in his experience routes used by tilting trains 'need more frequent inspection and repair'. Keeping a line in good condition paraphrases inspection and repair. Ferreira mentions the force on the rails, but says nothing about maintenance.",
+          "evidence": "In his experience, routes used by tilting trains need more frequent inspection and repair"
+        },
+        {
+          "n": 6,
+          "prompt": "Tilting does not improve a train's grip on the track.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "In paragraph C, Ferreira says 'The wheels do not hold the rails any more firmly.' 'Grip on the track' paraphrases 'hold the rails ... firmly'.",
+          "evidence": "The wheels do not hold the rails any more firmly"
+        },
+        {
+          "n": 7,
+          "prompt": "Removing the sensation of a curve completely is not the best approach for passengers.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "In paragraph E, Varga recommends compensating for 'only part of the sideways force' and says 'Passengers need to feel a little of the curve.' So removing the sensation completely is not what she advises.",
+          "evidence": "'Passengers need to feel a little of the curve,' she argues."
+        },
+        {
+          "n": 8,
+          "prompt": "How useful tilting is depends on the population and the amount of traffic on a route.",
+          "answer": [
+            "D"
+          ],
+          "explanation": "In paragraph G, Mensah contrasts a winding line 'through thinly populated country', where tilting can be the best value, with 'a busy corridor between large cities', where a new line is better. Population and traffic are exactly what separate these two cases.",
+          "evidence": "'On a winding line through thinly populated country, where a new route could never pay for itself, tilting can offer the best value available,' she says."
+        },
+        {
+          "n": 9,
+          "prompt": "It is often wrongly claimed that tilting trains need no changes to the railway itself.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "In paragraph F, Arakawa says tilting 'is often presented as a way of getting faster journeys without touching the infrastructure' and adds 'It rarely works out like that.' The infrastructure is the railway itself, so the claim is often wrong in his view.",
+          "evidence": "'Tilting is often presented as a way of getting faster journeys without touching the infrastructure,' Arakawa says. 'It rarely works out like that.'"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-H, below.",
+      "optionsTitle": "List of Words",
+      "options": [
+        { "key": "A", "text": "all" },
+        { "key": "B", "text": "speed" },
+        { "key": "C", "text": "standing" },
+        { "key": "D", "text": "contradict" },
+        { "key": "E", "text": "reading" },
+        { "key": "F", "text": "safety" },
+        { "key": "G", "text": "part" },
+        { "key": "H", "text": "confirm" }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "Tilting trains and motion sickness",
+        "text": "Some passengers feel sick on tilting trains because the signals from their eyes [[10]] the information coming from the inner ear. People who are [[11]] are among those most likely to suffer, as are those without a view outside. Research by Ingrid Varga indicates that a tilting system should cancel out only [[12]] of the sideways force. This leads to far fewer complaints, while costing the train relatively little in terms of [[13]]."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph E says the eyes and the inner ear 'send conflicting messages', which the brain treats as a sign that something is wrong. If the messages conflict, the eyes contradict the inner ear. 'Confirm' means the opposite.",
+          "evidence": "inside a tilting carriage the eyes and the balance organs of the inner ear send conflicting messages"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph E says 'Passengers who are reading, or who cannot see out of a window, are particularly affected.' The second half of this sentence is already in the summary, so the gap needs 'reading'. Standing passengers are not mentioned.",
+          "evidence": "Passengers who are reading, or who cannot see out of a window, are particularly affected."
+        },
+        {
+          "n": 12,
+          "answer": [
+            "G"
+          ],
+          "explanation": "Paragraph E says Varga's experiments suggest compensating 'for only part of the sideways force, perhaps around two-thirds, rather than all of it'. 'Cancel out' paraphrases 'compensate for'. 'All' is the tempting wrong answer, because the passage rejects it.",
+          "evidence": "Varga's experiments suggest that the answer is to compensate for only part of the sideways force, perhaps around two-thirds, rather than all of it."
+        },
+        {
+          "n": 13,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Varga says the train 'gives up only a small part of its time advantage', which means it loses little speed. 'Safety' may look possible, but the passage says nothing about safety here.",
+          "evidence": "'When they do, complaints fall sharply, and the train gives up only a small part of its time advantage.'"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "rolling-stock",
+      "meaning": "relating to the vehicles that run on a railway, such as trains and carriages"
+    },
+    {
+      "term": "centre of gravity",
+      "meaning": "the point in an object at which its weight can be considered to act"
+    },
+    {
+      "term": "level crossings",
+      "meaning": "places where a road crosses a railway line at the same level"
+    },
+    {
+      "term": "freight",
+      "meaning": "goods carried by train, ship, lorry or aircraft"
+    }
+  ]
+}

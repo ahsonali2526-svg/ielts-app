@@ -1,0 +1,213 @@
+{
+  "kind": "reading",
+  "id": "ac-t20-p1",
+  "module": "academic",
+  "test": 20,
+  "part": 1,
+  "title": "A Language for Everyone: The Story of Esperanto",
+  "blurb": "An eye doctor's invented language, built from sixteen rules and a handful of word endings: where Esperanto came from, how it works and who speaks it today.",
+  "topic": "communication",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "A Language for Everyone: The Story of Esperanto",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In 1887 a small booklet appeared in Warsaw, which was then part of the Russian Empire. Written in Russian and signed 'Doktoro Esperanto', a pen name meaning 'one who hopes', it introduced a new language that its author called simply 'the international language'. Readers soon began to name the language after the pen name instead, and Esperanto it has remained. The author was Ludwik Zamenhof, a young eye doctor who had spent years working on the project in private. Of the hundreds of languages that have been deliberately invented, his has been by far the most successful, and it is still spoken today."
+        },
+        {
+          "label": "B",
+          "text": "Zamenhof grew up in Białystok, a town whose population included speakers of Polish, Russian, German and Yiddish. He came to believe that the suspicion between these communities was made worse by the fact that they could not easily understand one another. A neutral second language, belonging to no single nation, might, he hoped, allow people to communicate as equals. It was never meant to replace anyone's mother tongue; the idea was that everyone would learn it in addition to their own."
+        },
+        {
+          "label": "C",
+          "text": "To succeed, the language had to be easy to learn, and much of Zamenhof's effort went into removing the irregularities that make natural languages difficult. The essential grammar of Esperanto was set out in sixteen short rules. Every letter stands for one sound only, so the pronunciation of a word can always be worked out from its spelling, and the stress always falls on the second-to-last syllable. There are no irregular verbs: the ending -as marks the present tense, -is the past and -os the future, whatever the verb. The vocabulary was drawn mostly from Latin and the Romance languages, with smaller contributions from Germanic and Slavic languages."
+        },
+        {
+          "label": "D",
+          "text": "The most distinctive feature of the language is the way words are built. The part of speech is shown by the ending: nouns end in -o, adjectives in -a and adverbs in -e. A small set of prefixes and suffixes can then be attached to a root to create new words. The prefix mal-, for example, produces an opposite, so bona ('good') becomes malbona ('bad'), while the suffix -ej- indicates a place, so lerni ('to learn') gives lernejo ('school'). As a result, a learner who knows a few hundred roots can understand or create thousands of words without having to memorise each one separately."
+        },
+        {
+          "label": "E",
+          "text": "Esperanto spread quickly. Clubs were formed across Europe and beyond, and in 1905 the first World Esperanto Congress was held in the French coastal town of Boulogne-sur-Mer, attended by several hundred people from many countries. Participants were delighted to discover that they could follow speeches and hold conversations in the new language. Congresses have been held almost every year since, and in 1908 an international association was founded to support speakers around the world. Zamenhof himself gave up any rights over the language, insisting that it should belong to everyone who used it."
+        },
+        {
+          "label": "F",
+          "text": "Its progress was not always smooth. In the early 1920s a proposal that the League of Nations should recommend the teaching of Esperanto in schools was blocked, with France among its strongest opponents. In the 1930s speakers were persecuted by several governments, which regarded an international movement with suspicion. Critics have also questioned how neutral the language really is: its vocabulary favours speakers of European languages, and some of its letters carry accent marks that were once difficult to print and are still awkward to type."
+        },
+        {
+          "label": "G",
+          "text": "Nobody knows exactly how many people speak Esperanto today. Estimates vary enormously, from tens of thousands to around two million, depending on how much knowledge is counted as speaking it. What is clear is that a small number of people have grown up with it from birth, usually the children of couples who met through the language and had no other language in common. There is also a substantial body of literature, including both original works and translations, and the internet has given the language a new lease of life: online courses have attracted large numbers of learners, and speakers can now find one another far more easily than before."
+        },
+        {
+          "label": "H",
+          "text": "Has it been worth the effort? Esperanto has clearly not become the universal second language that Zamenhof hoped for; in international business and science, English now fills much of that role. Supporters point to other benefits, however. Because the language is so regular, beginners can usually make progress quickly, and several small studies have suggested that learning Esperanto first may help children to learn other languages later, although the evidence remains limited. For many speakers, the greatest reward is social: a long-established hosting network allows them to stay free of charge with fellow speakers in dozens of countries, turning an invented language into a passport to friendships around the world."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Zamenhof developed his language over a long period before making it public.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph A says Zamenhof 'had spent years working on the project in private' before the booklet appeared in 1887. 'Over a long period' paraphrases 'years', and 'before making it public' matches 'in private'.",
+          "evidence": "a young eye doctor who had spent years working on the project in private"
+        },
+        {
+          "n": 2,
+          "prompt": "Zamenhof was able to speak all of the languages used in the town where he grew up.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B lists the languages spoken in Białystok and explains how this shaped Zamenhof's ideas, but it never says which of those languages he himself could speak. There is no information on this."
+        },
+        {
+          "n": 3,
+          "prompt": "Zamenhof hoped that Esperanto would eventually take the place of people's first languages.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B says the language 'was never meant to replace anyone's mother tongue' and was to be learned 'in addition to' people's own. 'First languages' paraphrases 'mother tongue', so the statement contradicts the passage.",
+          "evidence": "It was never meant to replace anyone's mother tongue; the idea was that everyone would learn it in addition to their own."
+        },
+        {
+          "n": 4,
+          "prompt": "It is always possible to tell how an Esperanto word is said by looking at how it is written.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C says every letter has one sound, 'so the pronunciation of a word can always be worked out from its spelling'. 'How it is said' paraphrases 'pronunciation', and 'how it is written' paraphrases 'spelling'.",
+          "evidence": "Every letter stands for one sound only, so the pronunciation of a word can always be worked out from its spelling"
+        },
+        {
+          "n": 5,
+          "prompt": "Most of the people at the first World Esperanto Congress came from France.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E says the congress took place in France and was attended by 'several hundred people from many countries', but it does not say which country most of them came from. The location in France makes this tempting, but there is no information on it."
+        },
+        {
+          "n": 6,
+          "prompt": "Typing the accented letters of Esperanto no longer causes any difficulty.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F says some letters carry accent marks that 'were once difficult to print and are still awkward to type'. The word 'still' shows that typing them remains a problem, which contradicts the statement.",
+          "evidence": "some of its letters carry accent marks that were once difficult to print and are still awkward to type"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "flow",
+        "title": "The early years of Esperanto",
+        "steps": [
+          "Groups of learners are set up in Europe and other parts of the world.",
+          "1905: the first World Congress is held in a [[7]] town in France.",
+          "Those taking part find that they can understand [[8]] and talk to each other in Esperanto.",
+          "1908: an [[9]] is created to help Esperanto speakers worldwide.",
+          "Early 1920s: [[10]] is one of the main opponents of a plan to promote Esperanto at the League of Nations."
+        ]
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "coastal"
+          ],
+          "explanation": "Paragraph E says the first congress was held 'in the French coastal town of Boulogne-sur-Mer'. The flow-chart already gives 'town' and 'France', so only 'coastal' is needed.",
+          "evidence": "in 1905 the first World Esperanto Congress was held in the French coastal town of Boulogne-sur-Mer"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "speeches"
+          ],
+          "explanation": "Paragraph E says participants discovered 'that they could follow speeches and hold conversations in the new language'. 'Understand' paraphrases 'follow', and 'talk to each other' matches 'hold conversations', which the flow-chart already gives.",
+          "evidence": "Participants were delighted to discover that they could follow speeches and hold conversations in the new language."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "association"
+          ],
+          "explanation": "Paragraph E says that 'in 1908 an international association was founded to support speakers around the world'. 'Created' paraphrases 'founded'. Clubs are also mentioned in this paragraph, but they appeared earlier, and 'an' before the gap needs a word beginning with a vowel.",
+          "evidence": "in 1908 an international association was founded to support speakers around the world"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "France"
+          ],
+          "explanation": "Paragraph F says the proposal at the League of Nations was blocked, 'with France among its strongest opponents'. 'One of the main opponents' paraphrases 'among its strongest opponents'.",
+          "evidence": "a proposal that the League of Nations should recommend the teaching of Esperanto in schools was blocked, with France among its strongest opponents"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Because of the way words are formed, learning a limited number of ____ is enough to give access to a very large vocabulary.",
+          "answer": [
+            "roots"
+          ],
+          "explanation": "Paragraph D says that 'a learner who knows a few hundred roots can understand or create thousands of words'. 'A limited number' paraphrases 'a few hundred', and 'a very large vocabulary' paraphrases 'thousands of words'. Prefixes and suffixes are also mentioned, but they are the small set that is added to the roots.",
+          "evidence": "a learner who knows a few hundred roots can understand or create thousands of words"
+        },
+        {
+          "n": 12,
+          "prompt": "Estimates of the number of speakers differ because there is no agreement about how much ____ a person needs in order to be counted.",
+          "answer": [
+            "knowledge"
+          ],
+          "explanation": "Paragraph G says the estimates vary 'depending on how much knowledge is counted as speaking it'. 'Differ' paraphrases 'vary enormously'.",
+          "evidence": "Estimates vary enormously, from tens of thousands to around two million, depending on how much knowledge is counted as speaking it."
+        },
+        {
+          "n": 13,
+          "prompt": "Esperanto speakers who travel can use a ____ to find free accommodation with other speakers.",
+          "answer": [
+            "hosting network",
+            "network"
+          ],
+          "explanation": "Paragraph H says 'a long-established hosting network allows them to stay free of charge with fellow speakers'. 'Free accommodation' paraphrases 'stay free of charge'. Online courses in paragraph G help speakers find each other, but they do not provide somewhere to stay.",
+          "evidence": "a long-established hosting network allows them to stay free of charge with fellow speakers in dozens of countries"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "pen name",
+      "meaning": "a name used by a writer instead of their real name"
+    },
+    {
+      "term": "Romance languages",
+      "meaning": "languages that developed from Latin, such as Spanish, French and Italian"
+    },
+    {
+      "term": "suffixes",
+      "meaning": "groups of letters added to the end of a word or root to make a new word"
+    }
+  ]
+}

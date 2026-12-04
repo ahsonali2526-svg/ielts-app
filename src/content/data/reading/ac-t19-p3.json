@@ -1,0 +1,272 @@
+{
+  "kind": "reading",
+  "id": "ac-t19-p3",
+  "module": "academic",
+  "test": 19,
+  "part": 3,
+  "title": "The Trouble with 'Intuitive'",
+  "blurb": "Designers are praised for products that explain themselves. The writer argues that 'intuitive' usually just means familiar, and that chasing it can make tools worse for the people who use them most.",
+  "topic": "technology",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "The Trouble with 'Intuitive'",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few words of praise are used more freely in reviews of new gadgets, software and household appliances than 'intuitive'. A product described in this way is supposed to explain itself: the user picks it up, sees at once what to do, and never needs to open a manual. The ideal is an attractive one, and designers have pursued it for decades. Yet I have come to believe that the word does more harm than good. It conceals what actually happens when people learn to use things, and in doing so it encourages designers to pursue the wrong goals."
+        },
+        {
+          "label": "B",
+          "text": "The intellectual roots of the idea are respectable. In the 1960s a psychologist who studied visual perception coined the term 'affordance' to describe the possibilities for action that an environment offers an animal: a flat, firm surface affords standing on, a small object affords grasping. A 1988 book on the design of everyday things brought the concept to the attention of designers, and its lesson was simple. A flat metal plate on a door invites a push; a vertical handle invites a pull. If a door needs a sign saying PUSH, its designer has failed. On this point I have no quarrel with anyone. Where the shape of an object matches the shape and abilities of the human body, its use can be grasped almost immediately, and designers who ignore this deserve the criticism they receive."
+        },
+        {
+          "label": "C",
+          "text": "The difficulty begins when the idea is carried over to screens. A sheet of glass offers the same surface everywhere; nothing about its physical form tells a finger where to press. What appears to be a button is a button only because we have learned to read certain shapes and shadows as buttons. Underlined text means a link because enough websites once treated it that way. A small picture of a floppy disk still means 'save', though many younger users have never seen the object it depicts. Even gestures that now feel entirely natural, such as spreading two fingers apart to enlarge a photograph, had to be learned by millions of people when touchscreen phones became common in the late 2000s. In practice, when someone calls an interface intuitive, they usually mean that it resembles something they already know."
+        },
+        {
+          "label": "D",
+          "text": "That this is a matter of habit rather than of human nature becomes clear as soon as one crosses a border. In North America a light switch is normally pushed up to turn the light on; in Britain and Australia it is usually pushed down. Neither arrangement is more natural than the other, yet each feels obvious to people who grew up with it and backwards to those who did not. Software designed for languages written from right to left, such as Arabic and Hebrew, commonly reverses the layout of the whole screen, so that menus, progress bars and 'back' arrows face the other way. What one user experiences as self-evident, another must work out."
+        },
+        {
+          "label": "E",
+          "text": "Mistaking familiarity for something deeper would do little damage if it merely produced the occasional misleading review. The real harm lies in the design decisions it encourages. A product that must be usable by a stranger within moments tends to be built around that stranger, at the expense of the person who will use it every day for years. Hana Kovač, who studies how professionals use specialist software, describes the result as 'designing for the first five minutes'. Products are judged in showrooms, demonstrations and short trials, she points out, so features that would help an experienced user, such as keyboard shortcuts or dense screens that show a great deal at once, are hidden or removed because they look intimidating to a newcomer. The experienced user then pays for the beginner's comfort with extra steps, many times a day, for as long as the product is in use."
+        },
+        {
+          "label": "F",
+          "text": "A second kind of harm comes from the fashion for minimal appearance. In recent years many interfaces have abandoned the shadows, borders and raised edges that once made buttons look pressable, in favour of flat, clean surfaces on which a control can be indistinguishable from a label. Gestures, which leave no visible trace on the screen, have replaced many visible controls. Usability studies have found that people take longer to find what they can click or tap when such cues are missing, and that some never discover hidden features at all. There is an irony here. In pursuit of products that need no explanation, designers have removed the very signals that used to provide one."
+        },
+        {
+          "label": "G",
+          "text": "None of this is an argument against simplicity, or in favour of difficult products. It is an argument for replacing a misleading goal with more honest ones. Instead of asking whether a design is intuitive, we should ask whether it is learnable: whether a newcomer can achieve something useful quickly and then discover more as their confidence grows. We should ask whether it is consistent, both within itself and with the conventions people already know, since an established convention, however arbitrary its origins, is a form of knowledge that millions of users share. Abandoning one for the sake of novelty imposes a cost on every one of them. And we should accept that learning is a normal part of using any tool worth having. Nobody expects to play a musical instrument without practice, and nobody concludes from this that violins are badly designed. The best tools are not those that can be understood at a glance, but those that repay the time we spend on them."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What is the writer's main purpose in the first paragraph?",
+          "choices": [
+            "to show that reviewers often misunderstand new technology",
+            "to question the value of a widely used term of approval",
+            "to argue that products should come with clearer instructions",
+            "to suggest that ease of use is a recent concern for designers"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph A introduces 'intuitive' as a word of praise used very freely, then the writer says 'the word does more harm than good'. 'A widely used term of approval' paraphrases 'Few words of praise are used more freely'. Option D is contradicted, because designers 'have pursued it for decades', and the writer never asks for better manuals (option C).",
+          "evidence": "Yet I have come to believe that the word does more harm than good."
+        },
+        {
+          "n": 2,
+          "prompt": "What is the writer's view of the idea of affordances described in paragraph B?",
+          "choices": [
+            "It was developed by designers rather than by scientists.",
+            "It was misinterpreted by the author of the 1988 book.",
+            "It has been given more importance than it deserves.",
+            "It is sound when applied to physical objects."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "After describing affordances and the door example, the writer says 'On this point I have no quarrel with anyone', and agrees that objects matching 'the shape and abilities of the human body' are easy to use. The writer's objections only begin with screens in paragraph C. Option A is wrong, because the term was coined by 'a psychologist who studied visual perception'.",
+          "evidence": "On this point I have no quarrel with anyone. Where the shape of an object matches the shape and abilities of the human body, its use can be grasped almost immediately"
+        },
+        {
+          "n": 3,
+          "prompt": "The writer mentions the floppy disk symbol as an example of",
+          "choices": [
+            "a convention that has outlived the object it was based on.",
+            "an image that younger users tend to find confusing.",
+            "a symbol that has since been replaced by a better one.",
+            "a screen feature designed to look like a physical button."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph C says the picture of a floppy disk 'still means \"save\"', although many younger users 'have never seen the object it depicts'. So the meaning has survived even though the object has disappeared from use. Option B is the opposite: the symbol still works for these users, even without the object.",
+          "evidence": "A small picture of a floppy disk still means 'save', though many younger users have never seen the object it depicts."
+        },
+        {
+          "n": 4,
+          "prompt": "What does Hana Kovač mean by 'designing for the first five minutes'?",
+          "choices": [
+            "making products that can be set up very quickly",
+            "allowing customers to try a product before they buy it",
+            "favouring the needs of new users over those of regular ones",
+            "producing designs that will look impressive in advertisements"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph E says a product built for a stranger is made 'at the expense of the person who will use it every day for years', and Kovač calls this result 'designing for the first five minutes'. New users are the strangers and regular users are the everyday ones. Short trials are mentioned (option B), but only as the reason why products are judged too early, not as the meaning of the phrase.",
+          "evidence": "A product that must be usable by a stranger within moments tends to be built around that stranger, at the expense of the person who will use it every day for years."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Some screen gestures that seem natural today were not always familiar to users.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph C says gestures 'that now feel entirely natural' had to be 'learned by millions of people' when touchscreen phones became common. Something that had to be learned was once unfamiliar, so the statement agrees with the writer.",
+          "evidence": "Even gestures that now feel entirely natural, such as spreading two fingers apart to enlarge a photograph, had to be learned by millions of people"
+        },
+        {
+          "n": 6,
+          "prompt": "One of the two ways of operating a light switch is more natural than the other.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph D the writer says 'Neither arrangement is more natural than the other.' Each only feels obvious to the people who grew up with it, so the statement contradicts the writer.",
+          "evidence": "Neither arrangement is more natural than the other, yet each feels obvious to people who grew up with it and backwards to those who did not."
+        },
+        {
+          "n": 7,
+          "prompt": "When a product is designed mainly for beginners, experienced users bear a continuing cost.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "At the end of paragraph E, the writer says 'The experienced user then pays for the beginner's comfort with extra steps, many times a day, for as long as the product is in use.' A cost paid every day for as long as the product is used is a continuing cost.",
+          "evidence": "The experienced user then pays for the beginner's comfort with extra steps, many times a day, for as long as the product is in use."
+        },
+        {
+          "n": 8,
+          "prompt": "Flat designs are cheaper to produce than designs with shadows and borders.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F describes the 'fashion for minimal appearance' and its effects on users, but the writer never compares the cost of producing flat designs with that of other designs. It is impossible to say what the writer thinks about this."
+        },
+        {
+          "n": 9,
+          "prompt": "Designers are justified in abandoning familiar conventions in order to make a product seem new.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph G the writer argues that a convention is shared knowledge and that 'Abandoning one for the sake of novelty imposes a cost on every one of them.' Making a product seem new is novelty, so the writer does not think this is justified.",
+          "evidence": "Abandoning one for the sake of novelty imposes a cost on every one of them."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-sentence-endings",
+      "instructions": "Complete each sentence with the correct ending, A-H, below.",
+      "optionsTitle": "List of Endings",
+      "options": [
+        {
+          "key": "A",
+          "text": "may take people longer to locate."
+        },
+        {
+          "key": "B",
+          "text": "lets a beginner succeed early and gradually find out more."
+        },
+        {
+          "key": "C",
+          "text": "usually seem familiar to the people who praise them."
+        },
+        {
+          "key": "D",
+          "text": "is evidence of a failure in its design."
+        },
+        {
+          "key": "E",
+          "text": "often place menus and arrows in the opposite direction."
+        },
+        {
+          "key": "F",
+          "text": "should always be supplied with a printed manual."
+        },
+        {
+          "key": "G",
+          "text": "are generally preferred by experienced professionals."
+        },
+        {
+          "key": "H",
+          "text": "were first developed to impress customers in showrooms."
+        }
+      ],
+      "items": [
+        {
+          "n": 10,
+          "prompt": "A door that has to carry a notice explaining how to open it",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph B says 'If a door needs a sign saying PUSH, its designer has failed.' A notice explaining how to open it paraphrases 'a sign saying PUSH', and a failure in its design paraphrases 'its designer has failed'.",
+          "evidence": "If a door needs a sign saying PUSH, its designer has failed."
+        },
+        {
+          "n": 11,
+          "prompt": "Interfaces that people describe as intuitive",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph C ends by saying that calling an interface intuitive usually means 'that it resembles something they already know'. Something already known seems familiar. Ending G may tempt, but the writer argues that experienced users are often poorly served by such designs.",
+          "evidence": "In practice, when someone calls an interface intuitive, they usually mean that it resembles something they already know."
+        },
+        {
+          "n": 12,
+          "prompt": "Applications designed for languages that are read from right to left",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph D says such software 'commonly reverses the layout of the whole screen, so that menus, progress bars and \"back\" arrows face the other way'. 'Often' paraphrases 'commonly', and 'in the opposite direction' paraphrases 'face the other way'.",
+          "evidence": "commonly reverses the layout of the whole screen, so that menus, progress bars and 'back' arrows face the other way"
+        },
+        {
+          "n": 13,
+          "prompt": "Controls without visual cues such as shadows or borders",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph F reports that 'people take longer to find what they can click or tap when such cues are missing'. 'Locate' paraphrases 'find', and the cues are the shadows, borders and raised edges mentioned earlier in the paragraph.",
+          "evidence": "Usability studies have found that people take longer to find what they can click or tap when such cues are missing"
+        },
+        {
+          "n": 14,
+          "prompt": "In the writer's view, a design that is learnable",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph G defines a learnable design as one where 'a newcomer can achieve something useful quickly and then discover more as their confidence grows'. 'Succeed early' paraphrases 'achieve something useful quickly', and 'gradually find out more' paraphrases 'discover more as their confidence grows'. Ending D cannot fit, because the writer recommends learnable designs.",
+          "evidence": "whether a newcomer can achieve something useful quickly and then discover more as their confidence grows"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "affordance",
+      "meaning": "a possibility for action that an object or place offers, such as a handle that can be pulled"
+    },
+    {
+      "term": "interface",
+      "meaning": "the part of a machine or piece of software, such as a screen, through which a person uses it"
+    },
+    {
+      "term": "convention",
+      "meaning": "a way of doing something that most people accept and expect"
+    },
+    {
+      "term": "arbitrary",
+      "meaning": "chosen by chance or habit rather than for a logical reason"
+    }
+  ]
+}

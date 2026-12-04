@@ -1,0 +1,316 @@
+{
+  "kind": "listening",
+  "id": "ls-t21-p1",
+  "test": 21,
+  "part": 1,
+  "title": "Booking a community centre room for a child's birthday",
+  "blurb": "A mother phones a community centre to book a room for her son's seventh birthday party and sorts out the times, the cost and the house rules.",
+  "topic": "family",
+  "scenario": "You will hear a woman phoning a community centre to book a room for a children's birthday party.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Martin",
+      "role": "Bookings officer at Brookvale Community Centre",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Leah",
+      "role": "Parent booking a room for a party",
+      "gender": "female",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, Brookvale Community Centre, Martin speaking."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hi. I'm calling about hiring a room for a children's party. It's my son's seventh birthday, and a friend told me you do bookings for that kind of thing."
+    },
+    {
+      "speaker": "A",
+      "text": "We certainly do. We get a lot of birthday parties, especially at weekends. Let me open a booking form, and then I can check what's free. Could I take your name first?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure. It's Leah Haddow."
+    },
+    {
+      "speaker": "A",
+      "text": "Is that H-A-D-D-O?"
+    },
+    {
+      "speaker": "B",
+      "text": "Nearly. There's a W on the end, so it's H-A-D-D-O-W."
+    },
+    {
+      "speaker": "A",
+      "text": "H-A-D-D-O-W. Thank you. And which date were you thinking of?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, his actual birthday is on Friday the 9th of April, so ideally the party would be the next day, Saturday the 10th."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me have a look. Ah, I'm afraid the 10th is fully booked. There's a wedding reception in the Main Hall, and a christening that's taken both of the smaller rooms. Would the following Saturday be any good?"
+    },
+    {
+      "speaker": "B",
+      "text": "The 17th? Hmm, that's more than a week after his birthday, but I don't think he'll mind as long as there's cake. Yes, let's go for the 17th."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. Saturday the 17th of April. Now, roughly how many people are you expecting?"
+    },
+    {
+      "speaker": "B",
+      "text": "We've invited his whole class, so that's twenty-two children, and some of the parents will probably stay. So maybe thirty-five people altogether."
+    },
+    {
+      "speaker": "A",
+      "text": "OK. We've got three spaces. The Main Hall holds a hundred and twenty, which would really be far too big for you, and it's thirty-five pounds an hour. The Willow Room is lovely, but it only takes twenty-five people."
+    },
+    {
+      "speaker": "B",
+      "text": "So that one's too small for us."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm afraid so. But the Orchard Room would be just right. It holds up to fifty, and it opens onto the garden, so if the weather's good the children can play outside. That's twenty pounds an hour."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds perfect. Is that O-R-C-H-A-R-D, as in apple trees?"
+    },
+    {
+      "speaker": "A",
+      "text": "That's it, the Orchard Room. Now, what times would you like?"
+    },
+    {
+      "speaker": "B",
+      "text": "The party itself will be from two until half past four."
+    },
+    {
+      "speaker": "A",
+      "text": "Bear in mind that the booking has to include the time you need to get the room ready and to clear up afterwards. Most people allow an hour beforehand."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, so from one o'clock, then. And if we say until five, that gives us half an hour to tidy up at the end."
+    },
+    {
+      "speaker": "A",
+      "text": "You can, but honestly, with twenty-two seven-year-olds, half an hour is never enough. The floor has to be swept and the chairs stacked away, or we have to keep your deposit."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh dear. In that case, let's make it until 5:30."
+    },
+    {
+      "speaker": "A",
+      "text": "So that's one o'clock until 5:30, which is four and a half hours. At twenty pounds an hour, that comes to ninety pounds for the room."
+    },
+    {
+      "speaker": "B",
+      "text": "That's fine. And can we use the kitchen? I'd like to warm up some food and keep the drinks in a fridge."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes. If you were in the Main Hall, the kitchen would be an extra twenty-five pounds, but for the Orchard Room it's only fifteen, because you'd have the small kitchen right next door to it."
+    },
+    {
+      "speaker": "B",
+      "text": "Fifteen. OK, please add that. Is there anything in the kitchen we can use, like plates and cups?"
+    },
+    {
+      "speaker": "A",
+      "text": "There's a kettle, a microwave and a fridge, and the tables and chairs are already in the room. But we don't provide plates or cups, I'm afraid, so you'd need to bring your own."
+    },
+    {
+      "speaker": "B",
+      "text": "That's fine. I was going to buy paper ones anyway. So what does all that come to?"
+    },
+    {
+      "speaker": "A",
+      "text": "So the total for the hire is £105. We also take a deposit of fifty pounds when you book, but that's separate. You'll get it back after the party, as long as everything's left the way you found it."
+    },
+    {
+      "speaker": "B",
+      "text": "So £105, plus a deposit that I get back. Got it."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me just run through a few of our house rules, if that's all right."
+    },
+    {
+      "speaker": "B",
+      "text": "Of course, go ahead."
+    },
+    {
+      "speaker": "A",
+      "text": "Balloons are fine, and you can light the candles on the birthday cake, but please don't bring any confetti. It gets into the gaps between the floorboards, and it's almost impossible to get out again."
+    },
+    {
+      "speaker": "B",
+      "text": "No confetti. That's no problem at all. What about a bouncy castle? My son's been begging for one."
+    },
+    {
+      "speaker": "A",
+      "text": "You can have one in the garden, but not indoors. The company you hire it from will need to email us a copy of their insurance certificate at least a week before the party. That's the only thing we need from them."
+    },
+    {
+      "speaker": "B",
+      "text": "Their insurance certificate. I'll let them know."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, our caretaker doesn't work on Saturdays, so you'll need to collect the key yourself on the day. It's kept at the pharmacy next door."
+    },
+    {
+      "speaker": "B",
+      "text": "The pharmacy. And will that be open in time?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, it opens at nine on Saturdays. Some people go to the café on the corner, because the key used to be left there, but they don't have it any more."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. And one last thing: parking. Quite a few of the parents will be driving."
+    },
+    {
+      "speaker": "A",
+      "text": "Our own car park only has eight spaces, and they fill up quickly. I'd suggest people use the car park behind the library. It's just across the road, and it's free at weekends."
+    },
+    {
+      "speaker": "B",
+      "text": "Behind the library. That's really helpful."
+    },
+    {
+      "speaker": "A",
+      "text": "I'll email the booking form to you now, and once you've paid the deposit, the room's yours."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant. Thanks so much, Martin."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Brookvale Community Centre: Room Booking",
+        "text": "# Customer\nName: Leah [[1]]\nOccasion: son's seventh birthday party\n# Booking\nDate: Saturday [[2]] April\nRoom: the [[3]] Room (holds up to 50)\nTime: from 1 pm to [[4]] pm\nRoom hire: £20 per hour\nUse of kitchen: £[[5]]\nTotal cost of hire: £[[6]] (plus a refundable deposit of £50)"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Haddow"
+          ],
+          "explanation": "Martin's first attempt, H-A-D-D-O, is incomplete. Leah tells him there is a W on the end and spells the full name, H-A-D-D-O-W, which Martin then repeats.",
+          "evidence": "There's a W on the end, so it's H-A-D-D-O-W."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "17",
+            "17th",
+            "seventeenth"
+          ],
+          "explanation": "Leah first asks for Saturday the 10th, but it is fully booked. She accepts the following Saturday instead: 'let's go for the 17th'. The 9th is her son's actual birthday, a Friday.",
+          "evidence": "Yes, let's go for the 17th."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "Orchard"
+          ],
+          "explanation": "The Main Hall is far too big and the Willow Room holds only twenty-five, too few for thirty-five guests. The Orchard Room 'holds up to fifty', which matches the form, and Leah spells it O-R-C-H-A-R-D.",
+          "evidence": "But the Orchard Room would be just right. It holds up to fifty"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "5:30",
+            "5.30"
+          ],
+          "explanation": "Leah first suggests finishing at five, but Martin warns that half an hour is never enough to tidy up, so she extends the booking 'until 5:30'. Half past four is when the party itself ends, not the booking.",
+          "evidence": "In that case, let's make it until 5:30."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "15",
+            "fifteen"
+          ],
+          "explanation": "Twenty-five pounds is the kitchen charge for the Main Hall. For the Orchard Room 'it's only fifteen', because that room uses the small kitchen next door.",
+          "evidence": "but for the Orchard Room it's only fifteen"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "105"
+          ],
+          "explanation": "The room costs ninety pounds (four and a half hours at twenty pounds) and the kitchen fifteen, so the hire comes to a hundred and five pounds. The fifty-pound deposit is 'separate' and is returned, so it is not part of this total.",
+          "evidence": "So the total for the hire is £105."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "House rules and arrangements",
+        "text": "- Balloons and candles on the cake are allowed, but [[7]] is not\n- A bouncy castle may only go in the garden; the hire company must send its [[8]] certificate at least a week ahead\n- No caretaker on Saturdays: pick up the key from the [[9]] beside the centre\n- Parking: the centre has only eight spaces; free weekend parking behind the [[10]]"
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "confetti"
+          ],
+          "explanation": "Martin says balloons and cake candles are fine, 'but please don't bring any confetti', because it gets stuck between the floorboards. The notes turn the request into a rule: confetti 'is not' allowed.",
+          "evidence": "but please don't bring any confetti"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "insurance"
+          ],
+          "explanation": "The bouncy castle company must email 'a copy of their insurance certificate at least a week before the party', and Martin adds that this is the only thing the centre needs from them.",
+          "evidence": "will need to email us a copy of their insurance certificate at least a week before the party"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "pharmacy"
+          ],
+          "explanation": "The key 'is kept at the pharmacy next door'; 'beside the centre' paraphrases 'next door'. The café on the corner is the trap: the key used to be left there, but not any more.",
+          "evidence": "It's kept at the pharmacy next door."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "library"
+          ],
+          "explanation": "The centre's own car park has only eight spaces, so Martin suggests 'the car park behind the library', which is free at weekends.",
+          "evidence": "I'd suggest people use the car park behind the library."
+        }
+      ]
+    }
+  ]
+}

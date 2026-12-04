@@ -1,0 +1,324 @@
+{
+  "kind": "listening",
+  "id": "ls-t23-p3",
+  "test": 23,
+  "part": 3,
+  "title": "Feedback on a lab report about plastic bags",
+  "blurb": "A tutor gives an environmental science student feedback on his lab report about how different plastic bags break down in soil and compost, section by section.",
+  "topic": "environment",
+  "scenario": "You will hear an environmental science student, Idris, talking to his tutor, Dr Hale, about a lab report on plastic waste.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Hale",
+      "role": "Tutor in environmental science",
+      "gender": "female",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Idris",
+      "role": "Environmental science student",
+      "gender": "male",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Come in, Idris, have a seat. So, I've read your lab report on how plastic bags break down, and I've got quite a few comments. But let me say first that it's a solid piece of work."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that's a relief. I wasn't very confident about it, to be honest."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, let me tell you what I liked. It wasn't really the choice of bags, although testing three types was perfectly sensible. And your graphs, as we'll see, need some attention. What impressed me was how carefully you kept everything the same apart from the thing you were testing. Same size strips, same pots, the same amount of water each week, all stored in the same shed. That's what makes your results believable."
+    },
+    {
+      "speaker": "B",
+      "text": "I did spend hours cutting those strips. Every single one was exactly five centimetres square."
+    },
+    {
+      "speaker": "A",
+      "text": "It shows. Now, one thing I wanted to ask you about. Your original plan said you'd weigh the samples every week, but in the end you did it every two weeks, four times over the eight weeks. Why the change?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I did wonder at first whether one week would be long enough to see any difference, but that wasn't really it. Before I started, I did a trial run. I buried a few spare strips for a week, and when I dug them up and brushed the soil off, the compostable ones were already starting to tear."
+    },
+    {
+      "speaker": "A",
+      "text": "I see."
+    },
+    {
+      "speaker": "B",
+      "text": "So I was worried that if I dug them up every week, I'd lose bits that hadn't actually broken down at all, and the results would be wrong. Booking the balance in the lab was never a problem, by the way. It was always free."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a very good reason, but it needs to go in the report. At the moment it just looks as though you couldn't be bothered. Which brings me to the weighing itself. You rinsed the strips and left them on a paper towel for an hour before you weighed them, didn't you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, and I weighed each strip three times and took the average."
+    },
+    {
+      "speaker": "A",
+      "text": "Taking three readings was good practice, so keep doing that. The trouble is the drying. Some of these materials absorb water, so an hour on a paper towel isn't enough. You should have put them in the drying oven at a low temperature and weighed them every so often until the mass stopped changing. Otherwise part of what you measured was just water."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh. I hadn't thought of that."
+    },
+    {
+      "speaker": "A",
+      "text": "It's a very common mistake. OK, let's go through the report section by section. The introduction first. The length is about right, and you state your aim very clearly, which is good. My main concern is your reading. Most of the articles you cite are fifteen years old or more, and research on compostable plastics has moved on a long way since then."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. I mostly used the books in the library."
+    },
+    {
+      "speaker": "A",
+      "text": "That's understandable, but the journals will have much more up-to-date work. Then the method. That's generally clear, but there are two paragraphs in the middle where you start explaining why compostable bags break down faster. That's interpretation, so it really belongs in the discussion."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, I'll move those. What did you think of the results section? I was quite pleased with the graphs."
+    },
+    {
+      "speaker": "A",
+      "text": "The graphs themselves are the right kind, and the data's all there. But the axes don't have labels, so a reader can't tell that you're showing the percentage of mass lost, or that the time is in weeks. And there's no key, so it isn't clear which line is which bag."
+    },
+    {
+      "speaker": "B",
+      "text": "I see. That should be easy enough to fix."
+    },
+    {
+      "speaker": "A",
+      "text": "The discussion is where I'd focus most of your effort. You end by saying that compostable bags are a solution to plastic pollution. But your own figures show that in garden soil they lost only about four per cent of their mass in eight weeks. That's a long way from solving anything."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I suppose I got a bit carried away there."
+    },
+    {
+      "speaker": "A",
+      "text": "It happens. And you've actually explained the limitations of the experiment really well in the discussion, so there's no need to repeat them anywhere else. Which leads me to the conclusion. At the moment it's almost a page long, and much of it simply repeats the discussion. A conclusion should be a short paragraph, so cut it right down."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. Can I ask something else? If I did a bigger version of this for my third-year project, what would you change?"
+    },
+    {
+      "speaker": "A",
+      "text": "Two things, I think. First, you only used two strips of each bag in each condition. If one of them behaved oddly, you'd have no way of knowing, so you'd need a lot more samples of each type."
+    },
+    {
+      "speaker": "B",
+      "text": "That makes sense. And the second thing?"
+    },
+    {
+      "speaker": "A",
+      "text": "Temperature. The bags you tested are designed to be broken down in industrial composting plants, where it gets very hot, often over fifty degrees. Your shed was probably about fifteen. So you could use the department's incubators to see how they behave at that kind of heat."
+    },
+    {
+      "speaker": "B",
+      "text": "What about running it for longer? I thought about six months."
+    },
+    {
+      "speaker": "A",
+      "text": "That would be nice, but you won't have time in one term, so I wouldn't worry about it. Some students also look at what happens in sea water, which is interesting, but that's really a different project."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. Thanks, Dr Hale. This has been really helpful."
+    },
+    {
+      "speaker": "A",
+      "text": "You're welcome. Send me the revised version when it's ready."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What does Dr Hale think is the main strength of the report?",
+          "choices": [
+            "the range of bags that were tested",
+            "the control of the experimental conditions",
+            "the way the data is presented"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Dr Hale says the strength 'wasn't really the choice of bags', and the graphs 'need some attention'. What impressed her was that he kept everything the same apart from the thing he was testing: strip size, pots, water and storage.",
+          "evidence": "What impressed me was how carefully you kept everything the same apart from the thing you were testing."
+        },
+        {
+          "n": 2,
+          "prompt": "Why did Idris weigh the samples every two weeks instead of every week?",
+          "choices": [
+            "He thought the changes after one week would be too small.",
+            "It was difficult to book time on the lab balance.",
+            "He wanted to avoid damaging the samples."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Idris did wonder whether a week was long enough, 'but that wasn't really it', and the lab balance 'was always free'. The real reason was that in a trial run the compostable strips started to tear when he dug them up and cleaned them.",
+          "evidence": "the compostable ones were already starting to tear"
+        },
+        {
+          "n": 3,
+          "prompt": "What does Dr Hale say Idris should have done before weighing the samples?",
+          "choices": [
+            "dried them until their weight stayed the same",
+            "rinsed them to remove all the soil",
+            "weighed each strip several times"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Taking three readings was 'good practice' and he already did it, so C is wrong. He had already rinsed the strips (B). The problem was drying: he should have dried them in an oven until 'the mass stopped changing', that is, to a constant weight.",
+          "evidence": "You should have put them in the drying oven at a low temperature and weighed them every so often until the mass stopped changing."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What comment does Dr Hale make about each section of the report? Choose FIVE answers from the box and write the correct letter, A-G, next to each section.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "It should be much shorter."
+        },
+        {
+          "key": "B",
+          "text": "Its aim needs to be stated more clearly."
+        },
+        {
+          "key": "C",
+          "text": "It contains material that belongs in another section."
+        },
+        {
+          "key": "D",
+          "text": "It relies on sources that are out of date."
+        },
+        {
+          "key": "E",
+          "text": "Its graphs are missing key information."
+        },
+        {
+          "key": "F",
+          "text": "It makes a claim that the evidence does not support."
+        },
+        {
+          "key": "G",
+          "text": "It should include the limitations of the study."
+        }
+      ],
+      "items": [
+        {
+          "n": 4,
+          "prompt": "Introduction",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The length is 'about right' (not A) and the aim is stated 'very clearly' (not B). Her 'main concern' is that most of the articles cited are fifteen years old or more, so the sources are out of date.",
+          "evidence": "Most of the articles you cite are fifteen years old or more"
+        },
+        {
+          "n": 5,
+          "prompt": "Method",
+          "answer": [
+            "C"
+          ],
+          "explanation": "The method is 'generally clear', but two paragraphs explain why compostable bags break down faster. That is interpretation, so 'it really belongs in the discussion'.",
+          "evidence": "That's interpretation, so it really belongs in the discussion."
+        },
+        {
+          "n": 6,
+          "prompt": "Results",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The graphs are the right kind, but the axes have no labels and there is 'no key', so readers cannot tell what is shown.",
+          "evidence": "But the axes don't have labels"
+        },
+        {
+          "n": 7,
+          "prompt": "Discussion",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Idris claims compostable bags are 'a solution to plastic pollution', but his own data show only about four per cent mass loss in soil: 'a long way from solving anything'. G is a trap: she says the limitations are already explained well here.",
+          "evidence": "You end by saying that compostable bags are a solution to plastic pollution."
+        },
+        {
+          "n": 8,
+          "prompt": "Conclusion",
+          "answer": [
+            "A"
+          ],
+          "explanation": "The conclusion is 'almost a page long' and repeats the discussion; it should be 'a short paragraph', so he must 'cut it right down'. The limitations should not be repeated here, which rules out G.",
+          "evidence": "A conclusion should be a short paragraph, so cut it right down."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO changes does Dr Hale suggest for a larger version of the experiment?",
+      "options": [
+        {
+          "key": "A",
+          "text": "running the experiment for several months"
+        },
+        {
+          "key": "B",
+          "text": "testing more samples of each type of bag"
+        },
+        {
+          "key": "C",
+          "text": "including bags made by other manufacturers"
+        },
+        {
+          "key": "D",
+          "text": "testing the bags at a higher temperature"
+        },
+        {
+          "key": "E",
+          "text": "placing some of the bags in sea water"
+        }
+      ],
+      "items": [
+        {
+          "n": 9,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Her first suggestion is to use more samples: with only two strips per condition, an odd result could not be spotted. Running it for six months (A) is rejected because there is not enough time in one term.",
+          "evidence": "so you'd need a lot more samples of each type"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Her second suggestion is temperature: industrial composting plants are often over fifty degrees, so he could use incubators to test the bags at that heat. Sea water (E) is 'really a different project'.",
+          "evidence": "So you could use the department's incubators to see how they behave at that kind of heat."
+        }
+      ]
+    }
+  ]
+}
