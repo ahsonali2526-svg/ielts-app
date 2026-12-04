@@ -18,19 +18,28 @@ android {
         }
     }
     // Release builds are signed with the repo's release key when one is set up as GitHub secrets,
-    // otherwise with the build machine's kept debug key, so every build installs over the last one.
+    // otherwise with the build key that CI keeps between runs, so each build installs over the last.
+    // On a computer with neither, the release build falls back to the normal debug key.
+    def releaseKeyFile = System.getenv('ANDROID_KEYSTORE_FILE')
+    def buildKeyFile = file("${System.getProperty('user.home')}/.cloud-nine-keys/build.keystore")
     signingConfigs {
         release {
-            def keyFile = System.getenv('ANDROID_KEYSTORE_FILE')
-            storeFile file(keyFile ?: "${System.getProperty('user.home')}/.android/debug.keystore")
-            storePassword keyFile ? System.getenv('ANDROID_KEYSTORE_PASSWORD') : 'android'
-            keyAlias keyFile ? System.getenv('ANDROID_KEY_ALIAS') : 'androiddebugkey'
-            keyPassword keyFile ? System.getenv('ANDROID_KEY_PASSWORD') : 'android'
+            if (releaseKeyFile) {
+                storeFile file(releaseKeyFile)
+                storePassword System.getenv('ANDROID_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('ANDROID_KEY_ALIAS')
+                keyPassword System.getenv('ANDROID_KEY_PASSWORD')
+            } else if (buildKeyFile.exists()) {
+                storeFile buildKeyFile
+                storePassword 'android'
+                keyAlias 'cloudnine'
+                keyPassword 'android'
+            }
         }
     }
     buildTypes {
         release {
-            signingConfig signingConfigs.release
+            signingConfig = (releaseKeyFile || buildKeyFile.exists()) ? signingConfigs.release : signingConfigs.debug
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
