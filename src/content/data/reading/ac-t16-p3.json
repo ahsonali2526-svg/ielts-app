@@ -1,0 +1,272 @@
+{
+  "kind": "reading",
+  "id": "ac-t16-p3",
+  "module": "academic",
+  "test": 16,
+  "part": 3,
+  "title": "A Gentle Push: The Nudge Reconsidered",
+  "blurb": "Small changes to the way choices are presented were welcomed as a cheap and gentle way to improve behaviour. The writer argues that nudges work best alongside serious policy, not in place of it.",
+  "topic": "psychology",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "A Gentle Push: The Nudge Reconsidered",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few ideas have travelled from academic journals into government offices as quickly as the nudge. The term was popularised by a 2008 book, written by an economist and a legal scholar, which argued that small changes in the way choices are presented could steer people towards decisions that were better for them, without forbidding anything or significantly altering anyone's financial incentives. Placing fruit at eye level in a canteen, rather than removing the chips, became the textbook example. Within a few years, governments had begun to set up small teams of behavioural specialists, soon nicknamed 'nudge units'. The appeal of the idea was easy to understand. Nudges were cheap, they lent themselves to tidy experiments with measurable results, and they seemed to offer a way around one of politics' oldest quarrels, between those who want the state to act and those who want it to leave people alone."
+        },
+        {
+          "label": "B",
+          "text": "I have no wish to dismiss what has been achieved. The most powerful nudge of all is the default, the option that takes effect when a person does nothing. When employers in several countries began enrolling workers in pension schemes automatically, while leaving them free to opt out, the proportion saving for retirement rose dramatically. The reason was not that workers had been persuaded of anything. Inertia, which had previously kept many of them out of such schemes, now kept them in. Few policy changes of any kind have altered the behaviour of so many people at so little cost, and if nudging had achieved nothing else, it would have earned its place."
+        },
+        {
+          "label": "C",
+          "text": "The difficulty is that the default is an exception rather than a typical case. Much of the early excitement rested on individual experiments with striking results: a reworded reminder letter that brought in overdue tax, a simplified form that raised the number of people applying for financial support. Yet results published in academic journals tend to overstate reality, because experiments that find no effect are less likely to be written up, submitted or accepted. When one team of researchers re-examined more than four hundred results from nudge experiments and adjusted for those that had probably never been published, the average effect shrank to a fraction of its reported size; for nudges that simply gave people information, it was barely distinguishable from zero. A later comparison found that trials run by government nudge units, which are expected to report every result, produced effects about one sixth as large as those described in journals."
+        },
+        {
+          "label": "D",
+          "text": "Small effects would matter less if nudges were simply one tool among many. My greater concern is that they have too often been used in place of more demanding policy. Faced with rising obesity, it is far easier for a minister to announce a scheme to rearrange supermarket shelves than to tighten the rules on food advertising or to tax sugary drinks, measures that provoke opposition from powerful industries. Behavioural explanations also tend to locate a problem inside the individual's head. A household that saves nothing may be suffering less from a bias towards the present than from wages that barely cover the rent. The political scientist Ingrid Solheim has called this tendency 'the shrinking of ambition': a habit of selecting the problems that can be solved cheaply, rather than tackling the problems that matter most."
+        },
+        {
+          "label": "E",
+          "text": "Then there is the question of respect. Supporters describe nudging as a form of paternalism that leaves freedom intact, since anyone can ignore a nudge. Critics reply that many nudges work precisely because people do not notice them, which sits uneasily with the openness expected of democratic government. Here the evidence is more reassuring than the critics expected. In several experiments, telling participants that a default had been chosen deliberately to encourage a particular decision made little difference to how many accepted it. I find this persuasive as far as it goes. It does not, however, settle the deeper question of who decides which choices count as 'better', and on what grounds. A government that nudges citizens towards saving is making a judgement about how they ought to live, and it should be prepared to defend that judgement in public rather than build it quietly into a form."
+        },
+        {
+          "label": "F",
+          "text": "The same techniques are, of course, available to anyone, and businesses were using them long before governments discovered them. Subscriptions that take one click to start and several phone calls to cancel, or free trials that turn automatically into regular payments, are designed to exploit exactly the inertia that pension defaults harnessed for good. Behavioural researchers have adopted the word 'sludge' for this kind of deliberate friction. Public bodies produce plenty of sludge of their own, in the form of benefit applications that run to dozens of pages and appointments that can only be booked by telephone during working hours. Removing it would arguably do more good than designing new nudges, and governments that take behavioural science seriously should apply it to their own procedures first."
+        },
+        {
+          "label": "G",
+          "text": "None of this means abandoning the approach. It means judging nudges as we would judge any other policy: by their effects across a whole population rather than in a single promising trial, against the alternatives that might have been chosen instead, and with every result made public, including the disappointing ones. Judged in this way, a nudge that accompanies a well-designed policy, making a new benefit easier to claim or a new rule easier to follow, can be extremely valuable. A nudge offered instead of such a policy is likely to be little more than a gesture, and a costly one if it persuades the public that a problem has been dealt with when it has not."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "According to the writer, one reason why nudges appealed to governments was that they",
+          "choices": [
+            "had already been shown to work in many different countries.",
+            "appeared to avoid a long-standing political disagreement.",
+            "changed people's financial incentives in a subtle way.",
+            "were welcomed by the industries whose products they affected."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph A says nudges 'seemed to offer a way around one of politics' oldest quarrels'. 'Long-standing political disagreement' paraphrases 'politics' oldest quarrels'. Option C is the opposite of the passage, which says nudges work 'without ... significantly altering anyone's financial incentives'.",
+          "evidence": "they seemed to offer a way around one of politics' oldest quarrels, between those who want the state to act and those who want it to leave people alone"
+        },
+        {
+          "n": 2,
+          "prompt": "The writer mentions automatic enrolment in pension schemes in order to",
+          "choices": [
+            "show that most people respond well to clear arguments.",
+            "suggest that saving for retirement should be compulsory.",
+            "explain why other kinds of nudge have been less popular.",
+            "illustrate how a nudge can bring about a large change cheaply."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "In paragraph B the writer calls the default 'the most powerful nudge of all' and says few policies 'have altered the behaviour of so many people at so little cost'. Option A is contradicted: 'The reason was not that workers had been persuaded of anything.' Option B is wrong because workers remained 'free to opt out'.",
+          "evidence": "Few policy changes of any kind have altered the behaviour of so many people at so little cost"
+        },
+        {
+          "n": 3,
+          "prompt": "What does the writer suggest about the early studies of nudges?",
+          "choices": [
+            "Their results made nudges look more effective than they really are.",
+            "Most of them were carried out by government nudge units.",
+            "They mainly tested ways of giving people information.",
+            "They were rarely repeated by other researchers."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph C says the early excitement rested on striking experiments, but 'results published in academic journals tend to overstate reality'. After adjusting for unpublished studies, the average effect 'shrank to a fraction of its reported size'. Option B is wrong because the government units' trials are contrasted with the journal studies, and option D is never mentioned.",
+          "evidence": "Yet results published in academic journals tend to overstate reality, because experiments that find no effect are less likely to be written up, submitted or accepted."
+        },
+        {
+          "n": 4,
+          "prompt": "What does Ingrid Solheim's phrase 'the shrinking of ambition' refer to?",
+          "choices": [
+            "a decline in public support for government action",
+            "a fall in the funding available to nudge units",
+            "a preference for easy problems over important ones",
+            "a loss of confidence among behavioural scientists"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph D explains the phrase as 'a habit of selecting the problems that can be solved cheaply, rather than tackling the problems that matter most'. Easy problems paraphrases 'problems that can be solved cheaply', and important ones paraphrases 'the problems that matter most'. Funding and public support are not mentioned.",
+          "evidence": "a habit of selecting the problems that can be solved cheaply, rather than tackling the problems that matter most"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "The success of defaults is representative of what nudges in general can achieve.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "At the start of paragraph C the writer says 'the default is an exception rather than a typical case'. 'Representative' means typical, so the statement contradicts the writer's claim.",
+          "evidence": "The difficulty is that the default is an exception rather than a typical case."
+        },
+        {
+          "n": 6,
+          "prompt": "Food companies have so far succeeded in preventing taxes on sugary drinks.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D says that taxing sugary drinks is a measure that provokes 'opposition from powerful industries', which may tempt you to answer YES. However, the writer never says whether this opposition has succeeded, so it is impossible to know the writer's view."
+        },
+        {
+          "n": 7,
+          "prompt": "A failure to save money may have financial rather than psychological causes.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph D the writer says a household that saves nothing 'may be suffering less from a bias towards the present than from wages that barely cover the rent'. Low wages are a financial cause, and a bias towards the present is a psychological one, so the statement agrees with the writer.",
+          "evidence": "A household that saves nothing may be suffering less from a bias towards the present than from wages that barely cover the rent."
+        },
+        {
+          "n": 8,
+          "prompt": "Evidence that disclosing a nudge does not weaken it answers every objection about respect for citizens.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph E the writer finds the disclosure evidence 'persuasive as far as it goes' but says it 'does not, however, settle the deeper question' of who decides what counts as better. So the evidence does not answer every objection, and the statement contradicts the writer.",
+          "evidence": "I find this persuasive as far as it goes. It does not, however, settle the deeper question of who decides which choices count as 'better', and on what grounds."
+        },
+        {
+          "n": 9,
+          "prompt": "Governments should make their own administrative processes simpler to complete.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph F criticises long benefit forms and telephone-only appointments, and says governments 'should apply it to their own procedures first', meaning they should remove sludge from them. Removing deliberate friction makes processes simpler to complete, so the answer is YES.",
+          "evidence": "Removing it would arguably do more good than designing new nudges, and governments that take behavioural science seriously should apply it to their own procedures first."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-sentence-endings",
+      "instructions": "Complete each sentence with the correct ending, A-H, below.",
+      "optionsTitle": "List of Endings",
+      "options": [
+        {
+          "key": "A",
+          "text": "succeed because people are not aware of them."
+        },
+        {
+          "key": "B",
+          "text": "become more effective when they are explained in advance."
+        },
+        {
+          "key": "C",
+          "text": "had stopped many workers from saving for retirement."
+        },
+        {
+          "key": "D",
+          "text": "have only recently started to use behavioural techniques."
+        },
+        {
+          "key": "E",
+          "text": "may give people the false impression that a problem has been solved."
+        },
+        {
+          "key": "F",
+          "text": "are less likely to appear in academic journals."
+        },
+        {
+          "key": "G",
+          "text": "should be judged on the basis of a single successful trial."
+        },
+        {
+          "key": "H",
+          "text": "make it deliberately difficult for customers to leave."
+        }
+      ],
+      "items": [
+        {
+          "n": 10,
+          "prompt": "Before automatic enrolment was introduced, inertia",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph B says inertia 'had previously kept many of them out of such schemes', and that once enrolment became automatic 'the proportion saving for retirement rose dramatically'. So before the change, inertia had stopped many workers from saving for retirement. 'Previously' matches 'before automatic enrolment'.",
+          "evidence": "Inertia, which had previously kept many of them out of such schemes, now kept them in."
+        },
+        {
+          "n": 11,
+          "prompt": "Experiments that show no effect",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Paragraph C says 'experiments that find no effect are less likely to be written up, submitted or accepted', so they are less likely to be published in journals. Ending G may look related, but the writer warns against relying on a single trial.",
+          "evidence": "experiments that find no effect are less likely to be written up, submitted or accepted"
+        },
+        {
+          "n": 12,
+          "prompt": "Critics of nudging claim that many nudges",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph E reports that critics say 'many nudges work precisely because people do not notice them'. 'Succeed' paraphrases 'work' and 'not aware of' paraphrases 'do not notice'. Ending B is contradicted by the experiments in which explaining a default 'made little difference'.",
+          "evidence": "Critics reply that many nudges work precisely because people do not notice them"
+        },
+        {
+          "n": 13,
+          "prompt": "Some subscription services",
+          "answer": [
+            "H"
+          ],
+          "explanation": "Paragraph F describes subscriptions that 'take one click to start and several phone calls to cancel', using 'deliberate friction'. Making cancelling hard is making it difficult for customers to leave. Ending D is the opposite of the passage, which says businesses used these techniques 'long before governments'.",
+          "evidence": "Subscriptions that take one click to start and several phone calls to cancel"
+        },
+        {
+          "n": 14,
+          "prompt": "According to the writer, a nudge that replaces a proper policy",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph G says a nudge offered instead of a policy is 'little more than a gesture', and a costly one 'if it persuades the public that a problem has been dealt with when it has not'. This is a false impression that the problem has been solved. Ending G contradicts the writer, who wants nudges judged 'rather than in a single promising trial'.",
+          "evidence": "a costly one if it persuades the public that a problem has been dealt with when it has not"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "default",
+      "meaning": "the option that applies automatically if a person makes no choice"
+    },
+    {
+      "term": "inertia",
+      "meaning": "a tendency to do nothing or to leave things as they are"
+    },
+    {
+      "term": "paternalism",
+      "meaning": "the practice of limiting or guiding people's choices for what is thought to be their own good"
+    },
+    {
+      "term": "friction",
+      "meaning": "here, anything that makes a process slower or more difficult"
+    }
+  ]
+}

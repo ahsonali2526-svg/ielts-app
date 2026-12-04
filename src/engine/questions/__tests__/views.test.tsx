@@ -281,12 +281,12 @@ describe('completion types', () => {
     expect((input as HTMLInputElement).value).toBe('graphite');
   });
 
-  it('flow chart: numbered steps with gaps', () => {
+  it('flow chart: lettered steps with gaps, so step labels never look like question numbers', () => {
     const group = groupIn(readingSet('ac-t02-p1', ['flow-chart-completion']), 'flow-chart-completion');
     render(<Harness groups={[group]} />);
     const steps = screen.getAllByRole('listitem');
     expect(steps.length).toBe(group.body?.kind === 'flow' ? group.body.steps.length : 0);
-    expect(screen.getAllByText(/^Step \d+:/).length).toBe(steps.length);
+    expect(screen.getAllByText(/^Step [A-Z]:/).length).toBe(steps.length);
     expect(screen.getAllByRole('textbox')).toHaveLength(group.items.length);
   });
 

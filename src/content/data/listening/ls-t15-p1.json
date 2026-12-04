@@ -1,0 +1,293 @@
+{
+  "kind": "listening",
+  "id": "ls-t15-p1",
+  "test": 15,
+  "part": 1,
+  "title": "Renting a self-storage unit",
+  "blurb": "A woman who is going to work abroad for six months phones a self-storage company to rent a unit for the contents of her flat and finds out about prices, rules and access.",
+  "topic": "housing",
+  "scenario": "You will hear a woman phoning a self-storage company to rent a unit while she works abroad.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Femi",
+      "role": "Customer adviser at Stowley Self Storage",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Rosalind",
+      "role": "Caller renting a storage unit",
+      "gender": "female",
+      "accent": "irish"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, Stowley Self Storage, Femi speaking. How can I help?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hello. I'm going to be working overseas for about six months, and I need somewhere to keep the contents of my flat while I'm away. A friend of mine said you might have some space."
+    },
+    {
+      "speaker": "A",
+      "text": "We certainly should. Have you rented a unit with us before?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, I've never done anything like this, so I'm not quite sure how it all works."
+    },
+    {
+      "speaker": "A",
+      "text": "That's fine, I'll talk you through it. Could I start with your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it's Rosalind Quilliam. That's Q-U-I-L-L-I-A-M."
+    },
+    {
+      "speaker": "A",
+      "text": "Q-U-I-L-L-I-A-M. Thank you. And what sort of things are you planning to store?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, it's only a one-bedroom flat, so there isn't a huge amount. A bed, a sofa, a desk, a fridge, and maybe twenty boxes of books and kitchen things. I was looking at your website, and I thought one of the thirty-five square foot units would probably do."
+    },
+    {
+      "speaker": "A",
+      "text": "Hmm. Thirty-five is roughly the size of a garden shed. With a sofa and a fridge in there, I think you'd have trouble shutting the door. Most people clearing a one-bedroom flat find that fifty square feet is about right, and it leaves you room to stack the boxes safely."
+    },
+    {
+      "speaker": "B",
+      "text": "Fifty, then. I'd rather not have to squeeze everything in."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Now, a lot of customers like to be on the ground floor. Would you prefer that?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I suppose that would make sense, with all the furniture."
+    },
+    {
+      "speaker": "A",
+      "text": "The trouble is that every one of our fifty square foot units downstairs is taken at the moment. One should come free at the end of April, but what I can offer you straight away is a unit on the first floor, right beside the goods lift. The lift will take a full-sized sofa without any problem."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, I can't wait until April. Upstairs is fine, as long as there's a lift."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. And when would you like to move your things in?"
+    },
+    {
+      "speaker": "B",
+      "text": "The removal company is coming on Tuesday the third of March. Oh, no, hang on. They phoned yesterday to say they'd double-booked their van, so it's been put back to Friday the sixth."
+    },
+    {
+      "speaker": "A",
+      "text": "Friday the sixth of March. I'll make sure the unit's ready for you from that morning."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks. And how much will it cost?"
+    },
+    {
+      "speaker": "A",
+      "text": "The standard price for that size is £89 a month. But you said six months, didn't you? If you pay for the whole six months in advance, the monthly rate comes down to £76."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that's a decent saving. I'll pay it all upfront, then. It's one less thing to think about while I'm abroad."
+    },
+    {
+      "speaker": "A",
+      "text": "Very sensible. There are a few things you'll need to know. First, every unit has to be locked with a padlock, and you'll need to bring your own. We used to sell them at reception, but we stopped last year, so it's best to pick one up before you come."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. What about cardboard boxes? Do I have to find those myself as well?"
+    },
+    {
+      "speaker": "A",
+      "text": "No, we sell boxes, tape and bubble wrap at the counter, and they're cheaper than most shops."
+    },
+    {
+      "speaker": "B",
+      "text": "Good to know. Is there anything I'm not allowed to put in there?"
+    },
+    {
+      "speaker": "A",
+      "text": "Nothing that could catch fire, so no petrol and no gas bottles. And no food of any sort."
+    },
+    {
+      "speaker": "B",
+      "text": "Not even tinned things? I've got a whole cupboard full of tins I was hoping to keep."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm afraid not. Believe it or not, even tins attract mice, because of the paper labels, so it's a strict rule."
+    },
+    {
+      "speaker": "B",
+      "text": "Never mind, my neighbour will be delighted. What about paint? I've got a few tins left over from decorating."
+    },
+    {
+      "speaker": "A",
+      "text": "Water-based paint's fine, as long as the lids have never been opened."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. And when can I get in? If I'm moving on a Friday, the removal men might be running late."
+    },
+    {
+      "speaker": "A",
+      "text": "The gate opens at six every morning, seven days a week. Our website still says it closes at ten in the evening, but that changed in January, so it now shuts at 9:30."
+    },
+    {
+      "speaker": "B",
+      "text": "That should be plenty of time. Is there a van I could hire, by any chance, in case I need to bring a few extra things over later?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not any more, sorry. We sold our van last summer. But on moving day you're welcome to borrow a trolley from the loading bay. There's no charge for those, and they make a real difference with heavy boxes."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant. I was worried I'd be carrying everything up by hand."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, as you'll be out of the country, would you like to name a second key holder? That's someone who's allowed into the unit if anything needs collecting or checking while you're away."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that's a good idea. The obvious person would be my brother, but he lives in Glasgow, which is miles from you. My cousin's only about ten minutes away, though, so let's put her down."
+    },
+    {
+      "speaker": "A",
+      "text": "Your cousin, fine. She'll need to show some photo ID the first time she visits, and you can email me her full name later."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll do that this evening."
+    },
+    {
+      "speaker": "A",
+      "text": "And when you come in on the sixth, please bring photo ID yourself, plus something with your current address on it, such as a bank statement. Then we can give you your gate code."
+    },
+    {
+      "speaker": "B",
+      "text": "No problem. Thanks so much, Femi, that's been really helpful."
+    },
+    {
+      "speaker": "A",
+      "text": "My pleasure, Rosalind. We'll see you on the sixth."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Stowley Self Storage: New Customer",
+        "text": "# Customer details\nName: Rosalind [[1]]\nReason for storage: working abroad for six months\n# Unit\nSize: [[2]] square feet\nLocation: [[3]] floor, next to the goods lift\nMove-in date: Friday [[4]] March\nRent: £[[5]] per month (six months paid in advance)\n# Rules and access\nCustomer must supply their own [[6]]\nNot allowed: petrol, gas bottles or [[7]] (including tins)\nGate open daily from 6 am until [[8]]\nOn moving day: free use of a [[9]]\n# Second key holder\nThe customer's [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Quilliam"
+          ],
+          "explanation": "Rosalind spells her surname letter by letter, 'Q-U-I-L-L-I-A-M', and Femi repeats it. Note the double L in the middle.",
+          "evidence": "it's Rosalind Quilliam. That's Q-U-I-L-L-I-A-M."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "50",
+            "fifty"
+          ],
+          "explanation": "Rosalind first suggests a thirty-five square foot unit, but Femi says her sofa and fridge would not fit. He recommends fifty square feet and she agrees: 'Fifty, then.' 35 is the trap.",
+          "evidence": "Most people clearing a one-bedroom flat find that fifty square feet is about right"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "first",
+            "1st"
+          ],
+          "explanation": "Rosalind would like the ground floor, but all the units of that size downstairs are taken. Femi offers one 'on the first floor, right beside the goods lift', and she accepts. 'Ground' is the distractor.",
+          "evidence": "what I can offer you straight away is a unit on the first floor, right beside the goods lift"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "6",
+            "6th",
+            "sixth"
+          ],
+          "explanation": "Rosalind first says Tuesday the third, then corrects herself because the removal company has double-booked. The new date is Friday the sixth, which Femi repeats.",
+          "evidence": "so it's been put back to Friday the sixth"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "76"
+          ],
+          "explanation": "£89 is the standard monthly price. Because Rosalind pays for all six months in advance, the rate falls to £76, which matches 'six months paid in advance' on the form.",
+          "evidence": "If you pay for the whole six months in advance, the monthly rate comes down to £76."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "padlock"
+          ],
+          "explanation": "Every unit must be locked with a padlock that the customer brings, since reception no longer sells them. Boxes are the trap: those can be bought at the counter, so the customer does not have to supply them.",
+          "evidence": "every unit has to be locked with a padlock, and you'll need to bring your own"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "food"
+          ],
+          "explanation": "Femi lists petrol and gas bottles and then says 'no food of any sort', adding that even tins are not allowed because they attract mice. Paint is the distractor: unopened tins of water-based paint are allowed.",
+          "evidence": "And no food of any sort."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "9:30",
+            "9.30",
+            "9.30 pm"
+          ],
+          "explanation": "The website still gives ten in the evening as the closing time, but that changed in January. The gate now shuts at 9:30, so 10 is the trap.",
+          "evidence": "so it now shuts at 9:30"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "trolley"
+          ],
+          "explanation": "Rosalind asks about hiring a van, but the company sold its van last summer. Instead, customers can borrow a trolley on moving day, and 'there's no charge' matches 'free use' on the form.",
+          "evidence": "on moving day you're welcome to borrow a trolley from the loading bay"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "cousin"
+          ],
+          "explanation": "Her brother would be the obvious choice, but he lives too far away in Glasgow. Rosalind names her cousin, who lives ten minutes away, and Femi confirms 'Your cousin'.",
+          "evidence": "My cousin's only about ten minutes away, though, so let's put her down."
+        }
+      ]
+    }
+  ]
+}

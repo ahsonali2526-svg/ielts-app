@@ -1,0 +1,181 @@
+{
+  "kind": "reading",
+  "id": "ac-t15-p1",
+  "module": "academic",
+  "test": 15,
+  "part": 1,
+  "title": "Finding the Balance: How the Bicycle Took Shape",
+  "blurb": "From a wooden running machine to the safety bicycle and the air-filled tyre: how a century of experiments produced the bicycle we ride today.",
+  "topic": "transport",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Finding the Balance: How the Bicycle Took Shape",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "The bicycle is so familiar that its design can seem inevitable: two wheels of equal size, a diamond-shaped frame, and pedals driving the back wheel through a chain. Yet this arrangement took most of the nineteenth century to emerge, and no single inventor was responsible for it. Instead, the modern machine grew out of a series of designs, each solving some of the problems of the one before while creating new ones."
+        },
+        {
+          "label": "B",
+          "text": "The story usually begins in 1817 in Mannheim, where Karl Drais demonstrated what he called a Laufmaschine, or running machine. It consisted of a wooden frame joining two wooden wheels, one behind the other, and the front wheel could be turned with a handlebar. There were no pedals. The rider sat astride the frame and pushed against the ground with each foot in turn, gliding between strides. On one early outing Drais is reported to have covered around thirteen kilometres in less than an hour, considerably faster than walking pace."
+        },
+        {
+          "label": "C",
+          "text": "Copies of the machine were soon being built in France, Britain and the United States. In London in 1819 it became briefly fashionable among wealthy young men, who rode their 'hobby horses' or 'dandy horses' in the parks. The fashion did not last. The machines were heavy and the roads of the time were deeply rutted, so many riders took to the smoother pavements instead, where they collided with pedestrians; several cities responded by banning them. By the early 1820s the craze had largely died out, and for four decades the idea of a two-wheeled machine attracted little interest."
+        },
+        {
+          "label": "D",
+          "text": "The next step came in Paris in the 1860s, when cranks and pedals were attached directly to the hub of the front wheel. Credit for this idea remains disputed. It is often given to the Paris blacksmith Pierre Michaux, whose workshop was the first to produce pedal machines in large numbers, but a mechanic named Pierre Lallement obtained a patent for a similar design in the United States in 1866. The new velocipede, as it was called, still had wooden wheels with iron tyres, and on cobbled streets the ride was so rough that English riders nicknamed it the 'boneshaker'."
+        },
+        {
+          "label": "E",
+          "text": "Because the pedals turned the front wheel directly, a single turn of the pedals moved the machine forward by exactly one turn of the wheel. The only way to travel further with each turn, and therefore faster, was to make the wheel bigger. In the 1870s British manufacturers took this logic to its limit with the high-wheeler, later nicknamed the penny-farthing after the contrast between a large and a small coin of the time. Its front wheel could be up to one and a half metres across; the only limit was the length of the rider's legs. Engineering improvements made the high-wheeler far lighter than the velocipede: its wheels had thin wire spokes held in tension, its frame was made of hollow steel tube and its tyres were of solid rubber. But the rider sat almost directly above the front wheel, and a stone or a pothole could stop the wheel suddenly and throw the rider over the handlebars head first. The high-wheeler therefore remained largely the preserve of athletic young men, while women in the long skirts of the period, and more cautious riders, often preferred tricycles."
+        },
+        {
+          "label": "F",
+          "text": "The solution was the safety bicycle, and the most influential version was the Rover, produced in 1885 by John Kemp Starley in Coventry, England. Its two wheels were of similar size, and the rider sat between them, low enough to put a foot on the ground. The pedals no longer turned a wheel directly; instead, a chain carried their motion to the back wheel. Because the toothed wheel at the pedals was larger than the one on the back wheel, each turn of the pedals turned the back wheel more than once, so a wheel of ordinary size could be driven as fast as a giant one. The early safeties had one drawback: their smaller wheels, running on solid tyres, passed every bump in the road straight to the rider, and the vibration was considerable."
+        },
+        {
+          "label": "G",
+          "text": "That problem was solved in Belfast. In 1887 John Boyd Dunlop, a Scottish vet, fitted air-filled rubber tubes to the wheels of his young son's tricycle to make it more comfortable on the city's rough streets. He patented the idea in 1888, and the following year racing cyclists riding on his tyres began to beat competitors on solid tyres with ease, which quickly convinced manufacturers. Dunlop's patent, however, was later declared invalid: it emerged that another Scottish inventor, Robert William Thomson, had patented a pneumatic tyre in the 1840s, intended for horse-drawn carriages. Thomson's design had never been widely produced, and it had been largely forgotten."
+        },
+        {
+          "label": "H",
+          "text": "Together, the safety bicycle and the pneumatic tyre led to a cycling boom in Europe and North America in the 1890s. Mass production brought prices down, and bicycles became affordable to clerks and factory workers as well as the wealthy. For women in particular, the bicycle offered a new independence: they could travel some distance without a companion, and many adopted shorter skirts or loose trousers better suited to riding. In 1896 the American campaigner Susan B. Anthony declared that the bicycle had done more to emancipate women than anything else in the world. Cyclists' associations in Britain and the United States also campaigned for smoother, better-surfaced roads, years before motor cars became common. And the bicycle industry developed many of the techniques, such as ball bearings, precise steel tubing and chain drives, that early car and aircraft makers later relied on; the Wright brothers built and sold bicycles in Ohio before turning their attention to flight."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Drais earned a large amount of money from his running machine.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraphs B and C describe the machine, its first journey and the copies built in other countries, but they never mention whether Drais made any money from it. The fact that copies were built abroad tells us nothing either way about his income, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 2,
+          "prompt": "The fashion for running machines in London lasted for many years.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph C says the machine became 'briefly fashionable' in London in 1819 and that 'The fashion did not last'; by the early 1820s the craze 'had largely died out'. This contradicts 'many years', so the statement is FALSE.",
+          "evidence": "In London in 1819 it became briefly fashionable among wealthy young men"
+        },
+        {
+          "n": 3,
+          "prompt": "There is disagreement about who first had the idea of fitting pedals to the front wheel.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph D says 'Credit for this idea remains disputed' and then names two possible inventors, the Michaux family and Pierre Lallement. 'Disputed' matches 'there is disagreement', so the statement is TRUE.",
+          "evidence": "Credit for this idea remains disputed"
+        },
+        {
+          "n": 4,
+          "prompt": "The high-wheeler was heavier than the velocipede that came before it.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph E says engineering improvements 'made the high-wheeler far lighter than the velocipede', thanks to wire spokes, hollow steel tube and solid rubber tyres. 'Heavier' is the opposite, so the statement is FALSE. Do not be misled by the large front wheel: the passage is clear about the weight.",
+          "evidence": "Engineering improvements made the high-wheeler far lighter than the velocipede"
+        },
+        {
+          "n": 5,
+          "prompt": "Racing cyclists who used Dunlop's tyres soon had an advantage over those who did not.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph G says that the year after the patent, racing cyclists on Dunlop's tyres 'began to beat competitors on solid tyres with ease'. Winning easily against riders on other tyres is an advantage, so the statement is TRUE.",
+          "evidence": "racing cyclists riding on his tyres began to beat competitors on solid tyres with ease"
+        },
+        {
+          "n": 6,
+          "prompt": "Thomson took Dunlop to court to defend his own patent.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph G says Dunlop's patent 'was later declared invalid' because Thomson had patented a similar tyre in the 1840s, but it does not say who challenged the patent or whether Thomson himself took any action. It is tempting to assume a court case between the two men, but the passage gives no information on this, so the answer is NOT GIVEN."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "table",
+        "title": "Stages in the development of the bicycle",
+        "headers": ["Design", "Date", "Main feature", "Main problem"],
+        "rows": [
+          ["running machine", "1817", "rider moved it by pushing against the ground", "riders used the [[7]] to avoid bad roads, which led to bans"],
+          ["velocipede", "1860s", "pedals fixed to the front wheel", "the rough ride gave it the nickname the [[8]]"],
+          ["high-wheeler", "1870s", "size of the front wheel limited only by the rider's [[9]]", "rider could be thrown over the [[10]]"],
+          ["safety bicycle", "1885", "a [[11]] transferred the movement of the pedals to the back wheel", "small wheels caused strong vibration"]
+        ]
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": ["pavements"],
+          "explanation": "Paragraph C says that because the roads were 'deeply rutted', many riders 'took to the smoother pavements instead', and several cities then banned the machines. 'Bad roads' paraphrases 'deeply rutted' roads.",
+          "evidence": "many riders took to the smoother pavements instead, where they collided with pedestrians; several cities responded by banning them"
+        },
+        {
+          "n": 8,
+          "answer": ["boneshaker"],
+          "explanation": "Paragraph D says the ride on cobbled streets 'was so rough that English riders nicknamed it the 'boneshaker''. 'Velocipede' is the machine's official name, not its nickname, so it does not fit the gap.",
+          "evidence": "the ride was so rough that English riders nicknamed it the 'boneshaker'"
+        },
+        {
+          "n": 9,
+          "answer": ["legs"],
+          "explanation": "Paragraph E says 'the only limit was the length of the rider's legs'. The table's 'limited only by' paraphrases 'the only limit was', so the missing word is 'legs'.",
+          "evidence": "the only limit was the length of the rider's legs"
+        },
+        {
+          "n": 10,
+          "answer": ["handlebars", "handlebar"],
+          "explanation": "Paragraph E explains that a stone or pothole could stop the wheel and 'throw the rider over the handlebars head first'. This is the danger that kept the high-wheeler mainly for athletic young men.",
+          "evidence": "throw the rider over the handlebars head first"
+        },
+        {
+          "n": 11,
+          "answer": ["chain"],
+          "explanation": "Paragraph F says the pedals no longer turned a wheel directly: 'a chain carried their motion to the back wheel'. 'Transferred the movement' paraphrases 'carried their motion'. The 'toothed wheel' is mentioned too, but it is two words and is not what carries the motion to the back wheel.",
+          "evidence": "a chain carried their motion to the back wheel"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO effects of the cycling boom of the 1890s are mentioned in the passage?",
+      "options": [
+        { "key": "A", "text": "Some women began to wear different clothes." },
+        { "key": "B", "text": "Many factory workers were able to buy a motor car." },
+        { "key": "C", "text": "Fewer horses were kept in towns and cities." },
+        { "key": "D", "text": "Cyclists pressed for improvements to road surfaces." },
+        { "key": "E", "text": "Separate cycling races for women were introduced." }
+      ],
+      "items": [
+        {
+          "n": 12,
+          "answer": ["A"],
+          "explanation": "Paragraph H says many women 'adopted shorter skirts or loose trousers better suited to riding', which is a change in the clothes they wore. Option B mixes two details from the paragraph: factory workers could afford bicycles, not cars, and cars became common only later.",
+          "evidence": "many adopted shorter skirts or loose trousers better suited to riding"
+        },
+        {
+          "n": 13,
+          "answer": ["D"],
+          "explanation": "Paragraph H says cyclists' associations 'campaigned for smoother, better-surfaced roads'. 'Pressed for' paraphrases 'campaigned for'. Options C and E are never mentioned: horses appear only in paragraph B, and racing appears only in connection with Dunlop's tyres.",
+          "evidence": "Cyclists' associations in Britain and the United States also campaigned for smoother, better-surfaced roads"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "cranks", "meaning": "the arms that connect the pedals to the centre of a wheel, so that pushing the pedals turns it" },
+    { "term": "hub", "meaning": "the central part of a wheel, through which the axle passes" },
+    { "term": "patent", "meaning": "an official right to be the only person allowed to make or sell an invention for a period of time" }
+  ]
+}

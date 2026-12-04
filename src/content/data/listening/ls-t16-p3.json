@@ -1,0 +1,292 @@
+{
+  "kind": "listening",
+  "id": "ls-t16-p3",
+  "test": 16,
+  "part": 3,
+  "title": "Comparing studies of sleep and memory",
+  "blurb": "Two psychology students planning a joint assignment discuss why they chose their topic, how to organise it, the weaknesses of five studies and what advice to give other students.",
+  "topic": "psychology",
+  "scenario": "You will hear two psychology students, Ines and Kofi, discussing research on sleep and memory for an assignment they are writing together.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Ines",
+      "role": "Second-year psychology student",
+      "gender": "female",
+      "accent": "australian"
+    },
+    {
+      "id": "B",
+      "name": "Kofi",
+      "role": "Second-year psychology student",
+      "gender": "male",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "So, Kofi, shall we go through the studies we've each read? The deadline's only two weeks away, and I'd like to get the structure sorted today."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, good idea. Actually, before we start, I meant to ask: why were you so keen on this topic? Was it something the tutor suggested?"
+    },
+    {
+      "speaker": "A",
+      "text": "Well, Dr Fairbairn did put sleep and memory on her list, but there were about twenty topics on that list. And I'd read a newspaper article about it at some point, but that wasn't really it. What decided it for me was my own revision last term. I stayed up all night before my statistics exam, and the next morning I couldn't remember formulas I'd known perfectly well the day before."
+    },
+    {
+      "speaker": "B",
+      "text": "Ouch. Well, that's a pretty good reason. For me, the thing that surprised me most in the reading was how long people have been studying this. I'd assumed it was all brain scans and recent stuff, but researchers were testing whether sleep reduces forgetting around a hundred years ago."
+    },
+    {
+      "speaker": "A",
+      "text": "Mm, I noticed that too. The figures on how little students sleep were about what I'd expected, sadly. And a lot of the lab work is done on rats, but that's quite normal in neuroscience, I suppose."
+    },
+    {
+      "speaker": "B",
+      "text": "True. Anyway, how do you want to organise the main section? I was thinking we could just go through the studies in the order they were published."
+    },
+    {
+      "speaker": "A",
+      "text": "Hmm, I'm worried it'd turn into a list, though. One study, then the next, then the next. What about grouping them by the age of the participants? You know, children, young adults, older people."
+    },
+    {
+      "speaker": "B",
+      "text": "The thing is, we've only got one study on older adults and one on teenagers, so a couple of those sections would be really thin. What if we grouped them by the kind of memory being tested? Memory for facts and words in one section, and memory for physical skills in the other."
+    },
+    {
+      "speaker": "A",
+      "text": "Oh, that's much better. It matches the way the textbook explains it, too. OK, let's run through them. I read the Harwood study."
+    },
+    {
+      "speaker": "B",
+      "text": "That's the one with the made-up language, isn't it?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes. Students learned forty words of an invented language in the evening. Half of them slept, and half stayed awake in the lab, and the sleepers remembered far more the next day. It's well designed, and with a hundred and twenty participants, the numbers are fine."
+    },
+    {
+      "speaker": "B",
+      "text": "So what's the weakness?"
+    },
+    {
+      "speaker": "A",
+      "text": "Well, nobody learns a list of made-up words in real life. When you study for a course, you're connecting new ideas to things you already know. So I'm not sure the result tells us much about how students actually learn."
+    },
+    {
+      "speaker": "B",
+      "text": "Fair point. I did the Delacroix study, the one on afternoon naps. People learned some facts at lunchtime, and then they either had a ninety-minute nap or watched a film. The nappers did better on a test that evening."
+    },
+    {
+      "speaker": "A",
+      "text": "Has anyone repeated it?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, actually, two other labs have found similar effects, so that's not the issue. The problem is that there were only fourteen people in the whole study, seven in each group. You can't build very much on that."
+    },
+    {
+      "speaker": "A",
+      "text": "No. Next is Sandoval, on older adults. They found that people over sixty-five get much less deep sleep, the slow-wave kind, and the ones with the least deep sleep also forgot the most overnight."
+    },
+    {
+      "speaker": "B",
+      "text": "And did they measure sleep properly?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, in a sleep lab, with electrodes, so it wasn't based on what people said. My concern is who they recruited. Every single one was a retired university lecturer, and most of them were very fit. That's hardly a typical group of older people, is it?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not really, no. OK, the Kettering study's mine. They followed about three hundred school pupils for a whole school year, comparing how much they slept with their exam grades."
+    },
+    {
+      "speaker": "A",
+      "text": "A whole year? That's impressive."
+    },
+    {
+      "speaker": "B",
+      "text": "It is, so the length isn't a problem. But the information about sleep all came from diaries the pupils filled in themselves. And teenagers aren't the most reliable at recording what time they actually fell asleep, especially if they were on their phones in bed."
+    },
+    {
+      "speaker": "A",
+      "text": "And the last one is Petrova, with the keyboard task. People practised a sequence of finger movements, and after a night's sleep they were faster and made fewer mistakes, without any extra practice."
+    },
+    {
+      "speaker": "B",
+      "text": "At least that one's realistic. It's basically like learning a piece on the piano."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly, so the task itself is fine. The trouble is that it's only Petrova's own lab that's found such a big improvement. When two other teams tried to repeat it, the effect was much smaller."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. Now, Dr Fairbairn also wants a short practical section at the end, with tips for other students. What should we put in?"
+    },
+    {
+      "speaker": "A",
+      "text": "Well, the obvious one is no all-nighters before an exam. After my statistics disaster, that's definitely going in."
+    },
+    {
+      "speaker": "B",
+      "text": "Agreed, nearly all the studies point that way. What about revising difficult material just before you go to sleep? I've seen that advice everywhere."
+    },
+    {
+      "speaker": "A",
+      "text": "I know, but when I looked into it, the evidence is mixed, and none of our studies really tested it. I'd leave it out."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. And going to bed at the same time every night?"
+    },
+    {
+      "speaker": "A",
+      "text": "It's probably good advice, but again, nothing we've read actually looked at it, so we can't back it up."
+    },
+    {
+      "speaker": "B",
+      "text": "Fair enough. What about naps, then? I know the Delacroix sample was tiny, but the other labs found the same thing."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, let's include naps, as long as we say the evidence is still limited. And I'd skip anything about coffee. That's a whole different topic."
+    },
+    {
+      "speaker": "B",
+      "text": "Agreed. Shall I draft the tips, and you make a start on the section about memory for facts?"
+    },
+    {
+      "speaker": "A",
+      "text": "Deal. Let's meet again on Thursday and see where we are."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why did Ines want to write about sleep and memory?",
+          "choices": [
+            "Her tutor had particularly recommended it.",
+            "She had read a newspaper article on the subject.",
+            "She had noticed its effect on her own exam preparation."
+          ],
+          "answer": ["C"],
+          "explanation": "The tutor's list had about twenty topics on it (A), and Ines says the newspaper article 'wasn't really it' (B). 'What decided it for me' introduces the real reason: after a night without sleep before an exam, she could not remember formulas she knew well.",
+          "evidence": "What decided it for me was my own revision last term."
+        },
+        {
+          "n": 2,
+          "prompt": "What surprised Kofi in his reading?",
+          "choices": [
+            "how long scientists have been researching the topic",
+            "how little sleep most students get",
+            "how much of the research has been done on animals"
+          ],
+          "answer": ["A"],
+          "explanation": "Kofi assumed the research was all recent, but it goes back 'around a hundred years'. The figures on student sleep were what Ines 'expected', and she says research on rats is 'quite normal'; neither is presented as a surprise.",
+          "evidence": "the thing that surprised me most in the reading was how long people have been studying this"
+        },
+        {
+          "n": 3,
+          "prompt": "How do the students decide to organise the main section of the assignment?",
+          "choices": [
+            "in the order in which the studies were published",
+            "according to the age of the people studied",
+            "according to the type of memory tested"
+          ],
+          "answer": ["C"],
+          "explanation": "Kofi's idea of publication order (A) might 'turn into a list', and Ines's idea of age groups (B) would leave some sections 'really thin'. They agree on grouping by 'the kind of memory being tested', and Ines says 'that's much better'.",
+          "evidence": "What if we grouped them by the kind of memory being tested?"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What criticism do the students make of each study? Choose FIVE answers from the box and write the correct letter, A-G, next to each study.",
+      "optionsTitle": "Criticisms",
+      "options": [
+        { "key": "A", "text": "The participants were not typical of the wider population." },
+        { "key": "B", "text": "Too few people took part." },
+        { "key": "C", "text": "It relied on participants' own records of their sleep." },
+        { "key": "D", "text": "Memory was tested too soon after learning." },
+        { "key": "E", "text": "The learning task was unlike real study." },
+        { "key": "F", "text": "Other researchers have found a much weaker effect." },
+        { "key": "G", "text": "It did not continue for long enough." }
+      ],
+      "items": [
+        {
+          "n": 4,
+          "prompt": "The Harwood study",
+          "answer": ["E"],
+          "explanation": "Ines says the sample of 120 is fine, so B does not apply. Her criticism is that 'nobody learns a list of made-up words in real life', so the task does not reflect how students really study.",
+          "evidence": "Well, nobody learns a list of made-up words in real life."
+        },
+        {
+          "n": 5,
+          "prompt": "The Delacroix study",
+          "answer": ["B"],
+          "explanation": "Two other labs found similar effects, so F is 'not the issue'. The problem is that 'there were only fourteen people in the whole study'.",
+          "evidence": "The problem is that there were only fourteen people in the whole study, seven in each group."
+        },
+        {
+          "n": 6,
+          "prompt": "The Sandoval study",
+          "answer": ["A"],
+          "explanation": "Sleep was measured in a lab with electrodes, so C is wrong. Ines's concern is that every participant was a retired lecturer and most were very fit: 'hardly a typical group of older people'.",
+          "evidence": "That's hardly a typical group of older people, is it?"
+        },
+        {
+          "n": 7,
+          "prompt": "The Kettering study",
+          "answer": ["C"],
+          "explanation": "The study lasted a whole school year, so Kofi says 'the length isn't a problem' (G). The weakness is that sleep data came from diaries 'the pupils filled in themselves'.",
+          "evidence": "But the information about sleep all came from diaries the pupils filled in themselves."
+        },
+        {
+          "n": 8,
+          "prompt": "The Petrova study",
+          "answer": ["F"],
+          "explanation": "Kofi says the keyboard task is realistic, and Ines agrees 'the task itself is fine', so E is wrong. The trouble is that only Petrova's lab found a big improvement; when two other teams tried to repeat it, the effect 'was much smaller', in other words much weaker.",
+          "evidence": "When two other teams tried to repeat it, the effect was much smaller."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO tips do the students decide to include in their practical section?",
+      "options": [
+        { "key": "A", "text": "Revise difficult material just before going to sleep." },
+        { "key": "B", "text": "Do not stay awake all night before an exam." },
+        { "key": "C", "text": "Have a nap after studying." },
+        { "key": "D", "text": "Go to bed at the same time every night." },
+        { "key": "E", "text": "Avoid drinking coffee late in the day." }
+      ],
+      "items": [
+        {
+          "n": 9,
+          "answer": ["B"],
+          "explanation": "Ines calls avoiding all-nighters 'the obvious one' and says it is 'definitely going in', and Kofi agrees. Revising before sleep (A) and a regular bedtime (D) are left out because their studies did not test them.",
+          "evidence": "Well, the obvious one is no all-nighters before an exam."
+        },
+        {
+          "n": 10,
+          "answer": ["C"],
+          "explanation": "Despite the small Delacroix sample, Ines agrees to include naps, with a note that the evidence is limited. She wants to 'skip anything about coffee' (E) because it is a different topic.",
+          "evidence": "Yes, let's include naps, as long as we say the evidence is still limited."
+        }
+      ]
+    }
+  ]
+}

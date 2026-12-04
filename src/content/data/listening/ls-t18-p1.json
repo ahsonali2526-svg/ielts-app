@@ -1,0 +1,337 @@
+{
+  "kind": "listening",
+  "id": "ls-t18-p1",
+  "test": 18,
+  "part": 1,
+  "title": "Joining a language exchange scheme",
+  "blurb": "A woman phones a community language exchange to register as a member, gives the details needed to find her a partner and hears about the scheme's group events.",
+  "topic": "language",
+  "scenario": "You will hear a woman phoning a language exchange scheme to ask about becoming a member.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Tane",
+      "role": "Coordinator of the Westgate Language Exchange",
+      "gender": "male",
+      "accent": "new-zealand"
+    },
+    {
+      "id": "B",
+      "name": "Lucia",
+      "role": "Caller interested in joining the exchange",
+      "gender": "female",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Hello, Westgate Language Exchange, Tane speaking."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hi. I picked up one of your leaflets in the library, and I was hoping to find out a bit more about how the exchange works."
+    },
+    {
+      "speaker": "A",
+      "text": "Sure, happy to explain. Basically, we pair up people who want to learn each other's languages. You spend half the time speaking your own language and helping your partner, and the other half speaking theirs. Are you thinking of joining?"
+    },
+    {
+      "speaker": "B",
+      "text": "I think so, yes. I've been looking for a way to practise speaking, because my classes are mostly grammar and reading."
+    },
+    {
+      "speaker": "A",
+      "text": "Then you're exactly the kind of person we're here for. I can start a registration form for you now, over the phone, if you like. Could I have your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it's Lucia. Lucia Moraes."
+    },
+    {
+      "speaker": "A",
+      "text": "And how do you spell the surname?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's M-O-R-A-E-S."
+    },
+    {
+      "speaker": "A",
+      "text": "M-O-R-A-E-S. Thanks, Lucia. And which language would you be offering?"
+    },
+    {
+      "speaker": "B",
+      "text": "Portuguese. I grew up in Brazil, although I've lived over here for about six years now."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely, we're always short of Portuguese speakers. And what would you like to practise in return?"
+    },
+    {
+      "speaker": "B",
+      "text": "Japanese. My company has an office in Osaka, and there's a chance they'll send me there for a year."
+    },
+    {
+      "speaker": "A",
+      "text": "Japanese is very popular, so you'll be in good company. Now, we try to match people at a similar level, so we ask everyone to do a short test on our website first. Have you had a chance to do that yet?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did it last night, actually. Honestly, I'd have described myself as intermediate, because I've done two years of evening classes. But the test put me at elementary. I think the listening section caught me out."
+    },
+    {
+      "speaker": "A",
+      "text": "That happens a lot, so don't worry. We do go by the test result, though, so I'll put elementary on the form. It just means we'll pair you with someone whose Portuguese is at a similar stage."
+    },
+    {
+      "speaker": "B",
+      "text": "That seems fair."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, where you'd like to meet. For the very first meeting, everyone comes here to the community centre, so that I can introduce you to each other. After that, it's up to you and your partner, as long as it's somewhere public. A lot of pairs go to a café, for example."
+    },
+    {
+      "speaker": "B",
+      "text": "Hmm, I tried a café with a friend once, and we could hardly hear each other. The library on Carver Street has small study rooms you can book, and it's just round the corner from my office. I'd much rather go there."
+    },
+    {
+      "speaker": "A",
+      "text": "Good idea. I'll put the library down. And which evenings are best for you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Mondays are fine, and Wednesdays. Oh, no, wait. Wednesday's no good, I've just joined a football team and that's our training night. So, Mondays and Thursdays."
+    },
+    {
+      "speaker": "A",
+      "text": "Mondays and Thursdays. We also ask about hobbies, because partners with something in common usually find it easier to keep a conversation going."
+    },
+    {
+      "speaker": "B",
+      "text": "Let me think. I take a lot of photographs, mostly of old buildings. I used to play tennis, but I haven't picked up a racket in years. These days it's climbing, really. I go to an indoor climbing wall twice a week."
+    },
+    {
+      "speaker": "A",
+      "text": "Photography and climbing, then. Now, there is a membership fee, which covers room hire and so on. It's forty pounds for the year."
+    },
+    {
+      "speaker": "B",
+      "text": "Is there any reduction? I think the leaflet mentioned a discount."
+    },
+    {
+      "speaker": "A",
+      "text": "There's a reduced rate of twenty-five pounds for students, but you'd need to show a student card."
+    },
+    {
+      "speaker": "B",
+      "text": "Ah, I'm working full-time, so that's not me."
+    },
+    {
+      "speaker": "A",
+      "text": "There is a special offer this month, though. Anyone who signs up before the thirtieth pays thirty-five pounds instead of forty, so if you come in before then, that's what you'll pay."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, good. I'll definitely come in before then, so I'll take the £35 rate."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. Now, apart from the one-to-one meetings, we run several group events, which are free for members. I'll email you the details, but let me give you a quick idea now."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, please."
+    },
+    {
+      "speaker": "A",
+      "text": "The main one is our conversation evening, every Friday at seven. You just turn up and chat in whatever language you like. It used to be in the Maple Room on the ground floor, but it got so crowded that we've moved it upstairs, to the Cedar Room."
+    },
+    {
+      "speaker": "B",
+      "text": "Cedar. Is that C-E-D-A-R?"
+    },
+    {
+      "speaker": "A",
+      "text": "That's the one."
+    },
+    {
+      "speaker": "B",
+      "text": "And the leaflet said something about films?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, the film night. Members take turns to choose a film in their own language, and we show it with English subtitles. That used to be on the last Friday of the month, but it clashed with the conversation evening, so now it's on the first Saturday of every month instead."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds fun. Is there anything outdoors?"
+    },
+    {
+      "speaker": "A",
+      "text": "There's a walking group on Sunday mornings. They meet at ten in Hollins Park. Not at the main gates, because there's nowhere to wait there and people kept missing each other, but at the bandstand in the middle of the park. You can't miss it."
+    },
+    {
+      "speaker": "B",
+      "text": "And what about cooking? Whoever my partner is, maybe we could make something Brazilian together."
+    },
+    {
+      "speaker": "A",
+      "text": "People would love that. The cooking club meets every other Tuesday in the centre's kitchen. The thing is, the kitchen's quite small. We had fifteen people at the first session and it was chaos, so now there's a limit of twelve, and you have to book a place in advance."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, I'll remember to book. So what happens next?"
+    },
+    {
+      "speaker": "A",
+      "text": "As soon as I've found you a partner, which usually takes a week or two, I'll ring you to arrange that first meeting here at the centre."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant. Thanks so much for your help, Tane."
+    },
+    {
+      "speaker": "A",
+      "text": "You're welcome, Lucia. Speak soon."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Westgate Language Exchange: New Member Form",
+        "text": "# Member details\nName: Lucia [[1]]\nLanguage offered: Portuguese\nLanguage to practise: Japanese\nLevel (from online test): [[2]]\n# Finding a partner\nPreferred meeting place after first meeting: the [[3]]\nAvailable: Monday and [[4]] evenings\nInterests: photography and [[5]]\n# Membership\nFee to be paid: £[[6]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Moraes"
+          ],
+          "explanation": "Lucia spells her surname letter by letter, 'M-O-R-A-E-S', and Tane repeats it. Take care with the vowels in the middle: A, then E.",
+          "evidence": "It's M-O-R-A-E-S."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "elementary"
+          ],
+          "explanation": "Lucia would call herself intermediate, but the online test 'put me at elementary', and Tane says the scheme goes by the test result. The form asks for the level 'from online test', so 'intermediate' is the trap.",
+          "evidence": "We do go by the test result, though, so I'll put elementary on the form."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "library"
+          ],
+          "explanation": "The first meeting is always at the community centre, and many pairs use a café, but Lucia found a café too noisy. She would 'much rather' meet at the library near her office, and Tane says he will 'put the library down'.",
+          "evidence": "Good idea. I'll put the library down."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "Thursday",
+            "Thursdays"
+          ],
+          "explanation": "Lucia first says Mondays and Wednesdays, then corrects herself because Wednesday is her football training night. She settles on 'Mondays and Thursdays', which Tane repeats, so Wednesday is the distractor.",
+          "evidence": "So, Mondays and Thursdays."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "climbing"
+          ],
+          "explanation": "Photography is already on the form. Lucia mentions tennis, but she 'used to play' it and has not done so for years. Her current hobby is climbing, at an indoor wall twice a week.",
+          "evidence": "These days it's climbing, really."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "35",
+            "thirty-five"
+          ],
+          "explanation": "The standard fee is forty pounds and the student rate is twenty-five pounds, but Lucia is not a student. Because she will join before the thirtieth, she will pay the special offer price of thirty-five pounds, so 40 is the trap.",
+          "evidence": "Anyone who signs up before the thirtieth pays thirty-five pounds instead of forty"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "table",
+        "title": "Group events (free for members)",
+        "headers": [
+          "Event",
+          "When",
+          "Details"
+        ],
+        "rows": [
+          [
+            "Conversation evening",
+            "Fridays at 7 pm",
+            "Held upstairs in the [[7]] Room"
+          ],
+          [
+            "Film night",
+            "First [[8]] of the month",
+            "Films shown with English subtitles"
+          ],
+          [
+            "Walking group",
+            "Sundays at 10 am",
+            "Meet at the [[9]] in Hollins Park"
+          ],
+          [
+            "Cooking club",
+            "Every other Tuesday",
+            "Limit of [[10]] people; book in advance"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "Cedar"
+          ],
+          "explanation": "The conversation evening used to be in the Maple Room on the ground floor, but it has moved upstairs to the Cedar Room, which Lucia spells to check. 'Maple' is the old room and the distractor.",
+          "evidence": "we've moved it upstairs, to the Cedar Room"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "Saturday"
+          ],
+          "explanation": "Film night used to be on the last Friday of the month, but because it clashed with the conversation evening it is now 'on the first Saturday of every month'. Friday is the old day.",
+          "evidence": "so now it's on the first Saturday of every month instead"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "bandstand"
+          ],
+          "explanation": "The walkers do not meet at the main gates, because there is nowhere to wait there. They meet 'at the bandstand in the middle of the park'.",
+          "evidence": "but at the bandstand in the middle of the park"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "Fifteen people came to the first session, which was too many for the small kitchen, so 'now there's a limit of twelve'. Fifteen is the distractor.",
+          "evidence": "so now there's a limit of twelve, and you have to book a place in advance"
+        }
+      ]
+    }
+  ]
+}

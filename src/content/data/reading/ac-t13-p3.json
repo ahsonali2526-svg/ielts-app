@@ -1,0 +1,212 @@
+{
+  "kind": "reading",
+  "id": "ac-t13-p3",
+  "module": "academic",
+  "test": 13,
+  "part": 3,
+  "title": "Minds Without Brains?",
+  "blurb": "Plants sense, signal and respond in surprisingly sophisticated ways, but does calling this 'intelligence' help science or mislead the public? A writer weighs the argument.",
+  "topic": "science",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Minds Without Brains?",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Watch a time-lapse film of a growing bean and it is hard not to see purpose in it. The tip of the shoot sweeps in slow circles until it touches a cane, then coils around it and climbs. Roots, meanwhile, push between stones, turn aside from dry soil and spread into pockets of nutrients. For most of the history of botany, such movements were described in the language of mechanism: plants responded to light, gravity and touch much as a thermostat responds to heat. Over the past two decades, however, a vocal group of researchers has argued that this language sells plants short, and that it is time to speak of plant behaviour, plant learning and even plant intelligence."
+        },
+        {
+          "label": "B",
+          "text": "The evidence they point to is genuinely impressive. A plant that is being shaded by its neighbours can detect the change in the light reflected from their leaves and respond by growing taller before it is overtaken. The seedling of dodder, a parasitic plant with no proper leaves of its own, grows towards chemicals released into the air by potential hosts, and in experiments it has favoured some species over others. The Venus flytrap does not snap shut whenever one of the sensitive hairs inside its trap is touched; it closes only if a second touch follows within roughly half a minute, which is thought to stop it wasting energy on raindrops or debris. A leaf attacked by caterpillars sends electrical and chemical signals through the plant, so that leaves which have not yet been touched begin to prepare their defences."
+        },
+        {
+          "label": "C",
+          "text": "Plants manage all of this without a single nerve cell, and for the advocates of plant intelligence that is precisely the point. Intelligence, they argue, should be defined by what an organism does: by its capacity to sense its surroundings, combine different kinds of information and adjust its behaviour in ways that improve its chances of survival. Judged by that standard, plants qualify. When some of these researchers proposed, in the mid-2000s, a new field to be called 'plant neurobiology', the reaction was swift. Dozens of plant scientists signed a published letter objecting that plants have no neurons, no synapses and no brain, and that borrowing the vocabulary of neuroscience could only cause confusion."
+        },
+        {
+          "label": "D",
+          "text": "On this point, I think the critics chose the weaker argument. To insist that intelligence requires a brain is to define the quality by the organ that happens to produce it in animals, which settles the question before any evidence has been examined. Octopuses, most of whose neurons lie in their arms rather than their heads, and ant colonies, in which no single individual directs the group, have already pushed biologists towards a broader view of how problems can be solved. If a plant reliably does something that we would unhesitatingly call clever in an animal, it seems arbitrary to withhold the description simply because the work is done by cells of a different kind."
+        },
+        {
+          "label": "E",
+          "text": "Yet I am not persuaded that 'intelligence' is the right word either, and my reasons have more to do with listeners than with plants. In everyday speech the word comes bundled with ideas of awareness, intention and feeling. Tell a general audience that plants are intelligent, and many will conclude that plants experience the world much as we do: that a mown lawn suffers, or that a tree wants the sun. There is no evidence for any of this, and researchers who use the term carefully are not responsible for every misunderstanding. But scientists choose their words knowing how they will be heard, and a term that reliably creates a false impression is a poor tool, however defensible its technical definition may be."
+        },
+        {
+          "label": "F",
+          "text": "A more useful distinction, in my view, is between responses that are fixed and responses that are acquired. The flytrap's counting is elegant, but it was built into the species by evolution; every flytrap does it, and none has to learn it. The harder and more interesting question is whether an individual plant can change its behaviour as a result of its own experience. Some experiments suggest that it can. In one widely discussed study, sensitive plants, whose leaves fold up when disturbed, were repeatedly dropped a short distance. After a number of drops they stopped folding, yet they still folded when shaken in a different way, which suggests that they had not simply run out of energy. Results of this kind are intriguing, but few have yet been repeated by independent laboratories, and until they are, they should be treated as promising rather than settled."
+        },
+        {
+          "label": "G",
+          "text": "None of this means that the debate has been a waste of time. Metaphors have often served science well: describing DNA as a code, for instance, encouraged researchers to ask what the code said and how it was read, long before the details were understood. In the same way, the suggestion that plants might learn or remember has prompted experiments that few botanists would previously have thought worth running. A provocative word can open a door. The danger comes when the word is mistaken for the finding, and the argument about what to call plant behaviour starts to replace careful description of the behaviour itself."
+        },
+        {
+          "label": "H",
+          "text": "What, then, should we say? My own preference is for plain, precise description: this plant detects that signal, combines it with another and responds in this way over this period of time. Such statements are less exciting than headlines about thinking trees, but they can be tested, and they lose nothing in wonder. Plants do not need to be treated as honorary animals to deserve our attention; if anything, describing them in animal terms risks hiding exactly what makes them remarkable."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Treating a brain as essential for intelligence prejudges the issue.",
+          "answer": ["YES"],
+          "explanation": "In paragraph D the writer says that insisting intelligence requires a brain 'settles the question before any evidence has been examined'. 'Treating a brain as essential' paraphrases 'insist that intelligence requires a brain', and 'prejudges the issue' means deciding the answer before looking at the evidence, which is what the writer says this view does.",
+          "evidence": "To insist that intelligence requires a brain is to define the quality by the organ that happens to produce it in animals, which settles the question before any evidence has been examined."
+        },
+        {
+          "n": 2,
+          "prompt": "Researchers who use the word 'intelligence' precisely should be held responsible for all the ways in which the public misinterprets it.",
+          "answer": ["NO"],
+          "explanation": "In paragraph E the writer states that researchers who use the term carefully 'are not responsible for every misunderstanding'. The writer does think scientists should consider how words will be heard, but rejects the idea that they are to blame for all misunderstandings, so the statement contradicts the writer: NO.",
+          "evidence": "researchers who use the term carefully are not responsible for every misunderstanding"
+        },
+        {
+          "n": 3,
+          "prompt": "A word may be a bad choice even when its technical meaning can be justified.",
+          "answer": ["YES"],
+          "explanation": "At the end of paragraph E the writer says a term that creates a false impression is 'a poor tool, however defensible its technical definition may be'. 'A bad choice' paraphrases 'a poor tool' and 'can be justified' paraphrases 'defensible', so the answer is YES.",
+          "evidence": "a term that reliably creates a false impression is a poor tool, however defensible its technical definition may be"
+        },
+        {
+          "n": 4,
+          "prompt": "The experiments with sensitive plants prove beyond doubt that individual plants can learn.",
+          "answer": ["NO"],
+          "explanation": "In paragraph F the writer calls such results 'intriguing' but says few have been repeated independently and that they 'should be treated as promising rather than settled'. 'Prove beyond doubt' contradicts 'promising rather than settled', so the answer is NO.",
+          "evidence": "they should be treated as promising rather than settled"
+        },
+        {
+          "n": 5,
+          "prompt": "The debate about plant intelligence has increased the number of young people choosing to study botany.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph G says the debate has prompted new experiments, and paragraph H mentions headlines about thinking trees, so the debate clearly had some effects. However, the writer says nothing about students or how many people choose to study botany, so it is impossible to know the writer's view."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "According to paragraph B, the Venus flytrap waits for a second touch in order to",
+          "choices": [
+            "make sure that the prey is large enough to digest.",
+            "give itself time to produce digestive juices.",
+            "avoid spending energy on objects that are not prey.",
+            "work out which direction its prey is moving in."
+          ],
+          "answer": ["C"],
+          "explanation": "Paragraph B says the second-touch rule 'is thought to stop it wasting energy on raindrops or debris', which are objects that are not prey. The passage does not mention the size of prey (A), digestive juices (B) or the direction of movement (D).",
+          "evidence": "it closes only if a second touch follows within roughly half a minute, which is thought to stop it wasting energy on raindrops or debris"
+        },
+        {
+          "n": 7,
+          "prompt": "Why does the writer mention octopuses and ant colonies?",
+          "choices": [
+            "to show that problem-solving does not depend on a brain of the familiar kind",
+            "to suggest that plants and animals solve problems in the same way",
+            "to prove that intelligence requires a large number of nerve cells",
+            "to illustrate a long-running disagreement among biologists about animal minds"
+          ],
+          "answer": ["A"],
+          "explanation": "In paragraph D the writer says these examples have pushed biologists 'towards a broader view of how problems can be solved': octopuses have most neurons in their arms, and ant colonies have no leader. Option B goes further than the text, and C is the opposite of the writer's argument.",
+          "evidence": "have already pushed biologists towards a broader view of how problems can be solved"
+        },
+        {
+          "n": 8,
+          "prompt": "The fact that the sensitive plants still folded their leaves when shaken suggests that",
+          "choices": [
+            "shaking is a stronger signal to the plant than dropping.",
+            "the plants had never noticed being dropped.",
+            "the experiment had been badly designed.",
+            "their failure to fold after being dropped was not caused by exhaustion."
+          ],
+          "answer": ["D"],
+          "explanation": "Paragraph F says the plants still folded when shaken, 'which suggests that they had not simply run out of energy'. 'Exhaustion' paraphrases running out of energy. Option B is wrong because the plants did respond to the early drops before they stopped folding.",
+          "evidence": "they still folded when shaken in a different way, which suggests that they had not simply run out of energy"
+        },
+        {
+          "n": 9,
+          "prompt": "The writer refers to the description of DNA as a code in order to",
+          "choices": [
+            "warn that metaphors are often confused with discoveries.",
+            "show that a metaphor can lead to useful research questions.",
+            "argue that genetics is more advanced than plant science.",
+            "suggest that scientists should avoid using metaphors."
+          ],
+          "answer": ["B"],
+          "explanation": "In paragraph G the writer says the code metaphor 'encouraged researchers to ask what the code said and how it was read', as an example of metaphors serving science well. The warning in option A appears later in the paragraph about the word 'intelligence', not about DNA, and option D contradicts the writer's point.",
+          "evidence": "Metaphors have often served science well: describing DNA as a code, for instance, encouraged researchers to ask what the code said and how it was read"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-I, below.",
+      "optionsTitle": "List of Words",
+      "options": [
+        { "key": "A", "text": "behaviour" },
+        { "key": "B", "text": "confusion" },
+        { "key": "C", "text": "sunlight" },
+        { "key": "D", "text": "taller" },
+        { "key": "E", "text": "defend" },
+        { "key": "F", "text": "offence" },
+        { "key": "G", "text": "chemicals" },
+        { "key": "H", "text": "wider" },
+        { "key": "I", "text": "size" }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "The debate about plant intelligence",
+        "text": "Plants react to their surroundings in sophisticated ways. One that is losing light to nearby plants can grow [[10]] in response, and young dodder plants move towards [[11]] given off by the plants they feed on. When a leaf is damaged, signals pass to other leaves, which then get ready to [[12]] themselves. Supporters of plant intelligence define intelligence by an organism's [[13]] rather than by the structures it possesses. However, when they proposed the name 'plant neurobiology', many scientists objected that the term would lead to [[14]]."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": ["D"],
+          "explanation": "Paragraph B says a shaded plant responds 'by growing taller before it is overtaken'. 'Wider' is not mentioned as a response to shade.",
+          "evidence": "respond by growing taller before it is overtaken"
+        },
+        {
+          "n": 11,
+          "answer": ["G"],
+          "explanation": "Paragraph B says dodder seedlings grow 'towards chemicals released into the air by potential hosts'. 'Given off' paraphrases 'released'. Sunlight is not given off by host plants, so C does not fit.",
+          "evidence": "grows towards chemicals released into the air by potential hosts"
+        },
+        {
+          "n": 12,
+          "answer": ["E"],
+          "explanation": "Paragraph B says untouched leaves 'begin to prepare their defences'. 'Get ready to defend themselves' paraphrases 'prepare their defences'.",
+          "evidence": "leaves which have not yet been touched begin to prepare their defences"
+        },
+        {
+          "n": 13,
+          "answer": ["A"],
+          "explanation": "Paragraph C says advocates believe intelligence 'should be defined by what an organism does', including its ability to adjust its behaviour. 'What an organism does' is its behaviour, not its size or its body parts.",
+          "evidence": "Intelligence, they argue, should be defined by what an organism does"
+        },
+        {
+          "n": 14,
+          "answer": ["B"],
+          "explanation": "Paragraph C says the critics objected that borrowing the vocabulary of neuroscience 'could only cause confusion'. Nothing suggests they thought the term would cause offence, so F is wrong.",
+          "evidence": "borrowing the vocabulary of neuroscience could only cause confusion"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "time-lapse", "meaning": "filmed as a series of pictures taken at intervals, so that slow changes appear fast when the film is played" },
+    { "term": "parasitic", "meaning": "living on another plant or animal and taking food from it" },
+    { "term": "synapses", "meaning": "the tiny gaps across which nerve cells pass signals to one another" }
+  ]
+}

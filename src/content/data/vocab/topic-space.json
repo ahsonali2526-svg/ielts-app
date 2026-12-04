@@ -1,0 +1,1257 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-space",
+  "title": "Space and astronomy",
+  "description": "Sixty words and expressions for discussing astronomy, space exploration, its costs and benefits and the future of human spaceflight in Writing Task 2 and Speaking Part 3, with collocations, word families and the usage notes that help you sound precise rather than vague.",
+  "category": "topic",
+  "topic": "space",
+  "items": [
+    {
+      "id": "astronaut",
+      "term": "astronaut",
+      "pos": "noun",
+      "ipa": "/ˈæstrənɔːt/",
+      "definition": "a person who is trained to travel and work in a spacecraft",
+      "example": "When I was a child I wanted to be an astronaut, but I later realised how physically and mentally demanding the training is.",
+      "collocations": [
+        "train as an astronaut",
+        "a trainee astronaut",
+        "astronauts on board"
+      ],
+      "family": [
+        "astronautics (n)"
+      ],
+      "band": 5,
+      "note": "Stress the first syllable: AS-tro-naut. 'Cosmonaut' is the word traditionally used for Russian and Soviet astronauts.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "planet",
+      "term": "planet",
+      "pos": "noun",
+      "ipa": "/ˈplænɪt/",
+      "definition": "a large round object in space that moves around a star, such as the Earth or Mars",
+      "example": "Some people argue that we should solve the problems on our own planet before spending billions on exploring others.",
+      "collocations": [
+        "the planet Mars",
+        "a distant planet",
+        "save the planet"
+      ],
+      "family": [
+        "planetary (adj)"
+      ],
+      "band": 5,
+      "note": "In environment essays 'the planet' usually means the Earth: 'protect the planet'. Only names take a capital letter: 'the planet Venus'.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "satellite",
+      "term": "satellite",
+      "pos": "noun",
+      "ipa": "/ˈsætəlaɪt/",
+      "definition": "a machine sent into space to travel around the Earth and collect or send information; also a natural object that moves around a planet",
+      "example": "Weather forecasts, satellite navigation and live television broadcasts all depend on satellites orbiting high above the Earth.",
+      "collocations": [
+        "launch a satellite",
+        "a communications satellite",
+        "satellite images"
+      ],
+      "band": 5,
+      "note": "The Moon is the Earth's natural satellite; the thousands of machines in orbit are artificial satellites. Spelling: double 'l'; neither 't' is doubled: s-a-t-e-l-l-i-t-e.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "rocket",
+      "term": "rocket",
+      "pos": "noun",
+      "ipa": "/ˈrɒkɪt/",
+      "definition": "a long, tube-shaped vehicle that is pushed upwards by burning fuel and is used to carry spacecraft or satellites into space",
+      "example": "Every rocket launch releases exhaust gases high in the atmosphere, which is one reason some scientists are uneasy about the growth of space tourism.",
+      "collocations": [
+        "launch a rocket",
+        "a rocket engine",
+        "rocket fuel"
+      ],
+      "family": [
+        "rocket (v)"
+      ],
+      "band": 5,
+      "note": "As a verb, 'rocket' means to rise very quickly, which is useful in Task 1: 'House prices rocketed in 2015.'",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "telescope",
+      "term": "telescope",
+      "pos": "noun",
+      "ipa": "/ˈtelɪskəʊp/",
+      "definition": "a piece of equipment shaped like a tube that makes distant objects look larger and nearer",
+      "example": "Space telescopes can see far more clearly than those on the ground because they are above the atmosphere, which blurs and absorbs light.",
+      "collocations": [
+        "a powerful telescope",
+        "a space telescope",
+        "look through a telescope"
+      ],
+      "family": [
+        "telescopic (adj)"
+      ],
+      "band": 5,
+      "note": "Use 'through' for the act of looking: 'I looked at the Moon through a telescope'. 'With' is fine for observing ('The comet was observed with a telescope'); only 'by a telescope' is wrong.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "gravity",
+      "term": "gravity",
+      "pos": "noun",
+      "ipa": "/ˈɡrævəti/",
+      "definition": "the force that pulls objects towards each other and makes things fall to the ground on Earth",
+      "example": "Because there is so little gravity on the Moon, astronauts could jump far higher there than they ever could on Earth.",
+      "collocations": [
+        "low gravity",
+        "the force of gravity",
+        "defy gravity"
+      ],
+      "family": [
+        "gravitational (adj)"
+      ],
+      "band": 5,
+      "note": "Uncountable: 'the Moon has less gravity', not 'less gravities'. It can also mean seriousness: 'the gravity of the situation'.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "outer-space",
+      "term": "outer space",
+      "pos": "noun",
+      "ipa": "/ˌaʊtə ˈspeɪs/",
+      "definition": "the area beyond the Earth's atmosphere, where the planets and stars are",
+      "example": "Many people are surprised to learn that outer space is usually said to begin only about 100 kilometres above the ground.",
+      "collocations": [
+        "travel into outer space",
+        "objects in outer space",
+        "send something into outer space"
+      ],
+      "band": 5,
+      "note": "Use it without 'the': 'in outer space', not 'in the outer space'. Plain 'space' is also correct: 'travel into space'.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "crew",
+      "term": "crew",
+      "pos": "noun",
+      "ipa": "/kruː/",
+      "definition": "all the people who work on a ship, plane or spacecraft",
+      "example": "The crew spent six months on board the station, carrying out experiments that would be impossible on Earth.",
+      "collocations": [
+        "a crew member",
+        "a crew of four",
+        "the flight crew"
+      ],
+      "family": [
+        "crew (v)",
+        "crewed (adj)"
+      ],
+      "band": 5,
+      "note": "In British English 'crew' can take a singular or plural verb: 'the crew was/were ready'. One person is 'a crew member', not 'a crew'.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "orbit",
+      "term": "orbit",
+      "pos": "noun",
+      "ipa": "/ˈɔːbɪt/",
+      "definition": "the curved path that a planet, moon or spacecraft follows as it moves around a larger object in space",
+      "example": "It took the probe about seven months to reach Mars and enter orbit around the planet.",
+      "collocations": [
+        "in orbit",
+        "go into orbit",
+        "low Earth orbit"
+      ],
+      "family": [
+        "orbit (v)",
+        "orbital (adj)"
+      ],
+      "band": 6,
+      "note": "Something is 'in orbit around' a planet, but the verb needs no preposition: 'The Moon orbits the Earth', not 'orbits around the Earth'.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "spacecraft",
+      "term": "spacecraft",
+      "pos": "noun",
+      "ipa": "/ˈspeɪskrɑːft/",
+      "definition": "a vehicle that can travel in space, with or without people on board",
+      "example": "The spacecraft will spend seven years travelling to the outer planets before it sends back its first close-up images.",
+      "synonyms": [
+        "spaceship"
+      ],
+      "collocations": [
+        "launch a spacecraft",
+        "a robotic spacecraft",
+        "a spacecraft lands on"
+      ],
+      "band": 6,
+      "note": "The plural is also 'spacecraft': 'two spacecraft', never 'spacecrafts'. 'Spaceship' is less formal and common in science fiction.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "space-station",
+      "term": "space station",
+      "pos": "noun",
+      "ipa": "/ˈspeɪs steɪʃn/",
+      "definition": "a large spacecraft that stays in orbit around the Earth for years, where astronauts live and work",
+      "example": "Experiments on the space station have helped scientists understand how long periods without gravity weaken human bones and muscles.",
+      "collocations": [
+        "on board the space station",
+        "dock with a space station",
+        "live on a space station"
+      ],
+      "band": 6,
+      "note": "For the people inside it, 'on board' is the most natural: 'astronauts on board the space station'.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "space-exploration",
+      "term": "space exploration",
+      "pos": "noun",
+      "definition": "the use of spacecraft and telescopes to discover and study what exists beyond the Earth",
+      "example": "Supporters of space exploration point out that it has inspired generations of young people to study science and engineering.",
+      "collocations": [
+        "fund space exploration",
+        "the history of space exploration",
+        "the benefits of space exploration"
+      ],
+      "band": 6,
+      "note": "Uncountable, so never 'a space exploration'. A classic Task 2 topic: 'Some people think space exploration is a waste of money.'",
+      "tags": [
+        "exploration",
+        "funding"
+      ]
+    },
+    {
+      "id": "galaxy",
+      "term": "galaxy",
+      "pos": "noun",
+      "ipa": "/ˈɡæləksi/",
+      "definition": "a very large group of stars, gas and dust held together by gravity; our own is called the Milky Way",
+      "example": "Astronomers estimate that the observable universe contains billions of galaxies, each with millions or billions of stars.",
+      "collocations": [
+        "a distant galaxy",
+        "our galaxy",
+        "a spiral galaxy"
+      ],
+      "family": [
+        "galactic (adj)"
+      ],
+      "band": 6,
+      "note": "Do not confuse it with 'the universe', which contains everything, including all the galaxies. Plural: 'galaxies'.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "solar-system",
+      "term": "solar system",
+      "pos": "noun",
+      "ipa": "/ˈsəʊlə sɪstəm/",
+      "definition": "the Sun together with the planets and other objects that move around it",
+      "example": "Jupiter is the largest planet in our solar system, more than ten times wider than the Earth.",
+      "collocations": [
+        "our solar system",
+        "the outer solar system",
+        "the edge of the solar system"
+      ],
+      "band": 6,
+      "note": "Often written 'the Solar System' with capitals when it means ours specifically. Both forms are accepted; just be consistent.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "asteroid",
+      "term": "asteroid",
+      "pos": "noun",
+      "ipa": "/ˈæstərɔɪd/",
+      "definition": "a large rock that moves around the Sun, mainly between the orbits of Mars and Jupiter",
+      "example": "Scientists now track the asteroids that pass close to the Earth, so that any danger of an impact could be spotted years in advance.",
+      "collocations": [
+        "an asteroid impact",
+        "the asteroid belt",
+        "a near-Earth asteroid"
+      ],
+      "band": 6,
+      "note": "An asteroid is mainly rock or metal; a 'comet' contains ice and grows a glowing tail near the Sun; a 'meteor' is the flash of light when a small piece burns up in the atmosphere.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "comet",
+      "term": "comet",
+      "pos": "noun",
+      "ipa": "/ˈkɒmɪt/",
+      "definition": "an object made of ice and dust that travels around the Sun and develops a bright tail when it comes close to it",
+      "example": "The last time the comet could be seen without a telescope, people drove to dark rural areas just to catch a glimpse of it.",
+      "collocations": [
+        "a comet's tail",
+        "a bright comet",
+        "spot a comet"
+      ],
+      "band": 6,
+      "note": "Spelt with one 'm' and one 't'. Many comets return at regular intervals, so you can say a comet 'returns' or 'reappears' every so many years.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "lunar",
+      "term": "lunar",
+      "pos": "adjective",
+      "ipa": "/ˈluːnə(r)/",
+      "definition": "connected with the Moon",
+      "example": "Several countries are planning permanent lunar bases, partly as a stepping stone for future missions to Mars.",
+      "collocations": [
+        "a lunar landing",
+        "the lunar surface",
+        "a lunar base"
+      ],
+      "band": 6,
+      "note": "Formal and scientific; in Speaking 'the Moon's surface' is just as good. The matching adjective for the Sun is 'solar'.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "astronomer",
+      "term": "astronomer",
+      "pos": "noun",
+      "ipa": "/əˈstrɒnəmə(r)/",
+      "definition": "a scientist who studies the stars, planets and other objects in space",
+      "example": "Amateur astronomers have sometimes been the first to spot new comets, using little more than a telescope in the back garden.",
+      "collocations": [
+        "an amateur astronomer",
+        "a professional astronomer",
+        "astronomers observe"
+      ],
+      "family": [
+        "astronomy (n)",
+        "astronomical (adj)"
+      ],
+      "band": 6,
+      "note": "Do not confuse 'astronomy' (the science of space) with 'astrology' (the belief that the stars influence people's lives).",
+      "tags": [
+        "astronomy",
+        "science"
+      ]
+    },
+    {
+      "id": "observatory",
+      "term": "observatory",
+      "pos": "noun",
+      "ipa": "/əbˈzɜːvətri/",
+      "definition": "a building or place with large telescopes, from which scientists study the sky",
+      "example": "Most major observatories are built on high mountains in dry regions, where the air is thin and clouds are rare.",
+      "collocations": [
+        "a mountain-top observatory",
+        "a space observatory",
+        "a national observatory"
+      ],
+      "family": [
+        "observe (v)",
+        "observation (n)"
+      ],
+      "band": 6,
+      "note": "Pronounced ob-ZER-va-tree: in British English the 'o' before '-ry' is usually not heard.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "stargazing",
+      "term": "stargazing",
+      "pos": "noun",
+      "ipa": "/ˈstɑːɡeɪzɪŋ/",
+      "definition": "the activity of looking at the stars at night, especially as a hobby",
+      "example": "Our town has become popular for stargazing since it dimmed its street lights, and visitors now come specially to see the Milky Way.",
+      "collocations": [
+        "go stargazing",
+        "a stargazing trip",
+        "perfect for stargazing"
+      ],
+      "family": [
+        "stargazer (n)"
+      ],
+      "band": 6,
+      "note": "Written as one word. A handy word for Speaking questions about hobbies, holidays or a memorable evening outdoors.",
+      "tags": [
+        "leisure"
+      ]
+    },
+    {
+      "id": "light-pollution",
+      "term": "light pollution",
+      "pos": "noun",
+      "definition": "artificial light from towns and cities that brightens the night sky and makes the stars hard to see",
+      "example": "Light pollution not only hides the stars from city dwellers but also confuses birds and insects that find their way by natural light.",
+      "collocations": [
+        "reduce light pollution",
+        "the effects of light pollution",
+        "free from light pollution"
+      ],
+      "band": 6,
+      "note": "Uncountable. A specific, less obvious example to use in essays about urban living or the environment.",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "unmanned",
+      "term": "unmanned",
+      "pos": "adjective",
+      "ipa": "/ˌʌnˈmænd/",
+      "definition": "(of a spacecraft or vehicle) operating without any people on board",
+      "example": "Unmanned missions are far cheaper and safer than crewed ones, because there is no need to carry food, water or air.",
+      "synonyms": [
+        "robotic",
+        "uncrewed"
+      ],
+      "antonyms": [
+        "manned",
+        "crewed"
+      ],
+      "collocations": [
+        "an unmanned mission",
+        "an unmanned probe",
+        "unmanned flight"
+      ],
+      "band": 6,
+      "note": "Space agencies increasingly prefer the gender-neutral 'uncrewed' and 'crewed', which are good choices in formal writing.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "space-agency",
+      "term": "space agency",
+      "pos": "noun",
+      "definition": "a government organisation that plans and runs a country's space programme",
+      "example": "With its budget cut for the third year running, the national space agency has had to postpone its planned mission to Venus.",
+      "collocations": [
+        "a national space agency",
+        "the space agency's budget",
+        "space agencies collaborate"
+      ],
+      "band": 6,
+      "note": "Use the British spelling 'programme' in related phrases: 'a space programme', 'a national programme of research'.",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "lift-off",
+      "term": "lift off",
+      "pos": "phrasal verb",
+      "ipa": "/ˌlɪft ˈɒf/",
+      "definition": "(of a rocket or aircraft) to leave the ground and rise into the air",
+      "example": "The rocket lifted off on schedule, and within ten minutes the satellite had separated and was on its way to orbit.",
+      "synonyms": [
+        "take off",
+        "blast off"
+      ],
+      "collocations": [
+        "lift off from",
+        "lift off on schedule",
+        "lift off successfully"
+      ],
+      "family": [
+        "lift-off (n)"
+      ],
+      "band": 6,
+      "note": "The noun is hyphenated: 'Lift-off is planned for six o'clock.' 'Blast off' means the same but sounds more informal.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "touch-down",
+      "term": "touch down",
+      "pos": "phrasal verb",
+      "ipa": "/ˌtʌtʃ ˈdaʊn/",
+      "definition": "(of a spacecraft or aircraft) to land on the ground",
+      "example": "When the capsule finally touched down in the desert, the crew had been away from Earth for almost a year.",
+      "synonyms": [
+        "land"
+      ],
+      "antonyms": [
+        "lift off",
+        "take off"
+      ],
+      "collocations": [
+        "touch down safely",
+        "touch down on the surface",
+        "touch down in"
+      ],
+      "family": [
+        "touchdown (n)"
+      ],
+      "band": 6,
+      "note": "The noun is one word: 'a smooth touchdown'.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "rover",
+      "term": "rover",
+      "pos": "noun",
+      "ipa": "/ˈrəʊvə(r)/",
+      "definition": "a vehicle controlled from Earth that drives across the surface of another planet or moon to explore it",
+      "example": "The rover moved only a few hundred metres a day, but the rock samples it collected changed scientists' ideas about water on Mars.",
+      "collocations": [
+        "a Mars rover",
+        "a robotic rover",
+        "a lunar rover"
+      ],
+      "band": 6,
+      "note": "Radio signals between Earth and Mars take several minutes, so rovers must partly drive themselves rather than being steered in real time.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "space-tourism",
+      "term": "space tourism",
+      "pos": "noun",
+      "definition": "travel into space for pleasure by members of the public who pay for the trip",
+      "example": "Critics of space tourism argue that a few minutes of weightlessness for the very rich cannot justify the fuel and pollution involved.",
+      "collocations": [
+        "the space tourism industry",
+        "the rise of space tourism",
+        "commercial space tourism"
+      ],
+      "family": [
+        "space tourist (n)"
+      ],
+      "band": 6,
+      "note": "A newer Task 2 topic. Balance the excitement of the idea with points about cost, safety and environmental impact.",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "countdown",
+      "term": "countdown",
+      "pos": "noun",
+      "ipa": "/ˈkaʊntdaʊn/",
+      "definition": "the counting of numbers backwards to zero before a rocket is launched; also the period of time before an important event",
+      "example": "The countdown was stopped with just thirty seconds to go after engineers noticed a fault in one of the engines.",
+      "collocations": [
+        "the countdown begins",
+        "a final countdown",
+        "the countdown to"
+      ],
+      "band": 6,
+      "note": "Often used figuratively: 'the countdown to the exams has begun'. Written as one word.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "eclipse",
+      "term": "eclipse",
+      "pos": "noun",
+      "ipa": "/ɪˈklɪps/",
+      "definition": "a time when the Moon passes between the Earth and the Sun so that the Sun is hidden, or when the Earth's shadow falls on the Moon",
+      "example": "I'll never forget the total eclipse we saw on holiday: the sky went dark in the middle of the day and the birds stopped singing.",
+      "collocations": [
+        "a total eclipse",
+        "a solar eclipse",
+        "a lunar eclipse"
+      ],
+      "family": [
+        "eclipse (v)"
+      ],
+      "band": 6,
+      "note": "As a verb it means to make something seem less important: 'Her later success eclipsed her early work.'",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "crater",
+      "term": "crater",
+      "pos": "noun",
+      "ipa": "/ˈkreɪtə(r)/",
+      "definition": "a large round hole in the surface of a planet or moon, made by something hitting it or by a volcano",
+      "example": "The Moon is covered with craters because it has no atmosphere to burn up the rocks falling towards it and no weather to wear the holes away.",
+      "collocations": [
+        "an impact crater",
+        "a deep crater",
+        "the rim of a crater"
+      ],
+      "band": 6,
+      "note": "Also used for the opening at the top of a volcano: 'the crater of a volcano'.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "radiation",
+      "term": "radiation",
+      "pos": "noun",
+      "ipa": "/ˌreɪdiˈeɪʃn/",
+      "definition": "powerful energy given off by the Sun and by some substances, which in large amounts can harm living things",
+      "example": "Outside the protection of the Earth's magnetic field, astronauts travelling to Mars would be exposed to high levels of radiation.",
+      "collocations": [
+        "exposure to radiation",
+        "high levels of radiation",
+        "protect against radiation"
+      ],
+      "family": [
+        "radiate (v)",
+        "radiant (adj)"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'high levels of radiation', not 'radiations'.",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "reusable",
+      "term": "reusable",
+      "pos": "adjective",
+      "ipa": "/ˌriːˈjuːzəbl/",
+      "definition": "able to be used again, instead of being thrown away after one use",
+      "example": "Reusable rockets, which fly back to Earth and land after launch, have greatly reduced the cost of sending satellites into orbit.",
+      "antonyms": [
+        "disposable",
+        "single-use"
+      ],
+      "collocations": [
+        "a reusable rocket",
+        "reusable launch vehicles",
+        "fully reusable"
+      ],
+      "family": [
+        "reuse (v, n)"
+      ],
+      "band": 6,
+      "note": "Spelt as one word with no 'e' before '-able': reusable.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "light-year",
+      "term": "light year",
+      "pos": "noun",
+      "ipa": "/ˈlaɪt jɪə(r)/",
+      "definition": "the distance that light travels in one year, about 9.5 million million kilometres",
+      "example": "Even the nearest star to the Sun is more than four light years away, so a message sent there today would take over four years to arrive.",
+      "collocations": [
+        "light years away",
+        "millions of light years",
+        "a distance of ten light years"
+      ],
+      "band": 6,
+      "note": "A light year measures distance, not time. Also written 'light-year'. Informally, 'light years ahead' means far more advanced.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "black-hole",
+      "term": "black hole",
+      "pos": "noun",
+      "ipa": "/ˌblæk ˈhəʊl/",
+      "definition": "an area in space where gravity is so strong that nothing, not even light, can escape from it",
+      "example": "In 2019 astronomers released the first image of a black hole, a result that required telescopes all over the world to work together.",
+      "collocations": [
+        "a supermassive black hole",
+        "fall into a black hole",
+        "the edge of a black hole"
+      ],
+      "band": 6,
+      "note": "Used informally for something that swallows money with no result: 'The project became a financial black hole.'",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "space-debris",
+      "term": "space debris",
+      "pos": "noun",
+      "definition": "pieces of old satellites, rockets and other objects left in orbit around the Earth, which can damage working spacecraft",
+      "example": "As more companies launch satellites, space debris is becoming a serious threat, since even a tiny fragment travelling at high speed can wreck a spacecraft.",
+      "synonyms": [
+        "space junk",
+        "orbital debris"
+      ],
+      "collocations": [
+        "clear up space debris",
+        "the problem of space debris",
+        "a piece of space debris"
+      ],
+      "band": 7,
+      "note": "Uncountable: 'a piece of space debris', not 'a space debris'. 'Space junk' is the informal equivalent, fine in Speaking.",
+      "tags": [
+        "environment",
+        "technology"
+      ]
+    },
+    {
+      "id": "far-fetched",
+      "term": "far-fetched",
+      "pos": "adjective",
+      "ipa": "/ˌfɑː ˈfetʃt/",
+      "definition": "very unlikely to be true or to happen, and therefore difficult to believe",
+      "example": "Fifty years ago, the idea of ordinary people buying a ticket to space would have seemed far-fetched.",
+      "synonyms": [
+        "unlikely",
+        "implausible",
+        "unrealistic"
+      ],
+      "antonyms": [
+        "plausible",
+        "realistic"
+      ],
+      "collocations": [
+        "sound far-fetched",
+        "a far-fetched idea",
+        "not as far-fetched as it seems"
+      ],
+      "band": 7,
+      "note": "Slightly informal but acceptable in essays; 'implausible' is the more formal choice.",
+      "tags": [
+        "speculation"
+      ]
+    },
+    {
+      "id": "celestial",
+      "term": "celestial",
+      "pos": "adjective",
+      "ipa": "/səˈlestiəl/",
+      "definition": "connected with the sky or outer space",
+      "example": "Ancient sailors relied on celestial navigation, using the positions of the stars to work out where they were at sea.",
+      "collocations": [
+        "celestial bodies",
+        "celestial navigation",
+        "a celestial event"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Mostly used in fixed phrases. 'Celestial bodies' (stars, planets and moons) is the most useful one for essays.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "weightlessness",
+      "term": "weightlessness",
+      "pos": "noun",
+      "ipa": "/ˈweɪtləsnəs/",
+      "definition": "the state of having no weight, which astronauts experience when they float inside a spacecraft",
+      "example": "Long periods of weightlessness cause muscles to waste away, so astronauts on the space station exercise for around two hours a day.",
+      "collocations": [
+        "experience weightlessness",
+        "periods of weightlessness",
+        "the effects of weightlessness"
+      ],
+      "family": [
+        "weightless (adj)"
+      ],
+      "band": 7,
+      "note": "Astronauts in orbit are not really beyond gravity; they float because they and their spacecraft are constantly falling around the Earth.",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "payload",
+      "term": "payload",
+      "pos": "noun",
+      "ipa": "/ˈpeɪləʊd/",
+      "definition": "the equipment, satellites or passengers that a rocket or spacecraft carries, as opposed to its fuel and structure",
+      "example": "Every extra kilogram of payload requires more fuel, which is why mission planners pay such close attention to weight.",
+      "collocations": [
+        "carry a payload",
+        "a heavy payload",
+        "deliver a payload into orbit"
+      ],
+      "band": 7,
+      "note": "Countable and uncountable: 'a heavy payload', 'a kilogram of payload'. A technical word, but it shows precision when you write about the cost of launching things into space.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "spacewalk",
+      "term": "spacewalk",
+      "pos": "noun",
+      "ipa": "/ˈspeɪswɔːk/",
+      "definition": "a period of time when an astronaut leaves a spacecraft and moves around outside it in space",
+      "example": "During a six-hour spacewalk, the two astronauts replaced a damaged solar panel on the outside of the station.",
+      "collocations": [
+        "carry out a spacewalk",
+        "a six-hour spacewalk",
+        "go on a spacewalk"
+      ],
+      "band": 7,
+      "note": "Written as one word. 'Carry out' and 'go on' are the natural verbs; 'make a spacewalk' sounds odd.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "colonise",
+      "term": "colonise",
+      "pos": "verb",
+      "ipa": "/ˈkɒlənaɪz/",
+      "definition": "to send people to live permanently in a new place and take control of it; here, to build permanent human settlements on another planet or moon",
+      "example": "Some scientists believe that humans should eventually colonise Mars as a back-up in case a disaster makes the Earth uninhabitable.",
+      "collocations": [
+        "colonise Mars",
+        "colonise other planets",
+        "attempt to colonise"
+      ],
+      "family": [
+        "colony (n)",
+        "colonisation (n)",
+        "colonist (n)"
+      ],
+      "band": 7,
+      "note": "Spelt with '-ise' in this bank. Be careful with its historical meaning, which suggests taking land from people who already live there.",
+      "tags": [
+        "exploration",
+        "speculation"
+      ]
+    },
+    {
+      "id": "astronomical",
+      "term": "astronomical",
+      "pos": "adjective",
+      "ipa": "/ˌæstrəˈnɒmɪkl/",
+      "definition": "connected with astronomy; also, of a price or amount, extremely large",
+      "example": "The cost of a crewed mission to Mars would be astronomical, and critics argue that the same money could transform health care on Earth.",
+      "synonyms": [
+        "enormous",
+        "colossal",
+        "exorbitant"
+      ],
+      "collocations": [
+        "astronomical costs",
+        "an astronomical sum",
+        "astronomical observations"
+      ],
+      "band": 7,
+      "note": "In essays the 'extremely large' meaning is very useful: 'astronomical sums of money'. Use it once per essay at most, or it loses its force.",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "id": "space-race",
+      "term": "space race",
+      "pos": "noun",
+      "definition": "the competition between countries, originally the USA and the Soviet Union, to achieve success in space exploration first",
+      "example": "Historians often describe the space race as a product of the Cold War, when national pride drove enormous investment in science.",
+      "collocations": [
+        "the space race",
+        "a new space race",
+        "win the space race"
+      ],
+      "band": 7,
+      "note": "Usually with 'the'. Writers now speak of 'a new space race' between several countries and private companies.",
+      "tags": [
+        "history"
+      ]
+    },
+    {
+      "id": "re-entry",
+      "term": "re-entry",
+      "pos": "noun",
+      "ipa": "/ˌriː ˈentri/",
+      "definition": "the moment when a spacecraft comes back into the Earth's atmosphere from space",
+      "example": "The heat shield protects the capsule during re-entry, when its outer surface can reach well over a thousand degrees Celsius.",
+      "collocations": [
+        "survive re-entry",
+        "atmospheric re-entry",
+        "during re-entry"
+      ],
+      "family": [
+        "re-enter (v)"
+      ],
+      "band": 7,
+      "note": "Hyphenated in British English: 're-entry', 're-enter'.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "trajectory",
+      "term": "trajectory",
+      "pos": "noun",
+      "ipa": "/trəˈdʒektəri/",
+      "definition": "the curved path that an object follows as it moves through the air or space; also the way something develops over time",
+      "example": "Engineers spent months calculating the spacecraft's trajectory so that it could use the gravity of Venus to gain speed on its way to Jupiter.",
+      "synonyms": [
+        "path",
+        "course"
+      ],
+      "collocations": [
+        "calculate a trajectory",
+        "a flight trajectory",
+        "a career trajectory"
+      ],
+      "band": 7,
+      "note": "In Task 1 and Task 2 it can describe the general direction of change: 'Emissions are on a downward trajectory.'",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "propel",
+      "term": "propel",
+      "pos": "verb",
+      "ipa": "/prəˈpel/",
+      "definition": "to push or move something forward with force; also to cause someone or something to reach a new position",
+      "example": "Rockets are propelled by hot gases forced out of their engines at enormous speed.",
+      "collocations": [
+        "propel a spacecraft",
+        "be propelled by",
+        "propel someone to fame"
+      ],
+      "family": [
+        "propulsion (n)",
+        "propeller (n)",
+        "propellant (n)"
+      ],
+      "band": 7,
+      "note": "Double the 'l': 'propelled', 'propelling'. The figurative use is common: 'The discovery propelled her to international fame.'",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "inhospitable",
+      "term": "inhospitable",
+      "pos": "adjective",
+      "ipa": "/ˌɪnhɒˈspɪtəbl/",
+      "definition": "(of a place) very difficult to live in, for example because it is extremely hot, cold or dry",
+      "example": "Mars is an inhospitable world, with freezing temperatures, thin air and no liquid water on its surface.",
+      "synonyms": [
+        "hostile",
+        "harsh",
+        "unwelcoming"
+      ],
+      "antonyms": [
+        "habitable",
+        "welcoming"
+      ],
+      "collocations": [
+        "an inhospitable environment",
+        "inhospitable terrain",
+        "an inhospitable climate"
+      ],
+      "band": 7,
+      "note": "Stress: in-hos-PIT-able. It can also describe a person who is unfriendly to guests, but in essays it usually describes places.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "barren",
+      "term": "barren",
+      "pos": "adjective",
+      "ipa": "/ˈbærən/",
+      "definition": "(of land) empty, dry and unable to produce plants",
+      "example": "Photographs from the rovers show a barren landscape of red dust and rocks stretching all the way to the horizon.",
+      "synonyms": [
+        "bare",
+        "desolate",
+        "lifeless"
+      ],
+      "antonyms": [
+        "fertile",
+        "lush"
+      ],
+      "collocations": [
+        "a barren landscape",
+        "barren land",
+        "a barren desert"
+      ],
+      "band": 7,
+      "note": "Also used for farmland that has been damaged: 'Years of drought left the hills barren.'",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "exoplanet",
+      "term": "exoplanet",
+      "pos": "noun",
+      "ipa": "/ˈeksəʊplænɪt/",
+      "definition": "a planet that moves around a star other than the Sun",
+      "example": "Thousands of exoplanets have been identified since the 1990s, and a few of them orbit at a distance where liquid water could exist.",
+      "collocations": [
+        "discover an exoplanet",
+        "a rocky exoplanet",
+        "a potentially habitable exoplanet"
+      ],
+      "band": 7,
+      "note": "A fairly recent word, now common in science journalism and Academic Reading passages.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "constellation",
+      "term": "constellation",
+      "pos": "noun",
+      "ipa": "/ˌkɒnstəˈleɪʃn/",
+      "definition": "a group of stars that form a pattern in the sky and have a name",
+      "example": "In my grandparents' village, farmers traditionally watched for certain constellations to decide when to plant their crops.",
+      "collocations": [
+        "a well-known constellation",
+        "identify constellations",
+        "form a constellation"
+      ],
+      "band": 7,
+      "note": "Also used figuratively for a group of related things: 'a constellation of factors'.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "frontier",
+      "term": "frontier",
+      "pos": "noun",
+      "ipa": "/ˈfrʌntɪə(r)/",
+      "definition": "the edge of what is known or has been done in an area of knowledge or activity; also a border between countries",
+      "example": "Space is often called the final frontier, yet much of the deep ocean remains unexplored and is far closer to home.",
+      "collocations": [
+        "the final frontier",
+        "push back the frontiers of",
+        "the frontiers of science"
+      ],
+      "band": 7,
+      "note": "In the plural it often means the limits of knowledge: 'push back the frontiers of medicine'.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "pioneering",
+      "term": "pioneering",
+      "pos": "adjective",
+      "ipa": "/ˌpaɪəˈnɪərɪŋ/",
+      "definition": "being the first to do something or to use new methods, in a way that helps others later",
+      "example": "The pioneering missions of the 1960s proved that humans could survive in space, making longer flights possible.",
+      "synonyms": [
+        "innovative",
+        "trailblazing"
+      ],
+      "collocations": [
+        "pioneering work",
+        "a pioneering mission",
+        "pioneering research"
+      ],
+      "family": [
+        "pioneer (n, v)"
+      ],
+      "band": 7,
+      "note": "Positive in tone. Stress the last syllables: pi-o-NEER-ing.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "spin-off",
+      "term": "spin-off",
+      "pos": "noun",
+      "ipa": "/ˈspɪn ɒf/",
+      "definition": "a useful product or technology that develops from work done for a different purpose",
+      "example": "Supporters of space research point to spin-offs such as improved water filters, scratch-resistant lenses and memory foam.",
+      "synonyms": [
+        "by-product"
+      ],
+      "collocations": [
+        "a technological spin-off",
+        "a spin-off from",
+        "commercial spin-offs"
+      ],
+      "band": 7,
+      "note": "A strong argument word for essays asking whether space exploration is worth the money. Hyphenated in British English.",
+      "tags": [
+        "funding",
+        "technology"
+      ]
+    },
+    {
+      "id": "dock",
+      "term": "dock",
+      "pos": "verb",
+      "ipa": "/dɒk/",
+      "definition": "(of a spacecraft) to join with another spacecraft or a space station while in space",
+      "example": "The cargo vehicle docked with the station two days after launch, bringing food, water and scientific equipment.",
+      "collocations": [
+        "dock with",
+        "dock successfully",
+        "a docking port"
+      ],
+      "family": [
+        "dock (n)",
+        "docking (n)"
+      ],
+      "band": 7,
+      "note": "Use 'with': 'dock with the station'. For ships, 'dock' means to arrive at a port.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "gravitational-pull",
+      "term": "gravitational pull",
+      "pos": "noun",
+      "definition": "the force with which a large object such as a planet pulls other objects towards it",
+      "example": "The tides are caused mainly by the gravitational pull of the Moon on the Earth's oceans.",
+      "collocations": [
+        "exert a gravitational pull",
+        "the Moon's gravitational pull",
+        "a strong gravitational pull"
+      ],
+      "band": 7,
+      "note": "Figurative use is common: 'The capital exerts a strong gravitational pull on young graduates.'",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "extraterrestrial",
+      "term": "extraterrestrial",
+      "pos": "adjective",
+      "ipa": "/ˌekstrətəˈrestriəl/",
+      "definition": "existing on or coming from somewhere other than the Earth",
+      "example": "Despite decades of listening for radio signals, scientists have found no convincing evidence of extraterrestrial life.",
+      "collocations": [
+        "extraterrestrial life",
+        "extraterrestrial intelligence",
+        "an extraterrestrial origin"
+      ],
+      "family": [
+        "extraterrestrial (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "In Speaking, 'life on other planets' or 'aliens' sounds more natural.",
+      "tags": [
+        "speculation"
+      ]
+    },
+    {
+      "id": "interplanetary",
+      "term": "interplanetary",
+      "pos": "adjective",
+      "ipa": "/ˌɪntəˈplænɪtri/",
+      "definition": "between planets, or travelling from one planet to another",
+      "example": "Interplanetary travel raises problems we have never faced before, such as how to grow enough food on a journey lasting several years.",
+      "collocations": [
+        "interplanetary travel",
+        "an interplanetary mission",
+        "interplanetary space"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Compare 'interstellar' (between stars), which describes far greater distances.",
+      "tags": [
+        "exploration"
+      ]
+    },
+    {
+      "id": "terraform",
+      "term": "terraform",
+      "pos": "verb",
+      "ipa": "/ˈterəfɔːm/",
+      "definition": "to change the conditions on another planet so that humans could live there, for example by creating breathable air and liquid water",
+      "example": "Even if Mars could be terraformed, the process would probably take centuries and would raise serious ethical questions.",
+      "collocations": [
+        "terraform Mars",
+        "terraform a planet",
+        "plans to terraform"
+      ],
+      "family": [
+        "terraforming (n)"
+      ],
+      "band": 8,
+      "note": "A largely theoretical idea, so use it with hedging language such as 'could', 'in theory' or 'it has been suggested'.",
+      "tags": [
+        "speculation"
+      ]
+    },
+    {
+      "id": "cosmos",
+      "term": "cosmos",
+      "pos": "noun",
+      "ipa": "/ˈkɒzmɒs/",
+      "definition": "the whole universe, especially when it is thought of as an ordered system",
+      "example": "The more we learn about the cosmos, the more fragile and precious our own planet appears.",
+      "synonyms": [
+        "the universe"
+      ],
+      "collocations": [
+        "the cosmos",
+        "explore the cosmos",
+        "our place in the cosmos"
+      ],
+      "family": [
+        "cosmic (adj)",
+        "cosmology (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Always 'the cosmos', with no plural. It sounds more literary than 'the universe'.",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    {
+      "id": "microgravity",
+      "term": "microgravity",
+      "pos": "noun",
+      "ipa": "/ˈmaɪkrəʊɡrævəti/",
+      "definition": "a condition in which people and objects seem to have almost no weight, as in a spacecraft in orbit",
+      "example": "Protein crystals grown in microgravity can be larger and more regular than those grown on Earth, which helps researchers developing new medicines.",
+      "collocations": [
+        "in microgravity",
+        "microgravity research",
+        "a microgravity environment"
+      ],
+      "band": 8,
+      "note": "'Microgravity' is the scientific term for this condition, and it is not the same as 'weightlessness', which describes how it feels. Objects in orbit are never perfectly weightless, because tiny forces such as air drag remain, so their apparent weight is very small but not zero. For that reason scientists avoid 'zero gravity'.",
+      "tags": [
+        "science"
+      ]
+    }
+  ]
+}

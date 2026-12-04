@@ -1,0 +1,290 @@
+{
+  "kind": "listening",
+  "id": "ls-t14-p2",
+  "test": 14,
+  "part": 2,
+  "title": "Ride Ashbury: a new city cycling scheme",
+  "blurb": "On local radio, a council transport officer explains who a new cycling scheme is for, how its training, bike loans and bike hangars will work, and where to find everything along a new canal-side route.",
+  "topic": "transport",
+  "scenario": "You will hear a local radio presenter talking to a council officer about a new cycling scheme in the city.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Callum Reid",
+      "role": "Presenter on Ashbury Radio",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Nadia Brennan",
+      "role": "Transport officer at the city council",
+      "gender": "female",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, you're listening to Ashbury Radio. If you've been anywhere near the canal lately, you'll have seen a lot of digging going on. Well, it's all part of a new council scheme called Ride Ashbury, and here to tell us about it is Nadia Brennan from the council's transport team. Morning, Nadia."
+    },
+    {
+      "speaker": "B",
+      "text": "Morning, Callum. Thanks for having me."
+    },
+    {
+      "speaker": "A",
+      "text": "So, what's Ride Ashbury all about?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, when we started planning it, a lot of people assumed it was mainly about air quality. And yes, we'd love cleaner air in the city centre, and less traffic on the ring road too, and we think both of those will follow in time. But the scheme's real target is people who'd like to cycle but don't feel confident enough on the roads, or who haven't been on a bike since they were teenagers. Our surveys showed there are thousands of them in Ashbury."
+    },
+    {
+      "speaker": "A",
+      "text": "And how are you going to win them over?"
+    },
+    {
+      "speaker": "B",
+      "text": "The first part is free cycle training for adults. Now, most training courses take place somewhere quiet, like a school playground or an empty car park, and that's fine for the basics. But we found that people would finish a course like that and still not feel ready for real traffic. So our instructors meet each learner at home and ride with them along the journey they actually want to make, whether that's to work, to the shops or to a friend's house."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a nice idea. And who are the instructors?"
+    },
+    {
+      "speaker": "B",
+      "text": "They're all fully qualified and paid by the scheme. We did talk to the local cycling clubs about providing volunteers, and they were very keen, but we felt that nervous beginners needed people with proper training in teaching."
+    },
+    {
+      "speaker": "A",
+      "text": "What if you haven't got a bike?"
+    },
+    {
+      "speaker": "B",
+      "text": "Then you can borrow one from us. We've got a fleet of two hundred, including about fifty electric bikes, and you can take any of them for a month without paying a penny. After that, if you'd like to keep it a bit longer, it's fifteen pounds a month, for up to three more months."
+    },
+    {
+      "speaker": "A",
+      "text": "Does that apply to the electric bikes as well?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it does. A lot of people have asked whether the electric bikes are only lent out for a shorter time, because they cost more, but no, it's exactly the same deal. And you don't have to do the training first, although we'd certainly recommend it."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, one thing I hear a lot is that people living in flats or terraced houses have nowhere to keep a bike."
+    },
+    {
+      "speaker": "B",
+      "text": "That's right, and that's where our bike hangars come in. They're secure metal shelters, about the size of a parking space, and each one holds six bikes. Residents rent a space and get a key. We have funding for forty this year."
+    },
+    {
+      "speaker": "A",
+      "text": "And how will you decide where they go?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, some people told us to put them wherever bike theft is worst, and the police gave us a map of the trouble spots too. But in the end we decided the fairest thing was to let residents choose, so any street where at least five households apply for spaces will get a hangar."
+    },
+    {
+      "speaker": "A",
+      "text": "And when does it all get going?"
+    },
+    {
+      "speaker": "B",
+      "text": "The launch day is Saturday the third of May. We'd originally hoped to close part of the ring road to cars for the day, but in the end the police didn't think that was practical. The mayor will open our new hub at ten o'clock, although she's already warned us that she won't be getting on a bike herself. And then at eleven there's a family ride along the whole length of the new route, which anyone can join. So bring the kids."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's talk about that new route, because it's a big part of all this, isn't it?"
+    },
+    {
+      "speaker": "B",
+      "text": "It is. It's called the Canal Line, and it's a cycle path that runs along the north bank of the Wyre Canal, right through the middle of the city. If listeners go to the Ride Ashbury page on the council website, there's a map, so I'll talk you through it. North is at the top. Foundry Road runs along the top of the map, Station Road along the bottom, and Mill Street links the two, crossing the canal at Lock Bridge in the middle."
+    },
+    {
+      "speaker": "A",
+      "text": "So where does it all begin?"
+    },
+    {
+      "speaker": "B",
+      "text": "The heart of the scheme is the Ride Ashbury hub, where you book your training and pick up a loan bike. It's in the old lock-keeper's cottage, on the north bank, right next to the bridge, on the western side of Mill Street."
+    },
+    {
+      "speaker": "A",
+      "text": "And if you're cycling to work, I imagine you'll want somewhere to freshen up."
+    },
+    {
+      "speaker": "B",
+      "text": "Exactly. Lots of people expected the showers and changing rooms to be inside the hub, but there simply wasn't room. So they're in the building on the opposite bank, directly across the water from the hub."
+    },
+    {
+      "speaker": "A",
+      "text": "Good to know. What else will people find along the route?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, there's the repair point, which has a stand and free tools for anyone to use, and a mechanic on Wednesdays. In the first plans it was going to be on the north bank, just east of Mill Street, but the canal company needed that building for its offices. So now, if you cross Lock Bridge to the south side and turn east, it's in the first building you come to."
+    },
+    {
+      "speaker": "A",
+      "text": "What about leaving your bike somewhere safe in town?"
+    },
+    {
+      "speaker": "B",
+      "text": "There's a covered bike park with room for three hundred bikes at the far eastern end of the route, on the north side, between the Canal Line and Foundry Road. That's very handy for the shopping centre. Don't confuse it with the building opposite it on the south bank, though. That's a rowing club, and it's private."
+    },
+    {
+      "speaker": "A",
+      "text": "And if people want a cup of coffee on the way?"
+    },
+    {
+      "speaker": "B",
+      "text": "Then the café's the place to go. It's at the far western end of the Canal Line, where the route begins, on the same side of the canal as the path. It's run by a local charity, and I can tell you they do a very good breakfast."
+    },
+    {
+      "speaker": "A",
+      "text": "Sounds like the perfect place to start. Nadia Brennan, thank you very much."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks, Callum."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What is the main aim of the Ride Ashbury scheme?",
+          "choices": [
+            "to encourage people who feel nervous in traffic to take up cycling",
+            "to improve the quality of the air in the city centre",
+            "to reduce the amount of traffic on the ring road"
+          ],
+          "answer": ["A"],
+          "explanation": "Nadia mentions cleaner air and less traffic on the ring road, but says these 'will follow in time'. The 'real target' is people who would like to cycle but 'don't feel confident enough on the roads', so B and C are side effects, not the main aim.",
+          "evidence": "But the scheme's real target is people who'd like to cycle but don't feel confident enough on the roads"
+        },
+        {
+          "n": 2,
+          "prompt": "What is special about the scheme's cycle training?",
+          "choices": [
+            "It is held in a car park that is closed to traffic.",
+            "It takes place on a journey the learner wants to make.",
+            "It is given by volunteers from local cycling clubs."
+          ],
+          "answer": ["B"],
+          "explanation": "Car parks and playgrounds are where 'most training courses' happen, which left people unready for real traffic, so A describes what the scheme avoids. Instructors ride with learners 'along the journey they actually want to make'. C is wrong because the clubs offered volunteers but the council chose paid, qualified instructors.",
+          "evidence": "So our instructors meet each learner at home and ride with them along the journey they actually want to make"
+        },
+        {
+          "n": 3,
+          "prompt": "What does Nadia say about borrowing a bike?",
+          "choices": [
+            "Electric bikes can only be borrowed for a shorter period.",
+            "Borrowers must complete the training before they can take a bike.",
+            "There is no charge for the first month."
+          ],
+          "answer": ["C"],
+          "explanation": "Any bike can be borrowed 'for a month without paying a penny', which means there is no charge. A is what many people have asked, but Nadia says electric bikes are 'exactly the same deal'. B is wrong because 'you don't have to do the training first'.",
+          "evidence": "you can take any of them for a month without paying a penny"
+        },
+        {
+          "n": 4,
+          "prompt": "How will the council decide where to put the bike hangars?",
+          "choices": [
+            "by responding to applications from residents",
+            "by looking at where bikes are most often stolen",
+            "by following advice from the police"
+          ],
+          "answer": ["A"],
+          "explanation": "Theft hot spots and the police map were both considered, which makes B and C tempting, but the council 'decided the fairest thing was to let residents choose'. A hangar goes to any street where at least five households apply.",
+          "evidence": "so any street where at least five households apply for spaces will get a hangar"
+        },
+        {
+          "n": 5,
+          "prompt": "What will happen on the launch day?",
+          "choices": [
+            "Part of the ring road will be closed to cars.",
+            "Families can take part in a ride along the new route.",
+            "The mayor will ride along the Canal Line."
+          ],
+          "answer": ["B"],
+          "explanation": "Closing the ring road was the original hope, but the police said it was not practical. The mayor will open the hub but 'won't be getting on a bike herself'. The family ride along 'the whole length of the new route' is open to anyone.",
+          "evidence": "And then at eleven there's a family ride along the whole length of the new route, which anyone can join."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the map below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 76,
+        "compass": true,
+        "features": [
+          { "kind": "road", "points": [[0, 8], [100, 8]], "label": "Foundry Road" },
+          { "kind": "road", "points": [[0, 68], [100, 68]], "label": "Station Road" },
+          { "kind": "road", "points": [[50, 8], [50, 37]], "label": "Mill Street" },
+          { "kind": "road", "points": [[50, 43], [50, 68]], "label": "Mill Street" },
+          { "kind": "path", "points": [[4, 34], [96, 34]] },
+          { "kind": "river", "points": [[4, 40], [96, 40]], "width": 5 },
+          { "kind": "point", "icon": "bridge", "x": 50, "y": 40, "label": "Lock Bridge" },
+          { "kind": "label", "x": 24, "y": 30.5, "text": "Canal Line (cycle path)", "size": "sm" },
+          { "kind": "label", "x": 76, "y": 40, "text": "Wyre Canal", "size": "sm" },
+          { "kind": "building", "x": 6, "y": 14, "w": 14, "h": 12, "letter": "A" },
+          { "kind": "building", "x": 33, "y": 14, "w": 14, "h": 12, "letter": "B" },
+          { "kind": "building", "x": 59, "y": 14, "w": 14, "h": 12, "letter": "C" },
+          { "kind": "building", "x": 80, "y": 14, "w": 14, "h": 12, "letter": "D" },
+          { "kind": "building", "x": 6, "y": 48, "w": 14, "h": 12, "letter": "E" },
+          { "kind": "building", "x": 33, "y": 48, "w": 14, "h": 12, "letter": "F" },
+          { "kind": "building", "x": 59, "y": 48, "w": 14, "h": 12, "letter": "G" },
+          { "kind": "building", "x": 80, "y": 48, "w": 14, "h": 12, "letter": "H" }
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Ride Ashbury hub",
+          "answer": ["B"],
+          "explanation": "The hub is on the north bank, 'right next to the bridge, on the western side of Mill Street'. A is also on the north bank and west of Mill Street, but it is at the far end of the route, not next to the bridge.",
+          "evidence": "It's in the old lock-keeper's cottage, on the north bank, right next to the bridge, on the western side of Mill Street."
+        },
+        {
+          "n": 7,
+          "prompt": "Showers and changing rooms",
+          "answer": ["F"],
+          "explanation": "Many people expected the showers to be in the hub (B), but there was no room. They are on the opposite (south) bank, 'directly across the water from the hub', which is F.",
+          "evidence": "So they're in the building on the opposite bank, directly across the water from the hub."
+        },
+        {
+          "n": 8,
+          "prompt": "Repair point",
+          "answer": ["G"],
+          "explanation": "C, on the north bank just east of Mill Street, was the original plan, but that building is now the canal company's offices. Crossing Lock Bridge to the south side and turning east, the first building is G.",
+          "evidence": "if you cross Lock Bridge to the south side and turn east, it's in the first building you come to"
+        },
+        {
+          "n": 9,
+          "prompt": "Covered bike park",
+          "answer": ["D"],
+          "explanation": "The bike park is at the far eastern end, on the north side, 'between the Canal Line and Foundry Road', which is D. H is the building opposite it on the south bank, which Nadia says is a private rowing club.",
+          "evidence": "at the far eastern end of the route, on the north side, between the Canal Line and Foundry Road"
+        },
+        {
+          "n": 10,
+          "prompt": "Café",
+          "answer": ["A"],
+          "explanation": "The café is at the far western end, 'on the same side of the canal as the path'. The Canal Line runs along the north bank, so the café is A, not E on the south bank.",
+          "evidence": "It's at the far western end of the Canal Line, where the route begins, on the same side of the canal as the path."
+        }
+      ]
+    }
+  ]
+}

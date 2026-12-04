@@ -1,0 +1,211 @@
+{
+  "kind": "reading",
+  "id": "ac-t15-p3",
+  "module": "academic",
+  "test": 15,
+  "part": 3,
+  "title": "The Case for Friction",
+  "blurb": "Designers have spent decades making everything effortless. One writer argues that a little difficulty, placed in the right spot, is good for us.",
+  "topic": "technology",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "The Case for Friction",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For the past three decades, one principle has dominated the design of everything from websites to ticket machines: remove friction. Every extra click, form field or moment of hesitation, the reasoning goes, is a small failure, a point at which a user might give up. The results have often been admirable. Buying a train ticket, which once meant queuing at a counter, now takes a minute; software that used to arrive with a thick manual can be operated by a child. Yet I want to argue that the pursuit of effortlessness has been carried too far, and that designers need a more careful theory of when difficulty helps people and when it merely gets in their way."
+        },
+        {
+          "label": "B",
+          "text": "Consider first what effort does to our sense of value. Psychologists have convincingly demonstrated what they call the IKEA effect: people who assemble a piece of furniture themselves tend to value it more highly than an identical item that arrived ready-made, provided they manage to finish the job. A frequently repeated story holds that instant cake mixes sold poorly in the 1950s until manufacturers removed the powdered egg and asked cooks to add a fresh one, restoring the feeling of having really baked. Food historians have found little evidence that this is what happened, and the tale is probably more legend than fact. Its popularity, however, suggests that it captures something people recognise: an experience that asks nothing of us can also feel as though it gives us little."
+        },
+        {
+          "label": "C",
+          "text": "A second argument concerns learning. Researchers who study memory use the term 'desirable difficulties' for conditions that make learning feel harder at the time but improve what is retained later: testing oneself rather than rereading notes, for instance, or mixing different types of problem instead of practising one type at a time. Learners consistently prefer the easier methods and believe, mistakenly, that they are learning more from them. A navigation app that announces every turn delivers us to our destination without effort, but there is some evidence that people who rely on such guidance form a weaker mental map of the places they pass through. Smoothness, in other words, can be bought at the price of understanding."
+        },
+        {
+          "label": "D",
+          "text": "The most serious case, however, concerns decisions. When an action is quick and easy, we tend to take it without reflection, which is exactly what good design should achieve for routine tasks but a hazard for consequential ones. Purchases completed with a single tap, videos that begin playing automatically as the previous one ends, and feeds that never reach a bottom all remove the natural pauses at which a person might ask whether they really want to continue. These features are not accidents. A company that profits from our attention or our spending has every reason to eliminate the moments at which we might stop. Frictionless design, in such cases, serves the designer's interests at least as much as the user's."
+        },
+        {
+          "label": "E",
+          "text": "It may be objected that adding friction simply makes products worse, and that users can be trusted to know what they want. The second claim is easily dismissed: as the examples above show, what we want in the moment is often not what we would choose on reflection. The first deserves a more serious answer. Badly chosen friction certainly does harm. The warning boxes that appear on computer screens are a familiar example: because they appear so often, and usually for trivial reasons, people learn to dismiss them without reading, so that the rare warning that matters is ignored along with the rest. Friction applied everywhere ends up protecting no one. The lesson is not that obstacles are useless but that they must be rare enough to be noticed."
+        },
+        {
+          "label": "F",
+          "text": "There is also a darker use of friction, which shows why the matter cannot be left entirely to designers' judgement. Many subscription services can be joined in seconds but cancelled only by working through a maze of pages or by telephoning during office hours. Here friction is placed precisely where it benefits the company and removed precisely where it would benefit the customer. Lawmakers in some places have begun to require that leaving a service be no harder than joining it, and this principle of symmetry strikes me as a useful starting point for thinking about friction in general."
+        },
+        {
+          "label": "G",
+          "text": "What would a more careful approach look like? I would suggest that the amount of friction should match the consequences of an action, and in particular how easily it can be undone. Actions that are trivial or reversible should be as smooth as possible. Actions that are costly, permanent or likely to be regretted deserve a pause. Some email services already apply this idea by holding a message for a few seconds after the send button is pressed, so that it can be recalled; the delay is barely noticeable, yet it rescues a great many embarrassing mistakes. Mariela Ostrowski, an interaction designer, describes such features as 'speed bumps rather than walls': they slow people down at the points where speed is dangerous without stopping them from going wherever they wish."
+        },
+        {
+          "label": "H",
+          "text": "None of this means returning to the confusing machines and impenetrable forms of the past. Most of the friction in everyday life is still pointless, and designers who remove it deserve our gratitude. My argument is narrower: that ease is a means rather than an end, and that a well-designed product is not the one that asks least of us but the one that asks for our attention at the right moments. A world without friction would not be a world of perfect freedom. It would be one in which our decisions were quietly made for us by whoever had arranged the path of least resistance."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What does the writer say about the story of the instant cake mixes?",
+          "choices": [
+            "It shows that manufacturers misunderstood what their customers wanted.",
+            "It is probably untrue but reflects a feeling that many people share.",
+            "It has been confirmed by researchers who study the history of food.",
+            "It provided the first evidence for what is now called the IKEA effect."
+          ],
+          "answer": ["B"],
+          "explanation": "In paragraph B the writer says the tale 'is probably more legend than fact', yet its popularity shows 'it captures something people recognise'. Option C is the opposite: food historians found 'little evidence' for it. Option D links the story to the IKEA effect, but the writer never says it was the first evidence for it.",
+          "evidence": "Food historians have found little evidence that this is what happened, and the tale is probably more legend than fact. Its popularity, however, suggests that it captures something people recognise"
+        },
+        {
+          "n": 2,
+          "prompt": "According to the writer, learners who choose easier study methods",
+          "choices": [
+            "tend to give up sooner than those who choose harder ones.",
+            "prefer testing themselves to rereading their notes.",
+            "are better at finding their way without a navigation app.",
+            "are wrong about how much they are gaining from them."
+          ],
+          "answer": ["D"],
+          "explanation": "Paragraph C says learners prefer the easier methods 'and believe, mistakenly, that they are learning more from them'. 'Wrong about how much they are gaining' paraphrases this. Option B reverses the passage: testing oneself is given as an example of a harder method, which learners tend to avoid.",
+          "evidence": "Learners consistently prefer the easier methods and believe, mistakenly, that they are learning more from them"
+        },
+        {
+          "n": 3,
+          "prompt": "What point does the writer make about features such as automatic video playback?",
+          "choices": [
+            "They are intended to benefit the businesses that use them.",
+            "They were introduced without enough thought about their effects.",
+            "They are popular because users have asked for them.",
+            "They are a sensible way of making routine tasks quicker."
+          ],
+          "answer": ["A"],
+          "explanation": "In paragraph D the writer says 'These features are not accidents' and that such design 'serves the designer's interests at least as much as the user's'. Option B contradicts 'not accidents', and option D confuses these features with routine tasks, for which the writer does think ease is right.",
+          "evidence": "These features are not accidents. A company that profits from our attention or our spending has every reason to eliminate the moments at which we might stop."
+        },
+        {
+          "n": 4,
+          "prompt": "The writer mentions warning boxes on computer screens in order to show that",
+          "choices": [
+            "most software is still badly designed.",
+            "users tend to read warnings only when a problem is serious.",
+            "a safeguard that people meet constantly soon stops doing its job.",
+            "warnings should be replaced by short delays."
+          ],
+          "answer": ["C"],
+          "explanation": "Paragraph E says warning boxes appear so often that people dismiss them without reading, and concludes that 'Friction applied everywhere ends up protecting no one'. 'Meet constantly' paraphrases 'applied everywhere', and 'stops doing its job' paraphrases 'protecting no one'. Option B is the opposite of what the passage says: the warning that matters 'is ignored along with the rest'. Delays are discussed later, in paragraph G, as a separate idea.",
+          "evidence": "Friction applied everywhere ends up protecting no one"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Some everyday tasks have become far quicker as a result of removing friction.",
+          "answer": ["YES"],
+          "explanation": "In paragraph A the writer says the results of removing friction 'have often been admirable' and gives the example of buying a train ticket, which once meant queuing but 'now takes a minute'. This agrees with the statement, so the answer is YES.",
+          "evidence": "Buying a train ticket, which once meant queuing at a counter, now takes a minute"
+        },
+        {
+          "n": 6,
+          "prompt": "People value furniture they have tried to assemble more highly even if they fail to complete it.",
+          "answer": ["NO"],
+          "explanation": "In paragraph B the writer accepts the psychologists' finding (they have 'convincingly demonstrated' it) that people value self-assembled furniture more highly 'provided they manage to finish the job'. The condition means the effect depends on success, which contradicts 'even if they fail to complete it', so the answer is NO.",
+          "evidence": "people who assemble a piece of furniture themselves tend to value it more highly than an identical item that arrived ready-made, provided they manage to finish the job"
+        },
+        {
+          "n": 7,
+          "prompt": "Navigation apps should be redesigned so that they give fewer instructions.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "In paragraph C the writer mentions some evidence that people who rely on turn-by-turn guidance form a weaker mental map, but makes no recommendation about how navigation apps should be designed. It is impossible to say whether the writer thinks they should give fewer instructions."
+        },
+        {
+          "n": 8,
+          "prompt": "Users can be trusted to know what they want.",
+          "answer": ["NO"],
+          "explanation": "In paragraph E the writer reports the objection that 'users can be trusted to know what they want' and dismisses it, because 'what we want in the moment is often not what we would choose on reflection'. The writer therefore disagrees with the statement, so the answer is NO.",
+          "evidence": "The second claim is easily dismissed: as the examples above show, what we want in the moment is often not what we would choose on reflection"
+        },
+        {
+          "n": 9,
+          "prompt": "Rules making it as easy to cancel a subscription as to join it have reduced customer complaints.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph F says lawmakers in some places 'have begun to require' that leaving be no harder than joining, and the writer welcomes the principle. Nothing is said about the effect of these rules on complaints, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 10,
+          "prompt": "In most cases, removing the obstacles people face in daily life would cost them nothing of value.",
+          "answer": ["YES"],
+          "explanation": "In paragraph H the writer says 'Most of the friction in everyday life is still pointless' and that designers who remove it deserve gratitude. If most friction is pointless, removing it in most cases loses nothing of value, so the answer is YES. This shows the writer is not against removing friction in general.",
+          "evidence": "Most of the friction in everyday life is still pointless"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-I, below.",
+      "options": [
+        { "key": "A", "text": "popularity" },
+        { "key": "B", "text": "consequences" },
+        { "key": "C", "text": "permanent" },
+        { "key": "D", "text": "familiar" },
+        { "key": "E", "text": "delays" },
+        { "key": "F", "text": "deletes" },
+        { "key": "G", "text": "prevent" },
+        { "key": "H", "text": "encourage" },
+        { "key": "I", "text": "speed" }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "Matching friction to the action",
+        "text": "The writer proposes that the degree of friction in a design should depend on the [[11]] of an action, especially on whether it can be reversed. Simple actions that can be undone should involve no unnecessary effort, while those that are expensive or [[12]] should include a pause. One example is an email feature that briefly [[13]] messages after the user has sent them. A designer compares such features to speed bumps, which slow people down where it is risky to go fast but do not [[14]] them from reaching their destination."
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": ["B"],
+          "explanation": "Paragraph G says 'the amount of friction should match the consequences of an action'. 'Depend on' paraphrases 'match'. 'Popularity' and 'speed' fit the grammar but are never given as the basis for deciding how much friction to use.",
+          "evidence": "the amount of friction should match the consequences of an action, and in particular how easily it can be undone"
+        },
+        {
+          "n": 12,
+          "answer": ["C"],
+          "explanation": "Paragraph G says actions that are 'costly, permanent or likely to be regretted deserve a pause'. 'Expensive' paraphrases 'costly', so the next word must be 'permanent'. 'Familiar' does not appear in this part of the argument.",
+          "evidence": "Actions that are costly, permanent or likely to be regretted deserve a pause"
+        },
+        {
+          "n": 13,
+          "answer": ["E"],
+          "explanation": "Paragraph G describes email services 'holding a message for a few seconds after the send button is pressed, so that it can be recalled'. Holding a message back briefly means delaying it. 'Deletes' is wrong because the message is kept so that it can be recalled, not removed.",
+          "evidence": "holding a message for a few seconds after the send button is pressed, so that it can be recalled"
+        },
+        {
+          "n": 14,
+          "answer": ["G"],
+          "explanation": "Ostrowski's speed bumps slow people down 'without stopping them from going wherever they wish'. 'Prevent them from' paraphrases 'stopping them from'. 'Encourage' does not fit the grammar of 'from reaching'.",
+          "evidence": "they slow people down at the points where speed is dangerous without stopping them from going wherever they wish"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "friction", "meaning": "here, anything in a design that slows a person down or makes a task take more effort" },
+    { "term": "feeds", "meaning": "continuously updated lists of posts, videos or articles on a website or app" },
+    { "term": "interaction designer", "meaning": "a person who designs how people use digital products such as apps and websites" }
+  ]
+}

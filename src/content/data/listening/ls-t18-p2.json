@@ -1,0 +1,383 @@
+{
+  "kind": "listening",
+  "id": "ls-t18-p2",
+  "test": 18,
+  "part": 2,
+  "title": "A welcome talk at Larchwood Lakes Holiday Park",
+  "blurb": "The manager of a lakeside holiday park greets newly arrived guests, explains the park's rules and news for the season, then shows them where the main facilities are on the site plan.",
+  "topic": "travel",
+  "scenario": "You will hear the manager of a holiday park giving a welcome talk to guests who have just arrived.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Gemma Rawlinson",
+      "role": "Manager of Larchwood Lakes Holiday Park",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good evening, everyone, and welcome to Larchwood Lakes. I'm Gemma, the park manager. I know most of you have only just finished unpacking, so I'll keep this fairly short. I'll run through a few things you need to know for your stay, and then I'll show you on the plan where to find everything."
+    },
+    {
+      "speaker": "A",
+      "text": "First, a bit of news. Quite a few of you have stayed with us before, and you may have heard that we were hoping to open an indoor swimming pool this summer. Unfortunately, the builders ran into problems with the foundations, so that won't be ready until next spring."
+    },
+    {
+      "speaker": "A",
+      "text": "What is new this season is that you can now hire electric bikes, either by the hour or for a whole day. They've been really popular since we started in April, so it's worth booking the day before. And of course the woodland trail is still there for walkers, as it has been for years; we've just given it some new signposts."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, cars. Every lodge has its own parking space right beside it, and the speed limit everywhere on the park is five miles an hour, so please stick to that, because there are a lot of children about. The one thing I'd really ask is that nobody drives round the park after eleven o'clock at night."
+    },
+    {
+      "speaker": "A",
+      "text": "The lodges are quite close together, and headlights and engines wake people up. So if you're coming back late from a night out, leave your car in the main car park by reception and walk the last bit. It's well lit, and it's only a few minutes to any of the lodges. You don't need to phone us; the barrier at the gate opens automatically."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the lake. People often ask whether they can swim in it, and the answer is no. It isn't that the water's too cold; by August it's actually quite pleasant. And it doesn't get deep suddenly near the edge, either. The problem is the weed. There's a lot of it growing just below the surface, and swimmers can easily get tangled up in it."
+    },
+    {
+      "speaker": "A",
+      "text": "Fishing, on the other hand, is very welcome. You'll need a permit, which costs four pounds a day from reception. You can fish from anywhere along the south bank, not just from the wooden platforms. The only condition is that it's catch and release, so anything you catch has to go straight back into the water."
+    },
+    {
+      "speaker": "A",
+      "text": "And looking ahead to the end of your stay, check-out is at ten. In previous years we had a key box by the main gate, but too many keys went missing, so we've taken it away. Please don't leave your keys inside the lodge either, because the cleaners can't always get in. Just bring them to reception before you go."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, if you'd like to turn to the plan on the back of your welcome pack. We're standing outside reception, just inside the main gate off Bramble Lane, on the right-hand side of the main drive as you come in. So you're facing north, and the lake is at the top of the plan, with the Lakeside Path running along its southern shore."
+    },
+    {
+      "speaker": "A",
+      "text": "I'll start with the shop, because I'm sure you'll want milk and bread in the morning. Last year it was inside the clubhouse, but we needed the space for the restaurant, so it's moved. It's now directly across the main drive from where we're standing, in the building closest to the drive. Don't go to the one beyond it, in the south-west corner; that's our maintenance workshop."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the launderette. If you walk up the main drive, you'll come to the clubhouse, the big building in the middle of the park. The launderette is the small building right next to the clubhouse, on its western side. There's another building further west, on the edge of the park, but that's staff accommodation, so please don't go knocking on that door with your washing."
+    },
+    {
+      "speaker": "A",
+      "text": "The games room, with the table tennis and the pool tables, is on the other side of the clubhouse, directly to the east of it. Some of our regulars still head for the building in the south-east corner, past reception, because that's where the games room used to be. These days, that's where we keep the electric bikes."
+    },
+    {
+      "speaker": "A",
+      "text": "If you carry straight on past the clubhouse, a short path takes you down to the lake. Right where it meets the Lakeside Path, on the shore directly north of the clubhouse, there's a little wooden hut. That's boat hire, where you can get a rowing boat or a canoe for an hour or two."
+    },
+    {
+      "speaker": "A",
+      "text": "And lastly, the barbecue shelter. At the western end of the lake there's a shelter with picnic tables, and lots of people assume the barbecues are there too. But that corner is full of pine trees, so it's far too risky to light fires. The barbecue shelter is at the opposite end of the lake, in the north-east corner, right by the water."
+    },
+    {
+      "speaker": "A",
+      "text": "That's everything from me. Reception's open from eight till six, and outside those hours there's an emergency number on the door. Enjoy your stay."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What is new at the park this season?",
+          "choices": [
+            "an indoor swimming pool",
+            "electric bike hire",
+            "a woodland trail"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The indoor pool was planned for this summer but will not be ready until next spring, and the woodland trail has been there 'for years'. What 'is new this season' is the chance to hire electric bikes.",
+          "evidence": "What is new this season is that you can now hire electric bikes"
+        },
+        {
+          "n": 2,
+          "prompt": "What does the manager ask guests to do if they return to the park after 11 pm?",
+          "choices": [
+            "leave their car near reception",
+            "park quietly beside their lodge",
+            "phone reception to open the barrier"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Late-arriving guests should 'leave your car in the main car park by reception and walk the last bit'. Each lodge has its own space, but driving to it at night is exactly what she wants to avoid, so B is wrong, and C is wrong because 'the barrier at the gate opens automatically'.",
+          "evidence": "So if you're coming back late from a night out, leave your car in the main car park by reception and walk the last bit."
+        },
+        {
+          "n": 3,
+          "prompt": "Why are guests not allowed to swim in the lake?",
+          "choices": [
+            "The water is too cold.",
+            "The water becomes deep very suddenly.",
+            "Plants under the water are a danger."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The manager rules out the cold ('by August it's actually quite pleasant') and sudden depth ('it doesn't get deep suddenly'). 'The problem is the weed' that grows below the surface and can tangle swimmers. 'Plants under the water' paraphrases 'weed ... just below the surface'.",
+          "evidence": "The problem is the weed. There's a lot of it growing just below the surface, and swimmers can easily get tangled up in it."
+        },
+        {
+          "n": 4,
+          "prompt": "What does the manager say about fishing?",
+          "choices": [
+            "It is only allowed from the wooden platforms.",
+            "Any fish that are caught must be returned to the lake.",
+            "Guests do not need a permit."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Fishing is 'catch and release', so 'anything you catch has to go straight back into the water'. A is wrong because guests can fish 'from anywhere along the south bank, not just from the wooden platforms', and C is wrong because a permit costs four pounds a day.",
+          "evidence": "The only condition is that it's catch and release, so anything you catch has to go straight back into the water."
+        },
+        {
+          "n": 5,
+          "prompt": "What should guests do with their keys when they leave?",
+          "choices": [
+            "take them to reception",
+            "put them in the key box by the gate",
+            "leave them inside the lodge"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The key box was removed because keys went missing, and keys should not be left in the lodge because the cleaners cannot always get in. Guests should 'just bring them to reception'.",
+          "evidence": "Please don't leave your keys inside the lodge either, because the cleaners can't always get in. Just bring them to reception before you go."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-I, for each place.",
+      "map": {
+        "height": 74,
+        "compass": true,
+        "features": [
+          {
+            "kind": "area",
+            "fill": "water",
+            "shape": "ellipse",
+            "x": 24,
+            "y": 4,
+            "w": 52,
+            "h": 16,
+            "label": "Lake"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                6,
+                27
+              ],
+              [
+                94,
+                27
+              ]
+            ],
+            "label": "Lakeside Path"
+          },
+          {
+            "kind": "road",
+            "points": [
+              [
+                0,
+                70
+              ],
+              [
+                100,
+                70
+              ]
+            ],
+            "label": "Bramble Lane"
+          },
+          {
+            "kind": "road",
+            "points": [
+              [
+                50,
+                70
+              ],
+              [
+                50,
+                47
+              ]
+            ],
+            "label": "Main drive"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                50,
+                34
+              ],
+              [
+                50,
+                27
+              ]
+            ]
+          },
+          {
+            "kind": "building",
+            "x": 42,
+            "y": 34,
+            "w": 16,
+            "h": 13,
+            "label": "Clubhouse"
+          },
+          {
+            "kind": "building",
+            "x": 56,
+            "y": 55,
+            "w": 14,
+            "h": 9,
+            "label": "Reception"
+          },
+          {
+            "kind": "building",
+            "x": 8,
+            "y": 55,
+            "w": 14,
+            "h": 9,
+            "letter": "A"
+          },
+          {
+            "kind": "building",
+            "x": 30,
+            "y": 55,
+            "w": 14,
+            "h": 9,
+            "letter": "B"
+          },
+          {
+            "kind": "building",
+            "x": 78,
+            "y": 55,
+            "w": 14,
+            "h": 9,
+            "letter": "C"
+          },
+          {
+            "kind": "building",
+            "x": 8,
+            "y": 36,
+            "w": 12,
+            "h": 9,
+            "letter": "D"
+          },
+          {
+            "kind": "building",
+            "x": 26,
+            "y": 36,
+            "w": 12,
+            "h": 9,
+            "letter": "E"
+          },
+          {
+            "kind": "building",
+            "x": 62,
+            "y": 36,
+            "w": 12,
+            "h": 9,
+            "letter": "F"
+          },
+          {
+            "kind": "building",
+            "x": 44,
+            "y": 20,
+            "w": 12,
+            "h": 5,
+            "letter": "G"
+          },
+          {
+            "kind": "building",
+            "x": 82,
+            "y": 8,
+            "w": 12,
+            "h": 9,
+            "letter": "H"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 8,
+            "w": 12,
+            "h": 9,
+            "letter": "I"
+          },
+          {
+            "kind": "point",
+            "icon": "gate",
+            "x": 50,
+            "y": 67,
+            "label": "Main gate"
+          },
+          {
+            "kind": "you-are-here",
+            "x": 63,
+            "y": 52
+          }
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Shop",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The shop used to be in the clubhouse but has moved. It is 'directly across the main drive' from reception, in the building closest to the drive, which is B. A, in the south-west corner, is the maintenance workshop.",
+          "evidence": "It's now directly across the main drive from where we're standing, in the building closest to the drive."
+        },
+        {
+          "n": 7,
+          "prompt": "Launderette",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The launderette is 'right next to the clubhouse, on its western side', which is E. D, further west on the edge of the park, is staff accommodation.",
+          "evidence": "The launderette is the small building right next to the clubhouse, on its western side."
+        },
+        {
+          "n": 8,
+          "prompt": "Games room",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The games room is on the other side of the clubhouse, 'directly to the east of it', which is F. C, in the south-east corner, is where it used to be; that building now holds the electric bikes.",
+          "evidence": "is on the other side of the clubhouse, directly to the east of it"
+        },
+        {
+          "n": 9,
+          "prompt": "Boat hire",
+          "answer": [
+            "G"
+          ],
+          "explanation": "Going straight on past the clubhouse brings you to the lake, and the boat hire hut is 'on the shore directly north of the clubhouse', where the path meets the Lakeside Path. That is G. H and I are also by the lake, but at its ends.",
+          "evidence": "on the shore directly north of the clubhouse, there's a little wooden hut. That's boat hire"
+        },
+        {
+          "n": 10,
+          "prompt": "Barbecue shelter",
+          "answer": [
+            "H"
+          ],
+          "explanation": "People expect the barbecues to be with the picnic tables at the western end of the lake (I), but fires are too risky among the pine trees there. The barbecue shelter is 'at the opposite end of the lake, in the north-east corner', which is H.",
+          "evidence": "The barbecue shelter is at the opposite end of the lake, in the north-east corner, right by the water."
+        }
+      ]
+    }
+  ]
+}

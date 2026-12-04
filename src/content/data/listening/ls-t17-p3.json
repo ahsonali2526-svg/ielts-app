@@ -1,0 +1,328 @@
+{
+  "kind": "listening",
+  "id": "ls-t17-p3",
+  "test": 17,
+  "part": 3,
+  "title": "Preparing a presentation on rooftop gardens",
+  "blurb": "Two students plan a presentation on rooftop gardens in cities, choosing their focus, deciding how to handle costs and a small survey, and agreeing what to say about five case studies.",
+  "topic": "cities",
+  "scenario": "You will hear two students, Leila and Declan, planning a presentation they are giving on rooftop gardens in cities.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Leila",
+      "role": "Student of urban planning",
+      "gender": "female",
+      "accent": "american"
+    },
+    {
+      "id": "B",
+      "name": "Declan",
+      "role": "Student of urban planning",
+      "gender": "male",
+      "accent": "irish"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "OK, so we've got twenty minutes for the presentation, and I think we've done most of the reading now. Shall we decide what we're actually going to focus on?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, good idea. Rooftop gardens do so many different things that we could easily end up trying to cover everything and saying nothing properly."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, the obvious one is temperature. Nearly every paper talks about how green roofs keep buildings cooler in summer and help bring down the heat in city centres."
+    },
+    {
+      "speaker": "B",
+      "text": "True, but Sophie's group did their whole presentation on urban heat last month, remember? I don't think anyone wants to hear all that again."
+    },
+    {
+      "speaker": "A",
+      "text": "Fair enough. What about food, then? I love the idea of people growing vegetables on top of office blocks."
+    },
+    {
+      "speaker": "B",
+      "text": "So do I, but when I looked at the actual figures, most roofs produce very little. It's a nice extra, but I don't think we could argue it makes much difference to a whole city."
+    },
+    {
+      "speaker": "A",
+      "text": "Hmm. What really struck me in the reading was the flooding. When there's a heavy storm, the rain runs straight off ordinary roofs into the drains, and the drains just can't cope. A green roof soaks a lot of it up and releases it slowly."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, we should definitely have that. And I'd like the second one to be wildlife. There's some really good research on birds and insects using roofs like stepping stones to move across the city."
+    },
+    {
+      "speaker": "A",
+      "text": "Agreed. I did find a couple of articles on gardens and mental health, but they were mostly about parks at ground level, so I don't think we can really use them."
+    },
+    {
+      "speaker": "B",
+      "text": "No. Let's stick with flooding and wildlife, then. Now, costs. We'll have to say something about money, because it's always the first question people ask."
+    },
+    {
+      "speaker": "A",
+      "text": "Definitely. I'd assumed the big expense would be making the roof strong enough to take the weight. Wet soil is incredibly heavy."
+    },
+    {
+      "speaker": "B",
+      "text": "It can be, but on most modern buildings that's not a huge issue, apparently. And the plants themselves don't cost much."
+    },
+    {
+      "speaker": "A",
+      "text": "That's right. No, what amazed me was the looking after. Watering, weeding, checking the drains aren't blocked: for a proper garden that needs regular watering, all that can add up over the years to as much as it cost to build in the first place."
+    },
+    {
+      "speaker": "B",
+      "text": "Really? That's worth a slide on its own. OK, what about my survey? The block of flats on Carver Street."
+    },
+    {
+      "speaker": "A",
+      "text": "Oh yes, the one where the residents raised the money for the garden themselves. How many replies did you get in the end?"
+    },
+    {
+      "speaker": "B",
+      "text": "Fourteen. Out of about sixty flats."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm just not sure we can draw any conclusions from fourteen people. Part of me thinks we should drop it altogether."
+    },
+    {
+      "speaker": "B",
+      "text": "I know it's small. But some of the comments were really interesting, like the people who said they'd met their neighbours properly for the first time up there. Could we not just mention it in a sentence or two, and be honest that it's a tiny sample?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yeah, OK, as long as we make that really clear. We certainly haven't got time to do it again properly before Thursday."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. So, how should we start? I wondered about showing a photo of a flooded street."
+    },
+    {
+      "speaker": "A",
+      "text": "Everyone opens with a photo, though. I was thinking of asking the audience a question, like how many of them have ever been up to a roof garden."
+    },
+    {
+      "speaker": "B",
+      "text": "Dr Okafor told us last time that questions at the start tend to fall flat, because nobody wants to be the first to answer. What about that figure from the council report, about how much of the city centre is covered by flat roofs? It's a really striking number, and it leads straight into the flooding section."
+    },
+    {
+      "speaker": "A",
+      "text": "Good, let's open with that. Right, the case studies. We said five, didn't we? Shall we go through what we're saying about each one, so we don't repeat ourselves?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure. The bus depot first. People assume it was about making the area look nicer, but the roof's enormous and completely flat, and the whole point was to stop rainwater pouring off it into the river during storms."
+    },
+    {
+      "speaker": "A",
+      "text": "Then the secondary school on Hill Road. The pupils grow salad and herbs up there, and the best part is that a café round the corner buys everything they produce. The school has entered it for a national award, but they won't hear the result until next year."
+    },
+    {
+      "speaker": "B",
+      "text": "The shopping centre is interesting. Lots of people think the roof is a public garden, because it's in all the photos, but actually there's no public access at all. When the owners wanted to extend the building, the council said they could only do it if they put in a green roof. So it wasn't really their choice."
+    },
+    {
+      "speaker": "A",
+      "text": "And then the hotel. I hadn't realised, but the ecologists who survey it found a kind of wild bee up there that hadn't been recorded anywhere in the city for over fifty years."
+    },
+    {
+      "speaker": "B",
+      "text": "That's amazing. And last, the hospital. I'd assumed the garden would only be for patients, but anyone can go up there: visitors, staff, people walking past in the street. It's open every day until it gets dark."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. Shall we split the case studies between us and put the slides together tomorrow?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds good. I'll take the first three."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO benefits of rooftop gardens do the students decide to focus on?",
+      "options": [
+        {
+          "key": "A",
+          "text": "keeping buildings and streets cooler"
+        },
+        {
+          "key": "B",
+          "text": "reducing the risk of flooding"
+        },
+        {
+          "key": "C",
+          "text": "producing food for city residents"
+        },
+        {
+          "key": "D",
+          "text": "providing habitats for wildlife"
+        },
+        {
+          "key": "E",
+          "text": "improving people's mental health"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Leila says the flooding 'really struck me', and Declan agrees they 'should definitely have that'. They confirm the choice later: 'Let's stick with flooding and wildlife'. Cooling (A) is rejected because another group has just covered urban heat.",
+          "evidence": "What really struck me in the reading was the flooding."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Declan proposes wildlife as 'the second one' and Leila agrees. Food (C) is rejected because most roofs produce very little, and mental health (E) because the articles were about parks at ground level.",
+          "evidence": "And I'd like the second one to be wildlife."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 3,
+          "prompt": "What surprised Leila about the costs of rooftop gardens?",
+          "choices": [
+            "the cost of strengthening the roof",
+            "the cost of maintaining the garden",
+            "the cost of the plants"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Leila 'had assumed' strengthening the roof would be the big expense, but it is usually not a huge issue, and the plants 'don't cost much'. What 'amazed' her was the looking after (watering, weeding, checking drains), which for a garden that needs regular watering can eventually cost as much as building it.",
+          "evidence": "No, what amazed me was the looking after."
+        },
+        {
+          "n": 4,
+          "prompt": "What do the students decide to do with Declan's survey?",
+          "choices": [
+            "mention it briefly and point out how small it is",
+            "leave it out of the presentation",
+            "repeat it with more residents"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Leila is tempted to 'drop it altogether', but Declan suggests mentioning it in a sentence or two and being honest about the tiny sample, and she agrees 'as long as we make that really clear'. They have no time to repeat it before Thursday.",
+          "evidence": "Could we not just mention it in a sentence or two, and be honest that it's a tiny sample?"
+        },
+        {
+          "n": 5,
+          "prompt": "How will the students begin their presentation?",
+          "choices": [
+            "with a photograph of a flooded street",
+            "with a question for the audience",
+            "with a figure from a report"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Leila rejects the photo because 'everyone opens with a photo', and Declan rejects the question because their tutor said such questions 'tend to fall flat'. They agree on the figure from the council report: 'let's open with that'.",
+          "evidence": "What about that figure from the council report, about how much of the city centre is covered by flat roofs?"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching",
+      "instructions": "What do the students say about each rooftop garden? Choose FIVE answers from the box and write the correct letter, A-G, next to each building.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "It was paid for by local residents."
+        },
+        {
+          "key": "B",
+          "text": "It supplies food to a local business."
+        },
+        {
+          "key": "C",
+          "text": "It was designed mainly to deal with rainwater."
+        },
+        {
+          "key": "D",
+          "text": "It is open to members of the public."
+        },
+        {
+          "key": "E",
+          "text": "It is home to a rare species."
+        },
+        {
+          "key": "F",
+          "text": "It was a condition of planning permission."
+        },
+        {
+          "key": "G",
+          "text": "It has won a national award."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Bus depot",
+          "answer": [
+            "C"
+          ],
+          "explanation": "People think the depot's garden was for appearance, but 'the whole point' was to stop rainwater pouring off the huge flat roof into the river during storms.",
+          "evidence": "the whole point was to stop rainwater pouring off it into the river during storms"
+        },
+        {
+          "n": 7,
+          "prompt": "Secondary school",
+          "answer": [
+            "B"
+          ],
+          "explanation": "A café nearby 'buys everything they produce', so the garden supplies food to a local business. G is the trap: the school has only entered the award and will not hear the result until next year.",
+          "evidence": "a café round the corner buys everything they produce"
+        },
+        {
+          "n": 8,
+          "prompt": "Shopping centre",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The council would only let the owners extend the building 'if they put in a green roof', so it was a condition of permission. D is the trap: despite the photos, 'there's no public access at all'.",
+          "evidence": "the council said they could only do it if they put in a green roof"
+        },
+        {
+          "n": 9,
+          "prompt": "Hotel",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Ecologists found a wild bee 'that hadn't been recorded anywhere in the city for over fifty years', which is a rare species.",
+          "evidence": "found a kind of wild bee up there that hadn't been recorded anywhere in the city for over fifty years"
+        },
+        {
+          "n": 10,
+          "prompt": "Hospital",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Declan expected the garden to be only for patients, but 'anyone can go up there', including people walking past in the street, so it is open to the public. A refers to the block of flats in Declan's survey, which is not one of the five buildings.",
+          "evidence": "anyone can go up there: visitors, staff, people walking past in the street"
+        }
+      ]
+    }
+  ]
+}

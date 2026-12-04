@@ -1,0 +1,263 @@
+{
+  "kind": "reading",
+  "id": "gt-t08-s2",
+  "module": "general",
+  "test": 8,
+  "part": 2,
+  "title": "A lone working policy and an accident reporting procedure",
+  "blurb": "Read how a heritage charity keeps staff safe when they work alone, then follow the steps for reporting an accident or a near miss.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Tollgate Heritage Trust: Lone Working Policy",
+      "format": "policy",
+      "paragraphs": [
+        {
+          "text": "Many of our staff spend at least part of their working day alone: rangers patrolling our country parks, staff who open or lock up historic houses outside visiting hours, and cleaners who work after closing time. Working alone is not dangerous in itself, but if something goes wrong, it can take longer for help to arrive. This policy explains how we reduce that risk."
+        },
+        {
+          "style": "heading",
+          "text": "Planning lone work"
+        },
+        {
+          "text": "Your manager must carry out a risk assessment before you are asked to do any task on your own, and will go through the findings with you. Certain jobs must never be done alone, whatever your experience or training. These include using a chainsaw, working on a ladder more than two metres above the ground and entering any lake or river."
+        },
+        {
+          "style": "heading",
+          "text": "Checking in and out"
+        },
+        {
+          "text": "Before you begin lone work, use the SafeCall app on your work phone to record where you will be and the time you expect to finish. Check out on the app as soon as you have finished. If you have not checked out within 30 minutes of your expected finishing time, the app will alert the duty manager, who will try to contact you. If there is no reply, someone will be sent to your last recorded location."
+        },
+        {
+          "style": "heading",
+          "text": "Areas with no signal"
+        },
+        {
+          "text": "Mobile phones do not work reliably in some parts of our larger sites. Rangers working in these areas are issued with a two-way radio, which must be tested at the visitor centre before setting out. Agree a time to make radio contact with the visitor centre, and keep to it."
+        },
+        {
+          "style": "heading",
+          "text": "Dealing with the public"
+        },
+        {
+          "text": "Most visitors are friendly, but occasionally you may meet someone who is angry or aggressive. Do not argue, and move away calmly if you feel unsafe. You are not expected to confront people who are breaking site rules, for example by lighting fires or riding motorbikes. Instead, note what you saw, keep your distance and report it to the duty manager."
+        },
+        {
+          "style": "note",
+          "text": "If you have a health condition that could affect your safety when working alone, you are encouraged to tell your manager. Any information you give will be treated in confidence."
+        }
+      ]
+    },
+    {
+      "title": "Reporting an Accident or Near Miss: Staff Procedure",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "text": "Every accident at work must be reported, however minor. So must every near miss: an event that did not hurt anyone but easily could have, such as a branch falling onto a path moments after a group of visitors has walked along it. Near-miss reports allow us to deal with hazards before anyone is injured, and last year they led to more improvements at our sites than accident reports did."
+        },
+        {
+          "style": "heading",
+          "text": "What to do"
+        },
+        {
+          "style": "bullet",
+          "text": "First, make sure the area is safe and get first aid for anyone who has been hurt. The names of the trained first aiders on duty are displayed in every staff room."
+        },
+        {
+          "style": "bullet",
+          "text": "Stop other people from being hurt in the same way, for example by putting up a warning sign or closing off the area with tape."
+        },
+        {
+          "style": "bullet",
+          "text": "Before the end of your shift, write a brief account in the accident book at the visitor centre reception. Describe what happened, not what you think caused it."
+        },
+        {
+          "style": "bullet",
+          "text": "Within 48 hours, complete the incident form on the staff intranet. Attach any photographs of the scene, as these can be very useful later."
+        },
+        {
+          "style": "bullet",
+          "text": "The health and safety coordinator for your site will then contact you within five working days to talk about what happened and agree on any changes."
+        },
+        {
+          "style": "heading",
+          "text": "If a visitor is injured"
+        },
+        {
+          "text": "Take the visitor's name and contact details, together with those of anyone who saw what happened. Be polite and helpful, but do not say that the Trust was to blame or promise any kind of compensation."
+        },
+        {
+          "style": "heading",
+          "text": "Serious incidents"
+        },
+        {
+          "text": "If anyone needs to go to hospital, phone the duty manager straight away, before you complete any paperwork. Certain serious injuries must, by law, be reported to the national safety authority. This is the duty manager's responsibility, not yours."
+        },
+        {
+          "style": "note",
+          "text": "No member of staff will be blamed or disciplined for reporting a near miss honestly."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Look at the first text, the lone working policy. Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Managers share the results of a risk assessment with the member of staff who will be working alone.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Under 'Planning lone work', the manager carries out a risk assessment 'and will go through the findings with you'. 'Share the results' paraphrases 'go through the findings', so the statement agrees with the text.",
+          "evidence": "Your manager must carry out a risk assessment before you are asked to do any task on your own, and will go through the findings with you."
+        },
+        {
+          "n": 2,
+          "prompt": "Staff with enough experience are allowed to use a chainsaw when they are on their own.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The policy says some jobs 'must never be done alone, whatever your experience or training', and using a chainsaw is the first example. Experience makes no difference, so the statement contradicts the text.",
+          "evidence": "Certain jobs must never be done alone, whatever your experience or training. These include using a chainsaw"
+        },
+        {
+          "n": 3,
+          "prompt": "When the SafeCall app raises an alert, the duty manager first tries to get in touch with the lone worker.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "The app alerts 'the duty manager, who will try to contact you', and only 'If there is no reply' is someone sent out. So contacting the worker comes first. Notice that the alert comes 30 minutes after the expected finishing time, not immediately, but the statement does not say when the alert happens.",
+          "evidence": "the app will alert the duty manager, who will try to contact you. If there is no reply, someone will be sent to your last recorded location."
+        },
+        {
+          "n": 4,
+          "prompt": "Rangers must hand their two-way radios back at the end of each day.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The section on areas with no signal says radios must be tested at the visitor centre before rangers set out, and that rangers should agree a time for radio contact. It says nothing about returning the radios, so there is no information on this."
+        },
+        {
+          "n": 5,
+          "prompt": "Staff are expected to stop visitors who ride motorbikes on Trust land.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The policy says 'You are not expected to confront people who are breaking site rules', giving riding motorbikes as an example. Staff should note what they saw and report it instead, so the statement contradicts the text.",
+          "evidence": "You are not expected to confront people who are breaking site rules, for example by lighting fires or riding motorbikes."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below, using information from the second text. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "body": {
+        "kind": "text",
+        "title": "After an accident or near miss",
+        "text": "- Check that the area is safe and arrange [[6]] for anyone who is injured.\n- Prevent further injuries with a warning sign, or use [[7]] to keep people out of the area.\n- By the end of your shift: write a short account in the [[8]], which is kept at reception.\n- Within 48 hours: fill in the online incident form, adding any [[9]] that show where it happened.\n- Within five working days: discuss the incident and any changes with your site's health and safety [[10]]."
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": [
+            "first aid"
+          ],
+          "explanation": "The first bullet says to 'get first aid for anyone who has been hurt'. 'Arrange' paraphrases 'get', and 'injured' paraphrases 'hurt'. 'First aiders' is not right, because the gap needs the treatment, not the people.",
+          "evidence": "First, make sure the area is safe and get first aid for anyone who has been hurt."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "tape"
+          ],
+          "explanation": "The second bullet suggests 'closing off the area with tape'. 'Keep people out of the area' paraphrases 'closing off the area'. A warning sign is the other method, and it is already given in the flow chart.",
+          "evidence": "putting up a warning sign or closing off the area with tape"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "accident book"
+          ],
+          "explanation": "The third bullet tells staff to 'write a brief account in the accident book at the visitor centre reception' before the end of the shift. 'Short' paraphrases 'brief'. Do not write 'incident form': that is completed online later.",
+          "evidence": "Before the end of your shift, write a brief account in the accident book at the visitor centre reception."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "photographs"
+          ],
+          "explanation": "The fourth bullet says 'Attach any photographs of the scene' to the incident form. 'Adding' paraphrases 'attach', and 'where it happened' paraphrases 'the scene'.",
+          "evidence": "Attach any photographs of the scene, as these can be very useful later."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "coordinator"
+          ],
+          "explanation": "The last bullet says 'The health and safety coordinator for your site will then contact you within five working days'. The duty manager is mentioned elsewhere in the text, but only for serious incidents.",
+          "evidence": "The health and safety coordinator for your site will then contact you within five working days"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Why does the procedure ask staff to report near misses?",
+          "choices": [
+            "They help the Trust to remove dangers before anyone is hurt.",
+            "They happen more often than accidents at the Trust's sites.",
+            "The law requires every near miss to be reported.",
+            "Staff who fail to report them may be disciplined."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The introduction says near-miss reports 'allow us to deal with hazards before anyone is injured'. B is tempting, but the text says near misses led to more improvements than accidents did, not that there were more of them. C is wrong because the law is mentioned only for certain serious injuries, and D confuses the final note, which promises that staff will not be disciplined for reporting.",
+          "evidence": "Near-miss reports allow us to deal with hazards before anyone is injured"
+        },
+        {
+          "n": 12,
+          "prompt": "When a visitor is injured, a member of staff should",
+          "choices": [
+            "ask the visitor to complete the incident form.",
+            "explain to the visitor how to claim compensation.",
+            "record the details of anyone who saw the accident.",
+            "tell the visitor whether the Trust was responsible."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Staff should take the visitor's details 'together with those of anyone who saw what happened', which means recording the witnesses' details. B and D are the opposite of the advice not to 'say that the Trust was to blame or promise any kind of compensation'. The incident form in A is completed by staff, not visitors.",
+          "evidence": "Take the visitor's name and contact details, together with those of anyone who saw what happened."
+        },
+        {
+          "n": 13,
+          "prompt": "If someone has to go to hospital, the member of staff dealing with the incident must",
+          "choices": [
+            "report the injury to the national safety authority.",
+            "fill in the incident form within an hour.",
+            "stay with the injured person until they reach hospital.",
+            "telephone the duty manager before doing any paperwork."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The 'Serious incidents' section says to 'phone the duty manager straight away, before you complete any paperwork'. A is the trap: serious injuries are reported to the national safety authority, but this is 'the duty manager's responsibility, not yours'. B and C are not mentioned.",
+          "evidence": "If anyone needs to go to hospital, phone the duty manager straight away, before you complete any paperwork."
+        }
+      ]
+    }
+  ]
+}

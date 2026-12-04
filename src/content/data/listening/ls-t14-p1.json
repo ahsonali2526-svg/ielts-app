@@ -1,0 +1,283 @@
+{
+  "kind": "listening",
+  "id": "ls-t14-p1",
+  "test": 14,
+  "part": 1,
+  "title": "Booking a weekend at the potter's wheel as a gift",
+  "blurb": "A man phones a countryside pottery studio to book a beginners' weekend on the wheel as a birthday present for his mother, and sorts out dates, diet, directions and a gift voucher.",
+  "topic": "arts",
+  "scenario": "You will hear a man phoning a pottery studio to book a place on a weekend course as a present for his mother.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Harriet",
+      "role": "Owner of Kilnworth Pottery",
+      "gender": "female",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Tariq",
+      "role": "Caller booking a course for his mother",
+      "gender": "male",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, Kilnworth Pottery, Harriet speaking."
+    },
+    {
+      "speaker": "B",
+      "text": "Hi there. I'm ringing about your weekend courses. I'd like to book a place for my mum, as a surprise for her seventieth birthday."
+    },
+    {
+      "speaker": "A",
+      "text": "Oh, what a lovely present. Has she done any pottery before?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not really. She went to a few evening classes years ago where they made pots by hand, rolling out coils of clay and so on. But she's always said she'd love to have a go on a proper potter's wheel."
+    },
+    {
+      "speaker": "A",
+      "text": "Then our beginners' weekend on the wheel would suit her perfectly. It's for people who've never thrown a pot before, and there are never more than six in the group, so everyone gets plenty of attention."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds great. Shall I give you her details?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, please. What's her name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Ingrid Lindqvist. She's Swedish originally, so the spelling's a bit unusual. It's L-I-N-D-Q-V-I-S-T."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me just check that. L-I-N-D-Q-V-I-S-T."
+    },
+    {
+      "speaker": "B",
+      "text": "That's it."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. And which weekend were you thinking of?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, her birthday's at the very beginning of November, so the first full weekend would be ideal. That's Saturday the seventh, isn't it?"
+    },
+    {
+      "speaker": "A",
+      "text": "Let me have a look. Oh, I'm sorry, that one's completely full now. We took three bookings for it this morning. The next beginners' weekend is the fourteenth and fifteenth, and there are still two places left on that one."
+    },
+    {
+      "speaker": "B",
+      "text": "Never mind. The fourteenth is fine. It gives me a bit longer to work out how she's going to get there."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, I'll put her down for Saturday the fourteenth and Sunday the fifteenth of November."
+    },
+    {
+      "speaker": "B",
+      "text": "And what time does it start? Your website says ten o'clock."
+    },
+    {
+      "speaker": "A",
+      "text": "That's right for the Sunday. On the Saturday we start a little earlier, at 9:30, because there's a short safety talk and a tour of the workshop before anyone sits down at a wheel. We finish at four on both days."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. Now, what about the cost?"
+    },
+    {
+      "speaker": "A",
+      "text": "The standard price for the weekend is £195. That covers all the teaching, the clay and the glazes, and lunch on both days. But we also have a reduced rate for anyone over sixty-five, which your mum would qualify for, so for her it comes to £170."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that's helpful. Is the firing included as well?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, there's nothing extra to pay. Some studios charge separately for time in the kiln, but we've never done that."
+    },
+    {
+      "speaker": "B",
+      "text": "You mentioned lunch. What sort of thing is it?"
+    },
+    {
+      "speaker": "A",
+      "text": "Usually soup and homemade bread, and then a salad with cheese or cold meats. Is there anything she can't eat?"
+    },
+    {
+      "speaker": "B",
+      "text": "People always assume she's vegetarian, because she eats so many vegetables, but she isn't. The only real problem is that she's allergic to sesame, so she has to be quite careful."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks for telling me. I'll make a note of that for our cook, and we'll make sure there are no seeds on her bread."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant. Does she need to bring anything with her?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not much. We provide aprons, so she won't need one of those. But working on the wheel is messy, so we ask everyone to bring an old towel to keep across their knees. And it's best to wear old clothes and flat shoes."
+    },
+    {
+      "speaker": "B",
+      "text": "An old towel. I'll pass that on."
+    },
+    {
+      "speaker": "A",
+      "text": "It's also a good idea to keep fingernails fairly short, because long nails tend to leave marks in the clay."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll warn her! So what happens to the things she makes? Can she take them home on the Sunday?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not straight away, I'm afraid. The pots have to dry out completely, and then they're fired twice, once before the glaze goes on and once after. Normally they're ready to collect after about four weeks. But one of our kilns is being repaired at the moment, so for the November courses I'd allow six weeks."
+    },
+    {
+      "speaker": "B",
+      "text": "So just after Christmas. That's fine. She only lives about twenty minutes away from you, so she can easily come back for them."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. Now, a word about finding us, because people do get lost. If you put our postcode into a satnav, it takes you right up the lane to the farmhouse. Please don't go up there, because the farmer isn't very keen on visitors."
+    },
+    {
+      "speaker": "B",
+      "text": "Right."
+    },
+    {
+      "speaker": "A",
+      "text": "About half a mile before the farmhouse, on the left, there's a green gate next to an orchard. That's our entrance, and there's room to park just inside."
+    },
+    {
+      "speaker": "B",
+      "text": "A green gate by the orchard. Got it."
+    },
+    {
+      "speaker": "A",
+      "text": "And would you like a gift voucher, so you've got something to give her on her birthday?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I was going to ask about that. Could you email it to me? Actually, no, I'd rather have something she can unwrap. Do you do a printed one?"
+    },
+    {
+      "speaker": "A",
+      "text": "We do. It's a nice card with a picture of the studio on the front, and we can send it to you by post at no extra charge."
+    },
+    {
+      "speaker": "B",
+      "text": "That would be much better."
+    },
+    {
+      "speaker": "A",
+      "text": "So I'll need your address."
+    },
+    {
+      "speaker": "B",
+      "text": "It's Flat 3, 41 Juniper Road. Juniper, like the bush."
+    },
+    {
+      "speaker": "A",
+      "text": "Flat 3, 41 Juniper Road. And I'll send you a link so you can pay online. Is there anything else I can help with?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, I think that's everything. Thanks very much, Harriet."
+    },
+    {
+      "speaker": "A",
+      "text": "My pleasure. I hope she has a wonderful birthday."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Kilnworth Pottery: Weekend Course Booking",
+        "text": "# Participant\nName: Ingrid [[1]]\nCourse: beginners' weekend on the wheel\n# Dates and times\nSaturday [[2]] and Sunday 15 November\nSaturday start time: [[3]]\n# Cost\nFee with over-65 rate: £[[4]] (includes lunch, materials and firing)\n# Other details\nAllergic to: [[5]]\nMust bring: an old [[6]]\nFinished pots ready after about [[7]] weeks\nEntrance: green gate next to the [[8]]\n# Gift voucher\nPrinted card, sent by [[9]]\nAddress: Flat 3, 41 [[10]] Road"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["Lindqvist"],
+          "explanation": "Tariq spells his mother's surname letter by letter, 'L-I-N-D-Q-V-I-S-T', and Harriet repeats it back. Note the unusual 'Q' followed by 'V' in the middle of the name.",
+          "evidence": "Ingrid Lindqvist. She's Swedish originally, so the spelling's a bit unusual. It's L-I-N-D-Q-V-I-S-T."
+        },
+        {
+          "n": 2,
+          "answer": ["14", "14th", "14 November", "fourteenth"],
+          "explanation": "Tariq asks for Saturday the seventh, but that weekend is 'completely full'. He accepts the next one instead, and Harriet confirms 'Saturday the fourteenth'. The seventh is the trap.",
+          "evidence": "Right, I'll put her down for Saturday the fourteenth and Sunday the fifteenth of November."
+        },
+        {
+          "n": 3,
+          "answer": ["9:30", "9.30", "9:30 am"],
+          "explanation": "The website's ten o'clock start is only correct for the Sunday. On the Saturday the course starts 'a little earlier, at 9:30', because of the safety talk and tour.",
+          "evidence": "On the Saturday we start a little earlier, at 9:30"
+        },
+        {
+          "n": 4,
+          "answer": ["170"],
+          "explanation": "The standard price is £195, but there is a reduced rate for people over sixty-five, so Tariq's mother pays £170. The form asks for the fee 'with over-65 rate', so £195 is the distractor.",
+          "evidence": "so for her it comes to £170"
+        },
+        {
+          "n": 5,
+          "answer": ["sesame"],
+          "explanation": "Tariq says people wrongly think his mother is vegetarian. The one thing she must avoid is sesame, because she is 'allergic to sesame'.",
+          "evidence": "The only real problem is that she's allergic to sesame"
+        },
+        {
+          "n": 6,
+          "answer": ["towel"],
+          "explanation": "Aprons are mentioned first, but the studio provides them, so she does not need to bring one. Everyone is asked to bring 'an old towel' to keep across their knees.",
+          "evidence": "so we ask everyone to bring an old towel to keep across their knees"
+        },
+        {
+          "n": 7,
+          "answer": ["6", "six"],
+          "explanation": "Pots are normally ready after about four weeks, but because a kiln is being repaired, Harriet says to 'allow six weeks' for the November courses. Four is the usual time and the trap.",
+          "evidence": "so for the November courses I'd allow six weeks"
+        },
+        {
+          "n": 8,
+          "answer": ["orchard"],
+          "explanation": "The satnav leads visitors to the farmhouse, which they should not visit. The studio entrance is 'a green gate next to an orchard'.",
+          "evidence": "there's a green gate next to an orchard. That's our entrance"
+        },
+        {
+          "n": 9,
+          "answer": ["post"],
+          "explanation": "Tariq first asks for the voucher by email, then changes his mind because he wants something his mother can unwrap. Harriet says the printed card will be sent 'by post', so email is the distractor.",
+          "evidence": "we can send it to you by post at no extra charge"
+        },
+        {
+          "n": 10,
+          "answer": ["Juniper"],
+          "explanation": "Tariq gives his address as 'Flat 3, 41 Juniper Road' and explains 'Juniper, like the bush' to make the spelling clear. Harriet repeats it back.",
+          "evidence": "It's Flat 3, 41 Juniper Road. Juniper, like the bush."
+        }
+      ]
+    }
+  ]
+}

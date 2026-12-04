@@ -1,0 +1,269 @@
+{
+  "kind": "listening",
+  "id": "ls-t15-p3",
+  "test": 15,
+  "part": 3,
+  "title": "Discussing a case study of a cinema's revival",
+  "blurb": "A business student talks through her case study of a small independent cinema with her tutor, who questions her sources and comments on each of the cinema's marketing activities.",
+  "topic": "business",
+  "scenario": "You will hear a business student, Ayumi, discussing her draft case study of an independent cinema with her tutor, Dr Mensah.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Kwabena Mensah",
+      "role": "Tutor in marketing",
+      "gender": "male",
+      "accent": "canadian"
+    },
+    {
+      "id": "B",
+      "name": "Ayumi",
+      "role": "Second-year business student",
+      "gender": "female",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Come in, Ayumi, have a seat. I've read through the draft of your case study on the Electra, so let's talk about where you've got to."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks. I wasn't sure it was ready to show you, to be honest."
+    },
+    {
+      "speaker": "A",
+      "text": "It's a solid start. Before we get into the detail, remind me why you picked a small cinema. Most of your group went for big brands."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I do go to the Electra now and then, but not often enough to call myself a regular. And it was on the national news last spring, when it won an award for small businesses, but lots of firms get a mention like that. What actually decided it was that the manager agreed straight away to give me an interview. Most of the companies I contacted never even wrote back."
+    },
+    {
+      "speaker": "A",
+      "text": "That kind of access is valuable. Now, the length is fine. You're a little under the limit, if anything. And the section on the history of the building is a sensible size. My main concern is that almost everything in the report comes from that one interview. The manager is hardly a neutral observer, is he? He's bound to present his own decisions in the best possible light."
+    },
+    {
+      "speaker": "B",
+      "text": "I did wonder about that. I suppose I could check what he told me against the company's accounts. They're public."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, do that. Now, the situation the Electra was in. Your draft says audiences fell by almost a third between 2015 and 2019. What was behind that?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd assumed it would be streaming, because that's what everyone blames. And they did put ticket prices up a little in 2016. But when I looked at the monthly figures, the big drop came just after a twelve-screen multiplex opened on the edge of town. Before that, numbers had been fairly steady."
+    },
+    {
+      "speaker": "A",
+      "text": "Good, that's exactly the kind of evidence you need, so make the link clear in the report. And when they relaunched, how did they work out who they should be aiming at?"
+    },
+    {
+      "speaker": "B",
+      "text": "They thought about running focus groups, but a market research company wanted far more than they could afford. Their booking records weren't much use either, because back then most people paid in cash at the door. So for a whole month the staff handed out a one-page questionnaire at every screening."
+    },
+    {
+      "speaker": "A",
+      "text": "Simple, but it clearly worked. Now, there's one addition that I think would really strengthen your analysis."
+    },
+    {
+      "speaker": "B",
+      "text": "Is it interviews with customers? I was thinking of standing outside on a Friday night and asking people a few questions."
+    },
+    {
+      "speaker": "A",
+      "text": "In principle that would be ideal, but you'd need ethics approval first, and that usually takes about six weeks, which is longer than you've got. You've already done a SWOT analysis, and that's fine as it is. What I'd like you to add is a comparison with another independent cinema of a similar size, one that didn't change its marketing. Otherwise, how do we know the Electra's recovery wasn't just part of a wider trend?"
+    },
+    {
+      "speaker": "B",
+      "text": "That makes sense. There's one in Halford that I know hasn't done much to change."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. Let's go through the individual marketing activities, because I've got a comment on each one. First, the membership scheme."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. Members pay a fixed amount each month, and they get two tickets and cheaper snacks."
+    },
+    {
+      "speaker": "A",
+      "text": "You've given it one short paragraph, but from what you say about the finances, it's what kept the business going, because it brought in money every single month. I'd like to see much more on it: how it was priced, how many people joined and how many stayed on."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. Then there were the short videos the staff made for social media, introducing each week's films."
+    },
+    {
+      "speaker": "A",
+      "text": "The manager obviously thinks they were a huge success. But all you've got is the number of views, and lots of views doesn't tell us whether anybody went on to buy a ticket. The cinema had no way of tracking that, so I'd be careful about making strong claims there."
+    },
+    {
+      "speaker": "B",
+      "text": "Fair enough. Next were the dinner-and-film evenings. The idea for those came from the head chef at the Italian restaurant next door, actually."
+    },
+    {
+      "speaker": "A",
+      "text": "They sound like fun. But going by your own figures, the catering bill was bigger than the extra ticket income on every single night. No wonder they were dropped after a year."
+    },
+    {
+      "speaker": "B",
+      "text": "And then there are the morning screenings for parents with babies."
+    },
+    {
+      "speaker": "A",
+      "text": "That's the one I find most interesting. Was it a customer's suggestion?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, one of the staff had just had a baby herself, and she really missed going to the cinema."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, it certainly paid off. Before that, parents of very young children simply weren't coming at all, and now it's a full house every Wednesday morning. It brought in people the cinema had never managed to attract."
+    },
+    {
+      "speaker": "B",
+      "text": "And the last thing is the new logo and website."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes. You present that as a straightforward success, but there's a danger with any rebrand like this. Some long-standing customers loved the old-fashioned look, and if they feel the place has lost its character, they might stop coming. Did the manager mention anything like that?"
+    },
+    {
+      "speaker": "B",
+      "text": "He said a few people had grumbled at first, but nothing more than that."
+    },
+    {
+      "speaker": "A",
+      "text": "I see. Well, that's all I wanted to cover today. Send me the next version by the end of the month, and we'll meet again after that."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. Thanks, Dr Mensah, that's given me plenty to work on."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why did Ayumi choose the Electra for her case study?",
+          "choices": [
+            "She was a frequent customer there.",
+            "The manager was willing to be interviewed.",
+            "It had been featured on the national news."
+          ],
+          "answer": ["B"],
+          "explanation": "'What actually decided it' signals her real reason: the manager agreed to an interview. She goes to the cinema, but 'not often enough to call myself a regular', and she dismisses the news coverage because 'lots of firms get a mention like that'.",
+          "evidence": "What actually decided it was that the manager agreed straight away to give me an interview."
+        },
+        {
+          "n": 2,
+          "prompt": "What is the tutor's main criticism of the draft?",
+          "choices": [
+            "It relies too heavily on a single source.",
+            "It is shorter than the required length.",
+            "It contains too much background history."
+          ],
+          "answer": ["A"],
+          "explanation": "Dr Mensah's 'main concern' is that nearly everything comes from one interview with the manager, who is not neutral. He says the length is fine (only a little under the limit) and the history section is 'a sensible size', so B and C are wrong.",
+          "evidence": "My main concern is that almost everything in the report comes from that one interview."
+        },
+        {
+          "n": 3,
+          "prompt": "According to Ayumi, what was the main cause of the fall in audiences?",
+          "choices": [
+            "more people watching films at home",
+            "an increase in ticket prices",
+            "the opening of a large cinema nearby"
+          ],
+          "answer": ["C"],
+          "explanation": "Ayumi expected streaming to be the cause, and prices did rise slightly, but the monthly figures show the big drop came right after a multiplex opened on the edge of town.",
+          "evidence": "the big drop came just after a twelve-screen multiplex opened on the edge of town"
+        },
+        {
+          "n": 4,
+          "prompt": "How did the cinema find out about its potential audience?",
+          "choices": [
+            "by studying its booking records",
+            "by giving out a questionnaire at screenings",
+            "by holding focus groups"
+          ],
+          "answer": ["B"],
+          "explanation": "Focus groups were too expensive, and booking records were not useful because most people paid cash. Instead, staff handed out a questionnaire at every screening for a month.",
+          "evidence": "So for a whole month the staff handed out a one-page questionnaire at every screening."
+        },
+        {
+          "n": 5,
+          "prompt": "What does the tutor want Ayumi to add to her case study?",
+          "choices": [
+            "a comparison with a similar cinema",
+            "interviews with cinema-goers",
+            "a SWOT analysis"
+          ],
+          "answer": ["A"],
+          "explanation": "Customer interviews would need ethics approval, which takes too long, and Ayumi already has a SWOT analysis. The tutor asks for a comparison with another independent cinema of a similar size.",
+          "evidence": "What I'd like you to add is a comparison with another independent cinema of a similar size"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What comment does the tutor make about each of the following marketing activities? Choose FIVE answers from the box and write the correct letter, A-G, next to each activity.",
+      "optionsTitle": "Comments",
+      "options": [
+        { "key": "A", "text": "It attracted people who had not been coming to the cinema." },
+        { "key": "B", "text": "It cost more than it earned." },
+        { "key": "C", "text": "Its effect cannot be measured reliably." },
+        { "key": "D", "text": "It was suggested by a customer." },
+        { "key": "E", "text": "It deserves more attention in the report." },
+        { "key": "F", "text": "It could drive away loyal customers." },
+        { "key": "G", "text": "It was stopped because of complaints." }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "the membership scheme",
+          "answer": ["E"],
+          "explanation": "Ayumi gives the scheme 'one short paragraph', but the tutor says it kept the business going and wants 'much more on it', which matches 'deserves more attention in the report'.",
+          "evidence": "I'd like to see much more on it: how it was priced, how many people joined and how many stayed on."
+        },
+        {
+          "n": 7,
+          "prompt": "the social media videos",
+          "answer": ["C"],
+          "explanation": "The tutor points out that views do not show whether anyone bought a ticket, and the cinema 'had no way of tracking that'. The manager's belief that the videos were a success is not the tutor's comment.",
+          "evidence": "The cinema had no way of tracking that, so I'd be careful about making strong claims there."
+        },
+        {
+          "n": 8,
+          "prompt": "the dinner-and-film evenings",
+          "answer": ["B"],
+          "explanation": "The catering bill was 'bigger than the extra ticket income' every night, so the evenings lost money. G is a trap: they were dropped, but because of cost, not complaints. D is also wrong, as the idea came from a chef, not a customer.",
+          "evidence": "the catering bill was bigger than the extra ticket income on every single night"
+        },
+        {
+          "n": 9,
+          "prompt": "the screenings for parents with babies",
+          "answer": ["A"],
+          "explanation": "The tutor says parents of very young children 'weren't coming at all' before, so the screenings brought in a new audience. D is ruled out: the idea came from a member of staff, not a customer.",
+          "evidence": "It brought in people the cinema had never managed to attract."
+        },
+        {
+          "n": 10,
+          "prompt": "the new logo and website",
+          "answer": ["F"],
+          "explanation": "The tutor warns that long-standing customers who liked the old look 'might stop coming', which matches 'could drive away loyal customers'. G is wrong: a few people grumbled, but the rebrand was not stopped.",
+          "evidence": "Some long-standing customers loved the old-fashioned look, and if they feel the place has lost its character, they might stop coming."
+        }
+      ]
+    }
+  ]
+}

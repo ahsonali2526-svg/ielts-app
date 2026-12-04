@@ -1,0 +1,302 @@
+{
+  "kind": "reading",
+  "id": "gt-t08-s3",
+  "module": "general",
+  "test": 8,
+  "part": 3,
+  "title": "Stone Upon Stone: The Craft of Dry Stone Walling",
+  "blurb": "Walls built without a drop of mortar have shaped the countryside for centuries. Find out how they are made, why they nearly vanished and who is building them now.",
+  "topic": "culture",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Stone Upon Stone: The Craft of Dry Stone Walling",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Anyone who has walked in the hills of northern England, Wales or western Ireland will know the sight: grey walls running across the fields and climbing steep slopes, dividing the land into a patchwork of enclosures. What is less often noticed is that most of these walls contain no mortar at all. Each one is held together by nothing more than gravity, friction and the judgement of the person who built it. Nor is the technique a British speciality. Dry stone terraces support olive groves and vineyards across the Mediterranean, and walls built in a similar way can be found in parts of Africa, Asia and South America. In 2018, UNESCO added the art of dry stone walling, as practised in eight European countries, to its list of the world's intangible cultural heritage, a sign that the knowledge behind the walls is considered as worth protecting as the walls themselves."
+        },
+        {
+          "label": "B",
+          "text": "Some walls are extremely old. In parts of Ireland and south-west England, stone field boundaries have been traced back to prehistoric farming communities. However, most of the walls that cover the English uplands are far younger. They were built mainly between about 1750 and 1850, when Acts of Parliament allowed large areas of open common land to be enclosed and divided into private fields. A trained eye can usually tell the two kinds apart. Older walls tend to wander, following the bend of a stream or the edge of a rocky outcrop, and surround small, irregular fields. Enclosure walls, by contrast, were often planned by surveyors working with rulers on a map, so many of them run in dead straight lines up the side of a hill, regardless of how steep the ground is. The wallers who built them were usually paid according to the length of wall they completed, which encouraged them to work fast."
+        },
+        {
+          "label": "C",
+          "text": "To an untrained eye, a dry stone wall may look like a heap of stones that happens to be standing up. In fact, it follows principles that every waller learns early on. Work begins with a shallow trench, in which the largest and heaviest stones are laid as a foundation. On top of these, two separate faces are built at the same time, each leaning slightly inwards, so that the wall is noticeably narrower at the top than at the base. This slope, known as the batter, keeps the weight of the stones pressing towards the centre. The space between the faces is filled with smaller stones, called hearting, which must be packed tightly by hand rather than simply tipped in, since loose hearting allows the faces to shift. At intervals, long through stones are laid across the full width of the wall to tie the two faces together, and the structure is finished with a row of copestones set on edge along the top. Throughout, the waller follows one simple rule: each stone should sit across the joint between the two stones beneath it, just as bricks do."
+        },
+        {
+          "label": "D",
+          "text": "Built properly, a wall of this kind can stand for well over a century with very little attention. Its lack of mortar, which might seem to be a weakness, is actually one of its strengths. Because the stones are not fixed to one another, the wall can settle gradually as the ground beneath it freezes, thaws or becomes waterlogged, instead of cracking as a rigid structure would. Rainwater drains freely through the gaps rather than building up behind it. When a section does fall, the stones lie where they landed and can be built back into the wall, so nothing has to be brought in or thrown away. Walls also give sheep shelter from storms and heavy snow, while the cool, damp spaces left between stones that are not cemented together provide homes for a remarkable range of wildlife, from mosses and lichens to beetles, small mammals and nesting birds such as the wheatear."
+        },
+        {
+          "label": "E",
+          "text": "Yet for much of the twentieth century the craft was in steep decline. After the Second World War, farms in upland areas employed far fewer workers, and the slow job of maintaining walls became harder to justify. Wire fencing was quicker and cheaper to put up, and a farmer faced with a collapsed section could fill the gap with a few posts and a roll of wire in an afternoon. Many walls were left to fall down, and with them went the skills of the people who knew how to rebuild them. Because walling had generally been learned on the job, from parents or older neighbours rather than from books, every waller who retired without anyone to teach took a body of local knowledge with them."
+        },
+        {
+          "label": "F",
+          "text": "Over the past few decades, however, the craft has found an unexpected new following. National parks and conservation charities run weekend courses for beginners, and many of those who sign up are office workers looking for a complete break from their screens. Mairead Doyle, who has taught such courses in the Pennines for twelve years, says that newcomers usually arrive expecting a test of strength. 'It's really a test of patience,' she explains. 'The commonest mistake is to pick up a stone, decide it doesn't fit and put it down again. Experienced wallers try to handle each stone only once.' Walling competitions at agricultural shows, in which teams race to complete a set length of wall to a high standard, have also raised the craft's profile, and graded certificates now allow serious learners to progress to professional level. Perhaps most importantly, farmers can apply for public grants to restore walls on their land, which has created a steady demand for skilled wallers."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has six paragraphs, A-F. Choose the correct heading for each paragraph from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "The order hidden inside an apparently simple structure"
+        },
+        {
+          "key": "ii",
+          "text": "A competition that changed how walls are judged"
+        },
+        {
+          "key": "iii",
+          "text": "A practice that is shared far beyond one country"
+        },
+        {
+          "key": "iv",
+          "text": "How a skill came close to being lost"
+        },
+        {
+          "key": "v",
+          "text": "Why wallers once worked as fast as they could"
+        },
+        {
+          "key": "vi",
+          "text": "What a wall's route reveals about when it was built"
+        },
+        {
+          "key": "vii",
+          "text": "New learners and new reasons to build"
+        },
+        {
+          "key": "viii",
+          "text": "How walling methods differ around the world"
+        },
+        {
+          "key": "ix",
+          "text": "The practical and natural value of a mortar-free wall"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph A",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph A starts with familiar British walls but then says the technique is not 'a British speciality', mentioning the Mediterranean, Africa, Asia and South America, and UNESCO's recognition of walling in eight countries. Heading viii may tempt you, but the paragraph says these walls are 'built in a similar way'; it never describes how methods differ.",
+          "evidence": "Nor is the technique a British speciality."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph B",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph B explains that 'A trained eye can usually tell the two kinds apart': older walls wander, while enclosure walls run in straight lines. The direction a wall takes, its route, therefore shows roughly when it was built. Heading v picks out only the last sentence, about wallers being paid by length, which is a detail rather than the main idea.",
+          "evidence": "A trained eye can usually tell the two kinds apart."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph C",
+          "answer": [
+            "i"
+          ],
+          "explanation": "Paragraph C says a wall 'may look like a heap of stones' but in fact follows clear principles, which it then describes step by step. That matches 'The order hidden inside an apparently simple structure'.",
+          "evidence": "To an untrained eye, a dry stone wall may look like a heap of stones that happens to be standing up. In fact, it follows principles that every waller learns early on."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph D",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "Paragraph D first shows the practical value of a wall without mortar: it lasts, moves without cracking, drains and can be rebuilt from its own stones. It then turns to its natural value, as shelter for sheep and a home for wildlife in the uncemented spaces between the stones. Heading ix covers both halves.",
+          "evidence": "Its lack of mortar, which might seem to be a weakness, is actually one of its strengths."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph E",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph E describes the 'steep decline' of walling after the Second World War and explains that the skills disappeared as wallers retired with no one to teach. Cheaper wire fencing is one cause of the decline, not the main idea of the paragraph.",
+          "evidence": "Yet for much of the twentieth century the craft was in steep decline."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph F",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "Paragraph F describes the craft's 'unexpected new following': beginners on weekend courses, competitions, certificates and grants that create demand for wallers. Heading ii may tempt you because competitions are mentioned, but nothing is said about changing how walls are judged.",
+          "evidence": "Over the past few decades, however, the craft has found an unexpected new following."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "According to the writer, many walls built during the enclosure period",
+          "choices": [
+            "follow natural features such as streams and rocks.",
+            "were planned without considering the slope of the land.",
+            "were built by farmers to mark the edge of their own land.",
+            "are older than the field boundaries found in Ireland."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph B says enclosure walls were planned on maps and many 'run in dead straight lines up the side of a hill, regardless of how steep the ground is'. A describes the older walls, which 'tend to wander'. C is not stated: the walls were built by paid wallers. D reverses the facts, since some Irish boundaries are prehistoric.",
+          "evidence": "so many of them run in dead straight lines up the side of a hill, regardless of how steep the ground is"
+        },
+        {
+          "n": 8,
+          "prompt": "What does the writer say happens when the ground under a dry stone wall freezes or becomes very wet?",
+          "choices": [
+            "The wall needs to be rebuilt more often than a rigid structure.",
+            "Water collects behind the wall and pushes it over.",
+            "The wall can move slightly without breaking.",
+            "Mortar has to be added to hold the stones in place."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph D says the wall 'can settle gradually as the ground beneath it freezes, thaws or becomes waterlogged, instead of cracking'. 'Move slightly without breaking' paraphrases this. B is the opposite of what the text says, because water 'drains freely through the gaps'.",
+          "evidence": "the wall can settle gradually as the ground beneath it freezes, thaws or becomes waterlogged, instead of cracking as a rigid structure would"
+        },
+        {
+          "n": 9,
+          "prompt": "According to Mairead Doyle, people who are new to walling often",
+          "choices": [
+            "do not have the physical strength that the work requires.",
+            "try to finish a section of wall too quickly.",
+            "choose stones that are too small for the wall.",
+            "pick up and put down stones more often than necessary."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Doyle says 'The commonest mistake is to pick up a stone, decide it doesn't fit and put it down again', while experienced wallers 'handle each stone only once'. A is tempting because she mentions strength, but she says beginners expect strength to matter, not that they lack it. B and C are not mentioned.",
+          "evidence": "The commonest mistake is to pick up a stone, decide it doesn't fit and put it down again."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-J, below.",
+      "optionsTitle": "List of Words",
+      "options": [
+        {
+          "key": "A",
+          "text": "biggest"
+        },
+        {
+          "key": "B",
+          "text": "flattest"
+        },
+        {
+          "key": "C",
+          "text": "narrower"
+        },
+        {
+          "key": "D",
+          "text": "steeper"
+        },
+        {
+          "key": "E",
+          "text": "firmly"
+        },
+        {
+          "key": "F",
+          "text": "loosely"
+        },
+        {
+          "key": "G",
+          "text": "bind"
+        },
+        {
+          "key": "H",
+          "text": "separate"
+        },
+        {
+          "key": "I",
+          "text": "lightest"
+        },
+        {
+          "key": "J",
+          "text": "quickly"
+        }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "How a dry stone wall is built",
+        "text": "The base of the wall consists of the [[10]] stones, set into a shallow channel in the ground. The two outer surfaces rise together and lean in slightly, so the wall becomes [[11]] the higher it gets, which keeps the load directed towards its core. That core is made up of small pieces of stone, which have to be fitted [[12]], since a carelessly filled core lets the outer surfaces move. Every so often, a stone long enough to reach from one side to the other is used to [[13]] the two outer surfaces, and the top is capped with stones standing on their edges."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph C says the foundation trench holds 'the largest and heaviest stones'; 'biggest' paraphrases 'largest' and 'channel' paraphrases 'trench'. 'Flattest' and 'lightest' may sound sensible for a base, but the text does not mention flatness and 'lightest' is the opposite of 'heaviest'.",
+          "evidence": "Work begins with a shallow trench, in which the largest and heaviest stones are laid as a foundation."
+        },
+        {
+          "n": 11,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Because both faces lean inwards, 'the wall is noticeably narrower at the top than at the base', so it gets narrower as it rises. 'Steeper' is tempting because the batter is a slope, but the text never says the wall becomes steeper.",
+          "evidence": "so that the wall is noticeably narrower at the top than at the base"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "E"
+          ],
+          "explanation": "The hearting, here called the core, 'must be packed tightly by hand rather than simply tipped in'; 'firmly' paraphrases 'tightly'. 'Quickly' is wrong, because simply tipping stones in is the fast method that the text warns against, and 'loosely' is the opposite.",
+          "evidence": "which must be packed tightly by hand rather than simply tipped in, since loose hearting allows the faces to shift"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "G"
+          ],
+          "explanation": "Through stones are laid across the full width of the wall 'to tie the two faces together'. 'Bind' paraphrases 'tie ... together'; 'separate' says the opposite.",
+          "evidence": "long through stones are laid across the full width of the wall to tie the two faces together"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "mortar",
+      "meaning": "a mixture of sand, lime or cement and water that sets hard and is used to hold bricks or stones together"
+    },
+    {
+      "term": "intangible cultural heritage",
+      "meaning": "traditions, skills and knowledge passed down through generations, as opposed to physical objects or buildings"
+    },
+    {
+      "term": "outcrop",
+      "meaning": "an area of rock that sticks up out of the ground"
+    },
+    {
+      "term": "wheatear",
+      "meaning": "a small bird of open, rocky country that often nests in holes in walls and among stones"
+    }
+  ]
+}

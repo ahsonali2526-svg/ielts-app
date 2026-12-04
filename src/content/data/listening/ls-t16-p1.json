@@ -1,0 +1,251 @@
+{
+  "kind": "listening",
+  "id": "ls-t16-p1",
+  "test": 16,
+  "part": 1,
+  "title": "Joining a local running club",
+  "blurb": "A runner phones a club's membership secretary to ask about joining, and sorts out her pace group, training nights, fees and what to bring to her first session.",
+  "topic": "sport",
+  "scenario": "You will hear a woman phoning a local running club to find out about becoming a member.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Graham",
+      "role": "Membership secretary at Millbrook Harriers running club",
+      "gender": "male",
+      "accent": "australian"
+    },
+    {
+      "id": "B",
+      "name": "Farah",
+      "role": "Caller who wants to join the club",
+      "gender": "female",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Hello, Millbrook Harriers, Graham speaking."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hi. I found this number on your website. I'm thinking about joining the club, and I wondered if I could ask a few questions first."
+    },
+    {
+      "speaker": "A",
+      "text": "Of course. I'm the membership secretary, so you've come to the right person. I'll fill in a new member sheet as we go, if that's all right. Can I start with your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it's Farah Lindqvist."
+    },
+    {
+      "speaker": "A",
+      "text": "Sorry, could you spell the surname for me?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure. It's L-I-N-D-Q-V-I-S-T. People always get stuck on the Q and the V together."
+    },
+    {
+      "speaker": "A",
+      "text": "L-I-N-D-Q-V-I-S-T. Got it. And are you running at the moment, Farah?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I've been running on my own for about a year now. Mostly early mornings, before work."
+    },
+    {
+      "speaker": "A",
+      "text": "And roughly how far would you say you cover in a typical week?"
+    },
+    {
+      "speaker": "B",
+      "text": "Um, I'd love to say twenty kilometres, but if I'm honest, it's nearer fifteen. Some weeks I only manage two runs."
+    },
+    {
+      "speaker": "A",
+      "text": "Fifteen's a good base to start from. So what are you hoping to get out of the club?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, it isn't really distance I'm worried about. I can keep going for an hour quite happily. What I'd like to work on is my speed. I've been stuck at exactly the same pace for months, and I think I need someone to push me a bit."
+    },
+    {
+      "speaker": "A",
+      "text": "That's exactly what our coached sessions are for. Now, we split our runners into three pace groups, which are named after animals, believe it or not. The Hares are the fastest, then there are the Foxes, and then the Badgers, who are mostly people who are fairly new to running."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. I was going to say the Badgers, just to be on the safe side."
+    },
+    {
+      "speaker": "A",
+      "text": "Hmm. With a year of running behind you, I think you'd find the Badgers a bit slow, to be honest. Most of them have only just finished our beginners' course. I'd put you in with the Foxes, and if you find it's too much, you can always move down."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, the Foxes it is."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. So, training. We meet twice a week. On Tuesdays we do interval sessions at the athletics track on Grange Road."
+    },
+    {
+      "speaker": "B",
+      "text": "And the other night?"
+    },
+    {
+      "speaker": "A",
+      "text": "Thursday is a longer road run, about eight kilometres. We always used to start those from the leisure centre, but it's closed for refurbishment until next summer, so for the time being we meet outside the library, on the corner of the high street."
+    },
+    {
+      "speaker": "B",
+      "text": "The library, OK. Actually, I think I'd rather come along on a Thursday first. Running round a track with people watching sounds a bit scary for a first go."
+    },
+    {
+      "speaker": "A",
+      "text": "Thursday's a nice gentle introduction. The run itself starts at seven, but on your first night, could you get there by 6:45? There's a short health form to fill in, and I'd like to introduce you to the coach who runs the Foxes."
+    },
+    {
+      "speaker": "B",
+      "text": "6:45, that's fine. And what about the cost?"
+    },
+    {
+      "speaker": "A",
+      "text": "Full membership is £45 a year. But our club year starts in April, and since we're well past the halfway point now, new members pay a reduced rate of £28, which covers you until next April."
+    },
+    {
+      "speaker": "B",
+      "text": "That's very reasonable. Does it include anything?"
+    },
+    {
+      "speaker": "A",
+      "text": "It covers your insurance for club sessions and races, and you also get a club vest, which you'll need if you want to race for us. We sell club T-shirts as well, but those aren't included, I'm afraid. They're fifteen pounds each."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll probably stick with the vest for now. Is there anything I need to bring on Thursday, apart from my trainers?"
+    },
+    {
+      "speaker": "A",
+      "text": "Well, don't worry about high-visibility gear, because we lend out reflective bibs at the start. And you won't need a water bottle for eight kilometres. But please do bring a torch. The second half of the route goes along the canal towpath, and there are no streetlights at all down there."
+    },
+    {
+      "speaker": "B",
+      "text": "Would the light on my phone do?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not really. People end up running with the phone in their hand, and that's how they trip. Any small torch is fine, ideally one that fits on your head or clips onto your clothes."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, I'll find one."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. Oh, and one last thing for the sheet. Do you have any injuries the coaches should know about?"
+    },
+    {
+      "speaker": "B",
+      "text": "Let me think. I had problems with my knee a few years ago, but that cleared up completely after some physio. The only thing that still gives me trouble is my ankle. I twisted it badly last winter, and it gets sore if I run on rough ground."
+    },
+    {
+      "speaker": "A",
+      "text": "I'll put down the ankle, then, and I'll mention it to the coach, because part of the towpath is quite uneven."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks, that's really helpful. Do I need to pay before Thursday?"
+    },
+    {
+      "speaker": "A",
+      "text": "No, you can pay on the night, by card or cash. And if you decide it's not for you after the first run, there's no charge at all."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant. Thanks so much, Graham. See you on Thursday."
+    },
+    {
+      "speaker": "A",
+      "text": "See you then, Farah. Bye for now."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Millbrook Harriers: New Member Details",
+        "text": "# Runner details\nName: Farah [[1]]\nCurrent running: about [[2]] km per week\nMain aim: to improve her [[3]]\nPace group: the [[4]]\n# Training\nTuesday: intervals at the athletics track\nThursday: 8 km road run, meeting outside the [[5]]\nFirst session: Thursday, arrive at [[6]] pm\n# Membership\nFee until April: £[[7]]\nIncluded: insurance and a club [[8]]\nTo bring: a [[9]] for the canal towpath\nInjury to tell the coach about: [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["Lindqvist"],
+          "explanation": "Farah spells her surname letter by letter and Graham repeats it. The tricky part is the 'Q' followed by 'V' in the middle, which she points out herself.",
+          "evidence": "Sure. It's L-I-N-D-Q-V-I-S-T."
+        },
+        {
+          "n": 2,
+          "answer": ["15", "fifteen"],
+          "explanation": "Farah first mentions twenty kilometres, but only as what she would 'love to say'. Honestly, it is 'nearer fifteen', and Graham confirms 'Fifteen's a good base', so 20 is the trap.",
+          "evidence": "I'd love to say twenty kilometres, but if I'm honest, it's nearer fifteen"
+        },
+        {
+          "n": 3,
+          "answer": ["speed", "pace"],
+          "explanation": "Farah says distance is not what worries her, because she can run for an hour easily. What she wants to 'work on' is her speed, which the form paraphrases as 'improve'.",
+          "evidence": "What I'd like to work on is my speed."
+        },
+        {
+          "n": 4,
+          "answer": ["Foxes"],
+          "explanation": "Farah suggests the Badgers to be safe, but Graham says they would be too slow for her and recommends the Foxes. She agrees: 'the Foxes it is'. The Hares are the fastest group and are never suggested for her.",
+          "evidence": "I'd put you in with the Foxes, and if you find it's too much, you can always move down."
+        },
+        {
+          "n": 5,
+          "answer": ["library"],
+          "explanation": "Thursday runs used to start from the leisure centre, but it is closed for refurbishment, so the group now meets 'outside the library'. The leisure centre is the old meeting point and the distractor.",
+          "evidence": "so for the time being we meet outside the library, on the corner of the high street"
+        },
+        {
+          "n": 6,
+          "answer": ["6:45", "6.45"],
+          "explanation": "The run starts at seven, but on her first night Graham asks Farah to arrive by 6:45 to fill in a health form, and she repeats the time. Seven o'clock is when the run begins, not when she should arrive.",
+          "evidence": "The run itself starts at seven, but on your first night, could you get there by 6:45?"
+        },
+        {
+          "n": 7,
+          "answer": ["28"],
+          "explanation": "The full annual fee is £45, but because the club year is more than half over, new members pay 'a reduced rate of £28' until April. The form asks for the fee 'until April', so £45 is the trap.",
+          "evidence": "new members pay a reduced rate of £28, which covers you until next April"
+        },
+        {
+          "n": 8,
+          "answer": ["vest"],
+          "explanation": "The fee covers insurance and 'a club vest'. Club T-shirts are also mentioned, but they 'aren't included' and cost fifteen pounds each.",
+          "evidence": "you also get a club vest, which you'll need if you want to race for us"
+        },
+        {
+          "n": 9,
+          "answer": ["torch"],
+          "explanation": "Reflective bibs are lent out and a water bottle is not needed, so neither has to be brought. Graham asks her to 'bring a torch' because the towpath has no streetlights. Her phone light is not suitable.",
+          "evidence": "But please do bring a torch. The second half of the route goes along the canal towpath"
+        },
+        {
+          "n": 10,
+          "answer": ["ankle"],
+          "explanation": "Farah's knee problem 'cleared up completely', so it is not a current injury. The only thing that 'still gives me trouble' is her ankle, and Graham says he will 'put down the ankle'.",
+          "evidence": "The only thing that still gives me trouble is my ankle."
+        }
+      ]
+    }
+  ]
+}

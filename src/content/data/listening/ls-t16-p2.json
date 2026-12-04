@@ -1,0 +1,221 @@
+{
+  "kind": "listening",
+  "id": "ls-t16-p2",
+  "test": 16,
+  "part": 2,
+  "title": "An orientation talk for new food bank volunteers",
+  "blurb": "The volunteer coordinator at a community food bank tells new volunteers how the charity began, how their first shifts will work and which donations it can accept, then shows them round the building.",
+  "topic": "society",
+  "scenario": "You will hear the volunteer coordinator at a community food bank talking to a group of new volunteers on their first morning.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Carmen Ortiz",
+      "role": "Volunteer coordinator at Eastfield Community Food Bank",
+      "gender": "female",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Hi, everyone, and thank you all so much for giving up your Saturday morning. I'm Carmen, and I coordinate the volunteers here at the Eastfield Community Food Bank. For the next twenty minutes or so, I'll tell you a bit about who we are and how things work, and then we'll walk round the building together before your first shift begins."
+    },
+    {
+      "speaker": "A",
+      "text": "People are often surprised by how small we started. A lot of visitors assume we were set up by one of the big supermarkets, because you'll see our collection bins next to their tills. In fact, the food bank began in 2011 in a private garage on Linden Street. Two neighbours noticed that families on their road were struggling, and they started collecting tins and packets and handing them out from there."
+    },
+    {
+      "speaker": "A",
+      "text": "The council only became involved later, in 2015, when it offered us this warehouse at a very low rent, and we've been here ever since."
+    },
+    {
+      "speaker": "A",
+      "text": "So, what's new this year? Well, we've been getting fresh fruit and vegetables from local allotment holders for several years now, so that's nothing new. Some of you may have read in the local paper that we'd be opening on Sunday afternoons. Unfortunately, that's been put back until we have enough people to staff it, so I'm hoping a few of you might help with that one day."
+    },
+    {
+      "speaker": "A",
+      "text": "No, the big change is that since March, we've been taking food parcels out to people's homes. That's mainly for people who are housebound, or who simply live too far from a bus route to get here."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, as new volunteers, you'll eventually get to try all the different roles. But everyone's first shift is spent in the sorting area, checking the dates on donations and getting things onto the right shelves. I know some of you were hoping to start on the welcome desk, talking to clients, and you will, but only after you've done our half-day training on confidentiality. The driving roles need a separate check of your licence, so those take a few weeks to arrange."
+    },
+    {
+      "speaker": "A",
+      "text": "While we're talking about clients, the people who come here are often dealing with other problems too, perhaps debt, or difficulties with their housing. Please don't try to advise them yourself, however good your intentions. We do have a debt adviser, but she's only here on Wednesday mornings, so you can't just send people across to her."
+    },
+    {
+      "speaker": "A",
+      "text": "We used to give out leaflets with useful phone numbers, but most of them were left behind on the tables. So what we ask now is that you write the person's first name and phone number in the blue book on the welcome desk, and our adviser will ring them back within the week."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, donations, because you'll be the ones checking them. We're grateful for almost everything people bring in. Tinned fish, for example, is something we're always short of, so if anyone asks you what to give, that's a good answer. Toiletries are very welcome too. Things like toothpaste and soap are surprisingly expensive, and our clients really appreciate them."
+    },
+    {
+      "speaker": "A",
+      "text": "What we can't accept is anything home-cooked, however delicious it looks, because we have no way of knowing how it was prepared or stored. And the same goes for packets that have been opened, even if only a little pasta or rice has been taken out. Those have to go straight in the compost bin, I'm afraid."
+    },
+    {
+      "speaker": "A",
+      "text": "People are sometimes puzzled that we keep food that's gone past its best-before date. That's perfectly safe, as long as it's no more than three months past and the packaging isn't damaged. A use-by date is different, though: anything past that is thrown away."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, let's have a look round, and I'll mention one or two things about each area as we go. This first big room is the warehouse, where all the stock is kept. You might think that because you're handling food, you'll need gloves in here, but everything in the warehouse is sealed, so there's no need."
+    },
+    {
+      "speaker": "A",
+      "text": "What you will need is an extra layer. There's no heating in here at all, partly to keep the stock cool, so in January it's absolutely freezing. I'd recommend a thick jumper under your apron."
+    },
+    {
+      "speaker": "A",
+      "text": "Through this door is the packing room, where the parcels are put together for each client. This is where the fresh fruit and vegetables are handled, loose, so it's the one place where everybody has to wear gloves, no exceptions. There's a box of them on the shelf by the sink. The room's in use all day, by the way, because the delivery parcels are packed in here every afternoon."
+    },
+    {
+      "speaker": "A",
+      "text": "And this is the welcome lounge, where clients wait and have a hot drink while their parcel is being made up. Families often come in together, so you'll see children in here, and there's a box of toys in the corner for them."
+    },
+    {
+      "speaker": "A",
+      "text": "The one rule I'd ask you to remember in the lounge is about phones. People's privacy matters enormously, so please leave your phone in your locker while you're on duty in here. That means no calls, no messages and certainly no photos."
+    },
+    {
+      "speaker": "A",
+      "text": "Last of all, the loading bay, where donations arrive and the delivery vans set off from. If you've visited before, you may remember it at the front of the building, on Market Street. But the lorries unloading there kept blocking the bus stop, so last autumn it was moved round to the back, and you now reach it from Fenn Lane."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that's the tour. Let's head back to the sorting area, where I'll introduce you to Hamid, who'll be looking after you this morning."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "How did the food bank begin?",
+          "choices": [
+            "A supermarket chain set it up.",
+            "Two local residents ran it from a garage.",
+            "The town council founded it."
+          ],
+          "answer": ["B"],
+          "explanation": "Carmen says many visitors assume a supermarket set it up (A), 'in fact' it began in a private garage run by two neighbours. The council (C) only became involved four years later, when it offered the warehouse.",
+          "evidence": "In fact, the food bank began in 2011 in a private garage on Linden Street. Two neighbours noticed that families on their road were struggling"
+        },
+        {
+          "n": 2,
+          "prompt": "What is the main new service this year?",
+          "choices": [
+            "opening on Sunday afternoons",
+            "fresh produce from allotments",
+            "delivering parcels to people's homes"
+          ],
+          "answer": ["C"],
+          "explanation": "Fresh produce from allotments has been running 'for several years', and Sunday opening has been 'put back'. 'The big change' is that since March parcels are taken to people's homes.",
+          "evidence": "No, the big change is that since March, we've been taking food parcels out to people's homes."
+        },
+        {
+          "n": 3,
+          "prompt": "Where will all new volunteers work on their first shift?",
+          "choices": [
+            "in the sorting area",
+            "at the welcome desk",
+            "on the delivery vans"
+          ],
+          "answer": ["A"],
+          "explanation": "Everyone's first shift is 'spent in the sorting area'. The welcome desk comes only after confidentiality training, and the driving roles need a licence check that takes weeks.",
+          "evidence": "But everyone's first shift is spent in the sorting area, checking the dates on donations"
+        },
+        {
+          "n": 4,
+          "prompt": "What should volunteers do if a client needs help with debt or housing?",
+          "choices": [
+            "take the client to the debt adviser",
+            "give the client a leaflet of phone numbers",
+            "write down the client's details for a call-back"
+          ],
+          "answer": ["C"],
+          "explanation": "The adviser is only there on Wednesday mornings, so volunteers 'can't just send people across to her' (A). Leaflets were the old method and were mostly left behind (B). Now volunteers write the name and number in the blue book so the adviser can 'ring them back'.",
+          "evidence": "write the person's first name and phone number in the blue book on the welcome desk, and our adviser will ring them back within the week"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO kinds of donation can the food bank NOT accept?",
+      "options": [
+        { "key": "A", "text": "tinned fish" },
+        { "key": "B", "text": "home-cooked food" },
+        { "key": "C", "text": "packets that have been opened" },
+        { "key": "D", "text": "food a few weeks past its best-before date" },
+        { "key": "E", "text": "toiletries" }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "answer": ["B"],
+          "explanation": "Carmen says they 'can't accept' anything home-cooked, because they cannot know how it was prepared or stored. Tinned fish (A) and toiletries (E) are both welcomed.",
+          "evidence": "What we can't accept is anything home-cooked, however delicious it looks"
+        },
+        {
+          "n": 6,
+          "answer": ["C"],
+          "explanation": "Opened packets are refused even if only a little has been taken out; they go in the compost bin. Food past its best-before date (D) is kept as long as it is no more than three months past, so a few weeks is fine.",
+          "evidence": "And the same goes for packets that have been opened, even if only a little pasta or rice has been taken out."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching",
+      "instructions": "What does the speaker say about each area of the food bank? Choose FOUR answers from the box and write the correct letter, A-F, next to each area.",
+      "optionsTitle": "Comments",
+      "options": [
+        { "key": "A", "text": "It is closed in the afternoons." },
+        { "key": "B", "text": "Gloves must be worn there." },
+        { "key": "C", "text": "Its location has changed." },
+        { "key": "D", "text": "Phones must not be used there." },
+        { "key": "E", "text": "It has no heating." },
+        { "key": "F", "text": "Children are not allowed in it." }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Warehouse",
+          "answer": ["E"],
+          "explanation": "Gloves (B) are not needed in the warehouse because everything is sealed. What volunteers need is an extra layer, because 'there's no heating in here at all'.",
+          "evidence": "There's no heating in here at all, partly to keep the stock cool"
+        },
+        {
+          "n": 8,
+          "prompt": "Packing room",
+          "answer": ["B"],
+          "explanation": "Loose fruit and vegetables are handled here, so it is 'the one place where everybody has to wear gloves'. A is wrong: the room is 'in use all day', with delivery parcels packed every afternoon.",
+          "evidence": "so it's the one place where everybody has to wear gloves, no exceptions"
+        },
+        {
+          "n": 9,
+          "prompt": "Welcome lounge",
+          "answer": ["D"],
+          "explanation": "Children are welcome in the lounge, where there is a box of toys, so F is the trap. The rule is about privacy: volunteers must leave their phones in their lockers, with 'no calls, no messages and certainly no photos'.",
+          "evidence": "please leave your phone in your locker while you're on duty in here"
+        },
+        {
+          "n": 10,
+          "prompt": "Loading bay",
+          "answer": ["C"],
+          "explanation": "The loading bay used to be at the front on Market Street, but 'last autumn it was moved round to the back', so its location has changed.",
+          "evidence": "so last autumn it was moved round to the back, and you now reach it from Fenn Lane"
+        }
+      ]
+    }
+  ]
+}

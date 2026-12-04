@@ -1,0 +1,187 @@
+{
+  "kind": "reading",
+  "id": "ac-t13-p2",
+  "module": "academic",
+  "test": 13,
+  "part": 2,
+  "title": "Written in Wood",
+  "blurb": "How tree rings are matched across living trees, old beams and buried timber to reconstruct past climate, and the puzzles that still complicate the record.",
+  "topic": "environment",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Written in Wood",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Cut through the trunk of an oak or a pine and the exposed surface reveals a series of rings, one inside another. In regions with a distinct growing season, each ring represents a single year: pale, open wood laid down rapidly in spring, followed by a band of darker, denser wood as growth slows towards autumn. Counting them gives a tree's age, but their real value lies in their differences. A ring is wide when conditions are favourable and narrow when they are not, so a sequence of rings is, in effect, a diary of the seasons a tree has lived through. The science of reading that diary, dendrochronology, now underpins much of what is known about the climate of the last few thousand years."
+        },
+        {
+          "label": "B",
+          "text": "A single tree can take the record back only as far as its own lifetime, and even the oldest individual trees whose rings have been counted, bristlecone pines in the mountains of the western United States, are a little under five thousand years old. The technique that pushes the record further back is called cross-dating. Trees growing in the same district experience the same good and bad years, so they share a recognisable pattern of wide and narrow rings, rather like a barcode. By matching the inner rings of a living tree against the outer rings of a beam from an old building, and that beam against timber preserved in a peat bog, researchers can join overlapping pieces into one continuous chronology. In parts of Europe such sequences now stretch back more than ten thousand years, with every ring assigned to its exact calendar year."
+        },
+        {
+          "label": "C",
+          "text": "Not every tree makes a good witness. One growing in a sheltered valley with a reliable water supply may produce rings of almost identical width year after year; dendrochronologists describe such sequences as 'complacent', and they reveal little about past climate. The most informative trees live close to the limit of what they can tolerate. Near the upper or northern edge of forests, where summers are short, ring width depends mainly on summer warmth, whereas in semi-arid regions it is rainfall that restricts growth. 'You go looking for hardship,' says Dr Ingrid Solheim, a forest ecologist at a research institute in northern Norway. 'A comfortable tree has very little to tell you.' The tropics pose a different difficulty: where growth continues all year round, many species form no clear annual rings at all."
+        },
+        {
+          "label": "D",
+          "text": "Width is not the only property that can be measured. Passing X-rays through a thin slice of wood shows how dense each part of a ring is, and the density of the late-summer wood has proved a more reliable guide to summer temperature than width alone. Rings can also preserve individual events. If frost strikes during the growing season, the young cells are damaged, leaving a distorted band known as a frost ring. Frost rings and unusually narrow rings appearing in the same year at many sites have been linked to large volcanic eruptions, whose gases can cool the climate for a year or two. For Professor Kwame Asante, a dendrochronologist, this precision is the method's greatest strength. 'Ice cores and lake sediments may reach much further back,' he notes, 'but their dates usually come with a margin of error. We can say not only that a cold spell occurred, but which summer it struck.'"
+        },
+        {
+          "label": "E",
+          "text": "The record has its puzzles, however. At a number of sites in the far north, tree growth that closely followed summer temperatures for centuries appears to have become less responsive in recent decades, even as those regions have warmed. This so-called divergence problem matters because reconstructions of past climate rest on the assumption that the relationship between growth and temperature has remained constant. Drought stress and air pollution are among the suspects. Dr Lucía Ferrer, a climate modeller who works with tree-ring data, believes its importance has been overstated. 'It affects some sites and not others,' she argues, 'and choosing sites carefully largely avoids it.' Not all of her colleagues share this confidence, since the cause has yet to be firmly established."
+        },
+        {
+          "label": "F",
+          "text": "A further difficulty arises from the trees themselves. Young trees tend to produce wider rings than old ones simply because of their age, and this trend has to be removed before rings can be compared with climate records. The statistical methods used to do so, however, can strip out slow changes in climate along with the effect of age, particularly when each sample covers only a short span of years. As a result, a reconstruction assembled from many short-lived trees may capture variation from one year to the next very well, yet underestimate shifts that unfolded over several centuries. Researchers refer to this limitation, with some gloom, as the 'segment length curse'. Methods exist to reduce it, but they demand large collections of samples from trees of many different ages."
+        },
+        {
+          "label": "G",
+          "text": "The techniques developed for climate research have found uses far beyond it. Because cross-dating fixes the year in which the outermost surviving ring was formed, it can establish the earliest date at which a timber could have been felled, and so help to date roof beams, ships and the oak panels on which many northern European artists painted. Ring patterns can also reveal where wood came from: many panels used by painters in the Low Countries in the fifteenth and sixteenth centuries turn out to be made of oak from the Baltic region. Dr Haruto Mori, a historian of the timber trade, sees a trap here. 'Timber travelled. If you compare a beam with the chronology for the wrong region, you will either fail to date it or, worse, date it wrongly.'"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        { "key": "i", "text": "Linking timbers to lengthen the record" },
+        { "key": "ii", "text": "How volcanic eruptions damage forests" },
+        { "key": "iii", "text": "Why the best evidence comes from trees under strain" },
+        { "key": "iv", "text": "An unwanted side effect of correcting for age" },
+        { "key": "v", "text": "The longest-lived organisms on Earth" },
+        { "key": "vi", "text": "More to measure than width alone" },
+        { "key": "vii", "text": "A weakening link that is not yet understood" },
+        { "key": "viii", "text": "The special problems of tropical species" },
+        { "key": "ix", "text": "Applications outside the study of climate" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": ["i"],
+          "explanation": "Paragraph B explains cross-dating: matching ring patterns in living trees, old beams and buried timber to build a chronology much longer than any one tree's life. The bristlecone pines are only an example of how far a single tree can reach, so heading v describes a detail, not the main idea.",
+          "evidence": "researchers can join overlapping pieces into one continuous chronology"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": ["iii"],
+          "explanation": "Paragraph C argues that trees in comfortable sites say little, while 'the most informative trees live close to the limit of what they can tolerate'. The tropics are mentioned in one sentence only, so heading viii does not cover the whole paragraph.",
+          "evidence": "The most informative trees live close to the limit of what they can tolerate."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": ["vi"],
+          "explanation": "Paragraph D opens by saying width is 'not the only property that can be measured' and goes on to density and frost rings. Volcanic eruptions appear as one example of an event the rings record, so heading ii is too narrow, and the paragraph does not discuss damage to forests.",
+          "evidence": "Width is not the only property that can be measured."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": ["vii"],
+          "explanation": "Paragraph E describes the divergence problem: northern trees have become 'less responsive' to temperature, and 'the cause has yet to be firmly established'. 'A weakening link' paraphrases growth that no longer follows temperature so closely, and 'not yet understood' matches the unknown cause.",
+          "evidence": "appears to have become less responsive in recent decades"
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": ["iv"],
+          "explanation": "Paragraph F explains that the age trend in rings must be removed, but the methods used 'can strip out slow changes in climate along with the effect of age'. This unintended loss of long-term information is the 'unwanted side effect' in heading iv.",
+          "evidence": "can strip out slow changes in climate along with the effect of age"
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": ["ix"],
+          "explanation": "Paragraph G says the techniques 'have found uses far beyond' climate research, such as dating beams, ships and paintings and tracing where timber came from. Heading ix paraphrases 'far beyond' climate research as 'outside the study of climate'.",
+          "evidence": "The techniques developed for climate research have found uses far beyond it."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. NB You may use any letter more than once.",
+      "optionsTitle": "List of Researchers",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Ingrid Solheim" },
+        { "key": "B", "text": "Kwame Asante" },
+        { "key": "C", "text": "Lucía Ferrer" },
+        { "key": "D", "text": "Haruto Mori" }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Tree rings allow past events to be dated more exactly than some other natural records.",
+          "answer": ["B"],
+          "explanation": "In paragraph D, Asante says that ice cores and lake sediments have dates with 'a margin of error', whereas tree rings show 'which summer' a cold spell struck. 'More exactly' paraphrases this precision.",
+          "evidence": "but their dates usually come with a margin of error. We can say not only that a cold spell occurred, but which summer it struck."
+        },
+        {
+          "n": 8,
+          "prompt": "A recognised weakness of tree-ring evidence is less serious than has been claimed.",
+          "answer": ["C"],
+          "explanation": "In paragraph E, Ferrer says the importance of the divergence problem 'has been overstated' and that careful site selection largely avoids it. 'Less serious than has been claimed' paraphrases 'overstated'.",
+          "evidence": "believes its importance has been overstated"
+        },
+        {
+          "n": 9,
+          "prompt": "Trees that grow in easy conditions are of limited value to researchers.",
+          "answer": ["A"],
+          "explanation": "In paragraph C, Solheim says 'A comfortable tree has very little to tell you'. 'Easy conditions' paraphrases 'comfortable', and 'of limited value' paraphrases 'very little to tell you'.",
+          "evidence": "'A comfortable tree has very little to tell you.'"
+        },
+        {
+          "n": 10,
+          "prompt": "Comparing a sample with an unsuitable reference sequence can produce an incorrect date.",
+          "answer": ["D"],
+          "explanation": "In paragraph G, Mori warns that comparing a beam 'with the chronology for the wrong region' may lead you to 'date it wrongly'. 'Unsuitable reference sequence' paraphrases 'chronology for the wrong region'.",
+          "evidence": "If you compare a beam with the chronology for the wrong region, you will either fail to date it or, worse, date it wrongly."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Dendrochronologists use the term ____ for ring sequences that hardly vary in width.",
+          "answer": ["complacent"],
+          "explanation": "Paragraph C says rings 'of almost identical width year after year' are described as 'complacent'. 'Hardly vary in width' paraphrases 'almost identical width'.",
+          "evidence": "dendrochronologists describe such sequences as 'complacent'"
+        },
+        {
+          "n": 12,
+          "prompt": "When freezing temperatures damage young cells during the growing season, the result is a distorted band called a ____.",
+          "answer": ["frost ring"],
+          "explanation": "Paragraph D says that if frost strikes during the growing season, the damaged cells leave 'a distorted band known as a frost ring'. 'Called' paraphrases 'known as'.",
+          "evidence": "If frost strikes during the growing season, the young cells are damaged, leaving a distorted band known as a frost ring."
+        },
+        {
+          "n": 13,
+          "prompt": "Ring patterns show that much of the oak used for fifteenth- and sixteenth-century paintings in the Low Countries originally grew in the ____.",
+          "answer": ["Baltic region", "Baltic"],
+          "explanation": "Paragraph G says many panels used by painters in the Low Countries 'turn out to be made of oak from the Baltic region'. The Low Countries are where the panels were painted, not where the trees grew.",
+          "evidence": "many panels used by painters in the Low Countries in the fifteenth and sixteenth centuries turn out to be made of oak from the Baltic region"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "peat bog", "meaning": "an area of wet ground where dead plants build up slowly without fully decaying" },
+    { "term": "semi-arid", "meaning": "having very little rain, but not as dry as a desert" },
+    { "term": "chronology", "meaning": "a record of events or materials arranged in the order of their dates" }
+  ]
+}

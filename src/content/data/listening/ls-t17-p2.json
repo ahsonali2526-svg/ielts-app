@@ -1,0 +1,343 @@
+{
+  "kind": "listening",
+  "id": "ls-t17-p2",
+  "test": 17,
+  "part": 2,
+  "title": "New services at Ashby Town Library",
+  "blurb": "The manager of a newly refurbished town library explains its longer opening hours, a Library of Things and other new services, then shows visitors where everything is on the ground floor.",
+  "topic": "society",
+  "scenario": "You will hear the manager of a town library talking to visitors at an open morning after the library has been refurbished.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Grace",
+      "role": "Manager of Ashby Town Library",
+      "gender": "female",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone, and thank you for coming along to our open morning. My name's Grace, and I'm the manager here at Ashby Town Library. As most of you know, we've been closed for nearly eight months while the building was refurbished, and I'm delighted to say that we're finally open again. I'd like to tell you about some of the new services we're offering, and then I'll explain where everything is, using the plan in the leaflet you were given at the door."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me start with why we did the refurbishment at all. A lot of people assume it was about computers, but we actually have fewer computers than before, because most people now bring their own devices. And the ramp and the lift were put in years ago, so access wasn't the issue either. When the council asked residents what they wanted from the library, the answer that came up again and again was somewhere to meet."
+    },
+    {
+      "speaker": "A",
+      "text": "Book groups, parent and toddler groups, people learning languages: none of them had anywhere affordable to go. So the main aim of the work was to create spaces that local groups can use, and you'll see the result in a few minutes."
+    },
+    {
+      "speaker": "A",
+      "text": "The second big change is our opening hours. We're now open from eight in the morning until nine at night, seven days a week. That doesn't mean there are staff here all that time. For part of the day the library runs on a self-service basis: you let yourself in by scanning your card at the door, and you borrow and return books using the machines."
+    },
+    {
+      "speaker": "A",
+      "text": "Using the library in these hours is completely free, and you don't need to download anything. The one thing you do have to do is come to the desk, while staff are on duty, and ask us to activate your card for the scheme. It only takes a couple of minutes, and we'll go through the safety rules with you at the same time."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, something I'm very excited about: the Library of Things. The idea is simple. Instead of buying something you'll only use a few times a year, you borrow it from us, just like a book. We've started with about forty items, including a sewing machine, a carpet cleaner, a projector and some camping equipment, and loans are free."
+    },
+    {
+      "speaker": "A",
+      "text": "Books, of course, can still be borrowed for three weeks, and at first we planned to offer two weeks for the things as well. But because we only have one of most items, we've settled on a single week, and they can't be renewed, so that everybody gets a turn."
+    },
+    {
+      "speaker": "A",
+      "text": "We've also expanded our home library service. Volunteers now deliver books, audiobooks and even films to people's homes every fortnight. I should say that the service isn't based on age. It's for anyone who can't get to the library because of illness, disability or caring for someone, whatever their age."
+    },
+    {
+      "speaker": "A",
+      "text": "We do sometimes get asked by parents with new babies, and I understand why, but we'd much rather see you here at our Rhyme Time sessions. So if you know someone who might benefit from the home service, please do pick up a leaflet for them."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, our digital help sessions, which run every Tuesday afternoon. Volunteers from the local college are here to help with anything from setting up an email account to booking a doctor's appointment online. You don't need to book, and you don't need your library card."
+    },
+    {
+      "speaker": "A",
+      "text": "Some people like to write their questions down beforehand, which is fine, but the most useful thing you can bring is the phone or tablet you use every day. The volunteers can show you things on our laptops, of course, but it's much easier to remember how to do something when you've done it on your own device."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, if you've got the plan in front of you, I'll show you where everything is. We're standing just inside the main entrance, with Market Street behind us, and the reception desk is straight ahead of you in the middle of the floor."
+    },
+    {
+      "speaker": "A",
+      "text": "The Library of Things has its own little room, and it's the first thing you'll come to. As you walk in, it's immediately on your left, between the entrance and the café. Please don't confuse it with the small room on your right as you come in, because that's where the toilets are."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the quiet study room. In the old library it was right next to the café, which, as you can imagine, wasn't ideal. The space beside the café is now where our computers are. The new study room is as far from the noise as we could manage: walk past the computers and keep going until you reach the far left-hand corner, at the back of the building."
+    },
+    {
+      "speaker": "A",
+      "text": "Along the back wall there are two rooms side by side, in the middle. The one on the left, next to the study room, is the local history room. It holds old maps, photographs and the town's newspapers going back to 1850, and a volunteer is in there on Thursday and Saturday mornings to help anyone researching their family history."
+    },
+    {
+      "speaker": "A",
+      "text": "Next to it, on the right, is the new community room. That's the space I mentioned earlier that groups can book. Please note that the room in the right-hand corner at the back is the staff office, so it isn't open to the public."
+    },
+    {
+      "speaker": "A",
+      "text": "And lastly, the seed library. This is a collection of vegetable and flower seeds that you can take home for free, and at the end of the season we ask you to bring back a few seeds from your own plants. It's in a small room on the right-hand side of the building, just beyond the children's library, between that and the staff office."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that's everything from me. Do have a look round, and if you'd like your card activated for the self-service hours, the queue starts at the desk."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What was the main purpose of the refurbishment?",
+          "choices": [
+            "to make space for more computers",
+            "to provide rooms where local groups can meet",
+            "to improve access for disabled visitors"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Grace rejects both other reasons: there are now fewer computers, and the ramp and lift 'were put in years ago'. Residents kept asking for 'somewhere to meet', so 'the main aim' was spaces for local groups.",
+          "evidence": "So the main aim of the work was to create spaces that local groups can use"
+        },
+        {
+          "n": 2,
+          "prompt": "What must members do before they can use the library during self-service hours?",
+          "choices": [
+            "pay a one-off fee",
+            "download the library's app",
+            "have their card activated by staff"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The scheme is 'completely free' (so not A) and 'you don't need to download anything' (so not B). The one thing required is to ask staff at the desk to activate your card.",
+          "evidence": "The one thing you do have to do is come to the desk, while staff are on duty, and ask us to activate your card for the scheme."
+        },
+        {
+          "n": 3,
+          "prompt": "How long can items from the Library of Things be borrowed for?",
+          "choices": [
+            "one week",
+            "two weeks",
+            "three weeks"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Three weeks is the loan period for books, and two weeks was only the original plan. Because there is just one of most items, they have 'settled on a single week'.",
+          "evidence": "we've settled on a single week, and they can't be renewed"
+        },
+        {
+          "n": 4,
+          "prompt": "Who is the home library service intended for?",
+          "choices": [
+            "anyone over the age of seventy",
+            "people who are unable to come to the library",
+            "parents with very young children"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Grace says the service 'isn't based on age', which rules out A, and she would rather see parents of new babies at Rhyme Time, which rules out C. It is for anyone who 'can't get to the library'.",
+          "evidence": "It's for anyone who can't get to the library because of illness, disability or caring for someone, whatever their age."
+        },
+        {
+          "n": 5,
+          "prompt": "What does the speaker most strongly recommend bringing to the digital help sessions?",
+          "choices": [
+            "a library card",
+            "a list of questions",
+            "the device you normally use"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "You 'don't need your library card', and writing questions down is described only as 'fine'. 'The most useful thing you can bring' is your own phone or tablet, because it is easier to remember what you have done on your own device.",
+          "evidence": "the most useful thing you can bring is the phone or tablet you use every day"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 70,
+        "features": [
+          {
+            "kind": "road",
+            "points": [
+              [
+                0,
+                66
+              ],
+              [
+                100,
+                66
+              ]
+            ],
+            "label": "Market Street"
+          },
+          {
+            "kind": "building",
+            "x": 40,
+            "y": 30,
+            "w": 20,
+            "h": 10,
+            "label": "Reception"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 46,
+            "w": 20,
+            "h": 10,
+            "label": "Café"
+          },
+          {
+            "kind": "building",
+            "x": 74,
+            "y": 46,
+            "w": 20,
+            "h": 10,
+            "label": "Children's library"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 8,
+            "w": 20,
+            "h": 14,
+            "letter": "D"
+          },
+          {
+            "kind": "building",
+            "x": 32,
+            "y": 8,
+            "w": 16,
+            "h": 14,
+            "letter": "A"
+          },
+          {
+            "kind": "building",
+            "x": 52,
+            "y": 8,
+            "w": 16,
+            "h": 14,
+            "letter": "F"
+          },
+          {
+            "kind": "building",
+            "x": 74,
+            "y": 8,
+            "w": 20,
+            "h": 14,
+            "letter": "B"
+          },
+          {
+            "kind": "building",
+            "x": 6,
+            "y": 28,
+            "w": 20,
+            "h": 12,
+            "letter": "H"
+          },
+          {
+            "kind": "building",
+            "x": 78,
+            "y": 29,
+            "w": 12,
+            "h": 9,
+            "letter": "C"
+          },
+          {
+            "kind": "building",
+            "x": 32,
+            "y": 47,
+            "w": 12,
+            "h": 8,
+            "letter": "E"
+          },
+          {
+            "kind": "building",
+            "x": 56,
+            "y": 47,
+            "w": 12,
+            "h": 8,
+            "letter": "G"
+          },
+          {
+            "kind": "point",
+            "icon": "entrance",
+            "x": 50,
+            "y": 60,
+            "label": "Main entrance"
+          },
+          {
+            "kind": "you-are-here",
+            "x": 50,
+            "y": 54
+          }
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Library of Things",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Facing into the building from the entrance, the Library of Things is 'immediately on your left, between the entrance and the café', which is E. G, the matching room on the right, is the toilets.",
+          "evidence": "it's immediately on your left, between the entrance and the café"
+        },
+        {
+          "n": 7,
+          "prompt": "Quiet study room",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The study room used to be next to the café, but that space (H) is now the computer area. The new room is in 'the far left-hand corner, at the back of the building', which is D.",
+          "evidence": "keep going until you reach the far left-hand corner, at the back of the building"
+        },
+        {
+          "n": 8,
+          "prompt": "Local history room",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Of the two rooms in the middle of the back wall, the local history room is 'the one on the left, next to the study room', so it is A, not F.",
+          "evidence": "The one on the left, next to the study room, is the local history room."
+        },
+        {
+          "n": 9,
+          "prompt": "Community room",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The community room is 'next to it, on the right', meaning to the right of the local history room in the middle of the back wall, which is F. B, in the right-hand corner at the back, is the staff office and is closed to the public.",
+          "evidence": "Next to it, on the right, is the new community room."
+        },
+        {
+          "n": 10,
+          "prompt": "Seed library",
+          "answer": [
+            "C"
+          ],
+          "explanation": "The seed library is on the right-hand side of the building, 'just beyond the children's library, between that and the staff office'. Between the children's library and the back right-hand corner (B) is C.",
+          "evidence": "just beyond the children's library, between that and the staff office"
+        }
+      ]
+    }
+  ]
+}

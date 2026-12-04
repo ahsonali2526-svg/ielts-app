@@ -1,0 +1,181 @@
+{
+  "kind": "listening",
+  "id": "ls-t18-p4",
+  "test": 18,
+  "part": 4,
+  "title": "Giving reefs a foundation: structure and survival in coral restoration",
+  "blurb": "A marine science lecture on why a damaged reef needs solid structure to recover, from artificial reefs and steel frames that hold loose rubble in place to electrified steel, heat-tolerant corals and frozen coral sperm.",
+  "topic": "environment",
+  "scenario": "You will hear part of a lecture on coral reef restoration, given to students on a marine science course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Conor Mulcahy",
+      "role": "Lecturer in marine science",
+      "gender": "male",
+      "accent": "irish"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning. Last week we looked at why coral reefs are under so much pressure, from warming seas to pollution. Today I want to ask a more practical question: when a reef has been badly damaged, what does it actually need in order to come back? And a big part of the answer, as we'll see, is something people rarely think about, which is the physical structure of the reef itself."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me start with what a reef is made of. The living corals are really only a thin layer on the surface. Underneath them is a framework of limestone, laid down by generation after generation of corals over thousands of years. It's that framework, with all its cracks, ledges and caves, that gives so many other animals somewhere to live."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, a new coral begins life as one of the tiny larvae drifting in the water. To survive, a larva has to settle on something hard and stable, and then stay there for the rest of its life. On a healthy reef, that's easy. But when a reef is smashed, by storms, by anchors or by fishing with explosives, what's often left is a field of broken pieces, and those pieces move."
+    },
+    {
+      "speaker": "A",
+      "text": "Every strong current shifts them about, so any young coral that settles there is soon crushed or buried. So one obvious solution is to give the larvae something solid to hold on to. People have been sinking objects into the sea to make artificial reefs for a long time. Old ships, for example, are now cleaned of oil and other pollutants and sunk on purpose, and many are covered in life within a few years."
+    },
+    {
+      "speaker": "A",
+      "text": "But there have also been some famous failures. Probably the best known happened off the coast of Florida. In the early nineteen seventies, roughly two million old car tyres were tied together in bundles and dropped onto the sea floor, in the hope that they'd become a reef. Very little coral ever grew on them."
+    },
+    {
+      "speaker": "A",
+      "text": "Worse, the straps and clips holding the bundles together gradually broke, and storms scattered the loose tyres, which rolled into nearby natural reefs and damaged them. Divers have spent years hauling them back out of the water."
+    },
+    {
+      "speaker": "A",
+      "text": "These days, most artificial reef units are made of concrete, which is heavy enough to stay put and has a rough surface that larvae seem to like. One common design is a hollow dome with openings in its sides. Coral grows on the outside, while inside, small fish find a refuge from anything that might want to eat them. The drawback is cost: the domes need boats and cranes to put them in place, so they're mostly used over quite small areas."
+    },
+    {
+      "speaker": "A",
+      "text": "That brings me to a different approach. Instead of adding a new structure, why not simply hold the broken pieces still? The best-known example is a large programme in Indonesia, which has been running for over a decade. The teams there make small frames out of steel bars, and every one of them is a hexagon."
+    },
+    {
+      "speaker": "A",
+      "text": "That shape matters, because hexagons fit neatly together, so the frames can be linked into a continuous web that's laid over the loose material and pins it in place. Divers then tie small pieces of living coral onto each frame."
+    },
+    {
+      "speaker": "A",
+      "text": "Before the frames go into the water, they're covered in a layer of sand. That helps protect the steel from rusting, and it also gives young corals a rough texture to cling to. The programme has reported some striking results. At some of its sites, living coral covered less than a tenth of the sea floor when the work began, and within about four years it covered more than half."
+    },
+    {
+      "speaker": "A",
+      "text": "A rather more unusual technique is known as mineral accretion. Here, a steel frame on the sea floor has a low-voltage current passed through it. This makes minerals that are dissolved in the seawater, including calcium carbonate, build up on the metal as a hard, rock-like crust, and corals are then attached to it. Supporters say the corals grow faster and cope better with heat, although the evidence for that is still mixed."
+    },
+    {
+      "speaker": "A",
+      "text": "The practical problem is obvious: the system only works while the power is on. Some projects use solar panels on floating platforms, others run cables from the shore, but either way it's hard to keep going at remote sites, and the moment the supply is interrupted, the crust simply stops growing."
+    },
+    {
+      "speaker": "A",
+      "text": "So far, I've talked about structure. But here's the uncomfortable truth: a beautifully rebuilt reef can still be killed by a single marine heatwave. So the last thing I want to look at is the corals themselves. Scientists have noticed that during bleaching events, even on badly affected reefs, a few colonies stay healthy."
+    },
+    {
+      "speaker": "A",
+      "text": "Researchers are now collecting these survivors and breeding from them, crossing the most heat-tolerant parents, much as farmers breed crops that cope with drought. In laboratory trials, the young corals have generally coped with higher temperatures than ordinary ones, though it's too early to say how they'll do out on the reef."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, a kind of insurance policy. Several laboratories now freeze coral sperm in liquid nitrogen, at minus one hundred and ninety-six degrees. Stored like that, it can last for decades, and once it's thawed it can still fertilise eggs. Freezing the eggs themselves has proved much harder. They're relatively large, and they're packed with fat, which makes them very easily damaged by freezing."
+    },
+    {
+      "speaker": "A",
+      "text": "None of these methods is a substitute for tackling the warming of the oceans. But together they can keep reefs, and the variety of corals that live on them, going until conditions improve. Next time, we'll look at how restoration projects measure whether they've succeeded."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Rebuilding damaged coral reefs",
+        "text": "# The structure of a reef\n- Beneath the thin living layer is a rocky framework of [[1]], built up over millennia\n- Corals begin as free-floating [[2]] that need firm ground to attach to\n# Artificial reefs\n- Florida, 1970s: a reef made of discarded vehicle [[3]] failed and these were later swept into healthy reefs\n- Concrete domes: protect small [[4]] from predators\n# Stabilising loose material (Indonesia)\n- Each steel frame is made in the shape of a [[5]], so that the frames lock together\n- A [[6]] coating reduces corrosion and helps corals grip\n# Mineral accretion\n- Frames are wired to a weak [[7]], so that dissolved minerals harden onto them\n- Unsuitable for isolated sites: crust stops forming during any [[8]] cut\n# Heat-tolerant corals\n- Breeding uses colonies that came through episodes of [[9]] unharmed\n# Frozen coral\n- Eggs are hard to store frozen because of their high [[10]] content"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "limestone"
+          ],
+          "explanation": "The living corals are 'only a thin layer on the surface', and 'underneath them is a framework of limestone' laid down over thousands of years. 'Beneath' paraphrases 'underneath' and 'millennia' paraphrases 'thousands of years'; the gap needs the material of the framework.",
+          "evidence": "Underneath them is a framework of limestone, laid down by generation after generation of corals over thousands of years."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "larvae"
+          ],
+          "explanation": "A new coral 'begins life as one of the tiny larvae drifting in the water' and must 'settle on something hard and stable'. 'Free-floating' paraphrases 'drifting' and 'firm ground' paraphrases 'hard and stable'. The notes need a plural ('that need'), so the singular 'larva' does not fit.",
+          "evidence": "Now, a new coral begins life as one of the tiny larvae drifting in the water."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "tyres",
+            "tires"
+          ],
+          "explanation": "Off Florida in the early 1970s, 'roughly two million old car tyres' were dropped on the sea floor; they later broke loose and damaged natural reefs. 'Discarded vehicle' paraphrases 'old car'. 'Ships' come earlier as an example of a success, not a failure.",
+          "evidence": "roughly two million old car tyres were tied together in bundles and dropped onto the sea floor"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "fish"
+          ],
+          "explanation": "Inside the domes, 'small fish find a refuge from anything that might want to eat them'. 'Protect' paraphrases 'find a refuge', and 'predators' paraphrases 'anything that might want to eat them'.",
+          "evidence": "small fish find a refuge from anything that might want to eat them"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "hexagon"
+          ],
+          "explanation": "Every frame 'is a hexagon', and the shape matters 'because hexagons fit neatly together', which the notes paraphrase as 'lock together'.",
+          "evidence": "and every one of them is a hexagon"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "sand"
+          ],
+          "explanation": "The frames are 'covered in a layer of sand', which 'helps protect the steel from rusting' and gives corals 'a rough texture to cling to'. 'Corrosion' paraphrases 'rusting' and 'grip' paraphrases 'cling to'. 'Steel' is what the coating protects, not the coating itself.",
+          "evidence": "they're covered in a layer of sand. That helps protect the steel from rusting"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "current"
+          ],
+          "explanation": "In mineral accretion, the frame 'has a low-voltage current passed through it', which makes dissolved minerals build up as a crust. 'Weak' paraphrases 'low-voltage' and 'harden onto them' paraphrases 'build up on the metal as a hard, rock-like crust'. 'Calcium carbonate' is one of the minerals, not what drives the process.",
+          "evidence": "Here, a steel frame on the sea floor has a low-voltage current passed through it."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "power"
+          ],
+          "explanation": "The system 'only works while the power is on', so the crust stops growing 'the moment the supply is interrupted'. The notes turn this into a 'power cut'. Solar panels and cables are ways of supplying the power, so they do not fit the gap.",
+          "evidence": "the system only works while the power is on"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "bleaching"
+          ],
+          "explanation": "'During bleaching events', a few colonies stay healthy, and researchers breed from these survivors. 'Came through ... unharmed' paraphrases 'stay healthy', and 'episodes of' paraphrases 'events'. A 'marine heatwave' is mentioned just before as what can kill a rebuilt reef, but the colonies that stay healthy are described in terms of bleaching events.",
+          "evidence": "Scientists have noticed that during bleaching events, even on badly affected reefs, a few colonies stay healthy."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "fat"
+          ],
+          "explanation": "Eggs are much harder to freeze than sperm because 'they're packed with fat', which makes them easily damaged. 'High fat content' paraphrases 'packed with fat'. Their size is also mentioned, but it is not something they contain.",
+          "evidence": "They're relatively large, and they're packed with fat, which makes them very easily damaged by freezing."
+        }
+      ]
+    }
+  ]
+}

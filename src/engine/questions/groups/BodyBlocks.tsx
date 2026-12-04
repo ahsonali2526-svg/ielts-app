@@ -128,6 +128,7 @@ function WideTable({ headers, rows, gap }: { headers: string[]; rows: string[][]
   );
 }
 
+/** Steps are lettered, not numbered, so they never clash with question numbers in the gaps. */
 function FlowBody({ steps, gap }: { steps: string[]; gap: RenderGap }) {
   return (
     <ol className="flex flex-col">
@@ -135,10 +136,10 @@ function FlowBody({ steps, gap }: { steps: string[]; gap: RenderGap }) {
         <li key={i} className="flex flex-col items-center">
           <div className="flex w-full items-start gap-3 rounded-2xl border border-line bg-surface px-4 py-2 shadow-[0_1px_2px_rgb(23_26_46/0.04)]">
             <span aria-hidden="true" className="mt-1 grid size-7 shrink-0 place-items-center rounded-full bg-skill-soft font-display text-[0.8125rem] font-extrabold text-skill-ink">
-              {i + 1}
+              {String.fromCharCode(65 + i)}
             </span>
             <p className={cx('min-w-0 flex-1 text-base text-ink', lineHeight(step))}>
-              <span className="sr-only">Step {i + 1}: </span>
+              <span className="sr-only">Step {String.fromCharCode(65 + i)}: </span>
               <Rich text={step} gap={gap} />
             </p>
           </div>

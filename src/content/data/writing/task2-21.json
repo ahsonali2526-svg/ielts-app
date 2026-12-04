@@ -1,0 +1,1197 @@
+{
+  "kind": "writing-task2",
+  "id": "task2-21",
+  "items": [
+    {
+      "id": "t2-health-6",
+      "essayType": "positive-negative",
+      "topic": "health",
+      "title": "Seeing the doctor by video call",
+      "prompt": "In many countries, a growing number of medical appointments now take place by video call or telephone instead of face to face, and some clinics offer a remote consultation as the first option for most patients.\n\nIs this a positive or negative development?",
+      "ideas": [
+        {
+          "heading": "Why it is positive",
+          "points": [
+            "Patients in rural areas, with limited mobility or with inflexible jobs avoid the journey and the wait.",
+            "Many routine matters, such as test results or repeat prescriptions, need no physical examination.",
+            "Handling simple cases remotely frees in-person appointments for patients who need them."
+          ]
+        },
+        {
+          "heading": "Why it is negative",
+          "points": [
+            "A doctor cannot listen to the chest or examine the body through a screen, so serious conditions may be missed.",
+            "Older people and those without reliable internet may find remote care harder, not easier.",
+            "Some patients, especially those with mental health difficulties, find it harder to speak openly to a camera."
+          ]
+        },
+        {
+          "heading": "What would make it work",
+          "points": [
+            "Use remote appointments for routine matters only.",
+            "Guarantee a face-to-face appointment to anyone who asks or whose symptoms call for it."
+          ]
+        }
+      ],
+      "plan": {
+        "position": "Largely positive, because it widens access, but it would become negative if remote care replaced face-to-face appointments entirely.",
+        "paragraphs": [
+          {
+            "label": "Introduction",
+            "notes": "Two quick scenes that show the convenience. State a qualified view: largely positive, harmful if it becomes the only option."
+          },
+          {
+            "label": "Body 1: why it is positive",
+            "notes": "Access for rural, less mobile and busy patients; routine matters need no examination; frees in-person slots and shortens waits."
+          },
+          {
+            "label": "Body 2: the limits",
+            "notes": "No physical examination, so missed diagnoses; excludes some older or offline patients; harder to talk openly on camera."
+          },
+          {
+            "label": "Conclusion",
+            "notes": "A welcome addition if it stays one option: routine matters remotely, face-to-face care guaranteed on request or when symptoms require it."
+          }
+        ]
+      },
+      "modelAnswer": "When a parent can describe a child's rash to a doctor from the kitchen table, or a farmer can renew a prescription without losing half a day's work, it is easy to see why remote consultations have spread so quickly. I regard this as a largely positive development, although it would become a harmful one if a screen replaced the examination room entirely.\n\nThe most obvious gain is access. For people in rural areas, those with limited mobility and anyone who cannot easily leave work, a ten-minute video call removes the journey, the parking fee and the long wait among other sick patients. Many problems, such as reviewing test results, adjusting the dose of a regular medicine or giving advice on a minor infection, do not require a physical examination at all. Handling these remotely also frees face-to-face appointments for patients who genuinely need them, which can shorten waiting times for everyone.\n\nNevertheless, this way of working has clear limits. A doctor on a screen cannot listen to a patient's chest, feel a swollen abdomen or notice the subtle signs that experienced clinicians pick up when someone walks into the room. There is a real danger that a serious condition will be missed because it was described as something minor. Remote care can also exclude the very people who most need help: an elderly man with poor eyesight and no reliable internet connection may find a video appointment harder to manage than a visit to the surgery. Some patients, too, particularly those with mental health difficulties, find it harder to speak openly to a camera.\n\nOn balance, remote consultations are a welcome addition to healthcare, provided that they remain one option among several. Clinics should use them for routine matters while guaranteeing a face-to-face appointment to any patient who asks for one or whose symptoms call for it.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "describe a child's rash to a doctor from the kitchen table",
+          "why": "Opens with a concrete everyday scene instead of a general statement about technology."
+        },
+        {
+          "phrase": "I regard this as a largely positive development, although it would become a harmful one if a screen replaced the examination room entirely",
+          "why": "A clear but qualified answer to 'positive or negative', with the condition that changes the verdict."
+        },
+        {
+          "phrase": "removes the journey, the parking fee and the long wait among other sick patients",
+          "why": "Three specific costs in a list make the benefit of access easy to picture."
+        },
+        {
+          "phrase": "frees face-to-face appointments for patients who genuinely need them",
+          "why": "Shows a less obvious benefit: remote care helps even the patients who still come in person."
+        },
+        {
+          "phrase": "listen to a patient's chest, feel a swollen abdomen or notice the subtle signs",
+          "why": "Precise medical actions explain exactly what a screen cannot do."
+        },
+        {
+          "phrase": "Remote care can also exclude the very people who most need help",
+          "why": "'The very people' adds emphasis and points out an irony in the argument for access."
+        },
+        {
+          "phrase": "provided that they remain one option among several",
+          "why": "The conclusion confirms the judgement and states the condition attached to it."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "remote consultation",
+          "meaning": "A medical appointment held by video call or telephone instead of in person."
+        },
+        {
+          "term": "limited mobility",
+          "meaning": "Difficulty in moving around or travelling, for example because of age, illness or disability."
+        },
+        {
+          "term": "physical examination",
+          "meaning": "A check in which a doctor looks at, touches or listens to a patient's body."
+        },
+        {
+          "term": "clinician",
+          "meaning": "A health professional, such as a doctor or nurse, who treats patients directly."
+        },
+        {
+          "term": "subtle",
+          "meaning": "Small and not obvious, so it is easy to miss."
+        },
+        {
+          "term": "routine matter",
+          "meaning": "An ordinary, regular task that does not need special attention."
+        },
+        {
+          "term": "surgery",
+          "meaning": "In British English, the building where a family doctor sees patients."
+        },
+        {
+          "term": "face to face",
+          "meaning": "In person, with both people in the same place."
+        }
+      ],
+      "pitfalls": [
+        "Writing about technology in medicine in general (robots, online health information) instead of appointments held by video call or telephone.",
+        "Listing benefits and drawbacks without saying whether the development is positive or negative overall.",
+        "Assuming remote care helps everyone and forgetting patients who lack internet access or confidence with video calls."
+      ],
+      "band6": {
+        "band": 6,
+        "text": "Nowadays, many people see their doctor by video call or telephone instead of going to the clinic. Some clinics even give online appointment as the first choice for patients. Personally, I think video appointments help patients more than they harm them, though they are not perfect.\n\nFirstly, online appointments are very convenient for patients. People do not need to travel to the clinic and wait for a long time in the waiting room with other sick people. For example, people who live in villages far from the city can talk to a doctor from their home. This saves a lot of time and also money for transport. Moreover, people who are working can have appointment in their lunch break, so they do not have to leave the office for half a day.\n\nSecondly, it is also good for the doctors and hospitals. Doctors can see more patients in one day because online appointments are usually more shorter. As a result, the waiting time for patients become less.\n\nHowever, there are also some negative points. The doctor cannot check the patient body properly through a camera, so sometimes the doctor can miss a serious problem. In addition, many elderly patients are not familiar with video calls and some of them do not have good internet at home. So for them it is more difficult than before.\n\nIn conclusion, I believe video appointments have more positive than negative effects, because they save time for patients and doctors. However, the technology should be improved in the future.",
+        "comments": {
+          "task": "The position is clear and both sides are covered, but the negative points are only listed, the claim about doctors seeing more patients is not supported, and the final remark about technology is not linked to the judgement.",
+          "coherence": "A logical plan, but the linking is mechanical (Firstly, Secondly, However, In addition) and the third paragraph is too short to develop its idea. Ideas inside paragraphs are added rather than connected.",
+          "lexical": "Vocabulary is adequate for the topic but repetitive ('online appointments', 'patients', 'doctor'), with some unnatural phrasing ('negative points', 'the waiting time for patients become less').",
+          "grammar": "A mix of simple and complex sentences with frequent small errors: missing articles, a double comparative and subject-verb agreement. Meaning stays clear."
+        },
+        "annotations": [
+          {
+            "quote": "give online appointment as the first choice",
+            "type": "weakness",
+            "note": "'Appointment' is countable, so it needs an article, and 'give' is the wrong verb here.",
+            "fix": "offer a remote appointment as the first option"
+          },
+          {
+            "quote": "For example, people who live in villages far from the city can talk to a doctor from their home.",
+            "type": "strength",
+            "note": "A relevant example that shows clearly who gains most from remote appointments."
+          },
+          {
+            "quote": "online appointments are usually more shorter",
+            "type": "weakness",
+            "note": "Double comparative: 'shorter' already means 'more short'.",
+            "fix": "remote appointments are usually shorter"
+          },
+          {
+            "quote": "the waiting time for patients become less",
+            "type": "weakness",
+            "note": "Subject-verb agreement ('time ... becomes') and an unnatural phrase.",
+            "fix": "waiting times for patients fall"
+          },
+          {
+            "quote": "The doctor cannot check the patient body properly through a camera",
+            "type": "weakness",
+            "note": "The possessive is missing and 'check' is vague for what a doctor does.",
+            "fix": "A doctor cannot examine a patient properly through a camera"
+          },
+          {
+            "quote": "However, the technology should be improved in the future.",
+            "type": "weakness",
+            "note": "The conclusion ends on a new, vague idea instead of confirming the judgement and its condition.",
+            "fix": "as long as patients can still see a doctor in person when they need to"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t2-history-5",
+      "essayType": "two-part",
+      "topic": "history",
+      "title": "Tracing family history",
+      "prompt": "In many countries, a growing number of people are researching their family history, using online archives of old records and, in some cases, DNA tests to find out about their ancestors.\n\nWhy are so many people interested in their family history? What can they gain from finding out about it?",
+      "ideas": [
+        {
+          "heading": "Why interest has grown",
+          "points": [
+            "Birth, marriage, census and migration records have been digitised and can be searched from home.",
+            "Genetic testing kits have fallen sharply in price.",
+            "Families scattered by migration or moves between cities have lost touch with their origins.",
+            "Retired people have time and want to record family stories before they disappear."
+          ]
+        },
+        {
+          "heading": "What people gain",
+          "points": [
+            "A stronger sense of identity and of what earlier generations achieved.",
+            "History becomes personal when an ancestor lived through a famous event.",
+            "Contact with distant living relatives.",
+            "Knowledge of illnesses that ran in the family, which can prompt sensible health checks."
+          ]
+        }
+      ],
+      "plan": {
+        "position": "Interest has grown because records are easy to reach and modern life has weakened ties to the past; the gains are identity, a personal link to history and a wider family.",
+        "paragraphs": [
+          {
+            "label": "Introduction",
+            "notes": "Contrast research a generation ago with searching digitised records today. Signal that the rewards go beyond curiosity."
+          },
+          {
+            "label": "Body 1: reasons",
+            "notes": "Practical: digitised records, cheaper genetic tests. Emotional: families separated by moves; retirement gives time to recover stories."
+          },
+          {
+            "label": "Body 2: gains",
+            "notes": "Identity (example of an emigrant ancestor); history made personal; living relatives found; family medical history."
+          },
+          {
+            "label": "Conclusion",
+            "notes": "Sum up both answers in one sentence each."
+          }
+        ]
+      },
+      "modelAnswer": "A generation ago, tracing one's ancestors usually meant weeks in a regional record office, deciphering faded handwriting in old church and civil registers. Today a curious beginner can search millions of digitised census returns from home in a single evening, and this is only one of several reasons why family history has become such a popular pastime. In my view, the rewards go well beyond satisfying curiosity.\n\nThe rise in interest has both practical and emotional causes. On the practical side, archives, libraries and commercial websites have scanned huge collections of birth, marriage and migration records, while genetic testing kits have fallen sharply in price. Emotionally, many people feel cut off from their origins. Families that have moved between countries, or simply between cities, often lose touch with the stories and places their grandparents knew, and retirement gives many older people the time to recover them before those memories disappear.\n\nWhat people gain is, first of all, a stronger sense of who they are. A woman in Toronto who discovers that her great-grandfather left a fishing village in Portugal with almost nothing may see her own family's achievements in a new light. Family research also makes history personal: a war, a famine or the arrival of the railway stops being a chapter in a textbook once a known ancestor is found living through it. In addition, the search frequently brings living relatives together, as distant cousins exchange photographs and letters. There is a practical benefit too, since knowing which illnesses ran in a family can prompt sensible health checks.\n\nTo sum up, family history appeals to people because records are easier to reach than ever and because modern life has loosened their ties to the past. Those who pursue it are often rewarded with a firmer identity, a livelier understanding of history and a wider family.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "deciphering faded handwriting in old church and civil registers",
+          "why": "A precise picture of how research used to be done, which sets up the first reason without stating it bluntly."
+        },
+        {
+          "phrase": "The rise in interest has both practical and emotional causes.",
+          "why": "A topic sentence that organises the whole first body paragraph into two groups of reasons."
+        },
+        {
+          "phrase": "genetic testing kits have fallen sharply in price",
+          "why": "Paraphrases 'DNA tests' from the question and gives a reason rather than just repeating the trend."
+        },
+        {
+          "phrase": "may see her own family's achievements in a new light",
+          "why": "A specific, imagined case shows what 'identity' means in practice."
+        },
+        {
+          "phrase": "stops being a chapter in a textbook once a known ancestor is found living through it",
+          "why": "A memorable contrast that explains how family research makes history personal."
+        },
+        {
+          "phrase": "as distant cousins exchange photographs and letters",
+          "why": "Supports the claim about living relatives with a concrete image."
+        },
+        {
+          "phrase": "modern life has loosened their ties to the past",
+          "why": "The conclusion paraphrases the reasons instead of copying earlier sentences."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "ancestor",
+          "meaning": "A member of your family who lived a long time before you, such as a great-grandparent."
+        },
+        {
+          "term": "digitised",
+          "meaning": "Turned into a digital form, for example by scanning, so it can be stored and searched on a computer."
+        },
+        {
+          "term": "archive",
+          "meaning": "A collection of historical documents or records, or the place where they are kept."
+        },
+        {
+          "term": "decipher",
+          "meaning": "To manage to read or understand something that is difficult to read."
+        },
+        {
+          "term": "pastime",
+          "meaning": "An activity that someone does regularly for enjoyment in their free time."
+        },
+        {
+          "term": "origins",
+          "meaning": "The place, family or background that a person comes from."
+        },
+        {
+          "term": "lose touch with",
+          "meaning": "To stop being in contact with someone or something."
+        },
+        {
+          "term": "distant cousin",
+          "meaning": "A relative who shares an ancestor with you several generations back."
+        }
+      ],
+      "pitfalls": [
+        "Answering only one of the two questions, or giving the second only a sentence or two.",
+        "Writing about history lessons or national history instead of people researching their own families.",
+        "Describing the trend without explaining why it has grown recently."
+      ],
+      "band6": {
+        "band": 6,
+        "text": "In recent years, a lot of people are interested to know about their family history. They use websites and DNA tests to find information about their grandparents and older family members. There are several reasons for this and people can get many benefits from it.\n\nFirstly, the main reason is that it is much easier than before. In the past people had to go to many offices and read old papers, but now everything is on the internet. Also, DNA tests are not expensive now, so many people can buy them. Another reason is that many families moved to other countries or other cities and the young generation do not know where they came from. They want to know about their roots before the old people in the family die.\n\nSecondly, people can gain many things from knowing their family history. The first thing is that they understand their identity better. For example, if someone find out that their grandfather was a farmer in another country, they will feel more connected with that country. Moreover, they can find new relatives who they did not know before and they can make contact with them. This can make the family bigger and stronger.\n\nHowever, some people think that DNA tests are not safe. The companies keep the information about your body and they may share it with other companies. So people must be careful before they send their DNA to a company.\n\nIn conclusion, people are interested in family history because it is easy to research and they want to know their roots. I think it is a good hobby and everyone should try it because it has many benefits.",
+        "comments": {
+          "task": "Both questions are answered, but the second answer is thinner than the first, a whole paragraph on the privacy of DNA tests answers neither question, and the conclusion adds a recommendation the question did not ask for.",
+          "coherence": "The overall order is clear, but linkers are used mechanically (Firstly, Secondly, Moreover, However) and the privacy paragraph interrupts the line of argument just before the conclusion.",
+          "lexical": "Generally appropriate words, but vague and repeated ones ('many things', 'the first thing', 'know') and some unnatural patterns ('interested to know').",
+          "grammar": "Some complex sentences are attempted, with errors in agreement and tense; the errors are noticeable but rarely cause confusion."
+        },
+        "annotations": [
+          {
+            "quote": "a lot of people are interested to know about their family history",
+            "type": "weakness",
+            "note": "'Interested to know' is unnatural here and 'a lot of people' is very informal for an essay.",
+            "fix": "a growing number of people are researching their family history"
+          },
+          {
+            "quote": "In the past people had to go to many offices and read old papers, but now everything is on the internet.",
+            "type": "strength",
+            "note": "A clear past-present contrast that explains the main practical reason, although 'everything' is an overgeneralisation."
+          },
+          {
+            "quote": "if someone find out",
+            "type": "weakness",
+            "note": "Subject-verb agreement: 'someone' takes a singular verb.",
+            "fix": "if someone finds out"
+          },
+          {
+            "quote": "This can make the family bigger and stronger.",
+            "type": "weakness",
+            "note": "Vague: it does not say how contact with new relatives helps.",
+            "fix": "Distant cousins often share photographs and stories that fill gaps in what each side knew."
+          },
+          {
+            "quote": "However, some people think that DNA tests are not safe.",
+            "type": "weakness",
+            "note": "This paragraph discusses privacy, which neither question asks about, so it adds words but no relevant ideas.",
+            "fix": "Use the space for another gain: 'Family research makes history personal, because a war becomes real when you learn that your great-grandmother lived through it.'"
+          },
+          {
+            "quote": "everyone should try it",
+            "type": "weakness",
+            "note": "An overgeneralised recommendation that answers neither question.",
+            "fix": "it can give people a firmer sense of who they are"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t2-housing-6",
+      "essayType": "advantages-disadvantages",
+      "topic": "housing",
+      "title": "Renting a home for life",
+      "prompt": "In some countries, a growing number of people in their thirties and forties are renting their homes long term rather than buying a property, and many expect to rent for the rest of their lives.\n\nDo the advantages of renting a home for life outweigh the disadvantages?",
+      "ideas": [
+        {
+          "heading": "Advantages",
+          "points": [
+            "Tenants can move for a job quickly, while selling a home may take months.",
+            "No large deposit is needed, so savings can be used for a business or training.",
+            "Major repairs are the landlord's responsibility."
+          ]
+        },
+        {
+          "heading": "Disadvantages",
+          "points": [
+            "Rent continues after retirement, when income falls, whereas a mortgage is usually paid off.",
+            "Tenancies can be ended or rents raised, forcing families to move.",
+            "Tenants may need permission for small changes, such as painting or keeping a pet."
+          ]
+        },
+        {
+          "heading": "What could change the balance",
+          "points": [
+            "Stronger legal protection for tenants, such as longer contracts and limits on rent rises.",
+            "Renting suits stages of life when mobility matters most."
+          ]
+        }
+      ],
+      "plan": {
+        "position": "For most households the disadvantages outweigh the advantages, mainly because of the cost of renting in old age and the lack of security.",
+        "paragraphs": [
+          {
+            "label": "Introduction",
+            "notes": "Many adults now expect to rent for decades. Renting brings freedoms, but the long-term drawbacks are greater, especially in later life."
+          },
+          {
+            "label": "Body 1: advantages",
+            "notes": "Flexibility to move for work; no deposit, so savings stay free; repairs paid by the landlord."
+          },
+          {
+            "label": "Body 2: disadvantages",
+            "notes": "Rent never stops (compare a buyer at 35 with a lifelong tenant at retirement); insecurity and forced moves; little freedom to make a home your own."
+          },
+          {
+            "label": "Conclusion",
+            "notes": "Suits mobile stages of life, not a permanent arrangement; disadvantages outweigh unless tenants get stronger protection."
+          }
+        ]
+      },
+      "modelAnswer": "In several countries, the age at which people buy their first home has risen steadily, and many adults now expect to rent for decades, perhaps for ever. Renting certainly brings real freedoms, but I believe that for most households the long-term drawbacks outweigh them, chiefly because of what happens in later life.\n\nThe case for renting rests on flexibility and lower risk. A tenant can move to another city for a better job with a month or two of notice, whereas a homeowner may need half a year to sell. Renters also avoid the large deposit that a mortgage requires, so savings that would otherwise be tied up in bricks and mortar can be used to start a business or retrain. In addition, when the boiler breaks or the roof leaks, the bill goes to the landlord rather than to the occupant.\n\nAgainst these benefits, however, stand some serious weaknesses. The most important is that rent never stops. A couple who buy at thirty-five will usually have paid off their loan by retirement and can live on a modest pension, whereas lifelong tenants must continue to find a large monthly sum just as their income falls. Security is a second concern. In many places a landlord can end a tenancy or raise the rent sharply, which may force a family to move away from their children's school or from elderly parents who depend on them. Finally, renters rarely feel free to make a home their own: something as simple as painting a bedroom or keeping a dog may require permission.\n\nOverall, renting suits people at stages of life when mobility matters most, but as a permanent arrangement it leaves households exposed in old age and uncertain throughout. Unless governments give tenants far stronger protection, the disadvantages of renting for life outweigh its advantages.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "chiefly because of what happens in later life",
+          "why": "Gives the main reason for the judgement in the introduction, so the reader knows where the essay is going."
+        },
+        {
+          "phrase": "The case for renting rests on flexibility and lower risk.",
+          "why": "A concise topic sentence that groups all the advantages under two headings."
+        },
+        {
+          "phrase": "tied up in bricks and mortar",
+          "why": "A natural idiom for money invested in property, used accurately."
+        },
+        {
+          "phrase": "the bill goes to the landlord rather than to the occupant",
+          "why": "A clear, specific statement of who pays, instead of a vague 'renting is cheaper'."
+        },
+        {
+          "phrase": "The most important is that rent never stops.",
+          "why": "A short, punchy sentence that signals the writer's strongest argument."
+        },
+        {
+          "phrase": "whereas lifelong tenants must continue to find a large monthly sum just as their income falls",
+          "why": "A direct comparison with buyers that explains why retirement is the turning point."
+        },
+        {
+          "phrase": "leaves households exposed in old age and uncertain throughout",
+          "why": "The conclusion sums up the two main disadvantages in a balanced, memorable phrase."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "tenant",
+          "meaning": "A person who pays rent to live in a property owned by someone else."
+        },
+        {
+          "term": "landlord",
+          "meaning": "A person or company that owns a property and rents it to others."
+        },
+        {
+          "term": "deposit",
+          "meaning": "A large first payment towards buying a home, with the rest borrowed as a mortgage."
+        },
+        {
+          "term": "mortgage",
+          "meaning": "A loan from a bank that is used to buy a home and paid back over many years."
+        },
+        {
+          "term": "tenancy",
+          "meaning": "The agreement under which someone rents a property, or the period it lasts."
+        },
+        {
+          "term": "bricks and mortar",
+          "meaning": "Buildings or property, especially when thought of as an investment."
+        },
+        {
+          "term": "pay off",
+          "meaning": "To finish paying all the money that you owe on a loan."
+        },
+        {
+          "term": "exposed",
+          "meaning": "Unprotected and likely to be harmed, for example by sudden costs."
+        }
+      ],
+      "pitfalls": [
+        "Discussing renting by students or young adults in general instead of renting for the whole of one's life.",
+        "Listing points for and against without stating which side outweighs the other.",
+        "Considering only money and ignoring security and the freedom to make a home your own."
+      ],
+      "band6": {
+        "band": 6,
+        "text": "These days, many people in their thirties and forties do not buy a house and they continue to rent for a long time. This situation has some advantages and disadvantages, and in my opinion the disadvantages are bigger than the advantages.\n\nOn the one hand, renting a house has some advantages. Firstly, renting is more flexible than buying. If people find a new job in another city, they can move easily because they only need to tell to the landlord. Secondly, people do not need to save a big amount of money for a deposit, so they can use their money for other things like travelling or education. Moreover, if something in the house is broken, the landlord must repair it, so tenants do not pay for repairs.\n\nOn the other hand, there are many disadvantages of renting for long time. The main problem is money. People who rent must pay rent every month for all their life, even when they are old and they are not working. This is very difficult for old people because their pension is usually small. In addition, renters do not have security, the landlord can ask them to leave the house at any time. For example, in my country many families have to move every few years and the children have to change their school.\n\nAlso, renters cannot change the house as they like.\n\nIn conclusion, renting has advantages like flexibility, but the disadvantages are more serious, especially for old people. So I think buying a house is better if people can afford it.",
+        "comments": {
+          "task": "The question is answered with a clear judgement and relevant points on both sides, but the third disadvantage is only mentioned, and the final sentence drifts towards a general comparison of renting and buying.",
+          "coherence": "Paragraphs follow a clear plan, but every point is introduced with a stock linker (Firstly, Secondly, Moreover, In addition, Also), and one paragraph is a single sentence.",
+          "lexical": "Topic words such as 'deposit', 'landlord' and 'tenants' are used correctly, but 'rent', 'house' and 'money' repeat often, and some phrases are unnatural ('a big amount of money', 'tell to').",
+          "grammar": "A fair range of sentence types, with errors in articles and prepositions and a comma splice. These slips are noticeable but do not block meaning."
+        },
+        "annotations": [
+          {
+            "quote": "they only need to tell to the landlord",
+            "type": "weakness",
+            "note": "'Tell' takes a direct object without 'to', and the precise idea is giving notice.",
+            "fix": "they only need to give the landlord notice"
+          },
+          {
+            "quote": "renting for long time",
+            "type": "weakness",
+            "note": "'For long time' is missing its article ('for a long time'), and 'long term' is the more precise phrase here.",
+            "fix": "renting long term"
+          },
+          {
+            "quote": "This is very difficult for old people because their pension is usually small.",
+            "type": "strength",
+            "note": "A clear reason that supports the most important disadvantage."
+          },
+          {
+            "quote": "renters do not have security, the landlord can ask them",
+            "type": "weakness",
+            "note": "Comma splice: two full sentences joined only by a comma.",
+            "fix": "renters have little security, because the landlord can ask them"
+          },
+          {
+            "quote": "Also, renters cannot change the house as they like.",
+            "type": "weakness",
+            "note": "A one-sentence paragraph with no explanation or example.",
+            "fix": "Add it to the previous paragraph with an example: 'Even painting a bedroom may need the landlord's permission.'"
+          },
+          {
+            "quote": "So I think buying a house is better if people can afford it.",
+            "type": "weakness",
+            "note": "The last line moves away from the question about renting for life and weakens the judgement.",
+            "fix": "So the disadvantages of renting for life outweigh its advantages."
+          }
+        ]
+      }
+    },
+    {
+      "id": "t2-language-5",
+      "essayType": "advantages-disadvantages",
+      "topic": "language",
+      "title": "Foreign languages from the age of five",
+      "prompt": "In a number of countries, children now begin learning a foreign language in their first year of primary school, at the age of five or six, instead of waiting until they are eleven or twelve.\n\nDo the advantages of this change outweigh the disadvantages?",
+      "ideas": [
+        {
+          "heading": "Advantages",
+          "points": [
+            "Young children are rarely embarrassed to make mistakes and imitate new sounds easily.",
+            "Songs and games make the language feel like a normal part of school, which builds confidence.",
+            "More years of study make a useful level by the end of school more likely."
+          ]
+        },
+        {
+          "heading": "Disadvantages",
+          "points": [
+            "Many primary teachers are not language specialists and may pass on errors.",
+            "Lesson time has to be taken from reading, writing or arithmetic.",
+            "Older beginners often catch up quickly, so the head start may be small."
+          ]
+        },
+        {
+          "heading": "Conditions for success",
+          "points": [
+            "Trained language teachers in primary schools.",
+            "Short, playful, mainly spoken lessons for the youngest pupils."
+          ]
+        }
+      ],
+      "plan": {
+        "position": "The advantages outweigh the disadvantages, because the problems are practical and can be solved by teaching young children well.",
+        "paragraphs": [
+          {
+            "label": "Introduction",
+            "notes": "Many adults wish they had started earlier; systems now start at five or six. Advantages outweigh, but depend on teaching."
+          },
+          {
+            "label": "Body 1: advantages",
+            "notes": "Attitude: no fear of mistakes, sounds learnt through songs; language seen as normal; more years of study in total."
+          },
+          {
+            "label": "Body 2: disadvantages",
+            "notes": "Non-specialist teachers and errors; time taken from literacy and arithmetic; older learners catch up, so the head start may be small."
+          },
+          {
+            "label": "Conclusion",
+            "notes": "Problems are reasons to teach well, not to wait; with trained teachers and playful oral lessons, the gains outweigh the costs."
+          }
+        ]
+      },
+      "modelAnswer": "Ask adults who learnt a foreign language only at secondary school, and many will say they wish they had started earlier. A growing number of education systems have acted on this feeling by introducing a second language in the first year of primary school. In my view, the advantages of this earlier start outweigh its drawbacks, although the benefits depend heavily on how the lessons are taught.\n\nThe strongest argument in favour concerns attitude rather than grammar. Five-year-olds are rarely embarrassed to make mistakes, and they will happily repeat unfamiliar sounds through songs, rhymes and games, which often gives them a clearer accent than beginners of twelve. Children who meet another language this early also come to see it as a normal part of school life rather than a difficult new subject, and this confidence frequently lasts into adolescence. In addition, an early start means more years of study in total, so pupils can reach a useful level by the time they leave school without the subject being crammed into a few teenage years.\n\nThe drawbacks are mostly practical. Many primary teachers are not language specialists, and a teacher with an uncertain accent may pass on errors that are hard to correct later. Classroom time is limited too: an hour a week spent on vocabulary games must be taken from reading, writing or arithmetic, and children who are still learning to read in their first language may find the extra load confusing. Older learners, who can understand grammar rules and use a dictionary, often catch up quickly, which suggests that the head start can be smaller than parents expect.\n\nThese problems, however, are reasons to teach young children well, not to wait. If schools employ trained language teachers and keep early lessons playful and mainly spoken, the gains in confidence, pronunciation and long-term progress still outweigh the costs.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "many will say they wish they had started earlier",
+          "why": "Opens with a common experience that explains why the change appeals, instead of repeating the question."
+        },
+        {
+          "phrase": "In my view, the advantages of this earlier start outweigh its drawbacks",
+          "why": "Answers the question directly in the introduction, with a condition added straight after."
+        },
+        {
+          "phrase": "The strongest argument in favour concerns attitude rather than grammar.",
+          "why": "A clear topic sentence that makes an interesting distinction before explaining it."
+        },
+        {
+          "phrase": "without the subject being crammed into a few teenage years",
+          "why": "Explains the benefit of more years of study with a precise verb, 'crammed'."
+        },
+        {
+          "phrase": "an hour a week spent on vocabulary games must be taken from reading, writing or arithmetic",
+          "why": "Shows the real cost of the change in concrete terms."
+        },
+        {
+          "phrase": "the head start can be smaller than parents expect",
+          "why": "Admits a fair point against the writer's view, which makes the argument more balanced."
+        },
+        {
+          "phrase": "These problems, however, are reasons to teach young children well, not to wait.",
+          "why": "A short, memorable sentence that turns the disadvantages into support for the writer's position."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "head start",
+          "meaning": "An advantage that someone has because they began something earlier than others."
+        },
+        {
+          "term": "specialist",
+          "meaning": "A person with a high level of training and knowledge in one subject."
+        },
+        {
+          "term": "cram",
+          "meaning": "To try to learn or fit a great deal into a short period of time."
+        },
+        {
+          "term": "adolescence",
+          "meaning": "The period of life between childhood and adulthood."
+        },
+        {
+          "term": "arithmetic",
+          "meaning": "Basic calculation with numbers, such as adding and multiplying."
+        },
+        {
+          "term": "pronunciation",
+          "meaning": "The way in which the sounds of a word or language are spoken."
+        },
+        {
+          "term": "load",
+          "meaning": "The amount of work that a person has to deal with."
+        },
+        {
+          "term": "playful",
+          "meaning": "Light-hearted and fun, often involving games."
+        }
+      ],
+      "pitfalls": [
+        "Arguing about whether learning a foreign language is useful in general, instead of about starting it at five or six.",
+        "Ignoring what young pupils might lose, such as time for reading, writing and arithmetic.",
+        "Ending by listing both sides again without saying which outweighs the other."
+      ],
+      "band6": {
+        "band": 6,
+        "text": "In some countries, children start to learn a foreign language when they are five or six years old, in the first year of primary school. In the past they started at secondary school. I think this change has more advantages for children.\n\nFirstly, young children can learn languages more easily than older people. Their brain is like a sponge and they can copy the sounds very well, so their pronunciation will be better than students who start later. For example, my younger cousin started English at six and now has a very good accent. Also, small children are not shy to make mistakes, so they enjoy the lessons with songs and games.\n\nSecondly, if children start early, they will study the language for more years. As a result, when they finish school they can speak it fluently and this will help them to find a good job or study in another country in the future.\n\nHowever, there are some disadvantages. Some primary teachers cannot speak the foreign language very well, so children may learn wrong pronunciation from them. Moreover, young children need to learn reading and writing in their own language first, and two languages in the same time can be confusing for them. Also, there is not much time in the school day for another subject.\n\nIn conclusion, starting a foreign language early has advantages and disadvantages. Children can get better pronunciation and more years of study, but there can be problems with teachers and with time in the school day. Both sides have important points to think about.",
+        "comments": {
+          "task": "Relevant points on both sides, but the question asks which side outweighs the other, and the conclusion only lists both sides again without a judgement, so the view given briefly in the introduction is never confirmed.",
+          "coherence": "Clear paragraphs with one main idea each, but the linking is mechanical (Firstly, Secondly, However, Moreover, Also) and the conclusion repeats earlier points instead of drawing them together into a verdict.",
+          "lexical": "Some suitable topic words ('pronunciation', 'fluently'), but frequent repetition of 'children' and 'language', a memorised image ('like a sponge') and some unnatural phrases ('not shy to make mistakes').",
+          "grammar": "Mostly accurate simple and complex sentences, with errors in comparisons and prepositions that do not block meaning."
+        },
+        "annotations": [
+          {
+            "quote": "Their brain is like a sponge",
+            "type": "weakness",
+            "note": "A memorised image that is informal and vague for an academic essay.",
+            "fix": "Young children imitate new sounds easily"
+          },
+          {
+            "quote": "their pronunciation will be better than students who start later",
+            "type": "weakness",
+            "note": "Faulty comparison: pronunciation is compared with students instead of with their pronunciation.",
+            "fix": "their pronunciation will be better than that of students who start later"
+          },
+          {
+            "quote": "small children are not shy to make mistakes",
+            "type": "weakness",
+            "note": "'Shy' does not take 'to' in this meaning.",
+            "fix": "small children are not afraid of making mistakes"
+          },
+          {
+            "quote": "Some primary teachers cannot speak the foreign language very well, so children may learn wrong pronunciation from them.",
+            "type": "strength",
+            "note": "A relevant disadvantage with a clear cause and effect."
+          },
+          {
+            "quote": "two languages in the same time",
+            "type": "weakness",
+            "note": "Wrong preposition in a fixed phrase.",
+            "fix": "two languages at the same time"
+          },
+          {
+            "quote": "Both sides have important points to think about.",
+            "type": "weakness",
+            "note": "The conclusion ends without saying which side is stronger, which is exactly what the question asks.",
+            "fix": "On balance, the advantages outweigh the disadvantages, provided that primary teachers are well trained."
+          }
+        ]
+      }
+    },
+    {
+      "id": "t2-lifestyle-5",
+      "essayType": "problem-solution",
+      "topic": "lifestyle",
+      "title": "Not getting enough sleep",
+      "prompt": "Surveys in many countries suggest that a large proportion of adults regularly sleep less than they need, often because of long working hours, late-night use of phones and other screens, and busy social lives.\n\nWhat problems does a lack of sleep cause, and what can be done to help people sleep more?",
+      "ideas": [
+        {
+          "heading": "Problems",
+          "points": [
+            "Long-term lack of sleep is linked to weight gain and poorer health.",
+            "Tired people concentrate less and react more slowly, which is dangerous in jobs such as driving or nursing.",
+            "Exhausted staff make more errors and become irritable with colleagues."
+          ]
+        },
+        {
+          "heading": "Solutions for individuals",
+          "points": [
+            "Keep phones out of the bedroom and protect the last hour before bed.",
+            "Go to sleep at a regular time, including at weekends."
+          ]
+        },
+        {
+          "heading": "Solutions for employers and health services",
+          "points": [
+            "Plan shifts with enough rest between them.",
+            "Limit work messages outside working hours.",
+            "Doctors could ask about sleep routinely and give practical advice."
+          ]
+        }
+      ],
+      "plan": {
+        "position": "Lack of sleep harms health, safety and work; personal habits help, but employers must change most.",
+        "paragraphs": [
+          {
+            "label": "Introduction",
+            "notes": "Sleep is the first thing sacrificed; effects build up. Solutions need individuals and employers."
+          },
+          {
+            "label": "Body 1: problems",
+            "notes": "Health (weight, illness); concentration and safety (driver and nurse examples); errors and tempers at work."
+          },
+          {
+            "label": "Body 2: solutions",
+            "notes": "Tackle the causes: phones out of the bedroom, regular bedtime; shift rotas and late messages; rules on emails; doctors ask about sleep."
+          },
+          {
+            "label": "Conclusion",
+            "notes": "Sum up the harm; lasting change depends on workplaces no longer rewarding tiredness."
+          }
+        ]
+      },
+      "modelAnswer": "Sleep is often the first thing to be sacrificed when a day becomes crowded, and for many adults the sacrifice has become a habit. Losing an hour a night may seem harmless, but the effects build up quietly, both for individuals and for the people around them. Fortunately, a combination of personal changes and wiser policies by employers could ease the problem considerably.\n\nThe consequences begin with health and safety. Adults who are short of sleep over long periods are more likely to put on weight and to fall ill, partly because tiredness pushes people towards sugary snacks and away from exercise. Their concentration also suffers. A delivery driver who has slept for five hours is slower to react when a child steps off the pavement, and a nurse at the end of a long shift is more likely to misread a dosage. At work more generally, exhausted staff make more errors and lose their temper more easily, which damages both productivity and relationships with colleagues.\n\nSolutions need to tackle the causes rather than simply urging people to rest. Individuals can protect the hour before bed by charging their phones outside the bedroom and keeping a regular time to switch off the lights, even at weekends. Employers have a larger role than they often admit: rotas that leave too little time between shifts, or managers who send messages late at night and expect an answer, make healthy sleep almost impossible. Some organisations have already introduced rules that limit emails outside working hours, and these deserve to be copied. Health services, too, could treat sleep as seriously as diet, asking patients about it routinely and offering practical guidance.\n\nIn short, a lack of sleep harms people's health, their safety and their performance at work. Better personal habits help, but the most lasting improvement will come when workplaces stop treating tiredness as a sign of dedication.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "the first thing to be sacrificed when a day becomes crowded",
+          "why": "An original way to introduce the topic without copying the question's list of causes."
+        },
+        {
+          "phrase": "the effects build up quietly",
+          "why": "Suggests why the problem is underestimated, which prepares the reader for the problems paragraph."
+        },
+        {
+          "phrase": "is slower to react when a child steps off the pavement",
+          "why": "A specific, vivid example turns 'poor concentration' into a clear safety risk."
+        },
+        {
+          "phrase": "Solutions need to tackle the causes rather than simply urging people to rest.",
+          "why": "A topic sentence that links the solutions to the causes named in the question."
+        },
+        {
+          "phrase": "charging their phones outside the bedroom",
+          "why": "A concrete, practical step rather than a vague 'use phones less'."
+        },
+        {
+          "phrase": "Employers have a larger role than they often admit",
+          "why": "Signals the writer's main argument and moves the responsibility beyond individuals."
+        },
+        {
+          "phrase": "stop treating tiredness as a sign of dedication",
+          "why": "A thoughtful final line that names the attitude behind the problem."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "sacrifice",
+          "meaning": "To give up something valuable in order to have time or money for something else."
+        },
+        {
+          "term": "short of sleep",
+          "meaning": "Not having had as much sleep as you need."
+        },
+        {
+          "term": "concentration",
+          "meaning": "The ability to keep your attention on one task."
+        },
+        {
+          "term": "dosage",
+          "meaning": "The amount of a medicine that should be taken at one time."
+        },
+        {
+          "term": "lose your temper",
+          "meaning": "To suddenly become angry."
+        },
+        {
+          "term": "productivity",
+          "meaning": "The amount of work that a person or business produces in a given time."
+        },
+        {
+          "term": "rota",
+          "meaning": "A list showing when each person in a team has to work."
+        },
+        {
+          "term": "dedication",
+          "meaning": "Great commitment to a job or purpose."
+        }
+      ],
+      "pitfalls": [
+        "Describing the problems in detail but offering only one vague solution, such as 'people should sleep more'.",
+        "Suggesting solutions that do not match the causes given in the question, for example sleeping pills.",
+        "Placing all the responsibility on individuals and ignoring the role of working hours and employers."
+      ],
+      "band6": {
+        "band": 6,
+        "text": "Nowadays, many people do not sleep enough because they work long hours and use their phones until late at night. In this essay I am going to explain what problems it causes and suggest some possible solutions for it.\n\nNot having enough sleep causes many problems. Firstly, it is bad for people's health. When people are tired, they eat more unhealthy food and they do not do exercise, so they can become fat and get sick easily. Secondly, tired people cannot concentrate on their work. For example, if a driver did not sleep well, they can have an accident on the road. This is very dangerous for them and also for other people. Moreover, tired workers make many mistakes and they become angry quickly with their colleagues.\n\nThere are some solutions to this problem. The first solution is that people should not use their phones before they go to sleep. They should put the phone in another room and read a book instead. The second solution is that people should go to bed in the same time every day. Also, the companies should not give too much work to their employees, so they can finish their work on time and go home early. Another solution is that people can take sleeping pills if they cannot sleep, because it is quick and easy.\n\nIn conclusion, lack of sleep is a serious problem which affect people's health and work. People should change their habits and companies should also help them. If we do this, people will sleep better and be more healthy.",
+        "comments": {
+          "task": "Both parts of the question are covered with relevant ideas, but the solutions are listed rather than developed, and the sleeping pill idea does not tackle any of the causes named in the question.",
+          "coherence": "A clear structure, but the introduction relies on a memorised sentence, the solutions are listed mechanically ('The first solution', 'The second solution', 'Also', 'Another solution').",
+          "lexical": "Everyday vocabulary that conveys the ideas, with repetition of 'sleep', 'people' and 'work' and some informal or imprecise choices ('become fat', 'get sick').",
+          "grammar": "Simple and complex sentences with errors in tense, prepositions and agreement; the meaning is always clear."
+        },
+        "annotations": [
+          {
+            "quote": "In this essay I am going to explain what problems it causes and suggest some possible solutions for it.",
+            "type": "weakness",
+            "note": "A memorised sentence that only repeats the task and tells the reader nothing about the writer's ideas.",
+            "fix": "This harms health and safety, but changes by individuals and employers could help."
+          },
+          {
+            "quote": "they can become fat",
+            "type": "weakness",
+            "note": "Too informal and blunt for an academic essay.",
+            "fix": "they are more likely to put on weight"
+          },
+          {
+            "quote": "They should put the phone in another room and read a book instead.",
+            "type": "strength",
+            "note": "A concrete, practical solution that matches one of the causes in the question."
+          },
+          {
+            "quote": "go to bed in the same time every day",
+            "type": "weakness",
+            "note": "Wrong preposition with a time expression.",
+            "fix": "go to bed at the same time every day"
+          },
+          {
+            "quote": "people can take sleeping pills if they cannot sleep, because it is quick and easy",
+            "type": "weakness",
+            "note": "This solution ignores the causes in the question (long hours, screens, busy social lives) and is not a safe everyday answer.",
+            "fix": "employers can stop sending work messages late at night, so that staff can switch off before bed"
+          },
+          {
+            "quote": "a serious problem which affect people's health",
+            "type": "weakness",
+            "note": "Subject-verb agreement in a relative clause.",
+            "fix": "a serious problem which affects people's health"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t2-media-6",
+      "essayType": "two-part",
+      "topic": "media",
+      "title": "The popularity of reality television",
+      "prompt": "Reality television programmes, in which members of the public compete against each other or are filmed going about their daily lives, attract very large audiences in many countries.\n\nWhy are these programmes so popular? What effects do they have on the people who watch them?",
+      "ideas": [
+        {
+          "heading": "Reasons for their popularity",
+          "points": [
+            "Participants are ordinary people, so viewers imagine themselves in the same situation.",
+            "Nobody knows the outcome, which creates genuine suspense.",
+            "Popular series give friends and colleagues something to talk about together."
+          ]
+        },
+        {
+          "heading": "Positive effects on viewers",
+          "points": [
+            "Programmes based on skills such as cooking or gardening encourage viewers to try them.",
+            "Some formats introduce viewers to people from different backgrounds."
+          ]
+        },
+        {
+          "heading": "Negative effects on viewers",
+          "points": [
+            "Heavily edited conflict may make humiliating others seem like normal entertainment.",
+            "Unusually attractive participants and expensive homes can make viewers dissatisfied with their own lives."
+          ]
+        }
+      ],
+      "plan": {
+        "position": "They are popular because they feel real, unpredictable and sociable; their effects depend on the format, with skill-based shows doing good and conflict-based shows doing harm.",
+        "paragraphs": [
+          {
+            "label": "Introduction",
+            "notes": "Three quick examples of formats. Popularity is easy to explain; effects are mixed."
+          },
+          {
+            "label": "Body 1: why they are popular",
+            "notes": "Recognition (ordinary participants); suspense; shared conversation at work and online."
+          },
+          {
+            "label": "Body 2: effects on viewers",
+            "notes": "Positive: skills shows inspire hobbies, wider social contact. Negative: staged conflict normalises humiliation; unrealistic expectations of looks and homes."
+          },
+          {
+            "label": "Conclusion",
+            "notes": "One sentence on popularity; influence depends on format."
+          }
+        ]
+      },
+      "modelAnswer": "Whether contestants are baking against the clock, renovating a crumbling house or surviving a month on a remote island, reality programmes now fill a large share of evening schedules. Their appeal is not hard to explain, and while some of their effects on viewers are harmless or even positive, others deserve more concern than they usually receive.\n\nMuch of the attraction lies in recognition. Unlike actors, the participants are ordinary people with ordinary accents, jobs and worries, so viewers can easily imagine themselves in the same situation and judge how they would cope. The format also offers genuine suspense, because nobody, including the producers, knows exactly who will win or who will lose their nerve. Finally, these shows give people something to talk about. When a series reaches its final week, colleagues and friends discuss it at lunch and online, which turns watching into a shared social experience.\n\nThe effects on audiences are mixed. On the positive side, programmes built around a skill, such as cooking, sewing or gardening, have encouraged many viewers to try those activities themselves, and some formats introduce audiences to people from backgrounds they would rarely meet. However, many shows are heavily edited to create conflict, and a steady diet of staged arguments may teach young viewers that humiliating others is acceptable entertainment. There is also a quieter effect on expectations: makeover and lifestyle programmes often present unusually attractive participants and expensive homes as normal, which can leave viewers dissatisfied with their own appearance and surroundings.\n\nIn conclusion, reality television is popular because it feels real, unpredictable and sociable. Its influence depends heavily on the format: shows that celebrate skill and effort can inspire viewers, whereas those that reward cruelty or perfection are more likely to distort their sense of what is normal.",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "baking against the clock, renovating a crumbling house or surviving a month on a remote island",
+          "why": "Three varied examples show the range of the genre and avoid repeating the question's definition."
+        },
+        {
+          "phrase": "Much of the attraction lies in recognition.",
+          "why": "A short topic sentence that names the first reason in one precise word."
+        },
+        {
+          "phrase": "who will lose their nerve",
+          "why": "A natural idiom that adds a second kind of suspense beyond simply winning or losing."
+        },
+        {
+          "phrase": "turns watching into a shared social experience",
+          "why": "Explains why talking about a programme matters, rather than just stating that people discuss it."
+        },
+        {
+          "phrase": "a steady diet of staged arguments",
+          "why": "A metaphor for regular viewing that makes the harmful effect easy to grasp."
+        },
+        {
+          "phrase": "There is also a quieter effect on expectations",
+          "why": "Introduces a less obvious effect, which shows depth of thought."
+        },
+        {
+          "phrase": "shows that celebrate skill and effort can inspire viewers, whereas those that reward cruelty or perfection",
+          "why": "The conclusion balances the effects with a clear contrast instead of a vague 'good and bad'."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "contestant",
+          "meaning": "A person who takes part in a competition."
+        },
+        {
+          "term": "format",
+          "meaning": "The general plan and style of a television programme."
+        },
+        {
+          "term": "suspense",
+          "meaning": "The feeling of excitement or worry while waiting to find out what will happen."
+        },
+        {
+          "term": "lose your nerve",
+          "meaning": "To suddenly become too frightened to do something."
+        },
+        {
+          "term": "staged",
+          "meaning": "Arranged in advance to look real or natural when it is not."
+        },
+        {
+          "term": "humiliate",
+          "meaning": "To make someone feel ashamed or stupid, especially in front of others."
+        },
+        {
+          "term": "makeover",
+          "meaning": "A complete change in someone's appearance or in the look of a room or house."
+        },
+        {
+          "term": "distort",
+          "meaning": "To change something so that it is no longer true or accurate."
+        }
+      ],
+      "pitfalls": [
+        "Answering only why the programmes are popular and giving the effects a single sentence.",
+        "Writing about the effects on the participants instead of on the people who watch.",
+        "Discussing television or social media in general rather than reality programmes."
+      ],
+      "band6": {
+        "band": 6,
+        "text": "Reality TV shows are very popular in many countries today. In these shows, normal people compete with each other or the camera follows them in their daily life. There are several reasons why people like these programmes, and they have both good and bad effects on viewers.\n\nFirstly, people like reality shows because the people in them are normal like them. Viewers can imagine that they are in the show and think what they would do. Also, reality shows are exciting because nobody knows who will win at the end. For example, in cooking competitions people want to see which person will win every week, so they continue watching the show.\n\nSecondly, these programmes have some effects on the viewers. The good effect is that people can learn new skills. For instance, after watching a cooking show, many people try to cook new dishes at home. However, there are also bad effects. Some shows have a lot of fighting and arguing between the participants, and young people may think that this behaviour is normal and they copy it. In addition, many people waste a lot of time to watch these shows instead of doing something useful like reading or exercise. Also, all the people in these shows are beautiful and rich, so every viewer feels bad about their own life.\n\nIn conclusion, reality shows are popular because they are about normal people and they are exciting. They have good and bad effects, but in my opinion the bad effects are more than the good effects.",
+        "comments": {
+          "task": "Both questions are addressed with relevant ideas, but most points are stated rather than explained, and the final opinion is not prepared for by the essay.",
+          "coherence": "The two questions are answered in order, which helps, but linkers are mechanical (Firstly, Secondly, However, In addition, Also) and the effects paragraph piles up four ideas without developing any of them.",
+          "lexical": "Adequate everyday vocabulary with frequent repetition ('people', 'normal', 'shows', 'good and bad effects') and few precise topic words.",
+          "grammar": "Generally accurate simple and compound sentences with a limited range of complex structures and a few slips with verb patterns and prepositions."
+        },
+        "annotations": [
+          {
+            "quote": "the people in them are normal like them",
+            "type": "weakness",
+            "note": "Repetitive and vague: 'people' and 'them' are each used twice in a short phrase.",
+            "fix": "the participants are ordinary people whose lives viewers recognise"
+          },
+          {
+            "quote": "For instance, after watching a cooking show, many people try to cook new dishes at home.",
+            "type": "strength",
+            "note": "A relevant example that supports a positive effect clearly."
+          },
+          {
+            "quote": "waste a lot of time to watch these shows",
+            "type": "weakness",
+            "note": "'Waste time' is followed by an -ing form, not 'to'.",
+            "fix": "waste a lot of time watching these shows"
+          },
+          {
+            "quote": "think what they would do",
+            "type": "weakness",
+            "note": "'Think' needs 'about' before a question word used as an object.",
+            "fix": "think about what they would do"
+          },
+          {
+            "quote": "all the people in these shows are beautiful and rich, so every viewer feels bad about their own life",
+            "type": "weakness",
+            "note": "An overgeneralisation ('all', 'every') that weakens a good point.",
+            "fix": "makeover shows often present unusually attractive people and expensive homes as normal, so some viewers feel dissatisfied with their own lives"
+          },
+          {
+            "quote": "the bad effects are more than the good effects",
+            "type": "weakness",
+            "note": "An unprepared judgement in unnatural English.",
+            "fix": "the harmful effects are more serious than the benefits"
+          }
+        ]
+      }
+    },
+    {
+      "id": "t2-nature-5",
+      "essayType": "positive-negative",
+      "topic": "nature",
+      "title": "Feeding wild animals in towns",
+      "prompt": "In many towns and cities, it has become increasingly common for people to feed wild animals, for example by putting out seed for garden birds, throwing bread to ducks in parks or leaving food out for foxes and other mammals.\n\nIs this a positive or negative development?",
+      "ideas": [
+        {
+          "heading": "Positive",
+          "points": [
+            "Seed and fat put out in a hard winter can help small birds survive.",
+            "Feeding brings people, especially children, into daily contact with wildlife.",
+            "People who watch wild animals closely are more likely to want to protect them."
+          ]
+        },
+        {
+          "heading": "Negative",
+          "points": [
+            "Much of the food is unsuitable: bread gives ducks little nutrition and leftovers pollute ponds and attract rats.",
+            "Crowded, dirty feeders help diseases spread between birds.",
+            "Larger animals lose their caution, raid bins and approach people, and may then be treated as pests."
+          ]
+        },
+        {
+          "heading": "Better ways to help",
+          "points": [
+            "Plant native shrubs and provide clean water.",
+            "Keep feeders clean and offer suitable food only."
+          ]
+        }
+      ],
+      "plan": {
+        "position": "On the whole negative, because most feeding involves the wrong food or the wrong animals, although careful bird feeding in winter is a worthwhile exception.",
+        "paragraphs": [
+          {
+            "label": "Introduction",
+            "notes": "Feeding feels kind and is now common. Some helps, but in its usual forms it does more harm than good: negative overall."
+          },
+          {
+            "label": "Body 1: the positive side",
+            "notes": "Winter feeding of small birds; daily contact with wildlife, especially for children; more care for habitats."
+          },
+          {
+            "label": "Body 2: the negative side",
+            "notes": "Unsuitable food (bread, polluted ponds, rats); disease at crowded feeders; larger animals lose caution and become pests."
+          },
+          {
+            "label": "Conclusion",
+            "notes": "More problems than benefits, with one exception; better ways to help wildlife."
+          }
+        ]
+      },
+      "modelAnswer": "Scattering bread for ducks or leaving scraps on the back step for a fox can feel like an act of kindness, and in many towns it has become a familiar part of daily life. Some of this feeding genuinely helps wildlife, but in its most common forms I believe it does more harm than good, so the trend is, on the whole, a negative one.\n\nIt would be wrong to dismiss every kind of feeding. In a hard winter, when insects are scarce and the ground is frozen, a well-stocked feeder of seeds and fat can help small garden birds survive until spring. Feeding also brings people, and especially children, into daily contact with wild creatures they might otherwise never notice. A family that watches the same robins and finches from the kitchen window each morning is more likely to care about protecting the places where those birds nest.\n\nThe problems, however, are more widespread. Much of the food people provide is simply unsuitable: bread fills ducks and geese without giving them the nutrients they need, and the soggy leftovers that sink to the bottom of park ponds encourage algae and attract rats. Crowding is another danger, because dozens of birds sharing one dirty feeding tray can pass diseases to one another far more quickly than they would in the wild. Larger animals present a further risk. Foxes, monkeys or deer that learn to associate people with food may lose their natural caution, begin to raid bins or approach children, and are then often treated as pests.\n\nOverall, feeding wild animals in towns causes more problems than it solves, even though careful bird feeding in winter is a worthwhile exception. Rather than throwing out leftovers, people who want to help wildlife would do better to plant native shrubs, provide clean water and keep their feeders clean.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "can feel like an act of kindness",
+          "why": "Acknowledges why people feed animals before arguing against the trend, which makes the position fairer."
+        },
+        {
+          "phrase": "in its most common forms I believe it does more harm than good",
+          "why": "A clear judgement that is limited to the usual kinds of feeding, so the exception later does not contradict it."
+        },
+        {
+          "phrase": "It would be wrong to dismiss every kind of feeding.",
+          "why": "A topic sentence that introduces the positive side while showing the writer's view."
+        },
+        {
+          "phrase": "when insects are scarce and the ground is frozen",
+          "why": "Explains exactly why winter feeding helps, instead of simply saying it is 'good for birds'."
+        },
+        {
+          "phrase": "bread fills ducks and geese without giving them the nutrients they need",
+          "why": "A precise, accurate reason why a familiar habit is harmful."
+        },
+        {
+          "phrase": "may lose their natural caution",
+          "why": "A natural collocation that names the key risk with larger animals."
+        },
+        {
+          "phrase": "careful bird feeding in winter is a worthwhile exception",
+          "why": "The conclusion confirms the judgement and keeps the one positive case from the body."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "scarce",
+          "meaning": "Available only in small amounts, so there is not enough."
+        },
+        {
+          "term": "nutrient",
+          "meaning": "A substance in food that animals or plants need in order to live and grow."
+        },
+        {
+          "term": "algae",
+          "meaning": "Very simple plants that grow in water and can make it green and dirty when they spread."
+        },
+        {
+          "term": "associate",
+          "meaning": "To connect one thing with another in your mind."
+        },
+        {
+          "term": "caution",
+          "meaning": "Care taken to avoid danger."
+        },
+        {
+          "term": "raid",
+          "meaning": "To go into a place suddenly to take something, such as food from a bin."
+        },
+        {
+          "term": "pest",
+          "meaning": "An animal that people regard as a nuisance or that causes damage."
+        },
+        {
+          "term": "native",
+          "meaning": "Growing or living naturally in a particular area, not brought in from elsewhere."
+        }
+      ],
+      "pitfalls": [
+        "Writing about protecting wildlife in general, such as zoos or national parks, instead of people feeding wild animals in towns.",
+        "Treating all feeding as the same, when seed for garden birds, bread for ducks and food for foxes have very different effects.",
+        "Describing effects on both sides without saying whether the development is positive or negative overall."
+      ],
+      "band6": {
+        "band": 6,
+        "text": "Nowadays, it has become more common for people to feed wild animals in towns and cities, for example by putting out seed for garden birds, throwing bread to ducks in parks or leaving food for foxes. In my opinion, this development has both positive and negative sides, but overall it is more negative.\n\nOn the positive side, feeding animals can help them, especially in winter. In winter there is not enough food for birds because it is very cold, so if people give them seeds they can survive. Also, when people feed animals, they can see them closely and learn about them. Children especially like to feed the ducks in the park with their parents, and this make them love nature.\n\nOn the negative side, people often give animals the wrong food. For example, many people give bread to ducks, but bread is not healthy for them. In addition, the old bread stays in the water and makes the pond dirty. Another problem is that animals can become dependent on humans. If people stop giving food, the animals will not know how to find food by themselves and they will die.\n\nMoreover, wild animals like foxes can become dangerous when they are not afraid of people anymore. They come near houses and look for food in the rubbish bins, and they can attack pets or even children, and some people are scared to go outside at night because of them.\n\nIn conclusion, feeding wild animals has some advantages, like helping birds in winter, but it has more disadvantages, like wrong food and dangerous animals. So people should stop feeding wild animals.",
+        "comments": {
+          "task": "A clear position with relevant points on both sides, but the introduction copies the question, some claims are exaggerated (the animals 'will die', foxes attack children) and the final recommendation ignores the benefit the essay accepted.",
+          "coherence": "A logical order of positive and negative paragraphs, but linking is formulaic (On the positive side, Also, In addition, Moreover) and one overlong sentence strings ideas together with 'and'.",
+          "lexical": "Adequate vocabulary with some good choices ('dependent on humans'), but 'food', 'feed' and 'animals' repeat heavily and some phrases are imprecise ('positive and negative sides', 'wrong food').",
+          "grammar": "A mix of simple and complex sentences, mostly accurate, with an agreement error ('this make')."
+        },
+        "annotations": [
+          {
+            "quote": "it has become more common for people to feed wild animals in towns and cities, for example by putting out seed for garden birds",
+            "type": "weakness",
+            "note": "Copied almost word for word from the question, so it shows nothing of the writer's own language.",
+            "fix": "Feeding wildlife in towns, from park ducks to foxes, has become a familiar sight."
+          },
+          {
+            "quote": "this make them love nature",
+            "type": "weakness",
+            "note": "Subject-verb agreement: 'this' takes a singular verb.",
+            "fix": "this makes them more interested in nature"
+          },
+          {
+            "quote": "In addition, the old bread stays in the water and makes the pond dirty.",
+            "type": "strength",
+            "note": "A specific consequence that supports the point about unsuitable food."
+          },
+          {
+            "quote": "the animals will not know how to find food by themselves and they will die",
+            "type": "weakness",
+            "note": "An exaggerated claim stated as certain.",
+            "fix": "animals that rely on people may struggle if the food suddenly stops"
+          },
+          {
+            "quote": "and they can attack pets or even children, and some people are scared to go outside at night because of them",
+            "type": "weakness",
+            "note": "An overlong sentence that keeps adding ideas with 'and', and overstates a rare risk to children.",
+            "fix": "They may raid bins and approach people. As a result, some residents feel uneasy about them."
+          },
+          {
+            "quote": "So people should stop feeding wild animals.",
+            "type": "weakness",
+            "note": "An absolute recommendation that contradicts the benefit accepted earlier in the essay.",
+            "fix": "So most feeding should stop, although putting out seed for birds in winter can still help."
+          }
+        ]
+      }
+    }
+  ]
+}

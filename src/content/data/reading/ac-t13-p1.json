@@ -1,0 +1,183 @@
+{
+  "kind": "reading",
+  "id": "ac-t13-p1",
+  "module": "academic",
+  "test": 13,
+  "part": 1,
+  "title": "Stone That Grows: How Caves Decorate Themselves",
+  "blurb": "How dripping water hollows out limestone and then fills caves with stalactites, stalagmites and stranger shapes, and why these formations are so easily harmed.",
+  "topic": "nature",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Stone That Grows: How Caves Decorate Themselves",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Anyone who has walked through a show cave will remember its formations: stone icicles hanging from the roof, stumpy pillars rising from the floor, rippling curtains that glow when a lamp is held behind them. Geologists group these features under the name speleothems, from two Greek words meaning 'cave' and 'deposit'. Although they look as if they had been carved, they were in fact built up, layer by layer, by nothing more than dripping water. Understanding how they form explains not only their shapes but also why they are so easily damaged and so slow to recover."
+        },
+        {
+          "label": "B",
+          "text": "Most decorated caves are found in limestone, a rock composed largely of calcium carbonate. Much of the world's limestone began as sediment on the floors of ancient seas, built up from the shells and skeletons of countless marine organisms. Limestone barely dissolves in pure water, but rainwater is rarely pure. As it falls, it takes up a little carbon dioxide from the air, and as it soaks through the soil it collects a great deal more, released by plant roots and by the decay of dead leaves. The result is a weak carbonic acid. Seeping downwards along joints and cracks, this acid slowly eats into the rock, widening narrow fractures into passages over hundreds of thousands of years."
+        },
+        {
+          "label": "C",
+          "text": "The same water that hollows out a cave can also begin to fill it. Having passed through the soil, it arrives underground carrying dissolved limestone and a high concentration of carbon dioxide. The air in most caves contains far less carbon dioxide than the soil above, so when a drop emerges from the ceiling, some of the gas escapes from it, in much the same way that bubbles leave a fizzy drink when the bottle is opened. Having lost carbon dioxide, the water can no longer hold its entire dissolved load, and a tiny quantity of the mineral calcite is left behind. It is often assumed that evaporation is responsible, but the air deep inside most caves is so humid that evaporation plays only a minor role there; it becomes significant mainly near entrances, where air from outside circulates."
+        },
+        {
+          "label": "D",
+          "text": "A stalactite begins as a ring of calcite around the edge of a drop hanging from the ceiling. As drop follows drop, the ring lengthens into a thin, hollow tube known as a soda straw, whose width is roughly that of a single drop of water. Soda straws are extremely fragile, yet some reach a metre or more in length. Sooner or later, the central channel usually becomes blocked, perhaps by a grain of sediment or by crystals growing inside it. Water is then forced to run down the outside, and the formation gradually thickens into the familiar carrot shape."
+        },
+        {
+          "label": "E",
+          "text": "Where drops fall to the floor, a stalagmite may grow upwards to meet them. Because the water splashes and spreads out as it lands, depositing calcite over a wider area, stalagmites are generally broader than stalactites, with rounded rather than pointed tips, and they have no central channel. If a stalactite and the stalagmite beneath it grow long enough to join, the result is a column. Water flowing in a thin film over walls or floors deposits sheets of flowstone, while water trickling along a sloping ceiling builds wavy curtains. When these contain alternating bands of white and coloured calcite, cavers sometimes call them cave bacon. Pure calcite is white or colourless; the colours come mainly from iron compounds and from organic matter washed down from the soil."
+        },
+        {
+          "label": "F",
+          "text": "The strangest formations of all are helictites, which twist sideways and even upwards as though gravity did not apply to them. Like soda straws, they have a central channel, but it is so narrow that water moves through it by capillary action, the force that draws a liquid into a very fine tube, and no drop ever forms at the tip. Exactly what decides the direction in which an individual helictite grows remains a matter of debate. Some researchers emphasise the influence of air currents, while others believe the arrangement of the calcite crystals themselves is more important."
+        },
+        {
+          "label": "G",
+          "text": "Speleothems usually grow extremely slowly, often by less than a millimetre a year, although the rate varies greatly with the supply of water, its chemistry and the temperature. A stalactite as long as a person's arm may therefore represent many thousands of years of growth. Much quicker growth can be seen outside caves altogether. Rainwater seeping through concrete dissolves compounds from it, and the slender stalactites that hang beneath bridges and from the ceilings of underground car parks, sometimes called calthemites, can grow many times faster than their counterparts in caves."
+        },
+        {
+          "label": "H",
+          "text": "This slowness makes cave formations especially vulnerable. Once snapped off by a souvenir hunter, a stalactite will not grow back within any human lifetime. Even touching one can do harm, since oils from the skin coat the surface and may prevent new calcite from being deposited there. Show caves face subtler problems as well. Electric lights encourage algae and mosses to grow on the rock around them, a green coating that cave managers call lampenflora, and the breath of large numbers of visitors raises both the temperature and the carbon dioxide content of the air, which can slow the growth of formations. Many managers now install lighting that is switched on only while a group is passing, and set a limit on the number of people allowed into the cave each day."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Limestone dissolves easily in water that contains no other substances.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph B says limestone 'barely dissolves in pure water'. Water with no other substances in it is pure water, and 'barely' is the opposite of 'easily', so the statement contradicts the passage. Limestone is only dissolved once the water has become a weak acid.",
+          "evidence": "Limestone barely dissolves in pure water"
+        },
+        {
+          "n": 2,
+          "prompt": "Rainwater picks up more carbon dioxide from the ground than from the atmosphere.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph B says rainwater takes up 'a little' carbon dioxide from the air but collects 'a great deal more' as it soaks through the soil. 'The ground' paraphrases 'the soil' and 'the atmosphere' paraphrases 'the air', so the statement agrees with the passage.",
+          "evidence": "it takes up a little carbon dioxide from the air, and as it soaks through the soil it collects a great deal more"
+        },
+        {
+          "n": 3,
+          "prompt": "The largest limestone caves are found in areas with very high rainfall.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph B explains how rainwater dissolves limestone, which may make this statement seem likely. However, the passage never compares caves by size or says where the biggest ones are, so there is no information on this."
+        },
+        {
+          "n": 4,
+          "prompt": "In the deeper parts of most caves, calcite is deposited mainly as a result of evaporation.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph C says many people assume evaporation is responsible, but that deep inside most caves the air is so humid that evaporation 'plays only a minor role'. The main cause is the loss of carbon dioxide from the water. The statement says the opposite, so it is FALSE.",
+          "evidence": "the air deep inside most caves is so humid that evaporation plays only a minor role there"
+        },
+        {
+          "n": 5,
+          "prompt": "Unlike soda straws, stalagmites do not have a channel running through their centre.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph D describes a soda straw as a hollow tube with a central channel, and paragraph E says stalagmites 'have no central channel'. The statement agrees with the passage.",
+          "evidence": "and they have no central channel"
+        },
+        {
+          "n": 6,
+          "prompt": "Researchers now agree on what controls the direction in which helictites grow.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph F says that what decides the direction of growth 'remains a matter of debate', and then gives two different views (air currents and the arrangement of crystals). Researchers therefore do not agree, so the statement is FALSE.",
+          "evidence": "Exactly what decides the direction in which an individual helictite grows remains a matter of debate."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "body": {
+        "kind": "flow",
+        "title": "How a stalactite develops",
+        "steps": [
+          "Water containing dissolved rock appears as a drop on the cave [[7]].",
+          "Cave air holds less [[8]] than the soil above, so some of this escapes from the drop.",
+          "A small amount of the mineral [[9]] is left as a ring at the edge of the drop.",
+          "The ring gradually extends to form a narrow hollow tube called a [[10]].",
+          "The tube's central channel is blocked, for example by sediment or [[11]].",
+          "Water runs down the outside and the stalactite widens into a carrot shape."
+        ]
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": ["ceiling", "roof"],
+          "explanation": "Paragraph C says a drop 'emerges from the ceiling', and paragraph D repeats that a stalactite starts around 'a drop hanging from the ceiling'. 'Appears' paraphrases 'emerges'. Paragraph A calls the same surface the 'roof', so that word is also accepted.",
+          "evidence": "when a drop emerges from the ceiling"
+        },
+        {
+          "n": 8,
+          "answer": ["carbon dioxide"],
+          "explanation": "Paragraph C explains that cave air 'contains far less carbon dioxide than the soil above', so some of the gas escapes from the drop. 'Holds less' paraphrases 'contains far less'.",
+          "evidence": "The air in most caves contains far less carbon dioxide than the soil above"
+        },
+        {
+          "n": 9,
+          "answer": ["calcite"],
+          "explanation": "Paragraph C says that once the water loses carbon dioxide, 'a tiny quantity of the mineral calcite is left behind', and paragraph D says the stalactite begins as 'a ring of calcite'. Limestone is the rock that was dissolved, not the mineral named as being left behind.",
+          "evidence": "a tiny quantity of the mineral calcite is left behind"
+        },
+        {
+          "n": 10,
+          "answer": ["soda straw"],
+          "explanation": "Paragraph D says the ring 'lengthens into a thin, hollow tube known as a soda straw'. 'Extends' paraphrases 'lengthens' and 'called' paraphrases 'known as'.",
+          "evidence": "the ring lengthens into a thin, hollow tube known as a soda straw"
+        },
+        {
+          "n": 11,
+          "answer": ["crystals", "calcite crystals"],
+          "explanation": "Paragraph D says the channel becomes blocked 'perhaps by a grain of sediment or by crystals growing inside it'. Sediment is already given in the flow-chart, so the missing word is 'crystals'. Paragraph F calls them 'calcite crystals', and that is also accepted.",
+          "evidence": "perhaps by a grain of sediment or by crystals growing inside it"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO measures taken by the managers of show caves are mentioned in the passage?",
+      "options": [
+        { "key": "A", "text": "paths that keep visitors at a distance from the formations" },
+        { "key": "B", "text": "lights that are on only while visitors are going past" },
+        { "key": "C", "text": "chemical treatments to remove lampenflora from the rock" },
+        { "key": "D", "text": "a restriction on how many people can enter each day" },
+        { "key": "E", "text": "lamps that give off less heat than older ones" }
+      ],
+      "items": [
+        {
+          "n": 12,
+          "answer": ["B"],
+          "explanation": "The last sentence of paragraph H says managers install 'lighting that is switched on only while a group is passing'. Option E may be tempting because visitors raise the temperature, but the passage says nothing about the heat given off by lamps.",
+          "evidence": "Many managers now install lighting that is switched on only while a group is passing"
+        },
+        {
+          "n": 13,
+          "answer": ["D"],
+          "explanation": "Paragraph H also says managers 'set a limit on the number of people allowed into the cave each day', which matches 'a restriction on how many people can enter each day'. Lampenflora is described as a problem, but no treatment for it is mentioned, so C is wrong.",
+          "evidence": "set a limit on the number of people allowed into the cave each day"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "show cave", "meaning": "a cave that is open to the public, usually with electric lighting" },
+    { "term": "sediment", "meaning": "sand, mud and other small pieces of material that settle at the bottom of water" },
+    { "term": "humid", "meaning": "containing a lot of water vapour in the air" }
+  ]
+}

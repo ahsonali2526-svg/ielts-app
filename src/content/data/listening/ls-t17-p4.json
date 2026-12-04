@@ -1,0 +1,196 @@
+{
+  "kind": "listening",
+  "id": "ls-t17-p4",
+  "test": 17,
+  "part": 4,
+  "title": "Water for the city: supply systems of the ancient world",
+  "blurb": "A lecture on how ancient societies brought water to their towns, from Minoan clay pipes and Persian qanats to the tunnel of Eupalinos and the Roman aqueducts.",
+  "topic": "history",
+  "scenario": "You will hear part of a lecture on the history of engineering about how water was supplied to towns in the ancient world.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Kofi Mensah",
+      "role": "Lecturer in the history of engineering",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning. Today I want to look at one of the most basic problems that any town has had to solve, which is how to get clean water to the people who live there. For most of history, the answer was simply to settle beside a river or a spring. But as towns grew, and as people moved into drier regions, that wasn't always enough, and some remarkably clever engineering followed."
+    },
+    {
+      "speaker": "A",
+      "text": "I'll look at four examples, moving roughly forward in time, and I'll finish with how water was actually shared out once it reached a city."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start on the island of Crete, at the palace of Knossos, which was built by the Minoan civilisation around four thousand years ago. Excavations there uncovered a network of clay pipes laid beneath the floors. What's interesting is the shape of each section of pipe. Rather than being a straight tube, every section was slightly narrower at one end, so that it fitted tightly into the next one."
+    },
+    {
+      "speaker": "A",
+      "text": "Some researchers think this tapering may have made the water flow faster, which would have helped to stop sediment from building up inside the pipes and blocking them."
+    },
+    {
+      "speaker": "A",
+      "text": "My second example is the qanat, which was developed in ancient Persia, in what is now Iran, perhaps three thousand years ago. Now, you might expect a dry country to depend on its rivers, but many of the areas where qanats were built had no permanent rivers at all. Instead, engineers went looking for water underground."
+    },
+    {
+      "speaker": "A",
+      "text": "They began by digging what's called a mother well at the foot of the mountains, where rain and melting snow soak into the ground and collect. From there, they dug a long tunnel with a very gentle slope, so that the water flowed by gravity, sometimes for many kilometres, until it came out at the surface near a village and its fields."
+    },
+    {
+      "speaker": "A",
+      "text": "Of course, you can't dig a tunnel that long from one end alone. So every so often along its route, the builders sank a vertical shaft down to the tunnel. These shafts let fresh air in for the workers, and they were also used to haul up the soil that had been dug out."
+    },
+    {
+      "speaker": "A",
+      "text": "The great advantage of keeping the water underground was that very little of it was lost through evaporation, which in a hot, dry climate would have been a serious problem for an open canal. In fact, a large number of qanats are still in use in Iran today."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's move now to Greece, and the island of Samos, where in the sixth century BC an engineer called Eupalinos built a tunnel just over a kilometre long, straight through a mountain, to bring water to the main town. What makes it extraordinary is that it was dug by two teams, starting from opposite sides of the mountain, and their tunnels met with only a small error."
+    },
+    {
+      "speaker": "A",
+      "text": "But here's a detail that people often miss. The water didn't actually run along the tunnel itself. The tunnel was almost level, so the engineers dug a separate channel beneath its floor, sloping steadily downwards so that it got deeper and deeper towards the town end, and the water ran along that."
+    },
+    {
+      "speaker": "A",
+      "text": "Our fourth example, and the most famous, is the Roman aqueduct. By the third century AD, the city of Rome was supplied by eleven major aqueducts. People tend to picture tall stone arches striding across the countryside, but in fact those arches made up only a small part of the system."
+    },
+    {
+      "speaker": "A",
+      "text": "Most of the channel ran underground, which protected the water from dirt and from enemies, and arches were used mainly where the channel had to cross a valley."
+    },
+    {
+      "speaker": "A",
+      "text": "Like the qanat, the aqueduct depended entirely on gravity, so the channel had to fall gradually all the way from the source to the city. The aqueduct that supplied the Roman town of Nîmes, in southern France, which includes the famous bridge known as the Pont du Gard, is around fifty kilometres long, yet it drops by less than twenty metres from start to finish."
+    },
+    {
+      "speaker": "A",
+      "text": "Getting that right required extremely precise surveying. The Roman writer Vitruvius describes an instrument called a chorobates: a wooden table about six metres long with a groove along the top that could be filled with water, which was used to find a level line across the ground."
+    },
+    {
+      "speaker": "A",
+      "text": "Water arriving from a distant source was often muddy, especially after heavy rain. So, along the route and close to the city, the Romans built settling tanks. These were basins where the water slowed down, so that sand and mud could sink to the bottom before the water continued on its way."
+    },
+    {
+      "speaker": "A",
+      "text": "Inside the city, water was distributed through pipes, many of them made of lead. You might wonder whether the Romans were poisoning themselves. Lead was certainly a risk, but in many places the water was hard, meaning it was rich in minerals, and over time it left a thick layer of limescale on the inside of the pipes."
+    },
+    {
+      "speaker": "A",
+      "text": "Many researchers believe this layer reduced the contact between the water and the lead."
+    },
+    {
+      "speaker": "A",
+      "text": "So, finally, once the water reached the city, how was it shared out? It arrived at a distribution tank, and Vitruvius recommended dividing the supply three ways: one share for public fountains, one for the public baths, and one for private houses, whose owners paid for the privilege."
+    },
+    {
+      "speaker": "A",
+      "text": "As most scholars read his description, the idea was that if the supply ran low, the private customers would be the first to lose their water, while the public fountains, which everybody depended on, would be the last to run dry."
+    },
+    {
+      "speaker": "A",
+      "text": "Of course, rules and reality didn't always match. Around the end of the first century AD, an official named Frontinus, who was in charge of Rome's water, reported that people were secretly tapping into the channels to steal water. But that's a question of management rather than engineering, and it's where we'll pick up next week."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Water supply in the ancient world",
+        "text": "# Knossos, Crete (Minoan)\n- Clay pipes under floors; each section narrower at one end\n- Shape may have increased speed of flow and prevented [[1]] from collecting\n# Qanats (ancient Persia)\n- Mother well dug at the foot of [[2]], where groundwater collects\n- Gently sloping tunnel; water moves by gravity\n- Vertical [[3]] provided air and a way to remove soil\n- Underground, so little water was lost through [[4]]\n# Tunnel of Eupalinos, Samos (6th century BC)\n- Dug by two teams from opposite sides of a mountain\n- Water ran in a sloping [[5]] below the tunnel floor\n# Roman aqueducts\n- Mostly built [[6]]; arches used mainly to cross valleys\n- Very gentle fall depended on accurate [[7]], e.g. with the chorobates\n- [[8]] tanks let sand and mud sink to the bottom\n- Lead pipes: a layer of [[9]] probably reduced contact with the metal\n- Distribution: water divided between public fountains, public baths and private [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "sediment"
+          ],
+          "explanation": "The tapering pipes may have made the water flow faster, which 'would have helped to stop sediment from building up'. 'Prevented ... from collecting' paraphrases 'stop ... from building up'.",
+          "evidence": "which would have helped to stop sediment from building up inside the pipes and blocking them"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "mountains"
+          ],
+          "explanation": "Many of these areas had no permanent rivers, so the water came from underground. The mother well was dug 'at the foot of the mountains', where rain and snowmelt collect in the ground. Rivers are mentioned only to be ruled out.",
+          "evidence": "They began by digging what's called a mother well at the foot of the mountains"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "shafts"
+          ],
+          "explanation": "The builders 'sank a vertical shaft down to the tunnel' at intervals, and these shafts let in fresh air and were used to haul up soil. The notes need the plural form, 'shafts'.",
+          "evidence": "These shafts let fresh air in for the workers, and they were also used to haul up the soil that had been dug out."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "evaporation"
+          ],
+          "explanation": "Keeping the water underground meant 'very little of it was lost through evaporation', which would have been a serious problem for an open canal in a hot climate.",
+          "evidence": "very little of it was lost through evaporation"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "channel"
+          ],
+          "explanation": "People often assume the water ran along the tunnel, but the tunnel was almost level. Instead, the engineers dug 'a separate channel beneath its floor', sloping downwards, and the water ran in that.",
+          "evidence": "so the engineers dug a separate channel beneath its floor, sloping steadily downwards"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "underground"
+          ],
+          "explanation": "The famous arches 'made up only a small part of the system'; most of the channel 'ran underground', and arches were used mainly to cross valleys.",
+          "evidence": "Most of the channel ran underground, which protected the water from dirt and from enemies"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "surveying"
+          ],
+          "explanation": "Because the Nîmes aqueduct falls less than twenty metres over about fifty kilometres, getting the slope right 'required extremely precise surveying'. The chorobates is given as an example of the instruments used.",
+          "evidence": "Getting that right required extremely precise surveying."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "settling"
+          ],
+          "explanation": "Muddy water was slowed down in 'settling tanks' so that sand and mud could sink. The gap needs the name of this type of tank, and 'let sand and mud sink' matches what the tanks did.",
+          "evidence": "the Romans built settling tanks"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "limescale"
+          ],
+          "explanation": "Hard water left 'a thick layer of limescale' inside the lead pipes, and many researchers believe this reduced contact between water and lead. Minerals are what the hard water contained, not the name of the layer.",
+          "evidence": "over time it left a thick layer of limescale on the inside of the pipes"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "houses"
+          ],
+          "explanation": "Vitruvius recommended three shares: public fountains, public baths and 'private houses', whose owners paid. The notes already give the first two, so the answer is houses.",
+          "evidence": "one for the public baths, and one for private houses, whose owners paid for the privilege"
+        }
+      ]
+    }
+  ]
+}

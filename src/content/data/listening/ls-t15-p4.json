@@ -1,0 +1,174 @@
+{
+  "kind": "listening",
+  "id": "ls-t15-p4",
+  "test": 15,
+  "part": 4,
+  "title": "Finding the way: how migrating birds navigate",
+  "blurb": "A zoology lecture on the compasses and maps that migrating birds use, from the sun and stars to the Earth's magnetic field and the sense of smell.",
+  "topic": "nature",
+  "scenario": "You will hear part of a lecture on bird navigation, given to students on a zoology course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Philippa Strand",
+      "role": "Lecturer in zoology",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Morning, all. In our previous session, we discussed why birds migrate at all: the search for food, safe breeding sites and so on. Today I want to turn to a question that puzzled naturalists for centuries, which is how they actually find their way. The distances involved can be astonishing. The Arctic tern, for instance, travels from the Arctic to the Antarctic and back again every year."
+    },
+    {
+      "speaker": "A",
+      "text": "And if we think about a single flight rather than a whole year, consider the bar-tailed godwit. Satellite tracking has shown these birds flying from Alaska all the way to New Zealand, more than eleven thousand kilometres across the Pacific, without stopping once to feed or rest. So whatever system they use, it has to be remarkably reliable."
+    },
+    {
+      "speaker": "A",
+      "text": "To make sense of the research, it helps to separate two different abilities. The first is a compass, a way of knowing which direction is which. But a compass on its own isn't enough. Imagine being blindfolded and driven to a place you'd never seen. A compass would tell you where north was, but not which way home lay. For that, you also need what researchers call a map sense, something that tells the bird its position in relation to where it wants to go."
+    },
+    {
+      "speaker": "A",
+      "text": "We know far more about the compass than the map, so let's begin there. The most obvious reference point is the sun. The difficulty is that the sun moves across the sky during the day. A bird that flew towards it in the morning would be heading roughly east, but doing the same thing in the late afternoon would take it west. So a bird using the sun has to allow for the time of day, and that means relying on an internal clock."
+    },
+    {
+      "speaker": "A",
+      "text": "Some of the first convincing evidence for this came from experiments in the 1950s using starlings kept in round cages. When the migration season arrived, the restless birds tended to face in their normal direction of travel. When mirrors were used to change the apparent position of the sun, the birds turned by a matching amount. Later, pigeons whose internal rhythms had been shifted by several hours under artificial lights made predictable errors in direction."
+    },
+    {
+      "speaker": "A",
+      "text": "Many songbirds, however, migrate at night, which rules out the sun. In the late 1960s, researchers in North America raised young indigo buntings, a small songbird, in a planetarium. What they discovered was that the birds aren't born with a picture of particular constellations. Instead, as youngsters, they watch the night sky turning and learn its centre of rotation, the one point that stays still."
+    },
+    {
+      "speaker": "A",
+      "text": "In the northern hemisphere, that point is close to the Pole Star. And when the planetarium sky was made to turn around a completely different star, the young birds treated that star as north."
+    },
+    {
+      "speaker": "A",
+      "text": "Then there's the magnetic compass. Experiments with European robins in the 1960s and 70s showed that caged robins changed their preferred direction when the magnetic field around them was altered. The surprising part was how their compass works. It doesn't detect polarity, north versus south, as the needle of a walker's compass does. Instead, the bird senses the angle at which the field lines dip towards the ground. So what it really tells apart is 'towards the pole' and 'towards the equator'."
+    },
+    {
+      "speaker": "A",
+      "text": "How birds actually detect the field is still being worked out. One long-standing idea was that tiny iron-rich structures in the upper beak acted like microscopic compass needles. For a while that looked promising. But in 2012, a detailed study of pigeons found that most of these iron-rich cells belonged to the immune system. They were cells that clear up damage, so they're very unlikely to be sensors at all."
+    },
+    {
+      "speaker": "A",
+      "text": "Attention has since moved to the eye. There's a protein in the retina called cryptochrome, which reacts to light, and the leading theory is that the magnetic field affects that reaction. This fits with the finding that the robin's magnetic compass only seems to work when there's at least some light available."
+    },
+    {
+      "speaker": "A",
+      "text": "So much for compasses. What about the map? A well-known experiment in the 1950s involved catching thousands of starlings in the Netherlands during their autumn migration and taking them several hundred kilometres south-east, to Switzerland, before releasing them. The adults, which had made the journey before, corrected for the move and headed towards their usual winter grounds."
+    },
+    {
+      "speaker": "A",
+      "text": "The young birds, though, on their first migration, simply carried on flying in the same direction as before, and many ended up far off course, in Spain and the south of France. This tells us that a first-time migrant relies on an inherited direction, and that the map is something it has to learn."
+    },
+    {
+      "speaker": "A",
+      "text": "As for what the map is made of, there are several candidates. Close to home, birds certainly make use of landmarks such as coastlines, rivers and mountain ranges. Tracking studies of homing pigeons in England have even shown them following major roads. Over longer distances, though, smell seems to play a part."
+    },
+    {
+      "speaker": "A",
+      "text": "Pigeons that can't smell have great difficulty getting home from places they've never been before, and similar results have been found in seabirds such as shearwaters, which cross huge stretches of featureless ocean. What most researchers now believe is that birds combine several of these systems and keep checking one against another. Next week, we'll look at how young birds learn routes from experienced adults."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "How migrating birds navigate",
+        "text": "# Introduction\n- Bar-tailed godwits fly non-stop from [[1]] to New Zealand\n- Navigation needs both a compass and a 'map sense', which gives the bird its [[2]]\n# The sun compass\n- The sun's movement means birds must use an internal [[3]]\n- 1950s experiments with mirrors and caged [[4]]\n# The star compass\n- Young birds learn the centre of [[5]] of the night sky\n# The magnetic compass\n- Robins sense the [[6]] between the magnetic field lines and the ground, not the lines' polarity\n- Iron-rich cells in pigeons' beaks: probably part of the [[7]] system, not sensors\n- Current theory: a light-sensitive protein in the [[8]]\n# The map sense\n- Starlings moved to Switzerland: young birds kept flying in the same [[9]]\n- Over long distances, [[10]] may help pigeons and seabirds such as shearwaters"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Alaska"
+          ],
+          "explanation": "Tracking showed godwits 'flying from Alaska all the way to New Zealand' without stopping. 'Non-stop' paraphrases 'without stopping once'. The Arctic, mentioned just before, refers to the tern, not the godwit.",
+          "evidence": "Satellite tracking has shown these birds flying from Alaska all the way to New Zealand"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "position"
+          ],
+          "explanation": "A compass only gives direction. The map sense 'tells the bird its position in relation to where it wants to go'.",
+          "evidence": "something that tells the bird its position in relation to where it wants to go"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "clock"
+          ],
+          "explanation": "Because the sun moves across the sky, a bird must allow for the time of day, which 'means relying on an internal clock'.",
+          "evidence": "that means relying on an internal clock"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "starlings",
+            "starling"
+          ],
+          "explanation": "The 1950s mirror experiments used 'starlings kept in round cages'. Pigeons are mentioned afterwards, in the later experiments with artificial lights, so they are the distractor.",
+          "evidence": "experiments in the 1950s using starlings kept in round cages"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "rotation"
+          ],
+          "explanation": "The young buntings are not born knowing the constellations; they watch the sky turning and 'learn its centre of rotation', the point that stays still.",
+          "evidence": "they watch the night sky turning and learn its centre of rotation"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "angle"
+          ],
+          "explanation": "The robin's compass does not detect polarity. Instead, the bird 'senses the angle at which the field lines dip towards the ground'. 'Dip' is a verb in the script and does not fit the gap, which needs a noun for the measurement between the lines and the ground.",
+          "evidence": "the bird senses the angle at which the field lines dip towards the ground"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "immune"
+          ],
+          "explanation": "The 2012 study found that most of the iron-rich cells in pigeons' beaks 'belonged to the immune system', so they are very unlikely to be sensors.",
+          "evidence": "most of these iron-rich cells belonged to the immune system"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "retina",
+            "eye"
+          ],
+          "explanation": "Attention has moved to the eye: the protein cryptochrome, which 'reacts to light', is found in the retina. Either word fits the gap.",
+          "evidence": "There's a protein in the retina called cryptochrome, which reacts to light"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "direction"
+          ],
+          "explanation": "The adults corrected their course, but the young starlings 'carried on flying in the same direction as before' and ended up in Spain and France.",
+          "evidence": "simply carried on flying in the same direction as before"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "smell"
+          ],
+          "explanation": "Landmarks such as rivers and roads are used close to home, but 'over longer distances' smell seems to play a part, as shown by pigeons and shearwaters that cannot smell.",
+          "evidence": "Over longer distances, though, smell seems to play a part."
+        }
+      ]
+    }
+  ]
+}

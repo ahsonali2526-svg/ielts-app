@@ -1,0 +1,322 @@
+{
+  "kind": "reading",
+  "id": "gt-t09-s1",
+  "module": "general",
+  "test": 9,
+  "part": 1,
+  "title": "A mobile health unit, a volunteer car scheme and a hearing aid drop-in",
+  "blurb": "Follow a mobile health unit round its weekly stops, check who can use a volunteer car scheme, then find the details of a free hearing aid session at the library.",
+  "topic": "health",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Haverleigh District Mobile Health Unit: Winter Timetable (January to March)",
+      "format": "timetable",
+      "paragraphs": [
+        {
+          "text": "The Mobile Health Unit is a specially adapted vehicle that brings a nurse and a healthcare assistant to villages in the Haverleigh district that do not have a doctors' surgery of their own. All our services are free, and you do not need to be registered with a particular surgery to use them. Most services are offered on a drop-in basis, but some must be booked in advance."
+        },
+        {
+          "style": "heading",
+          "text": "Where to find us"
+        },
+        {
+          "style": "bullet",
+          "text": "Monday: Stonebridge, village hall car park, 9.30 am to 12.30 pm. Blood pressure and weight checks, and general health advice."
+        },
+        {
+          "style": "bullet",
+          "text": "Tuesday: Oakhurst, outside the post office, 10.00 am to 2.00 pm. As well as the Monday services, our nurse takes blood samples that your doctor has asked for. Blood tests are by appointment only. For some tests you must not eat beforehand; your doctor will tell you if this applies to you."
+        },
+        {
+          "style": "bullet",
+          "text": "Wednesday: Fenby Green, Old Forge car park, 1.30 pm to 4.30 pm. On the first Wednesday of each month, a podiatrist joins the team to check the feet of patients with diabetes."
+        },
+        {
+          "style": "bullet",
+          "text": "Thursday: Little Marston, beside St Anne's Church, 9.00 am to 11.30 am. Support for anyone who wants to give up smoking. People who sign up for our twelve-week course receive free nicotine patches."
+        },
+        {
+          "style": "bullet",
+          "text": "Friday: no visits. The unit is serviced and restocked at the depot."
+        },
+        {
+          "style": "heading",
+          "text": "Booking and bad weather"
+        },
+        {
+          "text": "To book a blood test, call 01632 960418 between 2.00 pm and 4.00 pm on weekdays. Calls are answered by our depot office, which is only staffed in the afternoons."
+        },
+        {
+          "text": "When roads are icy or snow is forecast, the unit may not be able to reach some villages, and cancelled visits are not made up later in the week. To receive a text message when a visit is called off, send the word ALERT followed by the name of your village to 07700 900315."
+        },
+        {
+          "style": "note",
+          "text": "The unit has a lift at the rear door for wheelchair users and anyone who finds steps difficult. Assistance dogs are welcome."
+        }
+      ]
+    },
+    {
+      "title": "Rydal Cross Community Transport: Volunteer Car Scheme",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "text": "Our volunteer drivers use their own cars to take local residents to medical appointments, including visits to the doctor, dentist, optician and hospital. The scheme is only for people who have no car of their own and who would find it difficult to travel by bus or train because of their age, health or a disability."
+        },
+        {
+          "style": "heading",
+          "text": "Booking a journey"
+        },
+        {
+          "text": "Please ring the scheme office at least three working days before your appointment. The office is open from 9.00 am to 1.00 pm, Monday to Friday. The scheme cannot be used in an emergency or for journeys to an accident and emergency department."
+        },
+        {
+          "style": "heading",
+          "text": "Costs"
+        },
+        {
+          "text": "Passengers pay 45p for every mile the driver travels, measured from the driver's home and back again. Please pay the driver at the end of the journey. There is no extra charge if the driver has to wait while you are at your appointment, however long it takes. A friend or relative may travel with you at no additional cost."
+        },
+        {
+          "style": "heading",
+          "text": "What our drivers can and cannot do"
+        },
+        {
+          "text": "Drivers will help you in and out of the car and can carry a folding wheelchair or walking frame in the boot. Unfortunately, our cars are not suitable for electric wheelchairs or mobility scooters. Drivers are not trained to give personal care, so if you need help during your appointment, please bring someone with you."
+        },
+        {
+          "style": "heading",
+          "text": "Could you be a driver?"
+        },
+        {
+          "text": "We are always looking for new volunteers, especially for early morning hospital journeys. You will need to have held a full driving licence for at least three years, and you must tell your insurance company that you use your car for voluntary work. Every volunteer has a background check before starting. The 45p a mile you receive is intended to cover your fuel and the wear on your car."
+        }
+      ]
+    },
+    {
+      "title": "Hearing Aid Help: Free Drop-in at Pelham Library",
+      "format": "notice",
+      "paragraphs": [
+        {
+          "text": "Is your hearing aid whistling, sounding muffled or simply not working as well as it used to? Come along to our free drop-in session, held at Pelham Library on the second Tuesday of every month from 10.00 am to 12 noon. There is no need to book."
+        },
+        {
+          "text": "Our volunteers have been trained by staff from the audiology department at Haverleigh General Hospital. They can clean your hearing aid, replace the thin plastic tube that carries sound into your ear, and show you how to change the batteries yourself. Tubes harden and lose their colour over time, so they should be replaced about every four months, even if your hearing aid seems fine."
+        },
+        {
+          "text": "Free batteries are available for anyone whose hearing aid was supplied by the hospital. Please remember to bring your battery record book, as we cannot hand out batteries without it."
+        },
+        {
+          "text": "Please note that our volunteers cannot test your hearing or change the settings on your hearing aid. If your hearing has changed, or if your aid has stopped working completely, contact the hospital to arrange a repair appointment."
+        },
+        {
+          "style": "note",
+          "text": "The library's meeting room is fitted with a hearing loop. If you would like to become a volunteer, please ask at the front desk."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "table-completion",
+      "instructions": "Complete the table below, using information from the first text. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "body": {
+        "kind": "table",
+        "title": "Mobile Health Unit: weekly visits",
+        "headers": [
+          "Day",
+          "Stopping place",
+          "Extra information"
+        ],
+        "rows": [
+          [
+            "Monday",
+            "Stonebridge: village hall car park",
+            "checks on blood pressure and weight"
+          ],
+          [
+            "Tuesday",
+            "Oakhurst: outside the [[1]]",
+            "blood tests: you must have an [[2]]"
+          ],
+          [
+            "Wednesday",
+            "Fenby Green: Old Forge car park",
+            "once a month, a [[3]] examines the feet of diabetic patients"
+          ],
+          [
+            "Thursday",
+            "Little Marston: beside the church",
+            "free [[4]] for those who join a course to stop smoking"
+          ],
+          [
+            "Friday",
+            "no visits",
+            "the unit is at the [[5]] for servicing"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "post office"
+          ],
+          "explanation": "The Tuesday entry says the unit stops at Oakhurst 'outside the post office'. Do not confuse this with the car parks named for Stonebridge and Fenby Green.",
+          "evidence": "Tuesday: Oakhurst, outside the post office, 10.00 am to 2.00 pm."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "appointment"
+          ],
+          "explanation": "The text says 'Blood tests are by appointment only', so you must have an appointment. The other Tuesday services are drop-in, which is why this detail matters. 'Doctor' does not fit: the doctor asks for the test, but the gap is about what you need before you come.",
+          "evidence": "Blood tests are by appointment only."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "podiatrist"
+          ],
+          "explanation": "On 'the first Wednesday of each month' (once a month) 'a podiatrist joins the team to check the feet of patients with diabetes'. 'Examines the feet' paraphrases 'check the feet'. The nurse is there every week, so 'nurse' is not the monthly visitor.",
+          "evidence": "On the first Wednesday of each month, a podiatrist joins the team to check the feet of patients with diabetes."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "nicotine patches"
+          ],
+          "explanation": "People who 'sign up for our twelve-week course receive free nicotine patches'. 'Join a course' paraphrases 'sign up for', and the course is about giving up smoking.",
+          "evidence": "People who sign up for our twelve-week course receive free nicotine patches."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "depot",
+            "the depot"
+          ],
+          "explanation": "On Fridays there are no visits because 'The unit is serviced and restocked at the depot.' The table's 'for servicing' paraphrases 'is serviced'.",
+          "evidence": "The unit is serviced and restocked at the depot."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Anyone who does not own a car can use the volunteer car scheme.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The leaflet says the scheme is 'only for people who have no car of their own and who would find it difficult to travel by bus or train'. Not having a car is not enough on its own, so someone who can manage the bus cannot use it. This contradicts 'anyone'.",
+          "evidence": "The scheme is only for people who have no car of their own and who would find it difficult to travel by bus or train"
+        },
+        {
+          "n": 7,
+          "prompt": "The cost of a journey depends partly on where the driver lives.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Passengers pay 45p a mile 'measured from the driver's home and back again', so a driver who lives further away makes the trip cost more. The statement agrees with this.",
+          "evidence": "Passengers pay 45p for every mile the driver travels, measured from the driver's home and back again."
+        },
+        {
+          "n": 8,
+          "prompt": "Passengers pay more if their appointment takes a long time.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The leaflet says 'There is no extra charge if the driver has to wait while you are at your appointment, however long it takes.' The statement says the opposite.",
+          "evidence": "There is no extra charge if the driver has to wait while you are at your appointment, however long it takes."
+        },
+        {
+          "n": 9,
+          "prompt": "Most passengers bring a friend or relative with them.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The leaflet says a friend or relative 'may' travel at no extra cost, and that people who need help during an appointment should bring someone. It never says how many passengers actually do this, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 10,
+          "prompt": "Volunteers' cars are inspected by the scheme before they can be used.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The last section says every volunteer 'has a background check', but that is a check on the person, not the car. Volunteers must also tell their insurance company about the work, but nothing is said about the scheme inspecting cars."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "short-answer",
+      "instructions": "Answer the questions below, using information from the third text. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Which part of the hospital trained the volunteers?",
+          "answer": [
+            "audiology department",
+            "the audiology department",
+            "audiology"
+          ],
+          "explanation": "The volunteers 'have been trained by staff from the audiology department at Haverleigh General Hospital'. The question asks which part of the hospital, so the answer is the department, not the hospital's name.",
+          "evidence": "Our volunteers have been trained by staff from the audiology department at Haverleigh General Hospital."
+        },
+        {
+          "n": 12,
+          "prompt": "How often should the tube on a hearing aid be replaced?",
+          "answer": [
+            "every four months",
+            "every 4 months",
+            "about every 4 months",
+            "four months",
+            "4 months"
+          ],
+          "explanation": "Tubes 'should be replaced about every four months, even if your hearing aid seems fine'. Do not answer 'every month': the drop-in sessions are monthly, but that is not how often tubes need changing.",
+          "evidence": "so they should be replaced about every four months, even if your hearing aid seems fine"
+        },
+        {
+          "n": 13,
+          "prompt": "What must people bring in order to get free batteries?",
+          "answer": [
+            "battery record book",
+            "record book"
+          ],
+          "explanation": "The notice says 'bring your battery record book, as we cannot hand out batteries without it'. Having a hearing aid supplied by the hospital is also a condition, but it is not something you bring.",
+          "evidence": "Please remember to bring your battery record book, as we cannot hand out batteries without it."
+        },
+        {
+          "n": 14,
+          "prompt": "What equipment has been installed in the library's meeting room?",
+          "answer": [
+            "hearing loop",
+            "a hearing loop"
+          ],
+          "explanation": "The small print says 'The library's meeting room is fitted with a hearing loop.' 'Installed' paraphrases 'fitted with'.",
+          "evidence": "The library's meeting room is fitted with a hearing loop."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "podiatrist",
+      "meaning": "a health professional who treats problems with people's feet"
+    },
+    {
+      "term": "audiology",
+      "meaning": "the branch of medicine that deals with hearing and hearing problems"
+    },
+    {
+      "term": "hearing loop",
+      "meaning": "a system that sends sound directly to hearing aids, cutting out background noise"
+    }
+  ]
+}

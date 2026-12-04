@@ -1,0 +1,249 @@
+{
+  "kind": "reading",
+  "id": "gt-t10-s1",
+  "module": "general",
+  "test": 10,
+  "part": 1,
+  "title": "Evening classes and a climbing centre",
+  "blurb": "Choose between five evening classes at a local college, then pick out the rules and prices in a guide for first-time visitors to a climbing centre.",
+  "topic": "lifestyle",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Thornfield College: Evening Classes for Adults, Spring Term",
+      "format": "advert",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Bicycle Maintenance. Mondays, 7.00-9.00 pm, six weeks from 12 January. £72. Tutor: Gareth Pryce. Stop paying for simple repairs. You will learn to mend punctures, adjust brakes and gears, and fit a new chain. Bring your own bike every week; all tools are provided. Classes take place in the college's motor vehicle workshop, so please wear old clothes that you do not mind getting oily. Because every learner needs a work stand, the course is limited to eight people."
+        },
+        {
+          "label": "B",
+          "text": "British Sign Language: Level 1. Tuesdays, 6.30-8.30 pm, twenty weeks from 13 January. £210, including the exam fee. Tutor: Hannah Lowe. Learn to hold simple conversations about everyday topics such as family, work and travel. Hannah is Deaf and teaches in sign language from the very first evening, which past learners say is the quickest way to make progress. The course ends with a short practical exam, and you must attend at least 16 of the 20 sessions to be entered for it."
+        },
+        {
+          "label": "C",
+          "text": "Upholstery for Beginners. Wednesdays, 6.00-9.00 pm, ten weeks from 14 January. £165. Tutor: Rosa Ferreira. Give a tired old chair a new life. Bring a small item, such as a dining chair or a footstool, to the first class. Rosa will look at it and advise you on the fabric, foam and other materials you will need to buy, as these are not included in the course fee. We cannot accept larger pieces of furniture, because storage space between classes is limited."
+        },
+        {
+          "label": "D",
+          "text": "Creative Writing: Short Stories. Thursdays, 7.00-8.30 pm, eight weeks from 15 January. £88. Tutor: Dr Ifeoma Nwosu. Whether you have been writing for years or have never finished a story, this friendly group will help you find your own voice. Expect to write about 500 words between classes and to share your work for discussion. The best stories of the term will appear in a collection that the college prints each summer. This course can also be followed online on the same evening; please tell us which you would prefer when you enrol."
+        },
+        {
+          "label": "E",
+          "text": "Bread Making. Fridays, 6.30-9.00 pm, five weeks from 16 January. £115, including all ingredients. Tutor: Viktor Hansen. From a simple white loaf to sourdough and Danish pastries, you will bake something different every week and take it home with you, so remember to bring a large container or a cloth bag. Places on this course always go quickly, and we strongly advise you to enrol early. Please let us know about any food allergies when you book."
+        },
+        {
+          "label": "F",
+          "style": "note",
+          "text": "How to enrol: online at any time, or in person at main reception (Monday to Thursday, 9.00 am-8.00 pm). Learners aged 60 or over receive a 20% discount on all fees except the British Sign Language exam fee. A course with fewer than six learners a week before its start date may be cancelled, in which case you will receive a full refund. Parking in the staff car park is free after 5.30 pm."
+        }
+      ]
+    },
+    {
+      "title": "Redstone Climbing Centre: A Guide for New Visitors",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "label": "G",
+          "text": "Redstone has 40 roped climbing routes on walls up to 15 metres high, as well as a separate bouldering area, where you climb without ropes on walls no higher than 4.5 metres, above thick safety mats. We are open from 10.00 am to 10.00 pm on weekdays and from 9.00 am to 7.00 pm at weekends."
+        },
+        {
+          "label": "H",
+          "text": "Before your first visit, every climber must complete a registration form on our website. If you are under 18, the form must also be signed by a parent or guardian. Experienced climbers who want to use the ropes without supervision must first pass a belay check with a member of staff. The check is free and takes about fifteen minutes. If you do not pass, we will suggest a suitable course."
+        },
+        {
+          "label": "I",
+          "text": "If you have never used ropes before, book our Learn the Ropes course: two two-hour sessions for £45, in which you will learn to tie in and to belay a partner safely. Once you have completed it, you will be given a green climbing card, which allows you to climb without an instructor. No course is needed for bouldering, but all first-time visitors must attend a ten-minute safety talk, which starts every hour, on the hour."
+        },
+        {
+          "label": "J",
+          "text": "Children under 14 must be supervised at all times by an adult who holds a green climbing card or has passed a belay check. Children under eight may only use the bouldering area, during our family sessions on Saturday and Sunday mornings."
+        },
+        {
+          "label": "K",
+          "text": "Entry costs £12 for adults, or £9 before 4.00 pm on weekdays. Harnesses are included in the entry price, but climbing shoes, which must be worn on all walls, cost £4 to hire. To reduce the amount of dust in the air, loose chalk is not permitted; please use a chalk ball instead, available from reception for £3."
+        },
+        {
+          "label": "L",
+          "text": "Our first-floor café overlooks the walls and serves hot food until 8.00 pm. Lockers in the changing rooms take a £1 coin, which is returned to you when you collect your belongings. Please do not take food or drinks onto the climbing floor."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The first text describes five evening classes, A-E. Which class mentions the following information? Choose the correct letter, A-E. You may use any letter more than once.",
+      "optionsTitle": "List of Classes",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Bicycle Maintenance"
+        },
+        {
+          "key": "B",
+          "text": "British Sign Language: Level 1"
+        },
+        {
+          "key": "C",
+          "text": "Upholstery for Beginners"
+        },
+        {
+          "key": "D",
+          "text": "Creative Writing: Short Stories"
+        },
+        {
+          "key": "E",
+          "text": "Bread Making"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a limit on the size of the group because of the equipment each person uses",
+          "answer": [
+            "A"
+          ],
+          "explanation": "The bicycle class is 'limited to eight people' because 'every learner needs a work stand', and a work stand is equipment. Upholstery also mentions a limit, but it is on the size of the furniture, not on the number of learners.",
+          "evidence": "Because every learner needs a work stand, the course is limited to eight people."
+        },
+        {
+          "n": 2,
+          "prompt": "a minimum number of classes that learners must go to",
+          "answer": [
+            "B"
+          ],
+          "explanation": "To take the sign language exam, 'you must attend at least 16 of the 20 sessions'. 'Must go to' paraphrases 'must attend'. No other class sets an attendance rule.",
+          "evidence": "you must attend at least 16 of the 20 sessions to be entered for it"
+        },
+        {
+          "n": 3,
+          "prompt": "additional costs for materials that learners pay for themselves",
+          "answer": [
+            "C"
+          ],
+          "explanation": "In the upholstery class you will need to buy fabric and foam, 'as these are not included in the course fee'. Bread Making is the trap: its fee covers 'all ingredients', so there is nothing extra to buy. The sign language fee also includes the exam.",
+          "evidence": "advise you on the fabric, foam and other materials you will need to buy, as these are not included in the course fee"
+        },
+        {
+          "n": 4,
+          "prompt": "the possibility of having your work printed",
+          "answer": [
+            "D"
+          ],
+          "explanation": "In Creative Writing, 'The best stories of the term will appear in a collection that the college prints each summer.' Learners whose stories are chosen will see their work in print.",
+          "evidence": "The best stories of the term will appear in a collection that the college prints each summer."
+        },
+        {
+          "n": 5,
+          "prompt": "a recommendation to book without delay",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The bread class says places 'always go quickly' and 'we strongly advise you to enrol early'. 'Book without delay' paraphrases 'enrol early'. The bicycle class has few places too, but it gives no advice about when to book.",
+          "evidence": "Places on this course always go quickly, and we strongly advise you to enrol early."
+        },
+        {
+          "n": 6,
+          "prompt": "a choice between attending in person and studying from home",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Creative Writing 'can also be followed online on the same evening', and learners say which they prefer when they enrol. Paragraph F says you can enrol online, but that is about booking, not about how the class is taught.",
+          "evidence": "This course can also be followed online on the same evening; please tell us which you would prefer when you enrol."
+        },
+        {
+          "n": 7,
+          "prompt": "advice about what clothing to wear",
+          "answer": [
+            "A"
+          ],
+          "explanation": "The bicycle class is held in a workshop, 'so please wear old clothes that you do not mind getting oily'. None of the other classes mentions clothes; the bread class only asks you to bring a container or a bag.",
+          "evidence": "please wear old clothes that you do not mind getting oily"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "The climbing centre closes at the same time every day.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph G gives a closing time of 10.00 pm on weekdays but 7.00 pm at weekends. The closing time changes, so the statement is FALSE.",
+          "evidence": "We are open from 10.00 am to 10.00 pm on weekdays and from 9.00 am to 7.00 pm at weekends."
+        },
+        {
+          "n": 9,
+          "prompt": "Climbers who do not pass the belay check may try it again later the same day.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph H says only that staff 'will suggest a suitable course' if you do not pass. It says nothing about taking the check a second time, on the same day or any other."
+        },
+        {
+          "n": 10,
+          "prompt": "Visitors who only want to go bouldering do not have to complete a training course first.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph I states that 'No course is needed for bouldering'. First-time visitors must attend a ten-minute safety talk, but that is not a training course, so the statement is TRUE.",
+          "evidence": "No course is needed for bouldering"
+        },
+        {
+          "n": 11,
+          "prompt": "Climbers are allowed to bring their own loose chalk.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph K says 'loose chalk is not permitted' and asks climbers to use a chalk ball instead. This contradicts the statement.",
+          "evidence": "loose chalk is not permitted; please use a chalk ball instead"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "short-answer",
+      "instructions": "Answer the questions below, using information from the second text. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 12,
+          "prompt": "Who must also sign the registration form of a climber aged under 18?",
+          "answer": [
+            "parent or guardian"
+          ],
+          "explanation": "Paragraph H says the form of anyone under 18 'must also be signed by a parent or guardian'. A member of staff is mentioned in the same paragraph, but staff carry out the belay check; they do not sign the form.",
+          "evidence": "If you are under 18, the form must also be signed by a parent or guardian."
+        },
+        {
+          "n": 13,
+          "prompt": "What will beginners be given after finishing the Learn the Ropes course?",
+          "answer": [
+            "green climbing card",
+            "climbing card"
+          ],
+          "explanation": "Paragraph I says that once you have completed the course 'you will be given a green climbing card'. 'Finishing' paraphrases 'completed'. Do not write 'belay check', which is the test for climbers who already have experience.",
+          "evidence": "Once you have completed it, you will be given a green climbing card"
+        },
+        {
+          "n": 14,
+          "prompt": "What do visitors need in order to use a locker?",
+          "answer": [
+            "£1 coin",
+            "a £1 coin"
+          ],
+          "explanation": "Paragraph L says the lockers 'take a £1 coin', which you get back afterwards. The other prices in the text (£3, £4) are for a chalk ball and shoe hire.",
+          "evidence": "Lockers in the changing rooms take a £1 coin"
+        }
+      ]
+    }
+  ]
+}

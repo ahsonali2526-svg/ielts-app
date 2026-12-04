@@ -1,0 +1,265 @@
+{
+  "kind": "reading",
+  "id": "ac-t16-p2",
+  "module": "academic",
+  "test": 16,
+  "part": 2,
+  "title": "Neither Home Nor Work: In Search of the Third Place",
+  "blurb": "Cafés, launderettes and libraries can hold a neighbourhood together. Researchers ask why these informal meeting places matter, why so many are struggling and whether they can be created on purpose.",
+  "topic": "society",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Neither Home Nor Work: In Search of the Third Place",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Ask people where they feel part of their neighbourhood and many will mention neither their home nor their workplace. Instead they name a café where the owner knows their order, a barber's shop where the same faces gather on Saturday mornings, a market stall or a bench outside a corner shop. Since the late 1980s, when an American sociologist popularised the term, such spaces have been known as 'third places', the first being the home and the second the workplace. What defines them is not their function but their atmosphere. They are neutral ground, where nobody is a host and nobody a guest; they cost little or nothing to enter; social rank counts for little inside them; and the main activity, whatever is officially on sale, is conversation."
+        },
+        {
+          "label": "B",
+          "text": "Why should such places matter? Part of the answer lies in the kind of relationship they foster. Close friends and family offer emotional support, but they tend to know the same people and hear the same news as we do. Casual acquaintances move in different circles, and sociologists have long argued that they are a surprisingly important source of fresh information, from job vacancies to the name of a reliable plumber. Dr Ines Vallejo, an urban sociologist who spent two years observing launderettes in three port cities, found that regular customers rarely became close friends. Yet they swapped advice, kept an eye on each other's children and passed on news of work, and long-standing customers could name roughly twice as many people living in their street as newer ones could."
+        },
+        {
+          "label": "C",
+          "text": "Many observers believe that such places are disappearing. In a number of countries, local pubs and independent cafés have closed in large numbers as rents have risen and shopping has moved to out-of-town centres or online. Where new venues have opened, they are not always third places in the original sense. Professor Hideo Matsuda, an architect who studies commercial interiors, points out that many chain coffee shops are now laid out around takeaway sales, with long queuing areas, few tables and seats that are comfortable for twenty minutes but not for an hour. Even when customers do stay, they often sit alone behind a laptop and headphones. 'The room is full,' Matsuda observes, 'but nobody in it is available.'"
+        },
+        {
+          "label": "D",
+          "text": "The question has taken on new urgency as concern about loneliness has grown, particularly among older people living alone. Dr Amara Okonkwo, a public health researcher, followed some 1,800 people over the age of sixty-five for four years. Those who visited a café, club or library at least once a week reported markedly lower levels of loneliness and made fewer visits to their doctor for minor complaints. Okonkwo is cautious, however, about what this shows. People who are already sociable and in good health are more likely to go out in the first place, so the venues may be attracting contented people rather than making people contented. To separate the two, her team is now studying residents whose nearest café closed during the research period, to see whether losing a third place leaves people lonelier."
+        },
+        {
+          "label": "E",
+          "text": "There is also an economic puzzle. A third place produces benefits that its owner cannot easily charge for. The pensioner who spends two hours over a single cup of tea is, from the café's point of view, occupying a table that could have served four paying customers. Lars Brekke, an economist who studies small businesses, argues that this is why third places are so fragile: 'Their value to the neighbourhood is far greater than their value to whoever is paying the rent.' In his view, the market left to itself will always produce fewer such places than a community needs. Some local authorities have accepted this argument and offer reduced business taxes to venues that host free community activities, although Brekke concedes that it is hard to check whether the activities actually take place."
+        },
+        {
+          "label": "F",
+          "text": "Could the internet fill the gap? Online forums, multiplayer games and neighbourhood message groups certainly share some features of the third place: they are open, informal and built around conversation. For people with limited mobility, or those living in remote areas, they may be the most accessible meeting places available. Vallejo, however, doubts that they can replace physical spaces. Online, she notes, people can choose exactly whom they talk to, and they tend to seek out others with similar views and interests. The launderette, by contrast, makes people who would never otherwise meet share a bench while their washing spins. It is this unplanned mixing, she argues, that makes third places valuable to a neighbourhood as a whole and not just to the individuals who use them."
+        },
+        {
+          "label": "G",
+          "text": "If third places matter, can they be created deliberately? Planners have tried, with mixed results. Expensive new plazas often stand empty, while a scruffy bakery with three plastic chairs outside becomes the centre of a street's life. Matsuda believes the lesson is that nobody can design a community, but planners can avoid making one impossible. Ground-floor units small enough for independent businesses to afford, wide pavements, public seating and libraries that let people stay without borrowing anything are, in his view, the raw materials. Several cities have begun turning their libraries into exactly this kind of space, adding cafés, workshops and longer opening hours. Whether the people who use them go on to form a community, though, is something no architect can promise."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "A short history of public meeting places"
+        },
+        {
+          "key": "ii",
+          "text": "Valuable to many but profitable to few"
+        },
+        {
+          "key": "iii",
+          "text": "Why our least close contacts can be the most useful"
+        },
+        {
+          "key": "iv",
+          "text": "Preparing the ground rather than building the result"
+        },
+        {
+          "key": "v",
+          "text": "The cost of loneliness to health services"
+        },
+        {
+          "key": "vi",
+          "text": "Premises designed for a quick visit"
+        },
+        {
+          "key": "vii",
+          "text": "Sociable places or sociable people?"
+        },
+        {
+          "key": "viii",
+          "text": "What a chosen circle cannot provide"
+        },
+        {
+          "key": "ix",
+          "text": "Tax rules that favour large chains"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph B contrasts close friends, who 'hear the same news as we do', with casual acquaintances, who are 'a surprisingly important source of fresh information'. Vallejo's launderette study supports this point. The heading sums up the idea that weak relationships bring useful information.",
+          "evidence": "Casual acquaintances move in different circles, and sociologists have long argued that they are a surprisingly important source of fresh information"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph C explains that new chain coffee shops are 'laid out around takeaway sales', with few tables and seats that are comfortable 'for twenty minutes but not for an hour'. These are premises designed for a quick visit. Heading ix may tempt because chains are mentioned, but taxes are not discussed here.",
+          "evidence": "many chain coffee shops are now laid out around takeaway sales, with long queuing areas, few tables and seats that are comfortable for twenty minutes but not for an hour"
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "The main idea of paragraph D is Okonkwo's question about cause and effect: the venues 'may be attracting contented people rather than making people contented'. Heading v may tempt because doctor visits are mentioned, but the paragraph never discusses costs to health services.",
+          "evidence": "so the venues may be attracting contented people rather than making people contented"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": [
+            "ii"
+          ],
+          "explanation": "Paragraph E argues that a third place's 'value to the neighbourhood is far greater than their value to whoever is paying the rent', so the market produces too few of them. Heading ii summarises this contrast. Heading ix is wrong because the tax reductions mentioned support community venues, not large chains.",
+          "evidence": "Their value to the neighbourhood is far greater than their value to whoever is paying the rent."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": [
+            "viii"
+          ],
+          "explanation": "Paragraph F asks whether online spaces could replace third places, and Vallejo argues that because people online 'can choose exactly whom they talk to', they miss the 'unplanned mixing' of a physical space. A chosen circle is what online groups offer, and unplanned mixing is what they cannot provide.",
+          "evidence": "Online, she notes, people can choose exactly whom they talk to, and they tend to seek out others with similar views and interests."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "In paragraph G, Matsuda says 'nobody can design a community, but planners can avoid making one impossible', and lists the 'raw materials' planners can provide. Providing raw materials is preparing the ground; the community itself is the result nobody can build.",
+          "evidence": "Matsuda believes the lesson is that nobody can design a community, but planners can avoid making one impossible."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. NB You may use any letter more than once.",
+      "optionsTitle": "List of Researchers",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Ines Vallejo"
+        },
+        {
+          "key": "B",
+          "text": "Hideo Matsuda"
+        },
+        {
+          "key": "C",
+          "text": "Amara Okonkwo"
+        },
+        {
+          "key": "D",
+          "text": "Lars Brekke"
+        }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "prompt": "A space can be crowded without encouraging people to interact.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "In paragraph C, Matsuda describes customers sitting alone with laptops and headphones and says 'The room is full, but nobody in it is available.' 'Crowded' paraphrases 'full', and nobody being available means people are not interacting.",
+          "evidence": "'The room is full,' Matsuda observes, 'but nobody in it is available.'"
+        },
+        {
+          "n": 8,
+          "prompt": "It may be difficult to confirm that a scheme to support third places is working as intended.",
+          "answer": [
+            "D"
+          ],
+          "explanation": "At the end of paragraph E, Brekke 'concedes that it is hard to check whether the activities actually take place' at venues receiving tax reductions. 'Difficult to confirm' paraphrases 'hard to check'. Okonkwo also wants to check something, but she is testing a research question, not a support scheme.",
+          "evidence": "Brekke concedes that it is hard to check whether the activities actually take place"
+        },
+        {
+          "n": 9,
+          "prompt": "A meeting place benefits a whole area most when it brings different kinds of people together by chance.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "In paragraph F, Vallejo argues that 'unplanned mixing' of people 'who would never otherwise meet' is what makes third places 'valuable to a neighbourhood as a whole'. 'By chance' paraphrases 'unplanned'.",
+          "evidence": "It is this unplanned mixing, she argues, that makes third places valuable to a neighbourhood as a whole"
+        },
+        {
+          "n": 10,
+          "prompt": "Planners should concentrate on creating the conditions in which a community might develop.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "In paragraph G, Matsuda says planners cannot design a community but can 'avoid making one impossible', providing 'the raw materials' such as small units, pavements and seating. These raw materials are the conditions for a community. Vallejo studies existing places but makes no recommendation to planners.",
+          "evidence": "Ground-floor units small enough for independent businesses to afford, wide pavements, public seating and libraries that let people stay without borrowing anything are, in his view, the raw materials."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "body": {
+        "kind": "text",
+        "title": "What makes a third place",
+        "text": "The idea of the third place became widely known in the late 1980s. Such places are recognised by their atmosphere more than by what they are used for. They are [[11]], so that no one is there as a host or a guest, and they are cheap or free to use. Inside, a person's [[12]] makes little difference. Although a café or shop may officially be selling something, people go there mainly for [[13]]."
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": [
+            "neutral ground",
+            "neutral"
+          ],
+          "explanation": "Paragraph A says third places 'are neutral ground, where nobody is a host and nobody a guest'. The summary repeats the host and guest idea, so the missing words are 'neutral ground'.",
+          "evidence": "They are neutral ground, where nobody is a host and nobody a guest"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "social rank",
+            "rank"
+          ],
+          "explanation": "Paragraph A says 'social rank counts for little inside them'. 'Makes little difference' paraphrases 'counts for little'.",
+          "evidence": "social rank counts for little inside them"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "conversation"
+          ],
+          "explanation": "Paragraph A ends by saying that 'the main activity, whatever is officially on sale, is conversation'. 'Mainly' paraphrases 'the main activity', so people go there mainly for conversation.",
+          "evidence": "the main activity, whatever is officially on sale, is conversation"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "launderette",
+      "meaning": "a shop with washing machines and dryers that customers pay to use"
+    },
+    {
+      "term": "acquaintance",
+      "meaning": "a person you know slightly but who is not a close friend"
+    },
+    {
+      "term": "plaza",
+      "meaning": "a large open public square in a town or city"
+    }
+  ]
+}

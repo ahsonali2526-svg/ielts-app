@@ -1,0 +1,164 @@
+{
+  "kind": "listening",
+  "id": "ls-t16-p4",
+  "test": 16,
+  "part": 4,
+  "title": "Who owns the catch? How fishing quotas work",
+  "blurb": "A lecture on why governments began limiting how many fish can be caught, how quotas are set and shared out, and the problems that quota systems have created.",
+  "topic": "environment",
+  "scenario": "You will hear part of a lecture on fishing quotas, given to students on an environmental management course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Owen Prothero",
+      "role": "Lecturer in environmental management",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone. Last week we looked at how forests are managed, and today we're heading out to sea, to look at fishing quotas: what they are, why they were introduced, and some of the problems they've caused. Let's begin with the basic difficulty that quotas were designed to solve."
+    },
+    {
+      "speaker": "A",
+      "text": "For most of history, the sea was what's called an open-access resource. Anyone with a boat could go out and catch as many fish as they liked. Now, it's often assumed that overfishing happens because fishers are greedy or don't understand the risks. But in fact, most of them understand very well. The problem is that if you decide to leave some fish in the water, so they can breed, those fish will probably just be caught by a competitor."
+    },
+    {
+      "speaker": "A",
+      "text": "So nobody has a reason to hold back. This is often called the 'tragedy of the commons', and it explains a great deal about how fish stocks have declined."
+    },
+    {
+      "speaker": "A",
+      "text": "Governments did try to control fishing long before quotas. They limited the size of boats, the power of their engines and the size of the holes in the nets, and above all, they limited the length of the season. But each time, fishing fleets found a way round the rules. If the season was shortened, they simply bought bigger boats and fished harder in the time they had."
+    },
+    {
+      "speaker": "A",
+      "text": "This became known as the 'race to fish', and it could reach extremes. By the early 1990s, one Pacific halibut fishery was open for just a few days a year, and boats went out in all weathers, because missing those days meant losing most of a year's income. Not surprisingly, the accident rate was terrible."
+    },
+    {
+      "speaker": "A",
+      "text": "The most famous warning, though, came from the Atlantic. The cod off the coast of Newfoundland, in eastern Canada, had supported fishing communities for centuries. But in 1992, stocks had fallen so far that the Canadian government stopped the fishery completely. Somewhere around thirty thousand people lost their jobs, and the cod have still not fully recovered."
+    },
+    {
+      "speaker": "A",
+      "text": "So, how does a quota system work? The first step is scientific. Researchers estimate how many fish there are in a stock, and the key figure here is what's known as the spawning stock. That's the total weight of the fish that are mature enough to breed, because they're the ones that produce the next generation."
+    },
+    {
+      "speaker": "A",
+      "text": "To estimate it, scientists combine two kinds of information. One is surveys by research vessels, which fish in exactly the same places every year. The other is the records of what's landed at the ports by the fishing fleet itself."
+    },
+    {
+      "speaker": "A",
+      "text": "From this, the scientists recommend a total allowable catch, usually shortened to TAC, which is the maximum amount of a species that can be taken in a year. But the final decision is made by politicians, not scientists. And for decades, in many parts of the world, ministers regularly set the TAC higher than the scientists' advice, often under pressure from the fishing industry."
+    },
+    {
+      "speaker": "A",
+      "text": "Once a TAC is agreed, it has to be divided up. Where several countries share a stock, the total is first split between those countries. Then each country decides how to share out its own part."
+    },
+    {
+      "speaker": "A",
+      "text": "And this is where the most influential idea comes in: the individual transferable quota. Instead of everyone chasing one big total, each fisher or company is given a fixed share of it, say half a per cent. Notice that it's a share, not a fixed number of tonnes, because the total goes up and down from year to year."
+    },
+    {
+      "speaker": "A",
+      "text": "These quotas are 'transferable', meaning they can be bought and sold like property. New Zealand introduced it in 1986 and now uses it for almost all its commercial fisheries, and many other countries have followed."
+    },
+    {
+      "speaker": "A",
+      "text": "Supporters say this ends the race to fish. If your share is guaranteed, you can fish when the weather is safe and when prices are high, and you have a reason to look after the stock, because a healthy stock makes your share more valuable."
+    },
+    {
+      "speaker": "A",
+      "text": "But quotas have created problems of their own. The best known is discarding. Most boats catch a mixture of species, and if a crew has no quota left for one of them, it can't legally bring that fish ashore. So the fish are thrown back over the side. You might hope they swim away, but most discarded fish don't survive. They're dead, or dying, by the time they're returned to the water."
+    },
+    {
+      "speaker": "A",
+      "text": "A related practice is called high-grading, where crews throw back smaller fish that are worth less, so that their quota is filled with the most valuable ones. To tackle this, the European Union began phasing in a ban on discards in 2015, and some fleets now carry cameras on board to check that the rules are followed."
+    },
+    {
+      "speaker": "A",
+      "text": "The second problem is about who ends up owning the fish. Because quotas can be sold, they tend to be bought up by large companies, and the real losers can be small coastal communities. A colleague of mine, Dr Ingrid Halvorsen, studied one stretch of coastline in detail and found that the share of quota held by local families had fallen by more than half in twenty years."
+    },
+    {
+      "speaker": "A",
+      "text": "Some governments have responded by reserving part of the quota for small boats, or by limiting how much any one owner can hold. Next week, we'll look at some of those solutions in more detail."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Fishing quotas",
+        "text": "# Why quotas were introduced\n- Open access: any fish left in the sea are likely to be taken by a [[1]]\n- Earlier controls: limits on boat size, engine power, net mesh and the length of the [[2]]\n- 'Race to fish': one halibut fishery was open for only a few [[3]] each year\n- Newfoundland cod (1992): about 30,000 people lost their [[4]]\n# Setting a quota\n- Key figure: total weight of the [[5]] stock (fish mature enough to breed)\n- Data: research vessel surveys and records of fish [[6]] at ports\n- Politicians often set the total allowable catch above the scientists' [[7]]\n# Individual transferable quotas\n- Each holder owns a fixed [[8]] of the total rather than a guaranteed tonnage\n- New Zealand: introduced in 1986, now used for almost all its commercial fisheries\n# Problems\n- Discarding: most fish thrown back do not [[9]]\n- Quota bought by large companies, so small coastal [[10]] may lose out"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["competitor"],
+          "explanation": "The lecturer says overfishing is not mainly about greed or ignorance. If you leave fish to breed, 'those fish will probably just be caught by a competitor'. 'Likely to be taken by' paraphrases 'will probably just be caught by'.",
+          "evidence": "those fish will probably just be caught by a competitor"
+        },
+        {
+          "n": 2,
+          "answer": ["season"],
+          "explanation": "The notes already list boat size, engine power and net mesh, so the missing control is the one the lecturer stresses with 'above all': the length of the season.",
+          "evidence": "and above all, they limited the length of the season"
+        },
+        {
+          "n": 3,
+          "answer": ["days"],
+          "explanation": "In the 'race to fish', one Pacific halibut fishery was 'open for just a few days a year'. 'Only' paraphrases 'just', and 'each year' paraphrases 'a year'.",
+          "evidence": "one Pacific halibut fishery was open for just a few days a year"
+        },
+        {
+          "n": 4,
+          "answer": ["jobs"],
+          "explanation": "When the Newfoundland cod fishery was closed in 1992, 'around thirty thousand people lost their jobs'. The notes give the number, so the gap needs what they lost.",
+          "evidence": "Somewhere around thirty thousand people lost their jobs"
+        },
+        {
+          "n": 5,
+          "answer": ["spawning"],
+          "explanation": "The key figure is 'the spawning stock', defined as the total weight of fish 'mature enough to breed'. Make sure you write the adjective that goes before 'stock'.",
+          "evidence": "the key figure here is what's known as the spawning stock"
+        },
+        {
+          "n": 6,
+          "answer": ["landed"],
+          "explanation": "Scientists combine research vessel surveys with 'the records of what's landed at the ports'. The notes turn this into 'records of fish landed at ports'.",
+          "evidence": "The other is the records of what's landed at the ports by the fishing fleet itself."
+        },
+        {
+          "n": 7,
+          "answer": ["advice"],
+          "explanation": "Scientists recommend the total allowable catch, but ministers 'regularly set the TAC higher than the scientists' advice'. 'Above' paraphrases 'higher than', and 'politicians' matches 'ministers'.",
+          "evidence": "ministers regularly set the TAC higher than the scientists' advice"
+        },
+        {
+          "n": 8,
+          "answer": ["share"],
+          "explanation": "Each fisher or company gets 'a fixed share' of the total. The lecturer stresses that it is a share and not a fixed number of tonnes, because the total changes every year.",
+          "evidence": "each fisher or company is given a fixed share of it, say half a per cent"
+        },
+        {
+          "n": 9,
+          "answer": ["survive"],
+          "explanation": "We might hope discarded fish swim away, 'but most discarded fish don't survive'. 'Thrown back' in the notes paraphrases 'discarded'.",
+          "evidence": "You might hope they swim away, but most discarded fish don't survive."
+        },
+        {
+          "n": 10,
+          "answer": ["communities"],
+          "explanation": "Because quotas can be sold, large companies buy them up, and 'the real losers can be small coastal communities'. 'Lose out' paraphrases 'losers', and 'bought by large companies' matches 'bought up by large companies'.",
+          "evidence": "and the real losers can be small coastal communities"
+        }
+      ]
+    }
+  ]
+}

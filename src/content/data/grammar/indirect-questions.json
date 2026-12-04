@@ -1,0 +1,474 @@
+{
+  "kind": "grammar-lesson",
+  "id": "indirect-questions",
+  "title": "Indirect and embedded questions",
+  "category": "sentence-structure",
+  "level": "intermediate",
+  "summary": "Put a question inside a polite opener or a statement ('Could you tell me where the exit is?', 'It is unclear whether the plan will work') by using statement word order, and introduce yes/no questions with if or whether.",
+  "whyItMatters": "Indirect questions appear all through the test: in General Training letters that request information, in Speaking when you ask the examiner to clarify a word, and in essays that say what is still unknown. They are also one of the most common sources of word-order errors at Band 5 and 6 ('Could you tell me where is the station?'). Getting the order right and choosing between if and whether gives you the accurate complex sentences that Band 7 expects.",
+  "sections": [
+    {
+      "heading": "What indirect questions are and when to use them",
+      "body": "A **direct question** asks something straight away: *Where is the exit?* An **indirect question** places the question inside a longer sentence. This makes it **more polite**, so it is the usual choice with strangers, staff and officials, and in formal letters.\n\nTwo kinds of opener introduce indirect questions:\n\n| Question openers (end with ?) | Statement openers (end with .) |\n| --- | --- |\n| Could you tell me ...? | I'd like to know ... |\n| Do you know ...? | I was wondering ... |\n| Do you happen to know ...? | I'm not sure ... |\n| Would you mind telling me ...? | I have no idea ... |\n| Can you remember ...? | I'd be grateful if you could tell me ... |\n\nThe same structure, often called an **embedded question**, also appears inside ordinary statements that are not requests at all: *Scientists still disagree about **how the first languages developed**. The leaflet explains **where the fire exits are**.*",
+      "examples": [
+        {
+          "en": "Do you know which platform the Glasgow train leaves from?",
+          "note": "A polite request for information at a station."
+        },
+        {
+          "en": "I'm not sure how many people will come to the workshop.",
+          "note": "A statement opener, so the sentence ends with a full stop."
+        }
+      ]
+    },
+    {
+      "heading": "Word order: like a statement, not a question",
+      "body": "After the question word, use **normal statement order: subject + verb**. Do not swap the subject and the verb, and do not add *do, does* or *did*.\n\n| Direct question | Indirect question |\n| --- | --- |\n| Where **is the bank**? | Could you tell me where **the bank is**? |\n| When **will the results be** ready? | Do you know when **the results will be** ready? |\n| How much **does the course cost**? | I'd like to know how much **the course costs**. |\n| Why **did they close** the road? | Do you know why **they closed** the road? |\n\nWhen *do, does* or *did* disappears, its tense moves to the main verb: *does ... cost* becomes *costs*, and *did ... close* becomes *closed*.\n\n**Subject questions** stay exactly the same, because they already have statement order: *Who **won** the match?* becomes *Do you know who **won** the match?*\n\nWhen you ask an indirect question **yourself, now**, keep the tense of the original question. Tenses only move back when you **report** a question that someone asked earlier (*She asked me where the bank was*).",
+      "examples": [
+        {
+          "en": "Could you tell me how often the shuttle bus runs?",
+          "note": "Does ... run becomes runs."
+        },
+        {
+          "en": "Do you know who left this umbrella here?",
+          "note": "Subject question: no change in word order."
+        },
+        {
+          "en": "I'd like to know when the new timetable will start.",
+          "note": "Will the new timetable start becomes the new timetable will start."
+        }
+      ]
+    },
+    {
+      "heading": "Yes/no questions: if or whether",
+      "body": "When the direct question has **no question word** (a yes/no question), introduce the indirect question with **if** or **whether**:\n\n- *Is the gallery free?* → *Do you know **if** / **whether** the gallery is free?*\n- *Can I pay by card?* → *I'd like to know **if** / **whether** I can pay by card.*\n\nIn most indirect questions both words are correct; *whether* sounds slightly more formal. Only **whether** is possible:\n\n- **after a preposition**: *We talked **about whether** to move.*\n- **before a to-infinitive**: *I can't decide **whether to apply** now or next year.*\n- **directly before or not**: *I don't know **whether or not** the shop is open.* (*if* is fine when *or not* comes at the end: *... if the shop is open or not.*)\n- **at the start of a sentence, as its subject**: ***Whether** the plan will work is not yet clear.*\n\nNever put *that* in front of *if* or *whether*: *Can you tell me **if** ...*, not *Can you tell me that if ...*.",
+      "examples": [
+        {
+          "en": "Could you check whether my application has arrived?",
+          "note": "A yes/no question (Has my application arrived?) made indirect with whether."
+        },
+        {
+          "en": "The team is still debating whether to launch the app this year.",
+          "note": "Whether + to-infinitive: if is not possible here."
+        }
+      ]
+    },
+    {
+      "heading": "Question mark or full stop?",
+      "body": "The punctuation depends on the **opener**, not on the question inside it.\n\n- If the opener is a **question**, end with a question mark: *Could you tell me when the library closes?*\n- If the opener is a **statement**, end with a full stop: *I'd like to know when the library closes.*\n\nThis matters in General Training letters, where polite requests such as *I would be grateful if you could tell me ...* and *I was wondering if you could ...* are statements, so they end with a full stop.\n\nA question word can also be followed by a **to-infinitive** when the subject is obvious: *I'm not sure **what to say**. Could you tell me **how to get** to the stadium? We need to decide **where to put** the new desks.*",
+      "examples": [
+        {
+          "en": "I would be grateful if you could let me know when the deposit will be returned.",
+          "note": "A statement opener in a formal letter: full stop, statement order."
+        },
+        {
+          "en": "Do you know how to change the language settings on this laptop?",
+          "note": "Question word + to-infinitive after a question opener."
+        }
+      ]
+    },
+    {
+      "heading": "Embedded questions in academic writing",
+      "body": "In essays and reports, embedded questions let you say what is **unknown, debated or worth investigating** without asking the reader a direct question, which can sound informal in Task 2.\n\n- *It is not yet clear **whether** remote working raises productivity.*\n- *Researchers disagree about **how much** screen time is harmful for young children.*\n- *The key issue is **who** should pay for the new infrastructure.*\n\nA whole embedded question can be the **subject** of a sentence. It takes a **singular verb**: ***Why** some cities grow faster than others **is** a question that economists have studied for decades.*",
+      "examples": [
+        {
+          "en": "What motivates people to volunteer is a more complex question than it first appears.",
+          "note": "An embedded question as the subject, followed by the singular verb is."
+        },
+        {
+          "en": "Governments must consider how the cost of the scheme will be shared between taxpayers and users.",
+          "note": "Statement order after how: the cost of the scheme will be shared."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Excuse me, could you tell me where is the nearest bus stop?",
+      "right": "Excuse me, could you tell me where the nearest bus stop is?",
+      "why": "After the question word, use statement order: subject (the nearest bus stop) + verb (is)."
+    },
+    {
+      "wrong": "I'd like to know what time does the swimming pool open on Sundays.",
+      "right": "I'd like to know what time the swimming pool opens on Sundays.",
+      "why": "Indirect questions do not use do, does or did. The present simple ending moves to the main verb: opens."
+    },
+    {
+      "wrong": "Could you tell me that if the room has a balcony?",
+      "right": "Could you tell me if the room has a balcony?",
+      "why": "If or whether introduces an indirect yes/no question on its own; do not add that."
+    },
+    {
+      "wrong": "I am writing to ask whether is there any parking near the venue.",
+      "right": "I am writing to ask whether there is any parking near the venue.",
+      "why": "After whether, use statement order: there is, not is there."
+    },
+    {
+      "wrong": "If the new policy will work remains to be seen.",
+      "right": "Whether the new policy will work remains to be seen.",
+      "why": "At the start of a sentence, as its subject, only whether is possible."
+    },
+    {
+      "wrong": "I was wondering if you could send me the application form?",
+      "right": "I was wondering if you could send me the application form.",
+      "why": "I was wondering is a statement, so the sentence ends with a full stop even though it works as a polite request."
+    },
+    {
+      "wrong": "We haven't decided if to rent a car or use public transport.",
+      "right": "We haven't decided whether to rent a car or use public transport.",
+      "why": "Before a to-infinitive, only whether is possible."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "letter",
+      "tip": "Formal and semi-formal letters often ask for information. Indirect questions make requests polite; check the word order and end statement openers with a full stop.",
+      "example": "I would be grateful if you could tell me whether the course fee includes the cost of materials and when the first session begins."
+    },
+    {
+      "where": "speaking",
+      "tip": "In Part 3, if you don't understand a word in a question, you can ask the examiner what it means. An indirect question sounds natural and keeps your grammar accurate under pressure.",
+      "example": "Sorry, could you tell me what you mean by 'public spaces'? Do you mean parks, or buildings like libraries as well?"
+    },
+    {
+      "where": "speaking",
+      "tip": "In Part 3, embedded questions help you think aloud and speculate while still sounding in control.",
+      "example": "I'm not sure whether the government should pay for it, but I do wonder how many people would actually use a new stadium after the first season."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "Use structures such as it is unclear whether or the question of how to show where the evidence runs out, a mark of a balanced argument.",
+      "example": "It is still unclear whether higher fuel taxes would change people's driving habits, or how rural families without public transport would cope."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "mcq",
+      "id": "ex-01",
+      "prompt": "Excuse me, could you tell me ____?",
+      "options": [
+        "where is the ticket office",
+        "where the ticket office is",
+        "where does the ticket office be",
+        "the ticket office is where"
+      ],
+      "answer": 1,
+      "explanation": "An indirect question uses statement order after the question word: where + subject (the ticket office) + verb (is). Where is the ticket office keeps the direct question order, and the other options are not possible English."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-02",
+      "prompt": "Direct: 'What time does the last ferry leave?' Indirect: Do you know what time the last ferry ____?",
+      "hint": "(leave)",
+      "answers": [
+        "leaves"
+      ],
+      "explanation": "Indirect questions drop does, so its present simple ending moves to the main verb: the last ferry leaves."
+    },
+    {
+      "kind": "order",
+      "id": "ex-03",
+      "prompt": "Put the words in order to make a polite question.",
+      "tokens": [
+        "Could you",
+        "tell me",
+        "how long",
+        "the journey",
+        "takes?"
+      ],
+      "explanation": "After the question opener, the embedded question has statement order: how long + subject (the journey) + verb (takes). The question mark belongs to the opener Could you tell me."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-04",
+      "segments": [
+        "I'd like to know",
+        "whether",
+        "is the hostel",
+        "close to",
+        "the city centre."
+      ],
+      "errorIndex": 2,
+      "correction": "the hostel is",
+      "explanation": "After whether, use statement order: subject (the hostel) + verb (is). Is the hostel is the word order of a direct question."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-05",
+      "prompt": "Direct: 'Is breakfast included in the price?' Indirect: I was wondering ____ breakfast is included in the price.",
+      "options": [
+        "that",
+        "what",
+        "do",
+        "if"
+      ],
+      "answer": 3,
+      "explanation": "Wonder is not followed by that here; what and do do not fit the structure. The direct question is a yes/no question with no question word, so the indirect version is introduced by if (or whether)."
+    },
+    {
+      "kind": "match",
+      "id": "ex-06",
+      "prompt": "Match each direct question with its indirect form.",
+      "pairs": [
+        [
+          "Where did she park?",
+          "Do you know where she parked?"
+        ],
+        [
+          "Did she park here?",
+          "Do you know if she parked here?"
+        ],
+        [
+          "Who parked here?",
+          "Do you know who parked here?"
+        ],
+        [
+          "Why does she park here?",
+          "Do you know why she parks here?"
+        ],
+        [
+          "Has she parked yet?",
+          "Do you know whether she has parked yet?"
+        ]
+      ],
+      "explanation": "Did and does disappear and their tense moves to the main verb (parked, parks). Yes/no questions take if or whether, and the subject question Who parked here? keeps its form."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-07",
+      "prompt": "Direct: 'Did the package arrive?' Indirect: Could you find out ____ the package arrived?",
+      "answers": [
+        "if",
+        "whether"
+      ],
+      "explanation": "A yes/no question becomes indirect with if or whether, and did disappears, leaving the past simple arrived. Both words are correct here."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-08",
+      "prompt": "Which sentence is punctuated and ordered correctly?",
+      "options": [
+        "I'd like to know how much the guided tour costs?",
+        "Could you tell me how much the guided tour costs.",
+        "I'd like to know how much the guided tour costs.",
+        "Could you tell me how much does the guided tour cost?"
+      ],
+      "answer": 2,
+      "explanation": "I'd like to know is a statement, so it ends with a full stop, and the embedded question has statement order (the guided tour costs). Could you tell me is a question and needs a question mark, and the last option wrongly keeps does."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-09",
+      "segments": [
+        "The committee",
+        "had a long discussion",
+        "about",
+        "if",
+        "the festival",
+        "should be cancelled."
+      ],
+      "errorIndex": 3,
+      "correction": "whether",
+      "explanation": "After a preposition such as about, only whether can introduce the embedded question: a discussion about whether the festival should be cancelled."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-10",
+      "prompt": "Direct: 'Who designed this building?' Indirect: I've always wondered who ____ this building.",
+      "hint": "(design)",
+      "answers": [
+        "designed"
+      ],
+      "explanation": "Who is the subject of the original question, which already has statement order, so nothing changes: who designed this building. Do not add did."
+    },
+    {
+      "kind": "order",
+      "id": "ex-11",
+      "prompt": "Put the words in order to make a sentence for an essay.",
+      "tokens": [
+        "It is",
+        "still unclear",
+        "whether",
+        "the new policy",
+        "will reduce",
+        "congestion."
+      ],
+      "explanation": "It is unclear whether + statement order is a useful way to show uncertainty in academic writing: whether + subject (the new policy) + verb (will reduce)."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-12",
+      "prompt": "I can't remember ____, so I'll have to call the restaurant and ask.",
+      "options": [
+        "where did I leave my umbrella",
+        "that where I left my umbrella",
+        "where left I my umbrella",
+        "where I left my umbrella"
+      ],
+      "answer": 3,
+      "explanation": "An embedded question uses statement order without did: where + I + left. That is never added before a question word, and the other two options use question order."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-13",
+      "prompt": "We haven't decided ____ to book a hotel or stay with friends.",
+      "answers": [
+        "whether"
+      ],
+      "explanation": "Before a to-infinitive, only whether is possible: whether to book. If cannot be followed by to + verb."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-14",
+      "segments": [
+        "Would you mind",
+        "telling me",
+        "when",
+        "the results",
+        "will be published?"
+      ],
+      "errorIndex": -1,
+      "explanation": "There is no error. Would you mind is followed by -ing (telling), the embedded question has statement order (the results will be published), and the question opener takes a question mark."
+    },
+    {
+      "kind": "match",
+      "id": "ex-15",
+      "prompt": "Match each direct question with the embedded version a researcher might write.",
+      "pairs": [
+        [
+          "Does the drug work in children?",
+          "It is not yet known whether the drug works in children."
+        ],
+        [
+          "Why do some patients recover faster?",
+          "The team is trying to establish why some patients recover faster."
+        ],
+        [
+          "How long do the side effects last?",
+          "The study did not measure how long the side effects last."
+        ],
+        [
+          "Who benefits most from the treatment?",
+          "It remains unclear who benefits most from the treatment."
+        ]
+      ],
+      "explanation": "In academic writing, embedded questions follow phrases such as it is not yet known, establish or it remains unclear. Each one uses statement order without do or does, and the yes/no question takes whether."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-16",
+      "prompt": "Direct: 'Will the library be open on Monday?' Indirect: I'd like to know ____.",
+      "options": [
+        "if the library will be open on Monday",
+        "if will the library be open on Monday",
+        "will the library be open on Monday",
+        "that the library will be open on Monday"
+      ],
+      "answer": 0,
+      "explanation": "A yes/no question becomes indirect with if or whether followed by statement order: the library will be. That would turn the question into a statement of fact."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-17",
+      "prompt": "Direct: 'Why did the meeting finish so late?' Indirect: Nobody has explained why the meeting ____ so late.",
+      "hint": "(finish)",
+      "answers": [
+        "finished"
+      ],
+      "explanation": "Did disappears in an indirect question, and its past tense moves to the main verb: the meeting finished."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-18",
+      "segments": [
+        "Do you happen",
+        "to know",
+        "how old",
+        "is this bridge",
+        "or who built it?"
+      ],
+      "errorIndex": 3,
+      "correction": "this bridge is",
+      "explanation": "After how old, the embedded question needs statement order: this bridge is. Who built it is a subject question, so it is already correct."
+    },
+    {
+      "kind": "order",
+      "id": "ex-19",
+      "prompt": "Put the words in order to make a sentence.",
+      "tokens": [
+        "I",
+        "have no idea",
+        "what",
+        "to wear",
+        "to the wedding."
+      ],
+      "explanation": "A question word can be followed by a to-infinitive when the subject is obvious: what to wear. The opener I have no idea is a statement, so the sentence ends with a full stop."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-20",
+      "prompt": "Which sentence is NOT correct?",
+      "options": [
+        "Whether the scheme will succeed is still uncertain.",
+        "If the scheme will succeed is still uncertain.",
+        "Nobody knows whether or not the scheme will succeed.",
+        "The question is whether the scheme will succeed."
+      ],
+      "answer": 1,
+      "explanation": "When the embedded question is the subject at the start of a sentence, only whether is possible, so the sentence beginning with If is wrong. Whether or not and the question is whether are both correct."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-21",
+      "prompt": "Direct: 'How many people are coming?' Indirect: I need to know how many people ____ so that I can book a table.",
+      "hint": "(come)",
+      "answers": [
+        "are coming",
+        "will come",
+        "will be coming"
+      ],
+      "explanation": "How many people is the subject, so the word order stays as in a statement: how many people are coming. Will come and will be coming also express the future here; do not add do or invert the verb."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-22",
+      "segments": [
+        "Please let me know",
+        "if or not",
+        "you will need",
+        "a parking space",
+        "on the day of the event."
+      ],
+      "errorIndex": 1,
+      "correction": "whether or not",
+      "explanation": "Directly before or not, only whether is possible: whether or not you will need. If is acceptable only when or not comes at the end of the clause (if you will need a parking space or not)."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-23",
+      "prompt": "In Speaking Part 3, you want the examiner to explain the word 'sustainable'. Which question is correct?",
+      "options": [
+        "Sorry, could you tell me what does 'sustainable' mean?",
+        "Sorry, could you tell me what is meaning 'sustainable'?",
+        "Sorry, could you tell me 'sustainable' what means?",
+        "Sorry, could you tell me what 'sustainable' means?"
+      ],
+      "answer": 3,
+      "explanation": "The embedded question needs statement order without does: what + 'sustainable' + means. The first option keeps does, and the other two are not possible English."
+    },
+    {
+      "kind": "order",
+      "id": "ex-24",
+      "prompt": "Put the words in order to make a polite request for a letter.",
+      "tokens": [
+        "I was wondering",
+        "whether",
+        "you could",
+        "send me",
+        "a copy",
+        "of the timetable."
+      ],
+      "explanation": "I was wondering whether you could ... is a polite statement opener followed by statement order (you could send). Because the opener is a statement, it ends with a full stop."
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "kind": "listening",
+  "id": "ls-t14-p3",
+  "test": 14,
+  "part": 3,
+  "title": "Planning a study of plate waste in the dining hall",
+  "blurb": "Two sustainability students and their tutor narrow down a project on food left uneaten in the university refectory, choose how to measure it and weigh up each source of data.",
+  "topic": "food",
+  "scenario": "You will hear two students, Kwame and Leonie, discussing their survey project on food waste with their tutor, Dr Achterberg.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Helen Achterberg",
+      "role": "Tutor on a sustainability module",
+      "gender": "female",
+      "accent": "american"
+    },
+    {
+      "id": "B",
+      "name": "Kwame",
+      "role": "Second-year environmental science student",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "C",
+      "name": "Leonie",
+      "role": "Second-year environmental science student",
+      "gender": "female",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Come in, both of you, and grab a chair. So, this is your survey project for the sustainability module. Remind me what you've settled on."
+    },
+    {
+      "speaker": "C",
+      "text": "We want to look at food waste in the refectory, the main dining hall."
+    },
+    {
+      "speaker": "A",
+      "text": "And what made you pick that? It wasn't one of the topics on my list, was it?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, it wasn't. I mean, we'd both noticed how much gets scraped into the bins after lunch. It's quite shocking. But to be honest, lots of things on campus are wasteful. What actually decided it was that the catering manager offered to let us see their sales records. Most groups have to collect every bit of their data themselves."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a real advantage. OK, let's look at your draft research question: 'How much food is wasted on campus, and why?'"
+    },
+    {
+      "speaker": "C",
+      "text": "We were a bit worried it's been done before. We found a study from another university that asked almost the same thing."
+    },
+    {
+      "speaker": "A",
+      "text": "I wouldn't worry about that. Repeating a study in a new setting is perfectly respectable. My concern is that 'on campus' takes in an awful lot: the refectory, the cafés, the kitchens in the halls of residence, the vending machines. That's far too much ground for a project like this."
+    },
+    {
+      "speaker": "C",
+      "text": "Should we drop the 'how much' part, then, and just ask why?"
+    },
+    {
+      "speaker": "A",
+      "text": "No, keep both halves of the question. Just limit it to the refectory. In fact, I'd go further and look only at lunch, because that's when it's busiest."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. Now, measuring the waste. Our first idea was to weigh each plate when it comes back to the tray return."
+    },
+    {
+      "speaker": "A",
+      "text": "Did you ask the catering staff about that?"
+    },
+    {
+      "speaker": "C",
+      "text": "We did, and they weren't keen. The trays go straight onto a conveyor belt into the kitchen, and stopping every one to weigh it would cause a huge queue."
+    },
+    {
+      "speaker": "B",
+      "text": "We also thought about asking people to estimate how much they'd left, as part of the questionnaire."
+    },
+    {
+      "speaker": "A",
+      "text": "People are terrible at that. They nearly always underestimate."
+    },
+    {
+      "speaker": "C",
+      "text": "So what we've agreed with catering is that we'll fix a camera above the conveyor belt and take a photo of each tray as it goes past. Then afterwards we'll give every photo a score: nothing left, a quarter left, half, and so on."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a well-established method. Good. And when are you planning to do all this?"
+    },
+    {
+      "speaker": "B",
+      "text": "We thought the first week of next term, while we're still full of energy."
+    },
+    {
+      "speaker": "A",
+      "text": "Hmm, I'd be careful there. In the first week, lots of students eat in the refectory who'll be cooking for themselves later on, so it won't be typical."
+    },
+    {
+      "speaker": "C",
+      "text": "And the exam period's no good either, because the place is half empty."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. So something like weeks five and six, in the middle of term, would give you a far more normal picture."
+    },
+    {
+      "speaker": "B",
+      "text": "Weeks five and six. Fine. Then there's the questionnaire. We're going to put a code on each table that people can scan to fill it in on their phones. And we were thinking of offering a prize draw to get more people to do it."
+    },
+    {
+      "speaker": "A",
+      "text": "I wouldn't bother with a prize. People sitting over lunch have time on their hands anyway, and a prize mostly attracts people who rush through just to enter. What really matters is length. If it takes more than about three minutes, people give up halfway, so cut it right down."
+    },
+    {
+      "speaker": "C",
+      "text": "We've got ten questions at the moment."
+    },
+    {
+      "speaker": "A",
+      "text": "Six or seven would be better. And look carefully at the wording. You've got 'Why did you waste food today?' Put like that, people feel they're being told off, and they'll just say they didn't leave anything. Something neutral, like 'Was there anything on your plate you didn't finish?', won't make anyone feel guilty."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a good point. And should we ask what course people are on, and which year they're in?"
+    },
+    {
+      "speaker": "A",
+      "text": "Only if you're going to use it. Are you planning to compare subjects?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not really, no."
+    },
+    {
+      "speaker": "A",
+      "text": "Then leave it out. It only makes the form longer. Now, let's go through your sources of data, because each one has its own issues. Start with the sales records."
+    },
+    {
+      "speaker": "B",
+      "text": "They tell us how many portions of each dish were sold every day."
+    },
+    {
+      "speaker": "A",
+      "text": "Those are going to be the backbone of your project. Without knowing how many meals went out, the photos on their own don't tell you very much. I'd say they're the most valuable thing you've got."
+    },
+    {
+      "speaker": "C",
+      "text": "Then there's the kitchen's waste log. They weigh whatever's left in the serving dishes at the end of each lunch."
+    },
+    {
+      "speaker": "B",
+      "text": "Someone told us they'd stopped doing that, though."
+    },
+    {
+      "speaker": "C",
+      "text": "They stopped the old paper log last year, but they started a new digital one in October."
+    },
+    {
+      "speaker": "A",
+      "text": "October? So that's only about six weeks of figures. That isn't long enough to show a pattern across a whole term, so be careful what you conclude from it. What about the photos? Did you check whether you need permission?"
+    },
+    {
+      "speaker": "B",
+      "text": "We did. Because the camera only points down at the trays and no faces are visible, the ethics office said we didn't need any special approval."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Then the thing to be ready for is the scoring. You might get eight hundred trays in one lunchtime. Going through every image and scoring it is going to eat up a lot of hours, so share it out between you from the start."
+    },
+    {
+      "speaker": "C",
+      "text": "And finally, we thought we'd interview a couple of the catering assistants about what gets left most often."
+    },
+    {
+      "speaker": "A",
+      "text": "By all means, but don't lean on it too heavily. Staff tend to remember the dramatic days, like the time a whole tray of curry went in the bin, rather than the ordinary ones. So it could give you a rather distorted picture. Use it to add a bit of colour, not as hard evidence."
+    },
+    {
+      "speaker": "B",
+      "text": "That makes sense."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. Send me the shorter questionnaire by Friday, and we'll take it from there."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What was the main reason the students chose their topic?",
+          "choices": [
+            "They had seen how much food was thrown away in the refectory.",
+            "It was on a list of topics suggested by their tutor.",
+            "They were offered information that other groups would not have."
+          ],
+          "answer": ["C"],
+          "explanation": "Kwame mentions the bins, but says 'lots of things on campus are wasteful', so that was not what decided it (A). 'What actually decided it' was the catering manager's offer of sales records, while most groups collect all their own data. B is wrong because the topic was not on the tutor's list.",
+          "evidence": "What actually decided it was that the catering manager offered to let us see their sales records."
+        },
+        {
+          "n": 2,
+          "prompt": "What does Dr Achterberg think about the students' draft research question?",
+          "choices": [
+            "It has already been answered by other researchers.",
+            "It covers too many different places.",
+            "It focuses too much on the amount of waste."
+          ],
+          "answer": ["B"],
+          "explanation": "She lists the refectory, cafés, hall kitchens and vending machines, calling it 'far too much ground'. A is wrong because she says repeating a study 'is perfectly respectable'. C is wrong because when Leonie suggests dropping the 'how much' part, she says 'keep both halves'.",
+          "evidence": "My concern is that 'on campus' takes in an awful lot: the refectory, the cafés, the kitchens in the halls of residence, the vending machines."
+        },
+        {
+          "n": 3,
+          "prompt": "How will the students measure the food left on plates?",
+          "choices": [
+            "by weighing each plate at the tray return",
+            "by asking diners to estimate what they left",
+            "by taking pictures of the trays"
+          ],
+          "answer": ["C"],
+          "explanation": "Weighing was their first idea, but catering staff objected because it would cause a queue. Estimates were rejected because people underestimate. They have agreed to photograph each tray on the conveyor belt and score the photos later.",
+          "evidence": "we'll fix a camera above the conveyor belt and take a photo of each tray as it goes past"
+        },
+        {
+          "n": 4,
+          "prompt": "When will the students collect their data?",
+          "choices": [
+            "at the beginning of term",
+            "in the middle of term",
+            "during the exam period"
+          ],
+          "answer": ["B"],
+          "explanation": "Kwame suggests the first week, but the tutor says it would not be typical. Leonie rules out the exam period because the refectory is half empty. They agree on weeks five and six, 'in the middle of term'.",
+          "evidence": "So something like weeks five and six, in the middle of term, would give you a far more normal picture."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO pieces of advice does Dr Achterberg give about the questionnaire?",
+      "options": [
+        { "key": "A", "text": "make it quick to complete" },
+        { "key": "B", "text": "try it out on friends first" },
+        { "key": "C", "text": "offer a prize for completing it" },
+        { "key": "D", "text": "word the questions so they do not sound critical" },
+        { "key": "E", "text": "ask which course and year respondents are in" }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "answer": ["A"],
+          "explanation": "She says 'what really matters is length' and that people give up if it takes more than about three minutes, so it must be quick to complete. C is the students' idea, which she rejects: 'I wouldn't bother with a prize'.",
+          "evidence": "What really matters is length. If it takes more than about three minutes, people give up halfway, so cut it right down."
+        },
+        {
+          "n": 6,
+          "answer": ["D"],
+          "explanation": "She warns that 'Why did you waste food today?' makes people feel 'told off', and suggests a neutral question that 'won't make anyone feel guilty'. E is wrong: she tells them to leave out course and year because they are not comparing subjects. B is never suggested.",
+          "evidence": "Something neutral, like 'Was there anything on your plate you didn't finish?', won't make anyone feel guilty."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching",
+      "instructions": "What does Dr Achterberg say about each source of data? Choose FOUR answers from the box and write the correct letter, A-F, next to each source.",
+      "optionsTitle": "Comments",
+      "options": [
+        { "key": "A", "text": "It may give a misleading impression." },
+        { "key": "B", "text": "It will take a long time to process." },
+        { "key": "C", "text": "It covers too short a period." },
+        { "key": "D", "text": "It needs special permission before it can be used." },
+        { "key": "E", "text": "It is likely to be the most useful source." },
+        { "key": "F", "text": "It is no longer collected." }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Sales records",
+          "answer": ["E"],
+          "explanation": "The tutor calls the sales records 'the backbone' of the project and says 'they're the most valuable thing you've got', because the photos mean little without them.",
+          "evidence": "I'd say they're the most valuable thing you've got."
+        },
+        {
+          "n": 8,
+          "prompt": "Kitchen waste log",
+          "answer": ["C"],
+          "explanation": "F is the trap: the paper log was stopped, but a new digital log began in October. The tutor's point is that six weeks of figures 'isn't long enough to show a pattern across a whole term'.",
+          "evidence": "So that's only about six weeks of figures. That isn't long enough to show a pattern across a whole term"
+        },
+        {
+          "n": 9,
+          "prompt": "Tray photographs",
+          "answer": ["B"],
+          "explanation": "D is the trap: the ethics office said no special approval was needed. The tutor's warning is that scoring hundreds of images 'is going to eat up a lot of hours', so it will take a long time.",
+          "evidence": "Going through every image and scoring it is going to eat up a lot of hours"
+        },
+        {
+          "n": 10,
+          "prompt": "Interviews with catering staff",
+          "answer": ["A"],
+          "explanation": "Staff remember unusual days rather than ordinary ones, so the interviews 'could give you a rather distorted picture'. 'Misleading impression' paraphrases 'distorted picture'.",
+          "evidence": "So it could give you a rather distorted picture."
+        }
+      ]
+    }
+  ]
+}

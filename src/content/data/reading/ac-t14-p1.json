@@ -1,0 +1,214 @@
+{
+  "kind": "reading",
+  "id": "ac-t14-p1",
+  "module": "academic",
+  "test": 14,
+  "part": 1,
+  "title": "Voices of Bronze: The Craft of the Bell Founder",
+  "blurb": "How founders mixed their metal, built moulds from clay and tuned the results, from an ancient Chinese tomb to the church towers of Europe, and why even famous bells sometimes crack.",
+  "topic": "history",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Voices of Bronze: The Craft of the Bell Founder",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Bells are among the oldest musical instruments still in everyday use. Bronze bells were being cast in China more than three thousand years ago, and in 1978 archaeologists in Hubei province opened the tomb of a ruler known as Marquis Yi of Zeng, who died around 433 BC. Inside was a set of sixty-five bronze bells. Unlike most European bells, which are round in cross-section, these were shaped rather like a flattened almond, so that each one produced two distinct notes depending on where it was struck. In Europe, bells spread with the monasteries of the early Middle Ages, calling monks to prayer and, later, warning whole towns of fire and attack."
+        },
+        {
+          "label": "B",
+          "text": "The metal itself has changed little over the centuries. Bell metal is a type of bronze containing roughly four parts of copper to one part of tin. Tin makes the alloy harder and gives it a clear, long-lasting ring, but it also makes it brittle: a bell with too much tin may shatter when it is struck, while one with too little sounds dull. Because cannon were also made from copper and tin, bells were often taken down in wartime and melted to make weapons."
+        },
+        {
+          "label": "C",
+          "text": "Large bells are traditionally cast in moulds made of loam, a mixture of clay and sand bound with materials such as straw and horsehair. The founder starts with the core, which forms the inside of the bell. A hollow structure of bricks is built around an upright post and covered with loam, and a wooden board cut to the exact inner profile of the bell, known as a strickle, is swept round the post so that the loam takes the correct shape. Over the dried core the founder builds a 'false bell' of loam, as thick as the finished metal will be, and fixes wax letters to its surface. The outer mould, called the cope, is formed over this. Once everything has dried, the cope is lifted off, the false bell is broken away and the cope is lowered back into position, leaving a narrow space in the exact shape of the bell."
+        },
+        {
+          "label": "D",
+          "text": "For casting, the mould is set in a pit, and earth is rammed tightly around it so that it can resist the pressure of the liquid metal, which is poured at more than 1,100 degrees Celsius. Because roads were poor and a finished bell might weigh several tonnes, medieval founders often travelled to the church that had ordered a bell and cast it on the spot, digging the pit in the churchyard or even inside the building. A large bell may then be left to cool for several days, since a sudden change of temperature can crack it. The best-known victim of such a change is the Tsar Bell in Moscow, which weighs around 200 tonnes. It was still standing in its casting pit when a fire broke out in 1737, and cold water poured onto the hot metal to protect it from the burning timbers above caused cracks, so that a huge piece broke away. The bell has never been rung."
+        },
+        {
+          "label": "E",
+          "text": "When struck, a bell sounds not a single note but a mixture of tones, called partials. The lowest, the hum note, lies about an octave below the note that listeners hear most clearly, and among the others is a minor third, which gives a bell its slightly mournful character. Early founders could do little more than adjust the main note roughly, chipping metal away with a hammer and chisel. In the 1890s, however, an English clergyman, Arthur Simpson, argued in print that the principal partials should be tuned to a precise relationship with one another. One English foundry adopted his ideas, and others gradually followed. Bells are now tuned on large lathes, which shave thin layers of metal from the inside of the bell as it turns."
+        },
+        {
+          "label": "F",
+          "text": "How a bell is hung affects how it is heard. A bell may be fixed in position and struck by a hammer, as in most clock towers, or swung so that a clapper inside it strikes the metal. In England, from the seventeenth century, church bells were increasingly mounted on full wheels, which allow each bell to be swung through a complete circle and held for a moment with its mouth facing upwards. This gives ringers precise control over when their bell sounds, and it led to change ringing, in which a team rings a set of bells in a constantly changing order rather than playing a tune."
+        },
+        {
+          "label": "G",
+          "text": "Even celebrated founders have had failures. The great hour bell at the Palace of Westminster in London, known as Big Ben, is in fact a second attempt: the first bell cracked while it was being tested in 1857 and was broken up. Its replacement, cast at the Whitechapel foundry in east London in 1858, cracked within months of being brought into use. Rather than being recast, it was turned so that the hammer would strike a different spot, and a lighter hammer was fitted. It still rings with its crack, which some listeners believe has given it a distinctive tone."
+        },
+        {
+          "label": "H",
+          "text": "Today only a handful of large bell foundries remain in Europe, and the Whitechapel foundry, which had been making bells since at least the sixteenth century, closed in 2017. Much of the work that survives is restoration: old bells are rehung on modern bearings, and cracked bells can now often be repaired by welding instead of being recast. Whether historic bells should be retuned is more contentious. Because tuning removes metal, it cannot be reversed, and the bodies that look after old churches often argue that the sound of a medieval bell is part of the heritage and should be kept, imperfections included."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Each of the bells found in the tomb of Marquis Yi could produce more than one note.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph A says the almond shape meant that 'each one produced two distinct notes depending on where it was struck'. Two notes is more than one, so the statement agrees with the passage.",
+          "evidence": "each one produced two distinct notes depending on where it was struck"
+        },
+        {
+          "n": 2,
+          "prompt": "Increasing the amount of tin in bell metal makes a bell less likely to break.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B says tin makes the alloy harder but also 'brittle', and that a bell with too much tin 'may shatter when it is struck'. More tin therefore makes breaking more likely, not less. The word 'harder' may tempt you towards TRUE, but brittleness is the opposite of strength here.",
+          "evidence": "it also makes it brittle: a bell with too much tin may shatter when it is struck"
+        },
+        {
+          "n": 3,
+          "prompt": "Bells cast in medieval churchyards were generally smaller than those made in permanent workshops.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D explains that founders travelled and cast bells in churchyards because roads were poor and bells were heavy. However, it never compares the size of these bells with bells made anywhere else, so there is no information on this."
+        },
+        {
+          "n": 4,
+          "prompt": "The Tsar Bell was damaged before it had ever been rung.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D says the bell cracked during a fire while it was still in its casting pit, and that it 'has never been rung'. Since it has never been rung at all, the damage must have come first, so the statement is TRUE.",
+          "evidence": "The bell has never been rung"
+        },
+        {
+          "n": 5,
+          "prompt": "In change ringing, the ringers perform well-known melodies.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F says that in change ringing a team rings the bells 'in a constantly changing order rather than playing a tune'. Performing melodies is exactly what change ringing does not do, so the statement contradicts the passage.",
+          "evidence": "a team rings a set of bells in a constantly changing order rather than playing a tune"
+        },
+        {
+          "n": 6,
+          "prompt": "The crack in Big Ben has made the bell quieter than it was when first installed.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph G says only that some listeners believe the crack has given the bell 'a distinctive tone'. A different tone is not the same as a lower volume, and the passage says nothing about how loud the bell is."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "flow",
+        "title": "Casting a bell in a loam mould",
+        "steps": [
+          "Bricks are built up around a post and coated with loam to make the [[7]], which will shape the inside of the bell.",
+          "A wooden board called a [[8]] is moved around the post to give the loam its exact profile.",
+          "A 'false bell' is added on top, and wax lettering is attached to it.",
+          "The [[9]] is formed over the false bell, taken off while the false bell is removed, and then put back.",
+          "The mould is placed in a pit, and [[10]] is pressed firmly around it so that it can withstand the molten metal."
+        ]
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "core"
+          ],
+          "explanation": "Paragraph C says the founder 'starts with the core, which forms the inside of the bell', made of bricks around a post and covered with loam. 'Shape the inside of the bell' paraphrases 'forms the inside of the bell'.",
+          "evidence": "The founder starts with the core, which forms the inside of the bell."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "strickle"
+          ],
+          "explanation": "In paragraph C, a wooden board cut to the inner profile, 'known as a strickle', is 'swept round the post'. 'Called' paraphrases 'known as', and 'moved around' paraphrases 'swept round'.",
+          "evidence": "a wooden board cut to the exact inner profile of the bell, known as a strickle, is swept round the post"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "cope"
+          ],
+          "explanation": "Paragraph C names the outer mould 'the cope' and says it is lifted off, the false bell is broken away, and the cope is lowered back into position. 'Taken off' and 'put back' paraphrase 'lifted off' and 'lowered back'. The core stays in place throughout, so it does not fit.",
+          "evidence": "the cope is lifted off, the false bell is broken away and the cope is lowered back into position"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "earth"
+          ],
+          "explanation": "Paragraph D says 'earth is rammed tightly around it so that it can resist the pressure of the liquid metal'. 'Pressed firmly' paraphrases 'rammed tightly', and 'withstand' paraphrases 'resist'. Loam is used for the mould itself, not to fill the pit.",
+          "evidence": "earth is rammed tightly around it so that it can resist the pressure of the liquid metal"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "The deepest of the tones that a bell produces is known as the ____.",
+          "answer": [
+            "hum note",
+            "hum"
+          ],
+          "explanation": "Paragraph E says that of the partials, 'The lowest, the hum note' lies about an octave below the main note. 'Deepest' paraphrases 'lowest'. The minor third is another partial, but it is not described as the lowest.",
+          "evidence": "The lowest, the hum note, lies about an octave below the note that listeners hear most clearly"
+        },
+        {
+          "n": 12,
+          "prompt": "English church bells were fitted to ____ so that they could turn a complete circle.",
+          "answer": [
+            "full wheels",
+            "wheels"
+          ],
+          "explanation": "Paragraph F says bells 'were increasingly mounted on full wheels, which allow each bell to be swung through a complete circle'. 'Fitted to' paraphrases 'mounted on'. A clapper is inside the bell and does not make it turn.",
+          "evidence": "church bells were increasingly mounted on full wheels, which allow each bell to be swung through a complete circle"
+        },
+        {
+          "n": 13,
+          "prompt": "Nowadays, a cracked bell can often be mended by ____ rather than being recast.",
+          "answer": [
+            "welding"
+          ],
+          "explanation": "Paragraph H says cracked bells 'can now often be repaired by welding instead of being recast'. 'Mended' paraphrases 'repaired', and 'rather than' paraphrases 'instead of'. Rehanging on modern bearings is a different kind of restoration and does not repair a crack.",
+          "evidence": "cracked bells can now often be repaired by welding instead of being recast"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "alloy",
+      "meaning": "a metal made by mixing two or more metals together"
+    },
+    {
+      "term": "clapper",
+      "meaning": "the metal piece hanging inside a bell that hits the side to make it ring"
+    },
+    {
+      "term": "lathes",
+      "meaning": "machines that turn an object round while a cutting tool shapes it"
+    }
+  ]
+}

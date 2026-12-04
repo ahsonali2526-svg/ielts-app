@@ -1,0 +1,280 @@
+{
+  "kind": "reading",
+  "id": "gt-t09-s3",
+  "module": "general",
+  "test": 9,
+  "part": 3,
+  "title": "The Long Way Home: The Journey of the European Eel",
+  "blurb": "Born in a sea without coasts and raised in rivers thousands of kilometres away, the European eel makes one of nature's strangest journeys, and fewer eels are completing it every year.",
+  "topic": "nature",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "The Long Way Home: The Journey of the European Eel",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For more than two thousand years, the European eel kept one of nature's best-guarded secrets. Fishermen caught eels in rivers and lakes all over the continent, yet nobody ever found one carrying eggs, and nobody had seen a baby eel. Aristotle decided that eels did not breed at all but came to life out of the mud, and later theories were hardly more convincing: in parts of England it was once widely believed that eels grew from horse hairs that had fallen into water. The truth, pieced together only over the last century or so, has turned out to be stranger than any of these ideas, and parts of it are still unknown."
+        },
+        {
+          "label": "B",
+          "text": "The first breakthrough came from the open ocean. In the early twentieth century, a Danish biologist spent years towing fine nets across the Atlantic, collecting tiny, transparent creatures shaped like willow leaves. These had once been classified as a separate species of fish, but by then they had been recognised as eel larvae. By recording where each one was caught and how big it was, he found that the larvae became smaller and smaller the further south-west he sailed. The very smallest came from the Sargasso Sea, a vast area of the western Atlantic and the only sea with no land boundaries; it is defined instead by the ocean currents that circle it. This, he argued, was where eels were born. His conclusion is still accepted today, even though no one has yet watched a European eel spawn in the wild."
+        },
+        {
+          "label": "C",
+          "text": "From the Sargasso Sea, the larvae are carried north-east by the Gulf Stream and the currents beyond it, a drift of several thousand kilometres. How long this takes is still debated, and estimates have ranged from under a year to almost three. As they approach the shallower waters near Europe, the larvae change shape, becoming slender and eel-like while remaining almost completely see-through. At this stage they are called glass eels, and in winter and spring they gather in huge numbers at river mouths from North Africa to Scandinavia."
+        },
+        {
+          "label": "D",
+          "text": "Once in fresh water, the young eels gradually darken and become known as elvers, and the second stage of their journey begins: upstream, against the current. Elvers are determined climbers. Faced with a waterfall or a weir, they wriggle up the damp rock and moss at its edges. Older eels can even cross short stretches of wet grass on rainy nights, taking in some oxygen through their skin while they are out of the water. In this way eels reach streams, ponds and lakes far inland, including some with no obvious link to the sea."
+        },
+        {
+          "label": "E",
+          "text": "There they settle down for what may be a very long stay. In this period, called the yellow eel stage after the colour of the fish's underside, eels hunt mainly at night, eating insects, worms, snails, small fish and almost anything else they can catch. Females generally grow larger than males and tend to remain in fresh water for longer, often for more than ten years. Then, one autumn, a remarkable change begins. The eel's back darkens, its belly turns silver and its eyes grow much larger, which is thought to help it see in the dim light of the deep ocean. At the same time its digestive system shrinks and it stops eating altogether. From now on it will live on the fat it has stored."
+        },
+        {
+          "label": "F",
+          "text": "These silver eels, as they are now known, set off downstream on dark nights, often when rivers are high after heavy rain, and head out into the Atlantic on a return journey of 5,000 kilometres or more. For a long time, nobody knew how they made it. In recent years, however, scientists have fitted silver eels with small electronic tags that record depth, temperature and light levels before detaching and floating to the surface. The data show that the eels dive to several hundred metres during the day and rise to shallower water at night, perhaps to avoid predators while saving energy. The tags also suggest that some eels travel surprisingly slowly and may take more than a year to complete the trip."
+        },
+        {
+          "label": "G",
+          "text": "It is a journey that fewer and fewer eels are making. Since about 1980, the number of glass eels reaching Europe's coasts has collapsed, in some places to a tiny fraction of earlier levels, and the species is now classed internationally as critically endangered. There appears to be no single explanation. Dams and weirs block the way upstream, and hydroelectric turbines kill many silver eels on their way down. A parasitic worm, accidentally brought to Europe in the 1980s with eels imported from Asia, damages the swim bladder that eels use to control their depth. Pollution, changing ocean conditions and heavy fishing have all played a part. Eel farming cannot simply fill the gap, because nobody has yet managed to breed European eels in captivity on a commercial scale. Farms must therefore fill their tanks with glass eels caught in the wild, adding to the pressure on the very population they rely on."
+        },
+        {
+          "label": "H",
+          "text": "Some progress is being made. On many rivers, ramps lined with bristles, rather like giant brushes, now help elvers to climb past weirs, and in some places eels are trapped above dams and carried downstream by hand. Dr Lucia Brennan, a fisheries ecologist at a coastal research station, believes rivers are where the greatest difference can be made. 'We can do very little about the ocean,' she says, 'but every barrier we open up means more eels reaching the sea, and every eel that reaches the sea is a chance for the next generation.' Whether such efforts will be enough remains to be seen."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The text has eight paragraphs, A-H. Which paragraph contains the following information? Choose the correct letter, A-H. You may use any letter more than once.",
+      "optionsTitle": "Paragraphs",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        },
+        {
+          "key": "G",
+          "text": "Paragraph G"
+        },
+        {
+          "key": "H",
+          "text": "Paragraph H"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "the reason why eel farms depend on young eels taken from rivers and coasts",
+          "answer": [
+            "G"
+          ],
+          "explanation": "Paragraph G explains that eels cannot yet be bred 'in captivity on a commercial scale', so farms 'must therefore fill their tanks with glass eels caught in the wild'. Paragraph H also describes people catching eels, but there they are moved past dams to help them, not taken for farming.",
+          "evidence": "Farms must therefore fill their tanks with glass eels caught in the wild"
+        },
+        {
+          "n": 2,
+          "prompt": "a mistaken idea about where eels come from",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph A gives two wrong ideas: Aristotle's belief that eels 'came to life out of the mud' and the English belief that they 'grew from horse hairs'. Paragraph B is about where eels really come from, which is still accepted today, so it is not a mistaken idea.",
+          "evidence": "Aristotle decided that eels did not breed at all but came to life out of the mud"
+        },
+        {
+          "n": 3,
+          "prompt": "a way in which eels can breathe when they are not in water",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph D says older eels crossing wet grass take 'in some oxygen through their skin while they are out of the water'. 'Breathe' paraphrases 'taking in oxygen'. Paragraph G mentions the swim bladder, but that controls depth, not breathing.",
+          "evidence": "taking in some oxygen through their skin while they are out of the water"
+        },
+        {
+          "n": 4,
+          "prompt": "a change in the eel's body that may improve its vision",
+          "answer": [
+            "E"
+          ],
+          "explanation": "In paragraph E, the eel's eyes 'grow much larger, which is thought to help it see in the dim light of the deep ocean'. 'May improve its vision' paraphrases 'is thought to help it see'. Paragraph F mentions light levels, but these are recorded by tags, not seen by eels.",
+          "evidence": "its eyes grow much larger, which is thought to help it see in the dim light of the deep ocean"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "The creatures collected by the Danish biologist had at one time been thought to be a different kind of fish.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B says the larvae 'had once been classified as a separate species of fish' before they were recognised as young eels. 'At one time been thought to be a different kind of fish' says the same thing.",
+          "evidence": "These had once been classified as a separate species of fish, but by then they had been recognised as eel larvae."
+        },
+        {
+          "n": 6,
+          "prompt": "The Sargasso Sea is bordered by land on one side.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B describes the Sargasso Sea as 'the only sea with no land boundaries', defined instead by the currents around it. A sea with no land boundaries cannot be bordered by land on one side, so the statement is contradicted.",
+          "evidence": "the only sea with no land boundaries"
+        },
+        {
+          "n": 7,
+          "prompt": "Glass eels arrive at Scandinavian rivers later in the year than at North African ones.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C says glass eels gather at river mouths 'from North Africa to Scandinavia' 'in winter and spring', but it does not compare arrival times in different places. It may seem likely, but the text gives no information on it."
+        },
+        {
+          "n": 8,
+          "prompt": "Female eels usually spend longer in fresh water than males do.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E says that females 'tend to remain in fresh water for longer' than males. 'Usually spend longer' paraphrases 'tend to remain ... for longer'.",
+          "evidence": "Females generally grow larger than males and tend to remain in fresh water for longer"
+        },
+        {
+          "n": 9,
+          "prompt": "Silver eels swim at greater depths at night than during the day.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The tags in paragraph F show that eels 'dive to several hundred metres during the day and rise to shallower water at night'. They are deeper by day, so the statement reverses the text.",
+          "evidence": "the eels dive to several hundred metres during the day and rise to shallower water at night"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-H, below. Choose the correct letter, A-H.",
+      "optionsTitle": "List of Words",
+      "options": [
+        {
+          "key": "A",
+          "text": "several"
+        },
+        {
+          "key": "B",
+          "text": "turbines"
+        },
+        {
+          "key": "C",
+          "text": "nets"
+        },
+        {
+          "key": "D",
+          "text": "depth"
+        },
+        {
+          "key": "E",
+          "text": "speed"
+        },
+        {
+          "key": "F",
+          "text": "carried"
+        },
+        {
+          "key": "G",
+          "text": "warmer"
+        },
+        {
+          "key": "H",
+          "text": "unknown"
+        }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "A species in trouble",
+        "text": "Far fewer young eels have reached Europe since about 1980, and the fall seems to have [[10]] causes rather than one. Barriers on rivers stop eels moving upstream, and [[11]] kill large numbers of adult eels as they swim towards the sea. A parasite brought from Asia harms the organ that eels need in order to adjust their [[12]] in the water. To help them, some rivers now have ramps covered in bristles, and in certain places eels are caught and [[13]] past dams."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph G says 'There appears to be no single explanation' and then lists dams, turbines, a parasite, pollution, ocean changes and fishing. So the fall has several causes. 'Unknown' is tempting, but the text names many of the causes, so they are not unknown.",
+          "evidence": "There appears to be no single explanation."
+        },
+        {
+          "n": 11,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph G says 'hydroelectric turbines kill many silver eels on their way down'; silver eels are the adults heading for the sea. 'Nets' may tempt you because fishing is mentioned, but the text links fishing to the decline in general, not to adults swimming downstream.",
+          "evidence": "hydroelectric turbines kill many silver eels on their way down"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "D"
+          ],
+          "explanation": "The worm 'damages the swim bladder that eels use to control their depth'. 'Adjust' paraphrases 'control'. 'Speed' fits the grammar but is not what the swim bladder controls.",
+          "evidence": "damages the swim bladder that eels use to control their depth"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "F"
+          ],
+          "explanation": "Paragraph H says eels 'are trapped above dams and carried downstream by hand'; 'caught' paraphrases 'trapped'. No other word in the list describes how people move the eels, and words such as 'warmer' or 'unknown' do not fit the grammar of the gap.",
+          "evidence": "eels are trapped above dams and carried downstream by hand"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "larvae",
+      "meaning": "the young of some animals, such as fish and insects, which look very different from the adults"
+    },
+    {
+      "term": "spawn",
+      "meaning": "(of fish and some other animals) to produce and release eggs"
+    },
+    {
+      "term": "weir",
+      "meaning": "a low wall built across a river to control the flow of water"
+    },
+    {
+      "term": "swim bladder",
+      "meaning": "a bag of air inside a fish's body that helps it float at a particular depth"
+    }
+  ]
+}

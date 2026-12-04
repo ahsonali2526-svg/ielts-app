@@ -1,0 +1,373 @@
+{
+  "kind": "listening",
+  "id": "ls-t18-p3",
+  "test": 18,
+  "part": 3,
+  "title": "Discussing a dissertation on hedges and traffic noise",
+  "blurb": "A geography student and her supervisor talk through her dissertation on whether a roadside hedge makes traffic noise more bearable for residents, from the pilot study to the limitations and the data she still has to sort out.",
+  "topic": "cities",
+  "scenario": "You will hear a geography student, Elif, talking to her dissertation supervisor, Dr Asante, about her research on traffic noise.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Kwame Asante",
+      "role": "Dissertation supervisor in human geography",
+      "gender": "male",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Elif",
+      "role": "Final-year geography student",
+      "gender": "female",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Hi, Elif, come in. So, you're about halfway through analysing your data?"
+    },
+    {
+      "speaker": "B",
+      "text": "A bit more than halfway. The questionnaires are all back, and the sound readings are done."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Before we get into the results, remind me how you ended up with this topic. Was it something from the urban design module?"
+    },
+    {
+      "speaker": "B",
+      "text": "That's what I'd planned at first, actually: something on cycle lanes. And I do live on a main road myself, but I've more or less got used to it. What changed my mind was a consultation leaflet that came through my door from the council. They want to plant hedges along the ring road, and the leaflet said it would make the road 'much quieter'. I wondered whether there was any evidence for that."
+    },
+    {
+      "speaker": "A",
+      "text": "Which is a perfectly good research question. Now, you piloted the questionnaire first, didn't you? How did that go?"
+    },
+    {
+      "speaker": "B",
+      "text": "Mostly fine. Nobody minded how long it was, and the questions about their homes were no problem. It was the rating scale that went wrong. I'd asked people to rate how annoying the traffic was from one to ten, and a couple of them thought one meant the most annoying, so their answers were the wrong way round."
+    },
+    {
+      "speaker": "A",
+      "text": "That happens more often than you'd think. What did you do about it?"
+    },
+    {
+      "speaker": "B",
+      "text": "I replaced the numbers with words, going from 'not at all annoying' to 'extremely annoying'. Nobody was confused after that."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. And for the sound readings, you borrowed the department's meter?"
+    },
+    {
+      "speaker": "B",
+      "text": "That's right. I took readings outside forty houses: twenty along the stretch of the ring road with the hedge, and twenty along the stretch with a wooden fence."
+    },
+    {
+      "speaker": "A",
+      "text": "I looked at your spreadsheet. The figures look reliable, and you took them at similar times of day, which is good. But I noticed that some readings were taken at the front gate and others right up by the front window. Distance from the road makes a big difference, so ideally it should be the same spot for every house."
+    },
+    {
+      "speaker": "B",
+      "text": "Ah. Some of the gardens were really long, so I just stood wherever I could. I'll check how many readings are affected."
+    },
+    {
+      "speaker": "A",
+      "text": "Do. So what are the results looking like?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, this is the interesting part. The hedge makes very little difference to the actual noise level: the houses behind it were only about two decibels quieter than the ones behind the fence, which you'd hardly notice. But the hedge group rated the traffic as much less annoying. I'm not sure what to make of it."
+    },
+    {
+      "speaker": "A",
+      "text": "It fits with quite a lot of earlier research, actually. A hedge as narrow as that one just isn't dense enough to soak up much sound. What seems to matter is that people can't see the traffic. When the source of a noise is out of sight, and you're looking at something green instead, people tend to find the noise less unpleasant."
+    },
+    {
+      "speaker": "B",
+      "text": "So it's more about what people see than what they hear."
+    },
+    {
+      "speaker": "A",
+      "text": "That's the most likely explanation, yes. Now, the examiners will want to see that you recognise your study's limitations. Forty houses isn't a huge sample, but it's fine for a dissertation, so I wouldn't make a point of it."
+    },
+    {
+      "speaker": "B",
+      "text": "And the fact that I only looked at one road?"
+    },
+    {
+      "speaker": "A",
+      "text": "That's the nature of a case study. But there are two things you really must discuss. The first is the season. You collected everything in June and July, when the hedge was in full leaf. In winter, if it loses its leaves, people's answers might change."
+    },
+    {
+      "speaker": "B",
+      "text": "It's mostly hawthorn, so yes, it does lose its leaves. I hadn't thought of that."
+    },
+    {
+      "speaker": "A",
+      "text": "The second is your covering letter. You told residents that the study was about whether hedges reduce noise. Some of them may well have given the answer they thought you were hoping for."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, I see. People who like the hedge might have rated the noise lower to support it."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. You can't change that now, but you have to acknowledge it."
+    },
+    {
+      "speaker": "B",
+      "text": "Should I also say that I didn't measure the noise inside people's homes?"
+    },
+    {
+      "speaker": "A",
+      "text": "I wouldn't. Your question was about the barrier along the street, and that's what you measured. Now, In the questionnaire you asked whether people had double glazing. What are you doing with that?"
+    },
+    {
+      "speaker": "B",
+      "text": "I was going to put it in an appendix, because it isn't really part of my main question."
+    },
+    {
+      "speaker": "A",
+      "text": "Actually, it could be very important. If more of the hedge group have double glazing, that alone might explain their lower annoyance scores."
+    },
+    {
+      "speaker": "B",
+      "text": "So I should split the results, and compare people with and without double glazing on each side of the ring road?"
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. Then you'll know whether the hedge effect is still there."
+    },
+    {
+      "speaker": "B",
+      "text": "Right, I'll break the results down that way, then."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Next, the interview with the council's highways officer. You said your notes were rather rushed."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, he talked very fast. To be honest, I was thinking of leaving the interview out altogether."
+    },
+    {
+      "speaker": "A",
+      "text": "Please don't. What you should do is email him the quotations you want to use and ask him to confirm that they're accurate. That's standard practice anyway."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, I'll do that this week. Oh, and one woman wrote at the end of her questionnaire that the lorries sound like 'a waterfall that never stops'. I wasn't sure what to do with it, because it's just one person's opinion."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a wonderful line. Why not open your introduction with it? It sets up the whole problem in a sentence."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, I like that. I'll use it to begin the dissertation, then."
+    },
+    {
+      "speaker": "A",
+      "text": "Last thing. In your background chapter you use the council's traffic counts for the ring road. When were those taken?"
+    },
+    {
+      "speaker": "B",
+      "text": "In 2019. I found them on the council website."
+    },
+    {
+      "speaker": "A",
+      "text": "That was before the new retail park opened, and traffic has gone up a lot since then. The council published a fresh set of counts last spring, so take those instead."
+    },
+    {
+      "speaker": "B",
+      "text": "Right, I'll swap the old figures for the new ones. Thanks, this has been really helpful."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What made Elif choose the topic of her dissertation?",
+          "choices": [
+            "a module on urban design",
+            "her own experience of living on a main road",
+            "a document produced by the local council"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Elif had planned to write about cycle lanes, and although she lives on a main road she has 'got used to it'. 'What changed my mind' was the council's consultation leaflet about planting hedges, so 'a document produced by the local council' paraphrases the leaflet.",
+          "evidence": "What changed my mind was a consultation leaflet that came through my door from the council."
+        },
+        {
+          "n": 2,
+          "prompt": "What problem did Elif's pilot study reveal?",
+          "choices": [
+            "The questionnaire took too long to complete.",
+            "Some people misunderstood a rating scale.",
+            "Some questions about people's homes were unclear."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Nobody minded the length (A), and the questions about homes 'were no problem' (C). 'It was the rating scale that went wrong': some people thought one meant the most annoying, so they answered the wrong way round.",
+          "evidence": "It was the rating scale that went wrong."
+        },
+        {
+          "n": 3,
+          "prompt": "What does Dr Asante say about Elif's sound readings?",
+          "choices": [
+            "They were taken at different times of day.",
+            "The meter may not have been accurate.",
+            "They were not all taken in the same position."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Some readings were taken at the front gate and others by the front window, so he wants the same spot for every house. He praises her for taking readings 'at similar times of day', which rules out A, and says the figures 'look reliable', which rules out B.",
+          "evidence": "But I noticed that some readings were taken at the front gate and others right up by the front window."
+        },
+        {
+          "n": 4,
+          "prompt": "How does Dr Asante explain Elif's main finding?",
+          "choices": [
+            "The hedge prevents residents from seeing the traffic.",
+            "The hedge absorbs more sound than the fence.",
+            "Residents behind the hedge have better windows."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "He says a hedge that narrow is not dense enough to soak up much sound, so B is wrong. 'What seems to matter is that people can't see the traffic', and he calls this 'the most likely explanation'. Double glazing (C) comes up later only as something Elif needs to check.",
+          "evidence": "What seems to matter is that people can't see the traffic."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO limitations does Dr Asante say Elif must discuss in her dissertation?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the small number of houses in the study"
+        },
+        {
+          "key": "B",
+          "text": "the time of year when the data was collected"
+        },
+        {
+          "key": "C",
+          "text": "the fact that only one road was studied"
+        },
+        {
+          "key": "D",
+          "text": "what residents were told about the purpose of the study"
+        },
+        {
+          "key": "E",
+          "text": "the lack of noise readings inside homes"
+        }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "answer": [
+            "B"
+          ],
+          "explanation": "The first thing she 'must discuss' is 'the season': all the data comes from June and July, when the hedge was in full leaf. A and C are dismissed (forty houses is 'fine', and one road is 'the nature of a case study'), and he advises against mentioning E.",
+          "evidence": "But there are two things you really must discuss. The first is the season."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "D"
+          ],
+          "explanation": "The second is the covering letter, which told residents the study was about whether hedges reduce noise, so some may have given the answer they thought she wanted. 'What residents were told about the purpose' paraphrases this.",
+          "evidence": "The second is your covering letter. You told residents that the study was about whether hedges reduce noise."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching",
+      "instructions": "What does Elif decide to do with each of the following? Choose FOUR answers from the box and write the correct letter, A-G, next to each item.",
+      "optionsTitle": "Actions",
+      "options": [
+        {
+          "key": "A",
+          "text": "leave it out completely"
+        },
+        {
+          "key": "B",
+          "text": "put it in an appendix"
+        },
+        {
+          "key": "C",
+          "text": "use it at the start of the dissertation"
+        },
+        {
+          "key": "D",
+          "text": "send it to someone to be checked"
+        },
+        {
+          "key": "E",
+          "text": "divide it into separate groups"
+        },
+        {
+          "key": "F",
+          "text": "replace it with more recent data"
+        },
+        {
+          "key": "G",
+          "text": "show it in a chart"
+        }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "prompt": "information about double glazing",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Elif planned to put it in an appendix (B), but Dr Asante says double glazing could explain the lower annoyance scores on its own. She suggests splitting the results into people with and without double glazing, and then decides: 'I'll break the results down that way'. That is dividing the data into separate groups.",
+          "evidence": "Right, I'll break the results down that way, then."
+        },
+        {
+          "n": 8,
+          "prompt": "notes from the interview with a council officer",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Elif was thinking of leaving the interview out (A), but Dr Asante says 'Please don't'. She will email the officer the quotations and ask him to confirm they are accurate, so they are sent to someone to be checked.",
+          "evidence": "What you should do is email him the quotations you want to use and ask him to confirm that they're accurate."
+        },
+        {
+          "n": 9,
+          "prompt": "one resident's comment about the noise",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Elif was unsure what to do with the 'waterfall' comment. Dr Asante suggests she 'open your introduction with it', and she agrees to 'use it to begin the dissertation'.",
+          "evidence": "Why not open your introduction with it?"
+        },
+        {
+          "n": 10,
+          "prompt": "the council's traffic counts",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Her counts are from 2019, before a retail park opened and traffic increased. The council published new counts last spring, and Elif will 'swap the old figures for the new ones'.",
+          "evidence": "Right, I'll swap the old figures for the new ones."
+        }
+      ]
+    }
+  ]
+}

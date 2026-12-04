@@ -1,0 +1,203 @@
+{
+  "kind": "reading",
+  "id": "gt-t08-s1",
+  "module": "general",
+  "test": 8,
+  "part": 1,
+  "title": "Local transport services and a tenants' repairs guide",
+  "blurb": "Compare five ways of getting around one town without a car of your own, then find out how tenants of a housing association get repairs done.",
+  "topic": "transport",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Getting Around Askerby: Five Local Transport Services",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Askerby Car Club. Need a car now and then but can't justify owning one? Our 14 cars are parked in marked bays around Askerby, and members book them through our app for anything from one hour to a whole week. Membership costs £60 a year, and driving is charged at £6.50 an hour. Members must be at least 21 and have held a full driving licence for two years or more. Each car must be returned to the bay it was taken from."
+        },
+        {
+          "label": "B",
+          "text": "Askerby Ring and Ride. This door-to-door minibus service is for residents who find it difficult to use ordinary buses because of age, disability or illness. Journeys must be booked by 3.00 pm on the day before you wish to travel, as we are unable to accept same-day bookings. Our drivers will help you to and from your front door and carry your shopping for you. Fares are the same as on local buses, and bus pass holders travel free. Minibuses run Monday to Saturday, 9.00 am to 5.00 pm."
+        },
+        {
+          "label": "C",
+          "text": "Askerby Water Bus. From April to the end of October, our boats leave every 30 minutes between Town Quay and Millbrook Marina, calling at the Riverside Arts Centre on the way. From November to March there is a reduced service at weekends only. The full journey takes 25 minutes. Bicycles and pushchairs are carried at no extra charge, although space on board is limited. Single tickets cost £2.80 and can be bought on board with cash or card."
+        },
+        {
+          "label": "D",
+          "text": "Pedal Askerby. Pick up a bike from any of our 30 docking stations and leave it at any other. An annual subscription costs £45, and the first 30 minutes of every journey are free; after that, you pay £1 for each additional 30 minutes. Electric bikes are available for an extra 50p per journey. Riders must be aged 16 or over. Bikes must always be left at a docking station: if you leave one anywhere else, you will be charged a £20 collection fee."
+        },
+        {
+          "label": "E",
+          "text": "Northgate Park and Ride. Leave your car at our 600-space car park just off the ring road. Buses depart every 12 minutes from 6.30 am to 8.00 pm, Monday to Saturday, and reach the bus station in about ten minutes. Parking is free and a return ticket costs £3. Up to three children under 16 travel free with each fare-paying adult. Only folding bicycles may be taken on the buses. Please note that the car park gates are locked at 9.00 pm, and vehicles left inside cannot be collected until the following morning."
+        }
+      ]
+    },
+    {
+      "title": "Holmfield Homes: Getting Repairs Done",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "label": "F",
+          "text": "As your landlord, Holmfield Homes is responsible for repairs to the structure and outside of your home, such as the roof, walls, windows and gutters. We also maintain the heating and hot water systems, the electrical wiring and any kitchen and bathroom fittings we have supplied. You are responsible for small jobs, for example replacing light bulbs and clearing a blocked sink, and for putting right any damage caused deliberately or carelessly by you or your visitors."
+        },
+        {
+          "label": "G",
+          "text": "The quickest way to report a repair is through your MyHolmfield online account, which is available 24 hours a day. You can upload photos of the problem and choose an appointment that suits you. Alternatively, call our repairs team on weekdays between 8.00 am and 6.00 pm. Please have your tenancy reference number ready when you call."
+        },
+        {
+          "label": "H",
+          "text": "We put repairs into three groups. Emergency repairs are problems that put someone's safety at risk or could seriously damage the building, such as a burst pipe, a total loss of electricity or a front door that will not lock. We will attend within four hours, day or night, all year round. Urgent repairs, such as a leaking toilet, are completed within three working days, and routine repairs, such as a sticking window, within 20 working days."
+        },
+        {
+          "label": "I",
+          "text": "For non-emergency repairs, you can choose a morning appointment (8.00 am to midday) or an afternoon one (midday to 4.00 pm), and we will send you a reminder by text the day before. Someone aged 18 or over must be at home to let our operative in. If nobody answers the door, the operative will leave a card and you will need to contact us to arrange another visit."
+        },
+        {
+          "label": "J",
+          "text": "Every Holmfield operative carries a photo identity card. Always ask to see it before you let anyone into your home, and if you have any doubts, ring us to check."
+        },
+        {
+          "label": "K",
+          "text": "By law, we must check every gas appliance we provide once a year. The safety check is free of charge and takes about 30 minutes. We will write to you with an appointment, and you must give us access; if we are unable to get in after three attempts, we may have to take legal action."
+        },
+        {
+          "label": "L",
+          "text": "If you are not happy with a repair, please tell us within 14 days and we will arrange for a supervisor to inspect the work."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The first text describes five transport services, A-E. Which service mentions the following information? Choose the correct letter, A-E. You may use any letter more than once.",
+      "optionsTitle": "List of Transport Services",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Askerby Car Club" },
+        { "key": "B", "text": "Askerby Ring and Ride" },
+        { "key": "C", "text": "Askerby Water Bus" },
+        { "key": "D", "text": "Pedal Askerby" },
+        { "key": "E", "text": "Northgate Park and Ride" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a requirement for users to have held a driving licence for a minimum length of time",
+          "answer": ["A"],
+          "explanation": "The Car Club says members must 'have held a full driving licence for two years or more', which is a minimum period of driving. Pedal Askerby also has an age limit (16 or over), but that is about age, not driving experience.",
+          "evidence": "Members must be at least 21 and have held a full driving licence for two years or more."
+        },
+        {
+          "n": 2,
+          "prompt": "a timetable that is cut back during part of the year",
+          "answer": ["C"],
+          "explanation": "The Water Bus runs every 30 minutes from April to October, but 'From November to March there is a reduced service at weekends only'. 'Cut back' paraphrases 'reduced'. The Park and Ride does not run on Sundays, but that is the same every week, not a seasonal change.",
+          "evidence": "From November to March there is a reduced service at weekends only."
+        },
+        {
+          "n": 3,
+          "prompt": "a service that cannot be arranged on the day of the journey",
+          "answer": ["B"],
+          "explanation": "Ring and Ride journeys must be booked by 3.00 pm the day before, and the leaflet adds 'we are unable to accept same-day bookings'. The Car Club also uses bookings, but nothing says a car cannot be booked on the day it is needed.",
+          "evidence": "we are unable to accept same-day bookings"
+        },
+        {
+          "n": 4,
+          "prompt": "an extra charge for not leaving a vehicle in the correct place",
+          "answer": ["D"],
+          "explanation": "Pedal Askerby charges 'a £20 collection fee' if a bike is left anywhere other than a docking station. The Car Club is the trap: its cars must be returned to the same bay, but no charge is mentioned for failing to do so.",
+          "evidence": "if you leave one anywhere else, you will be charged a £20 collection fee"
+        },
+        {
+          "n": 5,
+          "prompt": "free travel for young people who are with an adult",
+          "answer": ["E"],
+          "explanation": "At the Park and Ride, 'Up to three children under 16 travel free with each fare-paying adult'. Ring and Ride also offers free travel, but only to bus pass holders, and nothing there is said about children.",
+          "evidence": "Up to three children under 16 travel free with each fare-paying adult."
+        },
+        {
+          "n": 6,
+          "prompt": "staff who will carry passengers' bags",
+          "answer": ["B"],
+          "explanation": "Ring and Ride drivers 'carry your shopping for you'; shopping is what passengers have in their bags. No other service mentions staff helping with luggage or shopping.",
+          "evidence": "Our drivers will help you to and from your front door and carry your shopping for you."
+        },
+        {
+          "n": 7,
+          "prompt": "bicycles carried free of charge",
+          "answer": ["C"],
+          "explanation": "On the Water Bus, 'Bicycles and pushchairs are carried at no extra charge'. The Park and Ride may tempt you, but it only says that folding bicycles may be taken on its buses, not that they travel free.",
+          "evidence": "Bicycles and pushchairs are carried at no extra charge"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "Tenants are expected to change their own light bulbs.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph F lists 'replacing light bulbs' among the small jobs that tenants are responsible for. 'Change' paraphrases 'replace', so the statement agrees with the text.",
+          "evidence": "You are responsible for small jobs, for example replacing light bulbs and clearing a blocked sink"
+        },
+        {
+          "n": 9,
+          "prompt": "A front door that will not lock is only repaired on weekdays.",
+          "answer": ["FALSE"],
+          "explanation": "In paragraph H, a front door that will not lock is an emergency repair, and emergencies are attended 'day or night, all year round', which includes weekends. Weekdays are mentioned only for the phone line in paragraph G, so the statement contradicts the text.",
+          "evidence": "a front door that will not lock. We will attend within four hours, day or night, all year round."
+        },
+        {
+          "n": 10,
+          "prompt": "Tenants can change an appointment by replying to the reminder text.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph I says a reminder is sent by text the day before, but it never says whether tenants can reply to it, or explains how to change an appointment at all. The only rearranging mentioned is after a missed visit, when tenants must contact the company."
+        },
+        {
+          "n": 11,
+          "prompt": "Tenants have to pay for the yearly gas safety check.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph K says the check 'is free of charge'. The tenant must give access, and may face legal action if they do not, but they do not pay, so the statement is FALSE.",
+          "evidence": "The safety check is free of charge and takes about 30 minutes."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "short-answer",
+      "instructions": "Answer the questions below, using information from the second text. Choose NO MORE THAN THREE WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 12,
+          "prompt": "What should tenants have in front of them when they phone to report a repair?",
+          "answer": ["tenancy reference number", "reference number"],
+          "explanation": "Paragraph G asks callers to 'have your tenancy reference number ready'. 'Have in front of them' paraphrases 'have ... ready'.",
+          "evidence": "Please have your tenancy reference number ready when you call"
+        },
+        {
+          "n": 13,
+          "prompt": "What is the minimum age of the person who must let the operative in?",
+          "answer": ["18", "eighteen", "18 or over"],
+          "explanation": "Paragraph I says 'Someone aged 18 or over must be at home to let our operative in.' So the youngest person who can do this is 18. Do not confuse this with the age limits in the transport leaflet.",
+          "evidence": "Someone aged 18 or over must be at home to let our operative in."
+        },
+        {
+          "n": 14,
+          "prompt": "What should tenants check before allowing a repair worker into their home?",
+          "answer": ["photo identity card", "identity card"],
+          "explanation": "Paragraph J says every operative carries 'a photo identity card' and tells tenants to 'ask to see it before you let anyone into your home'. 'Repair worker' paraphrases 'operative'.",
+          "evidence": "Every Holmfield operative carries a photo identity card. Always ask to see it before you let anyone into your home"
+        }
+      ]
+    }
+  ]
+}

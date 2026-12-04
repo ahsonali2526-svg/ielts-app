@@ -1,0 +1,193 @@
+{
+  "kind": "reading",
+  "id": "ac-t15-p2",
+  "module": "academic",
+  "test": 15,
+  "part": 2,
+  "title": "Concrete That Mends Itself",
+  "blurb": "Bacteria, capsules and shape-changing fibres: can concrete be taught to seal its own cracks, and is it worth paying for?",
+  "topic": "technology",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Concrete That Mends Itself",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Concrete is the most widely used construction material on Earth; by volume, humanity gets through more of it than of any other manufactured substance. It is also, in one important respect, fragile. Concrete is immensely strong when squeezed but weak when stretched or bent, which is why most structures contain steel reinforcing bars. Almost all concrete cracks to some degree, as it shrinks while drying, as temperatures rise and fall and as loads move across it. Most of these cracks are too narrow to affect the strength of a structure. The danger lies in what they let in."
+        },
+        {
+          "label": "B",
+          "text": "Water seeping through a crack, particularly water carrying salt from the sea or from roads treated in winter, eventually reaches the steel. Steel inside concrete is normally protected by the strongly alkaline conditions around it, but salt breaks down that protection and the metal begins to rust. Because rust takes up more space than the steel from which it forms, it pushes outwards, widening the crack and eventually breaking off pieces of the surface, which exposes yet more steel to attack. Inspecting and repairing such damage is expensive, and in tunnels, foundations and structures under water it can be extremely difficult. It is this problem, rather than any wish to build stronger structures, that has driven research into concrete able to repair its own cracks."
+        },
+        {
+          "label": "C",
+          "text": "Ordinary concrete, in fact, already has a limited ability to heal. Engineers have long observed that very fine cracks, especially in structures that stay damp, can close up over time. This happens partly because particles of cement that did not react when the concrete was first made come into contact with water entering the crack and begin to harden, and partly because minerals dissolved in the water are deposited along the walls of the crack. Studies of Roman harbour walls, which have survived two thousand years of seawater, suggest that the ingredients the Romans used may have encouraged a similar process. But natural healing works only on the narrowest cracks, generally those no more than a tenth to two tenths of a millimetre wide, and it cannot be relied upon."
+        },
+        {
+          "label": "D",
+          "text": "The best-known attempt to improve on nature uses bacteria. Certain species, found in highly alkaline environments such as soda lakes, can form spores: dormant cells with tough outer walls that can survive for years without food or water. In bacterial concrete, these spores are added together with a nutrient, usually calcium lactate. Early attempts to stir them straight into the wet mix were disappointing, because many spores were crushed as the concrete hardened and its tiny pores closed up. Researchers therefore began to place spores and nutrient inside small porous pellets, often made of expanded clay, which shelter them. When a crack forms and water reaches the pellets, the spores become active, feed on the lactate and produce calcium carbonate, the main mineral in limestone, which gradually fills the gap. As they feed, the bacteria also use up oxygen, which may help to slow the rusting of nearby steel. Laboratory trials have reported cracks several tenths of a millimetre wide being sealed within a few months."
+        },
+        {
+          "label": "E",
+          "text": "Bacteria are not the only option. In some systems, tiny capsules or thin glass tubes filled with a liquid healing agent are scattered through the concrete; when a crack passes through one, it breaks and releases its contents, which then harden and seal the gap. Other designs imitate the network of blood vessels in the body, with channels through which a healing agent can be pumped from outside whenever damage occurs. A third approach uses polymer fibres that 'remember' their original shape: when the concrete is heated, the stretched fibres contract, drawing the two sides of a crack together. Each method has its weaknesses. A capsule can only be used once, and adding large numbers of capsules, or of clay pellets, can reduce the strength of the concrete itself."
+        },
+        {
+          "label": "F",
+          "text": "Specialists disagree about how widely such materials should be used. Dr Ingrid Solberg, a materials scientist who has tested several systems, regards bacteria as the most promising approach, because spores can wait for decades until a crack appears, whereas chemical healing agents may deteriorate while they wait. Professor Kwame Asante, a structural engineer, is more cautious. Laboratory specimens, Asante points out, are small, carefully made and kept in ideal conditions; whether healing will still occur after forty years in a real bridge deck is something nobody can yet say, because no self-healing structure has been in service for that long. For Dr Lucía Ferrer, a microbiologist, the main obstacle is biological: the inside of concrete is so alkaline that very few kinds of bacteria can survive there, and Ferrer argues that effort would be better spent searching for hardier species than refining the pellets."
+        },
+        {
+          "label": "G",
+          "text": "Cost is the objection raised most often. Self-healing concrete is considerably more expensive to produce than the ordinary kind, and Rajiv Menon, who manages the maintenance of a large network of road bridges, doubts that many clients will pay more now in order to save money decades later, particularly since those who commission a structure are rarely the ones who will have to maintain it. Dr Hana Kobayashi, who studies the economics of construction, sees the matter differently. The proper comparison, in Kobayashi's view, is not the price of the material but the total cost of a structure over its lifetime, including inspections, repairs and the disruption caused when a road or tunnel has to be closed. Judged in that way, the extra expense may well be justified for structures that are hard to reach, even if it makes no sense for a garden wall."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The passage has seven paragraphs, A-G. Which paragraph contains the following information? Choose the correct letter, A-G. NB You may use any letter more than once.",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Paragraph A" },
+        { "key": "B", "text": "Paragraph B" },
+        { "key": "C", "text": "Paragraph C" },
+        { "key": "D", "text": "Paragraph D" },
+        { "key": "E", "text": "Paragraph E" },
+        { "key": "F", "text": "Paragraph F" },
+        { "key": "G", "text": "Paragraph G" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a description of how damage, once started, can make itself worse",
+          "answer": ["B"],
+          "explanation": "Paragraph B explains that rust takes up more space than steel, so it widens the crack and breaks off the surface, which 'exposes yet more steel to attack'. This is damage that feeds itself. Paragraph A mentions cracking too, but only its causes, not a process that grows.",
+          "evidence": "it pushes outwards, widening the crack and eventually breaking off pieces of the surface, which exposes yet more steel to attack"
+        },
+        {
+          "n": 2,
+          "prompt": "an example of very old structures that have stood up to harsh conditions",
+          "answer": ["C"],
+          "explanation": "Paragraph C mentions Roman harbour walls 'which have survived two thousand years of seawater'. 'Very old' paraphrases 'two thousand years', and 'harsh conditions' refers to the seawater.",
+          "evidence": "Studies of Roman harbour walls, which have survived two thousand years of seawater"
+        },
+        {
+          "n": 3,
+          "prompt": "the reason why concrete structures usually contain metal",
+          "answer": ["A"],
+          "explanation": "Paragraph A says concrete is strong when squeezed 'but weak when stretched or bent, which is why most structures contain steel reinforcing bars'. Paragraph B also talks about steel, but it describes what happens to the steel, not why it is there.",
+          "evidence": "Concrete is immensely strong when squeezed but weak when stretched or bent, which is why most structures contain steel reinforcing bars"
+        },
+        {
+          "n": 4,
+          "prompt": "an explanation of why the way a method was carried out had to change",
+          "answer": ["D"],
+          "explanation": "Paragraph D says that stirring spores straight into the mix was 'disappointing' because many were crushed, so researchers 'began to place spores and nutrient inside small porous pellets'. The change of method and its reason are both in this paragraph.",
+          "evidence": "Early attempts to stir them straight into the wet mix were disappointing, because many spores were crushed as the concrete hardened and its tiny pores closed up"
+        },
+        {
+          "n": 5,
+          "prompt": "a comparison between a healing system and part of the human body",
+          "answer": ["E"],
+          "explanation": "Paragraph E says some designs 'imitate the network of blood vessels in the body', with channels that carry a healing agent. 'Imitate' expresses the comparison. Paragraph D describes living bacteria, but it does not compare anything with the human body.",
+          "evidence": "Other designs imitate the network of blood vessels in the body"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "flow",
+        "title": "How bacterial concrete seals a crack",
+        "steps": [
+          "Spores and calcium lactate are placed inside [[6]] made of expanded clay.",
+          "These are mixed into the concrete, where the spores stay inactive.",
+          "A crack forms and [[7]] gets into it, reaching the spores.",
+          "The spores become active and feed on the [[8]].",
+          "They produce calcium carbonate, which slowly fills the crack.",
+          "At the same time they consume [[9]], which may reduce corrosion of the steel."
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": ["pellets"],
+          "explanation": "Paragraph D says researchers place spores and nutrient 'inside small porous pellets, often made of expanded clay'. Capsules are mentioned in paragraph E, but they hold a liquid healing agent, not bacteria.",
+          "evidence": "Researchers therefore began to place spores and nutrient inside small porous pellets, often made of expanded clay"
+        },
+        {
+          "n": 7,
+          "answer": ["water"],
+          "explanation": "Paragraph D says the process begins 'When a crack forms and water reaches the pellets'. Salt is also mentioned in the passage, but in connection with rusting steel, not with waking the spores.",
+          "evidence": "When a crack forms and water reaches the pellets, the spores become active"
+        },
+        {
+          "n": 8,
+          "answer": ["lactate"],
+          "explanation": "Paragraph D says the spores 'feed on the lactate', the nutrient named in the first step of the flow-chart. 'Calcium lactate' is two words, so it breaks the word limit, and the passage itself uses 'lactate' alone at this point.",
+          "evidence": "the spores become active, feed on the lactate and produce calcium carbonate"
+        },
+        {
+          "n": 9,
+          "answer": ["oxygen"],
+          "explanation": "Paragraph D says that 'As they feed, the bacteria also use up oxygen, which may help to slow the rusting of nearby steel'. 'Consume' paraphrases 'use up', and 'corrosion' paraphrases 'rusting'.",
+          "evidence": "As they feed, the bacteria also use up oxygen, which may help to slow the rusting of nearby steel"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A-E.",
+      "optionsTitle": "List of People",
+      "options": [
+        { "key": "A", "text": "Ingrid Solberg" },
+        { "key": "B", "text": "Kwame Asante" },
+        { "key": "C", "text": "Lucía Ferrer" },
+        { "key": "D", "text": "Rajiv Menon" },
+        { "key": "E", "text": "Hana Kobayashi" }
+      ],
+      "items": [
+        {
+          "n": 10,
+          "prompt": "Whoever orders a new structure is unlikely to bear the later costs of keeping it in good condition.",
+          "answer": ["D"],
+          "explanation": "In paragraph G, Menon notes that 'those who commission a structure are rarely the ones who will have to maintain it'. 'Whoever orders' paraphrases 'those who commission', and 'keeping it in good condition' paraphrases 'maintain'. Kobayashi also discusses costs, but argues about lifetime cost, not about who pays.",
+          "evidence": "those who commission a structure are rarely the ones who will have to maintain it"
+        },
+        {
+          "n": 11,
+          "prompt": "Results obtained so far cannot show how well healing will work over a long period.",
+          "answer": ["B"],
+          "explanation": "In paragraph F, Asante points out that laboratory specimens are small and kept in ideal conditions, and that no self-healing structure 'has been in service for that long'. Solberg mentions decades too, but only to praise how long spores can wait, not to question test results.",
+          "evidence": "whether healing will still occur after forty years in a real bridge deck is something nobody can yet say"
+        },
+        {
+          "n": 12,
+          "prompt": "Research should concentrate on a different part of the problem.",
+          "answer": ["C"],
+          "explanation": "In paragraph F, Ferrer argues that effort 'would be better spent searching for hardier species than refining the pellets'. This is a call to shift research from the pellets to the bacteria themselves.",
+          "evidence": "Ferrer argues that effort would be better spent searching for hardier species than refining the pellets"
+        },
+        {
+          "n": 13,
+          "prompt": "The extra cost of the material may be worth paying for some structures but not for others.",
+          "answer": ["E"],
+          "explanation": "In paragraph G, Kobayashi says that, judged over a lifetime, the expense 'may well be justified for structures that are hard to reach', but not 'for a garden wall'. Menon also discusses cost, but doubts that clients will pay at all, without distinguishing between types of structure.",
+          "evidence": "the extra expense may well be justified for structures that are hard to reach, even if it makes no sense for a garden wall"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "alkaline", "meaning": "having the chemical properties of a base, the opposite of an acid; strongly alkaline substances can damage living cells" },
+    { "term": "spores", "meaning": "tiny inactive cells that some bacteria and other organisms produce, which can survive harsh conditions for a long time" },
+    { "term": "calcium carbonate", "meaning": "a hard white mineral that is the main substance in limestone and chalk" }
+  ]
+}

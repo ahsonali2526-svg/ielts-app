@@ -1,0 +1,281 @@
+{
+  "kind": "listening",
+  "id": "ls-t17-p1",
+  "test": 17,
+  "part": 1,
+  "title": "Reporting a missing suitcase at the airport",
+  "blurb": "A passenger whose suitcase did not arrive after a rerouted flight reports it at an airport baggage desk and finds out about delivery and what he can claim while he waits.",
+  "topic": "travel",
+  "scenario": "You will hear a man talking to an agent at an airport baggage services desk about a suitcase that has not arrived.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Priya",
+      "role": "Agent at the airport baggage services desk",
+      "gender": "female",
+      "accent": "british"
+    },
+    {
+      "id": "B",
+      "name": "Callum",
+      "role": "Passenger whose suitcase has not arrived",
+      "gender": "male",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, baggage services. How can I help?"
+    },
+    {
+      "speaker": "B",
+      "text": "Hi there. I hope you can help me. My suitcase didn't come off the carousel. I waited until the belt stopped, and the only thing left on it was somebody's pushchair."
+    },
+    {
+      "speaker": "A",
+      "text": "Oh dear, I'm sorry about that. Let's get a report started, and then we can try to track it down. Could I have your name first?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, it's Callum Strachan."
+    },
+    {
+      "speaker": "A",
+      "text": "And is that spelt S-T-R-A-U-G-H-A-N?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, there's no U or G in it. It's S-T-R-A-C-H-A-N. Don't worry, people get it wrong all the time."
+    },
+    {
+      "speaker": "A",
+      "text": "S-T-R-A-C-H-A-N. Got it. And where have you flown in from today?"
+    },
+    {
+      "speaker": "B",
+      "text": "From Perth, in Australia. It was meant to be Perth to Dubai, and then Dubai to here, but the first flight was delayed by about four hours, so they put me on a different route at the last minute. I came through Singapore instead."
+    },
+    {
+      "speaker": "A",
+      "text": "So you changed planes in Singapore."
+    },
+    {
+      "speaker": "B",
+      "text": "That's right. I only had about fifty minutes there, and I did wonder at the time whether my bag would make it."
+    },
+    {
+      "speaker": "A",
+      "text": "That's very likely what's happened. When a passenger is moved onto a new route, the bag has to be moved as well, and with a short connection it often gets left behind. Most bags in that situation arrive on the next flight. Now, can you describe the suitcase for me?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure. It's a hard case, the kind with a plastic shell rather than fabric. My partner and I bought a matching pair, so hers is exactly the same, except that hers is navy blue and mine's dark green."
+    },
+    {
+      "speaker": "A",
+      "text": "Dark green. And what size is it? We usually ask for the height in centimetres."
+    },
+    {
+      "speaker": "B",
+      "text": "It's the biggest one they made. I think it's seventy centimetres. No, hang on, the medium one was seventy. Mine's the large, so it's seventy-five."
+    },
+    {
+      "speaker": "A",
+      "text": "Seventy-five centimetres. Is there anything that would help our staff to recognise it? A lot of cases look very similar."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I normally tie a yellow ribbon round the handle, but it got caught on the belt at check-in, so I took it off. The most obvious thing is that one of the wheels is broken. It's been like that since our last trip, so the case sort of drags along on one side."
+    },
+    {
+      "speaker": "A",
+      "text": "A broken wheel. That's actually very useful. Now, once we've found it, we'll deliver it to you free of charge. Where would you like it sent?"
+    },
+    {
+      "speaker": "B",
+      "text": "Ah. Tonight I'm staying with a friend out near the coast, but from tomorrow I'll be in a hotel in the city centre for the rest of the week. It'd better go there, I think."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, that's probably safer, as we can't promise it'll get here today. What's the hotel called?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's the Fernley Hotel, on Quay Street. That's F-E-R-N-L-E-Y."
+    },
+    {
+      "speaker": "A",
+      "text": "F-E-R-N-L-E-Y. And is there a time that would suit you for the delivery? Our drivers work until ten at night."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll be out walking for most of the day, and I probably won't be back until five or so. Say after six, just to be safe."
+    },
+    {
+      "speaker": "A",
+      "text": "After six o'clock. I'll put that on the form. And if you're running late, the hotel reception can usually sign for it."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. The thing is, though, everything I brought is in that case. I've literally got the clothes I'm standing in."
+    },
+    {
+      "speaker": "A",
+      "text": "Of course. While you're waiting, you can buy essential items, things like toiletries and a change of clothes, and the airline will pay you back."
+    },
+    {
+      "speaker": "B",
+      "text": "Is there a limit on that?"
+    },
+    {
+      "speaker": "A",
+      "text": "There is. It's up to sixty pounds a day, for a maximum of five days, so three hundred pounds altogether. But it's the daily figure you need to keep an eye on. If you spend more than that on any one day, the extra won't be refunded."
+    },
+    {
+      "speaker": "B",
+      "text": "OK, sixty a day. Do I need to send you photos of the things I buy?"
+    },
+    {
+      "speaker": "A",
+      "text": "No, there's no need for photos. But you must hang on to all your receipts. Without them we can't refund anything, I'm afraid. You'll send them in with a claim form at the end."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. And what happens if it doesn't turn up at all?"
+    },
+    {
+      "speaker": "A",
+      "text": "Well, if we haven't found it after five days, the search is passed to our central tracing team, who check with airports all over the world. But a bag isn't officially declared lost until twenty-one days have gone by. At that point, you can make a full claim for the suitcase and everything in it."
+    },
+    {
+      "speaker": "B",
+      "text": "Twenty-one days. Let's hope it doesn't come to that."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm sure it won't. Here's a copy of the report with your reference number on it. You can follow the search on our website with that number, and we'll send you a text message as soon as the bag's been found."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant. Thanks so much for your help."
+    },
+    {
+      "speaker": "A",
+      "text": "You're welcome. I hope you enjoy the rest of your stay."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Baggage Services: Missing Baggage Report",
+        "text": "# Passenger\nName: Callum [[1]]\nFlew from: Perth\nChanged planes in: [[2]]\n# Suitcase\nType: hard-shell case\nColour: dark [[3]]\nHeight: [[4]] cm\nDistinguishing feature: one broken [[5]]\n# Delivery\nAddress: the [[6]] Hotel, Quay Street\nPreferred time: after [[7]] pm"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Strachan"
+          ],
+          "explanation": "Priya suggests a spelling with U and G, but Callum says there is no U or G and spells it 'S-T-R-A-C-H-A-N'. Priya then reads it back, so the first spelling is the trap.",
+          "evidence": "It's S-T-R-A-C-H-A-N."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "Singapore"
+          ],
+          "explanation": "The original plan was to change in Dubai, but the delay meant Callum was put on a different route 'through Singapore instead'. Priya confirms: 'So you changed planes in Singapore.' Dubai is the distractor.",
+          "evidence": "So you changed planes in Singapore."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "green"
+          ],
+          "explanation": "The two cases are identical apart from the colour: his partner's is navy blue and his is 'dark green'. The form already gives 'dark', so the answer is green. Navy is the colour of the other case.",
+          "evidence": "except that hers is navy blue and mine's dark green"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "75",
+            "seventy-five"
+          ],
+          "explanation": "Callum first says seventy centimetres, then corrects himself: seventy is the medium size, and his is the large, 'so it's seventy-five'. Priya repeats 'Seventy-five centimetres'.",
+          "evidence": "Mine's the large, so it's seventy-five."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "wheel"
+          ],
+          "explanation": "The yellow ribbon would have helped, but Callum removed it at check-in, so it is no longer on the case. The feature staff can look for is the broken wheel; 'distinguishing feature' paraphrases 'anything that would help our staff to recognise it'.",
+          "evidence": "The most obvious thing is that one of the wheels is broken."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "Fernley"
+          ],
+          "explanation": "Callum is staying with a friend tonight, but the bag should go to the hotel where he will be from tomorrow. He spells the name 'F-E-R-N-L-E-Y', and the street, Quay Street, is already on the form.",
+          "evidence": "It's the Fernley Hotel, on Quay Street. That's F-E-R-N-L-E-Y."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "6",
+            "six",
+            "6:00"
+          ],
+          "explanation": "Callum says he probably won't be back 'until five or so', but to be safe he asks for delivery 'after six'. Ten o'clock is when the drivers stop working, not his preferred time.",
+          "evidence": "Say after six, just to be safe."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "While you wait for your bag",
+        "text": "- Essential items, e.g. toiletries, may be bought\n- The airline pays back up to £[[8]] per day, for a maximum of five days\n- Passengers must keep all their [[9]] and send them with a claim form\n- A bag is officially declared lost after [[10]] days"
+      },
+      "items": [
+        {
+          "n": 8,
+          "answer": [
+            "60",
+            "sixty"
+          ],
+          "explanation": "The limit is 'sixty pounds a day'. Three hundred pounds is the total over five days, not the daily amount the notes ask for, and Priya stresses that 'it's the daily figure' that matters.",
+          "evidence": "It's up to sixty pounds a day, for a maximum of five days"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "receipts"
+          ],
+          "explanation": "Callum asks about photos, but Priya says there is 'no need for photos'. What he must keep is his receipts ('hang on to' means keep), which go in with the claim form.",
+          "evidence": "But you must hang on to all your receipts."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "21",
+            "twenty-one"
+          ],
+          "explanation": "Two time periods are mentioned. After five days the search goes to the central tracing team, but the bag is only 'officially declared lost' after twenty-one days. Five is the distractor.",
+          "evidence": "But a bag isn't officially declared lost until twenty-one days have gone by."
+        }
+      ]
+    }
+  ]
+}

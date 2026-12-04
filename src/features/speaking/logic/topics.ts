@@ -11,6 +11,7 @@ import {
   ScrollText, Share2, Shirt, ShoppingBag, Smartphone, Smile, Sofa, Sparkles, Split, Sprout, Store, Sunrise, Telescope,
   TreePine, Trees, Tv, User, Users, UtensilsCrossed, Waves, Wrench, Film, CalendarCheck, CalendarDays, FlaskConical,
   Volume2, Meh, Candy, Scan, Library, Sandwich, Ticket, Handshake, Lightbulb, Star, Bot, Wallet, Watch, Rabbit,
+  CarFront, Scissors, Flower, Hammer, Tent, FishingHook, Bridge, Gavel, PlaneTakeoff,
   type LucideIcon,
 } from 'lucide-react';
 import { CUE_CATEGORIES, type CueCardEntry, type Part1Entry } from '@/content';
@@ -64,6 +65,9 @@ const LOOKS: Record<string, readonly [LucideIcon, TopicKey]> = {
   celebrities: [Star, 'media'], robots: [Bot, 'technology'], scenery: [Mountain, 'travel'],
   'rivers-and-lakes': [Waves, 'environment'], 'spending-money': [Wallet, 'economy'], 'watches-and-clocks': [Watch, 'lifestyle'],
   restaurants: [UtensilsCrossed, 'food'], running: [Footprints, 'sport'],
+  driving: [CarFront, 'transport'], hairstyles: [Scissors, 'lifestyle'], smells: [Flower, 'lifestyle'],
+  'fixing-things': [Hammer, 'technology'], camping: [Tent, 'travel'], fishing: [FishingHook, 'nature'],
+  bridges: [Bridge, 'cities'], rules: [Gavel, 'society'], flying: [PlaneTakeoff, 'travel'],
 };
 
 /** Words in a topic name that point at a look, for ids the table does not know yet. */

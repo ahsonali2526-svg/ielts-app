@@ -1,0 +1,280 @@
+{
+  "kind": "reading",
+  "id": "ac-t14-p3",
+  "module": "academic",
+  "test": 14,
+  "part": 3,
+  "title": "Whose Hand? The Cult of the Master",
+  "blurb": "A painting can lose most of its value overnight when experts decide that an assistant painted it. The writer argues that our obsession with the master's own hand is a modern habit that distorts how we see the art of the past.",
+  "topic": "arts",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Whose Hand? The Cult of the Master",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "In the mid-1980s, visitors to a museum in Berlin learned that one of its most admired paintings, a portrait of an old man wearing a gleaming golden helmet, was no longer thought to be by Rembrandt. Nothing about the picture had changed. The brushwork was the same, and the helmet still glittered. What had changed was a judgement about whose hand had held the brush, and with it the painting's market value, its place in the guidebooks and, for many people, its claim on their admiration. That reaction, I want to argue, tells us less about the painting than about a peculiarly modern way of looking at art."
+        },
+        {
+          "label": "B",
+          "text": "For most of the history of European painting, the idea that a picture mattered only if one named individual had made every mark on it would have seemed odd. Painters learned their trade in workshops, where they spent years grinding pigments, preparing panels and copying the master's designs before being trusted with any part of a commission. A large altarpiece was a collective product. According to the sixteenth-century writer Giorgio Vasari, one of the angels in Andrea del Verrocchio's 'Baptism of Christ' was painted by his young pupil, Leonardo da Vinci. Whether or not the story is accurate in every detail, the picture left the workshop as Verrocchio's work, and nobody seems to have regarded it as any less his for that."
+        },
+        {
+          "label": "C",
+          "text": "Patrons were not indifferent to who did what, but their concern took a practical form. Some fifteenth-century Italian contracts required the master himself to paint the principal figures, and specified the quality, and even the price, of the blue pigment to be used. In 1618 Peter Paul Rubens, whose Antwerp studio was famously productive, offered a group of pictures to an English diplomat, describing some as entirely by his own hand and others as painted by assistants and then retouched by himself. The distinction clearly mattered to the buyer. Yet the assistants' work was not presented as a fake or an embarrassment. It was simply a different product, openly described as such."
+        },
+        {
+          "label": "D",
+          "text": "The change came later. From the late eighteenth century, the Romantic image of the artist as a solitary genius made the individual hand seem central to a work's meaning. At around the same time, a growing trade in old paintings among collectors with no direct link to the workshops created a demand for reliable signs of authorship. In the nineteenth century the Italian critic Giovanni Morelli proposed that painters revealed themselves most clearly in minor details, such as the shape of ears and fingernails, which they painted out of habit rather than with conscious care. Identifying the author of a picture became a kind of detective work, and its verdicts had financial consequences."
+        },
+        {
+          "label": "E",
+          "text": "The most ambitious exercise of this kind began in 1968, when a group of Dutch scholars set out to establish which paintings Rembrandt had actually painted. Early twentieth-century catalogues had credited him with well over six hundred; over the following decades the team rejected a large proportion of these, assigning many to pupils and followers. Its methods, which combined close looking with technical analysis of canvases and layers of paint, were often rigorous. Even so, its members did not always agree, and several of its verdicts were later reversed. Dr Margit Halvorsen, a historian of Dutch art, believes that the difficulty was built into the question itself. 'In a busy studio where pupils were trained precisely to paint like the master,' she says, 'asking whose hand made a particular passage is sometimes like asking which of two violinists in an orchestra played a particular note.'"
+        },
+        {
+          "label": "F",
+          "text": "My objection is not to research of this kind, which has taught us a great deal about how paintings were actually produced. It is to the way its results are used. When a change of attribution can multiply a painting's price many times over, as the sale in 2017 of a damaged and heavily restored picture of Christ, attributed to Leonardo, for some 450 million dollars made plain, the question of who painted a work stops being one historical question among many and becomes the only one that counts. Museums move downgraded pictures out of their main galleries, and visitors learn to read the label before they look at the painting."
+        },
+        {
+          "label": "G",
+          "text": "There are, of course, good reasons to care about authorship. Professor Daniel Osei, who studies the economics of the art trade, points out that without reliable attribution, buyers would have no way of judging what they were paying for, and dishonest sellers would flourish. Knowing exactly which works an artist made is also indispensable for anyone tracing how that artist's style developed. I accept both points. Neither, however, requires us to treat a workshop painting as worthless, or to pretend that the line between master and assistant was always clear to those who worked on either side of it. Rubens's own description of his pictures suggests that it was a matter of degree and of honest labelling, not of genuine against false."
+        },
+        {
+          "label": "H",
+          "text": "What might a better approach look like? Museums could label works in a way that reflects how they were actually made, 'Rembrandt and workshop', for example, without presenting the phrase as an apology. Several of today's best-known artists employ large teams of assistants and say openly that they seldom touch the finished objects, and critics have largely come to accept this. If we can judge a living artist's work by what it achieves rather than by whose fingers made it, we can surely extend the same courtesy to the dead. The man in the golden helmet, after all, is exactly as remarkable as he was before the experts changed their minds."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has eight paragraphs, A-H. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "The growing threat of forgery"
+        },
+        {
+          "key": "ii",
+          "text": "Painting as a shared enterprise"
+        },
+        {
+          "key": "iii",
+          "text": "An attempt to settle authorship that met its limits"
+        },
+        {
+          "key": "iv",
+          "text": "Buyers who cared about authorship without rejecting assistants' work"
+        },
+        {
+          "key": "v",
+          "text": "Scientific techniques that removed all doubt"
+        },
+        {
+          "key": "vi",
+          "text": "How a new view of the artist changed what mattered"
+        },
+        {
+          "key": "vii",
+          "text": "When one question pushes out all the others"
+        },
+        {
+          "key": "viii",
+          "text": "Why so few pupils became masters"
+        },
+        {
+          "key": "ix",
+          "text": "Accepting the case for attribution, within limits"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": [
+            "ii"
+          ],
+          "explanation": "Paragraph B describes how pupils worked for years in workshops and calls an altarpiece 'a collective product', using the Verrocchio and Leonardo story as an example. Heading viii may tempt because pupils are mentioned, but the paragraph never explains why few of them became masters.",
+          "evidence": "A large altarpiece was a collective product."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph C shows that patrons cared who painted what (contracts, Rubens's descriptions), yet the assistants' work 'was not presented as a fake or an embarrassment'. This is exactly the balance in heading iv.",
+          "evidence": "The distinction clearly mattered to the buyer. Yet the assistants' work was not presented as a fake or an embarrassment."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph D explains how the Romantic image of the artist as 'a solitary genius' made the individual hand seem central, and how a trade in old paintings created a demand for signs of authorship. 'A new view of the artist' paraphrases 'the Romantic image of the artist'. Morelli's method is a detail within this change.",
+          "evidence": "the Romantic image of the artist as a solitary genius made the individual hand seem central to a work's meaning"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph E describes the Dutch project to establish which paintings Rembrandt painted, and then its limits: members disagreed, verdicts were reversed and the difficulty was 'built into the question itself'. Heading v is the opposite, because doubt was not removed.",
+          "evidence": "Even so, its members did not always agree, and several of its verdicts were later reversed."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "In paragraph F the writer complains that, because attribution affects price so much, the question of who painted a work 'becomes the only one that counts'. Heading vii paraphrases this idea of one question pushing out the rest.",
+          "evidence": "the question of who painted a work stops being one historical question among many and becomes the only one that counts"
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "Paragraph G gives the reasons for caring about authorship, and the writer says 'I accept both points', but then argues that neither justifies treating workshop paintings as worthless. Heading i may tempt because dishonest sellers are mentioned, but forgery is only part of one argument, and the paragraph never says it is increasing.",
+          "evidence": "I accept both points. Neither, however, requires us to treat a workshop painting as worthless"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Why does the writer begin with the example of the portrait in Berlin?",
+          "choices": [
+            "to show how technical analysis can alter the appearance of a painting",
+            "to show that our regard for a work may rest on something outside the work itself",
+            "to suggest that the museum was wrong to accept the experts' decision",
+            "to argue that Rembrandt's reputation has been greatly exaggerated"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph A stresses that 'Nothing about the picture had changed', yet a judgement about who painted it altered its value and 'its claim on their admiration'. So people's regard for it depended on something outside the canvas. Option A is the opposite, since the appearance did not change, and the writer never says the experts' decision itself was wrong (option C).",
+          "evidence": "What had changed was a judgement about whose hand had held the brush, and with it the painting's market value, its place in the guidebooks and, for many people, its claim on their admiration."
+        },
+        {
+          "n": 8,
+          "prompt": "What point does the writer make about Vasari's story of the young Leonardo?",
+          "choices": [
+            "It suggests that Leonardo was already more gifted than his teacher.",
+            "It shows that patrons wanted to know which pupil painted each figure.",
+            "It is a tale that the writer believes Vasari made up.",
+            "Even if inexact, it shows that collaboration did not weaken a master's authorship."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "In paragraph B the writer allows that the story may not be 'accurate in every detail' but says the picture still left the workshop as Verrocchio's and nobody thought it 'any less his'. Option D sums this up. Option C goes too far, because the writer only allows that the story may be inaccurate; option B mixes in the contracts of paragraph C, which concerned the master's own work, not which pupil painted what; and option A is never claimed.",
+          "evidence": "Whether or not the story is accurate in every detail, the picture left the workshop as Verrocchio's work, and nobody seems to have regarded it as any less his for that."
+        },
+        {
+          "n": 9,
+          "prompt": "Morelli's approach was based on the idea that",
+          "choices": [
+            "habitual touches in unimportant parts of a picture betray who painted it.",
+            "the subject of a painting is the most reliable guide to its author.",
+            "an artist's finest work is found in the main figures of a painting.",
+            "technical analysis of the paint is more trustworthy than the eye of an expert."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph D says Morelli proposed that painters revealed themselves in 'minor details, such as the shape of ears and fingernails', painted 'out of habit rather than with conscious care'. 'Habitual touches' and 'unimportant parts' paraphrase this, and 'betray' matches 'revealed themselves'. Option C reverses the idea, and technical analysis (option D) belongs to the later Dutch project.",
+          "evidence": "painters revealed themselves most clearly in minor details, such as the shape of ears and fingernails, which they painted out of habit rather than with conscious care"
+        },
+        {
+          "n": 10,
+          "prompt": "Dr Halvorsen compares a studio to an orchestra in order to show that",
+          "choices": [
+            "pupils were less skilled than the masters who trained them.",
+            "Rembrandt's pupils worked under strict and detailed instructions.",
+            "where assistants learn to imitate one style, their contributions may be indistinguishable.",
+            "a painting, like a piece of music, can be judged only as a whole."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "In paragraph E, Dr Halvorsen says pupils were 'trained precisely to paint like the master', so asking whose hand made a passage is like asking which of two violinists played a note: the individual parts cannot be told apart. Option C paraphrases this. Option B may tempt because of 'trained precisely', but she is describing the aim of the training, not strict instructions, and she says nothing about judging a painting as a whole (option D).",
+          "evidence": "asking whose hand made a particular passage is sometimes like asking which of two violinists in an orchestra played a particular note"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Research into who painted particular works has increased our knowledge of painting methods.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "At the start of paragraph F the writer says such research 'has taught us a great deal about how paintings were actually produced'. 'Painting methods' paraphrases 'how paintings were actually produced', so the answer is YES.",
+          "evidence": "My objection is not to research of this kind, which has taught us a great deal about how paintings were actually produced."
+        },
+        {
+          "n": 12,
+          "prompt": "Dishonest dealing is more common in today's art trade than it was in Rubens's time.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph G reports Professor Osei's view that without reliable attribution 'dishonest sellers would flourish', but neither he nor the writer compares the present with Rubens's time. It is impossible to say what the writer thinks about this."
+        },
+        {
+          "n": 13,
+          "prompt": "A painting produced in a workshop should be regarded as having little value.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph G the writer says the arguments for attribution do not require 'us to treat a workshop painting as worthless'. The whole article argues for valuing such works, so the statement contradicts the writer's view.",
+          "evidence": "Neither, however, requires us to treat a workshop painting as worthless"
+        },
+        {
+          "n": 14,
+          "prompt": "Critics now generally accept that well-known living artists rely on assistants to make their work.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph H says that several of today's best-known artists employ large teams of assistants and that 'critics have largely come to accept this'. 'Generally' paraphrases 'largely', so the answer is YES.",
+          "evidence": "critics have largely come to accept this"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "altarpiece",
+      "meaning": "a painting or carving placed behind the altar in a church"
+    },
+    {
+      "term": "pigments",
+      "meaning": "coloured powders that are mixed with a liquid to make paint"
+    },
+    {
+      "term": "attribution",
+      "meaning": "a decision about who made a work of art"
+    },
+    {
+      "term": "patrons",
+      "meaning": "people who pay artists to produce work for them"
+    }
+  ]
+}

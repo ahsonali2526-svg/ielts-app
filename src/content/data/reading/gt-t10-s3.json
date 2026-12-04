@@ -1,0 +1,278 @@
+{
+  "kind": "reading",
+  "id": "gt-t10-s3",
+  "module": "general",
+  "test": 10,
+  "part": 3,
+  "title": "Black Lead: The Surprising History of the Pencil",
+  "blurb": "Follow the humble pencil from a valley in northern England to factories across the world, by way of a war, a famous writer and a court case.",
+  "topic": "history",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Black Lead: The Surprising History of the Pencil",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Of all the tools on a desk, the pencil may be the least remarkable. It is cheap, it needs no batteries or ink, and it can be sharpened until it is too short to hold. Billions are made every year. Yet the history of this modest object takes in a lucky discovery in an English valley, a war between two European powers and a court case about whether putting a rubber on the end of a stick counts as an invention."
+        },
+        {
+          "label": "B",
+          "text": "The story begins in the sixteenth century at Borrowdale, in what is now the Lake District of north-west England. There, local people came across a soft, shiny black mineral that left a dark mark on anything it touched. Shepherds soon found a use for it, marking their sheep to show who owned them. Nobody knew exactly what the substance was, but it looked rather like lead, so it became known as 'black lead'. Only in 1789 did the German geologist Abraham Gottlob Werner name it graphite, from a Greek word meaning 'to write'. The old confusion survives in everyday speech: we still talk about the 'lead' in a pencil, although pencils have never contained that metal."
+        },
+        {
+          "label": "C",
+          "text": "What made the Borrowdale deposit special was its purity. Graphite found elsewhere was usually crumbly and mixed with rock, but the Borrowdale material was so solid that it could be sawn into thin sticks and used just as it came out of the ground. It was also valuable for purposes other than writing, including lining the moulds in which cannonballs were cast, so the mine was kept under tight control. To keep prices high, it was opened for only a few weeks at a time, and the entrance was guarded. Theft happened all the same, and in 1752 Parliament passed a law that made stealing graphite a serious criminal offence."
+        },
+        {
+          "label": "D",
+          "text": "The earliest pencils were simply sticks of graphite wrapped in string or sheepskin to keep the user's fingers clean. Before long, craftsmen began to enclose the graphite in wood: they cut a groove in one strip, laid the graphite inside and glued a second strip on top, a method that factories still use in a modern form. Pencil making also spread to continental Europe, particularly to the area around Nuremberg in Germany. German makers, however, had no access to pure graphite, so they ground up poorer material and mixed it with sulphur and other substances. Their pencils worked, but they were scratchy and less reliable than the English product."
+        },
+        {
+          "label": "E",
+          "text": "The most important improvement came about because of war. In the 1790s France was at war with Britain and could no longer obtain English graphite, so the French government asked Nicolas-Jacques Conté, an engineer and inventor, to find an alternative. In 1795 he patented a process in which powdered graphite was mixed with clay and water, pressed into thin rods and fired in a kiln. The new leads were smooth and strong, but the real breakthrough was that their hardness could be controlled. More clay produced a harder lead that made a lighter line, while less clay gave a softer, darker one. This is the origin of the range of grades, from hard to soft, that pencils are still sold in today."
+        },
+        {
+          "label": "F",
+          "text": "Across the Atlantic, American pencil makers worked to match the quality of European imports. One of them was the Thoreau family business in Concord, Massachusetts. Henry David Thoreau, who later became famous as the author of Walden, a book about living simply in the woods, worked for the firm for several years and found ways of improving its graphite mixture. By the late nineteenth century, pencils were being made in large factories, where machines cut, grooved and shaped the wood at great speed."
+        },
+        {
+          "label": "G",
+          "text": "The modern pencil's appearance also took shape in this period. Many pencils have six flat sides instead of being round, partly because this makes them comfortable to grip and partly because a six-sided pencil is far less likely to roll off a desk. In North America, most ordinary pencils are painted yellow. This fashion is often traced to an expensive pencil launched by a European manufacturer at the end of the nineteenth century, whose bright yellow finish other companies copied so that their own pencils would seem equally good."
+        },
+        {
+          "label": "H",
+          "text": "The rubber on the end has a more complicated history. Until the late eighteenth century, people who wanted to remove pencil marks generally used pieces of stale bread. In 1770 the English scientist Joseph Priestley noted that a material from South America, made from the dried sap of a tree, did the job very well, and the substance came to be called 'rubber' because of this use. In 1858 Hymen Lipman, a Philadelphia businessman, was granted a patent for a pencil with a rubber fixed into one end, and he later sold his rights for a large sum. In 1875, however, the US Supreme Court decided that the patent was not valid. Joining two objects together, the court explained, was not a new invention when each part went on doing exactly the same job as before."
+        },
+        {
+          "label": "I",
+          "text": "The Borrowdale mine was worked out long ago, and much of the world's graphite now comes from China. Keswick, the town nearest the old mine, made pencils for well over a century and is home to a museum devoted to them. The pencil itself has survived the arrival of the ballpoint pen, the typewriter and the computer. Artists value the range of tones it offers, carpenters use it to mark measurements on wood, and young children still learn to write with one. Remarkably, its basic design, a core of graphite and clay inside a wooden case, has hardly changed since Conté's day."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The text has nine paragraphs, A-I. Which paragraph contains the following information? Choose the correct letter, A-I.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        },
+        {
+          "key": "G",
+          "text": "Paragraph G"
+        },
+        {
+          "key": "H",
+          "text": "Paragraph H"
+        },
+        {
+          "key": "I",
+          "text": "Paragraph I"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a law introduced to protect a valuable material",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph C says that because graphite was stolen, 'in 1752 Parliament passed a law that made stealing graphite a serious criminal offence'. Paragraph H describes a court decision, but it concerns a patent, not the protection of a material.",
+          "evidence": "in 1752 Parliament passed a law that made stealing graphite a serious criminal offence"
+        },
+        {
+          "n": 2,
+          "prompt": "someone who made pencils before becoming well known for a different activity",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Paragraph F describes Henry David Thoreau, who worked in his family's pencil business and 'later became famous as the author of Walden'. Conté and Priestley are also named in the text, but neither is described as becoming famous for something else after making pencils.",
+          "evidence": "Henry David Thoreau, who later became famous as the author of Walden"
+        },
+        {
+          "n": 3,
+          "prompt": "two reasons why pencils are often not round",
+          "answer": [
+            "G"
+          ],
+          "explanation": "Paragraph G explains that six-sided pencils are used 'partly because this makes them comfortable to grip and partly because a six-sided pencil is far less likely to roll off a desk'. That is two reasons for a shape that is not round.",
+          "evidence": "partly because this makes them comfortable to grip and partly because a six-sided pencil is far less likely to roll off a desk"
+        },
+        {
+          "n": 4,
+          "prompt": "the reason why the first pencils were wrapped in another material",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph D says the earliest pencils were 'wrapped in string or sheepskin to keep the user's fingers clean', which explains why they were wrapped. The same paragraph then describes wooden cases, but gives no reason for those.",
+          "evidence": "The earliest pencils were simply sticks of graphite wrapped in string or sheepskin to keep the user's fingers clean."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Why was the mineral found at Borrowdale first called 'black lead'?",
+          "choices": [
+            "It was found close to a supply of lead.",
+            "It looked similar to lead.",
+            "It contained a small amount of lead.",
+            "Shepherds had used lead for the same purpose."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph B says that nobody knew what the substance was, 'but it looked rather like lead, so it became known as 'black lead''. Option C is the opposite of what the text says, because pencils 'have never contained that metal'. Shepherds used the mineral itself, not lead, so D is wrong.",
+          "evidence": "Nobody knew exactly what the substance was, but it looked rather like lead, so it became known as 'black lead'."
+        },
+        {
+          "n": 6,
+          "prompt": "What does the writer say about the pencils made around Nuremberg?",
+          "choices": [
+            "They were the first pencils to be enclosed in wood.",
+            "They were made with graphite brought from Borrowdale.",
+            "They were of poorer quality than English pencils.",
+            "They contained no graphite of any kind."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph D says the German pencils 'were scratchy and less reliable than the English product'. B is wrong because German makers 'had no access to pure graphite', and D is wrong because they did use graphite, only of a poorer kind. The text never says where wooden cases were first used.",
+          "evidence": "Their pencils worked, but they were scratchy and less reliable than the English product."
+        },
+        {
+          "n": 7,
+          "prompt": "According to the writer, what was most significant about Conté's process?",
+          "choices": [
+            "It made it possible to vary how hard the lead was.",
+            "It removed the need for graphite altogether.",
+            "It produced leads that were stronger than Borrowdale graphite.",
+            "It allowed pencils to be made without heating."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "In paragraph E the writer calls the control of hardness 'the real breakthrough', which is what 'most significant' refers to. The leads are described as 'smooth and strong', but they are not compared with Borrowdale graphite, so C is not supported. B and D are wrong because the process used powdered graphite and a kiln.",
+          "evidence": "The new leads were smooth and strong, but the real breakthrough was that their hardness could be controlled."
+        },
+        {
+          "n": 8,
+          "prompt": "What is the writer's main point in the final paragraph?",
+          "choices": [
+            "Pencils are now used mainly by artists and carpenters.",
+            "Keswick remains an important centre of pencil production.",
+            "The pencil is likely to be replaced by newer technology.",
+            "The pencil has stayed almost the same for over two hundred years."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph I ends by saying the pencil's basic design 'has hardly changed since Conté's day', and Conté patented his process in 1795. A is too narrow, because children are also mentioned. B is wrong because Keswick made pencils in the past and is now home to a museum, and C is contradicted by the pencil having 'survived' the computer.",
+          "evidence": "its basic design, a core of graphite and clay inside a wooden case, has hardly changed since Conté's day"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "body": {
+        "kind": "text",
+        "title": "Rubbing out mistakes",
+        "text": "For a long time, the usual way to remove pencil marks was with [[9]]. Then, in 1770, a scientist observed that the dried [[10]] of a South American tree worked very well for this purpose, and the material was given a name that described how it was used. In 1858 an American businessman obtained a [[11]] for a pencil that had a rubber attached. Some years later, the [[12]] declared the patent invalid, on the grounds that combining two objects which keep their original functions is not a genuine [[13]]."
+      },
+      "items": [
+        {
+          "n": 9,
+          "answer": [
+            "stale bread",
+            "bread"
+          ],
+          "explanation": "Paragraph H says that people 'generally used pieces of stale bread' to remove pencil marks. 'The usual way' paraphrases 'generally'.",
+          "evidence": "Until the late eighteenth century, people who wanted to remove pencil marks generally used pieces of stale bread."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "sap"
+          ],
+          "explanation": "Priestley noted that a material 'made from the dried sap of a tree' from South America did the job very well. 'Observed' paraphrases 'noted'. 'Tree' is already in the summary, so the missing word is 'sap'.",
+          "evidence": "a material from South America, made from the dried sap of a tree, did the job very well"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "patent"
+          ],
+          "explanation": "Hymen Lipman 'was granted a patent for a pencil with a rubber fixed into one end'. 'Obtained' paraphrases 'was granted', and 'attached' paraphrases 'fixed into one end'.",
+          "evidence": "was granted a patent for a pencil with a rubber fixed into one end"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "Supreme Court"
+          ],
+          "explanation": "In 1875 'the US Supreme Court decided that the patent was not valid'. 'Declared the patent invalid' paraphrases this decision.",
+          "evidence": "In 1875, however, the US Supreme Court decided that the patent was not valid."
+        },
+        {
+          "n": 13,
+          "answer": [
+            "invention",
+            "new invention"
+          ],
+          "explanation": "The court explained that joining two objects 'was not a new invention when each part went on doing exactly the same job as before'. In the summary, 'genuine' already does the work of 'new', so 'invention' is enough; 'new invention' is also accepted.",
+          "evidence": "Joining two objects together, the court explained, was not a new invention when each part went on doing exactly the same job as before."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "deposit",
+      "meaning": "a layer or amount of a mineral that occurs naturally in rock or in the ground"
+    },
+    {
+      "term": "patent",
+      "meaning": "an official right to be the only person or company allowed to make or sell a new invention for a set period"
+    },
+    {
+      "term": "kiln",
+      "meaning": "a very hot oven used for baking clay and similar materials until they are hard"
+    },
+    {
+      "term": "sap",
+      "meaning": "the liquid that carries food through a plant or tree"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "kind": "listening",
+  "id": "ls-t14-p4",
+  "test": 14,
+  "part": 4,
+  "title": "Sand, fire and breath: a history of glass making",
+  "blurb": "A lecture tracing glass from volcanic obsidian and the first beads to Roman glassblowing, Venetian secrecy, lead crystal, float glass and recycling.",
+  "topic": "history",
+  "scenario": "You will hear part of a lecture on the history of glass making, given to students on a materials science course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Anna Kowalczyk",
+      "role": "Lecturer in materials science",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone. Over the last few weeks we've looked at metals and ceramics, and today I want to turn to a material that's so familiar we hardly notice it: glass. I'm going to take you through its history, from the very first glass objects up to the way we make windows and bottles today."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start with the fact that people were using glass long before anyone knew how to make it. Volcanoes produce a natural glass called obsidian, when lava cools so quickly that it doesn't have time to form crystals. Some pieces of obsidian were polished to make mirrors, but by far its most important use in prehistoric times was for blades. When it breaks, it leaves an edge that's sharper than a modern steel scalpel."
+    },
+    {
+      "speaker": "A",
+      "text": "So what is man-made glass? The basic recipe has hardly changed in thousands of years. The main ingredient is sand, or more precisely the silica in sand. The trouble is that pure silica only melts at more than 1,700 degrees Celsius, which is far hotter than any ancient furnace could reach. So glassmakers added soda, which in the ancient world came either from a natural mineral or from the ashes of certain plants. Soda brings down the temperature at which the mixture melts by hundreds of degrees."
+    },
+    {
+      "speaker": "A",
+      "text": "But a glass made of just sand and soda has a serious weakness. Over time, it slowly dissolves in water, which obviously isn't much use for a drinking cup. That's where the third ingredient comes in: lime, which is usually obtained from limestone or crushed shells. Students sometimes assume lime is added for colour, but it isn't. Its job is to make the glass stable, so that it doesn't dissolve."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, where was glass first made? There's a famous story told by the Roman writer Pliny, about merchants who landed on a beach and propped their cooking pots on lumps of soda from their cargo. As the fire burned, he says, streams of a strange new liquid flowed out from the sand. It's a lovely tale, but historians are doubtful, because an open fire simply doesn't get hot enough."
+    },
+    {
+      "speaker": "A",
+      "text": "What the archaeological evidence actually tells us is that glass was first made in Mesopotamia, roughly the area of modern Iraq and Syria, around four and a half thousand years ago. And interestingly, the oldest man-made glass objects aren't bowls or bottles at all. They're beads, which were valued in much the same way as precious stones."
+    },
+    {
+      "speaker": "A",
+      "text": "Glass containers came later. In Egypt, from about 1500 BC, craftsmen made small bottles for perfume and oil using a method we call core forming. They shaped a core, usually from clay mixed with other materials, and wound threads of hot glass around it. When the glass had cooled, the core was scraped out, leaving a hollow vessel. It was slow, painstaking work, so these bottles were luxuries for the wealthy."
+    },
+    {
+      "speaker": "A",
+      "text": "The really big breakthrough came in the first century BC, somewhere on the eastern coast of the Mediterranean, with the invention of glassblowing. A glassmaker could now gather molten glass on the end of a hollow pipe, blow into it, and form a vessel in minutes rather than days. The Romans spread the technique across their empire, and suddenly glass was cheap enough for ordinary households, not just the rich. Cups, jugs and storage jars all became everyday objects."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's jump forward now to medieval Venice, which became the most famous glassmaking centre in Europe. In 1291, the city's rulers ordered all the glass furnaces to be moved out of the city to the nearby island of Murano. The official reason was the danger of fire, since the furnaces burned day and night in a crowded city with a great deal of timber in its buildings."
+    },
+    {
+      "speaker": "A",
+      "text": "Many historians suspect there was a second motive, though, and that was keeping the glassmakers' techniques secret. Skilled glassworkers were highly respected, but they weren't allowed to leave the Venetian republic without permission, so that their knowledge stayed in Venice."
+    },
+    {
+      "speaker": "A",
+      "text": "Later on, England became one of Venice's great rivals. In the 1670s, a glassmaker called George Ravenscroft found that adding lead oxide to the mixture produced a glass that was heavier, clearer and far more sparkling than ordinary glass. It was also soft enough to be cut into patterns, and this lead crystal, as it came to be known, became hugely fashionable for wine glasses and decanters."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, windows. You may have heard that the panes in very old buildings are thicker at the bottom because glass is really a slow-moving liquid that flows downwards over the centuries. I'm afraid that's a myth. Glass at room temperature doesn't flow in any way we could measure. The real explanation is that early window glass was made by spinning a blown bubble into a flat disc, which was never perfectly even, and builders tended to put the heavier edge at the bottom."
+    },
+    {
+      "speaker": "A",
+      "text": "Flat, perfectly even window glass only arrived in the 1950s, with the float process developed in Britain by Alastair Pilkington. In this process, molten glass is poured onto a long bath of liquid tin. The glass floats on top of the tin and spreads out into a smooth, flat sheet. Almost all the window glass in the world is now made this way."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, a word about recycling. Glass can be melted down and remade again and again without losing its quality. Crushed recycled glass, which the industry calls cullet, melts at a lower temperature than the raw ingredients, so the more cullet a factory adds to the furnace, the less energy it uses. And because no new sand or soda has to be dug up, it reduces quarrying as well."
+    },
+    {
+      "speaker": "A",
+      "text": "Next week, we'll look more closely at the chemistry of glass, and at why some glasses can survive being taken straight from the freezer into a hot oven."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "The history of glass making",
+        "text": "# Natural glass\n- Obsidian forms when lava cools very fast\n- Stone Age people's main use for it: [[1]] with an extremely fine edge\n# The basic recipe\n- Sand (silica): main ingredient\n- Soda: allows the mixture to turn liquid at a much lower [[2]]\n- Lime: stops the glass slowly breaking down on contact with [[3]]\n# Early glass\n- Mesopotamia, c. 4,500 years ago: the first items produced were decorative [[4]], prized like gems\n- Egypt: vessels built up by coiling strands of hot glass over a [[5]], which was taken out once cool\n- First century BC: glassblowing brought glass within the budget of typical [[6]]\n# Venice and England\n- 1291: furnaces relocated to Murano; stated reason: to protect the city from [[7]]\n- 1670s: [[8]] oxide in the recipe gave a denser, more brilliant glass suitable for cutting\n# Modern methods\n- Uneven old windows: caused by early manufacturing methods, not by the glass flowing\n- Float glass (1950s): hot glass rests on a layer of molten [[9]] to form a flat sheet\n- Recycled glass (cullet): furnaces need less [[10]] as its proportion rises"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["blades"],
+          "explanation": "Obsidian was sometimes polished into mirrors, but 'by far its most important use in prehistoric times' was for blades. 'Stone Age people' paraphrases 'prehistoric times' and 'an extremely fine edge' paraphrases 'sharper than a modern steel scalpel'. Mirrors is the distractor.",
+          "evidence": "but by far its most important use in prehistoric times was for blades"
+        },
+        {
+          "n": 2,
+          "answer": ["temperature"],
+          "explanation": "Pure silica melts only above 1,700 degrees, too hot for ancient furnaces. Soda 'brings down the temperature at which the mixture melts', which the notes express as letting it 'turn liquid at a much lower' temperature.",
+          "evidence": "Soda brings down the temperature at which the mixture melts by hundreds of degrees."
+        },
+        {
+          "n": 3,
+          "answer": ["water"],
+          "explanation": "Glass made only of sand and soda 'slowly dissolves in water'; lime makes it stable. 'Breaking down on contact with' paraphrases 'dissolves in'. The lecturer says lime is not added for colour, so that idea is a trap.",
+          "evidence": "Over time, it slowly dissolves in water"
+        },
+        {
+          "n": 4,
+          "answer": ["beads"],
+          "explanation": "The oldest man-made glass objects 'aren't bowls or bottles at all. They're beads', which were 'valued in much the same way as precious stones' ('prized like gems' in the notes). Bowls and bottles are mentioned only to be rejected.",
+          "evidence": "the oldest man-made glass objects aren't bowls or bottles at all. They're beads"
+        },
+        {
+          "n": 5,
+          "answer": ["core"],
+          "explanation": "Hot glass threads were 'wound ... around' a core ('coiling strands ... over'), and the core 'was scraped out' once the glass had cooled ('taken out once cool'). Clay is only what the core was made from, and 'over a clay' would not be grammatical.",
+          "evidence": "They shaped a core, usually from clay mixed with other materials, and wound threads of hot glass around it."
+        },
+        {
+          "n": 6,
+          "answer": ["households"],
+          "explanation": "Glassblowing made glass 'cheap enough for ordinary households, not just the rich'. 'Within the budget of typical' paraphrases 'cheap enough for ordinary'.",
+          "evidence": "suddenly glass was cheap enough for ordinary households, not just the rich"
+        },
+        {
+          "n": 7,
+          "answer": ["fire"],
+          "explanation": "'The official reason' (the 'stated reason' in the notes) was 'the danger of fire'. Keeping techniques secret is only a motive that historians suspect, so it does not fit.",
+          "evidence": "The official reason was the danger of fire"
+        },
+        {
+          "n": 8,
+          "answer": ["lead"],
+          "explanation": "Ravenscroft found that 'adding lead oxide' made glass 'heavier, clearer and far more sparkling' ('denser, more brilliant') and 'soft enough to be cut'. The notes already give 'oxide', so only 'lead' is needed.",
+          "evidence": "adding lead oxide to the mixture produced a glass that was heavier, clearer and far more sparkling than ordinary glass"
+        },
+        {
+          "n": 9,
+          "answer": ["tin"],
+          "explanation": "In the float process, molten glass is poured 'onto a long bath of liquid tin' and floats on it ('rests on a layer of molten' tin) to form a smooth, flat sheet.",
+          "evidence": "In this process, molten glass is poured onto a long bath of liquid tin."
+        },
+        {
+          "n": 10,
+          "answer": ["energy"],
+          "explanation": "'The more cullet a factory adds to the furnace, the less energy it uses', which the notes turn into 'furnaces need less energy as its proportion rises'. 'Temperature' does not fit, because the gap needs something a furnace needs less of, not a level.",
+          "evidence": "the more cullet a factory adds to the furnace, the less energy it uses"
+        }
+      ]
+    }
+  ]
+}

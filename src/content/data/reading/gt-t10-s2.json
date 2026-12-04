@@ -1,0 +1,279 @@
+{
+  "kind": "reading",
+  "id": "gt-t10-s2",
+  "module": "general",
+  "test": 10,
+  "part": 2,
+  "title": "A qualifications funding scheme and a career break policy",
+  "blurb": "Read how an engineering firm helps staff pay for professional qualifications, then find out what happens to pay, benefits and jobs during an unpaid career break.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Kelso Brinkworth Engineering: Support for Professional Qualifications",
+      "format": "policy",
+      "paragraphs": [
+        {
+          "text": "We want every member of staff to have the chance to develop their skills and gain recognised qualifications. Under this scheme, the company will help with the cost of approved courses that are relevant either to your current role or to a role you could reasonably expect to move into within the company."
+        },
+        {
+          "style": "heading",
+          "text": "Who can apply"
+        },
+        {
+          "text": "The scheme is open to permanent employees who have worked for the company for at least twelve months. Staff on fixed-term contracts may apply only if their contract has at least two years left to run."
+        },
+        {
+          "style": "heading",
+          "text": "What we will pay for"
+        },
+        {
+          "text": "We will pay course fees of up to £2,500 in any one financial year, together with the fee for your first attempt at each exam. Travel to classes is not covered unless the course is held more than 30 miles from your normal place of work. You will need to buy your own textbooks, although many can be borrowed from the technical library on the second floor."
+        },
+        {
+          "style": "heading",
+          "text": "Time off for study"
+        },
+        {
+          "text": "You will receive four days of paid study leave a year to prepare for exams, in addition to the days on which the exams themselves take place. Study leave must be booked through the HR system in the same way as annual leave, and any days you do not use cannot be carried over to the following year."
+        },
+        {
+          "style": "heading",
+          "text": "How to apply"
+        },
+        {
+          "style": "bullet",
+          "text": "Discuss the course with your line manager, who must agree that it meets the conditions above."
+        },
+        {
+          "style": "bullet",
+          "text": "Complete the application form, including a short statement explaining how the qualification will benefit your work."
+        },
+        {
+          "style": "bullet",
+          "text": "Send the form to the Learning and Development team by 30 June for courses that begin in the autumn, or by 30 November for courses that begin in the spring."
+        },
+        {
+          "style": "heading",
+          "text": "If you leave the company"
+        },
+        {
+          "text": "If you resign within two years of completing your course, you will be asked to repay some or all of the fees. Anyone who leaves within the first twelve months must repay the full amount, while those who leave during the second year repay half."
+        },
+        {
+          "style": "note",
+          "text": "If you fail an exam, you may take it again, but the cost of any resit will be your responsibility."
+        }
+      ]
+    },
+    {
+      "title": "Kelso Brinkworth Engineering: Career Break Policy",
+      "format": "policy",
+      "paragraphs": [
+        {
+          "text": "A career break is a period of unpaid leave that allows you to spend time away from work, for example to care for a relative, travel, study or volunteer, while knowing that you have a job to come back to."
+        },
+        {
+          "style": "heading",
+          "text": "Eligibility"
+        },
+        {
+          "text": "You may apply once you have completed five years' continuous service. A break can last from three months to two years, and only one break may be taken in any five-year period."
+        },
+        {
+          "style": "heading",
+          "text": "Applying"
+        },
+        {
+          "text": "Apply to your head of department at least three months before you wish the break to begin. Your request will be considered against the needs of your team, and you will receive a decision within four weeks. If your application is refused, you will be given the reasons in writing, and you may ask for the decision to be reviewed by the HR Director."
+        },
+        {
+          "style": "heading",
+          "text": "During your break"
+        },
+        {
+          "text": "You will not be paid during the break, and you will not build up any annual leave. The company's pension contributions will also stop, although you may choose to go on paying your own. Private medical cover continues for the first three months only. You are free to take paid work elsewhere, provided that it is not for a competitor or a client of the company."
+        },
+        {
+          "text": "To help you stay up to date, you may work up to ten 'keeping in touch' days during your break. These are paid at your normal daily rate and must be agreed in advance with your manager."
+        },
+        {
+          "style": "heading",
+          "text": "Coming back"
+        },
+        {
+          "text": "If your break lasts six months or less, you will return to the same job. After a longer break, we cannot promise that your previous job will still be available, but we will offer you a job at the same grade and salary, though not necessarily in the same team. If you wish to return early, you must give at least one month's notice. You may also be asked to attend a short refresher course, depending on how much your area of work has changed while you have been away."
+        },
+        {
+          "style": "note",
+          "text": "Please note that time spent on a career break does not count towards your length of service."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below, using information from the first text. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Staff on fixed-term contracts can apply only if at least ____ of their contract remain.",
+          "answer": [
+            "two years",
+            "2 years"
+          ],
+          "explanation": "Under 'Who can apply', fixed-term staff may apply 'only if their contract has at least two years left to run'. 'Remain' paraphrases 'left to run'. 'Twelve months' is the length of service needed by permanent staff, so it is the wrong figure here.",
+          "evidence": "Staff on fixed-term contracts may apply only if their contract has at least two years left to run."
+        },
+        {
+          "n": 2,
+          "prompt": "The company will pay travel costs only if a course takes place over ____ from the employee's usual workplace.",
+          "answer": [
+            "30 miles",
+            "thirty miles"
+          ],
+          "explanation": "Travel is not covered 'unless the course is held more than 30 miles from your normal place of work'. 'Over' paraphrases 'more than', and 'usual workplace' paraphrases 'normal place of work'.",
+          "evidence": "Travel to classes is not covered unless the course is held more than 30 miles from your normal place of work."
+        },
+        {
+          "n": 3,
+          "prompt": "Employees who do not want to buy textbooks may be able to borrow them from the ____.",
+          "answer": [
+            "technical library",
+            "library"
+          ],
+          "explanation": "Staff must buy their own textbooks, 'although many can be borrowed from the technical library on the second floor'. 'Second floor' tells you where the library is, so it does not fit the gap after 'from the'.",
+          "evidence": "many can be borrowed from the technical library on the second floor"
+        },
+        {
+          "n": 4,
+          "prompt": "The application form must include a ____ about how the qualification will help the employee in their job.",
+          "answer": [
+            "short statement",
+            "statement"
+          ],
+          "explanation": "The second step says to include 'a short statement explaining how the qualification will benefit your work'. 'Help the employee in their job' paraphrases 'benefit your work'. Agreement from the line manager is a separate step and is not written on the form.",
+          "evidence": "Complete the application form, including a short statement explaining how the qualification will benefit your work."
+        },
+        {
+          "n": 5,
+          "prompt": "An employee who resigns in the second year after finishing a course must pay back ____ of the fees.",
+          "answer": [
+            "half"
+          ],
+          "explanation": "The text says that 'those who leave during the second year repay half'. 'Pay back' paraphrases 'repay'. The 'full amount' applies only to people who leave within the first twelve months.",
+          "evidence": "while those who leave during the second year repay half"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Look at the second text, the career break policy. Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "An employee who has worked for the company for three years can apply for a career break.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Under 'Eligibility', you may apply only 'once you have completed five years' continuous service'. Three years is not enough, so the statement contradicts the text. Do not be misled by 'three months', which is the shortest possible break.",
+          "evidence": "You may apply once you have completed five years' continuous service."
+        },
+        {
+          "n": 7,
+          "prompt": "Staff whose request is turned down can ask for the decision to be looked at again.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "If an application is refused, 'you may ask for the decision to be reviewed by the HR Director'. 'Turned down' paraphrases 'refused', and 'looked at again' paraphrases 'reviewed'.",
+          "evidence": "If your application is refused, you will be given the reasons in writing, and you may ask for the decision to be reviewed by the HR Director."
+        },
+        {
+          "n": 8,
+          "prompt": "Employees continue to build up holiday entitlement while on a career break.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The policy says 'you will not build up any annual leave' during the break. Annual leave is holiday entitlement, so the statement says the opposite of the text.",
+          "evidence": "you will not build up any annual leave"
+        },
+        {
+          "n": 9,
+          "prompt": "During a career break, employees may do paid work for another organisation.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "The text says 'You are free to take paid work elsewhere', as long as it is not for a competitor or a client. The statement says employees 'may' do such work, which agrees with the text; it does not claim that any employer is allowed.",
+          "evidence": "You are free to take paid work elsewhere, provided that it is not for a competitor or a client of the company."
+        },
+        {
+          "n": 10,
+          "prompt": "Keeping in touch days must be worked at the employee's usual place of work.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The policy gives the number of keeping in touch days (up to ten), how they are paid and that they must be agreed in advance, but it never says where they are worked. There is no information about the place."
+        },
+        {
+          "n": 11,
+          "prompt": "An employee who takes a one-year break is certain to return to the same job.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Only staff whose break 'lasts six months or less' are told they will return to the same job. For a longer break, such as a year, the company says it 'cannot promise that your previous job will still be available', which contradicts 'certain'. The same grade and salary are offered, but that is not the same thing as the same job.",
+          "evidence": "After a longer break, we cannot promise that your previous job will still be available"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Look at the second text, the career break policy. Choose TWO letters, A-E.",
+      "prompt": "Which TWO of the following may an employee be required to do before or after returning from a career break?",
+      "options": [
+        {
+          "key": "A",
+          "text": "give a month's notice of an early return"
+        },
+        {
+          "key": "B",
+          "text": "pay back the money earned on keeping in touch days"
+        },
+        {
+          "key": "C",
+          "text": "take a lower grade than before the break"
+        },
+        {
+          "key": "D",
+          "text": "complete a trial period in their new role"
+        },
+        {
+          "key": "E",
+          "text": "go on a brief course to update their knowledge"
+        }
+      ],
+      "items": [
+        {
+          "n": 12,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Under 'Coming back', 'If you wish to return early, you must give at least one month's notice.' Option C is wrong because returners are offered 'the same grade and salary', and B and D are never mentioned.",
+          "evidence": "If you wish to return early, you must give at least one month's notice."
+        },
+        {
+          "n": 13,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Returners 'may also be asked to attend a short refresher course'. 'Brief course' paraphrases 'short refresher course', and 'update their knowledge' reflects 'how much your area of work has changed'. Keeping in touch days are paid and nothing says the money is repaid, so B is wrong.",
+          "evidence": "You may also be asked to attend a short refresher course"
+        }
+      ]
+    }
+  ]
+}

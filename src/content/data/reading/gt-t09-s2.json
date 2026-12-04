@@ -1,0 +1,329 @@
+{
+  "kind": "reading",
+  "id": "gt-t09-s2",
+  "module": "general",
+  "test": 9,
+  "part": 2,
+  "title": "Applying to a heritage trust and a new starter's first week",
+  "blurb": "Learn how a group of museums recruits its staff, then read a manager's email planning a new visitor assistant's induction week.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Applying for a Role with Wexcombe Heritage Trust: Guidance for Applicants",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "text": "Thank you for your interest in working with us. The Trust runs four museums and a historic watermill, and employs around 140 people, from curators and conservators to café and shop staff. This guide explains how we recruit and what we look for at each stage."
+        },
+        {
+          "style": "heading",
+          "text": "Before you apply"
+        },
+        {
+          "text": "Read the job description and the person specification carefully. The person specification lists the skills and experience we regard as essential and those we regard as desirable. You are unlikely to be shortlisted unless your application shows that you meet every essential requirement, but nobody is expected to meet all of the desirable ones."
+        },
+        {
+          "style": "heading",
+          "text": "The application form"
+        },
+        {
+          "text": "All applications must be made on our online form; we do not accept CVs on their own. The most important part of the form is the supporting statement. Here you should take each essential requirement in turn and give an example of how you meet it. Examples may come from paid work, volunteering, study or everyday life. Please keep your statement under 1,000 words."
+        },
+        {
+          "text": "We ask for the names of two referees, one of whom should be your current or most recent employer. We will not contact them until we have offered you the job, and then only with your permission."
+        },
+        {
+          "style": "heading",
+          "text": "Shortlisting and interviews"
+        },
+        {
+          "text": "After the closing date, a panel of two or three people compares each application with the person specification. Names, ages and other personal details are removed before the panel sees the forms, so that decisions are based only on what applicants can do. We aim to tell everyone whether they have been shortlisted within ten working days of the closing date."
+        },
+        {
+          "text": "Interviews last about forty-five minutes. For some posts, shortlisted applicants are also asked to complete a short practical task, such as giving a five-minute talk about an object from our collection. Details of any task are sent with the invitation to interview."
+        },
+        {
+          "style": "note",
+          "text": "If you need any adjustments in order to take part in an interview, such as extra time or a ground-floor room, please let us know when you accept the invitation."
+        }
+      ]
+    },
+    {
+      "title": "Welcome to the Team: Your Induction Week",
+      "format": "email",
+      "paragraphs": [
+        {
+          "text": "Dear Kofi,"
+        },
+        {
+          "text": "I'm delighted that you'll be joining the visitor team at the Museum of Rural Life on Monday. Here is an outline of your first week. On your first day, please come to the staff entrance on Mill Lane, not the main museum entrance, at 8.45 am. After that, your shifts will start at 9.15 am."
+        },
+        {
+          "style": "heading",
+          "text": "Monday"
+        },
+        {
+          "text": "You'll spend the morning with me, completing paperwork and having your photo taken for your staff pass. Please bring your bank details and the original identity document you showed us at your interview. In the afternoon, Ruth from our facilities team will take you round the building, pointing out the fire exits and explaining what to do if we ever need to evacuate."
+        },
+        {
+          "style": "heading",
+          "text": "Tuesday"
+        },
+        {
+          "text": "This is your day behind the scenes. You'll meet our collections team and see how objects are cleaned, recorded and stored. It's a good chance to ask questions about the history of the pieces you'll be describing to visitors."
+        },
+        {
+          "style": "heading",
+          "text": "Wednesday and Thursday"
+        },
+        {
+          "text": "On Wednesday you'll shadow Hamid, one of our most experienced assistants, on the admissions desk. Just watch how he handles ticket sales, membership enquiries and the occasional unhappy visitor; you won't be serving anyone yourself yet. On Thursday you'll take over the desk, with Hamid beside you, and in the afternoon he'll go through our procedures for handling cash."
+        },
+        {
+          "style": "heading",
+          "text": "Friday"
+        },
+        {
+          "text": "Most of the day is set aside for two online courses, on data protection and on keeping children and vulnerable adults safe, which every member of staff must complete. At 3.30 pm, you and I will meet to talk about how the week has gone and to agree what you should aim to achieve over the next three months."
+        },
+        {
+          "style": "heading",
+          "text": "A few practical points"
+        },
+        {
+          "style": "bullet",
+          "text": "Your uniform (two shirts and a fleece) will be ready for you on Monday. Please wear dark trousers or a dark skirt, and comfortable shoes, as you'll be standing for much of the day."
+        },
+        {
+          "style": "bullet",
+          "text": "There is no parking at the museum itself, but staff can park free of charge in the Riverside car park, a five-minute walk away, by displaying a permit, which I'll give you on Monday."
+        },
+        {
+          "style": "bullet",
+          "text": "Lunch breaks are 45 minutes. The staff room has a fridge and a microwave, and staff get 20% off everything in the museum café."
+        },
+        {
+          "text": "If you have any questions before Monday, just reply to this email."
+        },
+        {
+          "style": "note",
+          "text": "Best wishes,"
+        },
+        {
+          "style": "note",
+          "text": "Lena Varga"
+        },
+        {
+          "style": "note",
+          "text": "Visitor Experience Manager"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Look at the first text, the guidance for applicants. Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What does the guide say about the person specification?",
+          "choices": [
+            "Applicants must show that they meet every requirement listed in it.",
+            "The desirable requirements matter more than the essential ones.",
+            "Applicants who lack some desirable requirements may still be shortlisted.",
+            "Applicants may ask for some of the essential requirements to be changed."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The guide says 'nobody is expected to meet all of the desirable ones', so missing some of them does not rule you out. A is the trap: only the essential requirements must all be met, not every requirement. B reverses the importance of the two lists, and D is never mentioned.",
+          "evidence": "but nobody is expected to meet all of the desirable ones"
+        },
+        {
+          "n": 2,
+          "prompt": "In the supporting statement, applicants should",
+          "choices": [
+            "concentrate on experience gained in paid employment.",
+            "deal with the essential requirements one by one, with examples.",
+            "explain why they would like to work for the Trust.",
+            "give a short summary of the information in their CV."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Applicants should 'take each essential requirement in turn and give an example of how you meet it'; 'one by one' paraphrases 'in turn'. A is wrong because examples may also come from 'volunteering, study or everyday life'. C and D are not mentioned, although CVs are referred to elsewhere.",
+          "evidence": "Here you should take each essential requirement in turn and give an example of how you meet it."
+        },
+        {
+          "n": 3,
+          "prompt": "When will the Trust contact an applicant's referees?",
+          "choices": [
+            "as soon as the application form arrives",
+            "after shortlisting but before the interview",
+            "on the day of the interview",
+            "once a job offer has been made, if the applicant agrees"
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The guide says 'We will not contact them until we have offered you the job, and then only with your permission.' 'If the applicant agrees' paraphrases 'with your permission'. Each of the other options is earlier than the offer, so all three are ruled out.",
+          "evidence": "We will not contact them until we have offered you the job, and then only with your permission."
+        },
+        {
+          "n": 4,
+          "prompt": "What is true of the shortlisting stage?",
+          "choices": [
+            "The panel does not see applicants' personal details.",
+            "Applicants are told the result on the closing date.",
+            "Each application is read by one member of staff.",
+            "Applications are compared with each other rather than with the person specification."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Personal details 'are removed before the panel sees the forms'. B is wrong because results come 'within ten working days of the closing date', and C is wrong because the panel has 'two or three people'. D is the opposite of the text: the panel 'compares each application with the person specification'.",
+          "evidence": "Names, ages and other personal details are removed before the panel sees the forms"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the second text, the email about the induction week. On which day will the new assistant do each of the following things? Choose the correct letter, A-E. You may use any letter more than once.",
+      "optionsTitle": "Days of the Induction Week",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Monday"
+        },
+        {
+          "key": "B",
+          "text": "Tuesday"
+        },
+        {
+          "key": "C",
+          "text": "Wednesday"
+        },
+        {
+          "key": "D",
+          "text": "Thursday"
+        },
+        {
+          "key": "E",
+          "text": "Friday"
+        }
+      ],
+      "items": [
+        {
+          "n": 5,
+          "prompt": "learn how to leave the building in an emergency",
+          "answer": [
+            "A"
+          ],
+          "explanation": "On Monday afternoon Ruth will point out 'the fire exits' and explain 'what to do if we ever need to evacuate'. 'Leave the building in an emergency' paraphrases 'evacuate'.",
+          "evidence": "In the afternoon, Ruth from our facilities team will take you round the building, pointing out the fire exits and explaining what to do if we ever need to evacuate."
+        },
+        {
+          "n": 6,
+          "prompt": "find out how items in the museum are looked after",
+          "answer": [
+            "B"
+          ],
+          "explanation": "On Tuesday the new assistant will 'see how objects are cleaned, recorded and stored', which is how the collection is looked after. Wednesday and Thursday are about the admissions desk, not the objects.",
+          "evidence": "You'll meet our collections team and see how objects are cleaned, recorded and stored."
+        },
+        {
+          "n": 7,
+          "prompt": "observe a colleague dealing with a dissatisfied customer",
+          "answer": [
+            "C"
+          ],
+          "explanation": "On Wednesday the assistant should 'just watch' Hamid handle, among other things, 'the occasional unhappy visitor'. Hamid is also present on Thursday, but then the new assistant is serving visitors, not watching.",
+          "evidence": "Just watch how he handles ticket sales, membership enquiries and the occasional unhappy visitor"
+        },
+        {
+          "n": 8,
+          "prompt": "do training that is compulsory for all employees",
+          "answer": [
+            "E"
+          ],
+          "explanation": "On Friday there are two online courses 'which every member of staff must complete'. Thursday's cash procedures are training too, but nothing says that every employee must do them.",
+          "evidence": "which every member of staff must complete"
+        },
+        {
+          "n": 9,
+          "prompt": "agree goals for the coming months",
+          "answer": [
+            "E"
+          ],
+          "explanation": "At the Friday meeting, Lena and the new assistant will 'agree what you should aim to achieve over the next three months'. 'Goals' paraphrases 'what you should aim to achieve'. The Monday morning with Lena is spent on paperwork, not goals.",
+          "evidence": "agree what you should aim to achieve over the next three months"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the second text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 10,
+          "prompt": "On the first morning only, Kofi should arrive at the ____ in Mill Lane.",
+          "answer": [
+            "staff entrance"
+          ],
+          "explanation": "Lena asks Kofi to 'come to the staff entrance on Mill Lane, not the main museum entrance' on the first day. 'Main entrance' is the trap, as the email specifically says not to use it.",
+          "evidence": "On your first day, please come to the staff entrance on Mill Lane, not the main museum entrance, at 8.45 am."
+        },
+        {
+          "n": 11,
+          "prompt": "Kofi must bring the original ____ that was checked at the interview.",
+          "answer": [
+            "identity document"
+          ],
+          "explanation": "On Monday Kofi should bring 'the original identity document you showed us at your interview'. 'Checked' paraphrases 'showed us'. Bank details must also be brought, but they were not seen at the interview.",
+          "evidence": "Please bring your bank details and the original identity document you showed us at your interview."
+        },
+        {
+          "n": 12,
+          "prompt": "Staff can leave their cars at no cost in the ____ car park.",
+          "answer": [
+            "Riverside"
+          ],
+          "explanation": "Staff 'can park free of charge in the Riverside car park'; 'at no cost' paraphrases 'free of charge'. The museum itself has no parking, so its name is not the answer.",
+          "evidence": "staff can park free of charge in the Riverside car park"
+        },
+        {
+          "n": 13,
+          "prompt": "Staff receive a discount of ____ in the museum café.",
+          "answer": [
+            "20%",
+            "20 per cent",
+            "20 percent"
+          ],
+          "explanation": "The email says 'staff get 20% off everything in the museum café'; 'a discount of' paraphrases 'off'. Do not write 45, which is the length of the lunch break in minutes.",
+          "evidence": "staff get 20% off everything in the museum café"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "person specification",
+      "meaning": "a list of the skills, experience and qualities an employer wants the person doing a job to have"
+    },
+    {
+      "term": "referees",
+      "meaning": "people, usually former employers, who agree to describe your work and character to a new employer"
+    },
+    {
+      "term": "shortlisted",
+      "meaning": "chosen from all the applicants as one of the small group invited to interview"
+    }
+  ]
+}

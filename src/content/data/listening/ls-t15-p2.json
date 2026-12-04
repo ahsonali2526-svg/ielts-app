@@ -1,0 +1,340 @@
+{
+  "kind": "listening",
+  "id": "ls-t15-p2",
+  "test": 15,
+  "part": 2,
+  "title": "A welcome talk at Ashcombe Botanic Garden",
+  "blurb": "A guide welcomes a group of visitors to a botanic garden, explains its history and what is new or closed this season, and then shows them where everything is on the plan.",
+  "topic": "nature",
+  "scenario": "You will hear a guide welcoming a group of visitors to a botanic garden.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Theo Marchetti",
+      "role": "Visitor guide at the botanic garden",
+      "gender": "male",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone, and welcome to Ashcombe Botanic Garden. My name's Theo, and I'm one of the guides here. Before you set off, I'm going to tell you how the garden started and mention one or two things you should know about today. After that, we'll look together at the plan printed on the back of your leaflet."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's begin with the past. People often assume the garden began as a training school for gardeners. We do take on apprentices nowadays, but that scheme only started in the 1930s. In fact, when the garden was founded in 1786, it was set up by a group of local doctors who needed a reliable supply of plants for making their medicines."
+    },
+    {
+      "speaker": "A",
+      "text": "You may also have heard that the garden once supplied fruit to Ashcombe Hall, the big house next door. That's partly true, but the walled orchard that fed the hall was a separate property back then. It didn't become part of the garden until 1962."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, what's new this year? There was an article a few weeks ago saying that we're building a walkway up in the treetops. Well, I'm sorry to say that it won't be open until next spring at the earliest. The children's trail is running as usual, and you can pick up the trail sheet at the ticket desk."
+    },
+    {
+      "speaker": "A",
+      "text": "But the thing we're really proud of this season is the sensory garden, which opened in June. Every plant in it was chosen for its scent or the way its leaves feel, so please do touch them."
+    },
+    {
+      "speaker": "A",
+      "text": "I also need to tell you that the Alpine House is closed today. If you walk past it, you'll see a notice on the door saying it's shut for repotting. Please ignore that: the repotting finished last week and someone forgot to take the sign down. The real reason is that Tuesday's storm cracked several panes of glass in the roof, and the glaziers are in there replacing them. It should reopen on Saturday. Later in the winter it will host our snowdrop exhibition, so do come back for that."
+    },
+    {
+      "speaker": "A",
+      "text": "And please hang on to your ticket. A few people have asked whether it gets you a discount in the shop. It did over the summer, but that offer finished at the end of September. Guided tours aren't included either, I'm afraid; they're an extra four pounds. What the ticket does let you do is come back free of charge on any day within the next seven days. Just show it at the gate."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, if you'd like to get out your leaflets now. We're standing just inside the main gate, at the bottom of the plan, and north is at the top. The wide path in front of us, running north towards the lake, is the main path. About halfway along, it's crossed by another path called the Long Border, which runs from one side of the garden to the other."
+    },
+    {
+      "speaker": "A",
+      "text": "As you walk up the main path from here, the very first building on your right is the Palm House. You can't miss it: it's the one with the huge curved roof. The building opposite it, on the left of the main path, is our staff office, so I'm afraid that's not open to visitors."
+    },
+    {
+      "speaker": "A",
+      "text": "If you've brought your own lunch, there's a picnic shelter you can use whatever the weather. Turn right along the Long Border and walk east, past the Palm House. The picnic shelter is the next building you come to, on the same side of the path as the Palm House."
+    },
+    {
+      "speaker": "A",
+      "text": "Keep going east along the Long Border, right to the end, and you'll find the Herbarium exhibition. That's in the building in the north-east corner of the garden, on the opposite side of the path from the picnic shelter. It holds dried specimens of plants that are more than two hundred years old, and it's well worth half an hour."
+    },
+    {
+      "speaker": "A",
+      "text": "For something to eat or drink, go back to the main path and carry on north, across the Long Border. The tea room is the first building you come to on your left, and it has lovely views over the lake. Don't go into the building facing it, on the other side of the main path. That's the old boiler house, and it's kept locked these days."
+    },
+    {
+      "speaker": "A",
+      "text": "From the tea room, if you walk west along the Long Border, the building at the far end on your right, up in the north-west corner of the garden, is the Seed Library. We store seeds from over three thousand species there, and on weekday afternoons you can watch the staff cleaning and sorting them through a glass wall."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, if you'd like to take a plant home with you, the plant shop is directly across the Long Border from the Seed Library, in the south-west corner of the garden. Everything on sale there has been grown here by our own team, and we can keep your purchases behind the counter until you leave, so you don't have to carry them round."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that's everything from me. The toilets are next to the ticket desk, just behind you, and if you have any questions, you'll find staff in green jackets all around the garden. Enjoy your visit."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why was Ashcombe Botanic Garden first set up?",
+          "choices": [
+            "to provide fruit for a large house nearby",
+            "to grow plants that were used in medicine",
+            "to give young gardeners a place to train"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Theo says the garden was founded in 1786 by local doctors who needed plants 'for making their medicines'. C is a common assumption he corrects: the apprentice scheme only began in the 1930s. A is wrong because the orchard that supplied the hall was a separate property then.",
+          "evidence": "it was set up by a group of local doctors who needed a reliable supply of plants for making their medicines"
+        },
+        {
+          "n": 2,
+          "prompt": "What is new at the garden this year?",
+          "choices": [
+            "a walkway in the treetops",
+            "a trail for children",
+            "a sensory garden"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The sensory garden opened in June and is what the garden is 'really proud of this season'. The treetop walkway will not open until next spring, and the children's trail is 'running as usual', so it is not new.",
+          "evidence": "But the thing we're really proud of this season is the sensory garden, which opened in June."
+        },
+        {
+          "n": 3,
+          "prompt": "Why is the Alpine House closed today?",
+          "choices": [
+            "Damaged glass is being replaced.",
+            "The plants are being repotted.",
+            "It is being prepared for an exhibition."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The sign on the door mentions repotting, but Theo says to ignore it because that finished last week. The real reason is that the storm cracked panes in the roof and glaziers are replacing them. The snowdrop exhibition is only mentioned as a future event, not as the reason for today's closure, so C is wrong.",
+          "evidence": "The real reason is that Tuesday's storm cracked several panes of glass in the roof, and the glaziers are in there replacing them."
+        },
+        {
+          "n": 4,
+          "prompt": "What can visitors do with today's ticket?",
+          "choices": [
+            "get money off in the shop",
+            "come back again for free within a week",
+            "join a guided tour at no extra cost"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The ticket lets visitors 'come back free of charge on any day within the next seven days'. The shop discount ended in September, and guided tours cost an extra four pounds.",
+          "evidence": "What the ticket does let you do is come back free of charge on any day within the next seven days."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 76,
+        "compass": true,
+        "features": [
+          {
+            "kind": "road",
+            "points": [
+              [
+                0,
+                71
+              ],
+              [
+                100,
+                71
+              ]
+            ],
+            "label": "Ashcombe Lane"
+          },
+          {
+            "kind": "area",
+            "fill": "water",
+            "shape": "ellipse",
+            "x": 36,
+            "y": 5,
+            "w": 28,
+            "h": 11,
+            "label": "Lake"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                50,
+                66
+              ],
+              [
+                50,
+                18
+              ]
+            ]
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                6,
+                40
+              ],
+              [
+                94,
+                40
+              ]
+            ],
+            "label": "Long Border"
+          },
+          {
+            "kind": "building",
+            "x": 8,
+            "y": 23,
+            "w": 16,
+            "h": 11,
+            "letter": "E"
+          },
+          {
+            "kind": "building",
+            "x": 30,
+            "y": 23,
+            "w": 12,
+            "h": 11,
+            "letter": "F"
+          },
+          {
+            "kind": "building",
+            "x": 58,
+            "y": 23,
+            "w": 12,
+            "h": 11,
+            "letter": "G"
+          },
+          {
+            "kind": "building",
+            "x": 76,
+            "y": 23,
+            "w": 16,
+            "h": 11,
+            "letter": "H"
+          },
+          {
+            "kind": "building",
+            "x": 8,
+            "y": 47,
+            "w": 16,
+            "h": 11,
+            "letter": "A"
+          },
+          {
+            "kind": "building",
+            "x": 30,
+            "y": 47,
+            "w": 12,
+            "h": 11,
+            "letter": "B"
+          },
+          {
+            "kind": "building",
+            "x": 58,
+            "y": 47,
+            "w": 12,
+            "h": 11,
+            "letter": "C"
+          },
+          {
+            "kind": "building",
+            "x": 76,
+            "y": 47,
+            "w": 16,
+            "h": 11,
+            "letter": "D"
+          },
+          {
+            "kind": "point",
+            "icon": "gate",
+            "x": 50,
+            "y": 67,
+            "label": "Main gate"
+          },
+          {
+            "kind": "you-are-here",
+            "x": 50,
+            "y": 62
+          }
+        ]
+      },
+      "items": [
+        {
+          "n": 5,
+          "prompt": "Palm House",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Walking north up the main path from the gate, your right is east. The first building on the right, between the gate and the Long Border, is C. B, opposite it on the left, is the staff office.",
+          "evidence": "As you walk up the main path from here, the very first building on your right is the Palm House."
+        },
+        {
+          "n": 6,
+          "prompt": "Picnic shelter",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Go east along the Long Border past the Palm House (C). The next building on the same (south) side of the path is D. H is further along on the north side.",
+          "evidence": "The picnic shelter is the next building you come to, on the same side of the path as the Palm House."
+        },
+        {
+          "n": 7,
+          "prompt": "Herbarium exhibition",
+          "answer": [
+            "H"
+          ],
+          "explanation": "The Herbarium is at the eastern end of the Long Border, in the north-east corner, across the path from the picnic shelter (D). That is H.",
+          "evidence": "That's in the building in the north-east corner of the garden, on the opposite side of the path from the picnic shelter."
+        },
+        {
+          "n": 8,
+          "prompt": "Tea room",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Going north on the main path, across the Long Border, the first building on the left (west) is F, near the lake. G, facing it on the right, is the locked boiler house.",
+          "evidence": "The tea room is the first building you come to on your left, and it has lovely views over the lake."
+        },
+        {
+          "n": 9,
+          "prompt": "Seed Library",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Walking west along the Long Border, the building at the far end on the right, in the north-west corner, is E. A is in the south-west corner, on the other side of the path.",
+          "evidence": "the building at the far end on your right, up in the north-west corner of the garden, is the Seed Library"
+        },
+        {
+          "n": 10,
+          "prompt": "Plant shop",
+          "answer": [
+            "A"
+          ],
+          "explanation": "The plant shop is directly across the Long Border from the Seed Library (E), in the south-west corner of the garden, which is A.",
+          "evidence": "the plant shop is directly across the Long Border from the Seed Library, in the south-west corner of the garden"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1251 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-agriculture",
+  "title": "Farming and food production",
+  "description": "Sixty words for talking about how food is grown and raised: crops, livestock, soil and water, farm technology, rural livelihoods and the journey from field to shop, with the collocations and usage traps that sharpen essays on food security and sustainable farming.",
+  "category": "topic",
+  "topic": "food",
+  "items": [
+    {
+      "id": "tractor",
+      "term": "tractor",
+      "pos": "noun",
+      "ipa": "/ˈtræktə(r)/",
+      "definition": "a powerful vehicle with large wheels, used on farms for pulling machines and heavy loads",
+      "example": "When my grandfather bought the family's first tractor, work that had taken a week with horses could suddenly be done in a day.",
+      "collocations": [
+        "drive a tractor",
+        "a tractor pulls",
+        "machinery such as tractors"
+      ],
+      "band": 5,
+      "note": "Stress the first syllable: TRAC-tor. A useful word in Task 1 process and map descriptions of farms.",
+      "tags": [
+        "machinery"
+      ]
+    },
+    {
+      "id": "dairy",
+      "term": "dairy",
+      "pos": "adjective",
+      "ipa": "/ˈdeəri/",
+      "definition": "made from milk, or connected with producing milk",
+      "example": "Dairy farmers have struggled in some years because the price they receive for milk has fallen below the cost of producing it.",
+      "collocations": [
+        "dairy products",
+        "a dairy farm",
+        "dairy cattle"
+      ],
+      "family": [
+        "dairy (n)"
+      ],
+      "band": 5,
+      "note": "Do not confuse 'dairy' /ˈdeəri/ with 'diary' /ˈdaɪəri/, a book for daily notes. It usually comes before a noun: 'dairy products'.",
+      "tags": [
+        "livestock"
+      ]
+    },
+    {
+      "id": "poultry",
+      "term": "poultry",
+      "pos": "noun",
+      "ipa": "/ˈpəʊltri/",
+      "definition": "chickens, ducks and other birds kept for their eggs or meat; also the meat of these birds",
+      "example": "Poultry has become the most widely eaten meat in many countries, partly because chickens grow quickly and need less feed than cattle.",
+      "collocations": [
+        "poultry farming",
+        "a poultry farm",
+        "poultry and eggs"
+      ],
+      "band": 5,
+      "note": "Use a plural verb for the birds ('The poultry are kept indoors') and a singular verb for the meat ('Poultry is cheap').",
+      "tags": [
+        "livestock"
+      ]
+    },
+    {
+      "id": "cattle",
+      "term": "cattle",
+      "pos": "noun",
+      "ipa": "/ˈkætl/",
+      "definition": "cows and bulls that are kept for their milk or meat",
+      "example": "Raising cattle requires far more land and water per kilogram of food than growing crops such as beans or lentils.",
+      "collocations": [
+        "beef cattle",
+        "a herd of cattle",
+        "raise cattle"
+      ],
+      "band": 5,
+      "note": "A plural noun with no singular form: 'The cattle are grazing', never 'a cattle' or 'cattles'. For one animal, say 'a cow'.",
+      "tags": [
+        "livestock"
+      ]
+    },
+    {
+      "id": "orchard",
+      "term": "orchard",
+      "pos": "noun",
+      "ipa": "/ˈɔːtʃəd/",
+      "definition": "a piece of land where fruit trees are grown",
+      "example": "Behind my parents' house there's a small apple orchard, and every autumn the whole family helps to pick the fruit.",
+      "collocations": [
+        "an apple orchard",
+        "a cherry orchard",
+        "orchard owners"
+      ],
+      "band": 5,
+      "note": "The second syllable is weak: OR-chud, not 'or-CHARD'. Use it for fruit trees; a place for grapes is a 'vineyard'.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "pest",
+      "term": "pest",
+      "pos": "noun",
+      "ipa": "/pest/",
+      "definition": "an insect or animal that damages crops or food supplies",
+      "example": "Instead of spraying chemicals, some growers release ladybirds, which eat the aphids and other pests that attack their plants.",
+      "collocations": [
+        "crop pests",
+        "pest control",
+        "attacked by pests"
+      ],
+      "family": [
+        "pesticide (n)"
+      ],
+      "band": 5,
+      "note": "Informally, a 'pest' is also an annoying person, especially a child. 'Pesticide' is the chemical that kills pests.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "grain",
+      "term": "grain",
+      "pos": "noun",
+      "ipa": "/ɡreɪn/",
+      "definition": "the small hard seeds of plants such as wheat, rice and maize, used for food; also these plants themselves",
+      "example": "A large share of the world's grain is fed to farm animals rather than eaten directly by people.",
+      "collocations": [
+        "grain production",
+        "whole grains",
+        "grain prices"
+      ],
+      "band": 5,
+      "note": "Uncountable for the crop ('exports of grain'); countable for a single seed ('a grain of rice').",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "farmland",
+      "term": "farmland",
+      "pos": "noun",
+      "ipa": "/ˈfɑːmlænd/",
+      "definition": "land that is used for farming",
+      "example": "Every year more farmland on the edge of the city is sold to developers and covered with new housing.",
+      "synonyms": [
+        "agricultural land"
+      ],
+      "collocations": [
+        "productive farmland",
+        "acres of farmland",
+        "the loss of farmland"
+      ],
+      "band": 5,
+      "note": "Uncountable: 'a lot of farmland', not 'many farmlands'.",
+      "tags": [
+        "land-use"
+      ]
+    },
+    {
+      "id": "greenhouse",
+      "term": "greenhouse",
+      "pos": "noun",
+      "ipa": "/ˈɡriːnhaʊs/",
+      "definition": "a building with glass walls and roof, used for growing plants that need warmth and protection",
+      "example": "Thanks to heated greenhouses, tomatoes can be grown in northern Europe all year round, although this uses a great deal of energy.",
+      "collocations": [
+        "a heated greenhouse",
+        "greenhouse-grown vegetables",
+        "a commercial greenhouse"
+      ],
+      "band": 5,
+      "note": "Before a noun it appears in 'the greenhouse effect' and 'greenhouse gases', which refer to the warming of the atmosphere, not to farming.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "herd",
+      "term": "herd",
+      "pos": "noun",
+      "ipa": "/hɜːd/",
+      "definition": "a large group of animals of the same type, such as cows or goats, that live or are kept together",
+      "example": "As the grass dried up, the family had to move their herd of goats further and further from the village to find food.",
+      "collocations": [
+        "a herd of cattle",
+        "a dairy herd",
+        "herd size"
+      ],
+      "family": [
+        "herd (v)",
+        "herder (n)"
+      ],
+      "band": 6,
+      "note": "Use 'herd' for cows, goats and elephants, but 'flock' for sheep and birds.",
+      "tags": [
+        "livestock"
+      ]
+    },
+    {
+      "id": "sow",
+      "term": "sow",
+      "pos": "verb",
+      "ipa": "/səʊ/",
+      "definition": "to plant seeds in the ground so that they will grow",
+      "example": "In the region where I grew up, farmers now sow their wheat several weeks later than their parents did, because the rains arrive later.",
+      "collocations": [
+        "sow seeds",
+        "sow crops",
+        "sow the seeds of"
+      ],
+      "family": [
+        "sower (n)"
+      ],
+      "band": 6,
+      "note": "Forms: sow, sowed, sown. Do not confuse it with 'sew' (with a needle and thread). 'Sow the seeds of' means to start something that develops later: 'sow the seeds of conflict'.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "plough",
+      "term": "plough",
+      "pos": "verb",
+      "ipa": "/plaʊ/",
+      "definition": "to turn over the soil with a large tool or machine to prepare it for planting",
+      "example": "Ploughing the same fields year after year can leave the soil loose and dry, so that it is easily blown away by the wind.",
+      "collocations": [
+        "plough a field",
+        "plough the land",
+        "freshly ploughed"
+      ],
+      "family": [
+        "plough (n)",
+        "ploughing (n)"
+      ],
+      "band": 6,
+      "note": "Spelt 'plough' in British English and rhyming with 'how'. 'Plough money into something' means to invest a lot in it.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "pasture",
+      "term": "pasture",
+      "pos": "noun",
+      "ipa": "/ˈpɑːstʃə(r)/",
+      "definition": "land covered with grass that is suitable for animals such as cows and sheep to eat",
+      "example": "Animals raised on open pasture usually have more space to move, although grass-fed meat tends to cost more.",
+      "synonyms": [
+        "grassland",
+        "meadow"
+      ],
+      "collocations": [
+        "green pastures",
+        "permanent pasture",
+        "graze on pasture"
+      ],
+      "band": 6,
+      "note": "The idiom 'move on to pastures new' means to leave for a new job or place.",
+      "tags": [
+        "livestock",
+        "land-use"
+      ]
+    },
+    {
+      "id": "crop-rotation",
+      "term": "crop rotation",
+      "pos": "noun",
+      "definition": "the practice of growing different crops one after another on the same land, to keep the soil healthy",
+      "example": "Crop rotation reduces the need for fertiliser, because plants such as peas and beans put nitrogen back into the soil.",
+      "collocations": [
+        "practise crop rotation",
+        "a four-year crop rotation",
+        "traditional crop rotation"
+      ],
+      "band": 6,
+      "note": "You can also say that farmers 'rotate their crops'. Remember the British verb spelling 'practise' (noun: 'practice').",
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "manure",
+      "term": "manure",
+      "pos": "noun",
+      "ipa": "/məˈnjʊə(r)/",
+      "definition": "waste from animals that is spread on land to make plants grow better",
+      "example": "Mixed farms use manure from their own animals to feed the soil, so they need to buy far less chemical fertiliser.",
+      "synonyms": [
+        "dung"
+      ],
+      "collocations": [
+        "spread manure",
+        "animal manure",
+        "farmyard manure"
+      ],
+      "band": 6,
+      "note": "Uncountable. It is natural fertiliser; do not use it as a general word for waste or rubbish.",
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "compost",
+      "term": "compost",
+      "pos": "noun",
+      "ipa": "/ˈkɒmpɒst/",
+      "definition": "a mixture of rotting plants and food waste that is added to soil to help plants grow",
+      "example": "Our local council collects vegetable peelings separately and turns them into compost, which residents can take for their gardens free of charge.",
+      "collocations": [
+        "make compost",
+        "a compost heap",
+        "garden compost"
+      ],
+      "family": [
+        "compost (v)",
+        "compostable (adj)"
+      ],
+      "band": 6,
+      "note": "Uncountable. 'Compostable' packaging breaks down into compost, which is a more specific claim than 'biodegradable'.",
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "fish-farm",
+      "term": "fish farm",
+      "pos": "noun",
+      "definition": "a place where fish are bred and raised in tanks, ponds or nets for food",
+      "example": "Fish farms can reduce pressure on wild stocks, but waste and disease from crowded nets may spread to nearby wild fish.",
+      "collocations": [
+        "set up a fish farm",
+        "run a fish farm",
+        "coastal fish farms"
+      ],
+      "family": [
+        "fish farming (n)",
+        "fish farmer (n)"
+      ],
+      "band": 6,
+      "note": "The formal name for the whole industry is 'aquaculture'.",
+      "tags": [
+        "livestock"
+      ]
+    },
+    {
+      "id": "drought-resistant",
+      "term": "drought-resistant",
+      "pos": "adjective",
+      "definition": "(of plants) able to survive long periods with little or no rain",
+      "example": "Researchers are developing drought-resistant varieties of maize for regions where the rains have become less reliable.",
+      "synonyms": [
+        "drought-tolerant"
+      ],
+      "collocations": [
+        "drought-resistant crops",
+        "drought-resistant varieties",
+        "drought-resistant seeds"
+      ],
+      "band": 6,
+      "note": "Compound adjectives with '-resistant' are very productive: 'pest-resistant', 'heat-resistant', 'disease-resistant'. Keep the hyphen.",
+      "tags": [
+        "crops",
+        "climate"
+      ]
+    },
+    {
+      "id": "seasonal-worker",
+      "term": "seasonal worker",
+      "pos": "noun",
+      "definition": "a person employed for only part of the year, for example during the harvest",
+      "example": "Fruit growers depend heavily on seasonal workers, and a shortage of pickers can leave crops rotting in the fields.",
+      "collocations": [
+        "employ seasonal workers",
+        "migrant seasonal workers",
+        "a shortage of seasonal workers"
+      ],
+      "band": 6,
+      "note": "'Seasonal' work is tied to a time of year; 'temporary' work lasts a short time for any reason.",
+      "tags": [
+        "rural-life"
+      ]
+    },
+    {
+      "id": "surplus",
+      "term": "surplus",
+      "pos": "noun",
+      "ipa": "/ˈsɜːpləs/",
+      "definition": "an amount that is more than is needed",
+      "example": "Countries that produce a food surplus can export the extra, while those that grow too little must rely on imports.",
+      "antonyms": [
+        "shortage",
+        "deficit"
+      ],
+      "collocations": [
+        "a food surplus",
+        "a grain surplus",
+        "in surplus"
+      ],
+      "family": [
+        "surplus (adj)"
+      ],
+      "band": 6,
+      "note": "Also common in economics: 'a trade surplus' and 'a budget surplus' are the opposites of a deficit.",
+      "tags": [
+        "food-supply"
+      ]
+    },
+    {
+      "id": "livelihood",
+      "term": "livelihood",
+      "pos": "noun",
+      "ipa": "/ˈlaɪvlihʊd/",
+      "definition": "the way a person earns the money they need to live",
+      "example": "Hundreds of millions of people around the world depend on small farms for their livelihood.",
+      "synonyms": [
+        "living",
+        "income"
+      ],
+      "collocations": [
+        "earn a livelihood",
+        "depend on something for a livelihood",
+        "threaten livelihoods"
+      ],
+      "band": 6,
+      "note": "Can be countable: 'The floods destroyed homes and livelihoods.' 'Make a living' is the everyday equivalent.",
+      "tags": [
+        "rural-life"
+      ]
+    },
+    {
+      "id": "small-scale",
+      "term": "small-scale",
+      "pos": "adjective",
+      "ipa": "/ˌsmɔːl ˈskeɪl/",
+      "definition": "not large in size or amount; (of a farm) run by a family or a few people on a small area of land",
+      "example": "Small-scale farmers often lack access to loans, so a single poor harvest can push them into serious debt.",
+      "antonyms": [
+        "large-scale"
+      ],
+      "collocations": [
+        "small-scale farmers",
+        "small-scale production",
+        "on a small scale"
+      ],
+      "band": 6,
+      "note": "Hyphenate it before a noun ('a small-scale project'). After a verb, the phrase 'on a small scale' is more natural.",
+      "tags": [
+        "rural-life"
+      ]
+    },
+    {
+      "id": "ripen",
+      "term": "ripen",
+      "pos": "verb",
+      "ipa": "/ˈraɪpən/",
+      "definition": "to become ready to eat, or to make fruit or crops ready to eat",
+      "example": "Bananas are picked while still green and are often ripened in special rooms after a long journey by ship.",
+      "collocations": [
+        "fruit ripens",
+        "ripen in the sun",
+        "allow something to ripen"
+      ],
+      "family": [
+        "ripe (adj)",
+        "ripeness (n)"
+      ],
+      "band": 6,
+      "note": "It works with or without an object: 'The tomatoes ripened' and 'The gas ripens the fruit' are both correct.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "seedling",
+      "term": "seedling",
+      "pos": "noun",
+      "ipa": "/ˈsiːdlɪŋ/",
+      "definition": "a very young plant that has grown from a seed",
+      "example": "The seedlings are raised in a greenhouse for six weeks before being planted out in the fields.",
+      "collocations": [
+        "plant out seedlings",
+        "young seedlings",
+        "raise seedlings"
+      ],
+      "band": 6,
+      "note": "A good precise word for Task 1 process diagrams that show the stages of plant growth.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "vineyard",
+      "term": "vineyard",
+      "pos": "noun",
+      "ipa": "/ˈvɪnjəd/",
+      "definition": "a piece of land where grapes are grown, usually to make wine",
+      "example": "Warmer summers have allowed vineyards to spread further north, into areas once considered too cold for growing grapes.",
+      "collocations": [
+        "a family vineyard",
+        "visit a vineyard",
+        "vineyard owners"
+      ],
+      "band": 6,
+      "note": "Pronunciation trap: it sounds like VIN-yud, not 'vine-yard'.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "plantation",
+      "term": "plantation",
+      "pos": "noun",
+      "ipa": "/plɑːnˈteɪʃn/",
+      "definition": "a large farm, especially in a hot country, where one crop such as tea, coffee, sugar or rubber is grown",
+      "example": "Large areas of tropical forest have been cleared to make way for palm oil plantations.",
+      "collocations": [
+        "a tea plantation",
+        "a rubber plantation",
+        "plantation workers"
+      ],
+      "band": 6,
+      "note": "Historically linked with slavery and forced labour, so take care with it when writing about the past.",
+      "tags": [
+        "land-use"
+      ]
+    },
+    {
+      "id": "factory-farming",
+      "term": "factory farming",
+      "pos": "noun",
+      "definition": "a system of keeping large numbers of animals indoors in small spaces, to produce meat, eggs or milk as cheaply as possible",
+      "example": "Opponents of factory farming argue that cheap meat hides its real costs in animal suffering and pollution.",
+      "collocations": [
+        "ban factory farming",
+        "the rise of factory farming",
+        "the cruelty of factory farming"
+      ],
+      "family": [
+        "factory farm (n)"
+      ],
+      "band": 6,
+      "note": "A strongly negative term. In a balanced essay, 'intensive farming' sounds more neutral.",
+      "tags": [
+        "livestock",
+        "ethics"
+      ]
+    },
+    {
+      "id": "fair-trade",
+      "term": "fair trade",
+      "pos": "noun",
+      "ipa": "/ˌfeə ˈtreɪd/",
+      "definition": "a system that makes sure producers in poorer countries are paid a fair price for goods such as coffee, tea and chocolate",
+      "example": "Buying fair trade coffee costs me a little more, but I like knowing that the growers receive a decent price.",
+      "collocations": [
+        "fair trade products",
+        "fair trade coffee",
+        "a fair trade label"
+      ],
+      "band": 6,
+      "note": "Written 'Fairtrade', as one word with a capital, when it refers to one particular certification mark.",
+      "tags": [
+        "food-supply",
+        "ethics"
+      ]
+    },
+    {
+      "id": "herbicide",
+      "term": "herbicide",
+      "pos": "noun",
+      "ipa": "/ˈhɜːbɪsaɪd/",
+      "definition": "a chemical used to kill unwanted plants, especially weeds",
+      "example": "Heavy use of the same herbicide has allowed some weeds to become resistant, so farmers have to spray more and more of it.",
+      "synonyms": [
+        "weedkiller"
+      ],
+      "collocations": [
+        "spray herbicide",
+        "herbicide-resistant weeds",
+        "apply a herbicide"
+      ],
+      "band": 7,
+      "note": "Compare 'pesticide' (the general term), 'insecticide' (kills insects) and 'fungicide' (kills fungi). 'Weedkiller' is the everyday word.",
+      "tags": [
+        "chemicals"
+      ]
+    },
+    {
+      "id": "bumper-crop",
+      "term": "bumper crop",
+      "pos": "noun",
+      "definition": "a harvest that is much larger than usual",
+      "example": "A bumper crop is not always good news for farmers, because when supply rises sharply, prices often fall.",
+      "synonyms": [
+        "bumper harvest"
+      ],
+      "antonyms": [
+        "poor harvest"
+      ],
+      "collocations": [
+        "a bumper crop of",
+        "produce a bumper crop",
+        "enjoy a bumper crop"
+      ],
+      "band": 7,
+      "note": "'Bumper' before a noun means unusually large: 'a bumper year', 'bumper profits'.",
+      "tags": [
+        "crops",
+        "food-supply"
+      ]
+    },
+    {
+      "id": "topsoil",
+      "term": "topsoil",
+      "pos": "noun",
+      "ipa": "/ˈtɒpsɔɪl/",
+      "definition": "the top layer of soil, which contains most of the nutrients that plants need",
+      "example": "Once the topsoil has been washed away by heavy rain, it can take hundreds of years for nature to replace it.",
+      "collocations": [
+        "fertile topsoil",
+        "the loss of topsoil",
+        "topsoil erosion"
+      ],
+      "band": 7,
+      "note": "Uncountable. A precise alternative to 'soil' when you write about erosion.",
+      "tags": [
+        "land-use"
+      ]
+    },
+    {
+      "id": "slaughterhouse",
+      "term": "slaughterhouse",
+      "pos": "noun",
+      "ipa": "/ˈslɔːtəhaʊs/",
+      "definition": "a building where animals are killed for their meat",
+      "example": "Animal welfare groups want cameras installed in every slaughterhouse so that inspectors can check how the animals are treated.",
+      "synonyms": [
+        "abattoir"
+      ],
+      "collocations": [
+        "a local slaughterhouse",
+        "slaughterhouse workers",
+        "be sent to a slaughterhouse"
+      ],
+      "family": [
+        "slaughter (v, n)"
+      ],
+      "band": 7,
+      "note": "'Abattoir' is a more formal synonym. The noun 'slaughter' can also describe the killing of many people, so choose words carefully.",
+      "tags": [
+        "livestock",
+        "ethics"
+      ]
+    },
+    {
+      "id": "fallow",
+      "term": "fallow",
+      "pos": "adjective",
+      "ipa": "/ˈfæləʊ/",
+      "definition": "(of farmland) not planted with crops for a period, so that the soil can recover",
+      "example": "Traditionally, farmers left a field fallow every few years, but rising land prices have made the practice much less common.",
+      "collocations": [
+        "leave land fallow",
+        "lie fallow",
+        "a fallow period"
+      ],
+      "band": 7,
+      "note": "Mostly used in the fixed phrases 'leave fallow' and 'lie fallow'. Figuratively, 'a fallow period' is a time with little activity or success.",
+      "tags": [
+        "land-use",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "smallholder",
+      "term": "smallholder",
+      "pos": "noun",
+      "ipa": "/ˈsmɔːlhəʊldə(r)/",
+      "definition": "a person who farms a small area of land, often mainly to feed their own family",
+      "example": "Mobile phones have helped smallholders in remote areas check market prices before they sell their harvest.",
+      "collocations": [
+        "smallholder farmers",
+        "rural smallholders",
+        "support smallholders"
+      ],
+      "family": [
+        "smallholding (n)"
+      ],
+      "band": 7,
+      "note": "Common in reports on food security and development, and more precise than 'poor farmers'.",
+      "tags": [
+        "rural-life"
+      ]
+    },
+    {
+      "id": "hydroponics",
+      "term": "hydroponics",
+      "pos": "noun",
+      "ipa": "/ˌhaɪdrəˈpɒnɪks/",
+      "definition": "the method of growing plants in water containing nutrients, without using soil",
+      "example": "Hydroponics allows lettuce and herbs to be grown in city warehouses, using a fraction of the water needed in open fields.",
+      "collocations": [
+        "grown using hydroponics",
+        "a hydroponics system",
+        "commercial hydroponics"
+      ],
+      "family": [
+        "hydroponic (adj)"
+      ],
+      "band": 7,
+      "note": "It ends in '-s' but takes a singular verb: 'Hydroponics uses less water.'",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "vertical-farming",
+      "term": "vertical farming",
+      "pos": "noun",
+      "definition": "growing crops indoors in layers stacked on top of each other, usually under artificial light",
+      "example": "Vertical farming could bring food production closer to city consumers, although the electricity needed for lighting remains a major cost.",
+      "collocations": [
+        "invest in vertical farming",
+        "the potential of vertical farming",
+        "a vertical farming company"
+      ],
+      "family": [
+        "vertical farm (n)"
+      ],
+      "band": 7,
+      "note": "A good example of technology in essays about feeding growing cities; mention both its promise and its energy costs.",
+      "tags": [
+        "technology",
+        "cities"
+      ]
+    },
+    {
+      "id": "cooperative",
+      "term": "cooperative",
+      "pos": "noun",
+      "ipa": "/kəʊˈɒpərətɪv/",
+      "definition": "a business or organisation owned and run by its members, who share the profits",
+      "example": "By joining a cooperative, coffee growers in the valley were able to buy machinery together and negotiate better prices with exporters.",
+      "collocations": [
+        "a farmers' cooperative",
+        "join a cooperative",
+        "a cooperative of growers"
+      ],
+      "family": [
+        "cooperative (adj)",
+        "cooperate (v)",
+        "cooperation (n)"
+      ],
+      "band": 7,
+      "note": "Also spelt 'co-operative' in British English. As an adjective it usually means 'willing to help'.",
+      "tags": [
+        "rural-life",
+        "business"
+      ]
+    },
+    {
+      "id": "agronomist",
+      "term": "agronomist",
+      "pos": "noun",
+      "ipa": "/əˈɡrɒnəmɪst/",
+      "definition": "a scientist who studies soil and crops and advises farmers on how to grow food more successfully",
+      "example": "Before planting, the cooperative hired an agronomist to test the soil and advise on which varieties would suit the dry conditions.",
+      "collocations": [
+        "consult an agronomist",
+        "a crop agronomist",
+        "an agronomist advises"
+      ],
+      "family": [
+        "agronomy (n)",
+        "agronomic (adj)"
+      ],
+      "band": 7,
+      "note": "Stress the second syllable: a-GRON-o-mist. 'Agronomy' is the science itself; 'agriculturalist' is a broader word for anyone expert in farming.",
+      "tags": [
+        "science",
+        "crops"
+      ]
+    },
+    {
+      "id": "desertification",
+      "term": "desertification",
+      "pos": "noun",
+      "ipa": "/dɪˌzɜːtɪfɪˈkeɪʃn/",
+      "definition": "the process by which fertile land gradually becomes desert, usually because of drought, deforestation or poor farming",
+      "example": "Desertification threatens millions of people living on the edges of the world's drylands, where farmland is slowly turning to dust.",
+      "collocations": [
+        "combat desertification",
+        "the spread of desertification",
+        "the causes of desertification"
+      ],
+      "band": 7,
+      "note": "Uncountable. It names a process, so pair it with verbs such as 'combat', 'halt' or 'reverse'.",
+      "tags": [
+        "land-use",
+        "climate"
+      ]
+    },
+    {
+      "id": "aquaculture",
+      "term": "aquaculture",
+      "pos": "noun",
+      "ipa": "/ˈækwəkʌltʃə(r)/",
+      "definition": "the farming of fish, shellfish and water plants for food",
+      "example": "Aquaculture now supplies around half of the fish eaten worldwide, a share that has grown rapidly since the 1990s.",
+      "synonyms": [
+        "fish farming"
+      ],
+      "collocations": [
+        "the aquaculture industry",
+        "sustainable aquaculture",
+        "marine aquaculture"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Uncountable. 'Fish farming' is the everyday term and is fine in Speaking.",
+      "tags": [
+        "food-supply"
+      ]
+    },
+    {
+      "id": "pollinator",
+      "term": "pollinator",
+      "pos": "noun",
+      "ipa": "/ˈpɒləneɪtə(r)/",
+      "definition": "an insect, bird or other animal that carries pollen from one flower to another, allowing plants to produce fruit and seeds",
+      "example": "A decline in bees and other pollinators would threaten crops such as almonds, apples and strawberries.",
+      "collocations": [
+        "insect pollinators",
+        "a decline in pollinators",
+        "protect pollinators"
+      ],
+      "family": [
+        "pollinate (v)",
+        "pollination (n)",
+        "pollen (n)"
+      ],
+      "band": 7,
+      "note": "Essays on biodiversity often link pesticides, habitat loss and falling pollinator numbers.",
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "seed-bank",
+      "term": "seed bank",
+      "pos": "noun",
+      "definition": "a place where seeds of many different plants are stored, to protect them for the future",
+      "example": "Seed banks store thousands of crop varieties so that, if a disease or disaster destroys a crop, it can be grown again.",
+      "collocations": [
+        "a global seed bank",
+        "store seeds in a seed bank",
+        "a national seed bank"
+      ],
+      "band": 7,
+      "note": "Written as two words. A useful example of long-term planning in essays about protecting the food supply.",
+      "tags": [
+        "food-supply"
+      ]
+    },
+    {
+      "id": "selective-breeding",
+      "term": "selective breeding",
+      "pos": "noun",
+      "definition": "choosing animals or plants with useful qualities and allowing only them to produce young, so that these qualities are passed on",
+      "example": "Through thousands of years of selective breeding, farmers turned wild grasses into modern wheat with large, heavy grains.",
+      "collocations": [
+        "through selective breeding",
+        "a product of selective breeding",
+        "use selective breeding"
+      ],
+      "band": 7,
+      "note": "Contrast it with 'genetic modification', which changes an organism's genes directly in a laboratory.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "locust",
+      "term": "locust",
+      "pos": "noun",
+      "ipa": "/ˈləʊkəst/",
+      "definition": "a large insect that lives in hot countries and flies in huge groups that destroy crops",
+      "example": "A locust swarm covering just one square kilometre can eat as much food in a day as about 35,000 people.",
+      "collocations": [
+        "a swarm of locusts",
+        "a plague of locusts",
+        "locust outbreaks"
+      ],
+      "band": 7,
+      "note": "Usually plural. 'A plague of locusts' is a common phrase in history books and news reports.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "middleman",
+      "term": "middleman",
+      "pos": "noun",
+      "ipa": "/ˈmɪdlmæn/",
+      "definition": "a person or company that buys goods from producers and sells them to shops or customers for a profit",
+      "example": "Selling directly at local markets lets growers cut out the middleman and keep a larger share of the price.",
+      "synonyms": [
+        "intermediary",
+        "dealer"
+      ],
+      "collocations": [
+        "cut out the middleman",
+        "act as a middleman",
+        "the middleman's profit"
+      ],
+      "band": 7,
+      "note": "Plural 'middlemen'. 'Intermediary' is the more formal and gender-neutral choice.",
+      "tags": [
+        "food-supply",
+        "business"
+      ]
+    },
+    {
+      "id": "labour-intensive",
+      "term": "labour-intensive",
+      "pos": "adjective",
+      "ipa": "/ˌleɪbər ɪnˈtensɪv/",
+      "definition": "needing a lot of human work rather than machines",
+      "example": "Picking soft fruit remains labour-intensive, because machines still struggle to harvest strawberries without damaging them.",
+      "antonyms": [
+        "capital-intensive"
+      ],
+      "collocations": [
+        "labour-intensive work",
+        "a labour-intensive process",
+        "highly labour-intensive"
+      ],
+      "band": 7,
+      "note": "Keep the British spelling 'labour'. Hyphenate it before a noun: 'a labour-intensive job'.",
+      "tags": [
+        "rural-life"
+      ]
+    },
+    {
+      "id": "gene-editing",
+      "term": "gene editing",
+      "pos": "noun",
+      "definition": "a method of making small, precise changes to the genes of a plant, animal or other living thing",
+      "example": "Gene editing could produce wheat that resists disease, but critics worry that the long-term effects on the environment are not yet understood.",
+      "collocations": [
+        "gene-edited crops",
+        "advances in gene editing",
+        "the use of gene editing"
+      ],
+      "family": [
+        "gene-edited (adj)"
+      ],
+      "band": 7,
+      "note": "Not quite the same as 'genetic modification', which traditionally means adding genes from another species.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "fodder",
+      "term": "fodder",
+      "pos": "noun",
+      "ipa": "/ˈfɒdə(r)/",
+      "definition": "food such as hay or straw that is given to farm animals",
+      "example": "In a dry year, farmers may have to buy expensive fodder to feed their animals through the winter.",
+      "synonyms": [
+        "feed",
+        "forage"
+      ],
+      "collocations": [
+        "animal fodder",
+        "fodder crops",
+        "winter fodder"
+      ],
+      "band": 7,
+      "note": "Figuratively, 'fodder for' means material for: 'The scandal was fodder for the newspapers.'",
+      "tags": [
+        "livestock"
+      ]
+    },
+    {
+      "id": "runoff",
+      "term": "runoff",
+      "pos": "noun",
+      "ipa": "/ˈrʌnɒf/",
+      "definition": "rain or water that flows off the land into rivers and seas, often carrying chemicals or soil with it",
+      "example": "Fertiliser carried in runoff from farms can cause algae to spread across lakes, starving fish of oxygen.",
+      "collocations": [
+        "agricultural runoff",
+        "fertiliser runoff",
+        "reduce runoff"
+      ],
+      "band": 7,
+      "note": "Uncountable. Also written 'run-off'. Do not confuse it with the phrasal verb 'run off' (to leave quickly).",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "agrochemical",
+      "term": "agrochemical",
+      "pos": "noun",
+      "ipa": "/ˌæɡrəʊˈkemɪkl/",
+      "definition": "a chemical, such as a pesticide or fertiliser, that is used in farming",
+      "example": "Organic growers avoid synthetic agrochemicals, relying instead on crop rotation, compost and natural predators.",
+      "collocations": [
+        "the use of agrochemicals",
+        "agrochemical companies",
+        "reduce reliance on agrochemicals"
+      ],
+      "family": [
+        "agrochemical (adj)"
+      ],
+      "band": 7,
+      "note": "Usually plural. A precise umbrella word that saves you repeating 'pesticides and fertilisers'.",
+      "tags": [
+        "chemicals"
+      ]
+    },
+    {
+      "id": "hardy",
+      "term": "hardy",
+      "pos": "adjective",
+      "ipa": "/ˈhɑːdi/",
+      "definition": "(of plants or animals) strong enough to survive difficult conditions such as cold, drought or poor soil",
+      "example": "Hill farmers keep hardy breeds of sheep that can stay outdoors all winter on poor grass.",
+      "synonyms": [
+        "tough",
+        "robust",
+        "resilient"
+      ],
+      "collocations": [
+        "hardy breeds",
+        "hardy plants",
+        "a hardy variety"
+      ],
+      "band": 7,
+      "note": "Do not confuse it with 'hard' or with 'hardly' (= almost not). It can also describe people: 'a few hardy swimmers'.",
+      "tags": [
+        "livestock",
+        "crops"
+      ]
+    },
+    {
+      "id": "arid",
+      "term": "arid",
+      "pos": "adjective",
+      "ipa": "/ˈærɪd/",
+      "definition": "(of land or a climate) having very little rain and therefore very dry",
+      "example": "In arid regions, farmers are experimenting with crops such as quinoa and millet that need very little water.",
+      "synonyms": [
+        "dry",
+        "parched"
+      ],
+      "antonyms": [
+        "humid",
+        "wet"
+      ],
+      "collocations": [
+        "arid regions",
+        "an arid climate",
+        "arid and semi-arid land"
+      ],
+      "band": 7,
+      "note": "More formal and precise than 'dry', so a good choice in Academic Writing.",
+      "tags": [
+        "climate"
+      ]
+    },
+    {
+      "id": "agroforestry",
+      "term": "agroforestry",
+      "pos": "noun",
+      "ipa": "/ˌæɡrəʊˈfɒrɪstri/",
+      "definition": "a farming system in which trees are grown together with crops or animals on the same land",
+      "example": "Agroforestry offers several benefits at once: the trees provide shade, protect the soil and give farmers extra income from fruit or timber.",
+      "collocations": [
+        "agroforestry systems",
+        "practise agroforestry",
+        "agroforestry projects"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Uncountable. A strong, specific solution to mention in essays on deforestation or soil loss.",
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "precision-agriculture",
+      "term": "precision agriculture",
+      "pos": "noun",
+      "definition": "farming that uses data from satellites, sensors and drones to give each part of a field exactly the water, fertiliser or treatment it needs",
+      "example": "Precision agriculture can cut fertiliser use considerably, since machines apply it only where soil tests show it is needed.",
+      "synonyms": [
+        "precision farming"
+      ],
+      "collocations": [
+        "adopt precision agriculture",
+        "precision agriculture technology",
+        "the benefits of precision agriculture"
+      ],
+      "band": 8,
+      "note": "Uncountable. A useful example of technology improving efficiency in essays about the future of farming.",
+      "tags": [
+        "technology"
+      ]
+    },
+    {
+      "id": "salinisation",
+      "term": "salinisation",
+      "pos": "noun",
+      "definition": "the process by which salt builds up in soil, often because of poor irrigation, making it difficult for crops to grow",
+      "example": "Decades of irrigation without proper drainage led to salinisation, leaving once productive fields white with salt.",
+      "collocations": [
+        "soil salinisation",
+        "the risk of salinisation",
+        "prevent salinisation"
+      ],
+      "family": [
+        "saline (adj)",
+        "salinity (n)"
+      ],
+      "band": 8,
+      "note": "Spelt with 's' in British English. Group it with erosion and desertification when explaining how land is degraded.",
+      "tags": [
+        "land-use"
+      ]
+    },
+    {
+      "id": "animal-husbandry",
+      "term": "animal husbandry",
+      "pos": "noun",
+      "definition": "the care, breeding and raising of farm animals",
+      "example": "Good animal husbandry, such as clean housing and careful feeding, can reduce the need for antibiotics on farms.",
+      "synonyms": [
+        "livestock farming"
+      ],
+      "collocations": [
+        "good animal husbandry",
+        "animal husbandry practices",
+        "traditional animal husbandry"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "'Husbandry' is an old word for farming and today appears mainly in this fixed phrase.",
+      "tags": [
+        "livestock"
+      ]
+    },
+    {
+      "id": "blight",
+      "term": "blight",
+      "pos": "noun",
+      "ipa": "/blaɪt/",
+      "definition": "a plant disease that makes leaves and other parts dry up and die; also something that spoils or damages a place",
+      "example": "In the 1840s, potato blight destroyed harvests across Ireland and contributed to a famine in which about a million people died.",
+      "collocations": [
+        "potato blight",
+        "urban blight",
+        "a blight on the landscape"
+      ],
+      "family": [
+        "blight (v)"
+      ],
+      "band": 8,
+      "note": "In essays about cities, 'urban blight' describes run-down, neglected areas.",
+      "tags": [
+        "crops"
+      ]
+    },
+    {
+      "id": "glut",
+      "term": "glut",
+      "pos": "noun",
+      "ipa": "/ɡlʌt/",
+      "definition": "a situation in which there is much more of something than is needed, so that prices fall",
+      "example": "A glut of milk on the world market forced prices down, and many small dairy farms went out of business.",
+      "synonyms": [
+        "oversupply",
+        "surplus"
+      ],
+      "antonyms": [
+        "shortage",
+        "scarcity"
+      ],
+      "collocations": [
+        "a glut of",
+        "a global glut",
+        "a market glut"
+      ],
+      "band": 8,
+      "note": "Usually 'a glut of' + noun. It is more negative than 'surplus' because it suggests waste and falling prices.",
+      "tags": [
+        "food-supply"
+      ]
+    },
+    {
+      "id": "traceability",
+      "term": "traceability",
+      "pos": "noun",
+      "ipa": "/ˌtreɪsəˈbɪləti/",
+      "definition": "the ability to follow food through every stage of production and distribution, from the farm to the shop",
+      "example": "After the contamination scandal, the government introduced stricter traceability rules, so that every packet of meat can be linked to the farm it came from.",
+      "collocations": [
+        "food traceability",
+        "improve traceability",
+        "full traceability"
+      ],
+      "family": [
+        "trace (v)",
+        "traceable (adj)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Uncountable. A precise word for essays on food safety and consumer trust.",
+      "tags": [
+        "food-supply"
+      ]
+    },
+    {
+      "id": "regenerative-agriculture",
+      "term": "regenerative agriculture",
+      "pos": "noun",
+      "definition": "farming methods that aim to improve the health of the soil and the wider environment, rather than simply avoiding damage to them",
+      "example": "Regenerative agriculture, which combines practices such as cover crops and minimal ploughing, is designed to put carbon back into the soil.",
+      "synonyms": [
+        "regenerative farming"
+      ],
+      "collocations": [
+        "practise regenerative agriculture",
+        "a shift towards regenerative agriculture",
+        "regenerative agriculture methods"
+      ],
+      "band": 8,
+      "note": "A fairly new term. Contrast it with 'sustainable', which usually means 'not causing harm' rather than 'actively repairing'.",
+      "tags": [
+        "sustainability"
+      ]
+    }
+  ]
+}

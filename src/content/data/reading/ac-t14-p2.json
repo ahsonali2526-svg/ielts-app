@@ -1,0 +1,280 @@
+{
+  "kind": "reading",
+  "id": "ac-t14-p2",
+  "module": "academic",
+  "test": 14,
+  "part": 2,
+  "title": "Seeing Through the Trees: Archaeology from the Air",
+  "blurb": "Laser scans from aircraft have uncovered lost cities beneath tropical forests. But what do the images really show, and who should be allowed to see them?",
+  "topic": "history",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Seeing Through the Trees: Archaeology from the Air",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of the twentieth century, archaeologists working in tropical forests faced a simple problem: they could not see what they were looking for. Ruined buildings, roads and fields lay hidden beneath a canopy so dense that a team cutting paths through the undergrowth might pass within a few metres of a large structure without noticing it. Mapping a single ancient city on foot could take decades. Since the late 2000s, a technique known as LiDAR has changed this, and in doing so it has raised questions about how archaeological evidence should be interpreted and who should have access to it."
+        },
+        {
+          "label": "B",
+          "text": "LiDAR, short for light detection and ranging, works by firing rapid pulses of laser light from an aircraft or drone towards the ground and measuring how long each pulse takes to return. Most pulses bounce back from leaves and branches, but a small fraction slip through gaps in the canopy and reach the forest floor. Because hundreds of thousands of pulses are sent out every second, enough of them get through to build up a detailed model of the ground surface. Computer software then strips out the readings from vegetation, leaving what is known as a 'bare-earth' image, in which a low mound or the line of a buried wall stands out clearly, even if it rises only a few tens of centimetres above its surroundings."
+        },
+        {
+          "label": "C",
+          "text": "One of the first archaeological surveys of this kind was flown in 2009 over Caracol, an ancient Maya city in Central America. In a few days in the air, it recorded more terraces, roads and buildings than researchers had mapped on foot in over twenty years. Similar projects soon followed. In Cambodia, flights over the area around Angkor showed that its famous stone temples had been surrounded by a dense grid of streets and ponds, along with homes built of wood that had long since rotted away. In 2018 a survey of more than 2,000 square kilometres of forest in northern Guatemala identified over 60,000 structures, from houses to fortifications, many of them linked by raised causeways."
+        },
+        {
+          "label": "D",
+          "text": "For Dr Lucía Ferreyra, a landscape archaeologist, the most important change is not the number of new sites but the scale at which the past can now be studied. 'We used to treat ancient cities as clusters of stone monuments in an empty forest,' she says. 'LiDAR shows the spaces in between: the fields, canals and scattered farms that fed those cities. In many regions the boundary between town and countryside turns out to have been far less sharp than we assumed.' Surveys in the Bolivian Amazon have supported this view, revealing settlements with platforms, reservoirs and causeways in an area once thought able to sustain only small, shifting villages."
+        },
+        {
+          "label": "E",
+          "text": "Others urge caution. Professor Henrik Aalto, who directs excavations in northern Europe, points out that a LiDAR image shows shape, not age. A bank of earth might be a prehistoric boundary, a medieval field wall or the remains of nineteenth-century forestry, and only digging, or at least walking over the site, can tell them apart. 'The danger is that a beautiful image looks like a finished result,' he says. 'In reality it is a list of questions.' In his experience, a considerable share of the features first marked on survey images as ancient turn out, when someone goes to inspect them, to be natural or recent."
+        },
+        {
+          "label": "F",
+          "text": "The counts of structures have also been used to estimate how many people once lived in these regions, and here the arguments become sharper. After the Guatemalan survey, some researchers suggested that the Maya lowlands may have supported between seven and eleven million people at their peak, far more than most earlier estimates. Dr Ravi Menon, a demographer who works with archaeological data, is wary of such figures. Counting houses, he notes, reveals nothing about whether they were all lived in at once; a settlement that lasted four hundred years may contain many times more house mounds than were ever in use together. 'The count itself is solid,' he says, 'but every step from there to a population involves an assumption.'"
+        },
+        {
+          "label": "G",
+          "text": "Access to the data raises a different set of concerns. In England, the government's Environment Agency began releasing its LiDAR data free of charge in 2015, and enthusiasts studying the images at home have since traced long stretches of previously unknown Roman road. Dr Nomvula Dube, who advises on the protection of heritage sites, welcomes this kind of public involvement but warns that the same openness can help looters, who may use detailed images to find undisturbed graves and empty them before archaeologists arrive. Some projects therefore publish their results at a deliberately reduced resolution, or withhold the exact positions of vulnerable sites."
+        },
+        {
+          "label": "H",
+          "text": "LiDAR has not replaced the trowel; if anything, it has created more work for excavators by showing them where to dig. Its cost has also fallen sharply now that sensors are small and light enough to be carried by drones, so surveys that were once affordable only for well-funded international teams are increasingly within reach of local universities and heritage agencies. What remains unsettled is who decides which landscapes are surveyed and how the results are used, questions which, in Dr Ferreyra's view, should be answered together with the communities who live in these forests today."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A, B, C or D. NB You may use any letter more than once.",
+      "optionsTitle": "List of Researchers",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Lucía Ferreyra"
+        },
+        {
+          "key": "B",
+          "text": "Henrik Aalto"
+        },
+        {
+          "key": "C",
+          "text": "Ravi Menon"
+        },
+        {
+          "key": "D",
+          "text": "Nomvula Dube"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Information made freely available to the public can be used for harmful purposes.",
+          "answer": [
+            "D"
+          ],
+          "explanation": "In paragraph G, Dr Dube welcomes public involvement but warns that 'the same openness can help looters'. 'Freely available' paraphrases 'openness', and robbing graves is the harmful purpose. The Environment Agency released the data, but no researcher from it is quoted.",
+          "evidence": "warns that the same openness can help looters, who may use detailed images to find undisturbed graves and empty them before archaeologists arrive"
+        },
+        {
+          "n": 2,
+          "prompt": "A survey image should be seen as the starting point of an investigation, not its conclusion.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "In paragraph E, Professor Aalto says a beautiful image can look 'like a finished result' but is really 'a list of questions'. 'Starting point' paraphrases 'a list of questions', and 'conclusion' paraphrases 'finished result'.",
+          "evidence": "'The danger is that a beautiful image looks like a finished result,' he says. 'In reality it is a list of questions.'"
+        },
+        {
+          "n": 3,
+          "prompt": "Earlier ideas about where ancient cities ended may have been mistaken.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "In paragraph D, Dr Ferreyra says 'the boundary between town and countryside turns out to have been far less sharp than we assumed'. 'Where ancient cities ended' paraphrases 'the boundary between town and countryside', and 'mistaken' matches 'than we assumed'.",
+          "evidence": "In many regions the boundary between town and countryside turns out to have been far less sharp than we assumed."
+        },
+        {
+          "n": 4,
+          "prompt": "Buildings from different periods may be wrongly treated as if they had existed at the same time.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "In paragraph F, Dr Menon notes that counting houses reveals nothing about 'whether they were all lived in at once', since a long-lasting settlement contains mounds that were never in use together. Professor Aalto also discusses dating, but his point is that an image cannot show how old a single feature is, not that features are counted together.",
+          "evidence": "Counting houses, he notes, reveals nothing about whether they were all lived in at once"
+        },
+        {
+          "n": 5,
+          "prompt": "People living in surveyed areas now should share in decisions about the research.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "The last sentence of paragraph H says that, in Dr Ferreyra's view, questions about which landscapes are surveyed and how results are used should be answered 'together with the communities who live in these forests today'. 'Share in decisions' paraphrases 'answered together with'.",
+          "evidence": "in Dr Ferreyra's view, should be answered together with the communities who live in these forests today"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO statements about how LiDAR works are made in the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The laser can pass straight through leaves and branches."
+        },
+        {
+          "key": "B",
+          "text": "It produces the clearest results during dry weather."
+        },
+        {
+          "key": "C",
+          "text": "Only a minority of the pulses reach the ground."
+        },
+        {
+          "key": "D",
+          "text": "It can detect objects buried deep below the surface."
+        },
+        {
+          "key": "E",
+          "text": "Information from trees and plants is removed by a computer."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph B says most pulses bounce back from leaves and branches and only 'a small fraction' reach the forest floor. 'A minority' paraphrases 'a small fraction'. Option A is the opposite: the pulses do not pass through leaves, they slip through gaps between them.",
+          "evidence": "Most pulses bounce back from leaves and branches, but a small fraction slip through gaps in the canopy and reach the forest floor"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph B says 'Computer software then strips out the readings from vegetation'. 'Removed' paraphrases 'strips out', and 'trees and plants' paraphrases 'vegetation'. Option D is wrong because the image shows only the ground surface, such as low mounds, and weather (option B) is never mentioned.",
+          "evidence": "Computer software then strips out the readings from vegetation"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO problems connected with LiDAR surveys are mentioned in the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Flying the surveys has become more expensive."
+        },
+        {
+          "key": "B",
+          "text": "Some features identified as ancient prove to be something else."
+        },
+        {
+          "key": "C",
+          "text": "Local officials sometimes refuse permission for flights."
+        },
+        {
+          "key": "D",
+          "text": "The images may help people who want to rob ancient sites."
+        },
+        {
+          "key": "E",
+          "text": "Excavators now have less work to do."
+        }
+      ],
+      "items": [
+        {
+          "n": 8,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph E says that many features first marked as ancient 'turn out, when someone goes to inspect them, to be natural or recent'. 'Prove to be something else' paraphrases this. Option A is the opposite of paragraph H, which says the cost has fallen sharply.",
+          "evidence": "a considerable share of the features first marked on survey images as ancient turn out, when someone goes to inspect them, to be natural or recent"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph G warns that open data 'can help looters', who use detailed images to find graves and empty them. 'Rob ancient sites' paraphrases this. Option E contradicts paragraph H, which says LiDAR has created more work for excavators, and permission for flights is never mentioned.",
+          "evidence": "the same openness can help looters"
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "What the surveys have found, and what they cannot show",
+        "text": "Around Angkor, surveys revealed that the stone temples had stood among streets, ponds and wooden [[10]], none of which had survived. In northern Guatemala, tens of thousands of structures were found, many joined by raised [[11]]. Some researchers have used such counts to calculate the [[12]] population of the Maya lowlands, putting it as high as eleven million, although others regard these estimates as unreliable. Surveys have also become cheaper, as the equipment has shrunk enough to be fitted to [[13]] rather than full-sized aircraft."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "homes"
+          ],
+          "explanation": "Paragraph C says the temples were surrounded by streets and ponds, 'along with homes built of wood that had long since rotted away'. 'None of which had survived' paraphrases 'long since rotted away'. Streets and ponds are already in the summary, so the missing word is 'homes'.",
+          "evidence": "along with homes built of wood that had long since rotted away"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "causeways"
+          ],
+          "explanation": "Paragraph C says the Guatemalan structures were 'many of them linked by raised causeways'. 'Joined' paraphrases 'linked'. Fortifications are one kind of structure found, not what connects them.",
+          "evidence": "many of them linked by raised causeways"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "peak"
+          ],
+          "explanation": "Paragraph F says some researchers suggested the Maya lowlands 'may have supported between seven and eleven million people at their peak'. The summary turns 'at their peak' into 'the peak population', the highest number reached. Dr Menon's doubts are reflected in 'others regard these estimates as unreliable'.",
+          "evidence": "the Maya lowlands may have supported between seven and eleven million people at their peak"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "drones"
+          ],
+          "explanation": "Paragraph H says the cost has fallen 'now that sensors are small and light enough to be carried by drones'. 'The equipment has shrunk' paraphrases 'small and light enough', and 'fitted to' paraphrases 'carried by'. Aircraft were used in earlier, more expensive surveys, so they do not fit the gap.",
+          "evidence": "Its cost has also fallen sharply now that sensors are small and light enough to be carried by drones"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "canopy",
+      "meaning": "the layer of leaves and branches formed by the tops of trees in a forest"
+    },
+    {
+      "term": "causeways",
+      "meaning": "raised roads or paths built across low or wet ground"
+    },
+    {
+      "term": "demographer",
+      "meaning": "a person who studies the size and structure of populations"
+    },
+    {
+      "term": "looters",
+      "meaning": "people who steal valuable objects, for example from ancient sites"
+    }
+  ]
+}

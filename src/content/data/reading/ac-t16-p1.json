@@ -1,0 +1,233 @@
+{
+  "kind": "reading",
+  "id": "ac-t16-p1",
+  "module": "academic",
+  "test": 16,
+  "part": 1,
+  "title": "Going, Going, Gone: How Auctions Set a Price",
+  "blurb": "From Roman salerooms to flower clocks, sealed envelopes and last-second online bids: how the main kinds of auction work and the problems each one solves.",
+  "topic": "economy",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Going, Going, Gone: How Auctions Set a Price",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few ways of selling goods are as old, or as varied, as the auction. The word can be traced back to the Latin augere, meaning 'to increase', a reminder that in its most familiar form the price climbs as buyers compete. Roman auctioneers sold household goods, the property of debtors and the spoils of war, and in AD 193 soldiers of the imperial guard notoriously offered the empire itself to the highest bidder. Today auctions settle the price of cattle and cut flowers, old paintings and government bonds, and even the radio frequencies that carry mobile phone signals."
+        },
+        {
+          "label": "B",
+          "text": "What these very different markets have in common is a problem that auctions are well suited to solving. A seller who owns something rare, or something whose value changes from week to week, often has no reliable way of knowing what to ask for it. If the price is set too high, nothing sells; if it is set too low, the seller gives away money that buyers would gladly have paid. An auction hands the task of setting the price to the buyers themselves, drawing out information that each would otherwise keep private: how much the item is really worth to them."
+        },
+        {
+          "label": "C",
+          "text": "The best-known format is the English, or ascending, auction. The auctioneer opens at a modest figure and invites higher and higher offers, which may be called out, signalled with a raised paddle or, in some quieter salerooms, indicated by little more than a nod. When nobody will go further, the hammer falls and the last bidder wins. Sellers often protect themselves with a reserve, a confidential minimum below which the item will not be sold. The buyer normally pays more than the hammer price, because most auction houses add a buyer's premium, a percentage that makes up a large share of their income. In the candle auction, a variation popular in seventeenth-century England, bidding continued only until a short stub of candle burned out, so nobody could be sure which offer would be the last."
+        },
+        {
+          "label": "D",
+          "text": "The Dutch auction turns this process upside down: the price starts high and falls steadily until a buyer stops it. In the Netherlands, growers' cooperatives adopted the method for vegetables and flowers in the late nineteenth and early twentieth centuries, and the great flower markets still rely on it. A large dial, known as the clock, displays the falling price. Buyers press a button at the moment they are willing to pay, and the first to do so takes the lot. Since each lot attracts only one bid, a sale can be over in a few seconds, a decisive advantage when roses and tulips must be on their way to florists across Europe before they start to wilt."
+        },
+        {
+          "label": "E",
+          "text": "In a sealed-bid auction, buyers never see one another's offers. Each submits a single bid, traditionally in an envelope, and the best offer wins. Governments commonly use this method to award building contracts, with the difference that the lowest bid, not the highest, is the one that succeeds. With only one chance, bidders usually offer somewhat less than the item is worth to them, judging how far below that figure they can go without being beaten. In the early 1960s an economist proposed an alternative, the second-price auction, in which the highest bidder still wins but pays only the amount of the second-highest bid. Here honesty becomes the best policy: bidding less than an item's true worth to you cannot lower the price you pay, but it can lose you something you would have been glad to buy."
+        },
+        {
+          "label": "F",
+          "text": "Bidding becomes more treacherous when an item is worth roughly the same to everyone but nobody knows exactly how much. In the early 1970s, a group of petroleum engineers tried to explain why companies that won the right to drill in offshore areas so often earned disappointing returns. The oil beneath the sea bed was the same whoever won, but each company's estimate of it differed, and the firm that won was, almost by definition, the one whose guess had been most optimistic. The engineers called this the winner's curse. The usual remedy is to bid below one's own estimate, and the more rivals there are, the further below it a sensible bidder should go."
+        },
+        {
+          "label": "G",
+          "text": "The internet has brought auctions into millions of homes. Most online auctions are ascending, but they close at a fixed time rather than when the bidding dies down. Many sites offer proxy bidding: a buyer enters the most they are prepared to pay, and the system raises their bid automatically, one small step at a time, only as far as is needed to stay in front. The winner therefore pays roughly the second-highest maximum plus one step, which makes the arrangement a close relative of the second-price auction. The fixed closing time, however, encourages sniping, the practice of placing a bid in the last few seconds so that rivals have no chance to reply. Some sites now extend an auction by a few minutes whenever a late bid arrives."
+        },
+        {
+          "label": "H",
+          "text": "The most valuable auctions of all are run by governments. Since about 1990, many countries have sold licences to use parts of the radio spectrum to mobile phone companies by auction, instead of awarding them through so-called beauty contests, in which officials compared the applicants' plans and picked the ones they preferred. Some of these sales raised sums that astonished even the governments that organised them; others disappointed because too few companies took part. Designing such auctions has become a specialised field of economics, and its practitioners like to point out that the rules can matter as much as the goods for sale."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The word 'auction' comes from a Latin word meaning 'to sell'.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A says the word goes back to the Latin augere, which means 'to increase', not 'to sell'. The passage goes on to describe Roman auctioneers selling goods, which may tempt you towards TRUE, but the meaning of the word itself is clearly given as 'to increase'.",
+          "evidence": "The word can be traced back to the Latin augere, meaning 'to increase'"
+        },
+        {
+          "n": 2,
+          "prompt": "Auctions are particularly useful to sellers who are unsure what price to ask.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B explains that auctions are 'well suited' to the problem of a seller who 'has no reliable way of knowing what to ask'. Being unsure what to ask paraphrases this, and the auction solves it by letting buyers set the price, so the statement is TRUE.",
+          "evidence": "A seller who owns something rare, or something whose value changes from week to week, often has no reliable way of knowing what to ask for it."
+        },
+        {
+          "n": 3,
+          "prompt": "In an English auction, bidders are required to call out their offers.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph C says offers 'may be called out' but may also be signalled with a paddle or even a nod. Since other ways of bidding are allowed, calling out is not required, and the statement is FALSE.",
+          "evidence": "which may be called out, signalled with a raised paddle or, in some quieter salerooms, indicated by little more than a nod"
+        },
+        {
+          "n": 4,
+          "prompt": "Roses are the flowers most often sold at the Dutch flower auctions.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D mentions roses and tulips as examples of flowers that must reach florists quickly, but it never says which flower is sold in the greatest numbers. There is no information to support or contradict the statement."
+        },
+        {
+          "n": 5,
+          "prompt": "The speed of the Dutch auction makes it suitable for goods that do not stay fresh for long.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph D says a sale can be over in a few seconds, which is 'a decisive advantage' when flowers must reach florists 'before they start to wilt'. Goods that wilt are goods that do not stay fresh for long, so the statement is TRUE.",
+          "evidence": "a sale can be over in a few seconds, a decisive advantage when roses and tulips must be on their way to florists across Europe before they start to wilt"
+        },
+        {
+          "n": 6,
+          "prompt": "Experienced bidders are less likely than newcomers to suffer from the winner's curse.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F explains what the winner's curse is and says the number of rivals affects how far below an estimate a sensible bidder should go. It says nothing about whether experience makes a difference, so the answer is NOT GIVEN."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "table",
+        "title": "Four types of auction",
+        "headers": [
+          "Type",
+          "How it works",
+          "Further details"
+        ],
+        "rows": [
+          [
+            "English",
+            "the price rises as buyers make higher offers",
+            "the item stays unsold if the bidding does not reach the seller's [[7]]"
+          ],
+          [
+            "Dutch",
+            "the price falls until one buyer stops it",
+            "the falling price is shown on a large dial called the [[8]]"
+          ],
+          [
+            "Sealed-bid",
+            "each buyer makes one offer without seeing the others",
+            "for building contracts, the [[9]] bid is accepted"
+          ],
+          [
+            "Second-price",
+            "the winner pays the amount of the second-highest bid",
+            "resembles the [[10]] bidding available on many websites"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "reserve"
+          ],
+          "explanation": "Paragraph C describes a reserve as a confidential minimum 'below which the item will not be sold'. So if the bidding does not reach the reserve, the item stays unsold. The buyer's premium is also mentioned in this paragraph, but it is an extra charge, not a minimum price.",
+          "evidence": "Sellers often protect themselves with a reserve, a confidential minimum below which the item will not be sold"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "clock"
+          ],
+          "explanation": "Paragraph D says 'A large dial, known as the clock, displays the falling price.' 'Called' paraphrases 'known as', and 'shown' paraphrases 'displays'.",
+          "evidence": "A large dial, known as the clock, displays the falling price."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "lowest"
+          ],
+          "explanation": "Paragraph E says that when governments award building contracts, 'the lowest bid, not the highest, is the one that succeeds'. 'Is accepted' paraphrases 'succeeds'. 'Highest' is the tempting wrong answer, because it describes ordinary sealed-bid auctions, not building contracts.",
+          "evidence": "the lowest bid, not the highest, is the one that succeeds"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "proxy"
+          ],
+          "explanation": "Paragraph G says many sites offer proxy bidding, in which the winner pays roughly the second-highest maximum, making it 'a close relative of the second-price auction'. 'Resembles' paraphrases 'a close relative of'.",
+          "evidence": "Many sites offer proxy bidding"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "short-answer",
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "What name did the petroleum engineers give to the tendency of successful bidders to have overestimated an item's value?",
+          "answer": [
+            "winner's curse"
+          ],
+          "explanation": "Paragraph F explains that the winning firm is usually the one whose guess was 'most optimistic', and then says 'The engineers called this the winner's curse.' 'Overestimated' paraphrases 'most optimistic'.",
+          "evidence": "The engineers called this the winner's curse."
+        },
+        {
+          "n": 12,
+          "prompt": "What is the practice of bidding in the final seconds of an online auction called?",
+          "answer": [
+            "sniping"
+          ],
+          "explanation": "Paragraph G defines sniping as 'placing a bid in the last few seconds so that rivals have no chance to reply'. 'Final seconds' paraphrases 'last few seconds'. Proxy bidding is a different feature, in which the system bids automatically.",
+          "evidence": "the practice of placing a bid in the last few seconds so that rivals have no chance to reply"
+        },
+        {
+          "n": 13,
+          "prompt": "What were the selection processes called in which officials chose between companies' plans for radio licences?",
+          "answer": [
+            "beauty contests",
+            "beauty contest"
+          ],
+          "explanation": "Paragraph H says licences used to be awarded through 'so-called beauty contests, in which officials compared the applicants' plans and picked the ones they preferred'. 'Chose between' paraphrases 'compared ... and picked'.",
+          "evidence": "so-called beauty contests, in which officials compared the applicants' plans and picked the ones they preferred"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "lot",
+      "meaning": "an item, or a group of items, offered for sale as one unit at an auction"
+    },
+    {
+      "term": "saleroom",
+      "meaning": "a room or building where auctions are held"
+    },
+    {
+      "term": "radio spectrum",
+      "meaning": "the full range of radio frequencies, used for broadcasting and mobile phone signals"
+    }
+  ]
+}
