@@ -1,8 +1,9 @@
-/** Building blocks of WritingFeedback: number tiles, criterion checklists, suggestions and word chips. */
-import type { ReactNode } from 'react';
+/** Building blocks of WritingFeedback: number tiles, criterion checklists, suggestions, word chips and sentence checks. */
+import { useId, useMemo, useState, type ReactNode } from 'react';
 import { BookA, CircleCheck, Info, Link2, Puzzle, Target, TriangleExclamationPoint, type LucideIcon } from 'lucide-react';
-import { Badge, Card, Chip, cx } from '@/ui';
+import { Badge, Button, Card, Chip, cx } from '@/ui';
 import { writingCriterionCode, writingCriterionLabel } from './criteria';
+import { groupErrorsBySentence, type LanguageError, type SentenceGroup } from './errors';
 import type { CheckItem, CheckStatus, Suggestion, WritingAnalysis, WritingCriterion, WritingTaskKind } from './types';
 
 export const CRITERION_ICONS: Record<WritingCriterion, LucideIcon> = { task: Target, coherence: Link2, lexical: BookA, grammar: Puzzle };
@@ -214,5 +215,96 @@ export function Legend({ items }: { items: { status: CheckStatus; text: string }
         </li>
       ))}
     </ul>
+  );
+}
+
+/* ------------------------------------------------------------------ sentences to check */
+
+export interface SentenceChecksProps {
+  /** From `findLanguageErrors` (or `analysis.languageErrors`). */
+  errors: readonly LanguageError[];
+  /** Wording: a written answer, or a phone transcript of a spoken one. */
+  mode?: 'writing' | 'speech';
+  /** Sentences shown before "Show all". */
+  limit?: number;
+  className?: string;
+}
+
+const EMPTY_LINE = {
+  writing: 'No common slips found. This check only knows common mistakes, so read your answer through too.',
+  speech: 'No common slips found. This check only knows common mistakes, so listen back to your answer too.',
+} as const;
+
+/** One sentence with each slip marked in place. */
+function MarkedSentence({ group }: { group: SentenceGroup }) {
+  const parts: ReactNode[] = [];
+  let at = group.start;
+  group.errors.forEach((e, i) => {
+    if (e.start > at) parts.push(group.text.slice(at - group.start, e.start - group.start));
+    parts.push(
+      <mark key={`${e.id}-${e.start}`} className="rounded-md bg-bad-soft px-0.5 text-bad-ink underline decoration-bad/60 decoration-wavy decoration-1 underline-offset-4">
+        <span className="sr-only">Check {group.errors.length > 1 ? `slip ${i + 1}` : 'this'}: </span>
+        {group.text.slice(e.start - group.start, e.end - group.start)}
+      </mark>,
+    );
+    at = e.end;
+  });
+  if (at < group.end) parts.push(group.text.slice(at - group.start));
+  return (
+    <p className="text-[0.9875rem] leading-relaxed text-ink">
+      {group.clippedStart ? <span aria-hidden="true">… </span> : null}
+      {parts}
+      {group.clippedEnd ? <span aria-hidden="true"> …</span> : null}
+    </p>
+  );
+}
+
+/**
+ * "Sentences to check": each sentence with a common slip, the slip marked, the suggested wording and a one-line
+ * reason. Up to `limit` sentences, then "Show all". With no slips, one quiet line that never claims the text is
+ * free of errors.
+ */
+export function SentenceChecks({ errors, mode = 'writing', limit = 8, className }: SentenceChecksProps) {
+  const groups = useMemo(() => groupErrorsBySentence(errors), [errors]);
+  const [all, setAll] = useState(false);
+  const listId = useId();
+  if (!groups.length) return <p className={cx('text-sm leading-relaxed text-muted', className)}>{EMPTY_LINE[mode]}</p>;
+  const shown = all ? groups : groups.slice(0, limit);
+  const hidden = groups.length - limit;
+  return (
+    <div className={cx('space-y-3', className)}>
+      <ol id={listId} className="space-y-3" aria-label={mode === 'speech' ? 'Things to say differently' : 'Sentences to check'}>
+        {shown.map((g) => (
+          <li key={`${g.start}-${g.end}`} className={cx('rounded-2xl border border-line p-4', mode === 'speech' ? 'bg-surface' : 'bg-surface-2/60')}>
+            <MarkedSentence group={g} />
+            <ul className="mt-3 space-y-2.5 border-t border-line pt-3">
+              {g.errors.map((e) => (
+                <li key={`${e.id}-${e.start}`} className="text-sm leading-relaxed">
+                  <p className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                    <span className="sr-only">{mode === 'speech' ? 'You said' : 'You wrote'}:</span>
+                    <del className="rounded-md bg-bad-soft px-1.5 py-0.5 font-semibold text-bad-ink decoration-bad/70">{e.found}</del>
+                    <span aria-hidden="true" className="text-faint">→</span>
+                    {e.fix ? (
+                      <>
+                        <span className="sr-only">{mode === 'speech' ? 'Try saying' : 'Try'}:</span>
+                        <ins className="rounded-md bg-good-soft px-1.5 py-0.5 font-semibold text-good-ink no-underline">{e.fix}</ins>
+                      </>
+                    ) : (
+                      <span className="rounded-md bg-good-soft px-1.5 py-0.5 font-semibold text-good-ink">leave out</span>
+                    )}
+                  </p>
+                  <p className="mt-1 text-muted">{e.reason}</p>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ol>
+      {hidden > 0 ? (
+        <Button variant="ghost" size="sm" aria-expanded={all} aria-controls={listId} onClick={() => setAll((v) => !v)}>
+          {all ? 'Show fewer' : `Show all ${groups.length}`}
+        </Button>
+      ) : null}
+    </div>
   );
 }

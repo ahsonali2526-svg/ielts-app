@@ -314,6 +314,11 @@ describe('SelfAssess', () => {
     expect(screen.getByRole('heading', { name: 'Fluency and Coherence' })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /Result 6\.5/ }));
     expect(await screen.findByText('Your estimated band')).toBeTruthy();
+    // How to move up: fluency first (lowest, first in order), with band 7's descriptor and a tip; level 9 marks are left out.
+    expect(screen.getByRole('heading', { name: 'How to move up' })).toBeTruthy();
+    expect(screen.getByText(/Start with fluency, one of your lowest marks\. Reaching band 7 there would lift your estimate to 7\./)).toBeTruthy();
+    expect(screen.getByText('Band 7 looks like this:')).toBeTruthy();
+    expect(screen.getByText(/Practise the long turn until you can talk for the full two minutes/)).toBeTruthy();
   });
 });
 

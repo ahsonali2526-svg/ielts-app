@@ -30,6 +30,13 @@ export interface CriterionMeta {
   question: string;
   bands: Record<DescriptorBand, string>;
   checks: HonestyCheck[];
+  /** Practice steps to move up: `low` for a target of band 6 or below, `high` for band 7 and above. */
+  tips: NextBandTips;
+}
+
+export interface NextBandTips {
+  low: readonly [string, string];
+  high: readonly [string, string];
 }
 
 /* ------------------------------------------------------------------ built-in own-words summaries */
@@ -109,6 +116,93 @@ const BUILT_IN: Record<string, Bands> = {
   },
 };
 
+/* ------------------------------------------------------------------ how to move up a band */
+
+const TIPS: Record<string, NextBandTips> = {
+  TA1: {
+    low: ['Write an overview sentence before any details: the two or three biggest trends or differences, with no numbers.', 'Pick the key features and back each one with a figure taken exactly from the visual.'],
+    high: ['Group the data by trend, size or category instead of going through it item by item.', 'Compare figures directly, for example "roughly twice as many as" or "the only category to fall".'],
+  },
+  TAL: {
+    low: ['Give each bullet point its own paragraph, and tick them off before you finish.', 'Say why you are writing in the first two sentences.'],
+    high: ['Extend each bullet with the detail or reason the reader would need.', 'Choose the tone from the reader and keep it the same from greeting to sign-off.'],
+  },
+  TR: {
+    low: ['Underline every part of the question and check that your plan answers each one.', 'Give your view in the introduction and repeat it, in other words, in the conclusion.'],
+    high: ['Give each body paragraph one idea, then explain it with a reason and a specific example.', 'Cut general statements that could fit any essay, so every point is about this question.'],
+  },
+  CC: {
+    low: ['Plan one main idea for each paragraph before you start writing.', 'Start fewer sentences with a linking word, and vary the ones you keep.'],
+    high: ['Refer back with "this", "these" or "such" instead of repeating the same nouns.', 'Order your ideas so that each paragraph leads naturally into the next.'],
+  },
+  LR: {
+    low: ['Check the spelling of the words you use most, and replace repeated words with a synonym or a pronoun.', 'Learn topic words as phrases, such as "heavy traffic" or "a growing demand", not as single words.'],
+    high: ['Use a few precise, less common words that you are sure of, rather than many that you are not.', 'Replace vague words such as "thing", "good" and "big" with exact ones.'],
+  },
+  GRA: {
+    low: ['Check articles, plurals and verb endings in every sentence before you finish.', 'Try one or two sentences with "which", "although" or "if", and keep them short enough to control.'],
+    high: ['Mix your structures: relative clauses, conditionals and passives where they fit.', 'Read your answer through once only for grammar, aiming for most sentences to be error-free.'],
+  },
+  FC: {
+    low: ['Answer, then add a reason and an example, so each Part 1 answer runs to two or three sentences.', 'When you need time to think, use a short phrase such as "Let me think" instead of going silent.'],
+    high: ['Practise the long turn until you can talk for the full two minutes from your notes.', 'Link ideas with spoken markers such as "actually", "that said" and "which is why".'],
+  },
+  LRS: {
+    low: ['When a word is missing, describe it another way and keep going.', 'Build a set of phrases for common Part 1 topics such as work, home and free time.'],
+    high: ['Use a few natural, less common phrases, such as "a real eye-opener", where they fit.', 'Paraphrase the examiner\'s question instead of repeating its words.'],
+  },
+  GRAS: {
+    low: ['Get the basics right: past forms for past events, and agreement such as "she doesn\'t".', 'Add one complex sentence to each answer with "because", "if" or "which".'],
+    high: ['Use a range of tenses and structures, such as "I\'d have..." or "What I like most is...".', 'Listen back to your answers and note any error that comes up twice.'],
+  },
+  P: {
+    low: ['Slow down a little and finish the ends of words clearly.', 'Practise minimal pairs and word stress in the pronunciation lab.'],
+    high: ['Stress the important words in each sentence and let your voice rise and fall.', 'Shadow a model answer line by line, then compare your recording with it.'],
+  },
+};
+
+const tipsFor = (key: string): NextBandTips => TIPS[key] as NextBandTips;
+
+export interface NextBandStep {
+  id: CriterionId;
+  code: string;
+  label: string;
+  short: string;
+  current: number;
+  /** The next descriptor band up (band 5 for an answer below 5). */
+  target: DescriptorBand;
+  /** What the target band looks like. */
+  descriptor: string;
+  tips: readonly [string, string];
+  /** The overall band if only this criterion moved up to its target, when that changes the overall band. */
+  liftsTo: number | null;
+}
+
+/**
+ * How to move up from a self-assessment: one step per criterion below band 9, the weakest first (ties keep the
+ * official order). Each step names the next band's descriptor and two practice tips. Empty until every criterion
+ * has a band.
+ */
+export function nextBandPlan(criteria: readonly CriterionMeta[], bands: Partial<Record<CriterionId, number>>): NextBandStep[] {
+  const overall = selfAssessBand(bands, criteria);
+  if (overall === null) return [];
+  const steps: NextBandStep[] = [];
+  criteria.forEach((c) => {
+    const current = bands[c.id] as number;
+    if (current >= 9) return;
+    const target = Math.min(9, Math.max(5, Math.floor(current) + 1)) as DescriptorBand;
+    const lifted = selfAssessBand({ ...bands, [c.id]: target }, criteria);
+    steps.push({
+      id: c.id, code: c.code, label: c.label, short: c.short, current, target,
+      descriptor: c.bands[target],
+      tips: target <= 6 ? c.tips.low : c.tips.high,
+      liftsTo: lifted !== null && lifted > overall ? lifted : null,
+    });
+  });
+  const order = new Map(criteria.map((c, i) => [c.id, i]));
+  return steps.sort((a, b) => a.current - b.current || (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0));
+}
+
 /* ------------------------------------------------------------------ facts.json (read defensively) */
 
 function factsBands(group: 'writing' | 'speaking', id: string): Partial<Bands> {
@@ -149,7 +243,7 @@ function writingCriteria(kind: Exclude<SelfAssessKind, 'speaking'>): CriterionMe
     kind === 'writing-task2'
       ? {
           id: 'task', code: 'TR', label: 'Task Response', short: 'Task', question: 'Did you answer the whole question with a clear view?',
-          bands: bandsFor('writing', 'TR', 'TR'),
+          bands: bandsFor('writing', 'TR', 'TR'), tips: tipsFor('TR'),
           checks: [
             { id: 'parts', text: 'Did you answer every part of the question?', capIfNo: 5 },
             { id: 'position', text: 'Is your view clear in the introduction and the same in the conclusion?', capIfNo: 6 },
@@ -160,7 +254,7 @@ function writingCriteria(kind: Exclude<SelfAssessKind, 'speaking'>): CriterionMe
       : kind === 'writing-letter'
         ? {
             id: 'task', code: 'TA', label: 'Task Achievement', short: 'Task', question: 'Did the letter do everything the task asked?',
-            bands: bandsFor('writing', 'TA', 'TAL'),
+            bands: bandsFor('writing', 'TA', 'TAL'), tips: tipsFor('TAL'),
             checks: [
               { id: 'bullets', text: 'Did you cover all three bullet points?', capIfNo: 4 },
               { id: 'purpose', text: 'Is your reason for writing clear in the first sentence or two?', capIfNo: 6 },
@@ -170,7 +264,7 @@ function writingCriteria(kind: Exclude<SelfAssessKind, 'speaking'>): CriterionMe
           }
         : {
             id: 'task', code: 'TA', label: 'Task Achievement', short: 'Task', question: 'Did the report pick out and describe the key features?',
-            bands: bandsFor('writing', 'TA', 'TA1'),
+            bands: bandsFor('writing', 'TA', 'TA1'), tips: tipsFor('TA1'),
             checks: [
               { id: 'overview', text: 'Is there a clear overview of the main trends or differences?', capIfNo: 6 },
               { id: 'figures', text: 'Are the main points supported by accurate figures?', capIfNo: 6 },
@@ -182,7 +276,7 @@ function writingCriteria(kind: Exclude<SelfAssessKind, 'speaking'>): CriterionMe
     task,
     {
       id: 'coherence', code: 'CC', label: 'Coherence and Cohesion', short: 'Coherence', question: 'Is it easy to follow from start to finish?',
-      bands: bandsFor('writing', 'CC', 'CC'),
+      bands: bandsFor('writing', 'CC', 'CC'), tips: tipsFor('CC'),
       checks: [
         { id: 'paragraphs', text: 'Does each paragraph have one clear main idea?', capIfNo: 6 },
         { id: 'follow', text: 'Could a reader follow your ideas without re-reading?', capIfNo: 5 },
@@ -192,7 +286,7 @@ function writingCriteria(kind: Exclude<SelfAssessKind, 'speaking'>): CriterionMe
     },
     {
       id: 'lexical', code: 'LR', label: 'Lexical Resource', short: 'Vocabulary', question: 'How wide and precise is your vocabulary?',
-      bands: bandsFor('writing', 'LR', 'LR'),
+      bands: bandsFor('writing', 'LR', 'LR'), tips: tipsFor('LR'),
       checks: [
         { id: 'repeat', text: 'Did you avoid repeating the same words again and again?', capIfNo: 5 },
         { id: 'stock', text: 'Did you avoid memorised phrases such as "every coin has two sides"?', capIfNo: 6 },
@@ -202,7 +296,7 @@ function writingCriteria(kind: Exclude<SelfAssessKind, 'speaking'>): CriterionMe
     },
     {
       id: 'grammar', code: 'GRA', label: 'Grammatical Range and Accuracy', short: 'Grammar', question: 'How varied and accurate are your sentences?',
-      bands: bandsFor('writing', 'GRA', 'GRA'),
+      bands: bandsFor('writing', 'GRA', 'GRA'), tips: tipsFor('GRA'),
       checks: [
         { id: 'mix', text: 'Did you use a mix of simple and complex sentences?', capIfNo: 5 },
         { id: 'error-free', text: 'Are most of your sentences completely free of errors?', capIfNo: 6 },
@@ -217,7 +311,7 @@ function speakingCriteria(): CriterionMeta[] {
   return [
     {
       id: 'fluency', code: 'FC', label: 'Fluency and Coherence', short: 'Fluency', question: 'Did you keep talking smoothly and make sense?',
-      bands: bandsFor('speaking', 'FC', 'FC'),
+      bands: bandsFor('speaking', 'FC', 'FC'), tips: tipsFor('FC'),
       checks: [
         { id: 'flow', text: 'Did you keep talking without long pauses to search for words?', capIfNo: 6 },
         { id: 'extend', text: 'Did you give full answers with reasons and examples, not one-liners?', capIfNo: 5 },
@@ -226,7 +320,7 @@ function speakingCriteria(): CriterionMeta[] {
     },
     {
       id: 'lexical', code: 'LR', label: 'Lexical Resource', short: 'Vocabulary', question: 'Did you have the words you needed?',
-      bands: bandsFor('speaking', 'LR', 'LRS'),
+      bands: bandsFor('speaking', 'LR', 'LRS'), tips: tipsFor('LRS'),
       checks: [
         { id: 'words', text: 'Did you find words for everything you wanted to say?', capIfNo: 6 },
         { id: 'paraphrase', text: 'When a word was missing, did you explain it another way?', capIfNo: 5 },
@@ -235,7 +329,7 @@ function speakingCriteria(): CriterionMeta[] {
     },
     {
       id: 'grammar', code: 'GRA', label: 'Grammatical Range and Accuracy', short: 'Grammar', question: 'How varied and accurate were your sentences?',
-      bands: bandsFor('speaking', 'GRA', 'GRAS'),
+      bands: bandsFor('speaking', 'GRA', 'GRAS'), tips: tipsFor('GRAS'),
       checks: [
         { id: 'complex', text: 'Did you use some complex sentences ("if", "because", "which")?', capIfNo: 5 },
         { id: 'error-free', text: 'Were most of your sentences free of errors?', capIfNo: 6 },
@@ -244,7 +338,7 @@ function speakingCriteria(): CriterionMeta[] {
     },
     {
       id: 'pronunciation', code: 'P', label: 'Pronunciation', short: 'Pronunciation', question: 'How easy were you to understand?',
-      bands: bandsFor('speaking', 'P', 'P'),
+      bands: bandsFor('speaking', 'P', 'P'), tips: tipsFor('P'),
       checks: [
         { id: 'clear', text: 'Would a listener understand you without effort?', capIfNo: 5 },
         { id: 'stress', text: 'Did you stress the important words?', capIfNo: 6 },

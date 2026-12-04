@@ -12,12 +12,13 @@ assess` for one section and `?task=task1 | letter | task2`). Screenshots: `/tmp/
 | Export | What it does |
 |---|---|
 | `WritingEditor` | Distraction-free answer box: auto-grow, live word count + ring to the minimum, paragraph count, optional countdown (start / pause / reset, warning toast and tick at 5 minutes left, starts itself on the first keystroke), autosaved drafts with restore, copy, clear (kit confirm dialog), exam mode, keyboard-safe sticky footer |
-| `analyzeWriting(text, task, options?)` | Pure, 3-4 ms per essay. Counts, structure, linkers, register, stock phrases, spelling, word forms, position / overview / purpose signals, a per-criterion checklist and up to six prioritised suggestions |
-| `WritingFeedback` | The analysis as cards: key numbers + sentence-rhythm sparkline, "What to try next", "Going well", one pass / warn / info checklist per criterion, chips (style signals, linkers by function, repeated words, words worth a second look) |
+| `analyzeWriting(text, task, options?)` | Pure, 3-4 ms per essay. Counts, structure, linkers, register, stock phrases, spelling, word forms, position / overview / purpose signals, common grammar and word-choice slips (`languageErrors`), a per-criterion checklist and up to six prioritised suggestions |
+| `WritingFeedback` | The analysis as cards: key numbers + sentence-rhythm sparkline, "What to try next", "Going well", "Sentences to check", one pass / warn / info checklist per criterion, chips (style signals, linkers by function, repeated words, words worth a second look) |
 | `SelfAssess` | Guided self-marking for Writing (Task 1, letter, Task 2) and Speaking: descriptor rows for bands 5-9 (+ "below 5"), 3-4 yes/no honesty checks that suggest a lower band, result with a radar chart |
 | `ModelAnswer` | Typeset answer with paragraph numbers, tappable highlights that open a note under their paragraph, legend, word count, "Highlights" switch, vocabulary list. Also renders band-sample annotations (strength / weakness tones with fixes) |
 | `CompareWithModel` | Yours beside the model (stacked on phones): word counts, paragraph structure on one shared scale, numbers, plain-English differences, both texts |
 | `PromptCard` | The rubric as candidates see it: Task 1 with `ChartView` visuals, letters with three bullets and the "Dear ..." line, Task 2 questions. Keeps line breaks; `- ` lines become bullets |
+| `findLanguageErrors`, `groupErrorsBySentence`, `SentenceChecks`, `LANGUAGE_RULES` | Offline common-slips checker (130 data rules: "discuss about", "people is", "more easier", "since five years" ...) and its card. Used by `analyzeWriting` and by `SpeechReport` for transcripts |
 | `findPhraseRanges`, `segmentText`, `paragraphSpans`, `splitSentences`, `mattr` | Text helpers. `findPhraseRanges` matches exactly like the content validator (`normalizeForSearch`), so every validated highlight / annotation is found |
 | `criteriaFor`, `selfAssessBand`, `honestyCap`, `writingCriterionLabel`, `writingCriterionCode` | Criteria data and maths (descriptors from `facts.json`, built-in fallback) |
 | `MIN_WORDS`, `TASK_MINUTES`, `LONG_WORDS`, `LONG_SENTENCE` | 150 / 150 / 250 words, 20 / 20 / 40 minutes, our "long" thresholds (220 / 220 / 350 words, 35-word sentences) |
@@ -75,7 +76,7 @@ initialShare, initialRun, stacking }`, `style { hedges[], hedgeCount, passiveEst
 examples, generalisations }`, `informal[]` (contractions, slang, vague words, exclamation marks, questions, each with
 `hurts` for this task and register), `firstPerson`, `overview` (Task 1), `position` + `conclusion` + `genericOpening`
 (Task 2), `letter` (greeting, sign-off, register, match, purposeEarly, opensWithName), `cliches[]`, `misspellings[]`,
-`wordForms[]` ("informations"), `plainWords[]`, `repeatedOpeners[]`, `copied`, `paragraphHint`, `checks[]`
+`wordForms[]` ("informations"), `languageErrors[]` (see findLanguageErrors), `plainWords[]`, `repeatedOpeners[]`, `copied`, `paragraphHint`, `checks[]`
 (`{ id, criterion, status: 'pass'|'warn'|'info', label, detail }`), `suggestions[]` (max 6,
 `{ id, criterion, priority: 1|2|3, title, detail }`, most urgent first), `strengths[]` (max 4).
 
@@ -111,6 +112,43 @@ they are checks, not marks.
 
 Under 40 words it shows a friendly "Keep writing" card with Nimbus instead of checks. With no suggestions it says so and
 reminds the learner to proofread for what a checker cannot see (articles, plurals, verb endings).
+
+"Sentences to check" (after the suggestions) shows each sentence with a common slip, the words marked in place, then
+`found → fix` and a one-line reason. Up to 8 sentences, then a "Show all" button (`aria-expanded`). With none it shows
+one quiet line ("No common slips found. This check only knows common mistakes, so read your answer through too."): it
+never says the text is error-free. The uncountable plurals stay in the "Worth a second look" chips, as before.
+
+### findLanguageErrors
+
+```ts
+findLanguageErrors(text, { spoken?, informal?, wordForms? }?): LanguageError[]
+// LanguageError = { id, start, end, found, fix /* '' = leave the words out */, reason, criterion: 'grammar'|'lexical',
+//                   sentence: { start, end, text, clippedStart, clippedEnd } }
+groupErrorsBySentence(errors): SentenceGroup[]   // { start, end, text, clippedStart, clippedEnd, errors }
+<SentenceChecks errors={errors} mode?={'writing' | 'speech'} limit?={8} />
+```
+
+- Pure, offline, no dependencies, about 1 ms per essay. Offsets are into the text exactly as given (CRLF included).
+- Rules are data in `errors.ts` (`LANGUAGE_RULES`): a regex whose named group `x` marks the words to replace, the fix,
+  a short kind reason in British English, the criterion, and an optional guard on the words before the match. Rules run
+  one sentence at a time; overlapping hits keep the earlier, then longer, one. Quoted words are masked first, so
+  "Never write 'people is'" is not flagged. A fix is capitalised only when it starts a sentence.
+- `spoken: true` (transcripts) skips rules that depend on spelling, capitals or punctuation (`written`) and register
+  rules (`formal`), and includes uncountable plurals. In sentences over 45 words (unpunctuated speech) the group text
+  is a window of about 12 words either side of the slip, shown with an ellipsis.
+- `informal: true` (a letter to a friend; `analyzeWriting` sets it from the register) skips formal-register rules.
+- `wordForms` (default: same as `spoken`): uncountable plurals ("informations"). Off for writing because the analyser's
+  own `wordForms` check already reports them, and spelling stays with `misspellings`.
+- **Precision first.** Every rule is tested against every model answer in the bank (Task 1, letters, Task 2, the top
+  band sample of each set, Speaking Part 1, cue cards and Part 3, in both spoken and written mode) and must stay
+  silent, and against the 200 corrected sentences of the grammar "common mistakes" packs. When a pattern could not be
+  made safe it was dropped. On the lower band samples (5.5 to 7) it finds about 30 slips, all real on a hand check; it
+  catches about a quarter of the wrong sentences in the mistakes packs.
+- `analyzeWriting` adds a grammar check `common-slips` (warn with the count and one example, or an info line that never
+  claims the text is clean) and, when there are word-choice slips, a lexical check `word-choice`. No band, as always.
+- Adding a rule: put it in the right section of `LANGUAGE_RULES`, then add a hit (with its fix) and a near miss to
+  `CASES` in `__tests__/errors.test.ts`; the coverage test fails until you do. Run the bank tests: any model answer it
+  fires on is a false alarm to fix (tighten the rule or drop it), never a reason to edit the content.
 
 ### SelfAssess
 
@@ -204,7 +242,7 @@ Offsets are in the original text; ranges are sorted; missing phrases are absent 
 
 ## Tests
 
-`npx vitest run src/engine/writing`: 316 tests in 4 files (the bank-wide cases grow with the content).
+`npx vitest run src/engine/writing`: about 1,040 tests in 5 files (the bank-wide cases grow with the content).
 - `text.test.ts`: phrase matching (quotes, dashes, ellipsis, whitespace, overlaps, all occurrences), folding parity
   with `normalizeForSearch`, paragraph and sentence splitting edge cases, MATTR, quotation stripping.
 - `analyze.test.ts`: the real band samples (5.5 vs 8 essays and letters, 6.5 linker stacking, 5.5 busy openings),
@@ -213,6 +251,9 @@ Offsets are in the original text; ranges are sorted; missing phrases are absent 
   overuse for adverbials vs clause joiners, clichés, informal words, quoted speech, misspellings, copying the question,
   long sentences, letters, registers, named formal readers and purpose forms) and the output contract (max six,
   sorted, no band, no em dashes).
+- `errors.test.ts`: one hit (with its fix) and one near miss per rule, coverage of every rule, offsets, overlaps,
+  quotation masking, spoken and informal modes, transcript windows, reason wording, grouping, **zero hits on every model
+  answer and speaking sample in the bank** and on the corrected mistakes sentences, and the `analyzeWriting` checks.
 - `criteria.test.ts`: descriptors from facts.json, half-band rounding, honesty caps, labels.
 - `components.test.tsx`: editor (counts, ring, exam mode, spellcheck switch, draft restore and autosave, clear with
   confirm, timer start and reset, milestone announcements, zero minimum), feedback, model answer notes, toggle,
@@ -235,9 +276,11 @@ Offsets are in the original text; ranges are sorted; missing phrases are absent 
 
 ## Known gaps
 
-- The checker cannot see grammar errors (articles, agreement, tenses) or judge relevance and idea quality; it says so
-  and points learners to SelfAssess. So a band 5.5 answer whose problems are all grammar can get few suggestions
+- Apart from the common slips in `findLanguageErrors` (a short, high-precision list), the checker cannot see grammar
+  errors (articles, agreement, tenses) or judge relevance and idea quality; it says so and points learners to SelfAssess. So a band 5.5 answer whose problems are all grammar can get few suggestions
   (one band 5.5 letter in the bank gets none). Passive voice and complex-sentence shares are labelled estimates.
+- The common-slips checker misses most errors by design (it catches about a quarter of the mistakes-pack sentences):
+  article use, tense choice and word order need a person. Its wording says "to check", never "wrong".
 - Word lists (clichés, misspellings, uncountable nouns, purpose phrases) are deliberately short to avoid false alarms.
 - Sentences over 35 words are listed as a note; only likely run-ons (over 50 words) are a warning, because strong
   writers use controlled long sentences.

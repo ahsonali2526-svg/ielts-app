@@ -19,6 +19,11 @@ export {
   type PhraseRange, type TextSegment, type FindPhraseOptions, type Span,
 } from './text';
 export { copyText } from './editorHooks';
+export {
+  findLanguageErrors, groupErrorsBySentence, LANGUAGE_RULES,
+  type LanguageError, type LanguageErrorOptions, type LanguageErrorSentence, type LanguageCriterion, type SentenceGroup,
+} from './errors';
+export { SentenceChecks, type SentenceChecksProps } from './feedbackParts';
 export type {
   WritingAnalysis, WritingTaskKind, WritingCriterion, LetterTone, AnalyzeOptions, CheckItem, CheckStatus, Suggestion,
   CountedPhrase, InformalFeature, LetterSignals, LinkerFunction,

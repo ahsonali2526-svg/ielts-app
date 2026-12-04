@@ -1,13 +1,14 @@
 /**
  * The analysis as a set of cards: headline numbers and sentence rhythm, prioritised suggestions with strengths,
- * a pass / warn checklist per criterion, and chips of linkers and repeated words. Signals, never a band.
+ * common slips marked in their sentences, a pass / warn checklist per criterion, and chips of linkers and repeated
+ * words. Signals, never a band.
  */
 import { useMemo, type ReactNode } from 'react';
-import { CircleCheck, Lightbulb, ListChecks, Sparkles, ThumbsUp } from 'lucide-react';
+import { CircleCheck, Lightbulb, ListChecks, Sparkles, SpellCheck, ThumbsUp } from 'lucide-react';
 import { Mascot } from '@/graphics/art';
 import { Sparkline } from '@/graphics/charts';
 import { Badge, Card, cx } from '@/ui';
-import { CRITERIA_ORDER, CriterionChecklist, KeyNumbers, Legend, SuggestionList, WordChips } from './feedbackParts';
+import { CRITERIA_ORDER, CriterionChecklist, KeyNumbers, Legend, SentenceChecks, SuggestionList, WordChips } from './feedbackParts';
 import type { WritingAnalysis, WritingTaskKind } from './types';
 
 export interface WritingFeedbackProps {
@@ -116,6 +117,15 @@ export function WritingFeedback({ analysis: a, task = a.task, className }: Writi
           </Card>
         </div>
       </div>
+
+      <Card padding="lg">
+        <CardTitle
+          icon={SpellCheck}
+          title="Sentences to check"
+          subtitle={a.languageErrors?.length ? 'Common slips, with a suggested fix. Read each one: the checker can be wrong.' : undefined}
+        />
+        <SentenceChecks errors={a.languageErrors ?? []} />
+      </Card>
 
       <div className="grid gap-4 sm:gap-5 lg:grid-cols-2">
         {byCriterion.map(({ c, items }) => (

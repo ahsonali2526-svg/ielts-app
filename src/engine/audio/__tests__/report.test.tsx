@@ -59,6 +59,20 @@ describe('SpeechReport', () => {
     expect((screen.getByLabelText('Or type what you said') as HTMLTextAreaElement).value).toBe(ANSWER);
   });
 
+  it('lists common slips to say differently, with a note that the transcript can mishear', () => {
+    render(<SpeechReport transcript="I think people thinks too much about money. We discussed about it in class yesterday." seconds={20} />);
+    expect(screen.getByText('Things to say differently')).toBeTruthy();
+    expect(screen.getByText('thinks', { selector: 'del' })).toBeTruthy();
+    expect(screen.getByText('think', { selector: 'ins' })).toBeTruthy();
+    expect(screen.getByText('discussed about', { selector: 'del' })).toBeTruthy();
+    expect(screen.getByText(/transcription can mishear words/)).toBeTruthy();
+  });
+
+  it('says quietly when it finds no common slips, without calling the answer error-free', () => {
+    render(<SpeechReport transcript={ANSWER} seconds={30} />);
+    expect(screen.getByText(/No common slips found\. This check only knows common mistakes/)).toBeTruthy();
+  });
+
   it('gives "I" its capital back in linker chips', () => {
     expect(speakable('i think')).toBe('I think');
     expect(speakable("as far as i'm concerned")).toBe("as far as I'm concerned");

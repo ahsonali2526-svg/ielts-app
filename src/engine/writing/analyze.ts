@@ -5,6 +5,7 @@
  */
 import { wordCount } from '@/content/text';
 import { buildAdvice } from './advice';
+import { findLanguageErrors, type LanguageError } from './errors';
 import {
   COMPARISON_SIGNALS, CONCLUSION_SIGNALS, EXAMPLE_SIGNALS, GENERALISATIONS, GENERIC_OPENERS, HEDGES, OPINION_PROMPT, OVERVIEW_SIGNALS,
   PLAIN_WORDS, POSITION_SIGNALS, PURPOSE_SIGNALS, PURPOSE_SIGNALS_INFORMAL, SUBORDINATORS,
@@ -15,7 +16,7 @@ import {
   passiveEstimate, repeatedOpeners, repeatedWords,
 } from './signals';
 import { collect, mattr, paragraphSpans, preview, splitSentences, wordTokens } from './text';
-import type { AnalyzeOptions, CheckStatus, WritingAnalysis, WritingTaskKind } from './types';
+import type { AnalyzeOptions, CheckItem, CheckStatus, WritingAnalysis, WritingTaskKind } from './types';
 
 /** Official minimum length per task. */
 export const MIN_WORDS: Readonly<Record<WritingTaskKind, number>> = { task1: 150, letter: 150, task2: 250 };
@@ -181,6 +182,50 @@ export function analyzeWriting(text: string, task: WritingTaskKind, options: Ana
     repeatedOpeners: repeatedOpeners(sentences, task === 'letter' ? ['i'] : []),
     copied: options.prompt ? copiedFromPrompt(body, options.prompt) : null,
     paragraphHint: paragraphHint(task, paras.length, words),
+    // Offsets refer to the text exactly as given, so the feedback view can mark the words in place.
+    languageErrors: findLanguageErrors(typeof text === 'string' ? text : '', {
+      informal: register === 'informal' || options.tone === 'informal',
+    }),
   };
-  return { ...core, ...buildAdvice(core) };
+  const advice = buildAdvice(core);
+  return { ...core, ...advice, checks: [...advice.checks, ...slipChecks(core.languageErrors, words)] };
+}
+
+/** Checklist lines for the common-slips checker. Never claims the text is free of errors. */
+function slipChecks(errors: readonly LanguageError[], words: number): CheckItem[] {
+  if (words < 40) return [];
+  const grammar = errors.filter((e) => e.criterion === 'grammar');
+  const lexical = errors.filter((e) => e.criterion === 'lexical');
+  const sample = (list: readonly LanguageError[]) => {
+    const first = list[0];
+    if (!first) return '';
+    return ` For example: ${first.found} → ${first.fix || 'leave out'}.`;
+  };
+  const out: CheckItem[] = [
+    grammar.length
+      ? {
+          id: 'common-slips',
+          criterion: 'grammar',
+          status: 'warn',
+          label: 'Common slips',
+          detail: `${grammar.length === 1 ? 'One common grammar slip' : `${grammar.length} common grammar slips`} to check, listed under Sentences to check.${sample(grammar)}`,
+        }
+      : {
+          id: 'common-slips',
+          criterion: 'grammar',
+          status: 'info',
+          label: 'Common slips',
+          detail: 'None of the common slips we look for. This check only knows common mistakes, so read your answer through too.',
+        },
+  ];
+  if (lexical.length) {
+    out.push({
+      id: 'word-choice',
+      criterion: 'lexical',
+      status: 'warn',
+      label: 'Word choice',
+      detail: `${lexical.length === 1 ? 'One word choice' : `${lexical.length} word choices`} to check, listed under Sentences to check.${sample(lexical)}`,
+    });
+  }
+  return out;
 }

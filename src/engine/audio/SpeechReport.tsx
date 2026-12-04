@@ -1,7 +1,7 @@
 /**
  * SpeechReport: a friendly snapshot of one spoken answer from `analyseSpeech` (@/lib/speech): time against the
  * target, a pace dial with the comfortable zone, fillers, vocabulary variety, linking words, the transcript with
- * those marked, and two to four tips. Without a transcript it shows the time (and pauses, when the recorder could
+ * those marked, common grammar slips to say differently, and two to four tips. Without a transcript it shows the time (and pauses, when the recorder could
  * measure them) and lets the learner type what they said for the full picture.
  *
  *   <SpeechReport transcript={take.transcript} seconds={take.seconds} target={2} activity={take.activity} />
@@ -9,8 +9,9 @@
  * Always labelled as practice indicators: none of this is an IELTS band score (docs/research/speaking.md 10.3).
  */
 import { useMemo, useState } from 'react';
-import { Activity, CircleCheck, Gauge, Info, Keyboard, MessageSquareText, PencilLine, Repeat2 } from 'lucide-react';
+import { Activity, CircleCheck, Gauge, Info, Keyboard, MessageSquareText, PencilLine, Repeat2, SpellCheck } from 'lucide-react';
 import { Badge, Button, Card, Textarea, cx } from '@/ui';
+import { SentenceChecks, findLanguageErrors } from '@/engine/writing';
 import { PACE, analyseSpeech, annotateTranscript, scoreTimings, type ActivityStats, type SpeakingPart } from '@/lib/speech';
 import { PaceGauge } from './report/PaceGauge';
 import { ActivityTile, FillerTile, LinkerTile, MarkedTranscript, Tile, TimeTile, TipList, VarietyTile } from './report/ReportParts';
@@ -39,6 +40,7 @@ export function SpeechReport({ transcript, seconds, target, activity = null, tit
   const safeSeconds = Number.isFinite(seconds) && seconds > 0 ? seconds : 0;
   const analysis = useMemo(() => (text ? analyseSpeech(text, safeSeconds) : null), [text, safeSeconds]);
   const segments = useMemo(() => (text ? annotateTranscript(text) : []), [text]);
+  const slips = useMemo(() => (text ? findLanguageErrors(text, { spoken: true }) : []), [text]);
   const timing = target ? scoreTimings(safeSeconds, target) : null;
   const showPace = analysis !== null && safeSeconds > 0 && analysis.reliable;
   const showVariety = analysis !== null && analysis.reliable;
@@ -112,6 +114,14 @@ export function SpeechReport({ transcript, seconds, target, activity = null, tit
           ) : null}
           <Tile title="What you said" icon={<MessageSquareText aria-hidden="true" />}>
             <MarkedTranscript segments={segments} />
+          </Tile>
+          <Tile title="Things to say differently" icon={<SpellCheck aria-hidden="true" />}>
+            <SentenceChecks errors={slips} mode="speech" />
+            {given ? (
+              <p className="mt-3 text-xs leading-relaxed text-faint">
+                Your phone&rsquo;s transcription can mishear words, so a slip here may be the transcript&rsquo;s, not yours.
+              </p>
+            ) : null}
           </Tile>
           <TipList tips={analysis.tips} />
         </>

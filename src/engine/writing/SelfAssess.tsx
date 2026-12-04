@@ -4,11 +4,11 @@
  */
 import { useMemo, useState, type KeyboardEvent } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { ArrowLeft, ArrowRight, Check, ClipboardCheck, Scale } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, ClipboardCheck, Scale, TrendingUp } from 'lucide-react';
 import { RadarChart } from '@/graphics/charts';
 import { play } from '@/lib/sound';
-import { BandBadge, Button, Card, Feedback, cx, formatBand, useReducedMotion } from '@/ui';
-import { criteriaFor, honestyCap, selfAssessBand, type CriterionId, type CriterionMeta, type SelfAssessKind } from './criteria';
+import { Accordion, BandBadge, Button, Card, Feedback, cx, formatBand, useReducedMotion } from '@/ui';
+import { criteriaFor, honestyCap, nextBandPlan, selfAssessBand, type CriterionId, type CriterionMeta, type NextBandStep, type SelfAssessKind } from './criteria';
 
 export interface SelfAssessResult {
   kind: SelfAssessKind;
@@ -296,6 +296,50 @@ function ResultPanel({ criteria, bands, band, saved, submitLabel, onSave, onEdit
       <div className="mx-auto w-full max-w-sm">
         <RadarChart axes={criteria.map((c) => ({ label: c.short, value: bands[c.id] ?? 0, max: 9 }))} valueLabel="Your marks" formatValue={(v) => formatBand(v)} />
       </div>
+      <MoveUp steps={nextBandPlan(criteria, bands)} />
     </div>
+  );
+}
+
+/** "How to move up": the weakest criterion open first, with the next band's descriptor and two practice tips. */
+function MoveUp({ steps }: { steps: readonly NextBandStep[] }) {
+  if (steps.length === 0) return null;
+  const focus = steps[0] as NextBandStep;
+  return (
+    <section aria-labelledby="move-up-title" className="md:col-span-2">
+      <h3 id="move-up-title" className="flex items-center gap-2 font-display text-lg font-extrabold text-ink">
+        <TrendingUp aria-hidden="true" className="size-5 text-skill" />
+        How to move up
+      </h3>
+      <p className="mt-0.5 text-[0.9375rem] leading-relaxed text-muted">
+        Start with {focus.short.toLowerCase()}, {steps[1]?.current === focus.current ? 'one of your lowest marks' : 'your lowest mark'}.
+        {focus.liftsTo !== null ? ` Reaching band ${focus.target} there would lift your estimate to ${formatBand(focus.liftsTo)}.` : ''}
+      </p>
+      <Accordion
+        className="mt-3"
+        type="multiple"
+        variant="joined"
+        headingLevel="h4"
+        defaultOpen={focus.id}
+        items={steps.map((s) => ({
+          id: s.id,
+          title: <span><span className="mr-2 text-xs font-bold text-faint">{s.code}</span>{s.label}</span>,
+          trailing: <span className="text-sm font-bold text-muted">{s.current < 5 ? 'Below 5' : `Band ${s.current}`} to {s.target}</span>,
+          content: (
+            <div className="space-y-3">
+              <p className="text-[0.9375rem] leading-relaxed text-ink"><span className="font-bold">Band {s.target} looks like this:</span> {s.descriptor}</p>
+              <ul className="space-y-1.5">
+                {s.tips.map((t) => (
+                  <li key={t} className="flex gap-2 text-[0.9375rem] leading-relaxed text-muted">
+                    <ArrowRight aria-hidden="true" className="mt-1 size-4 shrink-0 text-skill" />
+                    <span>{t}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ),
+        }))}
+      />
+    </section>
   );
 }

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import facts from '@/data/facts.json';
-import { DESCRIPTOR_BANDS, criteriaFor, honestyCap, selfAssessBand, writingCriterionCode, writingCriterionLabel, type SelfAssessKind } from '../criteria';
+import { DESCRIPTOR_BANDS, criteriaFor, honestyCap, nextBandPlan, selfAssessBand, writingCriterionCode, writingCriterionLabel, type SelfAssessKind } from '../criteria';
 
 const KINDS: SelfAssessKind[] = ['writing-task1', 'writing-letter', 'writing-task2', 'speaking'];
 
@@ -100,5 +100,46 @@ describe('criterion labels', () => {
     expect(writingCriterionCode('task', 'task2')).toBe('TR');
     expect(writingCriterionCode('grammar', 'task1')).toBe('GRA');
     expect(writingCriterionLabel('coherence', 'task2')).toBe('Coherence and Cohesion');
+  });
+});
+
+describe('nextBandPlan', () => {
+  const task2 = criteriaFor('writing-task2');
+
+  it('is empty until every criterion has a band', () => {
+    expect(nextBandPlan(task2, { task: 6, coherence: 6 })).toEqual([]);
+  });
+
+  it('puts the weakest criterion first and names the next band, its descriptor and two tips', () => {
+    const plan = nextBandPlan(task2, { task: 7, coherence: 6, lexical: 6, grammar: 5 });
+    expect(plan.map((s) => s.id)).toEqual(['grammar', 'coherence', 'lexical', 'task']);
+    const first = plan[0]!;
+    expect(first.target).toBe(6);
+    expect(first.descriptor).toBe(task2[3]!.bands[6]);
+    expect(first.tips).toEqual(task2[3]!.tips.low);
+    expect(plan[3]!.target).toBe(8);
+    expect(plan[3]!.tips).toEqual(task2[0]!.tips.high);
+  });
+
+  it('says when one step up changes the overall band, and leaves out criteria already at 9', () => {
+    // 6, 6, 6, 5 averages 5.75 -> 6; grammar to 6 gives 6.0 (no change); 6,6,6,6 -> one criterion to 7 gives 6.25 -> 6.5.
+    const plan = nextBandPlan(task2, { task: 6, coherence: 6, lexical: 6, grammar: 5 });
+    expect(plan[0]).toMatchObject({ id: 'grammar', liftsTo: null });
+    const even = nextBandPlan(task2, { task: 6, coherence: 6, lexical: 6, grammar: 6 });
+    expect(even[0]).toMatchObject({ id: 'task', target: 7, liftsTo: 6.5 });
+    expect(nextBandPlan(task2, { task: 9, coherence: 9, lexical: 9, grammar: 8 }).map((s) => s.id)).toEqual(['grammar']);
+  });
+
+  it('aims a mark below 5 at band 5', () => {
+    expect(nextBandPlan(task2, { task: 4, coherence: 5, lexical: 5, grammar: 5 })[0]).toMatchObject({ id: 'task', current: 4, target: 5 });
+  });
+
+  it.each(KINDS)('%s: every criterion has two low and two high tips in British English with no dashes', (kind) => {
+    for (const c of criteriaFor(kind)) {
+      for (const t of [...c.tips.low, ...c.tips.high]) {
+        expect(t.length).toBeGreaterThan(20);
+        expect(t).not.toMatch(/[—–]|\b\w{3,}iz(?:e|es|ed|ing)\b|\bcolor\b|\bcenter\b/);
+      }
+    }
   });
 });

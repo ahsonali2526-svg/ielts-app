@@ -294,6 +294,12 @@ const t = scoreTimings(take.seconds, 2);
 annotateTranscript(transcript).map((s, i) => <span key={i} className={s.kind === 'filler' ? 'bg-warn-soft' : s.kind === 'linker' ? 'bg-good-soft' : s.kind === 'repeat' ? 'bg-info-soft' : undefined}>{s.text}</span>);
 ```
 
+Common slips in a transcript: `SpeechReport` (`src/engine/audio`) also runs the writing engine's
+`findLanguageErrors(text, { spoken: true })` and shows a "Things to say differently" tile with `SentenceChecks
+mode="speech"` (each slip, what to say instead and why). Spoken mode skips spelling, capital and register rules and
+shows long unpunctuated stretches as a window of words around the slip. With a live transcript the tile notes that the
+phone's transcription can mishear words. See docs/handoff/writing.md, findLanguageErrors.
+
 ---
 
 ## 8. Capability summary

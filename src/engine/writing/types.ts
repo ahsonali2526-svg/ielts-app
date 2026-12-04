@@ -1,5 +1,7 @@
 /** Public types of the writing engine. */
 
+import type { LanguageError } from './errors';
+
 export type WritingTaskKind = 'task1' | 'task2' | 'letter';
 export type LetterTone = 'formal' | 'semi-formal' | 'informal';
 
@@ -148,6 +150,11 @@ export interface WritingAnalysis {
   misspellings: { wrong: string; right: string; count: number }[];
   /** Uncountable nouns made plural ("informations", "advices"). */
   wordForms: { wrong: string; right: string; count: number }[];
+  /**
+   * Common grammar and word-choice slips ("discuss about", "people is"), from `findLanguageErrors`. Offsets refer to
+   * the text as given. A short, high-precision list: an empty list does not mean the text has no errors.
+   */
+  languageErrors: LanguageError[];
   /** Sentence openers used three or more times. */
   repeatedOpeners: CountedPhrase[];
   /** Words copied straight from the question (only when `options.prompt` is given). */
