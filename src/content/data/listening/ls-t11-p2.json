@@ -1,0 +1,206 @@
+{
+  "kind": "listening",
+  "id": "ls-t11-p2",
+  "test": 11,
+  "part": 2,
+  "title": "A briefing for half marathon volunteers",
+  "blurb": "The volunteer coordinator of a city half marathon explains the layout of the race village and what stewards need to do on race day.",
+  "topic": "sport",
+  "scenario": "You will hear the volunteer coordinator of a half marathon talking to a group of volunteers in a park two days before the race.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Marcus Oyelaran",
+      "role": "Volunteer coordinator for the Hartfield Half Marathon",
+      "gender": "male",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Hi, everyone, and thanks so much for coming along this evening. I'm Marcus, and I coordinate the volunteers for the Hartfield Half Marathon. There are about ninety of you here, which is a record for us, so thank you. I'm going to start by walking you through the plan of the race village, which is what we call this part of the park on race day, and then I'll go over what we'll actually need from you on Sunday."
+    },
+    {
+      "speaker": "A",
+      "text": "So, have a look at the plan I handed out. We're standing just inside the main gate, off Lime Avenue, and the Central Path runs straight ahead of us, all the way up to the finish line at the top. Halfway up, it crosses the Lakeside Walk, which runs along below the lake on the left and right over to the far side of the park."
+    },
+    {
+      "speaker": "A",
+      "text": "The first place you'll need on Sunday is the volunteer hub, because that's where you sign in, pick up your high-visibility vest and your pass, and leave your own belongings. Coming in through the gate, it's the first tent on your left. The tent directly opposite, on the right, belongs to our sponsor, a sports drinks company, so don't go in there looking for your pass, however friendly they seem."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the bag drop. That's where runners leave their bags before the start, and several of you will be working there. Carry on up the Central Path, and just before you reach the crossroads with the Lakeside Walk, it's the tent on your right. The one opposite that, on the left, is the toilet block, and believe me, by eight o'clock on Sunday morning the queue for it will stretch almost back to the gate."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the first-aid tent. People always expect it to be right next to the finish line, but the medics need somewhere quiet and shady, with room to work, so we keep it well away from the crowds. From the crossroads, turn left along the Lakeside Walk, towards the lake. The first-aid tent is on your right, on the lake side of the path, almost down by the water."
+    },
+    {
+      "speaker": "A",
+      "text": "While you're down at that end, look across the path from the first-aid tent and you'll see another tent, between the path and the café. That's the family meeting point. Children do get separated from their parents on race day, and runners who've lost their families end up there too. So if anyone comes up to you looking anxious, send them straight to the tent in front of the café."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, now go back to the crossroads and head the other way along the Lakeside Walk, towards the right-hand edge of the plan. The first tent you come to on the bandstand side of the path, just below the bandstand itself, is the information point. That's where announcements are made, and it's also where we keep lost property, so anything you find on the course goes there."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, at the far end of the Lakeside Walk, near the right-hand edge of the plan, there are two tents facing each other across the path. Medal collection, where runners get their medals and a goody bag, is the one on the Lime Avenue side, at the bottom as you look at the plan. Those of you who helped last year might remember medals being handed out from the tent opposite, on the bandstand side, but that's now the massage tent, run by physiotherapy students from the university, and it's always very popular."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, that's the layout. Now, a few things about Sunday itself. You might have noticed that the start time has changed. The race starts at 8:30 this year, half an hour earlier than before. A lot of people have assumed that's because of the heat last year, and it's true that a few runners did struggle in the sun."
+    },
+    {
+      "speaker": "A",
+      "text": "But the real reason is the roads. The council has asked us to have Lime Avenue and the ring road fully open again by midday, and an earlier start is the only way we can manage that. We've also got more runners than ever, nearly two and a half thousand, but to be honest, we could have coped with those at the old time."
+    },
+    {
+      "speaker": "A",
+      "text": "Most of you will be course stewards, standing at fixed points along the route. You won't be handing out water; the local scout groups run all the drinks stations. And you won't need to write down runners' numbers either, because a chip on every number records their time automatically. What we really need you to do is keep spectators off the course. People will try to cross with pushchairs or dogs right in front of the runners, and that's when accidents happen."
+    },
+    {
+      "speaker": "A",
+      "text": "If a runner looks unwell, and with that many people it will happen, please don't try to walk them anywhere yourself, not even to first aid, and don't give them anything to eat or drink. Every steward's pass has the medical team's number printed on the back. Ring that number, tell them exactly where you are, and stay with the runner until the medics arrive. Only the team leaders carry radios, so your phone is your lifeline."
+    },
+    {
+      "speaker": "A",
+      "text": "And last of all, a thank you. When you hand your vest back at the hub on Sunday afternoon, you'll be given a voucher for lunch at the park café, which does a very good soup. Your volunteer T-shirt you'll get on the morning itself, when you sign in. In the past we've given volunteers a free place in the following year's race, but so many people ended up running instead of volunteering that, sadly, we've had to stop."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, that's everything from me. If you've got any questions, come and find me by the gate. Otherwise, I'll see you all on Sunday, bright and early. And do bring a waterproof jacket, just in case."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-I, for each place.",
+      "map": {
+        "height": 80,
+        "features": [
+          { "kind": "road", "points": [[0, 75], [100, 75]], "label": "Lime Avenue" },
+          { "kind": "path", "points": [[50, 69], [50, 13]], "label": "Central Path" },
+          { "kind": "path", "points": [[8, 40], [92, 40]], "label": "Lakeside Walk" },
+          { "kind": "area", "fill": "water", "shape": "ellipse", "x": 8, "y": 6, "w": 28, "h": 20, "label": "Lake" },
+          { "kind": "label", "x": 50, "y": 8, "text": "Finish line" },
+          { "kind": "building", "x": 56, "y": 10, "w": 14, "h": 10, "label": "Bandstand" },
+          { "kind": "building", "x": 16, "y": 56, "w": 14, "h": 9, "label": "Café" },
+          { "kind": "building", "x": 24, "y": 29, "w": 11, "h": 8, "letter": "A" },
+          { "kind": "building", "x": 18, "y": 44, "w": 11, "h": 8, "letter": "B" },
+          { "kind": "building", "x": 56, "y": 29, "w": 11, "h": 8, "letter": "C" },
+          { "kind": "building", "x": 78, "y": 29, "w": 11, "h": 8, "letter": "D" },
+          { "kind": "building", "x": 78, "y": 44, "w": 11, "h": 8, "letter": "E" },
+          { "kind": "building", "x": 36, "y": 44, "w": 11, "h": 8, "letter": "F" },
+          { "kind": "building", "x": 36, "y": 58, "w": 11, "h": 8, "letter": "G" },
+          { "kind": "building", "x": 53, "y": 44, "w": 11, "h": 8, "letter": "H" },
+          { "kind": "building", "x": 53, "y": 58, "w": 11, "h": 8, "letter": "I" },
+          { "kind": "point", "icon": "entrance", "x": 50, "y": 71, "label": "Main gate" },
+          { "kind": "you-are-here", "x": 50, "y": 66 }
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Volunteer hub",
+          "answer": ["G"],
+          "explanation": "Walking in from the main gate, the volunteer hub is 'the first tent on your left', which is G. I is the trap: it is directly opposite, on the right, and Marcus says it belongs to the sponsor.",
+          "evidence": "Coming in through the gate, it's the first tent on your left."
+        },
+        {
+          "n": 2,
+          "prompt": "Bag drop",
+          "answer": ["H"],
+          "explanation": "Further up the Central Path, 'just before you reach the crossroads', the bag drop is on the right, so it is H. The tent opposite it on the left, F, is the toilet block.",
+          "evidence": "just before you reach the crossroads with the Lakeside Walk, it's the tent on your right"
+        },
+        {
+          "n": 3,
+          "prompt": "First-aid tent",
+          "answer": ["A"],
+          "explanation": "Turning left at the crossroads takes you west towards the lake, and the first-aid tent is 'on the lake side of the path', so it is A. People expect it near the finish line, but Marcus says it is kept away from the crowds.",
+          "evidence": "The first-aid tent is on your right, on the lake side of the path, almost down by the water."
+        },
+        {
+          "n": 4,
+          "prompt": "Family meeting point",
+          "answer": ["B"],
+          "explanation": "The family meeting point is 'across the path from the first-aid tent', 'between the path and the café', which is B, directly above the café on the plan. F is also south of the Lakeside Walk, but it is next to the Central Path, not the café, and Marcus has already called it the toilet block.",
+          "evidence": "look across the path from the first-aid tent and you'll see another tent, between the path and the café. That's the family meeting point."
+        },
+        {
+          "n": 5,
+          "prompt": "Information point",
+          "answer": ["C"],
+          "explanation": "Going along the Lakeside Walk towards the right-hand edge of the plan, the first tent 'on the bandstand side of the path' is the one 'just below the bandstand', C. D is also on the bandstand side, but it is at the far end, not the first tent you come to.",
+          "evidence": "The first tent you come to on the bandstand side of the path, just below the bandstand itself, is the information point."
+        },
+        {
+          "n": 6,
+          "prompt": "Medal collection",
+          "answer": ["E"],
+          "explanation": "Of the two tents at the far end of the Lakeside Walk, medal collection is 'the one on the Lime Avenue side, at the bottom as you look at the plan', so it is E. D, opposite it on the bandstand side, is tempting because medals were handed out there last year, but it is now the massage tent.",
+          "evidence": "is the one on the Lime Avenue side, at the bottom as you look at the plan"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Why does the race start earlier this year?",
+          "choices": [
+            "to protect runners from hot weather",
+            "so that roads can be reopened sooner",
+            "to allow more people to take part"
+          ],
+          "answer": ["B"],
+          "explanation": "Marcus says 'the real reason is the roads': the council wants them open again by midday. The heat (A) is what people assume, and the larger number of runners (C) could have been managed at the old time.",
+          "evidence": "But the real reason is the roads."
+        },
+        {
+          "n": 8,
+          "prompt": "What is the main job of a course steward?",
+          "choices": [
+            "keeping members of the public off the route",
+            "handing out drinks to the runners",
+            "recording the runners' numbers"
+          ],
+          "answer": ["A"],
+          "explanation": "Stewards 'keep spectators off the course', which A paraphrases. Drinks (B) are handled by the scout groups, and numbers (C) are recorded automatically by a chip.",
+          "evidence": "What we really need you to do is keep spectators off the course."
+        },
+        {
+          "n": 9,
+          "prompt": "What should a steward do if a runner seems unwell?",
+          "choices": [
+            "take the runner to the first-aid tent",
+            "contact a team leader by radio",
+            "phone the medical team and wait with the runner"
+          ],
+          "answer": ["C"],
+          "explanation": "Stewards should ring the number on their pass and 'stay with the runner until the medics arrive'. Marcus says not to walk runners anywhere, 'not even to first aid' (A), and only team leaders have radios (B).",
+          "evidence": "Ring that number, tell them exactly where you are, and stay with the runner until the medics arrive."
+        },
+        {
+          "n": 10,
+          "prompt": "What will volunteers receive when they return their vest?",
+          "choices": [
+            "a volunteer T-shirt",
+            "a voucher for a meal",
+            "a free place in next year's race"
+          ],
+          "answer": ["B"],
+          "explanation": "Handing back the vest earns 'a voucher for lunch at the park café', which is a meal voucher. The T-shirt (A) is given out in the morning at sign-in, and free race places (C) are no longer offered.",
+          "evidence": "When you hand your vest back at the hub on Sunday afternoon, you'll be given a voucher for lunch at the park café"
+        }
+      ]
+    }
+  ]
+}

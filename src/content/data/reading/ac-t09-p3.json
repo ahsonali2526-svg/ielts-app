@@ -1,0 +1,278 @@
+{
+  "kind": "reading",
+  "id": "ac-t09-p3",
+  "module": "academic",
+  "test": 9,
+  "part": 3,
+  "title": "Curiosity on Trial",
+  "blurb": "Should scientists have to say in advance what their research will be good for? One writer argues that the question itself is the problem.",
+  "topic": "science",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Curiosity on Trial",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "When a government announces a new research budget, the accompanying speech almost always promises jobs, cures and the industries of the future. Scientists applying for grants are increasingly expected to describe, in advance, the economic or social 'impact' their work will have. The request sounds entirely reasonable. Research is largely paid for by taxpayers, and it is fair to ask what they will receive in return. Yet I want to suggest that the demand to justify science by its foreseeable applications rests on a misunderstanding of where useful knowledge actually comes from."
+        },
+        {
+          "label": "B",
+          "text": "Consider the bacterium Thermus aquaticus, isolated in the 1960s from a hot spring in Yellowstone National Park by microbiologists who simply wanted to know how anything could live at such temperatures. Some two decades later, an enzyme from this organism, able to survive repeated heating, became a key ingredient of the polymerase chain reaction, a technique for copying DNA that now underpins medical diagnosis, forensic science and much of modern biology. No grant reviewer in the 1960s could have predicted this, and had the researchers been obliged to explain how studying hot springs would benefit the economy, they would have struggled to answer."
+        },
+        {
+          "label": "C",
+          "text": "The pattern is common. The laser, first demonstrated in 1960, was famously dismissed as a solution looking for a problem; it is now found in everything from supermarket checkouts to eye surgery. The gene-editing method known as CRISPR grew out of research into the way certain bacteria defend themselves against viruses, a question that at first interested only a small number of specialists. In each case, the eventual application was not merely unforeseen but unforeseeable, because it depended on later discoveries, and on needs, that did not yet exist."
+        },
+        {
+          "label": "D",
+          "text": "Defenders of impact statements reply that these are carefully chosen success stories, and that for every hot-spring bacterium that transformed medicine there are thousands of curiosity-driven projects that led nowhere. This objection deserves a serious answer, and the answer is that it is correct but irrelevant. Basic research works like a portfolio of investments in which a few extraordinary returns pay for many disappointments. The difficulty is that nobody can tell in advance which projects will be the extraordinary ones. Asking scientists to predict the usefulness of their work does not improve the odds; it merely rewards those who are most skilled at making confident predictions."
+        },
+        {
+          "label": "E",
+          "text": "There is a further cost that is easy to overlook. When researchers know that funding depends on promised applications, they have every reason to choose questions whose answers are already close to being useful. Ambitious projects with uncertain outcomes give way to cautious ones that can be described convincingly on an application form. Over time, a research system shaped in this way may become very efficient at improving existing technologies and much worse at producing the kind of fundamental insight from which entirely new technologies eventually emerge. Those most affected are scientists early in their careers, who cannot afford a long run of rejected applications."
+        },
+        {
+          "label": "F",
+          "text": "None of this means that applied research is less valuable, or that public money should be handed out without scrutiny. Turning a discovery into a vaccine or a new crop variety requires focused, goal-directed work, and it is entirely proper for funders to set targets for such projects. Nor should basic researchers be excused from explaining what they do. The public is entitled to understand why someone is studying the mating habits of a deep-sea worm, and scientists who cannot explain their curiosity clearly have probably not thought hard enough about it. My objection is not to explanation but to prediction: to the pretence that the practical value of a new idea can be estimated before the idea has been developed."
+        },
+        {
+          "label": "G",
+          "text": "What would a better system look like? One possibility is to protect a fixed share of every national research budget for work judged solely on its scientific quality and originality, with no requirement to describe future applications. Another, tried on a small scale by some funding bodies, is to award a proportion of grants by lottery among all the proposals that pass a basic quality threshold, on the grounds that reviewers are poor at ranking ideas whose value is genuinely uncertain. Both approaches would strike some politicians as an abdication of responsibility. I would argue the opposite: acknowledging the limits of what can be predicted is itself a responsible use of public money."
+        },
+        {
+          "label": "H",
+          "text": "Societies that wish to benefit from science must accept that its greatest gifts tend to arrive unannounced. The researchers who studied life in a hot spring were not wasting public money, even though they could not have said what their work was for. They were doing what basic science is meant to do: enlarging what we know, in the reasonable expectation that knowledge will sooner or later prove useful in ways no one can foresee. A funding system that forgets this may one day find that it has run out of the very discoveries it most wants to exploit."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "It is reasonable for taxpayers to expect something in return for the research they pay for.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph A the writer says the request 'sounds entirely reasonable' and that 'it is fair to ask what they will receive in return'. The writer goes on to criticise how impact is predicted, but does not deny that taxpayers deserve a return.",
+          "evidence": "Research is largely paid for by taxpayers, and it is fair to ask what they will receive in return."
+        },
+        {
+          "n": 2,
+          "prompt": "The scientists who first studied Thermus aquaticus could have explained its likely economic value.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "Paragraph B says the microbiologists 'simply wanted to know how anything could live at such temperatures', and that if asked how their work would benefit the economy 'they would have struggled to answer'. This contradicts the statement.",
+          "evidence": "had the researchers been obliged to explain how studying hot springs would benefit the economy, they would have struggled to answer"
+        },
+        {
+          "n": 3,
+          "prompt": "The laser has had a greater impact on everyday life than any other invention of its time.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C says the laser is now used 'in everything from supermarket checkouts to eye surgery', but the writer never compares it with other inventions of the period. The writer's view on this comparison cannot be known, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 4,
+          "prompt": "Critics are right that many curiosity-driven projects turn out to be dead ends.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph D, critics say that for every success 'there are thousands of curiosity-driven projects that led nowhere'. The writer answers that this objection 'is correct but irrelevant', so the writer agrees that the critics are right. 'Dead ends' paraphrases 'led nowhere'; the writer's disagreement is only about what follows from it.",
+          "evidence": "This objection deserves a serious answer, and the answer is that it is correct but irrelevant."
+        },
+        {
+          "n": 5,
+          "prompt": "Scientists doing basic research should not have to explain the purpose of their work to the public.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "Paragraph F says that basic researchers should not 'be excused from explaining what they do' and that the public 'is entitled to understand' their work. The writer objects to prediction, not to explanation, so the statement contradicts the writer's view.",
+          "evidence": "Nor should basic researchers be excused from explaining what they do."
+        },
+        {
+          "n": 6,
+          "prompt": "Awarding grants by lottery has produced better research than traditional methods of selection.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph G mentions that lotteries have been 'tried on a small scale by some funding bodies' and gives the reason for them, but says nothing about the results. The writer does not claim that they have produced better research, so the answer is NOT GIVEN."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "Why does the writer describe the history of Thermus aquaticus?",
+          "choices": [
+            "to show that the microbiologists were more far-sighted than the people who funded them",
+            "to show that the benefits of research cannot be judged at the time it is carried out",
+            "to argue that research in unusual environments is especially likely to be productive",
+            "to show how slowly new laboratory techniques are adopted by industry"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The microbiologists 'simply wanted to know' how life survived in hot water, and only two decades later did their bacterium become essential for copying DNA, something 'No grant reviewer in the 1960s could have predicted'. So the value of the work could not have been judged when it was done (B). A is the opposite: the researchers themselves could not have explained the benefit. C over-generalises from one example, and D picks up the time gap but not the writer's point.",
+          "evidence": "No grant reviewer in the 1960s could have predicted this"
+        },
+        {
+          "n": 8,
+          "prompt": "In paragraph D, what does the writer say is wrong with asking scientists to predict the usefulness of their work?",
+          "choices": [
+            "It reduces the total number of projects that succeed.",
+            "It discourages many scientists from applying for grants at all.",
+            "It identifies persuasive applicants rather than promising projects.",
+            "It leads reviewers to reject proposals that involve risk."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph D says that prediction 'does not improve the odds; it merely rewards those who are most skilled at making confident predictions'. Rewarding skill at confident prediction means selecting persuasive applicants, while 'does not improve the odds' means it does not find the promising projects (C). A misreads 'does not improve the odds', which is not the same as making them worse. D echoes paragraph E, which is about researchers choosing safe questions, not paragraph D.",
+          "evidence": "Asking scientists to predict the usefulness of their work does not improve the odds; it merely rewards those who are most skilled at making confident predictions."
+        },
+        {
+          "n": 9,
+          "prompt": "What long-term effect does the writer think a focus on promised applications may have?",
+          "choices": [
+            "Senior scientists may receive a larger share of the available funding.",
+            "Researchers may lose interest in the practical uses of their work.",
+            "Fewer young people may choose a career in science.",
+            "Advances may increasingly be small improvements rather than major breakthroughs."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph E warns that such a system may become 'very efficient at improving existing technologies and much worse at producing the kind of fundamental insight' behind entirely new ones. Improving existing technology means small improvements, and fundamental insight leads to breakthroughs (D). C is tempting because early-career scientists are said to be most affected, but the writer talks about rejected applications, not about fewer people entering science. B is the opposite of what is described.",
+          "evidence": "a research system shaped in this way may become very efficient at improving existing technologies and much worse at producing the kind of fundamental insight from which entirely new technologies eventually emerge"
+        },
+        {
+          "n": 10,
+          "prompt": "What is the writer's attitude towards applied research?",
+          "choices": [
+            "It is suited to a more closely directed form of funding than basic research.",
+            "It should receive less public money than basic research.",
+            "It needs less careful explanation to the public than basic research.",
+            "It is more likely than basic research to waste public money."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph F says applied work 'requires focused, goal-directed work' and that 'it is entirely proper for funders to set targets for such projects', whereas the writer objects to demanding predictions from basic research. So applied research suits more closely directed funding (A). The writer says it is not 'less valuable' and never suggests cutting its funding (B) or calling it wasteful (D); explanation is expected of basic researchers too, so C has no support.",
+          "evidence": "it is entirely proper for funders to set targets for such projects"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-I, below.",
+      "options": [
+        {
+          "key": "A",
+          "text": "uses"
+        },
+        {
+          "key": "B",
+          "text": "chance"
+        },
+        {
+          "key": "C",
+          "text": "compare"
+        },
+        {
+          "key": "D",
+          "text": "uncertainty"
+        },
+        {
+          "key": "E",
+          "text": "colleagues"
+        },
+        {
+          "key": "F",
+          "text": "costs"
+        },
+        {
+          "key": "G",
+          "text": "explain"
+        },
+        {
+          "key": "H",
+          "text": "failure"
+        },
+        {
+          "key": "I",
+          "text": "politicians"
+        }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "Two proposals for funding basic research",
+        "text": "The writer's first proposal would shield part of every national research budget from any demand that researchers forecast the [[11]] of their work. The second, already tried by some funders, would leave the final choice between acceptable proposals to [[12]], on the grounds that experts cannot reliably [[13]] ideas whose worth is still unknown. Some politicians might regard both proposals as irresponsible, but the writer sees an honest acceptance of [[14]] as a responsible way to spend public money."
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph G proposes protecting a share of the budget for work 'with no requirement to describe future applications'. 'Forecast the uses of their work' paraphrases 'describe future applications', so A is correct. 'Costs' fits the grammar, but the writer never mentions predicting costs.",
+          "evidence": "with no requirement to describe future applications"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "B"
+          ],
+          "explanation": "The second idea is to award grants 'by lottery', which leaves the choice to chance. 'Colleagues' fits the grammar and describes ordinary review by other scientists, but that is exactly the method the lottery is meant to replace.",
+          "evidence": "to award a proportion of grants by lottery among all the proposals that pass a basic quality threshold"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "C"
+          ],
+          "explanation": "The lottery is justified because 'reviewers are poor at ranking ideas whose value is genuinely uncertain'. Ranking ideas means comparing them with one another, so C is correct. 'Explain' is a trap: paragraph F is about scientists explaining their work, not reviewers judging it.",
+          "evidence": "reviewers are poor at ranking ideas whose value is genuinely uncertain"
+        },
+        {
+          "n": 14,
+          "answer": [
+            "D"
+          ],
+          "explanation": "The writer argues that 'acknowledging the limits of what can be predicted is itself a responsible use of public money'. Accepting that the future cannot be predicted means accepting uncertainty, so D is correct. 'Failure' recalls the 'many disappointments' in paragraph D, but the writer's point here is about prediction, not about projects failing.",
+          "evidence": "acknowledging the limits of what can be predicted is itself a responsible use of public money"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "enzyme",
+      "meaning": "a substance produced by living cells that speeds up a particular chemical reaction"
+    },
+    {
+      "term": "forensic science",
+      "meaning": "the use of scientific methods to investigate crimes"
+    },
+    {
+      "term": "portfolio",
+      "meaning": "a collection of different investments owned by one person or organisation"
+    },
+    {
+      "term": "abdication",
+      "meaning": "a failure or refusal to carry out a duty"
+    }
+  ]
+}

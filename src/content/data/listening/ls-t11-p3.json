@@ -1,0 +1,276 @@
+{
+  "kind": "listening",
+  "id": "ls-t11-p3",
+  "test": 11,
+  "part": 3,
+  "title": "Feedback on a study of street signs in a multilingual neighbourhood",
+  "blurb": "A linguistics student and his tutor discuss his draft project on the languages used on public signs in one city street.",
+  "topic": "language",
+  "scenario": "You will hear a student called Mateo talking to his tutor, Dr Brennan, about a draft of his project on the languages used on signs in a city street.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Niamh Brennan",
+      "role": "Linguistics tutor",
+      "gender": "female",
+      "accent": "irish"
+    },
+    {
+      "id": "B",
+      "name": "Mateo",
+      "role": "Second-year linguistics student",
+      "gender": "male",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Come in, Mateo, have a seat. So, I've read the draft of your linguistic landscape project. First, remind me why you went for Corran Street. Quite a few people in your group chose the city centre."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I do live fairly close to it, so it was easy to get to. But honestly, I'd have chosen it anyway. When I was reading for the literature review, I found out that a postgraduate student here had photographed every sign on Corran Street back in the early 2010s. So I thought if I did the same street, I could see what had changed since then."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a real strength. A lot of these projects only describe one moment in time, whereas yours can actually show change. I did wonder whether you'd picked it because it's the most multilingual street in the city."
+    },
+    {
+      "speaker": "B",
+      "text": "People tend to assume that, but according to the council's figures, a couple of streets near the university have more languages. Corran Street's just better known for it."
+    },
+    {
+      "speaker": "A",
+      "text": "Fair enough. So how did the data collection go? Did you run into any problems?"
+    },
+    {
+      "speaker": "B",
+      "text": "Mostly it went fine. I was worried the shopkeepers would object to me taking photos, but only one person even asked what I was doing. The light was a bit of a problem in the evenings, so I went back on a Sunday morning and redid those. The main difficulty was that I couldn't work out what some of the languages were. There were a few scripts I'd never seen before."
+    },
+    {
+      "speaker": "A",
+      "text": "Did you try one of those translation apps?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did, but it kept giving me different answers for the same sign. In the end I asked a couple of people on my course who could read them."
+    },
+    {
+      "speaker": "A",
+      "text": "Sensible. Now, the counting. At the moment you've got a tally of how many signs include each language. That's fine as far as it goes, but a sign with a huge Polish name and a tiny line of English underneath isn't really the same as a sign that's half and half. So for each sign, I'd like you to record which language takes up the most space."
+    },
+    {
+      "speaker": "B",
+      "text": "So not just whether a language is there, but which one dominates?"
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. You don't need to measure anything with a ruler; a judgement by eye is fine. And keep your original tally too."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, your categories. You've divided the signs into five types, so let's go through them. Shop names first."
+    },
+    {
+      "speaker": "B",
+      "text": "Yeah, I thought they'd be the clearest evidence of which communities are living on the street now."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm not so sure. Think about how often a business changes its name. Hardly ever. Plenty of the names you photographed were probably chosen by owners who left years ago. You mention a bakery with an Italian name that's been run by a Turkish family for a decade. So the names are really a record of who used to be there."
+    },
+    {
+      "speaker": "B",
+      "text": "Hmm, that's a good point. What about the restaurant menus in the windows? I've got loads of those, and some of the English on them is really odd. I was going to add a section on translation mistakes."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd leave that out. Looking at your photos, I didn't actually see many mistakes, and anyway it's not what the project's about. What strikes me about the menus is who they're written for. Not the people who live there, but visitors walking past. They tell you what outsiders expect to find on a street like that."
+    },
+    {
+      "speaker": "B",
+      "text": "Okay. Then there are the council notices: parking rules, recycling information, that kind of thing. They're nearly all in English, sometimes with one other language."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, and that isn't a decision anyone on the street made. The council decides which languages go on its notices, so those signs show you the council's policy rather than what people actually speak there. They're still worth including, as long as you label them for what they are."
+    },
+    {
+      "speaker": "B",
+      "text": "Then my favourite category, the handwritten notices. Rooms to rent, a lost cat, someone selling a sofa. The trouble is they never stay up for long. Half of them had gone when I went back a week later."
+    },
+    {
+      "speaker": "A",
+      "text": "I wouldn't worry about that. You've got photographs, so you have a record. And these are actually the most valuable thing you've got. Nobody's paying a sign-maker or following a policy; it's ordinary residents writing in whatever language their neighbours read. If you want to know who's living on Corran Street right now, that's where you'll find it."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. And the last type is posters for events, so concerts, festivals, a language class."
+    },
+    {
+      "speaker": "A",
+      "text": "How many of those did you find?"
+    },
+    {
+      "speaker": "B",
+      "text": "Er, six."
+    },
+    {
+      "speaker": "A",
+      "text": "Out of more than four hundred signs? You can't really build an argument on six posters, Mateo. I'd merge them with another category, or just mention them in a footnote."
+    },
+    {
+      "speaker": "A",
+      "text": "So, what's missing? At the moment you describe what's on the signs, but you never find out why. I think you need to hear from the people who put them up. Could you talk to, say, five or six shopkeepers and ask them why they chose the languages on their signs?"
+    },
+    {
+      "speaker": "B",
+      "text": "I suppose I could. I'd been thinking about adding a map showing where each sign was."
+    },
+    {
+      "speaker": "A",
+      "text": "You've already got a map in the appendix, and it does the job. And I know someone suggested comparing Corran Street with a second street, but with a three-thousand-word limit, there simply isn't room. Those conversations with shopkeepers are what would really lift the project."
+    },
+    {
+      "speaker": "B",
+      "text": "Okay, that makes sense. Should I send you anything before I start?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes. Your ethics form has already been approved, so there's no need to redo that. And I don't need to see the revised categories; I'm happy to leave those to you. But do send me the questions you're planning to ask by Friday, so I can check none of them are leading. Then you can get started next week."
+    },
+    {
+      "speaker": "B",
+      "text": "Will do. Thanks, that's really helpful."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why did Mateo choose Corran Street for his project?",
+          "choices": [
+            "It is close to where he lives.",
+            "Its signs had been recorded in an earlier study.",
+            "It has more languages than any other street in the city."
+          ],
+          "answer": ["B"],
+          "explanation": "Mateo says he would have chosen the street 'anyway' because a postgraduate student had photographed its signs years earlier, so he could see what had changed. Living nearby (A) only made it easy to get to, and he says other streets actually have more languages (C).",
+          "evidence": "So I thought if I did the same street, I could see what had changed since then."
+        },
+        {
+          "n": 2,
+          "prompt": "What was Mateo's main difficulty when he was collecting data?",
+          "choices": [
+            "Shopkeepers objected to him taking photographs.",
+            "Poor light made some of his photographs unclear.",
+            "He could not identify some of the languages."
+          ],
+          "answer": ["C"],
+          "explanation": "Mateo calls not knowing 'what some of the languages were' the main difficulty. He feared shopkeepers would object (A), but they did not, and the light (B) was only 'a bit of a problem' that he solved by going back on a Sunday morning.",
+          "evidence": "The main difficulty was that I couldn't work out what some of the languages were."
+        },
+        {
+          "n": 3,
+          "prompt": "What does the tutor want Mateo to add to his analysis of each sign?",
+          "choices": [
+            "which language is the most prominent",
+            "the exact size of each piece of text",
+            "how many languages appear on it"
+          ],
+          "answer": ["A"],
+          "explanation": "Dr Brennan wants him to record 'which language takes up the most space', in other words the most prominent one, and Mateo checks this by saying 'which one dominates'. Exact measurement (B) is not needed, and which languages appear on a sign (C) is what his existing tally already shows.",
+          "evidence": "So for each sign, I'd like you to record which language takes up the most space."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What is the tutor's opinion of each type of sign in Mateo's data? Choose FIVE answers from the box and write the correct letter, A-G, next to each type of sign.",
+      "optionsTitle": "Tutor's opinions",
+      "options": [
+        { "key": "A", "text": "There are too few of them to support any conclusion." },
+        { "key": "B", "text": "They are aimed mainly at people from outside the area." },
+        { "key": "C", "text": "They reflect official decisions rather than local language use." },
+        { "key": "D", "text": "They show most clearly who lives in the area now." },
+        { "key": "E", "text": "They change too often to be recorded reliably." },
+        { "key": "F", "text": "They often contain translation errors." },
+        { "key": "G", "text": "They say more about the past than the present." }
+      ],
+      "items": [
+        {
+          "n": 4,
+          "prompt": "Shop names",
+          "answer": ["G"],
+          "explanation": "Businesses rarely change their names, so many were chosen by owners who left long ago: the names are 'a record of who used to be there'. Mateo thought they showed who lives there now (D), but the tutor disagrees with 'I'm not so sure'.",
+          "evidence": "So the names are really a record of who used to be there."
+        },
+        {
+          "n": 5,
+          "prompt": "Restaurant menus",
+          "answer": ["B"],
+          "explanation": "The tutor says the menus are written 'not for the people who live there, but visitors walking past', which B paraphrases as people from outside the area. F is the trap: Mateo mentions odd English, but the tutor says she 'didn't actually see many mistakes'.",
+          "evidence": "Not the people who live there, but visitors walking past."
+        },
+        {
+          "n": 6,
+          "prompt": "Council notices",
+          "answer": ["C"],
+          "explanation": "The council, not the people on the street, chooses the languages, so these notices show 'the council's policy rather than what people actually speak there'. 'Policy' is paraphrased by 'official decisions'.",
+          "evidence": "so those signs show you the council's policy rather than what people actually speak there"
+        },
+        {
+          "n": 7,
+          "prompt": "Handwritten notices",
+          "answer": ["D"],
+          "explanation": "Written by ordinary residents, these notices show 'who's living on Corran Street right now'. Mateo worries that they do not stay up long, which suggests E, but the tutor says 'I wouldn't worry about that' because his photographs are a record.",
+          "evidence": "If you want to know who's living on Corran Street right now, that's where you'll find it."
+        },
+        {
+          "n": 8,
+          "prompt": "Posters for events",
+          "answer": ["A"],
+          "explanation": "Mateo found only six posters among more than four hundred signs, and the tutor says 'You can't really build an argument on six posters', meaning there are too few to support a conclusion.",
+          "evidence": "You can't really build an argument on six posters, Mateo."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 9,
+          "prompt": "What does the tutor suggest Mateo should add to his project?",
+          "choices": [
+            "a map showing where each sign is",
+            "a comparison with a second street",
+            "conversations with shopkeepers"
+          ],
+          "answer": ["C"],
+          "explanation": "The tutor suggests talking to 'five or six shopkeepers' to find out why they chose their languages, and later says these conversations 'would really lift the project'. He already has a map (A), and a second street (B) would not fit the word limit.",
+          "evidence": "Could you talk to, say, five or six shopkeepers and ask them why they chose the languages on their signs?"
+        },
+        {
+          "n": 10,
+          "prompt": "What will Mateo send the tutor by Friday?",
+          "choices": [
+            "a new ethics form",
+            "the questions he plans to ask",
+            "his revised categories"
+          ],
+          "answer": ["B"],
+          "explanation": "The tutor asks for 'the questions you're planning to ask by Friday' so she can check they are not leading. The ethics form (A) is already approved, and she leaves the categories (C) to him.",
+          "evidence": "But do send me the questions you're planning to ask by Friday, so I can check none of them are leading."
+        }
+      ]
+    }
+  ]
+}

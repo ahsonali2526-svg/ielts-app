@@ -1,0 +1,282 @@
+{
+  "kind": "reading",
+  "id": "ac-t12-p3",
+  "module": "academic",
+  "test": 12,
+  "part": 3,
+  "title": "In Praise of Slack",
+  "blurb": "Global supply chains were built to be cheap, not sturdy. The writer argues that the answer to their fragility is not bringing production home but paying for a little spare capacity.",
+  "topic": "globalisation",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "In Praise of Slack",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few inventions of the twentieth century look less remarkable than the shipping container: a steel box, now built to dimensions fixed by international standard. Yet when a converted tanker carried fifty-eight such boxes from New Jersey to Texas in 1956, it began a transformation of world trade more profound than that brought about by many better-known innovations. Before containers, cargo was loaded piece by piece by teams of dockworkers. Boxes that could be lifted straight from a lorry or train onto a vessel cut the cost of handling goods to a fraction of its former level, and made it economical to manufacture a product's components in a dozen countries and assemble them in another."
+        },
+        {
+          "label": "B",
+          "text": "The container was only half of the revolution; the other half was a philosophy of management. In the decades after the Second World War, the Japanese carmaker Toyota developed what became known in the West as just-in-time production: rather than keeping large stocks of parts in warehouses, a factory would receive each component shortly before it was needed. Stocks, in this view, were not a safety net but a symptom of waste. Combined with cheap transport, the approach spread far beyond the car industry. Firms learned to buy each part from whichever supplier, anywhere in the world, could make it most cheaply, often relying on a single source and holding almost nothing in reserve."
+        },
+        {
+          "label": "C",
+          "text": "By the measure it was designed to satisfy, the system was a triumph. Supply networks became so finely tuned that a modern factory may hold only a few hours' worth of some components. What that measure did not capture was fragility. A system with no spare capacity performs superbly until something goes wrong, at which point it has nothing with which to absorb the shock. In March 2021 a single container ship ran aground in the Suez Canal and blocked it for six days; hundreds of vessels queued, and delivery schedules were disrupted for months. In the same period, carmakers that had cancelled orders for microchips when demand collapsed early in the pandemic found, when demand returned, that chip manufacturers had sold their capacity to other customers. Assembly lines stood idle for want of components costing a few dollars each."
+        },
+        {
+          "label": "D",
+          "text": "Such episodes have produced a predictable response. If long, global supply chains are fragile, the argument runs, production should be brought home, or at least closer to home. The instinct is understandable, but it confuses distance with vulnerability. A factory in one's own country is exposed to floods, fires and power cuts just as surely as one on another continent, and a nation that makes everything domestically has simply concentrated its risks in a single place. The Suez blockage mattered not because the canal was far away but because so much traffic depended on one narrow route. What makes a supply chain robust is not proximity but diversity: several suppliers rather than one, in several places rather than one."
+        },
+        {
+          "label": "E",
+          "text": "If diversity and spare capacity are so valuable, why do firms not choose them of their own accord? Part of the answer is that resilience is hard to see. A warehouse of spare parts, or a second supplier paid to stay ready, appears at once as a cost, while its benefit becomes visible only in a crisis that may not arrive for a decade. Part of the answer, too, is that the costs of a disruption fall only partly on the firm that suffers it. When a supplier fails, the customers of its customers are affected. Economists call such spillovers externalities, and there is no reason to expect a market left to itself to pay for avoiding costs that others will bear."
+        },
+        {
+          "label": "F",
+          "text": "Not everyone accepts this diagnosis. The economist Tobias Reinholt argues that the disruptions of recent years were extraordinary events, and that building permanent spare capacity to guard against them would raise prices for everyone, every year, in order to prevent occasional shortages. Firms that suffered losses, he says, will adjust without being forced to. There is something in this. Yet the history of banking offers a warning. Banks, too, were once assumed to hold adequate reserves out of simple self-interest, and it took repeated crises before regulators concluded that they must be required to hold more than they would choose to, and to show through regular stress tests that they could survive a severe shock."
+        },
+        {
+          "label": "G",
+          "text": "A similar approach could be applied to essential goods. Large companies in sectors such as medicine, food and energy might be required to identify the points in their supply chains where the failure of a single supplier, port or route would halt production, and to demonstrate how they would cope. Such a rule would not dictate where anything is made. A company could comply in whatever way proved cheapest, whether by holding stock, approving a second supplier or redesigning a product to use more widely available parts. Dr Amina Farouk, who studies industrial risk, notes that firms which map their supply chains in this way frequently uncover dependencies they did not know existed, such as two apparently independent suppliers relying on the same factory for one chemical."
+        },
+        {
+          "label": "H",
+          "text": "None of this amounts to a rejection of global trade, which has helped to lift hundreds of millions of people out of poverty. The lesson of recent years is narrower but more important: a system judged solely by what it costs in normal times will be poorly prepared for abnormal ones. Slack, whether a little spare stock, a second source or an unused production line, looks like waste on the day it is paid for. It is better understood as a form of insurance, and like all insurance, its value is clearest to those who did not buy it."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The passage has eight paragraphs, A-H. Which paragraph contains the following information? Choose the correct letter, A-H. NB You may use any letter more than once.",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "key": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "key": "F",
+          "text": "Paragraph F"
+        },
+        {
+          "key": "G",
+          "text": "Paragraph G"
+        },
+        {
+          "key": "H",
+          "text": "Paragraph H"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "an example of businesses that were unable to get back something they had given up",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph C describes carmakers that cancelled chip orders and then found, when demand returned, that the manufacturers had sold that capacity to other customers. 'Given up' paraphrases 'cancelled orders'.",
+          "evidence": "carmakers that had cancelled orders for microchips when demand collapsed early in the pandemic found, when demand returned, that chip manufacturers had sold their capacity to other customers"
+        },
+        {
+          "n": 2,
+          "prompt": "a description of how cargo was dealt with before a particular invention",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph A explains that before containers, cargo was loaded 'piece by piece by teams of dockworkers'. Paragraph B describes the time before just-in-time production only briefly and in terms of stocks, not cargo handling.",
+          "evidence": "Before containers, cargo was loaded piece by piece by teams of dockworkers"
+        },
+        {
+          "n": 3,
+          "prompt": "a reference to an unexpected finding made by companies studying their own suppliers",
+          "answer": [
+            "G"
+          ],
+          "explanation": "In paragraph G, Dr Farouk says that firms mapping their supply chains 'frequently uncover dependencies they did not know existed'. 'Unexpected finding' paraphrases this discovery.",
+          "evidence": "firms which map their supply chains in this way frequently uncover dependencies they did not know existed"
+        },
+        {
+          "n": 4,
+          "prompt": "a comparison with an industry in which rules were eventually imposed by authorities",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Paragraph F compares supply chains with banking, where 'regulators concluded' after repeated crises that banks must be required to hold more reserves. Paragraph G proposes rules, but it does not describe another industry where they were actually imposed.",
+          "evidence": "it took repeated crises before regulators concluded that they must be required to hold more than they would choose to"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "The shipping container has done more to reshape global commerce than a number of more celebrated inventions.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph A the writer says the container began a transformation of trade 'more profound than that brought about by many better-known innovations'. 'Reshape global commerce' paraphrases 'transformation of world trade', and 'more celebrated inventions' paraphrases 'better-known innovations', so the answer is YES.",
+          "evidence": "it began a transformation of world trade more profound than that brought about by many better-known innovations"
+        },
+        {
+          "n": 6,
+          "prompt": "Most companies that adopted just-in-time production saw their profits increase.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph C calls the system 'a triumph' by the measure it was designed for and says supply networks became finely tuned, which may tempt you towards YES. However, the writer never mentions company profits, so it is impossible to say what the writer thinks about this."
+        },
+        {
+          "n": 7,
+          "prompt": "The standard by which supply chains were judged failed to take account of an important weakness.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph C says the system was a triumph 'by the measure it was designed to satisfy', but 'what that measure did not capture was fragility'. 'Standard by which they were judged' paraphrases 'measure', and 'failed to take account of' paraphrases 'did not capture', so the answer is YES.",
+          "evidence": "What that measure did not capture was fragility."
+        },
+        {
+          "n": 8,
+          "prompt": "A country that produces everything it needs within its own borders is well protected against disruption.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph D the writer says such a nation 'has simply concentrated its risks in a single place', because domestic factories face floods, fires and power cuts too. The writer therefore believes it is not well protected, which contradicts the statement: NO.",
+          "evidence": "a nation that makes everything domestically has simply concentrated its risks in a single place"
+        },
+        {
+          "n": 9,
+          "prompt": "Managers are usually given bonuses for keeping costs low in the short term.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph E explains that resilience shows up 'at once as a cost' while its benefit may not appear for a decade, which might suggest short-term thinking. However, the writer says nothing about how managers are paid or rewarded, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 10,
+          "prompt": "The writer dismisses Reinholt's argument as entirely without merit.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "After summarising Reinholt's view in paragraph F, the writer admits 'There is something in this' before raising the example of banking. The writer disagrees with Reinholt's conclusion but accepts that the objection has some merit, which contradicts the statement.",
+          "evidence": "There is something in this."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-sentence-endings",
+      "instructions": "Complete each sentence with the correct ending, A-H, below.",
+      "optionsTitle": "List of Endings",
+      "options": [
+        {
+          "key": "A",
+          "text": "a sign of inefficiency rather than a form of protection."
+        },
+        {
+          "key": "B",
+          "text": "trading over long distances is riskier than producing goods locally."
+        },
+        {
+          "key": "C",
+          "text": "the real danger lay in depending on one route rather than in distance."
+        },
+        {
+          "key": "D",
+          "text": "it pays off only in an emergency that could be years away."
+        },
+        {
+          "key": "E",
+          "text": "to decide for themselves how to meet the requirement."
+        },
+        {
+          "key": "F",
+          "text": "to move all production of essential goods inside national borders."
+        },
+        {
+          "key": "G",
+          "text": "suppliers in other countries cannot be trusted to keep spare stock."
+        },
+        {
+          "key": "H",
+          "text": "an unavoidable price of trading across long distances."
+        }
+      ],
+      "items": [
+        {
+          "n": 11,
+          "prompt": "In the just-in-time philosophy, holding plenty of parts in reserve was seen as",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph B says that in the just-in-time view, stocks 'were not a safety net but a symptom of waste'. 'A sign of inefficiency' paraphrases 'a symptom of waste' and 'a form of protection' paraphrases 'a safety net'. Ending H is not mentioned anywhere.",
+          "evidence": "Stocks, in this view, were not a safety net but a symptom of waste"
+        },
+        {
+          "n": 12,
+          "prompt": "The writer uses the Suez blockage to show that",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph D says the blockage mattered 'not because the canal was far away but because so much traffic depended on one narrow route'. Ending B states the view the writer is arguing against: the paragraph's point is that distance is not the problem.",
+          "evidence": "The Suez blockage mattered not because the canal was far away but because so much traffic depended on one narrow route."
+        },
+        {
+          "n": 13,
+          "prompt": "One reason firms hesitate to invest in resilience is that",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph E says spare capacity appears at once as a cost, while 'its benefit becomes visible only in a crisis that may not arrive for a decade'. 'Pays off only in an emergency' paraphrases this, and 'years away' matches 'may not arrive for a decade'. Ending G is never suggested in the passage.",
+          "evidence": "its benefit becomes visible only in a crisis that may not arrive for a decade"
+        },
+        {
+          "n": 14,
+          "prompt": "Under the writer's proposal, companies would be free",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph G says a company 'could comply in whatever way proved cheapest', for example by holding stock or finding a second supplier. Ending F is wrong because the rule 'would not dictate where anything is made'.",
+          "evidence": "a company could comply in whatever way proved cheapest"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "just-in-time",
+      "meaning": "a way of organising production in which parts arrive only shortly before they are needed"
+    },
+    {
+      "term": "externalities",
+      "meaning": "costs or benefits of an activity that affect people who are not directly involved in it"
+    },
+    {
+      "term": "stress tests",
+      "meaning": "checks that show whether an organisation could survive a very difficult situation"
+    }
+  ]
+}

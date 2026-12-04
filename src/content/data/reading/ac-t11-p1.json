@@ -1,0 +1,197 @@
+{
+  "kind": "reading",
+  "id": "ac-t11-p1",
+  "module": "academic",
+  "test": 11,
+  "part": 1,
+  "title": "Fire in the Fruit: How the Chilli Conquered the World",
+  "blurb": "Five hundred years ago no one outside the Americas had tasted a chilli. How did the fruit reach kitchens across the globe so fast, why does it burn, and how is its heat measured?",
+  "topic": "food",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Fire in the Fruit: How the Chilli Conquered the World",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "It is hard to picture the cooking of Thailand, India, Korea or Ethiopia without the chilli. Curries, kimchi and spice pastes all depend on its heat, and in many countries a meal without it would seem unfinished. Yet five centuries ago, nobody outside the Americas had ever tasted one. The story of how a small, fiery fruit spread around the world in a few generations, and of why it burns at all, involves sailors, birds and a pharmacist with a panel of tasters."
+        },
+        {
+          "label": "B",
+          "text": "Chillies are the fruits of plants in the genus Capsicum, which is native to Central and South America. The wild ancestors of today's crops bore small, round, bright red fruits that grew upright on the bush, where birds could easily spot them. Archaeological remains show that people in the Americas were growing chillies at least 6,000 years ago, and that the plants were domesticated more than once, in different regions. Five species are cultivated today. By far the most widely grown is Capsicum annuum, first domesticated in what is now Mexico, which includes varieties as different as the mild, blocky bell pepper and the long, thin cayenne."
+        },
+        {
+          "label": "C",
+          "text": "Europeans first met the plant in the Caribbean. In January 1493, near the end of his first voyage, Christopher Columbus noted that the local people seasoned their food with a fruit they called aji. He had sailed west hoping to reach the spice markets of Asia, and he described the new plant as a kind of pepper, comparing it with the black pepper for which Europeans paid so much. The name has survived in English ever since, although the two plants are not related: black pepper is made from the dried berries of a tropical vine."
+        },
+        {
+          "label": "D",
+          "text": "What happened next was remarkably quick. In Spain and Portugal, chillies were at first grown mainly as curiosities in palace and monastery gardens. Portuguese traders, however, carried the seeds along their sea routes to West Africa, India and South-East Asia, and from the ports merchants took them inland and onwards to China. A major reason for this rapid spread was cost. Black pepper had to be shipped over enormous distances and was expensive, whereas a chilli plant could be raised from a handful of seeds in a kitchen garden and would grow well in almost any warm climate. By the end of the sixteenth century, chillies were being cultivated in India, and over the next two hundred years they became an everyday ingredient across much of Asia."
+        },
+        {
+          "label": "E",
+          "text": "The burning sensation comes from a group of compounds, the most important of which is capsaicin. In mammals, including humans, capsaicin attaches to a receptor in nerve endings whose normal job is to detect dangerous heat. When this receptor is triggered, the nerve sends the brain the same message it would send if the mouth were touching something scalding, even though the temperature of the food has not changed. In the quantities found in a meal, the chemical causes no actual burn. Birds, however, have a slightly different version of the receptor, which capsaicin does not activate, so they can eat even the hottest fruit without discomfort. Many biologists believe this is no accident. Birds swallow chilli seeds whole and later drop them, undamaged, far from the parent plant, whereas rodents tend to crush seeds with their teeth. A chemical that discourages mammals while leaving birds untroubled would therefore help the plant to spread."
+        },
+        {
+          "label": "F",
+          "text": "Where the heat is concentrated also surprises many cooks. It is often said that the seeds are the hottest part, but capsaicin is produced mainly in the pale, spongy tissue, known as the placenta, to which the seeds are attached. The seeds taste hot largely because they are in contact with it, so cutting away this inner tissue makes a chilli much milder. Capsaicin also explains why a glass of water does little to relieve a burning mouth. The compound does not dissolve in water, which merely spreads it around, but it does dissolve in fat and in alcohol. Milk and yoghurt are more effective, partly because of their fat and partly because a milk protein called casein binds to capsaicin and carries it away."
+        },
+        {
+          "label": "G",
+          "text": "Measuring heat was long a matter of opinion. In 1912 Wilbur Scoville, an American pharmacist, devised the first standard test. An extract of dried chilli was dissolved in alcohol and then diluted with sugared water, step by step, until a panel of tasters could no longer detect any heat. The number of dilutions needed gave the chilli its rating, now known as Scoville heat units. A sweet bell pepper scores zero, a typical jalapeño a few thousand and a habanero usually more than 100,000. The weakness of the method was that it depended on human tongues, which differ in sensitivity and tire quickly when several samples are tasted in a row. Laboratories today use chemical analysis instead, measuring the concentration of capsaicin and related compounds with a machine, although the results are still normally converted into Scoville units because the scale is so familiar."
+        },
+        {
+          "label": "H",
+          "text": "Even so, no chilli has a fixed score. Fruit from the same plant can vary considerably, depending on how ripe it is and how it was grown. Most chillies start green and turn red, yellow or orange as they ripen, and plants that are short of water or grown in hot, dry conditions generally produce hotter fruit. This variation has not stopped enthusiasts from competing to breed ever more powerful varieties, some of which now exceed two million Scoville units. Since pure capsaicin rates about sixteen million, there may still be some way to go."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "body": {
+        "kind": "text",
+        "title": "The chilli",
+        "text": "# Origins\n- wild fruits: small, round and red; grew in an [[1]] position, easy for birds to see\n- most widely grown species today first domesticated in [[2]]\n# Arrival in Europe and spread to Asia\n- named after black pepper, which actually comes from a [[3]]\n- early chillies in Spain and Portugal: kept in gardens as [[4]]\n- one important reason for rapid spread: low [[5]] compared with black pepper\n# Why chillies taste hot\n- capsaicin triggers a nerve receptor that normally responds to [[6]]\n- most capsaicin is made in the [[7]], not in the seeds"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "upright"
+          ],
+          "explanation": "Paragraph B says the wild fruits 'grew upright on the bush, where birds could easily spot them'. The notes turn this into 'grew in an upright position, easy for birds to see'. The word must be an adjective that fits after 'an', so 'upright' is the only answer.",
+          "evidence": "bright red fruits that grew upright on the bush, where birds could easily spot them"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "Mexico"
+          ],
+          "explanation": "Paragraph B says Capsicum annuum is 'by far the most widely grown' species and was 'first domesticated in what is now Mexico'. Central and South America are mentioned earlier, but only as the region where the genus is native, not where this species was first domesticated.",
+          "evidence": "By far the most widely grown is Capsicum annuum, first domesticated in what is now Mexico"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "tropical vine",
+            "vine"
+          ],
+          "explanation": "Paragraph C explains that chillies and black pepper are not related, because 'black pepper is made from the dried berries of a tropical vine'. 'Actually comes from' paraphrases 'is made from'. 'Dried berries' is tempting, but the gap follows 'a', so it needs a singular noun naming the plant.",
+          "evidence": "black pepper is made from the dried berries of a tropical vine"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "curiosities"
+          ],
+          "explanation": "Paragraph D says that in Spain and Portugal 'chillies were at first grown mainly as curiosities in palace and monastery gardens'. 'Early chillies' matches 'at first', and 'kept in gardens' matches 'grown ... in palace and monastery gardens'.",
+          "evidence": "In Spain and Portugal, chillies were at first grown mainly as curiosities in palace and monastery gardens."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "cost"
+          ],
+          "explanation": "Paragraph D gives 'cost' as 'a major reason for this rapid spread', and then explains that black pepper 'was expensive' while chillies could be grown cheaply from seed. 'One important reason' paraphrases 'a major reason', and 'low cost' is the contrast with expensive pepper.",
+          "evidence": "A major reason for this rapid spread was cost."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "dangerous heat",
+            "heat"
+          ],
+          "explanation": "Paragraph E says capsaicin attaches to a receptor 'whose normal job is to detect dangerous heat'. 'Normally responds to' paraphrases 'whose normal job is to detect'. 'Temperature' appears nearby, but the passage says the temperature of the food does not change.",
+          "evidence": "capsaicin attaches to a receptor in nerve endings whose normal job is to detect dangerous heat"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "placenta"
+          ],
+          "explanation": "Paragraph F corrects the common belief that the seeds are hottest: capsaicin 'is produced mainly in the pale, spongy tissue, known as the placenta'. 'Most capsaicin is made in' paraphrases 'is produced mainly in'. 'Tissue' alone is too general, because the notes need the name of the part.",
+          "evidence": "capsaicin is produced mainly in the pale, spongy tissue, known as the placenta"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "Birds are able to eat very hot chillies without feeling any pain.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph E says capsaicin does not activate the birds' version of the receptor, 'so they can eat even the hottest fruit without discomfort'. 'Very hot chillies' paraphrases 'the hottest fruit', and 'without feeling any pain' matches 'without discomfort'.",
+          "evidence": "so they can eat even the hottest fruit without discomfort"
+        },
+        {
+          "n": 9,
+          "prompt": "Drinking water is a good way to reduce the burning feeling caused by chillies.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F says 'a glass of water does little to relieve a burning mouth', because water only spreads the capsaicin around. This contradicts the statement, so the answer is FALSE. Milk and yoghurt are the drinks the passage describes as more effective.",
+          "evidence": "Capsaicin also explains why a glass of water does little to relieve a burning mouth."
+        },
+        {
+          "n": 10,
+          "prompt": "Scoville's test was soon adopted by chilli growers in many countries.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph G describes how Scoville's test worked and why it was later replaced by chemical analysis, and it says his scale is still familiar today. However, it never says who used the test at first or how quickly it spread, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 11,
+          "prompt": "The results of Scoville's test could be affected by the people doing the tasting.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph G says the weakness of the method was that 'it depended on human tongues, which differ in sensitivity and tire quickly'. If tasters differ and get tired, the result depends on who is tasting, which is what the statement says.",
+          "evidence": "The weakness of the method was that it depended on human tongues, which differ in sensitivity and tire quickly"
+        },
+        {
+          "n": 12,
+          "prompt": "Green chillies are usually hotter than red chillies.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph H says that heat depends partly on 'how ripe it is', and that most chillies start green and turn red as they ripen. But it never says whether ripe or unripe fruit is hotter, so there is no information to compare green and red chillies. The answer is NOT GIVEN."
+        },
+        {
+          "n": 13,
+          "prompt": "Chilli plants that are given plenty of water tend to produce hotter fruit.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph H says that 'plants that are short of water or grown in hot, dry conditions generally produce hotter fruit'. The statement says the opposite, that a good water supply makes the fruit hotter, so the answer is FALSE.",
+          "evidence": "plants that are short of water or grown in hot, dry conditions generally produce hotter fruit"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "genus",
+      "meaning": "a group of closely related plant or animal species"
+    },
+    {
+      "term": "receptor",
+      "meaning": "a part of a nerve cell that reacts to a particular chemical or physical signal"
+    },
+    {
+      "term": "domesticated",
+      "meaning": "changed by people over many generations from a wild plant or animal into one that is farmed"
+    }
+  ]
+}

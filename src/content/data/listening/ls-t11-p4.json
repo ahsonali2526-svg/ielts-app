@@ -1,0 +1,144 @@
+{
+  "kind": "listening",
+  "id": "ls-t11-p4",
+  "test": 11,
+  "part": 4,
+  "title": "Peatlands: the overlooked carbon store",
+  "blurb": "An environmental science lecture on how peat forms, why peatlands matter for carbon, history and water, how they have been damaged and how they can be restored.",
+  "topic": "environment",
+  "scenario": "You will hear part of a lecture on peatlands given to environmental science students.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Rowan Tait",
+      "role": "Lecturer in environmental science",
+      "gender": "female",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone. Today's lecture is about an ecosystem that most people walk straight past without a second thought, or avoid altogether because their boots get wet: peatlands. Bogs, fens, mires, moors; there are dozens of local names for them. By the end of the hour, I hope you'll agree that they deserve far more attention than they get, especially from anyone who's interested in climate."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start with what peat actually is. It's a soil made almost entirely of the remains of plants that have only partly decayed. Normally, when a plant dies, bacteria and fungi break it down fairly quickly. But in a peatland the ground is waterlogged all year round, and waterlogged soil contains very little oxygen. Without it, the decomposers can't do their job properly, so the dead plant material simply builds up, layer upon layer."
+    },
+    {
+      "speaker": "A",
+      "text": "And it builds up very, very slowly. When I ask students to guess the rate, most of them say about a centimetre a year. In fact it's around a tenth of that: roughly a millimetre a year. So if you're standing on a bog where the peat is five metres deep, you're standing on something like five thousand years of plant remains."
+    },
+    {
+      "speaker": "A",
+      "text": "In many northern peatlands, the key plant is sphagnum, a type of moss, and it's a remarkable little plant. Its cells can hold many times their own weight in water, which keeps the bog wet even during dry spells. It also releases substances that make the water around it more acidic, and that acidity slows decay down even further. In a sense, the moss creates the very conditions it needs to survive."
+    },
+    {
+      "speaker": "A",
+      "text": "So why should we care about all this? The first reason is carbon. Peatlands cover only around three per cent of the world's land surface, and yet they store more carbon than all the world's forests put together. Every plant in that peat took carbon dioxide out of the air while it was alive, and because it never fully decayed, the carbon stayed locked away."
+    },
+    {
+      "speaker": "A",
+      "text": "The second reason is that peat is a kind of archive. Because so little decays, things that end up in a bog can survive for thousands of years. The best-known examples are wooden objects and even ancient human remains, but for scientists the most useful things are much smaller. Pollen grains are preserved in every layer, and by identifying them, researchers can work out which plants grew in an area, century by century, and so how the climate and the landscape changed."
+    },
+    {
+      "speaker": "A",
+      "text": "Third, healthy peatlands help us to manage water. A bog behaves like an enormous sponge. After heavy rain, it soaks up the water and then releases it gradually, which reduces the risk of flooding in the towns and farmland downstream. Many upland peatlands also feed reservoirs, and water that comes off an intact bog is generally cleaner, and so cheaper to treat."
+    },
+    {
+      "speaker": "A",
+      "text": "Unfortunately, peatlands have been damaged on an enormous scale. For centuries they were seen as wasteland that needed improving. Ditches were dug to drain them, so that the land could be used for grazing animals or for growing crops. And in the twentieth century, large areas in some countries were drained so that conifers could be planted on them, row after row, because that was considered a more productive use of the land."
+    },
+    {
+      "speaker": "A",
+      "text": "Peat has also been dug out and carried away. In several countries it was traditionally cut and dried to burn as fuel, and in a few places it still is. These days, though, most of the peat that's extracted ends up in plastic bags in garden centres, sold as compost. So if you've ever bought a bag of compost without checking the label, there's a fair chance you've taken home a small piece of a bog."
+    },
+    {
+      "speaker": "A",
+      "text": "So what happens when a peatland dries out? Air gets into the peat, the decomposers get back to work, and carbon that was stored for thousands of years starts escaping as carbon dioxide. The peat physically shrinks, too: in parts of eastern England, the land surface has dropped by several metres since the fens were drained. And dry peat burns. A peat fire can smoulder underground for months, sometimes right through the winter, and it's extremely hard to put out."
+    },
+    {
+      "speaker": "A",
+      "text": "The good news is that peatlands can be restored, and the first step is surprisingly simple. You block the drainage ditches, using small dams made of peat, wood or plastic sheeting, and let the water level rise again. Once the ground is wet, sphagnum can come back, either on its own or with a little help: some projects now spread small fragments of moss across bare peat by hand."
+    },
+    {
+      "speaker": "A",
+      "text": "There's also growing interest in an approach called paludiculture, which means farming on wet peat rather than draining it, for example growing reeds that can be used for thatching roofs. It won't replace conventional farming, but it could allow farmers to earn a living from the land without destroying it. Next week, we'll turn to tropical peatlands, which raise some rather different questions."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Peatlands",
+        "text": "# How peat forms\n- Waterlogged ground contains too little [[1]] for dead plants to decay fully\n- Peat builds up by roughly one [[2]] per year\n- Sphagnum moss holds water and makes its surroundings more [[3]]\n# Why peatlands matter\n- They store more carbon than all the world's [[4]]\n- Preserved [[5]] grains show how vegetation and climate changed\n- They absorb heavy rain, so reduce the risk of [[6]] downstream\n# Damage\n- Drained for grazing, crops and the planting of [[7]]\n- Extracted peat: once burnt as fuel, now mostly sold as [[8]]\n- Dry peat releases carbon, and fires can smoulder underground for [[9]]\n# Restoration\n- First step: block drainage [[10]] so that the water level rises"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["oxygen"],
+          "explanation": "The lecturer says waterlogged soil 'contains very little oxygen', so the decomposers cannot break plants down properly. 'Very little' is paraphrased as 'too little'.",
+          "evidence": "waterlogged soil contains very little oxygen"
+        },
+        {
+          "n": 2,
+          "answer": ["millimetre", "millimeter"],
+          "explanation": "Students usually guess a centimetre a year, but the real rate is a tenth of that, 'roughly a millimetre a year'. Centimetre is the trap.",
+          "evidence": "In fact it's around a tenth of that: roughly a millimetre a year."
+        },
+        {
+          "n": 3,
+          "answer": ["acidic"],
+          "explanation": "Sphagnum releases substances that 'make the water around it more acidic'. The notes already mention holding water, so the gap needs the adjective that follows 'more'.",
+          "evidence": "It also releases substances that make the water around it more acidic"
+        },
+        {
+          "n": 4,
+          "answer": ["forests"],
+          "explanation": "Peatlands cover about three per cent of the land but store 'more carbon than all the world's forests put together'. The figure of three per cent describes their area, not what they are compared with.",
+          "evidence": "they store more carbon than all the world's forests put together"
+        },
+        {
+          "n": 5,
+          "answer": ["pollen"],
+          "explanation": "Wooden objects and human remains are mentioned first, but the lecturer says the most useful things for scientists are smaller: 'Pollen grains', which show which plants grew in each period.",
+          "evidence": "Pollen grains are preserved in every layer"
+        },
+        {
+          "n": 6,
+          "answer": ["flooding", "floods"],
+          "explanation": "A bog soaks up heavy rain and releases it slowly, 'which reduces the risk of flooding' in towns and farmland downstream. The notes use the same phrase 'the risk of', so check the word that follows it.",
+          "evidence": "which reduces the risk of flooding in the towns and farmland downstream"
+        },
+        {
+          "n": 7,
+          "answer": ["conifers"],
+          "explanation": "Besides grazing and crops, large areas were drained 'so that conifers could be planted on them'. The notes turn this into a noun phrase, 'the planting of conifers'.",
+          "evidence": "drained so that conifers could be planted on them"
+        },
+        {
+          "n": 8,
+          "answer": ["compost"],
+          "explanation": "Fuel is what peat was traditionally used for, but 'these days' most of it is 'sold as compost' in garden centres. The word 'now' in the notes points to the present-day use, not fuel.",
+          "evidence": "most of the peat that's extracted ends up in plastic bags in garden centres, sold as compost"
+        },
+        {
+          "n": 9,
+          "answer": ["months"],
+          "explanation": "A peat fire 'can smoulder underground for months', sometimes through the whole winter. 'Thousands of years' in the same part of the lecture refers to how long carbon was stored, not to fires.",
+          "evidence": "A peat fire can smoulder underground for months"
+        },
+        {
+          "n": 10,
+          "answer": ["ditches"],
+          "explanation": "The first step in restoration is to 'block the drainage ditches' so the water level can rise. Dams are what the ditches are blocked with, so 'drainage dams' does not fit.",
+          "evidence": "You block the drainage ditches"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "kind": "reading",
+  "id": "ac-t11-p2",
+  "module": "academic",
+  "test": 11,
+  "part": 2,
+  "title": "Which Way Now? Helping People Find Their Way Around Cities",
+  "blurb": "Signs, heads-up maps, smartphones or landmarks: planners and psychologists disagree about the best way to stop people getting lost in cities, and about what we lose when a phone does the navigating.",
+  "topic": "cities",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Which Way Now? Helping People Find Their Way Around Cities",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Anyone who has climbed out of an underground station into an unfamiliar city knows the moment: the slow turn on the spot, the search for a street name, the uneasy guess. For the visitor, getting lost is an irritation. For the city, it has real costs. People who cannot find their way walk less, avoid public transport and crowd onto the few routes they already know, while shops and attractions a few streets away go unvisited. Planners call the business of helping people to find their way 'wayfinding', a term that spread after the American planner Kevin Lynch used it in his influential 1960 book The Image of the City."
+        },
+        {
+          "label": "B",
+          "text": "Lynch's approach was unusual for its time. Rather than studying street plans, he asked residents of three American cities to draw maps of their surroundings from memory and to describe journeys they made regularly. He found that people organised their mental pictures around a small number of elements: the paths they travelled along, edges such as rivers or railway lines, distinct districts, nodes where routes met, and landmarks that could be seen from a distance. Cities in which these features were clear and memorable, which Lynch called 'legible', were easier to understand and, he argued, more satisfying to live in. Where one street looked much like the next, people felt anxious and disorientated."
+        },
+        {
+          "label": "C",
+          "text": "For most of the twentieth century, however, cities tried to solve the problem with signs. Direction signs were put up piece by piece, by different departments at different times, until many town centres were cluttered with pointers in a dozen styles, some of which contradicted each other. Over the last two decades a number of cities have replaced this patchwork with unified systems: street-corner maps in a single design, showing walking times rather than distances, and turned so that the top of the map always shows the direction the reader is facing. Supporters argue that this 'heads-up' layout saves people the mental effort of rotating a map in their heads. Dr Ingrid Solberg, an environmental psychologist, is less convinced. In her view, maps that always face the reader may help in the moment but make it harder to build up a stable picture of a city, since north lies in a different place on every map a person sees."
+        },
+        {
+          "label": "D",
+          "text": "The smartphone has, for many people, made such debates seem old-fashioned. Turn-by-turn directions will guide a stranger to any address, and a growing share of visitors never look at a printed map at all. Solberg's own experiments, however, suggest a hidden cost. Volunteers who followed spoken instructions through an unfamiliar neighbourhood reached their destination as quickly as those who used a paper map, but afterwards they could recall fewer of the streets they had passed and drew far less accurate sketches of the route. The urban designer Rafael Quintero accepts the findings but questions their importance. 'Most people do not want to learn a city,' he says. 'They want to get to the dentist on time.' For him, the phone's great achievement is that it has made unfamiliar places less intimidating, encouraging people to explore areas they might once have avoided."
+        },
+        {
+          "label": "E",
+          "text": "Even Quintero, though, does not believe that phones have made signs unnecessary. Satellite positioning is unreliable among tall buildings, where signals bounce off walls before reaching the receiver, and it does not work at all in many underground stations. Batteries run flat, and mobile data can be expensive, particularly for visitors from abroad. More fundamentally, a system that relies on phones assumes that everyone has one and can use it with ease, which is far from the case."
+        },
+        {
+          "label": "F",
+          "text": "This is why many designers now begin with the people who find navigation hardest. Textured paving, first laid in Japan in the 1960s, allows people with visual impairments to feel a route underfoot and to detect the edge of a platform or a kerb. For people with dementia, according to Dr Priya Raman, who advises local councils on design for older residents, written signs are often less useful than distinctive objects such as a brightly painted door, a large tree or a shopfront that rarely changes. 'Reading and interpreting a sign can become difficult as the condition progresses,' she explains, 'while a familiar object may still be recognised.' Raman points out that changes intended for one group often help everyone: a clear landmark is as useful to a tourist who cannot read the local language as it is to an older resident."
+        },
+        {
+          "label": "G",
+          "text": "The most ambitious approach returns to Lynch. Instead of adding information, it tries to make the city itself easier to read. Quintero has worked with several medium-sized cities to remove unnecessary signs, on the grounds that people stop noticing signs once there are too many of them, and to protect views of landmarks such as towers and hills when new buildings are planned. Squares and junctions are given individual characters, through their paving, planting or lighting, so that each can be recognised at a glance. Such measures are slower and more costly than printing new maps, and their effects are harder to measure. But they never run out of battery, and they do not need translating."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "Why older methods are still needed"
+        },
+        {
+          "key": "ii",
+          "text": "The high cost of keeping printed maps up to date"
+        },
+        {
+          "key": "iii",
+          "text": "Why being lost is a problem for cities as well as visitors"
+        },
+        {
+          "key": "iv",
+          "text": "Measures aimed at a few that serve the many"
+        },
+        {
+          "key": "v",
+          "text": "Replacing a disorganised mixture with a single scheme"
+        },
+        {
+          "key": "vi",
+          "text": "Asking people to show how they picture a place"
+        },
+        {
+          "key": "vii",
+          "text": "A popular tool that may have a hidden price"
+        },
+        {
+          "key": "viii",
+          "text": "Visitors who prefer to ask local people for directions"
+        },
+        {
+          "key": "ix",
+          "text": "Making the urban landscape itself easier to understand"
+        },
+        {
+          "key": "x",
+          "text": "How satellite navigation was first developed"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph A",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph A moves from the visitor's 'irritation' to the point that 'For the city, it has real costs', listing less walking, avoided public transport and unvisited shops. Heading iii captures both sides. The term 'wayfinding' is introduced at the end, but that is a detail rather than the main idea.",
+          "evidence": "For the visitor, getting lost is an irritation. For the city, it has real costs."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph B",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph B describes Lynch's method: he 'asked residents of three American cities to draw maps of their surroundings from memory'. The rest of the paragraph reports what those mental pictures revealed, so heading vi fits the whole paragraph.",
+          "evidence": "he asked residents of three American cities to draw maps of their surroundings from memory"
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph C",
+          "answer": [
+            "v"
+          ],
+          "explanation": "Paragraph C explains that cities replaced a cluttered 'patchwork' of signs 'with unified systems' in 'a single design'. 'A disorganised mixture' paraphrases the patchwork of contradictory pointers. Solberg's doubts about heads-up maps are part of the discussion of the new scheme, not a separate main idea.",
+          "evidence": "a number of cities have replaced this patchwork with unified systems"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph D",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "Paragraph D says the smartphone is widely used for directions, but Solberg's experiments 'suggest a hidden cost': people who followed spoken directions remembered less of the route. Heading vii matches this. Heading x is wrong because the paragraph says nothing about how satellite navigation was developed.",
+          "evidence": "Solberg's own experiments, however, suggest a hidden cost."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph E",
+          "answer": [
+            "i"
+          ],
+          "explanation": "Paragraph E says that even Quintero does not think phones 'have made signs unnecessary', and then lists the weaknesses of phones: poor positioning among tall buildings and underground, flat batteries, data costs and the fact that not everyone has a phone. These are the reasons why signs, the older method, are still needed, so the answer is i. Heading vii is tempting, but the 'hidden cost' of phones belongs to paragraph D.",
+          "evidence": "Even Quintero, though, does not believe that phones have made signs unnecessary."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph F",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph F starts with designs for 'the people who find navigation hardest' (textured paving, landmarks for people with dementia) and ends with Raman's point that 'changes intended for one group often help everyone'. Heading iv combines both halves: measures aimed at a few groups that turn out to serve the many. A heading about people with dementia alone would cover only part of the paragraph.",
+          "evidence": "Raman points out that changes intended for one group often help everyone"
+        },
+        {
+          "n": 7,
+          "prompt": "Paragraph G",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "Paragraph G describes an approach that 'tries to make the city itself easier to read' by removing signs, protecting views and giving squares their own character. Heading ix paraphrases this. Heading ii is tempting because printing maps is mentioned, but only as a cheaper comparison.",
+          "evidence": "Instead of adding information, it tries to make the city itself easier to read."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B, C or D. You may use any letter more than once.",
+      "optionsTitle": "List of People",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Kevin Lynch"
+        },
+        {
+          "key": "B",
+          "text": "Ingrid Solberg"
+        },
+        {
+          "key": "C",
+          "text": "Rafael Quintero"
+        },
+        {
+          "key": "D",
+          "text": "Priya Raman"
+        }
+      ],
+      "items": [
+        {
+          "n": 8,
+          "prompt": "Concerns about how little people remember of a route followed by phone may be exaggerated.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "In paragraph D, Quintero 'accepts the findings but questions their importance', adding that most people 'do not want to learn a city'. Questioning the importance of Solberg's results means he thinks the worry they raise is overstated. Solberg (B) is wrong: she produced the findings and sees them as 'a hidden cost'.",
+          "evidence": "The urban designer Rafael Quintero accepts the findings but questions their importance."
+        },
+        {
+          "n": 9,
+          "prompt": "A feature meant to make maps easier to use could have an unwanted long-term effect.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "In paragraph C, heads-up maps are meant to save people 'the mental effort of rotating a map'. Solberg argues they 'may help in the moment but make it harder to build up a stable picture of a city'. Helping 'in the moment' but harming the lasting picture is an unwanted long-term effect. Lynch studied mental pictures of cities, but he did not comment on map design.",
+          "evidence": "maps that always face the reader may help in the moment but make it harder to build up a stable picture of a city"
+        },
+        {
+          "n": 10,
+          "prompt": "Some people find it easier to recognise physical objects than to understand written information.",
+          "answer": [
+            "D"
+          ],
+          "explanation": "In paragraph F, Raman explains that for people with dementia 'Reading and interpreting a sign can become difficult' whereas 'a familiar object may still be recognised'. The statement paraphrases this contrast between objects and written signs.",
+          "evidence": "'Reading and interpreting a sign can become difficult as the condition progresses,' she explains, 'while a familiar object may still be recognised.'"
+        },
+        {
+          "n": 11,
+          "prompt": "Having too many signs can make people pay less attention to them.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph G says Quintero removes unnecessary signs 'on the grounds that people stop noticing signs once there are too many of them'. Paragraph C also mentions cluttered signs, but there no particular person makes this point.",
+          "evidence": "on the grounds that people stop noticing signs once there are too many of them"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO limitations of satellite positioning are mentioned in the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It cannot be used in some underground stations."
+        },
+        {
+          "key": "B",
+          "text": "It often gives inaccurate walking times."
+        },
+        {
+          "key": "C",
+          "text": "It is less reliable in areas with tall buildings."
+        },
+        {
+          "key": "D",
+          "text": "It directs too many people along the same streets."
+        },
+        {
+          "key": "E",
+          "text": "It works poorly in bad weather."
+        }
+      ],
+      "items": [
+        {
+          "n": 12,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph E says satellite positioning 'does not work at all in many underground stations', which matches A. Option D is tempting because paragraph A mentions people crowding onto the same routes, but that is caused by not knowing the city, not by satellite positioning.",
+          "evidence": "it does not work at all in many underground stations"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph E also says satellite positioning 'is unreliable among tall buildings', because signals bounce off walls, which matches C. Walking times (B) are mentioned only as a feature of the new street maps in paragraph C, and the weather (E) is never mentioned.",
+          "evidence": "Satellite positioning is unreliable among tall buildings"
+        }
+      ]
+    }
+  ]
+}

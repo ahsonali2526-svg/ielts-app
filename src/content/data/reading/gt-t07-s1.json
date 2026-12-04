@@ -1,0 +1,253 @@
+{
+  "kind": "reading",
+  "id": "gt-t07-s1",
+  "module": "general",
+  "test": 7,
+  "part": 1,
+  "title": "Local pharmacies and a walk-in centre",
+  "blurb": "Compare five pharmacies in one town, then find the practical details in a leaflet for a walk-in centre that treats minor injuries.",
+  "topic": "health",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Pharmacies in Ashcombe: Where to Go and When",
+      "format": "advert",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Hartley's Pharmacy, 14 Bridge Street. Open Monday to Saturday, 8.30 am to 6.00 pm (closed for lunch from 1.00 to 1.30 pm on Saturdays). A family business for over forty years, we deliver prescriptions free of charge to customers aged 70 and over who live in Ashcombe. Our pharmacists will also check your blood pressure at no cost; there is no need to make an appointment, and the check takes about ten minutes."
+        },
+        {
+          "label": "B",
+          "text": "Ashcombe Station Pharmacy, inside the main railway station. Open every day from 7.00 am to 10.00 pm, including public holidays, so we are the latest-opening pharmacy in town. Our travel health service offers vaccinations for most destinations. Please book at least six weeks before you leave, as some vaccinations are given in more than one dose. We sell a wide range of travel-sized products. Card payments only."
+        },
+        {
+          "label": "C",
+          "text": "Medway Road Pharmacy, next door to the Medway Road Surgery. Open Monday to Friday, 8.00 am to 7.00 pm, and Saturday, 9.00 am to 12.30 pm. Join our repeat prescription service and we will order your regular medicines from the surgery for you, then send you a text when they are ready to pick up. Please allow two working days for this. We have a consultation room where you can speak to a pharmacist in private. Free customer parking behind the building."
+        },
+        {
+          "label": "D",
+          "text": "Greenway Chemists, Unit 3, Fairfield Shopping Centre. Open whenever the shopping centre is: Monday to Saturday, 9.00 am to 8.00 pm, and Sunday, 10.00 am to 4.00 pm. Flu vaccinations for adults are available from October to January; walk in or reserve a time online. Every Thursday morning a qualified nutritionist is in store to answer your questions about healthy eating. We also stock reading glasses and a large selection of baby care and skincare products."
+        },
+        {
+          "label": "E",
+          "text": "Riverside Pharmacy, 2 Quay Lane. Open Monday to Friday, 9.00 am to 5.30 pm; closed at weekends and on public holidays. Please bring us any medicines that are out of date or that you no longer need, and we will dispose of them safely. Never put them in a household bin or pour them down the sink. If you find ordinary packaging hard to manage, ask about our large-print labels and easy-open containers."
+        }
+      ]
+    },
+    {
+      "title": "Carver Street Walk-in Centre: Information for Patients",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "label": "F",
+          "text": "The Carver Street Walk-in Centre treats minor injuries and illnesses in adults and children. You do not need an appointment, and you can use the centre whether or not you are registered with a doctor in Ashcombe. We are open from 8.00 am to 8.00 pm every day of the year, but we stop accepting new patients at 7.30 pm so that everyone who has already arrived can be seen before we close."
+        },
+        {
+          "label": "G",
+          "text": "We can help with sprains, cuts that may need stitches, minor burns, insect bites, rashes and eye infections. Our X-ray room is open on weekdays from 9.00 am to 5.00 pm. If you need an X-ray outside these hours, you may be asked to come back the next weekday or be referred to Ashcombe General Hospital."
+        },
+        {
+          "label": "H",
+          "text": "Please remember that the centre is not an emergency department. If someone has chest pain, heavy bleeding or difficulty breathing, or has collapsed, call the emergency services straight away rather than coming to us."
+        },
+        {
+          "label": "I",
+          "text": "Shortly after you arrive, a nurse will see you briefly to decide how urgently you need treatment. For this reason, patients are not always seen in the order in which they arrive. Current waiting times are shown on the screen in reception and on our website, where they are updated every fifteen minutes."
+        },
+        {
+          "label": "J",
+          "text": "Please bring a list of any medicines you take regularly, or bring the medicines themselves in their original packaging. Young people under 16 must come with a parent or another responsible adult."
+        },
+        {
+          "label": "K",
+          "text": "If English is not your first language, let the receptionist know. We can arrange a telephone interpreter free of charge in more than 100 languages."
+        },
+        {
+          "label": "L",
+          "text": "There is a small car park behind the centre, with free parking for up to two hours and spaces for disabled drivers beside the entrance. Buses 7 and 12 stop directly outside."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "The first text describes five pharmacies, A-E. Which pharmacy mentions the following information? Choose the correct letter, A-E. You may use any letter more than once.",
+      "optionsTitle": "List of Pharmacies",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Hartley's Pharmacy"
+        },
+        {
+          "key": "B",
+          "text": "Ashcombe Station Pharmacy"
+        },
+        {
+          "key": "C",
+          "text": "Medway Road Pharmacy"
+        },
+        {
+          "key": "D",
+          "text": "Greenway Chemists"
+        },
+        {
+          "key": "E",
+          "text": "Riverside Pharmacy"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a free service that is only for customers above a certain age",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Hartley's delivers prescriptions free of charge to customers 'aged 70 and over', so the free service depends on age. Its blood pressure check is also free, but it is offered to everyone, not just older people. No other pharmacy limits a service by age.",
+          "evidence": "we deliver prescriptions free of charge to customers aged 70 and over who live in Ashcombe"
+        },
+        {
+          "n": 2,
+          "prompt": "the same opening hours on every day of the week",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The Station Pharmacy is 'Open every day from 7.00 am to 10.00 pm', so its hours never change. Greenway Chemists is the trap: it also opens all seven days, but closes at 4.00 pm on Sundays instead of 8.00 pm. Hartley's has a lunch break on Saturdays and is closed on Sundays.",
+          "evidence": "Open every day from 7.00 am to 10.00 pm, including public holidays"
+        },
+        {
+          "n": 3,
+          "prompt": "somewhere customers can talk to a pharmacist without others listening",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Medway Road Pharmacy has 'a consultation room where you can speak to a pharmacist in private'. 'Without others listening' paraphrases 'in private'. Other pharmacies offer checks and vaccinations, but only C mentions a private room.",
+          "evidence": "We have a consultation room where you can speak to a pharmacist in private."
+        },
+        {
+          "n": 4,
+          "prompt": "an expert who is present on one day each week",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Greenway Chemists says 'Every Thursday morning a qualified nutritionist is in store'. The nutritionist is the expert, and 'every Thursday' means one day a week. Its flu vaccinations are seasonal, not weekly, so do not confuse the two.",
+          "evidence": "Every Thursday morning a qualified nutritionist is in store to answer your questions about healthy eating."
+        },
+        {
+          "n": 5,
+          "prompt": "labels that are easier to read",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Riverside Pharmacy offers 'large-print labels'; bigger print is easier to read. Greenway Chemists sells reading glasses, which may tempt you, but they are not labels.",
+          "evidence": "ask about our large-print labels and easy-open containers"
+        },
+        {
+          "n": 6,
+          "prompt": "advice to arrange a service several weeks in advance",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The Station Pharmacy asks customers to book travel vaccinations 'at least six weeks before you leave'. Medway Road also asks for notice, but only 'two working days' for repeat prescriptions, not weeks. Greenway Chemists lets you 'reserve a time online', but you can also just walk in.",
+          "evidence": "Please book at least six weeks before you leave, as some vaccinations are given in more than one dose."
+        },
+        {
+          "n": 7,
+          "prompt": "a message to tell customers that their medicines can be collected",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Through its repeat prescription service, Medway Road Pharmacy will 'send you a text when they are ready to pick up'. 'A message' paraphrases 'a text', and 'collected' paraphrases 'pick up'. Hartley's delivers prescriptions instead, so customers there do not collect them.",
+          "evidence": "then send you a text when they are ready to pick up"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "Only people registered with a doctor in Ashcombe can be treated at the walk-in centre.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph F says you can use the centre 'whether or not you are registered with a doctor in Ashcombe'. This is the opposite of the statement, so the answer is FALSE.",
+          "evidence": "you can use the centre whether or not you are registered with a doctor in Ashcombe"
+        },
+        {
+          "n": 9,
+          "prompt": "The order in which patients are treated depends on how urgent their condition is.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "In paragraph I, a nurse decides 'how urgently you need treatment', and 'For this reason, patients are not always seen in the order in which they arrive.' So treatment order depends on urgency, as the statement says.",
+          "evidence": "For this reason, patients are not always seen in the order in which they arrive."
+        },
+        {
+          "n": 10,
+          "prompt": "Most patients are seen within an hour of arriving at the centre.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph I tells you where to find current waiting times and how often they are updated (every fifteen minutes), but it never says how long patients usually wait. Do not confuse the fifteen-minute updates with the waiting time itself."
+        },
+        {
+          "n": 11,
+          "prompt": "A 15-year-old may visit the centre without an adult.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph J says young people 'under 16 must come with a parent or another responsible adult'. A 15-year-old is under 16, so they cannot come alone, which contradicts the statement.",
+          "evidence": "Young people under 16 must come with a parent or another responsible adult."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below, using information from the second text. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "items": [
+        {
+          "n": 12,
+          "prompt": "The walk-in centre does not take any new patients after ____.",
+          "answer": [
+            "7.30 pm",
+            "7:30 pm",
+            "7.30pm",
+            "7.30",
+            "7:30",
+            "19.30",
+            "19:30"
+          ],
+          "explanation": "Paragraph F says the centre 'stop[s] accepting new patients at 7.30 pm'. 'Does not take any new patients' paraphrases this. The centre stays open until 8.00 pm, but that is its closing time, not the last time new patients are accepted.",
+          "evidence": "we stop accepting new patients at 7.30 pm"
+        },
+        {
+          "n": 13,
+          "prompt": "Anyone with a serious problem, such as difficulty breathing, should contact the ____ immediately.",
+          "answer": [
+            "emergency services"
+          ],
+          "explanation": "Paragraph H tells readers to 'call the emergency services straight away' in serious cases; 'immediately' paraphrases 'straight away'. 'Emergency department' is wrong, because the leaflet says the centre is not one, and you are told to call, not to go to one.",
+          "evidence": "call the emergency services straight away rather than coming to us"
+        },
+        {
+          "n": 14,
+          "prompt": "Patients who would like language support should first speak to the ____.",
+          "answer": [
+            "receptionist",
+            "the receptionist"
+          ],
+          "explanation": "Paragraph K says 'If English is not your first language, let the receptionist know.' 'Would like language support' paraphrases that situation, and 'speak to' paraphrases 'let ... know'. The answer is not 'telephone interpreter': the interpreter is what the receptionist then arranges.",
+          "evidence": "If English is not your first language, let the receptionist know."
+        }
+      ]
+    }
+  ]
+}

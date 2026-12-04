@@ -1,0 +1,209 @@
+{
+  "kind": "reading",
+  "id": "ac-t12-p1",
+  "module": "academic",
+  "test": 12,
+  "part": 1,
+  "title": "Painting with Light: The Craft of Stained Glass",
+  "blurb": "How medieval craftsmen coloured, cut, painted and leaded glass into vast windows, why the art faded and returned, and how conservators protect it today.",
+  "topic": "arts",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Painting with Light: The Craft of Stained Glass",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of human history, glass was a luxury, and coloured glass was more precious still. A stained-glass window brings together three crafts: that of the glassmaker, who produces the coloured sheets; the painter, who adds detail; and the glazier, who cuts the pieces and assembles them. The art did not begin in medieval Europe. The Romans produced coloured glass, and pieces of glass in many colours were later set into carved plaster window grilles in early Islamic buildings. It was in the cathedrals of the twelfth and thirteenth centuries, however, that the craft reached its most ambitious form."
+        },
+        {
+          "label": "B",
+          "text": "The colour is created while the glass is still molten. Small quantities of metal compounds are stirred into the mixture: cobalt produces a deep blue, copper a green and manganese a purple. Glass coloured all the way through in this way is known as pot metal. Red posed a problem, since glass coloured red with copper let through almost no light. For this reason, medieval red glass was almost always flashed: a gather of clear molten glass was dipped into red, so that the finished sheet consisted of a thin red layer fused to a colourless base."
+        },
+        {
+          "label": "C",
+          "text": "Every window began as a design drawn out at full size, known as a cartoon. In the Middle Ages the cartoon was drawn directly onto a whitewashed wooden table, and the glazier laid the coloured sheets over it to trace each piece. With no diamond cutters available, the glass was split by running a red-hot iron along the intended line, and the edges were nibbled into shape with a hooked tool called a grozing iron. The finished pieces were held together by strips of lead called cames, shaped like the letter H in cross-section so that glass could sit on either side. The joints were soldered, and a thick putty was then pushed beneath the lead to keep out water and stiffen the panel. Because lead is soft, a large window was divided into panels, each supported by iron bars fixed into the stonework."
+        },
+        {
+          "label": "D",
+          "text": "Faces, hands, the folds of clothing and inscriptions were added with a dark paint made from finely ground glass mixed with iron or copper oxide. The paint was fired in a kiln, where it fused permanently with the surface of the glass; unfired paint would simply have flaked away. In the early fourteenth century, glass painters found that a silver compound, applied to clear glass and fired, turned it a transparent yellow. This silver stain meant that a golden crown and a pale face could be shown on a single piece of glass, with no line of lead between them."
+        },
+        {
+          "label": "E",
+          "text": "These skills developed alongside a change in architecture. Earlier churches had thick walls with small windows, because the walls carried the weight of the roof. From the twelfth century, Gothic builders used flying buttresses, stone supports built outside the walls, to carry much of that weight, while pointed arches and ribbed vaults directed the rest onto slender columns. Windows could now be enormous. Chartres Cathedral in France still holds a remarkable proportion of its early thirteenth-century glass, including scenes of bakers, shoemakers and other tradesmen whose guilds are traditionally said to have paid for windows. Such windows are often described as picture books for people who could not read, although some historians point out that many scenes are placed far too high to be made out in any detail from the ground."
+        },
+        {
+          "label": "F",
+          "text": "From the sixteenth century, fashions changed. Renaissance taste wanted glass to behave like a canvas, and enamels were painted onto large sheets of clear glass, producing windows that were more realistic but far less brilliant. In England, many medieval windows were smashed during the religious upheavals of the sixteenth and seventeenth centuries. Interest returned in the nineteenth century with the Gothic Revival, when designers studied medieval fragments to rediscover lost techniques. In the United States, John La Farge and Louis Comfort Tiffany developed opalescent glass, a milky, streaked material whose texture could suggest petals or folds of cloth without any paint. Tiffany's studio also popularised wrapping each piece in copper foil, which allowed far smaller pieces than lead cames."
+        },
+        {
+          "label": "G",
+          "text": "Visitors sometimes notice that panes in ancient windows are thicker at the bottom, and a popular explanation holds that glass is a very slow liquid which has flowed downwards over the centuries. Scientists reject this idea: at room temperature, any visible sagging would take far longer than the age of the universe. The real cause lies in how window glass used to be made, by blowing a cylinder and flattening it or by spinning a hot disc, both of which left sheets uneven. Glaziers tended to set the heavier edge at the bottom, but not consistently: panes thickest at the top or at one side can also be found."
+        },
+        {
+          "label": "H",
+          "text": "Today the greatest threats are moisture and pollution. Much medieval glass was made with potash, obtained from the ash of burnt wood or bracken, and is far less durable than Roman or modern glass. Condensation and acid rain slowly decay its surface, clouding and pitting the colours. A widely used solution is protective glazing: a sheet of clear modern glass is fitted in the window opening and the historic panels are moved slightly inwards, leaving an air gap through which air can circulate, so that the original glass stays dry. Conservators also try to keep as much original material as possible: where earlier restorers mended cracks with extra strips of lead, which interrupted the design, broken pieces are now usually joined with special adhesives."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Coloured glass was being made before the medieval period.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph A says the art 'did not begin in medieval Europe' and that the Romans already produced coloured glass. The Roman period came well before the Middle Ages, so the statement agrees with the passage.",
+          "evidence": "The Romans produced coloured glass"
+        },
+        {
+          "n": 2,
+          "prompt": "Medieval red glass was normally coloured evenly through its whole thickness.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph B says that copper red let through almost no light, so medieval red glass 'was almost always flashed', with only a thin red layer on a clear base. 'Normally' matches 'almost always', and a thin surface layer contradicts colour running evenly through the whole sheet, so the answer is FALSE.",
+          "evidence": "For this reason, medieval red glass was almost always flashed: a gather of clear molten glass was dipped into red, so that the finished sheet consisted of a thin red layer fused to a colourless base"
+        },
+        {
+          "n": 3,
+          "prompt": "In the Middle Ages, the full-size drawing for a window was made on a wooden surface.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C says the full-size design is called a 'cartoon' and that it was drawn 'directly onto a whitewashed wooden table'. A table is a wooden surface, so the statement is TRUE.",
+          "evidence": "In the Middle Ages the cartoon was drawn directly onto a whitewashed wooden table"
+        },
+        {
+          "n": 4,
+          "prompt": "Silver stain was discovered by accident.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D tells us when silver stain was found (the early fourteenth century) and what it does, but says nothing about how the discovery came about. Whether it was accidental or deliberate cannot be known from the passage."
+        },
+        {
+          "n": 5,
+          "prompt": "Some historians believe that many scenes in medieval windows are hard to see clearly from the floor.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "At the end of paragraph E, 'some historians point out' that many scenes are 'placed far too high to be made out in any detail from the ground'. The statement reports the same view ('hard to see clearly from the floor'), so it is TRUE.",
+          "evidence": "many scenes are placed far too high to be made out in any detail from the ground"
+        },
+        {
+          "n": 6,
+          "prompt": "Old uneven panes were always fitted with their thickest edge at the bottom.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph G says glaziers 'tended to' put the heavier edge at the bottom, 'but not consistently', and that panes thickest at the top or side can be found. The word 'always' in the statement is contradicted, so the answer is FALSE.",
+          "evidence": "Glaziers tended to set the heavier edge at the bottom, but not consistently"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Making a medieval window",
+        "text": "# Assembly\n- pieces of glass are joined by H-shaped lead strips known as [[7]]\n- [[8]] is pressed under the lead to make the panel watertight and stiffer\n- large windows are divided into panels held up by iron [[9]]\n# Painting\n- details are painted with a mixture of ground glass and metal oxide\n- the paint is fixed permanently by heating it in a [[10]]"
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "cames"
+          ],
+          "explanation": "Paragraph C says the pieces 'were held together by strips of lead called cames', shaped like the letter H. 'Joined' paraphrases 'held together', and 'known as' paraphrases 'called'.",
+          "evidence": "The finished pieces were held together by strips of lead called cames"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "putty"
+          ],
+          "explanation": "In paragraph C, a thick putty is 'pushed beneath the lead to keep out water and stiffen the panel'. 'Pressed under' matches 'pushed beneath', and 'watertight' matches 'keep out water'. Solder is used at the joints, not under the lead, so it does not fit.",
+          "evidence": "a thick putty was then pushed beneath the lead to keep out water and stiffen the panel"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "bars"
+          ],
+          "explanation": "The end of paragraph C says each panel is 'supported by iron bars fixed into the stonework'. 'Held up' paraphrases 'supported', so the missing word is 'bars'.",
+          "evidence": "each supported by iron bars fixed into the stonework"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "kiln"
+          ],
+          "explanation": "Paragraph D says the paint 'was fired in a kiln, where it fused permanently with the surface'. Firing means heating, so the answer is 'kiln'.",
+          "evidence": "the paint was fired in a kiln, where it fused permanently with the surface of the glass"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "short-answer",
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "What name is given to the external structures that took over part of the load of Gothic roofs?",
+          "answer": [
+            "flying buttresses",
+            "buttresses"
+          ],
+          "explanation": "Paragraph E says Gothic builders 'used flying buttresses, stone supports built outside the walls, to carry much of that weight'. 'External' paraphrases 'outside the walls' and 'load' paraphrases 'weight'. Pointed arches and ribbed vaults directed weight onto columns, so they are not the answer.",
+          "evidence": "Gothic builders used flying buttresses, stone supports built outside the walls, to carry much of that weight"
+        },
+        {
+          "n": 12,
+          "prompt": "Which ingredient of much medieval glass makes it less durable than Roman or modern glass?",
+          "answer": [
+            "potash"
+          ],
+          "explanation": "Paragraph H says much medieval glass 'was made with potash', obtained from burnt wood or bracken, and that it is 'far less durable than Roman or modern glass'. The ash is only the source of the potash, so the ingredient itself is potash.",
+          "evidence": "Much medieval glass was made with potash, obtained from the ash of burnt wood or bracken"
+        },
+        {
+          "n": 13,
+          "prompt": "In protective glazing, what separates the new outer pane from the old glass?",
+          "answer": [
+            "air gap",
+            "gap"
+          ],
+          "explanation": "Paragraph H explains that the historic panels are moved inwards from the modern sheet, 'leaving an air gap through which air can circulate'. This space is what keeps the new pane and the original glass apart, and it keeps the original dry.",
+          "evidence": "leaving an air gap through which air can circulate"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "glazier",
+      "meaning": "a person whose job is to cut glass and fit it into windows"
+    },
+    {
+      "term": "soldered",
+      "meaning": "joined using a soft metal that is melted and then left to harden"
+    },
+    {
+      "term": "bracken",
+      "meaning": "a large fern that grows on hills and in woods"
+    }
+  ]
+}

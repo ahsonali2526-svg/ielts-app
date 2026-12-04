@@ -1,0 +1,281 @@
+{
+  "kind": "reading",
+  "id": "gt-t07-s2",
+  "module": "general",
+  "test": 7,
+  "part": 2,
+  "title": "A probation period guide and a shift-swap procedure",
+  "blurb": "Find out how new staff at a leisure company are assessed in their first months, then follow the rules for swapping a shift with a colleague.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Brightwater Leisure: Your Probation Period",
+      "format": "policy",
+      "paragraphs": [
+        {
+          "text": "Every new employee at Brightwater Leisure, whether full-time or part-time, begins with a probation period. It gives you the chance to find out whether the job suits you, and gives us the chance to see how you settle in."
+        },
+        {
+          "style": "heading",
+          "text": "How long it lasts"
+        },
+        {
+          "text": "The standard probation period is six months, reduced to three months for staff on contracts of less than a year. Time spent on sick leave during probation will normally be added to the end of the period, so that your manager has the full time to assess your work."
+        },
+        {
+          "style": "heading",
+          "text": "Reviews"
+        },
+        {
+          "text": "You will have a review with your line manager at the end of your first month, at the halfway point and shortly before the period ends. Before each review, you will be asked to fill in a short self-assessment form. Your manager will consider your attendance, how well you work with colleagues and customers, and whether you have completed your required training."
+        },
+        {
+          "style": "heading",
+          "text": "Training"
+        },
+        {
+          "text": "All new staff must complete our online health and safety course within their first two weeks. Staff in pool-based roles must also hold a valid lifeguard qualification. If yours runs out during probation, you will not be able to return to poolside duties until it has been renewed."
+        },
+        {
+          "style": "heading",
+          "text": "Holidays"
+        },
+        {
+          "text": "You start building up paid holiday from your first day, but you may not normally take more than five days of it before your probation ends. Requests for a longer break, for example to attend a family wedding abroad, may be approved at your manager's discretion."
+        },
+        {
+          "style": "heading",
+          "text": "The outcome"
+        },
+        {
+          "text": "At your final review, your manager will do one of three things: confirm your appointment, extend your probation by up to three months, or end your employment. An extension can only be given once. You will receive the outcome in writing within five working days of the review."
+        },
+        {
+          "style": "note",
+          "text": "During probation, either side may end the employment by giving one week's notice. Once your appointment is confirmed, the notice period rises to one month."
+        }
+      ]
+    },
+    {
+      "title": "Swapping Shifts: Guidance for Staff",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "text": "Plans change, and we understand that you will sometimes be unable to work a shift on your rota. In many cases you can swap it with a colleague rather than use your holiday. Please follow the guidance below."
+        },
+        {
+          "style": "heading",
+          "text": "Who you can swap with"
+        },
+        {
+          "text": "You may only swap with a colleague who does the same job at the same site and holds the same qualifications as you. A lifeguard, for example, can only swap with another lifeguard who is qualified to supervise the same pool. Staff who are still on probation may swap no more than two shifts a month."
+        },
+        {
+          "style": "heading",
+          "text": "How to request a swap"
+        },
+        {
+          "style": "bullet",
+          "text": "Agree the swap with your colleague first. Please do not ask your manager to find someone for you."
+        },
+        {
+          "style": "bullet",
+          "text": "Both of you must then confirm the request in the StaffHub app at least 48 hours before the earlier of the two shifts."
+        },
+        {
+          "style": "bullet",
+          "text": "The duty manager will approve or turn down the request within 24 hours. Until it has been approved, you must both work your original shifts."
+        },
+        {
+          "style": "heading",
+          "text": "Things to check"
+        },
+        {
+          "text": "A swap must not leave either of you working more than six days in a row, or with less than eleven hours' rest between two shifts. StaffHub will warn you if a swap breaks these rules, but it is your responsibility to check."
+        },
+        {
+          "text": "Swaps are not normally allowed on public holidays or during the school summer holidays, when staffing levels are planned months in advance."
+        },
+        {
+          "style": "heading",
+          "text": "Emergencies"
+        },
+        {
+          "text": "If something unexpected happens on the day and you cannot come in, do not try to arrange a swap. Phone the duty manager on your site's main number as early as possible, and always before your shift is due to start."
+        },
+        {
+          "style": "note",
+          "text": "Please note that frequent last-minute swap requests may be discussed at your probation or annual review."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Look at the first text, the guide to the probation period. Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "An employee who is off sick during probation may find that the period lasts longer.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Under 'How long it lasts', sick leave 'will normally be added to the end of the period'. Adding time to the end makes the probation longer, so the statement agrees with the text.",
+          "evidence": "Time spent on sick leave during probation will normally be added to the end of the period"
+        },
+        {
+          "n": 2,
+          "prompt": "New employees complete a self-assessment form after each review.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The 'Reviews' section says the form is filled in 'Before each review', not after it. The statement gets the timing the wrong way round, so it is FALSE.",
+          "evidence": "Before each review, you will be asked to fill in a short self-assessment form."
+        },
+        {
+          "n": 3,
+          "prompt": "Staff who fail the online health and safety course are allowed to take it again.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The 'Training' section says the course must be completed within the first two weeks, but it says nothing about failing it or taking it a second time. The only thing that is renewed in that section is the lifeguard qualification."
+        },
+        {
+          "n": 4,
+          "prompt": "A manager can allow a new employee to take more than five days' holiday during probation.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Staff may not 'normally' take more than five days, but 'Requests for a longer break ... may be approved at your manager's discretion.' So a manager can allow it, as the statement says.",
+          "evidence": "Requests for a longer break, for example to attend a family wedding abroad, may be approved at your manager's discretion."
+        },
+        {
+          "n": 5,
+          "prompt": "A probation period may be extended more than once.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "'The outcome' section says 'An extension can only be given once.' The statement says the opposite. Note that 'up to three months' is the length of the extension, not the number of times it can happen.",
+          "evidence": "An extension can only be given once."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Look at the second text, the guidance on swapping shifts. Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "What does the guidance say about staff who are still on probation?",
+          "choices": [
+            "They are not allowed to swap shifts.",
+            "They may only swap with colleagues who have finished probation.",
+            "They must ask their manager to find a colleague to swap with.",
+            "They are limited in how many shifts they can swap each month."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "The text says staff on probation 'may swap no more than two shifts a month', which is a limit, not a ban, so A is wrong. Nothing is said about who they swap with (B), and everyone is told not to ask the manager to find someone (C).",
+          "evidence": "Staff who are still on probation may swap no more than two shifts a month."
+        },
+        {
+          "n": 7,
+          "prompt": "Once two colleagues have agreed a swap, what happens next?",
+          "choices": [
+            "The colleague who wants the time off sends the request to the duty manager.",
+            "Both colleagues confirm it in an app at least two days before the first shift involved.",
+            "The swap takes effect as soon as it has been entered in StaffHub.",
+            "The duty manager checks whether either of them will work too many days in a row."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The guidance says 'Both of you must then confirm the request in the StaffHub app at least 48 hours before the earlier of the two shifts'; 48 hours is two days. A is wrong because both people confirm it. C is wrong because staff work their original shifts until the request is approved. D is tempting, but the text says checking these limits is 'your responsibility', not the manager's.",
+          "evidence": "Both of you must then confirm the request in the StaffHub app at least 48 hours before the earlier of the two shifts."
+        },
+        {
+          "n": 8,
+          "prompt": "What does the guidance say about staff who often ask to swap shifts at the last minute?",
+          "choices": [
+            "Their requests will be turned down automatically by StaffHub.",
+            "They will have to work their original shifts for the rest of the month.",
+            "This may be talked about when their work is reviewed.",
+            "They will be required to phone the duty manager instead."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The note at the end says 'frequent last-minute swap requests may be discussed at your probation or annual review'; 'talked about' paraphrases 'discussed'. StaffHub only warns staff when a swap breaks the rest rules (A), and phoning the duty manager (D) is what to do in an emergency, not a result of frequent requests. B is not mentioned.",
+          "evidence": "Please note that frequent last-minute swap requests may be discussed at your probation or annual review."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the second text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Shift swaps: points to remember",
+        "text": "# Choosing a colleague\n- must have the same job, site and [[9]]\n# Limits\n- no more than [[10]] consecutive working days\n- a minimum rest of [[11]] hours between shifts\n- swaps not usually permitted on public holidays or in the school [[12]]\n# Emergencies on the day\n- do not arrange a swap: phone the [[13]] before the shift begins"
+      },
+      "items": [
+        {
+          "n": 9,
+          "answer": [
+            "qualifications"
+          ],
+          "explanation": "The guidance says you may only swap with someone who 'does the same job at the same site and holds the same qualifications as you'. 'Job' and 'site' are already in the notes, so the missing word is 'qualifications'.",
+          "evidence": "holds the same qualifications as you"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "six",
+            "6"
+          ],
+          "explanation": "A swap 'must not leave either of you working more than six days in a row'. 'Consecutive' paraphrases 'in a row'. Do not write 'two', which is the monthly swap limit for staff on probation.",
+          "evidence": "A swap must not leave either of you working more than six days in a row"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "eleven",
+            "11"
+          ],
+          "explanation": "Staff must not end up 'with less than eleven hours' rest between two shifts', so eleven hours is the minimum. The figures 24 and 48 in the guidance are about approving and submitting requests.",
+          "evidence": "or with less than eleven hours' rest between two shifts"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "summer holidays",
+            "summer holiday"
+          ],
+          "explanation": "Swaps are not normally allowed 'on public holidays or during the school summer holidays'. The notes already give 'school', so the gap needs 'summer holidays', which fits the two-word limit.",
+          "evidence": "Swaps are not normally allowed on public holidays or during the school summer holidays"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "duty manager"
+          ],
+          "explanation": "In an emergency you should 'Phone the duty manager on your site's main number', and always before your shift starts. 'Line manager' appears only in the probation guide, so it is not the answer here.",
+          "evidence": "Phone the duty manager on your site's main number as early as possible, and always before your shift is due to start."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "probation period",
+      "meaning": "A fixed time at the start of a job when the employer checks that a new employee is suitable for it."
+    }
+  ]
+}

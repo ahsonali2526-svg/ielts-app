@@ -1,0 +1,254 @@
+{
+  "kind": "reading",
+  "id": "gt-t05-s1",
+  "module": "general",
+  "test": 5,
+  "part": 1,
+  "title": "Outdoor activities and a repair café",
+  "blurb": "Compare six adverts for outdoor clubs and activities, then find the practical details in a leaflet about a monthly repair café.",
+  "topic": "lifestyle",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Get Outdoors in Brackley Vale: Six Local Activities",
+      "format": "advert",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Kestrel Lake Paddleboarding. Try stand-up paddleboarding on the sheltered north shore of Kestrel Lake. Our 90-minute taster sessions cost £28, and the price includes the hire of a board, paddle and wetsuit. For safety reasons, everyone taking part must be able to swim at least 50 metres. Sessions run from May to September and are called off if the wind is too strong, in which case you will be offered another date. Book online at least 24 hours ahead."
+        },
+        {
+          "label": "B",
+          "text": "Brackley Vale Orienteering Club. Find your way around a course of checkpoints using a detailed map and a compass. Our Sunday events are held in a different park or wood each month and suit everyone from gentle walkers to serious runners. First-timers can borrow a compass free of charge. Entry is £5 for adults and £2 for under-18s. There is no need to book: just turn up at the start between 10:00 and 11:00 am."
+        },
+        {
+          "label": "C",
+          "text": "Walking Football for the Over-50s. This is a slower version of the game in which running is not allowed and the ball must stay below head height. It is ideal for anyone returning to exercise after a long break or living with stiff joints. We play on Tuesday and Thursday mornings from 10:30 to 11:30 at Millfield Sports Ground. From November to February we move into the sports hall next door, so games go ahead whatever the weather. Sessions cost £3."
+        },
+        {
+          "label": "D",
+          "text": "Sunrise Yoga in Linden Park. Start your day with a gentle hour of yoga on the lawn beside the bandstand, every weekday at 6:30 am from June to August. Bring your own mat and a bottle of water. If it rains, the class moves under the bandstand roof, which has room for only 15 people, so arrive in good time. Classes are free, but any donations go to the park's tree-planting fund."
+        },
+        {
+          "label": "E",
+          "text": "Greenway Cycle Rides. Join our led rides of 15 to 25 miles along quiet lanes and old railway paths, every second Saturday. Riders need a bicycle in good working order and must wear a helmet; electric bikes are welcome. If you do not have a bike, Greenway Cycles on Station Road hires them out for £15 a day, with 20% off for members of the ride group. Membership costs £10 a year, and your first ride is free."
+        },
+        {
+          "label": "F",
+          "text": "Halden Marshes Bird Walks. Join one of our experienced volunteers for a two-hour guided walk around Halden Marshes nature reserve on the first Sunday of each month. Binoculars can be hired from the visitor centre for £2. Adults pay £4, and children under 16 go free. Walks are limited to 12 people, so please phone the visitor centre to reserve a place. We are sorry, but dogs cannot be brought onto the reserve, as they disturb nesting birds."
+        }
+      ]
+    },
+    {
+      "title": "Brackley Vale Repair Café: Your Questions Answered",
+      "format": "leaflet",
+      "paragraphs": [
+        {
+          "label": "G",
+          "text": "What is a repair café? Once a month, local volunteers with practical skills give up their time to help people fix broken household items. Rather than throwing away a lamp with a faulty switch or a coat with a broken zip, you can bring it along, sit beside a volunteer and learn how to mend it yourself. Since we opened in 2019, we have kept more than 3,000 items out of the bin."
+        },
+        {
+          "label": "H",
+          "text": "When and where do you meet? On the last Saturday of every month, from 10:00 am to 1:00 pm, in the hall of St Anne's Primary School on Orchard Road. The last items are accepted at 12:15 pm, as most repairs take at least 30 minutes. In December we meet on the second Saturday instead."
+        },
+        {
+          "label": "I",
+          "text": "What can I bring? Small electrical items, clothes and other textiles, bicycles, toys, jewellery and wooden furniture that is light enough to carry. We cannot accept anything with a petrol engine, or microwave ovens because of the high voltages inside them. Please bring just one item per visit so that everyone gets a turn. If there is time at the end of the session, you may join the queue again with a second item."
+        },
+        {
+          "label": "J",
+          "text": "Does it cost anything? Repairs are free, although we welcome donations towards the cost of hiring the hall. If a new part is needed, the volunteer will tell you exactly what to buy, and you are welcome to come back the following month to finish the job. We keep a small stock of common parts, such as fuses and buttons, which we sell at the price we paid for them."
+        },
+        {
+          "label": "K",
+          "text": "Can you guarantee the repair? Our volunteers are skilled amateurs rather than professional repairers. They will always do their best, but we cannot promise that every repair will succeed or last. Before any work begins, you will be asked to sign a form to show that you understand this. All electrical items are tested for safety once the repair is complete."
+        },
+        {
+          "label": "L",
+          "text": "How can I get involved? We are always looking for volunteers who can sew, solder or sharpen tools, as well as helpers to make tea and greet visitors. You do not need any formal qualifications, but anyone repairing electrical items must first attend a two-hour safety session."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "Look at the six advertisements, A-F, in the first text. Which advertisement mentions the following information? Write the correct letter, A-F. You may use any letter more than once.",
+      "optionsTitle": "Advertisements",
+      "allowReuse": true,
+      "options": [
+        {
+          "key": "A",
+          "text": "Kestrel Lake Paddleboarding"
+        },
+        {
+          "key": "B",
+          "text": "Brackley Vale Orienteering Club"
+        },
+        {
+          "key": "C",
+          "text": "Walking Football for the Over-50s"
+        },
+        {
+          "key": "D",
+          "text": "Sunrise Yoga in Linden Park"
+        },
+        {
+          "key": "E",
+          "text": "Greenway Cycle Rides"
+        },
+        {
+          "key": "F",
+          "text": "Halden Marshes Bird Walks"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "The activity takes place indoors during part of the year.",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Advert C says that 'From November to February we move into the sports hall next door', so the games are played indoors for those four months. Advert D is tempting because the yoga class moves 'under the bandstand roof' when it rains, but a roof in a park is not indoors, and it only happens on rainy days, not for a part of the year.",
+          "evidence": "From November to February we move into the sports hall next door, so games go ahead whatever the weather."
+        },
+        {
+          "n": 2,
+          "prompt": "Some animals are kept away in order to protect wildlife.",
+          "answer": [
+            "F"
+          ],
+          "explanation": "Advert F says 'dogs cannot be brought onto the reserve, as they disturb nesting birds'. Keeping dogs away paraphrases 'cannot be brought', and protecting wildlife paraphrases not disturbing nesting birds. No other advert mentions animals being kept away.",
+          "evidence": "dogs cannot be brought onto the reserve, as they disturb nesting birds."
+        },
+        {
+          "n": 3,
+          "prompt": "Anyone who lacks a particular ability will be unable to take part.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "In advert A, 'everyone taking part must be able to swim at least 50 metres', so people who cannot swim that far are excluded. Advert E also sets conditions, but they are about equipment (a bicycle 'in good working order' and a helmet), not the rider's ability, and advert C is aimed at an age group but does not shut anyone out for lacking a skill.",
+          "evidence": "everyone taking part must be able to swim at least 50 metres."
+        },
+        {
+          "n": 4,
+          "prompt": "The venue changes from one month to the next.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "The orienteering events in advert B 'are held in a different park or wood each month'. The cycle rides in advert E follow lanes and railway paths, but the advert does not say the route or meeting place changes, and the bird walks in F always take place at the same nature reserve.",
+          "evidence": "Our Sunday events are held in a different park or wood each month"
+        },
+        {
+          "n": 5,
+          "prompt": "Members of the group pay less when they hire equipment.",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Advert E says the bike shop hires out bikes 'for £15 a day, with 20% off for members of the ride group'; '20% off' means they pay less. Binoculars can also be hired in advert F, but for a fixed £2 with no reduction for anyone, and in advert A the hire is simply part of the session price.",
+          "evidence": "hires them out for £15 a day, with 20% off for members of the ride group."
+        },
+        {
+          "n": 6,
+          "prompt": "Participants can choose to contribute to a scheme that will benefit the local environment.",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The yoga classes in advert D are free, 'but any donations go to the park's tree-planting fund'. 'Choose to contribute' paraphrases making a donation, and planting trees in the park benefits the local environment. Advert F takes place on a nature reserve and charges adults £4, but that is a fixed fee, and the advert never says what the money is used for.",
+          "evidence": "Classes are free, but any donations go to the park's tree-planting fund."
+        },
+        {
+          "n": 7,
+          "prompt": "Newcomers can borrow a piece of equipment without paying.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Advert B says 'First-timers can borrow a compass free of charge'; 'newcomers' paraphrases 'first-timers'. In advert A the board, paddle and wetsuit are included in the £28 price, so they are paid for, and in advert F binoculars cost £2 to hire.",
+          "evidence": "First-timers can borrow a compass free of charge"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Look at the second text, the leaflet about the Brackley Vale Repair Café. Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "Visitors are shown how to carry out the repair on their own item.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph G says you can 'sit beside a volunteer and learn how to mend it yourself'. Being shown how to carry out the repair paraphrases learning how to mend the item yourself, so the statement agrees with the leaflet.",
+          "evidence": "sit beside a volunteer and learn how to mend it yourself."
+        },
+        {
+          "n": 9,
+          "prompt": "The café is always held on the same Saturday of the month.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The café normally meets 'On the last Saturday of every month', but paragraph H adds that 'In December we meet on the second Saturday instead'. So the day is not always the same, and the statement contradicts the leaflet.",
+          "evidence": "In December we meet on the second Saturday instead."
+        },
+        {
+          "n": 10,
+          "prompt": "Most of the items that people bring to the café are electrical.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph I lists the kinds of things you can bring, and electrical items are the first on the list, but the leaflet never says which kind of item is brought most often. The figure of 3,000 items in paragraph G is a total and is not broken down by type, so there is no information on this."
+        },
+        {
+          "n": 11,
+          "prompt": "Replacement parts are always supplied free of charge.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The repairs themselves are free, but paragraph J says that visitors may have to buy a new part, and that the café's own stock of parts is sold 'at the price we paid for them'. So parts are not free, and the statement contradicts the leaflet.",
+          "evidence": "We keep a small stock of common parts, such as fuses and buttons, which we sell at the price we paid for them."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "note-completion",
+      "instructions": "Complete the notes below, using information from the second text. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Repair café: points to remember",
+        "text": "# Arriving\n- Last items accepted at 12:15 pm, since a typical repair needs a minimum of [[12]]\n# Before the repair\n- Repairs may not work, so every visitor has to sign a [[13]]\n# Volunteering\n- No qualifications needed, but volunteers who fix electrical items must go to a [[14]] lasting two hours"
+      },
+      "items": [
+        {
+          "n": 12,
+          "answer": [
+            "30 minutes",
+            "thirty minutes",
+            "30 mins"
+          ],
+          "explanation": "Paragraph H explains that the last items are accepted at 12:15 pm 'as most repairs take at least 30 minutes'. 'A minimum of' paraphrases 'at least'. Do not write 1:00 pm, which is when the café closes.",
+          "evidence": "The last items are accepted at 12:15 pm, as most repairs take at least 30 minutes."
+        },
+        {
+          "n": 13,
+          "answer": [
+            "form"
+          ],
+          "explanation": "Paragraph K says 'you will be asked to sign a form to show that you understand this', meaning that a repair might not succeed or last. The article 'a' is already in the notes, so the answer is just 'form'.",
+          "evidence": "Before any work begins, you will be asked to sign a form to show that you understand this."
+        },
+        {
+          "n": 14,
+          "answer": [
+            "safety session"
+          ],
+          "explanation": "Paragraph L says anyone repairing electrical items 'must first attend a two-hour safety session'. 'Go to' paraphrases 'attend', and 'lasting two hours' replaces 'two-hour', so the gap needs only 'safety session'. The electrical safety test in paragraph K is done on repaired items, not by volunteers.",
+          "evidence": "anyone repairing electrical items must first attend a two-hour safety session."
+        }
+      ]
+    }
+  ]
+}

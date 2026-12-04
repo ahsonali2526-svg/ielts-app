@@ -1,0 +1,252 @@
+{
+  "kind": "reading",
+  "id": "ac-t10-p3",
+  "module": "academic",
+  "test": 10,
+  "part": 3,
+  "title": "In Defence of Small Talk",
+  "blurb": "Remarks about the weather are often dismissed as empty. One writer argues that they do far more work than we think.",
+  "topic": "communication",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "In Defence of Small Talk",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Few social habits are mocked as freely as small talk. Surveys of office workers regularly place it near the top of the list of things people say they dread, and a steady stream of self-help books urges readers to skip the remarks about traffic and weekend plans and move directly to 'meaningful' conversation. The assumption behind this advice is that talk is valuable in proportion to the information or insight it contains, and that by this standard a comment on the weather is close to worthless. I want to suggest that the assumption is mistaken, and that the contempt for small talk rests on a misunderstanding of what it is for."
+        },
+        {
+          "label": "B",
+          "text": "The anthropologist Bronisław Malinowski offered a better account a century ago. In 1923 he introduced the term 'phatic communion' to describe speech whose purpose is not to pass on ideas but to create and maintain a social bond. When a neighbour observes that it is cold this morning, nobody learns anything about the temperature. What is actually communicated is something closer to this: I have noticed you, I am willing to talk, and I mean you no harm. Judging such an exchange by its factual content is rather like judging a handshake by how much it weighs. The measure is simply the wrong one."
+        },
+        {
+          "label": "C",
+          "text": "There is also some evidence that small talk does more for us than we expect. In one widely reported experiment, train commuters were asked either to start a conversation with a stranger or to keep to themselves for the journey. Most participants predicted that talking would be awkward and that strangers would be unwilling to respond. In fact, those who talked reported noticeably more pleasant journeys than those who stayed silent. I would not want to rest too much on a single study: participants in research of this kind are often drawn from a single city, and the outcomes are people's own reports of their mood. But the finding fits a wider pattern in which we consistently underestimate how willing others are to engage with us."
+        },
+        {
+          "label": "D",
+          "text": "The workplace offers a clearer illustration. The brief exchanges that happen while people wait for a meeting to start or for the kettle to boil seem to have no purpose, yet they gradually build up a kind of credit between colleagues. When a disagreement later arises over a budget or a deadline, it is far easier to raise it with someone you have chatted to about their children or their garden than with a near stranger. Since the spread of remote working, many organisations have tried to recreate these moments by scheduling 'virtual coffee' sessions. These are better than nothing, but I suspect they recover only a fraction of what was lost, because much of the value of small talk lies in its being unplanned. An appointment to be casual is, almost by definition, something less than casual."
+        },
+        {
+          "label": "E",
+          "text": "The most serious objection to small talk is not that it is empty but that it can exclude. Its rules are rarely stated, and those who have not absorbed them, such as newcomers to a country, people working in a second language or those who simply find unstructured social situations tiring, may experience it less as a bridge than as a test. This criticism deserves to be taken seriously. Yet it seems to me an argument for making the conventions more visible, not for abandoning them. The people most disadvantaged by unwritten rules are seldom helped when everyone else stops following those rules in private while continuing to judge others by them."
+        },
+        {
+          "label": "F",
+          "text": "Those conventions differ widely from place to place, which itself tells us something. In some cultures, a silence between acquaintances is perfectly comfortable; in others, it suggests coldness or even hostility. A question about someone's salary may be routine in one country and shocking in another. Such variation shows that small talk is not an innate gift that some people possess and others lack, but a learned skill, shaped by the community in which it is practised. Skills of that kind can be explained and taught, and some language courses have begun to do exactly that."
+        },
+        {
+          "label": "G",
+          "text": "More recently, a rival movement has argued that we should replace small talk with 'deep talk'. Studies have found that strangers who were asked to discuss fairly personal questions with one another enjoyed the conversation far more than they had expected. I do not doubt the result, but I draw a different conclusion from it. Deep conversation generally depends on a degree of trust, and trust is precisely what small talk is good at building. The two are better understood as stages of a single process than as rivals. Leaping straight to intimate questions with someone you have only just met can feel less like warmth than like intrusion."
+        },
+        {
+          "label": "H",
+          "text": "None of this means that small talk is always harmless. It can be used to fill a silence that ought to be filled with something harder, as when a manager chats pleasantly about holidays to avoid delivering bad news. But its occasional misuse is no reason to dismiss it. The next time a stranger at a bus stop remarks on the rain, they are not wasting your time. They are offering a small and rather generous signal that the world contains people prepared to acknowledge one another, and that is worth more than its words suggest."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why does the writer refer to self-help books in paragraph A?",
+          "choices": [
+            "to recommend a better way of starting a conversation",
+            "to illustrate a popular view that the writer then disputes",
+            "to explain why office workers find small talk stressful",
+            "to suggest that meaningful conversation is overvalued"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "In paragraph A the writer describes self-help books urging readers to move to 'meaningful' conversation, explains the assumption behind this advice, and then says 'I want to suggest that the assumption is mistaken'. So the books illustrate a common view that the writer goes on to challenge. Option D goes too far: the writer questions contempt for small talk but never says meaningful conversation is overrated.",
+          "evidence": "I want to suggest that the assumption is mistaken"
+        },
+        {
+          "n": 2,
+          "prompt": "What does the writer say about the experiment with train commuters?",
+          "choices": [
+            "Many of the commuters were unwilling to take part in it.",
+            "It showed that most strangers would rather not be disturbed.",
+            "Its conclusions should be treated with some caution.",
+            "It was the first study to measure travellers' moods."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "After describing the experiment with train commuters, the writer says 'I would not want to rest too much on a single study', pointing out that samples are small and results are self-reported. That is a call for caution, option C. Option B is the opposite of the finding, since those who talked had more pleasant journeys, and options A and D are not mentioned.",
+          "evidence": "I would not want to rest too much on a single study"
+        },
+        {
+          "n": 3,
+          "prompt": "What is the writer's opinion of 'virtual coffee' sessions?",
+          "choices": [
+            "They cannot fully replace conversations that happen by chance.",
+            "They are popular with most people who work from home.",
+            "They waste time that could be spent on real work.",
+            "They are most effective when they are kept short."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph D says scheduled 'virtual coffee' sessions 'are better than nothing' but 'recover only a fraction of what was lost, because much of the value of small talk lies in its being unplanned'. Option A matches this. Option C is the trap: 'better than nothing' means the writer does not think they are worthless.",
+          "evidence": "much of the value of small talk lies in its being unplanned"
+        },
+        {
+          "n": 4,
+          "prompt": "How does the writer respond to the research on 'deep talk'?",
+          "choices": [
+            "by questioning whether the reported findings are really accurate",
+            "by suggesting that deep conversations are rarely as enjoyable as claimed",
+            "by claiming that such studies are seldom carried out with enough care",
+            "by arguing that deep talk tends to depend on trust built through small talk"
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "In paragraph G the writer accepts the 'deep talk' findings ('I do not doubt the result') but argues that 'Deep conversation generally depends on a degree of trust, and trust is precisely what small talk is good at building.' Option D paraphrases this: 'tends to depend on' matches 'generally depends on'. Option A is wrong because the writer explicitly does not doubt the findings, and option B contradicts the report that people enjoyed these conversations far more than expected.",
+          "evidence": "Deep conversation generally depends on a degree of trust, and trust is precisely what small talk is good at building"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 5,
+          "prompt": "It is a mistake to judge small talk by the amount of information it conveys.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "In paragraph B the writer says that 'Judging such an exchange by its factual content is rather like judging a handshake by how much it weighs. The measure is simply the wrong one.' 'The amount of information it conveys' paraphrases 'its factual content', and calling the measure 'the wrong one' means it is a mistake to use it.",
+          "evidence": "Judging such an exchange by its factual content is rather like judging a handshake by how much it weighs. The measure is simply the wrong one."
+        },
+        {
+          "n": 6,
+          "prompt": "Malinowski's idea attracted little interest when he first proposed it.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B tells us that Malinowski introduced the term 'phatic communion' in 1923 and that the writer thinks his account is 'better', but there is no information about how the idea was received when it first appeared. The answer is NOT GIVEN."
+        },
+        {
+          "n": 7,
+          "prompt": "The claim that small talk excludes some people should be dismissed.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph E the writer describes the claim that small talk can exclude people as 'The most serious objection' and says 'This criticism deserves to be taken seriously.' The statement that it should be dismissed contradicts this. The writer disagrees with the conclusion drawn from the criticism (abandoning small talk), not with the criticism itself.",
+          "evidence": "This criticism deserves to be taken seriously."
+        },
+        {
+          "n": 8,
+          "prompt": "Some people are born with a natural talent for small talk that others lack.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "Paragraph F says that 'small talk is not an innate gift that some people possess and others lack, but a learned skill'. The statement says the opposite: that some people are simply born with the ability. 'Naturally' paraphrases 'innate'.",
+          "evidence": "small talk is not an innate gift that some people possess and others lack, but a learned skill"
+        },
+        {
+          "n": 9,
+          "prompt": "Language courses that teach small talk have proved highly successful.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F says that 'some language courses have begun to do exactly that', meaning teach small talk, but the writer says nothing about whether these courses work. Do not confuse 'have begun to' with 'have been shown to succeed': the answer is NOT GIVEN."
+        },
+        {
+          "n": 10,
+          "prompt": "Small talk is sometimes used as a way of avoiding a difficult subject.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph H says small talk 'can be used to fill a silence that ought to be filled with something harder', with the example of a manager chatting about holidays 'to avoid delivering bad news'. 'A difficult subject' paraphrases 'something harder' and 'bad news'.",
+          "evidence": "It can be used to fill a silence that ought to be filled with something harder"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching-sentence-endings",
+      "instructions": "Complete each sentence with the correct ending, A-G, below.",
+      "options": [
+        {
+          "key": "A",
+          "text": "names a kind of speech whose function is social rather than informative."
+        },
+        {
+          "key": "B",
+          "text": "names a habit that Malinowski regarded as largely pointless."
+        },
+        {
+          "key": "C",
+          "text": "make it easier to raise disagreements with one another."
+        },
+        {
+          "key": "D",
+          "text": "can be fully reproduced through scheduled online sessions."
+        },
+        {
+          "key": "E",
+          "text": "would benefit people who currently find them hard to follow."
+        },
+        {
+          "key": "F",
+          "text": "may seem intrusive rather than friendly."
+        },
+        {
+          "key": "G",
+          "text": "is the most reliable way of gaining that person's trust."
+        }
+      ],
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Malinowski's term 'phatic communion'",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph B says Malinowski used the term 'to describe speech whose purpose is not to pass on ideas but to create and maintain a social bond'. In ending A, 'social' matches 'create and maintain a social bond' and 'rather than informative' matches 'not to pass on ideas'. Ending B is wrong: the writer says Malinowski 'offered a better account' of small talk, not that he thought it pointless.",
+          "evidence": "to describe speech whose purpose is not to pass on ideas but to create and maintain a social bond"
+        },
+        {
+          "n": 12,
+          "prompt": "Over time, casual exchanges between colleagues",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph D says that brief exchanges 'gradually build up a kind of credit between colleagues', so that when a disagreement arises later 'it is far easier to raise'. 'Over time' paraphrases 'gradually'. Ending D is the trap: the writer says scheduled 'virtual coffee' sessions 'recover only a fraction of what was lost', so they do not fully reproduce these exchanges.",
+          "evidence": "When a disagreement later arises over a budget or a deadline, it is far easier to raise it with someone you have chatted to"
+        },
+        {
+          "n": 13,
+          "prompt": "Spelling out the unwritten rules of small talk",
+          "answer": [
+            "E"
+          ],
+          "explanation": "In paragraph E the writer accepts that the unstated rules of small talk can exclude newcomers and second-language speakers, but calls this 'an argument for making the conventions more visible, not for abandoning them'. 'Spelling out the unwritten rules' paraphrases 'making the conventions more visible', and 'people who currently find them hard to follow' refers to 'those who have not absorbed them'. The writer never suggests that the rules make small talk unnecessary.",
+          "evidence": "it seems to me an argument for making the conventions more visible, not for abandoning them"
+        },
+        {
+          "n": 14,
+          "prompt": "Asking a new acquaintance about intimate matters straight away",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The last sentence of paragraph G says that leaping straight to intimate questions with a new acquaintance 'can feel less like warmth than like intrusion'. 'May seem' paraphrases 'can feel', and 'friendly' matches 'warmth'. Ending G is the opposite of the writer's point: trust is built by small talk first, not by personal questions.",
+          "evidence": "Leaping straight to intimate questions with someone you have only just met can feel less like warmth than like intrusion"
+        }
+      ]
+    }
+  ]
+}

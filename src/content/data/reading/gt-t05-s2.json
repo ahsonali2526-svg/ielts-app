@@ -1,0 +1,260 @@
+{
+  "kind": "reading",
+  "id": "gt-t05-s2",
+  "module": "general",
+  "test": 5,
+  "part": 2,
+  "title": "A travel to work policy and a mentoring programme",
+  "blurb": "Read a company's policy on commuting support and its guide for new managers joining a mentoring programme.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Calderwood Logistics: Travel to Work Policy",
+      "format": "policy",
+      "paragraphs": [
+        {
+          "text": "This policy explains the support available to employees at our Fenbridge distribution site who want to travel to work by public transport, by bicycle or in a shared car. Our aim is to reduce traffic on the roads around the site and to ease pressure on the staff car park, which has fewer spaces than there are employees on a typical day shift."
+        },
+        {
+          "style": "heading",
+          "text": "Season ticket loans"
+        },
+        {
+          "text": "Employees who have completed their three-month probation period may apply for an interest-free loan to buy an annual bus or rail season ticket. The loan is repaid in ten equal monthly deductions from your salary. If you leave the company before the loan has been repaid, the outstanding amount will be deducted from your final salary payment."
+        },
+        {
+          "style": "heading",
+          "text": "Cycle purchase scheme"
+        },
+        {
+          "text": "Permanent employees can buy a bicycle, together with safety equipment such as lights, a lock and a helmet, through one of our approved suppliers, up to a total value of £1,500. The company pays the supplier, and you repay the cost from your salary over twelve months. Applications open twice a year, in March and September."
+        },
+        {
+          "text": "A covered and locked cycle shelter is located next to the staff entrance. Showers and lockers are available in the changing rooms in Building B. Towels are not provided, so please bring your own."
+        },
+        {
+          "style": "heading",
+          "text": "Car sharing"
+        },
+        {
+          "text": "Employees who drive to work with at least one colleague may register as a car-sharing group with the Facilities team. Registered groups receive a permit for one of the twenty reserved spaces closest to the main entrance. These spaces are kept for car sharers until 9:15 am; after that time, they may be used by any member of staff with a valid parking permit."
+        },
+        {
+          "style": "heading",
+          "text": "Parking permits"
+        },
+        {
+          "text": "Because space is limited, employees who live within two miles of the site will not normally be given a parking permit. Exceptions may be made for staff with a medical condition that affects their mobility and for those whose shifts begin before 6:00 am, when local buses are not yet running."
+        },
+        {
+          "style": "note",
+          "text": "Travel during working hours, for example to visit customers, is covered by the separate Business Travel Policy."
+        }
+      ]
+    },
+    {
+      "title": "Calderwood Logistics: Mentoring Programme for New Managers",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "text": "Stepping into a management role for the first time can be challenging. Our mentoring programme gives every newly appointed or newly promoted manager the support of an experienced colleague for their first nine months in the role."
+        },
+        {
+          "style": "heading",
+          "text": "How mentors are matched"
+        },
+        {
+          "text": "Your mentor will always be a manager from a different department, so that you can talk freely with someone who is not involved in your day-to-day work. Before the programme starts, you will complete a questionnaire about your experience and goals, which the Learning and Development team uses to find the most suitable match. If, after your first two meetings, you feel the relationship is not working, you can ask the team for a new mentor. You will not be asked to explain why."
+        },
+        {
+          "style": "heading",
+          "text": "Meetings"
+        },
+        {
+          "text": "You should meet your mentor at least once a month, for between 60 and 90 minutes, during working hours. As the mentee, you are responsible for arranging each meeting and for deciding what you would like to discuss. Your first meeting should take place in person, but later meetings may be held by video call if you work at different sites."
+        },
+        {
+          "style": "heading",
+          "text": "Confidentiality"
+        },
+        {
+          "text": "What you discuss with your mentor is confidential and will not be passed on to your line manager. The only exception is where your mentor believes that someone's health or safety is at risk. Please note that your mentor plays no part in your performance appraisal and is not there to train you in specific tasks; their role is to listen, ask questions and share their own experience."
+        },
+        {
+          "style": "heading",
+          "text": "Keeping a learning log"
+        },
+        {
+          "text": "Throughout the programme, you will keep a learning log in which you record what you have learned and any actions you have agreed to take. At the end of the nine months, you will go through your log with a member of the Learning and Development team at a final review meeting, after which you will receive a certificate of completion."
+        },
+        {
+          "style": "heading",
+          "text": "Becoming a mentor"
+        },
+        {
+          "text": "All of our mentors are volunteers. To be considered, you must have managed a team for at least three years, and you will need to attend a half-day training workshop before you are given your first mentee."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Look at the first text, the Travel to Work Policy. Do the following statements agree with the information given in the text? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Staff can apply for a season ticket loan from their first day with the company.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Only 'Employees who have completed their three-month probation period' may apply for the loan, so new staff have to wait at least three months. The statement contradicts the policy.",
+          "evidence": "Employees who have completed their three-month probation period may apply for an interest-free loan"
+        },
+        {
+          "n": 2,
+          "prompt": "Staff who leave before paying back the whole loan will have the rest taken from their last salary payment.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "The policy says that 'the outstanding amount will be deducted from your final salary payment'. 'The rest' paraphrases 'the outstanding amount', and 'last salary payment' paraphrases 'final salary payment', so the statement agrees with the text.",
+          "evidence": "If you leave the company before the loan has been repaid, the outstanding amount will be deducted from your final salary payment."
+        },
+        {
+          "n": 3,
+          "prompt": "The approved suppliers give Calderwood employees a discount on bicycles.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "The policy says employees buy through 'one of our approved suppliers', that the company pays the supplier and that the cost is repaid over twelve months. It never says whether the suppliers reduce their prices for Calderwood staff, so there is no information on this."
+        },
+        {
+          "n": 4,
+          "prompt": "Towels are supplied for staff who use the showers.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "The policy says 'Towels are not provided, so please bring your own', which is the opposite of the statement. Showers and lockers are provided in Building B, which may make the statement seem likely, but towels are not.",
+          "evidence": "Towels are not provided, so please bring your own."
+        },
+        {
+          "n": 5,
+          "prompt": "Later in the morning, the spaces reserved for car sharers are open to other staff with a permit.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "The reserved spaces are kept for car sharers 'until 9:15 am; after that time, they may be used by any member of staff with a valid parking permit'. So after 9:15 am other permit holders can use them, and the statement agrees with the policy.",
+          "evidence": "after that time, they may be used by any member of staff with a valid parking permit."
+        },
+        {
+          "n": 6,
+          "prompt": "Staff living less than two miles from the site can never get a parking permit.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "These staff 'will not normally be given a parking permit', but the policy then says 'Exceptions may be made', for example for people with a medical condition or very early shifts. 'Never' contradicts this, so the answer is FALSE.",
+          "evidence": "Exceptions may be made for staff with a medical condition that affects their mobility and for those whose shifts begin before 6:00 am"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below, using information from the second text, the guide to the mentoring programme. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "To make open conversation easier, each mentor is chosen from a ____ to the mentee's.",
+          "answer": [
+            "different department"
+          ],
+          "explanation": "The guide says 'Your mentor will always be a manager from a different department, so that you can talk freely with someone who is not involved in your day-to-day work'. 'Make open conversation easier' paraphrases 'talk freely'.",
+          "evidence": "Your mentor will always be a manager from a different department"
+        },
+        {
+          "n": 8,
+          "prompt": "Before the programme begins, new managers describe their background and aims in a ____.",
+          "answer": [
+            "questionnaire"
+          ],
+          "explanation": "New managers 'complete a questionnaire about your experience and goals' before the programme starts. 'Background and aims' paraphrases 'experience and goals', and the team then uses the answers to find a match. Write only 'questionnaire', because the article 'a' is already in the sentence.",
+          "evidence": "you will complete a questionnaire about your experience and goals, which the Learning and Development team uses to find the most suitable match."
+        },
+        {
+          "n": 9,
+          "prompt": "Mentors and mentees who are based in separate locations need only meet face to face once; after that, they can talk by ____.",
+          "answer": [
+            "video call"
+          ],
+          "explanation": "The first meeting 'should take place in person, but later meetings may be held by video call if you work at different sites'. 'Face to face' paraphrases 'in person', and 'separate locations' paraphrases 'different sites'.",
+          "evidence": "later meetings may be held by video call if you work at different sites."
+        },
+        {
+          "n": 10,
+          "prompt": "At the end of the programme, each mentee goes through their ____ with a member of staff.",
+          "answer": [
+            "learning log",
+            "log"
+          ],
+          "explanation": "'At the end of the nine months, you will go through your log with a member of the Learning and Development team'. The full name used in the guide is 'learning log', and 'log' alone is also accepted. The certificate is given after this meeting, so it does not fit the gap.",
+          "evidence": "At the end of the nine months, you will go through your log with a member of the Learning and Development team at a final review meeting"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "What does the guide say about changing to a different mentor?",
+          "choices": [
+            "The mentee must give a reason for the request.",
+            "It is only possible during the first month of the programme.",
+            "The mentee may ask for a change once two meetings have taken place.",
+            "The mentee's current mentor has to agree to the change."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The guide says 'If, after your first two meetings, you feel the relationship is not working, you can ask the team for a new mentor.' Option A is the opposite of 'You will not be asked to explain why', and nothing is said about a time limit or about the mentor's agreement, so B and D are wrong.",
+          "evidence": "If, after your first two meetings, you feel the relationship is not working, you can ask the team for a new mentor."
+        },
+        {
+          "n": 12,
+          "prompt": "In which situation might a mentor pass on what was said in a meeting?",
+          "choices": [
+            "if the mentee's line manager asks for a report",
+            "if the mentor thinks that a person could be in danger",
+            "if the mentee's performance is being appraised",
+            "if the mentee has not kept a learning log"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Discussions are confidential, and 'The only exception is where your mentor believes that someone's health or safety is at risk', which option B paraphrases. Option A is wrong because discussions 'will not be passed on to your line manager', and C is wrong because the mentor 'plays no part in your performance appraisal'.",
+          "evidence": "The only exception is where your mentor believes that someone's health or safety is at risk."
+        },
+        {
+          "n": 13,
+          "prompt": "What must people who want to become mentors do?",
+          "choices": [
+            "complete a short training course",
+            "have been mentored themselves in the past",
+            "have managed staff for at least five years",
+            "work in the same department as their mentee"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Future mentors 'will need to attend a half-day training workshop', and a half-day workshop is a short training course. Option C changes the number: the guide asks for 'at least three years', not five. Option D is the opposite of the rule that mentors come from a different department.",
+          "evidence": "you will need to attend a half-day training workshop before you are given your first mentee."
+        }
+      ]
+    }
+  ]
+}

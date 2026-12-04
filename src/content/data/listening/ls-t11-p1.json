@@ -1,0 +1,279 @@
+{
+  "kind": "listening",
+  "id": "ls-t11-p1",
+  "test": 11,
+  "part": 1,
+  "title": "Signing up for a dog-walking service",
+  "blurb": "A dog owner who has just started a new job phones a local dog-walking company to arrange regular walks for her collie.",
+  "topic": "lifestyle",
+  "scenario": "You will hear a woman phoning a dog-walking company to register her dog for regular walks.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Rhys",
+      "role": "Office assistant at Pawsway Dog Walking",
+      "gender": "male",
+      "accent": "new-zealand"
+    },
+    {
+      "id": "B",
+      "name": "Leila",
+      "role": "Dog owner",
+      "gender": "female",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon, Pawsway Dog Walking, Rhys speaking."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hi. I'm calling because I've just started a new job, and I won't be at home in the middle of the day any more, so I need someone to walk my dog. A woman I met at the park gave me your number. She said you were very reliable."
+    },
+    {
+      "speaker": "A",
+      "text": "That's nice to hear. Well, I can take your details now and get everything set up, if that suits you. It usually takes about ten minutes."
+    },
+    {
+      "speaker": "B",
+      "text": "Perfect. Let's do it now, then I can stop worrying about it."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. I'll start with the dog, and then I'll take your details. So, what's the dog's name?"
+    },
+    {
+      "speaker": "B",
+      "text": "She's called Pepper."
+    },
+    {
+      "speaker": "A",
+      "text": "Pepper, lovely. And what kind of dog is she?"
+    },
+    {
+      "speaker": "B",
+      "text": "She's a border collie, so she's got a huge amount of energy. She really does need a proper run every day, otherwise she starts chewing things."
+    },
+    {
+      "speaker": "A",
+      "text": "Collies are like that. And how old is she?"
+    },
+    {
+      "speaker": "B",
+      "text": "She'll be seven next month, actually. It doesn't seem five minutes since she was a puppy."
+    },
+    {
+      "speaker": "A",
+      "text": "So I'll put six for now, and we can change it after her birthday. We only ask because we tend to keep the older dogs on the shorter routes."
+    },
+    {
+      "speaker": "B",
+      "text": "Believe me, she won't need a shorter route for a long time."
+    },
+    {
+      "speaker": "A",
+      "text": "Ha, I'll make a note of that. Now, is there anything we should know about her behaviour? Some dogs don't get on with other dogs, for example."
+    },
+    {
+      "speaker": "B",
+      "text": "No, she's very sociable with other dogs, and she's fine with children as well. The only real problem is cyclists. If one goes past, she tries to run after them, and she barks like mad. I think somebody clipped her with a wheel when she was young, and she's never forgotten it."
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, that's really useful to know, and it actually helps with my next question. We offer two kinds of walk. There's a solo walk, which is just your dog and one walker, for forty-five minutes. Or there's a group walk, with up to five dogs, and that lasts an hour."
+    },
+    {
+      "speaker": "B",
+      "text": "Hmm. Because of the cyclists, I was thinking a solo walk might be safer."
+    },
+    {
+      "speaker": "A",
+      "text": "A lot of owners think that, but all our group walks go to Ravelston Woods, and cycling isn't allowed in there at all. The solo walks are mostly round the streets and along the river path, and that's busy with cyclists every afternoon."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, I didn't realise. Well, in that case the group walk sounds much better for her. And she'd love the company."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm sure she would. Right, which days would you like us to take her?"
+    },
+    {
+      "speaker": "B",
+      "text": "Mondays, Wednesdays and Thursdays. Oh, sorry, no, not Thursdays. I work from home on Thursdays, so I can take her out myself. Make that Fridays instead."
+    },
+    {
+      "speaker": "A",
+      "text": "No problem. And what sort of time? Some owners have a preference."
+    },
+    {
+      "speaker": "B",
+      "text": "Ideally fairly early, before she gets bored and starts on the sofa cushions."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, the group for your area goes out a bit later than that, I'm afraid. The van leaves our base at 11:45, but you're one of the last pick-ups on that route, so we'd collect Pepper at about 12:30 and have her back home an hour or so later."
+    },
+    {
+      "speaker": "B",
+      "text": "That's fine, actually. It'd break up her day nicely."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Now, the cost. A solo walk is £18, and a group walk is normally £14. But if a dog comes out with us three or more times a week, we take a pound off, so for Pepper it would be £13 a walk."
+    },
+    {
+      "speaker": "B",
+      "text": "That's very reasonable. And how do I pay?"
+    },
+    {
+      "speaker": "A",
+      "text": "We email you an invoice at the end of each month, and you pay by bank transfer. Right, that's Pepper done. Could I have your name, please?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's Leila, L-E-I-L-A, and my surname's Haverty."
+    },
+    {
+      "speaker": "A",
+      "text": "Could you spell the surname for me?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure, it's H-A-V-E-R-T-Y."
+    },
+    {
+      "speaker": "A",
+      "text": "Thanks. And what's your address?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's 22 Larch Close. That's Larch, like the tree, L-A-R-C-H. It's just off the main road, about five minutes from the station."
+    },
+    {
+      "speaker": "A",
+      "text": "I know it. Now, how will our walker get in to collect her? Quite a few owners leave a key with a neighbour."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, my neighbour does have a spare key, but she's away a lot, so I wouldn't want to rely on her. There's a key safe on the wall by the back door, the kind you open with a code. I can text you the code."
+    },
+    {
+      "speaker": "A",
+      "text": "A key safe is the easiest option for us. Please don't put the code in an email, though; a text message is much better."
+    },
+    {
+      "speaker": "B",
+      "text": "Okay, I'll remember that."
+    },
+    {
+      "speaker": "A",
+      "text": "Just one more thing on the form. Which vet is Pepper registered with? We'd only ever contact them in an emergency."
+    },
+    {
+      "speaker": "B",
+      "text": "We used to go to the Highgate Surgery, but it was always so hard to get an appointment there that we moved last year. We're with the Meadowbank Animal Clinic now."
+    },
+    {
+      "speaker": "A",
+      "text": "Meadowbank. Is that one word?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, just one word."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. And finally, before the regular walks start, we always do a free trial walk with the owner there, so Pepper can get to know her walker. Would Saturday morning work for you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Saturday morning would be perfect."
+    },
+    {
+      "speaker": "A",
+      "text": "Great. I'll text you within the hour to confirm everything, and the walker will introduce herself on Saturday. Her name's Aroha, and she's been with us for years, so Pepper's in very good hands."
+    },
+    {
+      "speaker": "B",
+      "text": "Thank you so much. That's a real weight off my mind."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Pawsway Dog Walking: New Client Form",
+        "text": "# The dog\nName: Pepper\nBreed: border collie\nAge: [[1]] years\nProblem: tends to chase [[2]]\n# The service\nType of walk: [[3]] walk\nDays: Monday, Wednesday and [[4]]\nCollection time: [[5]]\nCost: [[6]] per walk\n# The owner\nName: Leila [[7]]\nAddress: 22 [[8]] Close\nAccess: key kept in a [[9]] by the back door\nVet: [[10]] Animal Clinic"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["6", "six"],
+          "explanation": "Leila says Pepper will be seven 'next month', so she is six now, and Rhys confirms this by writing six on the form. Seven is the trap: it is her age after her birthday, not her age today.",
+          "evidence": "So I'll put six for now, and we can change it after her birthday."
+        },
+        {
+          "n": 2,
+          "answer": ["cyclists"],
+          "explanation": "Leila calls cyclists 'the only real problem' and says Pepper 'tries to run after them', which the form paraphrases as 'tends to chase'. Other dogs and children are mentioned first, but she says Pepper is fine with both.",
+          "evidence": "The only real problem is cyclists. If one goes past, she tries to run after them"
+        },
+        {
+          "n": 3,
+          "answer": ["group"],
+          "explanation": "Leila first thinks a solo walk would be safer, but changes her mind when she hears that cycling is not allowed in the woods where the group walks go. 'Solo' is the option she rejects.",
+          "evidence": "in that case the group walk sounds much better for her"
+        },
+        {
+          "n": 4,
+          "answer": ["Friday", "Fridays"],
+          "explanation": "Leila first says Thursdays, then corrects herself because she works from home that day: 'Make that Fridays instead.' Listen for corrections such as 'sorry, no' in Part 1.",
+          "evidence": "Make that Fridays instead."
+        },
+        {
+          "n": 5,
+          "answer": ["12:30", "12.30"],
+          "explanation": "The time Pepper is collected is 12:30. The van leaves the base at 11:45, which is the trap, but Pepper is one of the last pick-ups on the route, so she is collected later.",
+          "evidence": "so we'd collect Pepper at about 12:30"
+        },
+        {
+          "n": 6,
+          "answer": ["£13", "13"],
+          "explanation": "A group walk is normally £14, but a pound comes off for dogs walked three or more times a week, and Pepper goes three times. So her price is £13. £18 is the price of a solo walk.",
+          "evidence": "so for Pepper it would be £13 a walk"
+        },
+        {
+          "n": 7,
+          "answer": ["Haverty"],
+          "explanation": "Leila spells her surname letter by letter: H-A-V-E-R-T-Y. Write it exactly as spelt, because a misspelt name is marked wrong.",
+          "evidence": "Sure, it's H-A-V-E-R-T-Y."
+        },
+        {
+          "n": 8,
+          "answer": ["Larch"],
+          "explanation": "Leila lives at 22 Larch Close and spells the street name: L-A-R-C-H. The form already gives the number and the word 'Close', so only the name is needed.",
+          "evidence": "That's Larch, like the tree, L-A-R-C-H."
+        },
+        {
+          "n": 9,
+          "answer": ["key safe"],
+          "explanation": "The neighbour's spare key is mentioned first, but Leila does not want to rely on it because the neighbour is often away. The walker will use the key safe 'on the wall by the back door' instead.",
+          "evidence": "There's a key safe on the wall by the back door"
+        },
+        {
+          "n": 10,
+          "answer": ["Meadowbank"],
+          "explanation": "Pepper used to be registered at the Highgate Surgery, but Leila says they moved last year. The vet now is the Meadowbank Animal Clinic, and Rhys checks that it is one word.",
+          "evidence": "We're with the Meadowbank Animal Clinic now."
+        }
+      ]
+    }
+  ]
+}

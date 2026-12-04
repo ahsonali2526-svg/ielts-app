@@ -1,0 +1,260 @@
+{
+  "kind": "reading",
+  "id": "gt-t05-s3",
+  "module": "general",
+  "test": 5,
+  "part": 3,
+  "title": "Two Lives in One: The Hidden World of Lichens",
+  "blurb": "An article about lichens: what they are, how scientists came to understand them and why they matter to wildlife, air quality and people.",
+  "topic": "nature",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Two Lives in One: The Hidden World of Lichens",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Walk through almost any churchyard, along an old stone wall or past a mature tree and you will pass lichens without a second glance. They appear as grey-green crusts on gravestones, orange patches on roof tiles and pale, beard-like tufts hanging from branches. Some 20,000 species have been described worldwide, and together they are estimated to cover around six to eight per cent of the planet's land surface, from tropical forests to the rocks of Antarctica. Yet many people assume they are a kind of moss, or simply a stain on the stone. In fact, a lichen is neither a plant nor a single organism, and the story of how scientists came to understand it is one of the more surprising chapters in biology."
+        },
+        {
+          "label": "B",
+          "text": "A lichen is a partnership. Its body is built mainly by a fungus, whose fine threads form a tough outer layer and fix the lichen to its surface. Inside, sheltered from strong sunlight and drying winds, live millions of cells of a photosynthetic partner: usually a green alga, sometimes a cyanobacterium, and occasionally both. This partner uses the energy of sunlight to make sugars, a share of which feeds the fungus, which cannot make its own food. In return, the fungus provides shelter and holds on to water and minerals. Neither partner could survive alone in most of the places where lichens grow, and together they produce a body, and often chemical compounds, that neither makes on its own."
+        },
+        {
+          "label": "C",
+          "text": "This double nature was far from obvious to early naturalists, who classified lichens as plants. In 1867 a Swiss botanist proposed that each lichen was really a fungus living with an alga. Many lichen specialists of the day rejected the idea, finding it hard to accept that a single, familiar organism could in fact be two quite different beings, and it was many years before the theory won general acceptance. Even now, the story is not finished. In 2016 a research team studying some common lichens found a third partner, a yeast, hidden in the outer layer, raising the possibility that many lichens are more complex communities than the textbooks suggest."
+        },
+        {
+          "label": "D",
+          "text": "The partnership allows lichens to live where little else can. Most can lose almost all of their water without harm, simply shutting down until rain or dew arrives and then resuming photosynthesis soon afterwards. Some species survive temperatures far below freezing, and lichens are among the very few living things found on exposed rock in Antarctica, as well as on desert stones that bake in the sun. The price of this toughness is slow growth. Many of the crust-like species spread by less than a millimetre a year, and some individuals in the Arctic are thought to be thousands of years old."
+        },
+        {
+          "label": "E",
+          "text": "For other living things, lichens are often the first step. On newly exposed rock, such as the ground left behind by a retreating glacier, they are frequently among the earliest organisms to settle. The acids they produce slowly break down the rock surface, and as old lichens die and decay, they help to build the first thin layer of soil in which mosses and small plants can take hold. Lichens are also food: in the far north, reindeer depend heavily on them through the winter, digging through the snow to reach them. Many birds use them to build and disguise their nests, and in some forests the lichens that contain cyanobacteria take nitrogen from the air and release it into the soil when they decay, acting as a natural fertiliser."
+        },
+        {
+          "label": "F",
+          "text": "Because lichens have no roots, they take in water and nutrients directly from rain and the air, and with them whatever else the air contains. This makes many species extremely sensitive to pollution, particularly to sulphur dioxide, a gas released when coal and oil are burnt. During the industrial era, the centres of many European cities became 'lichen deserts', where only a handful of tolerant species survived. As laws reduced sulphur dioxide levels in the second half of the twentieth century, sensitive species gradually returned. Today the picture has changed again: some lichens thrive on nitrogen compounds from traffic and farming while others decline, so the mix of species on a tree trunk can reveal which pollutants are present. Several countries now run surveys in which volunteers, including schoolchildren, record the lichens on local trees, providing a cheap way to map air quality over large areas."
+        },
+        {
+          "label": "G",
+          "text": "People have found other uses for lichens over the centuries. Before synthetic dyes were invented, several species were boiled or soaked to produce brown, orange and purple colours for wool, and some traditional textile makers still use them. Litmus, the chemical indicator that turns red in acid and blue in alkali, is obtained from lichens. Geologists, meanwhile, have used their slow and fairly steady growth as a kind of clock: by measuring the largest lichens of a particular species on a rock surface, they can estimate how long that surface has been exposed, a method that has helped to date the advances and retreats of glaciers over recent centuries. The next time you pass an old wall, it may be worth stopping to take a closer look."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "A threat to historic stone buildings"
+        },
+        {
+          "key": "ii",
+          "text": "How two organisms share the work"
+        },
+        {
+          "key": "iii",
+          "text": "Practical uses from the dye pot to the glacier"
+        },
+        {
+          "key": "iv",
+          "text": "A long struggle to explain what a lichen is"
+        },
+        {
+          "key": "v",
+          "text": "Attempts to grow lichens in the laboratory"
+        },
+        {
+          "key": "vi",
+          "text": "Living things that warn us about the air"
+        },
+        {
+          "key": "vii",
+          "text": "Tough survivors that grow very slowly"
+        },
+        {
+          "key": "viii",
+          "text": "A search for new medicines"
+        },
+        {
+          "key": "ix",
+          "text": "Preparing the ground and feeding others"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": [
+            "ii"
+          ],
+          "explanation": "Paragraph B explains that a lichen is 'a partnership' and describes what each partner does: the fungus gives shelter and holds water and minerals, while the alga or cyanobacterium makes sugars from sunlight. Heading ii sums up this division of work. Heading iv is about how scientists came to understand lichens, which is the subject of paragraph C, not B.",
+          "evidence": "This partner uses the energy of sunlight to make sugars, a share of which feeds the fungus, which cannot make its own food. In return, the fungus provides shelter and holds on to water and minerals."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph C traces how ideas about lichens changed: early naturalists thought they were plants, the 1867 theory was rejected for 'many years', and in 2016 a third partner was found, so 'the story is not finished'. Heading iv covers this whole history. Heading ii might seem possible because the partners are mentioned again, but the paragraph is about how scientists understood them, not about how they work.",
+          "evidence": "it was many years before the theory won general acceptance. Even now, the story is not finished."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "Paragraph D describes how lichens survive drying out, freezing temperatures and desert heat, and then says 'The price of this toughness is slow growth'. Heading vii combines both ideas. Heading v is a trap: growth rates are mentioned, but nothing is said about growing lichens in a laboratory.",
+          "evidence": "The price of this toughness is slow growth."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "Paragraph E opens 'For other living things, lichens are often the first step' and shows how they help to make soil on bare rock and provide food for reindeer, nest material for birds and nitrogen for forests. Heading ix captures both the soil-making ('preparing the ground') and the support for other species. The rock is broken down here, but heading i is about damage to buildings, which the text never discusses.",
+          "evidence": "For other living things, lichens are often the first step."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph F explains that lichens absorb whatever the air contains, so the species present 'can reveal which pollutants are present', and volunteers' surveys use them 'to map air quality'. Heading vi expresses this idea of lichens as a warning sign. Heading iii is less suitable because the paragraph is not about using lichens to make or measure things in general, only about air pollution.",
+          "evidence": "the mix of species on a tree trunk can reveal which pollutants are present."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph G lists ways people have used lichens: dyeing wool, making litmus and dating the movements of glaciers. Heading iii refers to the first and last of these ('the dye pot' and 'the glacier'). Heading viii is tempting because litmus is a chemical, but the paragraph says nothing about medicines.",
+          "evidence": "People have found other uses for lichens over the centuries."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the text for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Lichens and air pollution",
+        "text": "Lichens do not have [[7]], so they absorb water and nutrients from rain and the air, together with any pollutants in it. Many species are badly affected by sulphur dioxide, which comes from burning coal and oil. In the industrial era, the middle of many European cities turned into lichen [[8]], with very few species left. After [[9]] brought down the amount of sulphur dioxide, sensitive lichens slowly came back. Now, nitrogen compounds from traffic and [[10]] benefit some species but harm others."
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "roots"
+          ],
+          "explanation": "Paragraph F begins 'Because lichens have no roots, they take in water and nutrients directly from rain and the air'. 'Do not have' paraphrases 'have no'. Moss is mentioned elsewhere in the text but has nothing to do with this gap.",
+          "evidence": "Because lichens have no roots, they take in water and nutrients directly from rain and the air"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "deserts"
+          ],
+          "explanation": "The text says city centres 'became 'lichen deserts', where only a handful of tolerant species survived'. 'Turned into' paraphrases 'became', and 'very few species' paraphrases 'only a handful'. The plural 'deserts' is needed because many cities are described.",
+          "evidence": "the centres of many European cities became 'lichen deserts', where only a handful of tolerant species survived."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "laws"
+          ],
+          "explanation": "The text says 'As laws reduced sulphur dioxide levels in the second half of the twentieth century, sensitive species gradually returned'. 'Brought down the amount' paraphrases 'reduced ... levels'. The gap needs what caused the change, not a time, so 'twentieth' or 'century' would not fit.",
+          "evidence": "As laws reduced sulphur dioxide levels in the second half of the twentieth century, sensitive species gradually returned."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "farming"
+          ],
+          "explanation": "The text says 'some lichens thrive on nitrogen compounds from traffic and farming while others decline'. 'Benefit some species but harm others' paraphrases 'some lichens thrive ... while others decline'. Coal and oil are sources of sulphur dioxide, not of the nitrogen compounds.",
+          "evidence": "some lichens thrive on nitrogen compounds from traffic and farming while others decline"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "According to the writer, what does the fungus in a lichen get from its partner?",
+          "choices": [
+            "protection from strong sunlight",
+            "a supply of water",
+            "the food it needs",
+            "minerals from the rock"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph B says the partner makes sugars, 'a share of which feeds the fungus, which cannot make its own food'. The other options describe things the fungus gives or keeps: it shelters the partner from sunlight and 'holds on to water and minerals', so A, B and D reverse the roles.",
+          "evidence": "a share of which feeds the fungus, which cannot make its own food."
+        },
+        {
+          "n": 12,
+          "prompt": "What happens to most lichens when they lose nearly all their water?",
+          "choices": [
+            "They die unless rain arrives within a few hours.",
+            "They stop working until moisture returns.",
+            "They grow more slowly for several years afterwards.",
+            "They release the cells of their partner."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph D says most lichens can lose almost all their water 'without harm, simply shutting down until rain or dew arrives'. 'Stop working' paraphrases 'shutting down', and 'moisture' covers rain or dew. Option A contradicts 'without harm', and although slow growth is mentioned, it is not linked to drying out, so C is wrong.",
+          "evidence": "Most can lose almost all of their water without harm, simply shutting down until rain or dew arrives"
+        },
+        {
+          "n": 13,
+          "prompt": "How have geologists made use of lichens?",
+          "choices": [
+            "to identify the type of rock in a particular place",
+            "to measure how fast glaciers are moving today",
+            "to test whether a rock surface is acid or alkali",
+            "to work out how long a rock surface has been uncovered"
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph G explains that by measuring the largest lichens on a rock surface, geologists 'can estimate how long that surface has been exposed'. 'Uncovered' paraphrases 'exposed'. Option B is tempting, but the method dates glacier movements 'over recent centuries'; it does not measure their speed today. Option C confuses this with litmus, which is not linked to geologists.",
+          "evidence": "they can estimate how long that surface has been exposed"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "alga",
+      "meaning": "a very simple living thing (plural algae) that, like a plant, uses sunlight to make its food"
+    },
+    {
+      "term": "cyanobacterium",
+      "meaning": "a type of bacterium (plural cyanobacteria) that can make its own food from sunlight"
+    },
+    {
+      "term": "photosynthetic",
+      "meaning": "able to use the energy of sunlight to make food from water and carbon dioxide"
+    }
+  ]
+}

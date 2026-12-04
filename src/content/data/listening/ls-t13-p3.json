@@ -1,0 +1,273 @@
+{
+  "kind": "listening",
+  "id": "ls-t13-p3",
+  "test": 13,
+  "part": 3,
+  "title": "Feedback on a dissertation about book-sharing boxes",
+  "blurb": "A sociology student and his supervisor go through his dissertation draft on street book-sharing boxes chapter by chapter, then discuss his results, his photographs and what to do next.",
+  "topic": "society",
+  "scenario": "You will hear a sociology student, Tomasz, discussing the draft of his dissertation with his supervisor, Dr Solberg.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Ingrid Solberg",
+      "role": "Dissertation supervisor in sociology",
+      "gender": "female",
+      "accent": "canadian"
+    },
+    {
+      "id": "B",
+      "name": "Tomasz",
+      "role": "Final-year sociology student",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Come in, Tomasz, have a seat. So, I've read the full draft of your dissertation on book-sharing boxes, and I've made notes on each chapter. Overall you're in good shape, but there are a few things to sort out."
+    },
+    {
+      "speaker": "B",
+      "text": "That's a relief. I was worried it was all a bit of a mess."
+    },
+    {
+      "speaker": "A",
+      "text": "Not at all. Let's take it in order. Your introduction is a sensible length, so I wouldn't cut it down for that reason. My concern is what's in it. You spend nearly two pages summarising the two earlier studies of book boxes in North America, and then in chapter two you go through exactly the same studies again, in more detail."
+    },
+    {
+      "speaker": "B",
+      "text": "So the reader gets them twice."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. In the introduction, just say what's missing from the research so far and what you're going to do about it. Save the detail for later."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. And the literature review? I was afraid it was far too long."
+    },
+    {
+      "speaker": "A",
+      "text": "It is long, but that doesn't worry me; a literature review needs room in a dissertation like this, and yours is clearly organised. The problem is the dates. Almost everything you cite was published more than ten years ago, and the number of these boxes has grown enormously since then. There's been quite a lot written in the last few years, and you need to bring that in."
+    },
+    {
+      "speaker": "B",
+      "text": "I did wonder about that. I'll run another search on the library database."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Now, the methodology chapter. You describe what you did very clearly: the online questionnaire linked from twelve boxes, and the eight interviews with the volunteers who look after them. What's missing is why. Why those two areas? Why interview the volunteers rather than the people using the boxes? An examiner will want to see that those choices were deliberate."
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I picked one city neighbourhood and one small town so that I could compare them. I just didn't think to say so."
+    },
+    {
+      "speaker": "A",
+      "text": "Then say it. That's an easy fix. Moving on to your findings. The writing is perfectly clear, but you've packed a great many figures into the paragraphs: users by age, types of book, times of day. It's hard to keep track of them all. I'd bring the main results together in a table near the start of the chapter, so the reader can see the whole picture at a glance."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. I wasn't sure whether I was allowed to put tables in the middle of the text."
+    },
+    {
+      "speaker": "A",
+      "text": "You certainly are. And then the discussion. Honestly, Tomasz, I think that's the best thing in the whole draft. You link your findings back to the literature really thoughtfully."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, thanks. I was actually thinking of dividing it into two chapters, one on reading habits and one on the social side of the boxes."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd keep it as one. The way you've woven those two threads together is exactly what makes it work. Now, let's talk about some of your actual results. What struck you most when you analysed the questionnaire?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, some of it was just what I'd expected. Children's books were the ones taken most often, and most people used the boxes in the evenings or at weekends, which isn't really surprising, since that's when they're at home."
+    },
+    {
+      "speaker": "B",
+      "text": "What really took me aback was how many users were library members. I'd assumed the boxes mostly served people who never go near a public library, but in fact around four out of five said they borrowed library books regularly as well."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a really interesting finding, and you should make more of it. Now, the interviews. At the moment you present them one volunteer at a time, so the reader gets eight separate summaries. It reads rather like a list."
+    },
+    {
+      "speaker": "B",
+      "text": "Would it help to cut some of the quotations? I know I use quite a lot. Or should I try to interview a few more volunteers?"
+    },
+    {
+      "speaker": "A",
+      "text": "No, eight interviews is plenty, and the quotations are good; they bring the chapter to life. What I'd suggest is reorganising the material around the issues that keep coming up, such as damp getting into the books or boxes being emptied overnight. Then you can show where the volunteers agree and where they don't."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I can see how that would work. There's one more thing I wanted to ask. A housing estate near the campus has just set up a network of boxes, and I was wondering about adding it as a third area. It's quite different from the other two, because most of the residents are young families."
+    },
+    {
+      "speaker": "A",
+      "text": "I can see why you'd want to, and I don't doubt it would give you some useful contrasts. But the submission date is only six weeks away, and you'd need a new ethics application approved before you could even start collecting data. Realistically, you'd run out of time."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I suppose that's true."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the photographs. I'm glad you've included them, and they shouldn't be hidden away in an appendix; they're part of your evidence, so keep them in the main text. The captions are fine as they are, too. But several pictures show people choosing books, and you can see their faces quite clearly."
+    },
+    {
+      "speaker": "A",
+      "text": "Your consent form only covered the questionnaire, not photography, so I'm afraid any picture where a person could be identified will have to come out."
+    },
+    {
+      "speaker": "B",
+      "text": "Ah, I hadn't thought of that. There are only three or four like that, luckily."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Finally, have you been to see the statistics adviser in the library yet? Some of your percentages could do with checking."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I had a session with her last week, actually. She went through all my calculations with me. I could send you the notes she gave me, if that would help."
+    },
+    {
+      "speaker": "A",
+      "text": "Excellent. There's no need to send me her notes; if she's checked everything, I'm happy. What I'd like is for you to rewrite the methodology chapter, with the reasons we talked about, and send me just that before our next meeting. Please don't send the whole dissertation again; I won't have time to read it all twice."
+    },
+    {
+      "speaker": "B",
+      "text": "That's fine. I'll get the new version to you by next Friday."
+    },
+    {
+      "speaker": "A",
+      "text": "Perfect. Well done, Tomasz."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching",
+      "instructions": "What comment does the supervisor make about each chapter of Tomasz's draft? Choose FIVE answers from the box and write the correct letter, A-G, next to each chapter.",
+      "optionsTitle": "Comments",
+      "options": [
+        { "key": "A", "text": "It is longer than it needs to be." },
+        { "key": "B", "text": "It does not include enough recent work." },
+        { "key": "C", "text": "It repeats material from another chapter." },
+        { "key": "D", "text": "It should present the key numbers in a table." },
+        { "key": "E", "text": "It does not explain the reasons for some decisions." },
+        { "key": "F", "text": "It is the strongest part of the draft." },
+        { "key": "G", "text": "It should be divided into two chapters." }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Introduction",
+          "answer": ["C"],
+          "explanation": "Dr Solberg says the introduction summarises two earlier studies that chapter two then covers 'exactly the same' way again, so the reader gets them twice. A is the trap: she says the length is sensible and she would not cut it for that reason.",
+          "evidence": "and then in chapter two you go through exactly the same studies again, in more detail"
+        },
+        {
+          "n": 2,
+          "prompt": "Literature review",
+          "answer": ["B"],
+          "explanation": "Tomasz fears it is too long (A), but Dr Solberg says the length 'doesn't worry me'. The real problem is that almost everything cited is over ten years old, so he needs to add work from 'the last few years'.",
+          "evidence": "Almost everything you cite was published more than ten years ago"
+        },
+        {
+          "n": 3,
+          "prompt": "Methodology",
+          "answer": ["E"],
+          "explanation": "The chapter says clearly what Tomasz did, but 'What's missing is why': he never explains his choice of areas or of interviewees. 'The reasons for some decisions' paraphrases 'why' and 'those choices were deliberate'.",
+          "evidence": "You describe what you did very clearly: the online questionnaire linked from twelve boxes, and the eight interviews with the volunteers who look after them. What's missing is why."
+        },
+        {
+          "n": 4,
+          "prompt": "Findings",
+          "answer": ["D"],
+          "explanation": "There are too many figures packed into the paragraphs, so Dr Solberg suggests bringing the main results together 'in a table'. 'Key numbers' paraphrases 'main results' and 'figures'. She says the writing itself is 'perfectly clear', so this is not a criticism of length or style.",
+          "evidence": "I'd bring the main results together in a table near the start of the chapter"
+        },
+        {
+          "n": 5,
+          "prompt": "Discussion",
+          "answer": ["F"],
+          "explanation": "Dr Solberg calls the discussion 'the best thing in the whole draft'. G is the trap: Tomasz suggests splitting it into two chapters, but she says 'I'd keep it as one'.",
+          "evidence": "I think that's the best thing in the whole draft"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "What surprised Tomasz in his questionnaire results?",
+          "choices": [
+            "the number of users who also borrowed from libraries",
+            "the kinds of book that were taken most often",
+            "the times of day when the boxes were used"
+          ],
+          "answer": ["A"],
+          "explanation": "'What really took me aback' signals the surprise: he expected users to be people who never visit libraries, but around four out of five were regular library borrowers. B and C were 'just what I'd expected': children's books were most popular and evenings and weekends were the busiest times.",
+          "evidence": "What really took me aback was how many users were library members."
+        },
+        {
+          "n": 7,
+          "prompt": "What does Dr Solberg suggest Tomasz should do with his interview material?",
+          "choices": [
+            "use fewer quotations from the volunteers",
+            "add interviews with more volunteers",
+            "organise it around the main issues raised"
+          ],
+          "answer": ["C"],
+          "explanation": "Tomasz offers both A and B, but she rejects them: 'eight interviews is plenty, and the quotations are good'. Instead she suggests 'reorganising the material around the issues that keep coming up', rather than one volunteer at a time.",
+          "evidence": "What I'd suggest is reorganising the material around the issues that keep coming up"
+        },
+        {
+          "n": 8,
+          "prompt": "Why does Dr Solberg advise against adding a third area?",
+          "choices": [
+            "It would not provide any useful new data.",
+            "There is not enough time before the deadline.",
+            "The area is too similar to the other two."
+          ],
+          "answer": ["B"],
+          "explanation": "She agrees it 'would give you some useful contrasts', which rules out A, and Tomasz says the estate is 'quite different from the other two', which rules out C. Her reason is that submission is six weeks away and a new ethics application would be needed, so 'you'd run out of time'.",
+          "evidence": "But the submission date is only six weeks away, and you'd need a new ethics application approved before you could even start collecting data. Realistically, you'd run out of time."
+        },
+        {
+          "n": 9,
+          "prompt": "What must Tomasz do about his photographs?",
+          "choices": [
+            "remove any in which people can be recognised",
+            "move them all into an appendix",
+            "rewrite the captions that go with them"
+          ],
+          "answer": ["A"],
+          "explanation": "His consent form did not cover photography, so 'any picture where a person could be identified will have to come out'. 'Recognised' paraphrases 'identified'. She says the photos should not go in an appendix (B) and that the captions are 'fine as they are' (C).",
+          "evidence": "any picture where a person could be identified will have to come out"
+        },
+        {
+          "n": 10,
+          "prompt": "What will Tomasz send Dr Solberg before their next meeting?",
+          "choices": [
+            "a complete revised draft",
+            "notes from his meeting with the statistics adviser",
+            "a new version of one chapter"
+          ],
+          "answer": ["C"],
+          "explanation": "She asks him to rewrite the methodology chapter and 'send me just that', and he agrees to send 'the new version' by Friday. She specifically says not to send the whole dissertation (A), and when Tomasz offers to send the statistics adviser's notes (B), she says there is 'no need'.",
+          "evidence": "what I'd like is for you to rewrite the methodology chapter, with the reasons we talked about, and send me just that before our next meeting"
+        }
+      ]
+    }
+  ]
+}

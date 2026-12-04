@@ -1,0 +1,488 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-line-02",
+  "items": [
+    {
+      "id": "t1-line-7",
+      "visualType": "line",
+      "topic": "transport",
+      "title": "Hourly traffic on a ring road by vehicle type",
+      "prompt": "The graph below shows the number of cars, vans and lorries passing one point on a city ring road per hour over a typical weekday.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Vehicles passing one point on a ring road per hour, typical weekday",
+          "xLabel": "Time of day",
+          "yLabel": "Vehicles per hour",
+          "unit": "vehicles",
+          "categories": [
+            "00:00",
+            "03:00",
+            "06:00",
+            "09:00",
+            "12:00",
+            "15:00",
+            "18:00",
+            "21:00"
+          ],
+          "series": [
+            {
+              "name": "Cars",
+              "values": [
+                400,
+                150,
+                1900,
+                3200,
+                1800,
+                2100,
+                3500,
+                1300
+              ]
+            },
+            {
+              "name": "Vans",
+              "values": [
+                100,
+                80,
+                600,
+                900,
+                1100,
+                1000,
+                700,
+                300
+              ]
+            },
+            {
+              "name": "Lorries",
+              "values": [
+                300,
+                350,
+                600,
+                650,
+                700,
+                600,
+                400,
+                250
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Cars dominate for most of the day and show two rush-hour peaks; vans and lorries are far steadier and peak around midday.",
+        "keyFeatures": [
+          "Cars: lowest at 03:00 (150, fewer than lorries at 350), then 3,200 at 09:00, a dip to 1,800 at 12:00 and the daily high of 3,500 at 18:00, ending at 1,300.",
+          "Vans: 100 at midnight, a single peak of 1,100 at 12:00, down to 300 by 21:00.",
+          "Lorries: never above 700; above vans overnight, level with them at 06:00 (600 each), below them from 09:00 onwards, lowest at 21:00 (250)."
+        ],
+        "grouping": "Give cars a paragraph of their own because their double peak is the main story; put the two commercial vehicles together in the second detail paragraph, since both peak at midday and change far less."
+      },
+      "modelAnswer": "The line graph illustrates how many cars, vans and lorries passed a single point on a city ring road each hour during a typical weekday.\n\nOverall, cars were by far the most numerous vehicles for most of the day, and their flow followed a clear pattern of morning and evening rush hours. Commercial traffic, by contrast, was much steadier and reached its highest level around the middle of the day.\n\nCar numbers were minimal overnight, falling to just 150 an hour at 03:00, when they were actually outnumbered by lorries (350). They then surged to 3,200 by 09:00, dropped back to 1,800 at midday and climbed again to a daily peak of 3,500 at 18:00, before easing to 1,300 by 21:00.\n\nVans and lorries showed far less variation. Vans rose from 100 an hour at midnight to a high of 1,100 at 12:00 and then declined steadily to 300 by 21:00. Lorry traffic, meanwhile, never exceeded 700 vehicles an hour. It was level with van traffic at 06:00, with 600 vehicles each, but trailed it from 09:00 onwards, and by 21:00 it had fallen to its lowest point of 250.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "followed a clear pattern of morning and evening rush hours",
+          "why": "Sums up the shape of the car line in words, so the overview needs no figures at all."
+        },
+        {
+          "phrase": "when they were actually outnumbered by lorries (350)",
+          "why": "Picks out the one moment when the usual ranking flips. 'Actually' signals that this is surprising, without adding opinion."
+        },
+        {
+          "phrase": "surged to 3,200 by 09:00, dropped back to 1,800 at midday and climbed again",
+          "why": "Three verbs in a row trace the rise, dip and second rise in one sentence instead of three."
+        },
+        {
+          "phrase": "a daily peak of 3,500 at 18:00",
+          "why": "Naming the single highest point on the graph shows the examiner you have compared both rush hours, not just described them."
+        },
+        {
+          "phrase": "showed far less variation",
+          "why": "A topic sentence that groups two lines by how they behave, which is exactly what the second detail paragraph then proves."
+        },
+        {
+          "phrase": "never exceeded 700 vehicles an hour",
+          "why": "Describing a line by its ceiling is a quick way to show that it stayed low throughout."
+        },
+        {
+          "phrase": "trailed it from 09:00 onwards",
+          "why": "'Trail' compares two lines over many points at once, saving you from listing every pair of figures."
+        }
+      ],
+      "tips": [
+        "On a graph of one day, the x-axis shows clock times, not years. Use 'at 09:00', 'by midday', 'overnight' and 'in the evening' rather than 'over the period'.",
+        "Check where the lines cross or touch. Lorries outnumbering cars at 03:00 and drawing level with vans at 06:00 are easy to miss but worth a mention.",
+        "Do not walk through all eight times for all three vehicles. For the line with two peaks give every turning point; for the flatter lines a start, a peak and an end are enough.",
+        "Very large numbers on the axis need commas (3,200) and a unit the first time ('an hour', 'vehicles an hour')."
+      ]
+    },
+    {
+      "id": "t1-line-8",
+      "visualType": "line",
+      "topic": "cities",
+      "title": "Urban population share in three regions",
+      "prompt": "The graph below shows the percentage of people living in towns and cities in three regions of one country between 1950 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Share of the population living in urban areas, by region, 1950-2020",
+          "xLabel": "Year",
+          "yLabel": "Population living in urban areas",
+          "unit": "%",
+          "categories": [
+            "1950",
+            "1960",
+            "1970",
+            "1980",
+            "1990",
+            "2000",
+            "2010",
+            "2020"
+          ],
+          "series": [
+            {
+              "name": "Northern region",
+              "values": [
+                22,
+                25,
+                31,
+                40,
+                52,
+                61,
+                67,
+                70
+              ]
+            },
+            {
+              "name": "Central region",
+              "values": [
+                48,
+                52,
+                55,
+                57,
+                58,
+                60,
+                63,
+                66
+              ]
+            },
+            {
+              "name": "Coastal region",
+              "values": [
+                35,
+                44,
+                55,
+                63,
+                69,
+                73,
+                76,
+                78
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Urbanisation rose everywhere. The central region went from first to last, and the northern region changed most.",
+        "keyFeatures": [
+          "1950 starting order: central 48%, coastal 35%, northern 22%.",
+          "Central: slow growth of 18 points to 66% in 2020, the lowest final figure.",
+          "Coastal: fast early growth, level with central at 55% in 1970, ahead from then on, ending highest at 78%.",
+          "Northern: little change in the 1950s, then a 30-point rise from 1970 to 2000 (31% to 61%), overtaking central; 70% in 2020."
+        ],
+        "grouping": "Open the first detail paragraph with the 1950 ranking, then follow the central and coastal lines because they cross in 1970. Give the northern region the second paragraph, since its late acceleration is a separate story."
+      },
+      "modelAnswer": "The line graph compares the proportion of the population living in urban areas in the northern, central and coastal regions of a country over a seventy-year period starting in 1950.\n\nOverall, urbanisation increased in all three regions, but at very different speeds. The central region, initially the most urbanised, grew so slowly that it ended the period in last place, while the northern region, which started lowest, saw the most dramatic change.\n\nIn 1950, almost half of central residents (48%) lived in towns or cities, compared with 35% in the coastal region and just 22% in the north. Over the following seven decades, the central figure crept up by only 18 percentage points, reaching 66% in 2020. The coastal region, by contrast, urbanised rapidly in the early years, drew level with the central region at 55% in 1970 and remained ahead from then on, finishing at 78%, the highest figure on the graph.\n\nThe north changed little in the 1950s, but its urban share then accelerated, rising by 30 points between 1970 and 2000 to reach 61%. This was just enough to overtake the central region, and by 2020 seven in ten northerners were urban dwellers.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "at very different speeds",
+          "why": "The overview does more than say 'all rose': it names the contrast in pace that the rest of the report explains."
+        },
+        {
+          "phrase": "ended the period in last place",
+          "why": "Comparing rank at the start and at the end is a strong overview point when a line is overtaken by the others."
+        },
+        {
+          "phrase": "crept up by only 18 percentage points",
+          "why": "'Crept up' describes slow growth precisely, and 'percentage points' is the correct unit for the gap between two percentages."
+        },
+        {
+          "phrase": "drew level with the central region at 55% in 1970",
+          "why": "Reports the exact point where two lines meet, which is more useful than giving both lines' figures separately."
+        },
+        {
+          "phrase": "remained ahead from then on",
+          "why": "Covers five decades of the coastal line in four words, leaving space for the figures that matter."
+        },
+        {
+          "phrase": "This was just enough to overtake the central region",
+          "why": "'Just enough' tells the reader the margin was tiny (61% against 60%) without listing both numbers."
+        },
+        {
+          "phrase": "seven in ten northerners were urban dwellers",
+          "why": "Rewording 70% as 'seven in ten' varies the way figures are given and avoids repeating 'per cent'."
+        }
+      ],
+      "tips": [
+        "Use 'percentage points' for a change in a percentage: 48% to 66% is a rise of 18 percentage points, not 18%.",
+        "With eight decades, choose the start, the end and the turning points (here the 1970 meeting point and the northern overtaking around 2000). Leave out minor years.",
+        "Track the ranking. A region that starts first and finishes last is the kind of feature that belongs in the overview.",
+        "Vary the way you name the data: 'urban population', 'lived in towns or cities', 'urban share', 'urban dwellers'."
+      ]
+    },
+    {
+      "id": "t1-line-9",
+      "visualType": "line",
+      "topic": "nature",
+      "title": "Monthly rainfall in three towns",
+      "prompt": "The graph below shows the average monthly rainfall in three towns, Orvane, Kelmouth and Sallowdene.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Average monthly rainfall in Orvane, Kelmouth and Sallowdene",
+          "xLabel": "Month",
+          "yLabel": "Average rainfall",
+          "unit": "mm",
+          "categories": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+          ],
+          "series": [
+            {
+              "name": "Orvane",
+              "values": [
+                10,
+                8,
+                15,
+                40,
+                120,
+                260,
+                310,
+                280,
+                170,
+                60,
+                20,
+                12
+              ]
+            },
+            {
+              "name": "Kelmouth",
+              "values": [
+                130,
+                110,
+                85,
+                50,
+                25,
+                8,
+                2,
+                5,
+                30,
+                80,
+                125,
+                145
+              ]
+            },
+            {
+              "name": "Sallowdene",
+              "values": [
+                70,
+                60,
+                65,
+                55,
+                60,
+                65,
+                70,
+                75,
+                70,
+                80,
+                85,
+                75
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Orvane and Kelmouth have opposite patterns (Orvane wet mid-year, Kelmouth wet at the start and end of the year); Sallowdene is moderate all year.",
+        "keyFeatures": [
+          "Orvane: 15 mm or less from January to March (8 mm in February), 120 mm in May, a peak of 310 mm in July (highest on the graph), 280 mm in August, down to 12 mm in December.",
+          "Kelmouth: wettest in December (145 mm) and January (130 mm), a steady fall to 2 mm in July.",
+          "Sallowdene: always between 55 mm (April) and 85 mm (November)."
+        ],
+        "grouping": "Give Orvane its own paragraph because it has the most extreme figures. Put Kelmouth, its mirror image, with Sallowdene in the second paragraph so that the contrast between a reversed cycle and an even one is made directly."
+      },
+      "modelAnswer": "The graph illustrates average monthly rainfall, measured in millimetres, in three towns called Orvane, Kelmouth and Sallowdene.\n\nThe most striking feature is that Orvane and Kelmouth have opposite patterns: Orvane receives the bulk of its rain in the middle of the year, while Kelmouth is wettest at the beginning and end of the year. Sallowdene stands apart, with moderate rainfall in every month.\n\nOrvane is extremely dry from January to March, with no more than 15 mm a month and only 8 mm in February. Rainfall then climbs steeply from April, reaches 120 mm in May and peaks at 310 mm in July, the highest monthly figure for any of the towns. It remains very high in August (280 mm) before tailing off to just 12 mm by December.\n\nKelmouth follows the reverse cycle. Its heaviest rain falls in December (145 mm) and January (130 mm), after which the totals shrink month by month to a mere 2 mm in July, when the town is almost completely dry. In Sallowdene, by comparison, monthly rainfall stays between 55 mm in April and 85 mm in November, so no month is either very wet or very dry.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "have opposite patterns",
+          "why": "Sums up the relationship between two whole lines in three words, which is exactly what an overview should do."
+        },
+        {
+          "phrase": "Sallowdene stands apart",
+          "why": "Introduces the third line by contrasting it with the other two, so the overview covers all three towns."
+        },
+        {
+          "phrase": "climbs steeply from April",
+          "why": "Gives the start of the rise and its speed in one phrase, before the figures that prove it."
+        },
+        {
+          "phrase": "the highest monthly figure for any of the towns",
+          "why": "Shows that the writer has compared the peak with the other lines, not just read off Orvane's maximum."
+        },
+        {
+          "phrase": "tailing off to just 12 mm by December",
+          "why": "'Tail off' describes a gradual fall at the end of a line and adds variety to 'decrease' and 'drop'."
+        },
+        {
+          "phrase": "follows the reverse cycle",
+          "why": "A short topic sentence that links the paragraph back to the overview and avoids repeating 'opposite'."
+        },
+        {
+          "phrase": "so no month is either very wet or very dry",
+          "why": "Explains what a narrow range of figures means, without going beyond the data."
+        }
+      ],
+      "tips": [
+        "These are long-term averages, so the present simple is natural ('Orvane receives'). Whichever tense you choose, keep it consistent.",
+        "Avoid 'summer' and 'winter': the graph does not say which hemisphere the towns are in. Name the months instead.",
+        "With 36 data points, report each town's high and low and one or two months that show the shape of the line. Nobody needs all twelve figures.",
+        "Write the unit with every figure (310 mm), and say once in the introduction what it stands for."
+      ]
+    },
+    {
+      "id": "t1-line-10",
+      "visualType": "line",
+      "topic": "media",
+      "title": "Advertising spending on four media",
+      "prompt": "The graph below shows how much money businesses in one country spent on advertising in four types of media between 2000 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "line",
+          "title": "Advertising spending by medium, 2000-2024",
+          "xLabel": "Year",
+          "yLabel": "Spending ($ million)",
+          "unit": "$ million",
+          "categories": [
+            "2000",
+            "2004",
+            "2008",
+            "2012",
+            "2016",
+            "2020",
+            "2024"
+          ],
+          "series": [
+            {
+              "name": "Television",
+              "values": [
+                820,
+                900,
+                940,
+                880,
+                760,
+                640,
+                560
+              ]
+            },
+            {
+              "name": "Print",
+              "values": [
+                610,
+                580,
+                470,
+                330,
+                210,
+                130,
+                90
+              ]
+            },
+            {
+              "name": "Online",
+              "values": [
+                40,
+                120,
+                310,
+                560,
+                890,
+                1240,
+                1520
+              ]
+            },
+            {
+              "name": "Radio",
+              "values": [
+                150,
+                160,
+                155,
+                150,
+                140,
+                130,
+                125
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Online advertising rose from smallest to by far the largest. Print fell steeply, television rose then fell, and radio barely changed.",
+        "keyFeatures": [
+          "Television: $820m in 2000, a high of $940m in 2008, then a fall in every interval to $560m.",
+          "Print: from $610m to $90m (a loss of $520m), ending below radio.",
+          "Online: $40m in 2000, rising in every interval; passed print between 2008 and 2012 and television between 2012 and 2016; $1,520m in 2024.",
+          "Radio: between $125m and $160m throughout."
+        ],
+        "grouping": "Put the two traditional leaders, television and print, in the first detail paragraph. Use the second for online, whose rise explains their fall, and finish with radio as the stable exception."
+      },
+      "modelAnswer": "The line graph tracks advertising expenditure in one country across four media (television, print, radio and the internet) from 2000 to 2024, with figures given in millions of dollars.\n\nOverall, the period saw a dramatic shift towards online advertising, which rose from the smallest category to by far the largest. Spending on print fell steeply, television peaked and then declined, and radio hardly changed at all.\n\nAt the start of the period, television attracted the most advertising money, at $820 million, followed by print at $610 million. Television spending grew to a high of $940 million in 2008 but subsequently dropped every four years, ending at $560 million. Print suffered a far steeper decline, losing $520 million over the period and finishing at just $90 million, below even radio.\n\nOnline advertising, meanwhile, was worth only $40 million in 2000, yet it expanded in every interval shown. It overtook print between 2008 and 2012 and television between 2012 and 2016, and by 2024 it had reached $1,520 million, more than two and a half times the television figure. Radio remained a minor medium throughout, fluctuating between $125 million and $160 million.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "a dramatic shift towards online advertising",
+          "why": "Frames the whole graph as one change, which makes a clear overview rather than a list of four trends."
+        },
+        {
+          "phrase": "rose from the smallest category to by far the largest",
+          "why": "Comparing start and end rank shows the size of the change without a single figure."
+        },
+        {
+          "phrase": "subsequently dropped every four years",
+          "why": "Uses the graph's own interval to describe a run of falls, instead of listing 880, 760 and 640."
+        },
+        {
+          "phrase": "losing $520 million over the period",
+          "why": "A calculated difference (610 minus 90) shows the scale of the fall; it is safe because both numbers are on the graph."
+        },
+        {
+          "phrase": "below even radio",
+          "why": "'Even' stresses how far print had fallen by placing it under the smallest traditional medium."
+        },
+        {
+          "phrase": "It overtook print between 2008 and 2012 and television between 2012 and 2016",
+          "why": "The graph only shows every fourth year, so the crossovers are given as ranges rather than invented exact years."
+        },
+        {
+          "phrase": "more than two and a half times the television figure",
+          "why": "A multiple compares the two final values in one phrase, and 'more than' keeps it accurate (1,520 against 560)."
+        }
+      ],
+      "tips": [
+        "When the x-axis jumps four years at a time, you cannot know the exact year when two lines crossed. Say 'between 2008 and 2012' instead of guessing.",
+        "Write money clearly: '$820 million' or '$1,520 million'. Keep one style all the way through.",
+        "A line that barely moves, such as radio here, still needs a sentence. A range ('between $125 million and $160 million') is the quickest way to cover it.",
+        "Avoid explaining why online advertising grew. Task 1 reports the data; reasons belong in Task 2."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-mixed-02",
+  "items": [
+    {
+      "id": "t1-mixed-7",
+      "visualType": "mixed",
+      "topic": "nature",
+      "title": "A regional tree-planting scheme",
+      "prompt": "The table below shows the number of trees planted each year by a regional tree-planting scheme between 2019 and 2024 and the percentage of those trees that were still alive one year after planting. The pie chart shows the species planted over the whole period.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "Trees planted by a regional scheme and survival rate after one year, 2019-2024",
+          "columns": [
+            "Year",
+            "Trees planted (thousands)",
+            "Still alive after one year (%)"
+          ],
+          "rows": [
+            [
+              "2019",
+              120,
+              64
+            ],
+            [
+              "2020",
+              185,
+              71
+            ],
+            [
+              "2021",
+              240,
+              68
+            ],
+            [
+              "2022",
+              310,
+              79
+            ],
+            [
+              "2023",
+              295,
+              83
+            ],
+            [
+              "2024",
+              380,
+              86
+            ]
+          ]
+        },
+        {
+          "kind": "pie",
+          "title": "Species planted, 2019-2024",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "Share of all trees planted",
+              "slices": [
+                {
+                  "label": "Oak",
+                  "value": 28
+                },
+                {
+                  "label": "Birch",
+                  "value": 22
+                },
+                {
+                  "label": "Rowan",
+                  "value": 14
+                },
+                {
+                  "label": "Scots pine",
+                  "value": 12
+                },
+                {
+                  "label": "Hazel",
+                  "value": 11
+                },
+                {
+                  "label": "Wild cherry",
+                  "value": 8
+                },
+                {
+                  "label": "Other",
+                  "value": 5
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "The scheme grows a great deal and young trees become more likely to survive. Oak and birch together make up half of all planting.",
+        "keyFeatures": [
+          "Planting: 120,000 in 2019, rising every year except 2023 (310,000 to 295,000), peak 380,000 in 2024, more than three times the first figure.",
+          "Survival: 64% in 2019 to 86% in 2024, with one dip, from 71% to 68% in 2021.",
+          "Oak 28% and birch 22%: half of all trees.",
+          "Rowan 14%, Scots pine 12%, hazel 11%, wild cherry 8%, other 5%."
+        ],
+        "grouping": "One detail paragraph for the table (planting, then survival) and one for the pie chart."
+      },
+      "modelAnswer": "The table shows how many trees a regional scheme planted each year from 2019 to 2024 and what proportion of them survived their first year, while the pie chart shows the mix of species planted over the whole period.\n\nOverall, the scheme expanded considerably and young trees became much more likely to survive as time went on. Oak and birch made up half of all planting, with each of the other species accounting for a smaller share.\n\nIn 2019, 120,000 trees were planted, and 64% of them were still alive a year later. Planting increased in every year except 2023, when it dipped slightly from 310,000 to 295,000, and it peaked at 380,000 in the final year, more than three times the original figure. Survival rates improved over the same period, apart from a small fall from 71% to 68% in 2021, and reached 86% by 2024.\n\nAs for species, oak was the most common choice at 28%, followed by birch at 22%. Rowan and Scots pine accounted for 14% and 12% respectively, and hazel for 11%. Wild cherry made up 8% of the trees, while all other species together represented just 5%.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "while the pie chart shows the mix of species",
+          "why": "The introduction covers both visuals in one sentence, joined with 'while'."
+        },
+        {
+          "phrase": "the scheme expanded considerably and young trees became much more likely to survive",
+          "why": "The overview gives one main feature from each column of the table, then one from the pie chart."
+        },
+        {
+          "phrase": "Oak and birch made up half of all planting",
+          "why": "Adding the two largest slices (28% and 22%) gives a clean fraction for the overview."
+        },
+        {
+          "phrase": "except 2023, when it dipped slightly",
+          "why": "Points out the one exception to the upward trend, with 'slightly' sized to a small fall."
+        },
+        {
+          "phrase": "more than three times the original figure",
+          "why": "Compares the last value with the first, which shows the overall scale of growth in a single phrase."
+        },
+        {
+          "phrase": "apart from a small fall",
+          "why": "A second exception is handled inside the same sentence, so the paragraph stays concise."
+        },
+        {
+          "phrase": "As for species",
+          "why": "A clear signpost that moves the reader from the table to the pie chart."
+        }
+      ],
+      "tips": [
+        "With two different visuals, the overview needs a main point from each. Do not save the pie chart for the last sentence only.",
+        "The table is in thousands: 120 in the table becomes '120,000 trees' in your report.",
+        "When a trend rises overall, mention any year that breaks it, but keep it short.",
+        "The pie covers the whole period, not one year, so write in the past simple about the period as a whole: 'oak made up 28% of all trees planted'."
+      ]
+    }
+  ]
+}

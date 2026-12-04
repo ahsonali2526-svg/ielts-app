@@ -1,0 +1,259 @@
+{
+  "kind": "listening",
+  "id": "ls-t12-p2",
+  "test": 12,
+  "part": 2,
+  "title": "An open night at Calderbrook Observatory",
+  "blurb": "A local radio presenter previews a free open night at a hilltop observatory, covering tickets, travel and the activities on offer.",
+  "topic": "space",
+  "scenario": "You will hear a presenter on a local radio programme talking about an open night at an observatory.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Shona Pearce",
+      "role": "Presenter on a local radio station",
+      "gender": "female",
+      "accent": "australian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, and welcome back to What's On, the part of the show where we look at events coming up around the valley. I'm starting with something a little different this week. On Saturday the 20th of September, the Calderbrook Astronomy Society is opening the doors of its observatory on Hartfell Hill for a free open night, from seven o'clock until midnight."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, you might imagine this is all to do with the society's fiftieth birthday. I assumed that too, but it turns out that isn't until next year. And it isn't a fundraising event either; the society's new telescope was paid for by a grant from a local trust last spring."
+    },
+    {
+      "speaker": "A",
+      "text": "No, the reason they're throwing the doors open is that the observatory has been shut for eighteen months while the old dome was taken off and a new one fitted, and they're keen for everyone to come and see the result."
+    },
+    {
+      "speaker": "A",
+      "text": "So, tickets. Entry won't cost you anything, but the society can only fit about three hundred people on the hill safely, so you do need a ticket. They're not available online. Apparently the society tried that a couple of years ago, and the booking page crashed within ten minutes."
+    },
+    {
+      "speaker": "A",
+      "text": "Instead, you collect them in person from Calderbrook Library on Market Street at any time before the event. And you don't need to live in Calderbrook to get one; anybody is welcome."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, what to bring. It can be bitterly cold up on that hill at night, even in September, so do wrap up warm. The good news is that the work on the building included a warm room downstairs, where you can wait in comfort between your turns at the telescopes. And there's no need to bring binoculars; there'll be plenty of equipment to go round."
+    },
+    {
+      "speaker": "A",
+      "text": "What the society does ask, and they asked me to stress this, is that if you bring a torch, you cover the front of it with something red: red cellophane, a red balloon, even an old red sock. Ordinary white light ruins everyone's night vision, and it takes your eyes a good twenty minutes to adjust again."
+    },
+    {
+      "speaker": "A",
+      "text": "Food isn't something you need to think about either. The local scout group will be running a stall all evening, selling hot soup and snacks."
+    },
+    {
+      "speaker": "A",
+      "text": "Getting there. Hartfell Hill is about three miles from Calderbrook station, and it's a steep climb, so walking up from the train isn't really realistic unless you're very keen. In previous years, people have parked in the field next to the observatory, but after all the rain this summer, the farmer says it's far too soft and he doesn't want cars sinking into it."
+    },
+    {
+      "speaker": "A",
+      "text": "So this year, please leave your car at Fenwick Primary School, on the main road, and a minibus will take you up the hill every fifteen minutes."
+    },
+    {
+      "speaker": "A",
+      "text": "Once you're there, here's my tip. Everybody heads straight for the telescopes the moment they arrive, so the queues in the first hour or two are enormous. The sky isn't properly dark until about half past nine anyway. So start with some of the indoor activities, and save the telescopes for later on, after ten o'clock, when the crowds have thinned out and the sky's at its best."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, let me run through the main activities, because there's a lot going on. First, of course, the telescope viewing itself, in the new dome and out on the terrace. Society members will help you find things like the craters on the Moon. On ordinary club nights the telescopes are for members only, but at the open night anyone can have a go."
+    },
+    {
+      "speaker": "A",
+      "text": "Do bear in mind, though, that this is the one part of the evening that depends entirely on the sky. If there's thick cloud, there'll be nothing to see, so it simply won't go ahead, although everything else will."
+    },
+    {
+      "speaker": "A",
+      "text": "Then there's the planetarium, down in the basement. The shows run every half hour and last about twenty minutes, the same as in previous years. There are only thirty seats, though, so as soon as you arrive, go to the desk by the entrance and put your name down for a particular show. You can't book these in advance; it's all done on the night."
+    },
+    {
+      "speaker": "A",
+      "text": "In the library room, there's something the society has never offered before. A collector from the valley is lending them a set of meteorites, which are pieces of rock that have fallen to Earth from space, and you'll actually be allowed to hold them. There's no need to reserve anything for this; just turn up."
+    },
+    {
+      "speaker": "A",
+      "text": "For families, the education room is running a workshop where you make a rocket out of a plastic bottle and launch it with a foot pump. It was a big hit last time, and it's really been designed with the under-eights in mind. Older children are welcome, of course, but the organisers did warn me they might find it a bit too simple."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, for anyone who wants to stretch their legs, there's a guided night walk around the top of the hill, where a guide points out the constellations with a laser pointer. It's the only thing you'll have to pay for all evening: three pounds a head, which goes towards the society's running costs."
+    },
+    {
+      "speaker": "A",
+      "text": "It isn't a new idea, because they did it at their last open night too, and it goes ahead whatever the weather, since even through gaps in the cloud there's usually something to point at."
+    },
+    {
+      "speaker": "A",
+      "text": "So that's the Calderbrook Observatory open night, Saturday the 20th of September. Don't forget to pick up your tickets from the library. Now, staying outdoors but coming back down to earth, the valley's autumn farmers' market returns next weekend."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why is the observatory holding an open night this year?",
+          "choices": [
+            "to celebrate the society's fiftieth anniversary",
+            "to raise money for new equipment",
+            "to show people the building after recent work on it"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The presenter rules out A (the fiftieth birthday 'isn't until next year') and B ('it isn't a fundraising event'; the telescope was paid for by a grant). The real reason is that a new dome has been fitted and the society wants people to 'come and see the result'.",
+          "evidence": "the observatory has been shut for eighteen months while the old dome was taken off and a new one fitted, and they're keen for everyone to come and see the result"
+        },
+        {
+          "n": 2,
+          "prompt": "What does the speaker say about tickets?",
+          "choices": [
+            "They have to be fetched from a building in town beforehand.",
+            "They can be reserved on a website.",
+            "They are only available to local residents."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Tickets are collected 'in person' from the library in town 'at any time before the event', which A paraphrases as 'fetched from a building in town beforehand'. B is wrong because tickets are 'not available online' after the booking page crashed. C is the opposite of 'you don't need to live in Calderbrook'.",
+          "evidence": "you collect them in person from Calderbrook Library on Market Street at any time before the event"
+        },
+        {
+          "n": 3,
+          "prompt": "Visitors are asked to",
+          "choices": [
+            "bring something to eat.",
+            "make sure any torch they bring shows a red light.",
+            "bring their own binoculars."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The society asks visitors to cover their torches with 'something red' because white light ruins night vision. Food (A) is not needed because the scouts will sell soup and snacks, and there is 'no need to bring binoculars' (C).",
+          "evidence": "if you bring a torch, you cover the front of it with something red"
+        },
+        {
+          "n": 4,
+          "prompt": "How should visitors travel to the observatory?",
+          "choices": [
+            "by car to a school, then by minibus",
+            "by car to a field beside the observatory",
+            "by train, then on foot"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Visitors should 'leave your car at Fenwick Primary School' and take the minibus. The field next to the observatory (B) was used in previous years but is too soft after the rain, and walking from the station (C) 'isn't really realistic'.",
+          "evidence": "please leave your car at Fenwick Primary School, on the main road, and a minibus will take you up the hill every fifteen minutes"
+        },
+        {
+          "n": 5,
+          "prompt": "When does the speaker recommend using the telescopes?",
+          "choices": [
+            "immediately on arrival",
+            "at about half past nine",
+            "after ten o'clock"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Her tip is to 'save the telescopes for later on, after ten o'clock', when the queues are shorter. Going on arrival (A) is what everyone else does, causing huge queues. Half past nine (B) is only when the sky becomes properly dark.",
+          "evidence": "save the telescopes for later on, after ten o'clock, when the crowds have thinned out"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What does the speaker say about each of the following activities? Choose FIVE answers from the box and write the correct letter, A-G, next to each activity.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is particularly suitable for young children."
+        },
+        {
+          "key": "B",
+          "text": "Places must be reserved on the night."
+        },
+        {
+          "key": "C",
+          "text": "It will not take place if the sky is cloudy."
+        },
+        {
+          "key": "D",
+          "text": "Visitors have to pay to take part."
+        },
+        {
+          "key": "E",
+          "text": "It is being offered for the first time."
+        },
+        {
+          "key": "F",
+          "text": "It lasts longer than in previous years."
+        },
+        {
+          "key": "G",
+          "text": "It is only open to members of the society."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Telescope viewing",
+          "answer": [
+            "C"
+          ],
+          "explanation": "The telescope viewing 'depends entirely on the sky': with thick cloud 'it simply won't go ahead'. G is a trap: the telescopes are for members only on ordinary club nights, 'but at the open night anyone can have a go'.",
+          "evidence": "If there's thick cloud, there'll be nothing to see, so it simply won't go ahead"
+        },
+        {
+          "n": 7,
+          "prompt": "Planetarium shows",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Visitors must go to the desk on arrival and 'put your name down for a particular show'; it is 'all done on the night'. F is a trap: the shows last 'the same as in previous years'.",
+          "evidence": "go to the desk by the entrance and put your name down for a particular show"
+        },
+        {
+          "n": 8,
+          "prompt": "Meteorite display",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The presenter calls it 'something the society has never offered before', which means it is new. No reservation is needed ('just turn up'), so B is wrong.",
+          "evidence": "there's something the society has never offered before"
+        },
+        {
+          "n": 9,
+          "prompt": "Rocket workshop",
+          "answer": [
+            "A"
+          ],
+          "explanation": "The workshop 'has been designed with the under-eights in mind', so it suits young children. Older children may find it 'a bit too simple'. It was popular 'last time', so it is not new (E).",
+          "evidence": "it's really been designed with the under-eights in mind"
+        },
+        {
+          "n": 10,
+          "prompt": "Night walk",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The walk is 'the only thing you'll have to pay for', at three pounds a head. It is not new (E) because it ran at the last open night, and it does not depend on cloud (C) because it 'goes ahead whatever the weather'.",
+          "evidence": "It's the only thing you'll have to pay for all evening: three pounds a head"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "kind": "listening",
+  "id": "ls-t09-p4",
+  "test": 9,
+  "part": 4,
+  "title": "Catching water from fog",
+  "blurb": "A lecture on fog harvesting: how coastal fog forms, natural examples of fog collection, how mesh collectors work, how sites are chosen and why some projects fail.",
+  "topic": "environment",
+  "scenario": "You will hear part of a lecture on collecting drinking water from fog, given to students on an environmental geography course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Leah Brannigan",
+      "role": "Lecturer in environmental geography",
+      "gender": "female",
+      "accent": "american"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone. In our last session we looked at large-scale ways of supplying water to dry regions, such as dams and desalination plants. Today I want to look at something far smaller and cheaper, which is collecting water from fog. It sounds almost too simple to work, but in the right places it can provide a village with clean drinking water for years."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start with fog itself. Fog is basically a cloud that's formed at ground level. It's made up of millions of water droplets, each one so light that it doesn't fall as rain but simply hangs in the air and drifts with the wind. And some of the foggiest places on Earth are also among the driest. Along certain desert coastlines, cold ocean currents cool the air just above the sea, and the moisture in that air condenses into thick banks of fog."
+    },
+    {
+      "speaker": "A",
+      "text": "The wind then pushes that fog inland, over land where it may hardly rain for years at a time. So the water is there, passing right overhead; the challenge is how to catch it."
+    },
+    {
+      "speaker": "A",
+      "text": "Interestingly, nature got there first. On El Hierro, one of the Canary Islands, there are historical accounts of a large tree that the islanders treated as sacred. Fog would drift through it, and water would collect on its branches, or rather on its leaves, since that's where the droplets actually settled, and then drip to the ground. People gathered it in pools beneath the tree, and for a long time this was an important source of water on the island."
+    },
+    {
+      "speaker": "A",
+      "text": "An even more remarkable example is a small beetle that lives in the Namib Desert, in southern Africa. On foggy mornings, it climbs to the top of a sand dune, faces into the wind and tilts its body forward. Droplets of fog collect on its back, and when they're heavy enough, they roll down towards its mouth. Engineers have studied the surface of the beetle closely to see whether it can help them design better collectors."
+    },
+    {
+      "speaker": "A",
+      "text": "So how does a modern fog collector work? The basic design is very simple. You take a large net made of fine plastic mesh and stretch it between two posts, so that it stands upright. As the fog blows through, tiny droplets hit the threads of the mesh and stick to them. They join up with other droplets, become heavier, and start to run downwards."
+    },
+    {
+      "speaker": "A",
+      "text": "At the bottom of the net there's a gutter, which catches the water and channels it into a pipe, and the pipe carries it down to a storage tank. The tank is usually placed lower down the slope, nearer the village, and it's covered to keep out dust, insects and birds. Most projects also use two layers of mesh, because a single layer lets a lot of the smaller droplets slip straight through."
+    },
+    {
+      "speaker": "A",
+      "text": "So, apart from the occasional repair, that's really all there is to it. There are no moving parts, and because gravity does all the work, the system needs no electricity at all, which is a huge advantage in remote mountain villages."
+    },
+    {
+      "speaker": "A",
+      "text": "Choosing the right site is crucial. You need fog on a large number of days in the year, which usually means high ground, a few hundred metres above sea level, where the fog is thickest. People often assume that the net should simply face the sea, but what really matters is the direction of the wind, and the two aren't always the same. So the net must be set up at right angles to the wind, so that the fog passes through the mesh rather than around the sides."
+    },
+    {
+      "speaker": "A",
+      "text": "Because fog varies so much from season to season, a project shouldn't simply build a full set of nets and hope for the best. Instead, a small test collector of about one square metre is set up first. Some groups have left it in place for just a month or two, but that can be very misleading. The standard advice is to run it for a full year, so that you know exactly how much water you'll get in every season."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, what can go wrong? You might expect the weather to be the biggest danger, and it's true that strong winds can tear the mesh. Others have suggested that projects fail because they run out of money. But when researchers looked at projects that had been abandoned, neither of those was the most common reason. It was a lack of maintenance. Once the engineers left, nobody was responsible for tightening the nets or clearing the pipes."
+    },
+    {
+      "speaker": "A",
+      "text": "Within a few years, the collectors simply stopped working. The projects that last tend to be the ones where the local community owns the equipment and has been trained to look after it from the very start."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, fog water isn't only used for drinking. Some villages use it to water small vegetable gardens. But what's attracting more attention is using it to grow trees on hillsides that were cleared long ago. Once the young trees are established, their leaves start catching fog themselves, just like the tree on El Hierro."
+    },
+    {
+      "speaker": "A",
+      "text": "The hope is that eventually the forest will be able to water itself, and the nets can be moved somewhere else. Next week, we'll look at the economics of these schemes in more detail."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Fog harvesting",
+        "text": "# Where fog forms\n- Fog droplets are light enough to stay in the air and move with the wind\n- On some desert coasts, cold [[1]] in the ocean cool the air and create fog\n# Natural examples\n- El Hierro, Canary Islands: water dripped from the [[2]] of a tree and was collected in pools\n- A desert beetle faces the wind; fog collects on its [[3]] and runs to its mouth\n# How a collector works\n- An upright [[4]] of fine mesh is fixed between two posts\n- Water runs into a [[5]], then through a pipe to a tank\n- Gravity moves the water, so no [[6]] is required\n# Choosing a site\n- High ground with frequent fog\n- The mesh must be at right angles to the [[7]]\n- A small test collector should be used for a whole [[8]] first\n# Lessons from failed projects\n- Main cause of failure: a lack of [[9]] once the engineers have gone\n- Successful schemes are owned by local communities\n# Other uses\n- Fog water helps young [[10]] survive on bare hillsides until their own leaves catch fog"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "currents"
+          ],
+          "explanation": "The lecturer says that along some desert coastlines 'cold ocean currents cool the air just above the sea'. The notes reword 'cool the air' and 'moisture condenses into fog' as 'cool the air and create fog'.",
+          "evidence": "cold ocean currents cool the air just above the sea"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "leaves"
+          ],
+          "explanation": "The lecturer first says the water collected 'on its branches', then corrects herself: 'or rather on its leaves', because that is where the droplets settled. So 'branches' is the trap, and the water dripped from the leaves.",
+          "evidence": "or rather on its leaves"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "back"
+          ],
+          "explanation": "The beetle tilts its body forward and 'droplets of fog collect on its back', then roll towards its mouth. The notes paraphrase 'roll down towards its mouth' as 'runs to its mouth'.",
+          "evidence": "Droplets of fog collect on its back"
+        },
+        {
+          "n": 4,
+          "answer": [
+            "net"
+          ],
+          "explanation": "A modern collector is 'a large net made of fine plastic mesh' stretched between two posts so that it 'stands upright'. The notes paraphrase 'stands upright' as 'upright' and 'stretch it between two posts' as 'fixed between two posts'.",
+          "evidence": "You take a large net made of fine plastic mesh and stretch it between two posts"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "gutter"
+          ],
+          "explanation": "At the bottom of the net 'there's a gutter, which catches the water and channels it into a pipe'. The pipe and the tank are already in the notes, so the missing item is the gutter.",
+          "evidence": "At the bottom of the net there's a gutter"
+        },
+        {
+          "n": 6,
+          "answer": [
+            "electricity"
+          ],
+          "explanation": "The system has no moving parts and, because gravity does all the work, it 'needs no electricity at all'. 'Needs' is paraphrased as 'is required'. 'Repair' is mentioned, but the lecturer says repairs are occasionally needed, so it cannot fill this gap.",
+          "evidence": "the system needs no electricity at all"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "wind"
+          ],
+          "explanation": "People 'often assume' the net should face the sea, which makes 'sea' tempting. The lecturer says what really matters is the wind, and the two are not always the same, so the net 'must be set up at right angles to the wind'.",
+          "evidence": "So the net must be set up at right angles to the wind"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "year"
+          ],
+          "explanation": "Some groups have tested for 'just a month or two', but the lecturer calls this misleading, so 'month' is the trap. The standard advice is to run the test collector 'for a full year', which the notes give as 'a whole year'.",
+          "evidence": "The standard advice is to run it for a full year"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "maintenance"
+          ],
+          "explanation": "Two other explanations are mentioned and rejected: strong winds can tear the mesh, and some say projects run out of money, but 'neither of those was the most common reason'. The main cause was 'a lack of maintenance', which matches the wording of the notes.",
+          "evidence": "It was a lack of maintenance."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "trees"
+          ],
+          "explanation": "Vegetable gardens are mentioned first, but they are near villages, and the lecturer moves on to what is 'attracting more attention': growing trees on hillsides that were cleared long ago, whose leaves then catch fog themselves. 'Hillsides that were cleared' is paraphrased as 'bare hillsides'. 'Forest' does not fit 'young ... their own leaves'.",
+          "evidence": "using it to grow trees on hillsides that were cleared long ago"
+        }
+      ]
+    }
+  ]
+}

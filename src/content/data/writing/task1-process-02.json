@@ -1,0 +1,321 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-process-02",
+  "items": [
+    {
+      "id": "t1-process-7",
+      "visualType": "process",
+      "topic": "science",
+      "title": "How a limestone cave and its stalactites form",
+      "prompt": "The diagram below shows how a limestone cave is formed and how stalactites and stalagmites develop inside it.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "process",
+          "title": "Formation of a limestone cave",
+          "layout": "linear",
+          "steps": [
+            {
+              "label": "Rainfall",
+              "detail": "Rainwater absorbs carbon dioxide from the air and the soil, becoming a weak acid",
+              "icon": "rain"
+            },
+            {
+              "label": "Seeping",
+              "detail": "The acidic water seeps down through cracks in the limestone",
+              "icon": "water"
+            },
+            {
+              "label": "Dissolving",
+              "detail": "The acid slowly dissolves the rock, so the cracks become wider",
+              "icon": "filter"
+            },
+            {
+              "label": "Passages form",
+              "detail": "Over hundreds of thousands of years, the cracks grow into underground passages full of water",
+              "icon": "pipe"
+            },
+            {
+              "label": "Draining",
+              "detail": "The water table falls and the passages drain, leaving air-filled caves",
+              "icon": "tank"
+            },
+            {
+              "label": "Dripping",
+              "detail": "Water drips from the cave roof; each drop releases carbon dioxide and leaves a tiny ring of calcite",
+              "icon": "water"
+            },
+            {
+              "label": "Stalactites and stalagmites",
+              "detail": "Stalactites grow down from the roof and stalagmites up from the floor where drops land, often by less than 1 mm a year"
+            },
+            {
+              "label": "Column",
+              "detail": "Where a stalactite and a stalagmite meet, they join to form a column"
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "A slow natural process in two phases: in stages 1-5 water removes rock and hollows out a cave; in stages 6-8, once the cave has drained, dripping water deposits calcite and builds stalactites, stalagmites and columns.",
+        "keyFeatures": [
+          "Rain absorbs carbon dioxide from the air and the soil and becomes a weak acid, which seeps down through cracks in the limestone.",
+          "The acid dissolves the rock and widens the cracks, which over hundreds of thousands of years become water-filled passages.",
+          "When the water table falls, the passages drain and become air-filled caves.",
+          "Drops from the roof release carbon dioxide and leave calcite: stalactites grow down, stalagmites grow up, often by less than 1 mm a year, and may join as a column."
+        ],
+        "grouping": "Split where the water stops removing rock and starts adding it: paragraph 3 covers stages 1-5 (rain to an air-filled cave); paragraph 4 covers stages 6-8 (dripping water to a column)."
+      },
+      "modelAnswer": "The diagram explains how a cave is created in limestone and how stalactites and stalagmites later develop inside it.\n\nOverall, this natural process takes an extremely long time and falls into two phases. In the first, water dissolves the rock and hollows out a cave, whereas in the second, after the cave has drained, water begins to deposit mineral instead of removing it.\n\nThe process starts when rain absorbs carbon dioxide from the air and the soil, which turns it into a weak acid. This seeps down through cracks in the limestone and gradually dissolves the rock, so the cracks are widened. Over hundreds of thousands of years, they are enlarged into underground passages full of water, and when the water table eventually falls, these drain to leave air-filled caves.\n\nFrom this point on, water dripping from the cave roof releases carbon dioxide, and a tiny ring of calcite is left behind by each drop. In this way, stalactites are built up downwards from the roof, while stalagmites rise from the floor where the drops land, often by less than 1 mm a year. Eventually, a stalactite and a stalagmite may meet and join to form a column.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "falls into two phases",
+          "why": "A compact way to announce the structure of the process in the overview, so the reader knows how the detail will be divided."
+        },
+        {
+          "phrase": "water begins to deposit mineral instead of removing it",
+          "why": "Pins down the turning point of the whole diagram: the water that hollowed out the cave later adds rock to it."
+        },
+        {
+          "phrase": "which turns it into a weak acid",
+          "why": "A relative clause with 'which' links cause and result inside one sentence instead of two short ones."
+        },
+        {
+          "phrase": "so the cracks are widened",
+          "why": "A passive result clause: the cracks are what matter here, not what widens them, so they become the subject."
+        },
+        {
+          "phrase": "Over hundreds of thousands of years",
+          "why": "Keeps the time scale from the diagram without inventing an exact figure the diagram does not give."
+        },
+        {
+          "phrase": "a tiny ring of calcite is left behind by each drop",
+          "why": "The passive with 'by' moves the new information (calcite) to the front and keeps 'each drop' as the agent."
+        },
+        {
+          "phrase": "often by less than 1 mm a year",
+          "why": "Copies the figure with its unit and keeps the hedge 'often', so an approximate rate is not reported as a fixed one."
+        }
+      ],
+      "tips": [
+        "Natural processes still need a clear overview. Look for the point where the process changes direction; here the water first removes rock and later adds it, which gives you two phases and two body paragraphs.",
+        "Mix active and passive verbs sensibly. 'Rain absorbs carbon dioxide' is natural in the active, but 'the cracks are widened' and 'stalactites are built up' put the important thing first.",
+        "Report time words exactly as the diagram gives them. 'Over hundreds of thousands of years' and 'less than 1 mm a year' are both on the cards; do not turn them into precise numbers of your own.",
+        "You do not need scientific knowledge beyond the diagram. Describe what each card says in your own words and leave out any extra explanation of the chemistry."
+      ]
+    },
+    {
+      "id": "t1-process-8",
+      "visualType": "process",
+      "topic": "technology",
+      "title": "Manufacturing wooden pencils",
+      "prompt": "The diagram below shows how wooden pencils are manufactured.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "process",
+          "title": "Pencil manufacture",
+          "layout": "linear",
+          "steps": [
+            {
+              "label": "Mixing",
+              "detail": "Powdered graphite is mixed with clay and water; more clay gives a harder lead",
+              "icon": "mix"
+            },
+            {
+              "label": "Extruding",
+              "detail": "The paste is forced through a narrow tube to form thin rods, which are cut to length",
+              "icon": "gear"
+            },
+            {
+              "label": "Firing",
+              "detail": "The rods are dried and then fired in a kiln at about 1,000°C",
+              "icon": "fire"
+            },
+            {
+              "label": "Waxing",
+              "detail": "Fired leads are dipped in hot wax so that they write smoothly",
+              "icon": "tank"
+            },
+            {
+              "label": "Sawing",
+              "detail": "Cedar wood is sawn into thin slats",
+              "icon": "cut"
+            },
+            {
+              "label": "Grooving",
+              "detail": "Parallel grooves are cut into each slat",
+              "icon": "gear"
+            },
+            {
+              "label": "Assembling",
+              "detail": "A lead is laid in each groove and a second grooved slat is glued on top",
+              "icon": "press"
+            },
+            {
+              "label": "Shaping",
+              "detail": "The wooden 'sandwich' is cut into separate pencils, each shaped into a hexagon",
+              "icon": "cut"
+            },
+            {
+              "label": "Painting",
+              "detail": "Pencils are given several coats of paint and stamped with their hardness grade",
+              "icon": "dry"
+            },
+            {
+              "label": "Packing",
+              "detail": "Pencils are sharpened, checked and packed in boxes",
+              "icon": "pack"
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Ten stages that make two components and then combine them: stages 1-4 produce the lead from graphite and clay, stages 5-6 prepare the cedar casing, and stages 7-10 join, shape, finish and pack the pencils.",
+        "keyFeatures": [
+          "Graphite powder is mixed with clay and water (more clay gives a harder lead), forced through a narrow tube into rods and cut to length.",
+          "The rods are dried, fired in a kiln at about 1,000°C and dipped in hot wax so that they write smoothly.",
+          "Cedar is sawn into thin slats with parallel grooves; a lead goes in each groove and a second slat is glued on top.",
+          "The sandwich is cut into hexagonal pencils, which are painted, stamped with their grade, sharpened, checked and boxed."
+        ],
+        "grouping": "Group by component: paragraph 3 covers the lead (stages 1-4); paragraph 4 covers the wooden casing and everything after the two are joined (stages 5-10)."
+      },
+      "modelAnswer": "The diagram outlines the stages involved in producing wooden pencils.\n\nBroadly, the ten-step process makes two separate parts and then brings them together. The writing core, or lead, is produced first from graphite and clay, after which a cedar casing is prepared, and the finished pencils are then assembled, shaped, decorated and packed.\n\nAt the start, powdered graphite is mixed with clay and water, and the proportion of clay determines how hard the lead will be. This paste is forced through a narrow tube to make thin rods, which are cut to length, dried and fired in a kiln at about 1,000°C. Once fired, the leads are dipped in hot wax so that they write smoothly.\n\nCedar wood is then sawn into thin slats, and a row of parallel grooves is cut into each of them. After a lead has been laid in every groove, a second grooved slat is glued on top to form a kind of sandwich. This is cut into individual pencils, each of which is shaped into a hexagon. Finally, they are given several coats of paint, stamped with their hardness grade, sharpened, checked and packed in boxes.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "makes two separate parts and then brings them together",
+          "why": "Gives the overview a shape: the reader immediately sees why the lead and the wood are described in different places."
+        },
+        {
+          "phrase": "the proportion of clay determines how hard the lead will be",
+          "why": "Paraphrases 'more clay gives a harder lead' with a more formal verb ('determines') instead of copying the card."
+        },
+        {
+          "phrase": "which are cut to length, dried and fired in a kiln at about 1,000°C",
+          "why": "Three passive participles share one auxiliary, and the temperature is copied exactly with its unit and the word about."
+        },
+        {
+          "phrase": "Once fired, the leads are dipped in hot wax",
+          "why": "A reduced time clause ('Once fired') links two stages smoothly without repeating 'after they have been fired'."
+        },
+        {
+          "phrase": "After a lead has been laid in every groove",
+          "why": "The present perfect passive after a time conjunction shows that one step must be finished before the next begins."
+        },
+        {
+          "phrase": "each of which is shaped into a hexagon",
+          "why": "Reports both actions on one card in a single relative clause."
+        },
+        {
+          "phrase": "stamped with their hardness grade",
+          "why": "Keeps the technical noun from the diagram, which is clearer than a vague paraphrase such as 'marked'."
+        }
+      ],
+      "tips": [
+        "When a diagram builds two components, say so in the overview and give each its own paragraph. Here the lead is made first and the wooden casing second, so the report has a natural split.",
+        "Use the present simple passive for factory processes ('is mixed', 'are fired', 'is glued'). The people and machines doing the work are not important.",
+        "Vary your sequencers: 'At the start', 'Once fired', 'then', 'After ... has been', 'Finally'. Avoid starting every sentence with 'Next'.",
+        "A card may contain more than one action (sharpened, checked and packed). Report all of them; leaving one out is a lost detail, and inventing a reason for it is not needed."
+      ]
+    },
+    {
+      "id": "t1-process-9",
+      "visualType": "process",
+      "topic": "nature",
+      "title": "The life cycle of a dragonfly",
+      "prompt": "The diagram below shows the life cycle of a dragonfly.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "process",
+          "title": "Life cycle of a dragonfly",
+          "layout": "cycle",
+          "steps": [
+            {
+              "label": "Egg-laying",
+              "detail": "The female lays eggs in water or inside the stem of a water plant",
+              "icon": "egg"
+            },
+            {
+              "label": "Hatching",
+              "detail": "Most eggs hatch within a few weeks into wingless nymphs",
+              "icon": "water"
+            },
+            {
+              "label": "Nymph",
+              "detail": "The nymph lives underwater for months or even years, hunting insect larvae, tadpoles and small fish",
+              "icon": "fish"
+            },
+            {
+              "label": "Moulting",
+              "detail": "As it grows, the nymph sheds its skin 6-15 times",
+              "icon": "insect"
+            },
+            {
+              "label": "Emergence",
+              "detail": "The fully grown nymph climbs a plant stem out of the water; its skin splits and the adult pulls itself free",
+              "icon": "leaf"
+            },
+            {
+              "label": "Wing drying",
+              "detail": "The adult pumps fluid into its wings, which take a few hours to harden before its first flight",
+              "icon": "sun"
+            },
+            {
+              "label": "Adult life",
+              "detail": "For several weeks the adult hunts flying insects and mates near water",
+              "icon": "insect"
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "A seven-stage cycle with two habitats: the dragonfly spends the long early part of its life underwater as a wingless nymph and only the final stages, from emergence onwards, in the air as a winged adult.",
+        "keyFeatures": [
+          "Eggs are laid in water or inside the stem of a water plant and most hatch within a few weeks into wingless nymphs.",
+          "The nymph lives underwater for months or even years, hunting insect larvae, tadpoles and small fish, and sheds its skin 6-15 times.",
+          "The grown nymph climbs a plant stem out of the water, its skin splits and the adult pulls itself free; its wings take a few hours to harden.",
+          "The adult hunts flying insects for several weeks and mates near water, after which eggs are laid again."
+        ],
+        "grouping": "Divide by habitat: paragraph 3 covers the underwater stages (egg-laying to moulting); paragraph 4 covers emergence and adult life and closes the cycle."
+      },
+      "modelAnswer": "The diagram depicts the seven stages in the life cycle of a dragonfly.\n\nWhat stands out is that the insect spends by far the longest part of its life underwater as a nymph, and that only the last stages, from emergence onwards, take place in the air. Along the way, it changes dramatically in form, from a wingless young insect into a flying adult.\n\nThe cycle starts when eggs are laid by the female, either in water or inside the stem of a water plant. Most of them hatch within a few weeks into wingless nymphs, which then live underwater for months or even years, preying on insect larvae, tadpoles and small fish. As a nymph grows, it sheds its skin between 6 and 15 times.\n\nWhen it is fully grown, the nymph climbs up a plant stem and out of the water. Its skin then splits open and the adult pulls itself free. Fluid is pumped into its wings, which need a few hours to harden before it can make its first flight. For several weeks after that, the adult hunts flying insects and mates near water, and once the female has laid her eggs, the cycle begins again.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "What stands out is that",
+          "why": "A cleft opening that signals the overview clearly without the over-used word Overall."
+        },
+        {
+          "phrase": "from emergence onwards",
+          "why": "'Onwards' marks a point in the cycle after which everything is different, which suits a two-part life cycle."
+        },
+        {
+          "phrase": "it changes dramatically in form",
+          "why": "Names the key feature of the cycle (a change of body shape) in general terms, which is what an overview needs."
+        },
+        {
+          "phrase": "eggs are laid by the female",
+          "why": "A passive opening keeps the eggs, the start of the cycle, as the subject of the sentence."
+        },
+        {
+          "phrase": "preying on insect larvae, tadpoles and small fish",
+          "why": "'Preying on' paraphrases 'hunting' and keeps the full list from the card."
+        },
+        {
+          "phrase": "between 6 and 15 times",
+          "why": "Rewrites the range '6-15' in words that read naturally in a sentence."
+        },
+        {
+          "phrase": "the cycle begins again",
+          "why": "A cycle diagram has no end, so the last sentence links the final stage back to the first."
+        }
+      ],
+      "tips": [
+        "For a life cycle, show the loop: start with the stage marked first, finish with the stage that leads back to it, and say so ('the cycle begins again').",
+        "Look for a contrast between stages for the overview. Here it is water against air and a wingless nymph against a winged adult.",
+        "Natural cycles mix active and passive verbs. 'The nymph climbs' and 'the adult hunts' are natural active forms, while 'eggs are laid' and 'fluid is pumped' put the thing being acted on first.",
+        "Keep vague time words vague. The diagram says 'a few weeks', 'months or even years' and 'a few hours'; do not replace them with exact numbers."
+      ]
+    }
+  ]
+}

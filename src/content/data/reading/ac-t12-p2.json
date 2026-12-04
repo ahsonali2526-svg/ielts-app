@@ -1,0 +1,297 @@
+{
+  "kind": "reading",
+  "id": "ac-t12-p2",
+  "module": "academic",
+  "test": 12,
+  "part": 2,
+  "title": "The Forgotten Meadows",
+  "blurb": "Seagrass shelters fish, steadies coastlines and buries carbon, yet it is vanishing with little notice. Can replanting, or carbon credits, bring it back?",
+  "topic": "environment",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "The Forgotten Meadows",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Walk along a sheltered beach almost anywhere outside the polar regions and you may find tangled ribbons of green or brown leaves lying at the tideline. Most people assume they are seaweed. Often they are something quite different: the leaves of seagrass, a group of several dozen species which grow in shallow coastal water on every continent except Antarctica, sometimes in meadows large enough to be mapped from satellites. Yet seagrass has received only a fraction of the attention, and the funding, given to coral reefs or mangrove forests, and it is disappearing with remarkably little public notice."
+        },
+        {
+          "label": "B",
+          "text": "The difference between seagrass and seaweed is not a technicality. Seaweeds are algae, which absorb nutrients directly through their surfaces and cling to rocks with simple holdfasts. Seagrasses, by contrast, are flowering plants with roots, leaves and veins, descended from land plants that returned to the sea many millions of years ago. Most release pollen into the water, where currents carry it to other flowers. They also spread by sending out horizontal underground stems, known as rhizomes, from which new shoots rise. A single plant can therefore grow into a meadow of genetically identical shoots, and some meadows of the Mediterranean species Posidonia oceanica are thought to have been growing as one organism for many thousands of years."
+        },
+        {
+          "label": "C",
+          "text": "Ecologists value these meadows for several reasons. Their leaves slow the movement of water, so that sediment settles and the water becomes clearer, while their roots bind the sea floor and reduce erosion during storms. The dense cover shelters young fish and shellfish, including species that are later caught commercially, and the leaves are grazed by green turtles, dugongs and manatees. Studies comparing fishing grounds with and without nearby seagrass have often found larger catches where the meadows are intact, although separating the effect of seagrass from other local factors is not always straightforward."
+        },
+        {
+          "label": "D",
+          "text": "In recent years, however, it is the role of seagrass in storing carbon that has attracted most interest. Like other plants, seagrasses absorb carbon dioxide as they grow, but the important process happens beneath them. Dead leaves and roots, together with organic particles trapped from passing water, collect in the sediment, and because that sediment contains very little oxygen, the material decomposes extremely slowly. Carbon can remain locked away there for centuries, or even millennia. By commonly quoted estimates, seagrass meadows cover well under one per cent of the sea floor, yet they account for a substantial share of the carbon buried in ocean sediments each year. The weakness of such a store is that it depends on being left alone. When a meadow is destroyed and its sediment is stirred up or exposed, much of the carbon gathered over long periods may be returned to the water and the atmosphere."
+        },
+        {
+          "label": "E",
+          "text": "Unfortunately, seagrass is being lost on a large scale, and the most widespread cause lies not in the sea but on land. Fertilisers washed from farmland and poorly treated sewage carry nutrients into coastal waters, where they feed the growth of algae; these cloud the water and coat the seagrass leaves, cutting off the light the plants need. Dredging for ports, coastal construction and the anchors and chains of moored boats cause more direct damage, scouring bare patches into otherwise healthy meadows. Disease can also play a part. In the early 1930s a wasting disease swept through the eelgrass of the North Atlantic, killing most of it on both the American and European coasts, and in some bays it has never fully returned. Rising sea temperatures now add a further source of stress, especially in shallow, enclosed waters."
+        },
+        {
+          "label": "F",
+          "text": "Faced with these losses, conservationists have turned to replanting. Early efforts usually involved divers digging up shoots from healthy meadows and transplanting them one by one into bare areas, a method that is slow, costly and harmful to the donor meadow. More recent projects collect seeds instead and sow them over larger areas. Results have been uneven. Dr Ines Carvalho, a coastal ecologist who has monitored restoration sites for more than fifteen years, believes that many past projects produced little lasting growth. 'In most of the failures I have studied, the planting itself was done perfectly well,' she says. 'The problem was the water. If the conditions that killed the original meadow have not changed, the new one will die for the same reasons.' She therefore argues that money spent on reducing pollution from the land often achieves more than money spent on planting."
+        },
+        {
+          "label": "G",
+          "text": "Funding remains the central difficulty, and here a newer idea has emerged. Because seagrass stores carbon, restoration projects could in principle sell carbon credits to companies wishing to offset their own emissions. Kwabena Osei-Tutu, an environmental economist, believes this could transform the field: 'For the first time, a healthy meadow would have a price that someone is willing to pay.' Others are more cautious. Measuring how much carbon a young meadow actually stores is difficult and expensive, and a newly planted meadow may take many years to bury significant amounts. There is also the question of permanence: a credit sold on the basis of carbon stored for a century means little if the meadow is destroyed by a storm or a new harbour a decade later. On one point, however, supporters and critics agree. Protecting the meadows that still exist is far cheaper, and far more certain, than trying to recreate them once they have gone."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "A true plant, not a seaweed"
+        },
+        {
+          "key": "ii",
+          "text": "Why meadows lock so much away, and how it can be undone"
+        },
+        {
+          "key": "iii",
+          "text": "A single disease that changed an ocean"
+        },
+        {
+          "key": "iv",
+          "text": "Shelter, food and calmer water"
+        },
+        {
+          "key": "v",
+          "text": "The rising value of coastal land"
+        },
+        {
+          "key": "vi",
+          "text": "Damage from several directions"
+        },
+        {
+          "key": "vii",
+          "text": "Why putting plants back often disappoints"
+        },
+        {
+          "key": "viii",
+          "text": "Seagrass and coral reefs compared"
+        },
+        {
+          "key": "ix",
+          "text": "A market-based answer to a shortage of money"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": [
+            "i"
+          ],
+          "explanation": "Paragraph B explains why seagrass is not a seaweed: it is a flowering plant with roots, leaves and veins, descended from land plants, which spreads by rhizomes. Heading viii may tempt because coral reefs appear in paragraph A, but they are never compared with seagrass.",
+          "evidence": "Seagrasses, by contrast, are flowering plants with roots, leaves and veins"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph C lists the benefits of meadows to coastal life: clearer, slower water, shelter for young fish and shellfish, and food for turtles, dugongs and manatees. The heading sums up these three services.",
+          "evidence": "The dense cover shelters young fish and shellfish, including species that are later caught commercially, and the leaves are grazed by green turtles, dugongs and manatees."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": [
+            "ii"
+          ],
+          "explanation": "Paragraph D explains why seagrass sediment keeps carbon for so long (little oxygen, slow decay), then says the store depends on being left alone and is released when a meadow is destroyed. Heading ii covers both halves: what is 'locked away' and how that can be 'undone'.",
+          "evidence": "The weakness of such a store is that it depends on being left alone."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph E describes many causes of loss: pollution from land, dredging and boats, disease and warmer seas. Heading iii is tempting because of the 1930s wasting disease, but that is only one example, not the main idea of the paragraph.",
+          "evidence": "Unfortunately, seagrass is being lost on a large scale, and the most widespread cause lies not in the sea but on land."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "Paragraph F describes replanting methods and explains that 'results have been uneven', with Dr Carvalho saying many projects failed because the water had not improved. The heading 'why putting plants back often disappoints' matches this.",
+          "evidence": "Results have been uneven."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "Paragraph G opens with funding as 'the central difficulty' and discusses selling carbon credits to companies as a way to pay for restoration, with its drawbacks. 'A shortage of money' paraphrases the funding problem and 'market-based' refers to selling credits. Heading v mentions value and land, but the paragraph is not about land prices.",
+          "evidence": "Funding remains the central difficulty, and here a newer idea has emerged. Because seagrass stores carbon, restoration projects could in principle sell carbon credits to companies wishing to offset their own emissions."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-I, below.",
+      "options": [
+        {
+          "key": "A",
+          "text": "small"
+        },
+        {
+          "key": "B",
+          "text": "growing"
+        },
+        {
+          "key": "C",
+          "text": "oxygen"
+        },
+        {
+          "key": "D",
+          "text": "light"
+        },
+        {
+          "key": "E",
+          "text": "centuries"
+        },
+        {
+          "key": "F",
+          "text": "decades"
+        },
+        {
+          "key": "G",
+          "text": "damaged"
+        },
+        {
+          "key": "H",
+          "text": "planted"
+        },
+        {
+          "key": "I",
+          "text": "nutrients"
+        }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "Seagrass as a carbon store",
+        "text": "Seagrass meadows occupy only a [[7]] proportion of the sea floor, but they are important stores of carbon. Plant remains and other organic matter build up in the sediment, where a shortage of [[8]] means that they break down very slowly. As a result, the carbon may stay there for [[9]] or longer. However, if a meadow is [[10]], a large part of this stored carbon can escape."
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph D says meadows 'cover well under one per cent of the sea floor', which is a small proportion. 'Growing' is not supported: the passage says seagrass is being lost, not spreading.",
+          "evidence": "seagrass meadows cover well under one per cent of the sea floor"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph D explains that the sediment 'contains very little oxygen', so material decomposes slowly. 'A shortage of' paraphrases 'very little'. Light and nutrients are discussed in paragraph E, in connection with the causes of loss, not decay.",
+          "evidence": "because that sediment contains very little oxygen, the material decomposes extremely slowly"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph D states that carbon can remain 'for centuries, or even millennia'; 'or longer' in the summary stands for 'or even millennia'. 'Decades' is too short a period and does not appear in this context.",
+          "evidence": "Carbon can remain locked away there for centuries, or even millennia."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "G"
+          ],
+          "explanation": "The end of paragraph D says that when a meadow is 'destroyed' and its sediment disturbed, the carbon may be released. 'Damaged' paraphrases this. 'Planted' gives the opposite situation.",
+          "evidence": "When a meadow is destroyed and its sediment is stirred up or exposed, much of the carbon gathered over long periods may be returned to the water and the atmosphere."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "What does the example of eelgrass in the North Atlantic suggest?",
+          "choices": [
+            "Disease has become the leading cause of seagrass loss.",
+            "A lost meadow may remain absent for a very long time.",
+            "Eelgrass is more easily harmed by pollution than other seagrasses.",
+            "Losses on one side of an ocean soon spread to the other side."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph E says the eelgrass died in the early 1930s and that 'in some bays it has never fully returned', so some meadows have been missing for around ninety years. Option A is wrong because the 'most widespread cause' of loss lies on land, and option D only echoes the mention of both coasts; the passage says nothing about the disease spreading from one to the other.",
+          "evidence": "In the early 1930s a wasting disease swept through the eelgrass of the North Atlantic, killing most of it on both the American and European coasts, and in some bays it has never fully returned."
+        },
+        {
+          "n": 12,
+          "prompt": "Which course of action would Dr Carvalho be most likely to recommend for a bay where seagrass has died because of farm run-off?",
+          "choices": [
+            "Use experienced divers so that the shoots are planted correctly.",
+            "Sow seeds rather than transplant shoots from another meadow.",
+            "Leave the bay alone, since replanting there is bound to fail.",
+            "Reduce the run-off before attempting to replant the bay."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Dr Carvalho says failures happened because 'the conditions that killed the original meadow' had not changed, and that money spent on reducing pollution from the land often achieves more than planting. Option C goes too far: she does not say replanting is pointless, only that it fails if the cause remains. Option A contradicts her view that the planting itself 'was done perfectly well'.",
+          "evidence": "She therefore argues that money spent on reducing pollution from the land often achieves more than money spent on planting."
+        },
+        {
+          "n": 13,
+          "prompt": "Why does the writer mention a storm or a new harbour in paragraph G?",
+          "choices": [
+            "to give examples of threats that carbon credits would help to prevent",
+            "to explain why measuring the carbon in a meadow is expensive",
+            "to show that the carbon a credit pays for may not stay stored",
+            "to suggest that restoration should avoid busy stretches of coast"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The storm and the harbour illustrate 'the question of permanence': a credit based on carbon stored for a century 'means little' if the meadow is destroyed ten years later and the carbon is released. Option B refers to a different problem mentioned just before, and option A reverses the point, since the credits cannot prevent such events.",
+          "evidence": "There is also the question of permanence: a credit sold on the basis of carbon stored for a century means little if the meadow is destroyed by a storm or a new harbour a decade later."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "dugongs",
+      "meaning": "large plant-eating sea mammals found in warm coastal waters"
+    },
+    {
+      "term": "dredging",
+      "meaning": "digging out mud and sand from the bottom of the sea or a river, for example to make it deeper for ships"
+    },
+    {
+      "term": "offset",
+      "meaning": "balance one thing against another, for example by paying for carbon to be stored to make up for emissions"
+    }
+  ]
+}

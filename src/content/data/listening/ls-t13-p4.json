@@ -1,0 +1,156 @@
+{
+  "kind": "listening",
+  "id": "ls-t13-p4",
+  "test": 13,
+  "part": 4,
+  "title": "Talking in whistles: how whistled speech works",
+  "blurb": "A linguistics lecture on whistled forms of speech: where they are found, how a whistle can carry words, three communities that use them and what brain research suggests.",
+  "topic": "language",
+  "scenario": "You will hear part of a lecture on whistled speech, given to students on a linguistics course.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Mereana Whitcombe",
+      "role": "Lecturer in linguistics",
+      "gender": "female",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon. So far in this module we've looked at spoken and signed languages, but today I want to turn to something many of you won't have come across: whistled speech. And I should say straight away that this isn't the same thing as whistling a tune, or the kind of whistle you'd use to call a dog. In whistled speech, people hold real conversations, with full sentences, using nothing but a whistle."
+    },
+    {
+      "speaker": "A",
+      "text": "One important point first. Whistled speech isn't usually a separate language. It's a way of transmitting an ordinary spoken language, rather like writing is. So when we talk about 'whistled Spanish' or 'whistled Turkish', we mean Spanish or Turkish, carried by a whistle instead of the voice."
+    },
+    {
+      "speaker": "A",
+      "text": "Researchers have now recorded whistled speech in several dozen communities around the world. You might expect these to be in wide open places, such as deserts or grasslands, but in fact that's not where we find them. Almost all of them are in steep mountains or in dense forest, where people working outside are often out of sight of each other, and where walking over to have a conversation could take an hour or more."
+    },
+    {
+      "speaker": "A",
+      "text": "Why whistle rather than shout? The first reason is range. A shout is usually understood over a few hundred metres at most, whereas in good conditions a whistled message can be understood two or three kilometres away, and occasionally even further. And that's without any special equipment, although some whistlers do put a finger or two in their mouth to make the sound louder."
+    },
+    {
+      "speaker": "A",
+      "text": "The second reason is clarity. Rivers, wind and rustling leaves all produce a lot of low-pitched background sound. Most of the energy in a whistle is packed into a narrow range of frequencies, roughly between one and four kilohertz, which is above much of that natural noise. So the whistle stands out, while a shout tends to get lost in it."
+    },
+    {
+      "speaker": "A",
+      "text": "So how can a single whistled note possibly carry words? This depends on the kind of language. Many languages in Asia and Africa are tonal. That means that the way the voice rises, falls or stays level on a syllable can change the meaning of a word. In these languages, whistlers keep the melody of the spoken sentence, and the listener uses that melody, together with the context, to work out what's being said."
+    },
+    {
+      "speaker": "A",
+      "text": "Non-tonal languages, like Spanish or Turkish, are harder, because the pitch of the voice doesn't distinguish words in the same way. Here, whistlers do something rather clever. They represent the vowels by differences in pitch. A vowel like 'ee', which is made at the front of the mouth, comes out as a high note, while a vowel like 'oh' comes out much lower."
+    },
+    {
+      "speaker": "A",
+      "text": "And the consonants? Well, they're the trickiest part. They mostly show up as tiny gaps in the sound, where the whistle is cut off for a fraction of a second, or else as quick slides from one note to the next. Experienced listeners say they don't really notice these as separate pieces at all; their brains simply fill in the word."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's look at a few examples. Among the Hmong people, who live in the mountains of south-east Asia and whose language is tonal, whistled speech has had many uses, including hunting. But it's best known as part of courtship. Traditionally, young men and women could whistle to each other at night, carrying on a whole conversation without anyone else being able to follow it, or even being sure who was whistling."
+    },
+    {
+      "speaker": "A",
+      "text": "Our second example is in north-eastern Turkey, in the mountains near the Black Sea. In one village there, Kuşköy, whose name means 'bird village', farmers have long used whistled Turkish to talk across steep valleys. Like most whistled traditions, it has declined sharply, mainly because of new roads and, above all, mobile phones."
+    },
+    {
+      "speaker": "A",
+      "text": "There were attempts to start a small museum about it, but the thing that's really drawn attention to the tradition is an annual festival, where whistlers compete and visitors come to listen. That has given young people in the village a reason to learn it."
+    },
+    {
+      "speaker": "A",
+      "text": "The third case is the best known: Silbo Gomero, the whistled Spanish of La Gomera, in the Canary Islands. The island is cut by deep ravines, and for centuries shepherds and farmers relied on whistling to send messages. By the 1990s, though, only older people could still use it fluently."
+    },
+    {
+      "speaker": "A",
+      "text": "What made the difference was a decision by the regional government. Rather than leaving it to cultural groups or tourist shows, in 1999 they made it a compulsory subject in the island's schools, so every child now learns at least the basics. Ten years later, it was recognised by UNESCO as part of the world's intangible cultural heritage."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, whistled speech has turned out to be interesting for brain research. For most people, understanding spoken language relies much more heavily on the brain's left hemisphere. But when researchers tested people who were fluent in whistled Turkish, they found that the right hemisphere was far more involved than usual when they listened to whistles."
+    },
+    {
+      "speaker": "A",
+      "text": "In other words, the work of understanding was shared more equally between the two hemispheres. That suggests that the brain's language system is more flexible than we used to think, and that it adapts to the form in which the language reaches us. Next week, we'll come back to this idea when we look at how children learn to read."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Whistled speech",
+        "text": "# Background\n- A way of transmitting an ordinary spoken language\n- Mostly found among people living in steep mountains or thick [[1]]\n# Advantages over shouting\n- Can be understood at a distance of two or three [[2]]\n- Its sound is concentrated in a narrow band of [[3]], above most natural noise\n# How words are whistled\n- Tonal languages: the whistle keeps the [[4]] of the spoken sentence\n- Non-tonal languages: vowels are shown by differences in [[5]]\n- Consonants: mostly short [[6]], when the sound stops completely for an instant\n# Examples\n- Hmong (south-east Asia): especially associated with [[7]]\n- Kuşköy (Turkey): a yearly [[8]] encourages young people to learn\n- La Gomera (Canary Islands): since 1999, taught to all children in [[9]]\n# Brain research\n- In whistled Turkish, understanding is shared more equally between the two [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["forest", "forests"],
+          "explanation": "The lecturer says we might expect deserts or grasslands, 'but in fact that's not where we find them'. Instead, almost all are 'in steep mountains or in dense forest'. 'Thick' in the notes paraphrases 'dense'.",
+          "evidence": "Almost all of them are in steep mountains or in dense forest"
+        },
+        {
+          "n": 2,
+          "answer": ["kilometres", "kilometers"],
+          "explanation": "A shout carries 'a few hundred metres at most', which is the distractor. A whistled message can be understood 'two or three kilometres away'.",
+          "evidence": "in good conditions a whistled message can be understood two or three kilometres away"
+        },
+        {
+          "n": 3,
+          "answer": ["frequencies"],
+          "explanation": "Most of a whistle's energy is 'packed into a narrow range of frequencies', above much of the natural noise. 'Concentrated in a narrow band' paraphrases 'packed into a narrow range'. 'Kilohertz' is the unit of the figures, not what the sound is concentrated in.",
+          "evidence": "Most of the energy in a whistle is packed into a narrow range of frequencies"
+        },
+        {
+          "n": 4,
+          "answer": ["melody"],
+          "explanation": "In tonal languages 'whistlers keep the melody of the spoken sentence', and the listener uses that melody with the context. 'Pitch' is the answer for the vowels in non-tonal languages, in the next part of the lecture, so it does not fit here.",
+          "evidence": "In these languages, whistlers keep the melody of the spoken sentence"
+        },
+        {
+          "n": 5,
+          "answer": ["pitch"],
+          "explanation": "For non-tonal languages such as Spanish and Turkish, 'They represent the vowels by differences in pitch', so a front vowel like 'ee' is a high note and 'oh' is lower.",
+          "evidence": "They represent the vowels by differences in pitch."
+        },
+        {
+          "n": 6,
+          "answer": ["gaps"],
+          "explanation": "Consonants 'mostly show up as tiny gaps in the sound', where the whistle stops for a fraction of a second. The notes describe moments when the sound 'stops completely', which matches 'cut off for a fraction of a second'. Slides from one note to the next are a different way of hearing consonants, and the sound does not stop during a slide, so 'slides' does not fit.",
+          "evidence": "They mostly show up as tiny gaps in the sound, where the whistle is cut off for a fraction of a second"
+        },
+        {
+          "n": 7,
+          "answer": ["courtship"],
+          "explanation": "Hmong whistled speech had many uses, 'including hunting', but it is 'best known as part of courtship'. 'Especially associated with' paraphrases 'best known as part of', so hunting is the distractor.",
+          "evidence": "But it's best known as part of courtship."
+        },
+        {
+          "n": 8,
+          "answer": ["festival"],
+          "explanation": "A small museum was only attempted. What has really drawn attention to the tradition is 'an annual festival', which has given young people a reason to learn. 'Yearly' paraphrases 'annual'.",
+          "evidence": "the thing that's really drawn attention to the tradition is an annual festival"
+        },
+        {
+          "n": 9,
+          "answer": ["schools"],
+          "explanation": "In 1999 Silbo Gomero became 'a compulsory subject in the island's schools', so every child learns the basics. Cultural groups and tourist shows are mentioned as the alternative that was not chosen.",
+          "evidence": "in 1999 they made it a compulsory subject in the island's schools"
+        },
+        {
+          "n": 10,
+          "answer": ["hemispheres"],
+          "explanation": "Spoken language normally relies more on the left hemisphere, but with whistled Turkish 'the work of understanding was shared more equally between the two hemispheres'. Listen for the plural after 'the two': the speaker has just contrasted the left and right hemispheres.",
+          "evidence": "the work of understanding was shared more equally between the two hemispheres"
+        }
+      ]
+    }
+  ]
+}

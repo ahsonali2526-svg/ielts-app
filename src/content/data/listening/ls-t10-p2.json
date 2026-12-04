@@ -1,0 +1,239 @@
+{
+  "kind": "listening",
+  "id": "ls-t10-p2",
+  "test": 10,
+  "part": 2,
+  "title": "The launch of the Harwick cycle-share scheme",
+  "blurb": "A council transport officer explains on local radio why a town's new electric cycle-share scheme was set up, how to use and pay for it, and what is special about each docking station.",
+  "topic": "transport",
+  "scenario": "You will hear a council transport officer talking on a local radio programme about a new cycle-share scheme in her town.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Aoife Brennan",
+      "role": "Transport officer at Harwick Town Council",
+      "gender": "female",
+      "accent": "irish"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, and thanks for inviting me in. I'm Aoife Brennan, and I'm a transport officer with Harwick Town Council. As some of your listeners will have noticed, rows of bright green bicycles have started appearing around town over the last fortnight. That's our new cycle-share scheme, which opens to the public this Saturday, and I'd like to explain how it works."
+    },
+    {
+      "speaker": "A",
+      "text": "A lot of people have assumed the scheme is mainly about cleaning up the air in the town centre. That's certainly a welcome side effect, but it isn't why we did it. Others have asked whether it's aimed at tourists, and we'd be delighted if visitors used the bikes to get to the castle, but they weren't who we had in mind either."
+    },
+    {
+      "speaker": "A",
+      "text": "The real problem is that the hospital and the university are both up on Castle Hill, and the bus service from the railway station up there has always been poor: one bus every forty minutes, and nothing at all after seven. The scheme is our way of filling that gap."
+    },
+    {
+      "speaker": "A",
+      "text": "And of course, Castle Hill is very steep, which is why every single bike in the scheme has electric assistance. You still pedal, but the motor does a lot of the hard work, so you won't arrive at a hospital appointment hot and out of breath. The local paper said the bikes were built here in Harwick, which I'm afraid isn't true; they come from a factory in the Netherlands. And to use them, you do need to be sixteen or over."
+    },
+    {
+      "speaker": "A",
+      "text": "So, how do you get hold of one? Most people will use the free app, which shows you where the nearest bike is and unlocks it for you. But we know not everyone has a smartphone. We looked at putting card machines on the docking stations, but that would have doubled the cost of the whole project."
+    },
+    {
+      "speaker": "A",
+      "text": "We also thought about a phone line, where you'd ring up and someone would unlock a bike for you remotely, but the staffing costs ruled that out too. So instead, if you don't have a smartphone, you can pick up a membership card from the main library, and you just tap it on the bike to unlock it."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the cost. Normally, it'll be one pound to unlock a bike and then ten pence a minute. Some cities give the first half hour of every ride free, and we did think about that, but it would have meant raising the price for everyone else. Our original plan was to make your first ride each day free, but that turned out to be too complicated for the app to manage."
+    },
+    {
+      "speaker": "A",
+      "text": "What we have decided is that for the whole of the first month after launch, every ride will be completely free, so people can try the bikes out and see whether the scheme suits them."
+    },
+    {
+      "speaker": "A",
+      "text": "One important rule. You may have used schemes in other places where you can leave the bike anywhere you like when you've finished. Ours doesn't work like that. A bike must always go back to one of the docking stations, and if you leave it anywhere else, even in a perfectly sensible place like a cycle rack, you'll be charged a twenty-pound collection fee."
+    },
+    {
+      "speaker": "A",
+      "text": "So, let me tell you about the five docking stations, because each one's a little different. The first is at the railway station, of course, and since that's where most journeys will start, it's our biggest by far, with forty bikes, more than any of the others. You'll find it at the end of the main car park, not inside the station building. And please don't ask the staff at the ticket office about the bikes; they work for the rail company, and they won't be able to help."
+    },
+    {
+      "speaker": "A",
+      "text": "The second is in the Market Square. Here, as well as the standard bikes, we've got six cargo bikes, which have a big box on the front. So if you've done a big shop at the market, you can carry it all home without struggling. We'd hoped to have someone working at this station to help new users, but the budget didn't stretch that far. Instead, there's a phone number printed on every bike."
+    },
+    {
+      "speaker": "A",
+      "text": "Number three is at the hospital. People expect to find it at the main entrance, but the ambulances need all the space there. So it's round the back, and you get to it from Carter Lane, a little side road off Hill Street. There are signs, but it's worth knowing in advance."
+    },
+    {
+      "speaker": "A",
+      "text": "The fourth station is at Riverside Park, by the bandstand. That one's fully up and running now. The one thing to be aware of is that the park gates are locked from nine in the evening until seven in the morning, which means you can't take out or return a bike there overnight. If you're coming back late, use the Market Square instead."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, the university. The station there is in the new student centre car park, and that car park is still being resurfaced. So, although the bikes are ready, that station won't be opening until the beginning of next month. Until then, students can use the hospital station, which is only a few minutes' walk away."
+    },
+    {
+      "speaker": "A",
+      "text": "And that's it. Download the app or pop into the library for a card, and do give the bikes a try this weekend. Thanks very much for having me."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What is the main reason the council set up the scheme?",
+          "choices": [
+            "to improve the quality of the air in the town centre",
+            "to make up for a poor bus service to one part of town",
+            "to attract more tourists to the town"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The 'real problem' is that 'the bus service from the railway station up there has always been poor', and the scheme is 'our way of filling that gap'. A is the trap: cleaner air is 'a welcome side effect, but it isn't why we did it'. C is wrong because tourists 'weren't who we had in mind either'.",
+          "evidence": "The scheme is our way of filling that gap."
+        },
+        {
+          "n": 2,
+          "prompt": "What does the speaker say about the bikes?",
+          "choices": [
+            "They all have electric assistance.",
+            "They were made in Harwick.",
+            "Children may ride them with an adult."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Because Castle Hill is steep, 'every single bike in the scheme has electric assistance', which A expresses as 'all'. B is what the local paper said, but Aoife says 'isn't true'. C is wrong because users must be sixteen or over.",
+          "evidence": "every single bike in the scheme has electric assistance"
+        },
+        {
+          "n": 3,
+          "prompt": "How can people without a smartphone use the bikes?",
+          "choices": [
+            "by paying with a bank card at a docking station",
+            "by phoning the number printed on the bike",
+            "by collecting a card from the library"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "If you don't have a smartphone, 'you can pick up a membership card from the main library' and tap it on the bike. A is wrong because card machines would have 'doubled the cost'. B is also wrong: a phone line for unlocking bikes was considered, but 'the staffing costs ruled that out too'.",
+          "evidence": "you can pick up a membership card from the main library"
+        },
+        {
+          "n": 4,
+          "prompt": "What will be free?",
+          "choices": [
+            "the first thirty minutes of each ride",
+            "every ride during the first month",
+            "the first ride of each day"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "For 'the whole of the first month after launch, every ride will be completely free'. A is what 'Some cities' do; the council thought about it but did not choose it. C was the 'original plan', but it proved 'too complicated for the app to manage'.",
+          "evidence": "for the whole of the first month after launch, every ride will be completely free"
+        },
+        {
+          "n": 5,
+          "prompt": "Where must users leave a bike at the end of a ride?",
+          "choices": [
+            "at one of the docking stations",
+            "anywhere that is sensible and safe",
+            "in a cycle rack or a docking station"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "'A bike must always go back to one of the docking stations', so A is right. B describes schemes in other places, and C is wrong because leaving a bike even 'in a perfectly sensible place like a cycle rack' costs a twenty-pound fee.",
+          "evidence": "A bike must always go back to one of the docking stations"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching",
+      "instructions": "What does the speaker say about each of the following docking stations? Choose FIVE answers from the box and write the correct letter, A-F, next to each docking station.",
+      "optionsTitle": "Comments",
+      "options": [
+        {
+          "key": "A",
+          "text": "It holds the largest fleet in the scheme."
+        },
+        {
+          "key": "B",
+          "text": "It has a member of staff to help users."
+        },
+        {
+          "key": "C",
+          "text": "It offers bikes for carrying heavy loads."
+        },
+        {
+          "key": "D",
+          "text": "Users approach it from a minor street."
+        },
+        {
+          "key": "E",
+          "text": "It cannot be used at night."
+        },
+        {
+          "key": "F",
+          "text": "It is not open yet."
+        }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Railway station",
+          "answer": [
+            "A"
+          ],
+          "explanation": "The railway station is 'our biggest by far, with forty bikes', so it has the largest fleet. B is the trap: there are ticket office staff nearby, but they work for the rail company and 'won't be able to help'.",
+          "evidence": "it's our biggest by far, with forty bikes, more than any of the others"
+        },
+        {
+          "n": 7,
+          "prompt": "Market Square",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Market Square has 'six cargo bikes' with a big box on the front for carrying a big shop home, which matches 'heavy loads'. B is wrong: the council 'hoped to have someone working at this station', but 'the budget didn't stretch that far'.",
+          "evidence": "we've got six cargo bikes, which have a big box on the front"
+        },
+        {
+          "n": 8,
+          "prompt": "Hospital",
+          "answer": [
+            "D"
+          ],
+          "explanation": "The hospital station is not at the main entrance but round the back, and 'you get to it from Carter Lane, a little side road off Hill Street'. 'A minor street' paraphrases 'a little side road', so the answer is D.",
+          "evidence": "you get to it from Carter Lane, a little side road off Hill Street"
+        },
+        {
+          "n": 9,
+          "prompt": "Riverside Park",
+          "answer": [
+            "E"
+          ],
+          "explanation": "The park gates are locked from nine in the evening until seven in the morning, so 'you can't take out or return a bike there overnight'. F is a trap: this station is 'fully up and running now'.",
+          "evidence": "you can't take out or return a bike there overnight"
+        },
+        {
+          "n": 10,
+          "prompt": "University",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The car park is still being resurfaced, so the station 'won't be opening until the beginning of next month'. The bikes themselves are ready, but the station is not open yet.",
+          "evidence": "that station won't be opening until the beginning of next month"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "kind": "listening",
+  "id": "ls-t12-p4",
+  "test": 12,
+  "part": 4,
+  "title": "Bending light: the lighthouse lens",
+  "blurb": "A design lecture on how a road engineer's idea for a thinner lens transformed lighthouses, and where his design is still found today.",
+  "topic": "technology",
+  "scenario": "You will hear part of a lecture in a design history course about the lenses used in lighthouses.",
+  "speakers": [
+    { "id": "A", "name": "Dr Aroha Kingi", "role": "Lecturer in design history", "gender": "female", "accent": "new-zealand" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Good morning, everyone. In this series on the history of design, we've mostly looked at objects people hold in their hands. Today I want to turn to something much larger, and to a piece of design that has saved a great many lives at sea: the lens at the top of a lighthouse." },
+    { "speaker": "A", "text": "Let's begin with the problem. For centuries, lighthouses were lit by open fires, and later by candles, and their light didn't carry very far. By the late eighteenth century, the best lighthouses used oil lamps with curved metal mirrors behind them, which gathered the light and sent it out towards the sea. That was a real improvement, but it had serious drawbacks." },
+    { "speaker": "A", "text": "For one thing, a mirror absorbs a good part of the light that falls on it. And the polished silver surfaces were very delicate. Keepers spent hours every day cleaning them, and all that rubbing meant they soon became scratched, which scattered the light even more." },
+    { "speaker": "A", "text": "The obvious alternative was a lens, a curved piece of glass that bends light into a strong beam. The trouble is that an ordinary lens big enough for a lighthouse would have to be enormously thick in the middle. People sometimes assume the main obstacle was the price of the glass. In fact, the real problem was that a lens of that size would have been far too heavy, and glass that thick tended to crack as it cooled." },
+    { "speaker": "A", "text": "The solution came from an unexpected direction. Augustin Fresnel, that's F-R-E-S-N-E-L, and the S isn't pronounced, was not a lighthouse builder at all. He was a French engineer, employed by the government to build roads, and he studied light more or less in his spare time. In 1819 he was asked to join a commission looking into France's lighthouses, and that's where his ideas found a practical use." },
+    { "speaker": "A", "text": "Fresnel's insight was that it's mainly the curved surface of a lens that bends the light. Most of the thick glass behind it does very little. So he imagined cutting the lens into a series of rings, removing most of the glass from each one, and flattening the whole thing out. Around the centre he arranged rings of glass prisms, each one angled precisely to catch the light from the lamp and send it out as a parallel beam." },
+    { "speaker": "A", "text": "The result used far less glass, and it captured a much greater share of the lamp's light than any mirror could. The first one was installed in 1823 in a lighthouse on the west coast of France, and within a few decades lenses like it were being fitted around the world." },
+    { "speaker": "A", "text": "These lenses were made in a range of sizes, which were known as orders. A first-order lens, the largest, could be taller than a person, and was used in major coastal lighthouses, where ships needed to see the light from far out at sea. The smallest sizes were mostly placed in harbours, where the light only had to guide boats over a short distance." },
+    { "speaker": "A", "text": "What about the fuel? Many lighthouses in the nineteenth century burned whale oil. In France, though, the lamps generally burned oil made from rapeseed, a crop grown widely in the French countryside. Later on, kerosene took over, and eventually, of course, electricity." },
+    { "speaker": "A", "text": "Now, a bright light on its own isn't enough. Imagine you're a sailor at night and you see a light on the coast. Which lighthouse is it? To solve this, each lighthouse was given its own pattern. The lens was made to rotate, so that the beam swept round, and from the sea it appeared as a flash." },
+    { "speaker": "A", "text": "One lighthouse might give a single flash every five seconds, its neighbour two quick flashes every ten. By timing the flashes, a sailor could identify the lighthouse, and from that, work out their position." },
+    { "speaker": "A", "text": "Turning a lens that weighed several tonnes was no easy matter. At first it sat on rollers, driven by clockwork that the keeper had to wind by hand throughout the night. Then, towards the end of the nineteenth century, engineers began floating the lens on a bath of mercury. Because there was almost no friction, the whole lens could be turned with very little force, and it could spin much faster, which allowed shorter, brighter flashes." },
+    { "speaker": "A", "text": "Mercury, of course, is poisonous, and many of those baths have since been removed. And that brings me to the keepers. For more than a century, every major lighthouse needed people living on site to keep the lamp burning and the clockwork wound. But electric lamps and automatic switches gradually made them unnecessary." },
+    { "speaker": "A", "text": "Through the twentieth century, one lighthouse after another was converted to automation, and in Britain, the last keepers left their posts in the late 1990s." },
+    { "speaker": "A", "text": "So is Fresnel's design just a museum piece now? Not at all. Some of you may remember overhead projectors from school, which used a flat plastic version of his lens, although you'll hardly ever see one now. Designers of solar power equipment have experimented with them too." },
+    { "speaker": "A", "text": "But if you want to see one in everyday use, go to the theatre. Many of the spotlights above the stage contain a Fresnel lens, and lighting technicians simply call them 'Fresnels'. Next week, we'll move from light to sound, and look at the design of the foghorn." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "The Fresnel lens and the lighthouse",
+        "text": "# Before Fresnel\n- Mirrors behind lamps absorbed some of the light\n- Their delicate surfaces were quickly [[1]] by daily cleaning\n- An ordinary lens of the size needed: very thick in the centre, extremely [[2]] and likely to crack\n# Fresnel's design\n- Fresnel's job: [[3]] working on roads for the government\n- The centre of the lens is surrounded by rings of glass [[4]] that direct the light into a beam\n- First installed in 1823; lenses later made in different sizes called 'orders'\n- The smallest lenses were used mainly in [[5]]\n# Operating the light\n- French lamps burned oil produced from [[6]]\n- A rotating lens gave each lighthouse its own pattern of flashes, so sailors could calculate their [[7]]\n- From the late 19th century, the lens floated on [[8]] so that it turned easily\n# Later developments\n- Keepers became unnecessary following the [[9]] of lighthouses\n- Many spotlights used in [[10]] still contain a Fresnel lens"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["scratched"],
+          "explanation": "The keepers cleaned the silver mirrors every day, and 'all that rubbing meant they soon became scratched'. The notes paraphrase 'soon became' as 'were quickly' and 'rubbing' as 'daily cleaning'.",
+          "evidence": "all that rubbing meant they soon became scratched"
+        },
+        {
+          "n": 2,
+          "answer": ["heavy"],
+          "explanation": "The lecturer warns that people 'assume the main obstacle was the price of the glass', so 'expensive' is the trap. Thickness is already given in the notes. The real problem was that the lens 'would have been far too heavy', and thick glass tended to crack.",
+          "evidence": "a lens of that size would have been far too heavy"
+        },
+        {
+          "n": 3,
+          "answer": ["engineer"],
+          "explanation": "Fresnel 'was not a lighthouse builder at all'; he was 'a French engineer, employed by the government to build roads'. He studied light only in his spare time, so 'scientist' or 'physicist' is not what the lecturer says.",
+          "evidence": "He was a French engineer, employed by the government to build roads"
+        },
+        {
+          "n": 4,
+          "answer": ["prisms"],
+          "explanation": "Around the centre, Fresnel 'arranged rings of glass prisms', each angled to send the light out 'as a parallel beam', which the notes call directing the light into a beam. 'Glass' is already printed before the gap, so the missing word is 'prisms'.",
+          "evidence": "Around the centre he arranged rings of glass prisms"
+        },
+        {
+          "n": 5,
+          "answer": ["harbours", "harbors"],
+          "explanation": "First-order lenses, the largest, were used in major coastal lighthouses. 'The smallest sizes were mostly placed in harbours', where boats only needed guiding over a short distance.",
+          "evidence": "The smallest sizes were mostly placed in harbours"
+        },
+        {
+          "n": 6,
+          "answer": ["rapeseed"],
+          "explanation": "Whale oil was used in many lighthouses, but 'In France, though', lamps burned 'oil made from rapeseed'. Kerosene and electricity came later.",
+          "evidence": "In France, though, the lamps generally burned oil made from rapeseed"
+        },
+        {
+          "n": 7,
+          "answer": ["position"],
+          "explanation": "Timing the flashes let a sailor identify the lighthouse 'and from that, work out their position'. 'Work out' is paraphrased as 'calculate'.",
+          "evidence": "a sailor could identify the lighthouse, and from that, work out their position"
+        },
+        {
+          "n": 8,
+          "answer": ["mercury"],
+          "explanation": "At first the lens sat on rollers, but 'towards the end of the nineteenth century' engineers floated it 'on a bath of mercury', which removed almost all the friction. 'Rollers' is the earlier method, so it does not fit the date in the notes.",
+          "evidence": "engineers began floating the lens on a bath of mercury"
+        },
+        {
+          "n": 9,
+          "answer": ["automation"],
+          "explanation": "Electric lamps and automatic switches made keepers unnecessary, and lighthouses 'one after another' were 'converted to automation'. The gap needs a noun after 'the', and 'automation' is the word used in the recording; 'switches' does not fit 'the ___ of lighthouses'.",
+          "evidence": "one lighthouse after another was converted to automation"
+        },
+        {
+          "n": 10,
+          "answer": ["theatres", "theatre", "theaters", "theater"],
+          "explanation": "Overhead projectors are rarely seen now and solar equipment is only experimental. For 'everyday use', the lecturer sends us to 'the theatre', where many spotlights above the stage 'contain a Fresnel lens'.",
+          "evidence": "Many of the spotlights above the stage contain a Fresnel lens"
+        }
+      ]
+    }
+  ]
+}

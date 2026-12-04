@@ -1,0 +1,250 @@
+{
+  "kind": "listening",
+  "id": "ls-t09-p1",
+  "test": 9,
+  "part": 1,
+  "title": "Applying for an allotment plot",
+  "blurb": "A woman who has just moved house phones the secretary of a local allotment association to apply for a plot where her family can grow vegetables.",
+  "topic": "lifestyle",
+  "scenario": "You will hear a woman phoning the secretary of a local allotment association to apply for a plot of land to grow vegetables.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Fergal",
+      "role": "Secretary of the Elmwood Allotment Association",
+      "gender": "male",
+      "accent": "irish"
+    },
+    {
+      "id": "B",
+      "name": "Marisol",
+      "role": "Local resident applying for a plot",
+      "gender": "female",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Hello, Elmwood Allotment Association, Fergal speaking."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hello. I saw your notice in the library about plots becoming available, and I wondered how I'd go about applying for one."
+    },
+    {
+      "speaker": "A",
+      "text": "Well, you've come to the right person. We do have a few coming up this year, though I should warn you there's a bit of a queue. Have you had an allotment before?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not one of my own, no. I used to help my grandmother with hers when I was a teenager, but since then I've only grown tomatoes on a balcony. We've just moved into a house, but the garden is nearly all paving stones."
+    },
+    {
+      "speaker": "A",
+      "text": "So you're after some proper soil. Well, let me take a few details first. What's your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "It's Marisol Quintero. Marisol is my first name, and the surname is Q-U-I-N-T-E-R-O."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely, thank you. And your address? I'm afraid we can only offer plots to people who live in the parish."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that's fine, we're very close. It's 62 Elmwood Road."
+    },
+    {
+      "speaker": "A",
+      "text": "Did you say 26?"
+    },
+    {
+      "speaker": "B",
+      "text": "No, 62. Six, two. It's the house with the blue door, just past the post office."
+    },
+    {
+      "speaker": "A",
+      "text": "62 Elmwood Road. Grand, that's only round the corner from the site. Now, what size of plot were you thinking of? A full plot is about two hundred and fifty square metres, which is a lot of digging. Then we have half plots and quarter plots."
+    },
+    {
+      "speaker": "B",
+      "text": "Hmm. My husband thinks we should go for a full one, because there are five of us to feed. But honestly, with both of us working, I don't think we'd keep on top of it. And a quarter sounds a bit small. I think we'll go for a half plot."
+    },
+    {
+      "speaker": "A",
+      "text": "That's what most newcomers choose, and it's a sensible way to start."
+    },
+    {
+      "speaker": "B",
+      "text": "And how much would that be?"
+    },
+    {
+      "speaker": "A",
+      "text": "The rent for a half plot is £46 a year, and that includes the water from the taps on site. A full plot is £80, if you decide to move up later. There's also a deposit of £10 for the gate key, which you get back when you leave."
+    },
+    {
+      "speaker": "B",
+      "text": "That's very reasonable. So when could we actually start?"
+    },
+    {
+      "speaker": "A",
+      "text": "Well, a half plot was given up only last week, but I've already offered it to someone who's been waiting since last spring. Realistically, the next ones should come free in March, when members decide whether to renew. So I'll put March down as your likely start."
+    },
+    {
+      "speaker": "B",
+      "text": "March suits us fine. That's when you'd want to be planting anyway."
+    },
+    {
+      "speaker": "A",
+      "text": "Exactly. Now, do you have any preference for where on the site your plot is?"
+    },
+    {
+      "speaker": "B",
+      "text": "Not really. Well, the one thing I'd like to avoid is being next to the car park. Our youngest is only four, and I'd rather she wasn't running around near cars."
+    },
+    {
+      "speaker": "A",
+      "text": "Very sensible. In that case, I'll ask for one of the plots beside the orchard. They're at the quiet end of the site, well away from the gate, and the soil there is lovely."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds perfect."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd better tell you about a few of our rules, too. We do allow chickens now, as long as they have a proper henhouse; that changed a couple of years ago. But we no longer allow anyone to keep bees. One of our members was stung quite badly, and the committee decided it wasn't worth the risk."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that's a shame. My daughter would have loved some bees. Never mind."
+    },
+    {
+      "speaker": "A",
+      "text": "The other main rule is about keeping the plot in use. Every new tenant has to be growing something on at least 75 per cent of the plot by the end of their first year. It used to be half, but too many plots were being left to the weeds."
+    },
+    {
+      "speaker": "B",
+      "text": "75 per cent. Okay, that seems fair enough."
+    },
+    {
+      "speaker": "A",
+      "text": "And before anyone starts, we ask them to come along to an induction. It's a short tour, where we show you the water taps, the compost bins and the tool shed. There was one in January, but that's full now, so the next one is on Saturday the 14th of February, at ten in the morning."
+    },
+    {
+      "speaker": "B",
+      "text": "I'll put that in my diary. Do I need to bring anything with me?"
+    },
+    {
+      "speaker": "A",
+      "text": "Just a photo, a passport-sized one, for your membership card. You'll need to show the card whenever you borrow from the tool shed. Don't bother bringing gloves or a spade; we've got plenty to lend on the day."
+    },
+    {
+      "speaker": "B",
+      "text": "That's easy enough. Thanks so much for your help, Fergal."
+    },
+    {
+      "speaker": "A",
+      "text": "Not at all. I'll post you the application form today, and we'll see you in February."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write NO MORE THAN ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "NO MORE THAN ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Elmwood Allotment Association: Application Form",
+        "text": "# Applicant\nName: Marisol [[1]]\nAddress: [[2]] Elmwood Road\nGardening experience: helped a relative; grows tomatoes on a balcony\n# Plot\nSize: [[3]] plot\nRent: £[[4]] per year (water included)\nKey deposit: £10 (refundable)\nLikely start: [[5]]\nPreferred location: beside the [[6]]\n# Rules\nChickens allowed if properly housed\nNot allowed: keeping [[7]]\nAt least [[8]]% of plot must be in use by end of first year\n# Induction\nDate: Saturday [[9]] February, 10 am\nBring: a [[10]] for membership card"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Quintero"
+          ],
+          "explanation": "Marisol spells her surname once, letter by letter: Q-U-I-N-T-E-R-O. Note the U after the Q. Her first name, Marisol, is already printed on the form.",
+          "evidence": "the surname is Q-U-I-N-T-E-R-O"
+        },
+        {
+          "n": 2,
+          "answer": [
+            "62"
+          ],
+          "explanation": "Fergal mishears the number as 26, which is the trap. Marisol corrects him: 'No, 62. Six, two', and he repeats '62 Elmwood Road'.",
+          "evidence": "No, 62. Six, two."
+        },
+        {
+          "n": 3,
+          "answer": [
+            "half"
+          ],
+          "explanation": "Her husband wants a full plot, but Marisol thinks they would not keep on top of it, and a quarter plot 'sounds a bit small'. Her decision is 'I think we'll go for a half plot.'",
+          "evidence": "I think we'll go for a half plot."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "46"
+          ],
+          "explanation": "The rent for a half plot is £46 a year, with water included. £80 is the price of a full plot and £10 is the key deposit, so neither fits this line of the form.",
+          "evidence": "The rent for a half plot is £46 a year"
+        },
+        {
+          "n": 5,
+          "answer": [
+            "March"
+          ],
+          "explanation": "A half plot came free last week, but it has already been offered to someone else, so it does not count. Fergal says the next plots should be free in March and puts that down as her likely start.",
+          "evidence": "So I'll put March down as your likely start."
+        },
+        {
+          "n": 6,
+          "answer": [
+            "orchard"
+          ],
+          "explanation": "Marisol wants to avoid the car park because of her young child, so 'car park' is the trap. Fergal therefore asks for 'one of the plots beside the orchard', at the quiet end of the site.",
+          "evidence": "I'll ask for one of the plots beside the orchard."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "bees"
+          ],
+          "explanation": "Chickens are allowed now if they have a proper henhouse, which the form already says. What is no longer allowed is keeping bees, after a member was badly stung.",
+          "evidence": "But we no longer allow anyone to keep bees."
+        },
+        {
+          "n": 8,
+          "answer": [
+            "75",
+            "seventy-five"
+          ],
+          "explanation": "New tenants must be growing something on at least 75 per cent of the plot by the end of the first year. The old rule was half, so 50 per cent is the distractor.",
+          "evidence": "at least 75 per cent of the plot by the end of their first year"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "14",
+            "14th"
+          ],
+          "explanation": "The January induction is already full, so it is not the answer. The next one is 'Saturday the 14th of February, at ten in the morning', which matches the day, month and time on the form.",
+          "evidence": "the next one is on Saturday the 14th of February, at ten in the morning"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "photo",
+            "photograph"
+          ],
+          "explanation": "Fergal says to bring 'just a photo, a passport-sized one, for your membership card'. Gloves and a spade are not needed because the association lends them.",
+          "evidence": "Just a photo, a passport-sized one, for your membership card."
+        }
+      ]
+    }
+  ]
+}

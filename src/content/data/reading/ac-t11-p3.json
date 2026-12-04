@@ -1,0 +1,279 @@
+{
+  "kind": "reading",
+  "id": "ac-t11-p3",
+  "module": "academic",
+  "test": 11,
+  "part": 3,
+  "title": "Laws With an Expiry Date",
+  "blurb": "Should every new law switch itself off after a few years unless it is renewed? The writer weighs the case for 'sunset clauses' and argues that a deadline is no substitute for proper review.",
+  "topic": "government",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Laws With an Expiry Date",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Most laws are written as if they will last for ever. Once passed, a statute remains in force until someone takes the trouble to repeal it, and repeal requires time, political attention and a majority willing to spend both on the past rather than the future. The result, in many countries, is a body of law that only ever grows. Rules drafted for technologies that no longer exist sit beside newer rules that contradict them, and few officials could say with confidence how many regulations their own department enforces. To some reformers the remedy is obvious: write the expiry date into the law itself. A 'sunset clause' states that a law, or part of one, will lapse on a fixed date unless the legislature actively votes to renew it."
+        },
+        {
+          "label": "B",
+          "text": "The idea is far from new. The Roman Republic could hand sweeping powers to a dictator in an emergency, but only for a maximum of six months, after which ordinary government resumed. Modern legislatures have used sunset clauses in much the same spirit, attaching them most often to emergency powers, to temporary taxes and to programmes whose effects are uncertain. Enthusiasts would like to go much further and make expiry the normal condition of every new law. Their reasoning has an appealing simplicity. If each rule must justify itself again after, say, ten years, the burden of proof shifts from those who want to remove it to those who want to keep it."
+        },
+        {
+          "label": "C",
+          "text": "I have some sympathy with this view, but the evidence on how sunset clauses work in practice is not encouraging. The legal scholar Maren Holt examined some 120 time-limited provisions passed by five national parliaments over three decades. More than four-fifths had been renewed, and in most cases the renewal was approved without amendment, often bundled together with unrelated measures and with little or no debate. Far from prompting careful reflection, the deadline had simply become another item on a crowded timetable, dealt with in the final days before it fell due. Holt's conclusion is not that renewal was usually a mistake, but that nobody could tell whether it was right, because nobody had looked."
+        },
+        {
+          "label": "D",
+          "text": "There is a deeper difficulty. A sunset clause forces a decision but supplies none of the information on which a good decision depends. To know whether a law deserves to survive, a legislature needs to know what it has achieved, at what cost and for whom, and that knowledge rarely gathers itself. Where the data were never collected, a vote on renewal becomes a vote on whether the law still sounds sensible, which is precisely the question that was asked when it was first passed. The clause, in other words, repeats the original debate rather than improving on it."
+        },
+        {
+          "label": "E",
+          "text": "Critics raise a further objection: uncertainty. A firm deciding whether to build a factory, or a family deciding whether to rely on a benefit, needs to know that the rules will still apply in five years' time, and a law that might vanish on a fixed date can discourage exactly the long-term commitments it was meant to encourage. This objection seems to me overstated. Laws without sunset clauses are repealed or amended all the time, frequently with less notice than a published expiry date provides; a deadline that everyone can see is, if anything, more predictable than the ordinary churn of legislation. The real danger lies elsewhere: in the possibility that a valuable law will lapse not because anyone has decided against it but because the legislature simply ran out of time."
+        },
+        {
+          "label": "F",
+          "text": "What, then, should be done? I would keep sunset clauses, but use them far more selectively and pair them with something they currently lack. They are well suited to emergency powers, where the risk is that temporary measures quietly become permanent, and to experimental policies, where the honest answer to the question 'Will this work?' is 'We do not yet know.' In both cases the clause should come with a duty to evaluate: an independent body should be required to report, well before the deadline, on what the law has actually done, and its report should be published. A legislature could still renew a law without reading such an assessment, but it would at least have to do so in public view."
+        },
+        {
+          "label": "G",
+          "text": "For the great mass of ordinary legislation, a different tool is more appropriate. Instead of making laws expire, legislatures could schedule regular reviews of whole areas of law, perhaps one field each year, with the aim of consolidating, simplifying and removing whatever has become obsolete. Reviews of this kind are less dramatic than an automatic deadline, and they depend on officials being given the time and resources to carry them out properly. But they address the actual problem, which is not that laws grow old but that nobody is responsible for checking whether they still work."
+        },
+        {
+          "label": "H",
+          "text": "The appeal of the sunset clause lies in its promise to make government tidy itself without anyone having to choose what to tidy. That promise cannot be kept. Deciding which rules have earned their place is a matter of judgement, and judgement requires both evidence and attention. A date on a calendar can remind legislators that a decision is due; it cannot make the decision for them."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "yes-no-not-given",
+      "instructions": "Do the following statements agree with the claims of the writer in the passage? Choose YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Unless deliberate action is taken, the total amount of law in a country tends to increase over time.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph A explains that a law stays in force until someone makes the effort to repeal it, and that 'The result, in many countries, is a body of law that only ever grows'. The statement's 'unless deliberate action is taken' matches the idea that repeal requires time and attention, so the answer is YES.",
+          "evidence": "The result, in many countries, is a body of law that only ever grows."
+        },
+        {
+          "n": 2,
+          "prompt": "It would be sensible to make every new law expire automatically after a fixed period.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph B, 'Enthusiasts' want expiry to be 'the normal condition of every new law'. The writer replies in paragraph C that the evidence 'is not encouraging', and later argues for using sunset clauses 'far more selectively' (paragraph F) and for 'a different tool' for ordinary legislation (paragraph G). The writer therefore disagrees with the statement.",
+          "evidence": "I have some sympathy with this view, but the evidence on how sunset clauses work in practice is not encouraging."
+        },
+        {
+          "n": 3,
+          "prompt": "Legislatures usually fail to collect data on a law's effects because doing so is too expensive.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph D says that knowledge of what a law has achieved 'rarely gathers itself' and describes what happens 'Where the data were never collected'. However, the writer never says why such data are missing, and cost is not mentioned. Resources come up only in paragraph G, in connection with reviews. So it is impossible to say what the writer thinks, and the answer is NOT GIVEN."
+        },
+        {
+          "n": 4,
+          "prompt": "The uncertainty caused by sunset clauses is a more serious problem than critics suggest.",
+          "answer": [
+            "NO"
+          ],
+          "explanation": "In paragraph E the writer reports the critics' worry about uncertainty and then says 'This objection seems to me overstated'. 'Overstated' means the problem is less serious than the critics claim, which contradicts the statement.",
+          "evidence": "This objection seems to me overstated."
+        },
+        {
+          "n": 5,
+          "prompt": "A published expiry date can give people more warning of a change in the law than normal amendments do.",
+          "answer": [
+            "YES"
+          ],
+          "explanation": "Paragraph E says ordinary laws are changed 'frequently with less notice than a published expiry date provides'. Put the other way round, an expiry date gives more notice, which is what the statement says. The writer adds that such a deadline is 'more predictable'.",
+          "evidence": "frequently with less notice than a published expiry date provides"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 6,
+          "prompt": "What does the writer say about the provisions in Holt's study?",
+          "choices": [
+            "Most of them were allowed to expire on the date set.",
+            "Their renewal was usually accompanied by useful amendments.",
+            "Decisions to renew them were rarely based on any examination of their effects.",
+            "Holt concluded that the majority of them were no longer necessary."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph C says renewals were approved 'with little or no debate' and that nobody could tell whether renewal was right 'because nobody had looked'. C paraphrases this. A and B are the opposite of what Holt found (more than four-fifths were renewed, mostly 'without amendment'), and D contradicts her stated conclusion.",
+          "evidence": "nobody could tell whether it was right, because nobody had looked"
+        },
+        {
+          "n": 7,
+          "prompt": "What is the writer's main point in paragraph D?",
+          "choices": [
+            "A sunset clause does not in itself provide the evidence needed to judge a law.",
+            "Legislators tend to collect too much data before voting on a renewal.",
+            "The first debate on a law is usually less careful than the vote to renew it.",
+            "Sunset clauses work better for new laws than for older ones."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph D opens with the claim that a sunset clause 'forces a decision but supplies none of the information on which a good decision depends'. A paraphrases this. B is the opposite, since the problem is that data are 'never collected', and C is not claimed: the writer says the renewal vote merely repeats the original debate.",
+          "evidence": "A sunset clause forces a decision but supplies none of the information on which a good decision depends."
+        },
+        {
+          "n": 8,
+          "prompt": "According to the writer, the greatest risk of sunset clauses is that",
+          "choices": [
+            "businesses will delay decisions about long-term investment.",
+            "emergency powers will be removed before the emergency is over.",
+            "legislators will use deadlines to get rid of laws they dislike.",
+            "a worthwhile law may end only because there was no time to renew it."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph E says 'The real danger lies elsewhere': a valuable law may lapse 'because the legislature simply ran out of time'. D paraphrases this. A is the critics' objection, which the writer calls 'overstated'. B reverses the writer's worry in paragraph F that temporary measures become permanent.",
+          "evidence": "The real danger lies elsewhere: in the possibility that a valuable law will lapse not because anyone has decided against it but because the legislature simply ran out of time."
+        },
+        {
+          "n": 9,
+          "prompt": "What does the writer recommend for most ordinary legislation?",
+          "choices": [
+            "adding sunset clauses with longer deadlines",
+            "reviewing whole areas of law at regular intervals",
+            "asking independent bodies to rewrite outdated laws",
+            "allowing officials to remove obsolete rules without a vote"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph G says that for 'the great mass of ordinary legislation' legislatures 'could schedule regular reviews of whole areas of law'. B paraphrases this. Independent bodies (C) are proposed in paragraph F, but only to evaluate emergency and experimental laws, not to rewrite ordinary ones.",
+          "evidence": "legislatures could schedule regular reviews of whole areas of law, perhaps one field each year"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-I, below.",
+      "options": [
+        {
+          "key": "A",
+          "text": "circumstances"
+        },
+        {
+          "key": "B",
+          "text": "persist"
+        },
+        {
+          "key": "C",
+          "text": "unknown"
+        },
+        {
+          "key": "D",
+          "text": "investigate"
+        },
+        {
+          "key": "E",
+          "text": "deliberation"
+        },
+        {
+          "key": "F",
+          "text": "expand"
+        },
+        {
+          "key": "G",
+          "text": "renew"
+        },
+        {
+          "key": "H",
+          "text": "timetable"
+        },
+        {
+          "key": "I",
+          "text": "popular"
+        }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "The writer's proposal",
+        "text": "The writer would retain sunset clauses but limit them to certain [[10]]. One is emergency powers, where there is a danger that measures intended to be temporary will [[11]] long after the emergency without anyone noticing. Another is experimental policies, whose results are still [[12]]. In both cases, an independent body should be obliged to [[13]] what the law has achieved and to make its findings public well before the deadline. In the end, the writer argues, deciding which laws to keep calls for careful [[14]], which no fixed date can replace."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph F says the writer would 'use them far more selectively' and then names two situations where they are 'well suited'. Limiting them to 'certain circumstances' expresses this selective use. 'Timetable' refers to the crowded parliamentary schedule in paragraph C and does not make sense here.",
+          "evidence": "I would keep sunset clauses, but use them far more selectively and pair them with something they currently lack"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph F says the risk with emergency powers is 'that temporary measures quietly become permanent'. Measures that become permanent continue to exist, or persist, and 'without anyone noticing' paraphrases 'quietly'. 'Expand' fits the grammar, but the writer's worry is that the measures last, not that they grow.",
+          "evidence": "where the risk is that temporary measures quietly become permanent"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph F says that for experimental policies the honest answer to 'Will this work?' is 'We do not yet know.' Results that nobody knows yet are still unknown. 'Popular' fits the grammar, but the popularity of these policies is never discussed.",
+          "evidence": "where the honest answer to the question 'Will this work?' is 'We do not yet know.'"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph F says an independent body should be required 'to report ... on what the law has actually done', which means looking into the law's effects before reporting on them: in other words, to investigate them. 'Make its findings public' paraphrases 'its report should be published'. 'Renew' cannot take 'what the law has achieved' as its object, and renewing is the legislature's job, not the evaluating body's.",
+          "evidence": "In both cases the clause should come with a duty to evaluate: an independent body should be required to report, well before the deadline, on what the law has actually done"
+        },
+        {
+          "n": 14,
+          "answer": [
+            "E"
+          ],
+          "explanation": "Paragraph H says 'Deciding which rules have earned their place is a matter of judgement', which needs 'evidence and attention', and adds that a date 'cannot make the decision for them'. Careful deliberation is this kind of considered judgement. 'Timetable' is tempting because of the calendar image, but the writer says a date can only remind legislators that a decision is due.",
+          "evidence": "Deciding which rules have earned their place is a matter of judgement"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "statute",
+      "meaning": "a written law passed by a parliament or other law-making body"
+    },
+    {
+      "term": "repeal",
+      "meaning": "to officially end a law so that it no longer applies"
+    },
+    {
+      "term": "legislature",
+      "meaning": "the group of people, such as a parliament, with the power to make and change laws"
+    },
+    {
+      "term": "lapse",
+      "meaning": "(of a law or agreement) to stop being valid because its time limit has been reached"
+    }
+  ]
+}

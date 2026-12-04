@@ -1,0 +1,207 @@
+{
+  "kind": "reading",
+  "id": "gt-t06-s3",
+  "module": "general",
+  "test": 6,
+  "part": 3,
+  "title": "Finding the Way: The Sport of Orienteering",
+  "blurb": "An article about orienteering, the sport of racing across country with a map and compass: its origins, its unusual maps, how a race works and the forms it takes today.",
+  "topic": "sport",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "Finding the Way: The Sport of Orienteering",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "On a damp Sunday morning in a forest on the edge of town, a woman in muddy leggings stops where a path divides, turns her map a quarter of the way round and sets off along neither path, choosing instead to climb a steep bank between the trees. A minute later she reaches a small orange-and-white flag hanging beside a boulder, touches a plastic chip against a box fixed to a post and is gone again. To a passing dog walker it looks like an odd way to go for a run. To her it is a race, and one in which choosing the right route matters as much as running fast."
+        },
+        {
+          "label": "B",
+          "text": "Orienteering began in Scandinavia in the late nineteenth century as a form of military training, teaching officers to cross unfamiliar ground with only a map and a compass. Civilian competitions followed in the 1890s, and after the First World War the sport was promoted in Sweden as a way of encouraging young people to take up running. Early events relied on ordinary maps that showed little detail of the forest floor, so competitors often had to guess at what lay ahead. Interest nevertheless spread steadily across Europe, an international federation was formed in the early 1960s, and today the sport is practised on every continent."
+        },
+        {
+          "label": "C",
+          "text": "The map is the heart of the sport, and it is far more detailed than an ordinary walking map. Usually drawn at a scale of 1:10,000 or 1:15,000, it shows not only paths and streams but also individual boulders, small pits and changes in the vegetation. Its colours carry precise meanings. White does not mean empty space, as newcomers tend to assume, but open forest that is easy to run through, while shades of green show undergrowth that will slow a runner down, and the darkest green marks areas that are almost impossible to pass. Yellow is used for open land such as fields, blue for water and brown for the shape of the ground, drawn as contour lines."
+        },
+        {
+          "label": "D",
+          "text": "In a standard race, competitors set off at intervals of a minute or more, so that they cannot simply follow one another through the trees. Each must visit a series of control points in a fixed order, but the route between them is entirely their own choice. One runner might take a long detour along a track, where the going is fast, while another risks a direct line through rough ground. At every control there is a flag and an electronic unit that records the time of the visit on a small chip carried by the competitor. In the past, runners used a pin punch hanging at each control to mark a card with a pattern of holes, which officials checked at the finish. Missing a control, or visiting the controls in the wrong order, leads to disqualification."
+        },
+        {
+          "label": "E",
+          "text": "One reason for the sport's loyal following is that whole families can take part at the same event. Courses are graded by length and technical difficulty, often identified by colours, from short, simple routes along paths and fences, which young children can complete on their own, to long courses that demand advanced navigation over steep, featureless ground. Competitors are grouped by age, and it is not unusual for people in their seventies to race regularly. Many club members say that their skill with a map goes on improving long after their running has slowed, which is why experienced older competitors can sometimes finish ahead of much fitter younger ones."
+        },
+        {
+          "label": "F",
+          "text": "Running through forest is only the best-known form of the sport. In ski orienteering, competitors follow a network of prepared tracks in the snow, reading a map fixed to a holder on their chest so that both hands remain free for their poles. Mountain bike orienteering works in a similar way, with the map mounted on the handlebars, and riders must stay on tracks and paths. Trail orienteering, designed so that people with limited mobility, including wheelchair users, can compete on equal terms with everyone else, takes speed out of the contest altogether. Competitors stay on the paths and, from a fixed viewpoint, must decide which of several flags marks the exact feature shown on the map. There is a time limit, but it is accuracy rather than speed that decides the winner. Sprint orienteering, meanwhile, has brought the sport into town centres, parks and university campuses, with races that last barely fifteen minutes."
+        },
+        {
+          "label": "G",
+          "text": "For all this variety, orienteering struggles to attract attention. Races take place out of sight, with competitors scattered across a forest, which makes them almost impossible for spectators to follow. Organisers have tried to change this by tracking leading runners with GPS devices, so that audiences can watch their progress on a large screen, and by placing the last control close to the finish. Some clubs also worry about access to land, since every event needs the permission of the landowner, and a popular forest can suffer if too many runners use it. Supporters argue, however, that the sport's quiet character is part of its appeal. As one club coach, Ingrid Halvorsen, puts it, 'Nobody is watching you out there. You make a mistake, you put it right, and nobody knows except you.'"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        { "key": "i", "text": "Learning to use a compass before the first race" },
+        { "key": "ii", "text": "A route that is free but a sequence that is fixed" },
+        { "key": "iii", "text": "Hard to watch, yet valued for its privacy" },
+        { "key": "iv", "text": "From army exercise to international sport" },
+        { "key": "v", "text": "Why older runners now win most races" },
+        { "key": "vi", "text": "More than an unusual way to go running" },
+        { "key": "vii", "text": "Versions of the sport for other places and people" },
+        { "key": "viii", "text": "Equipment that every beginner must buy" },
+        { "key": "ix", "text": "A drawing in which every colour has a purpose" },
+        { "key": "x", "text": "Courses to suit every age and level" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph A",
+          "answer": ["vi"],
+          "explanation": "Paragraph A describes a runner leaving the path, finding a flag and moving on, then makes its main point: what looks to a dog walker like 'an odd way to go for a run' is really a race where route choice matters as much as speed. Heading vi sums this up. Heading viii is tempting because a chip is mentioned, but buying equipment is not the subject.",
+          "evidence": "To a passing dog walker it looks like an odd way to go for a run. To her it is a race, and one in which choosing the right route matters as much as running fast."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph B",
+          "answer": ["iv"],
+          "explanation": "Paragraph B traces the history of the sport, from 'a form of military training' in the nineteenth century to an international federation and practice 'on every continent'. Heading iv covers that whole journey. The compass is mentioned only in passing, so heading i, about learning to use one, does not fit.",
+          "evidence": "Orienteering began in Scandinavia in the late nineteenth century as a form of military training"
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph C",
+          "answer": ["ix"],
+          "explanation": "Most of paragraph C explains what an orienteering map shows and what each colour means: 'Its colours carry precise meanings'. Heading ix matches this main idea. Heading viii might tempt you because the map is the competitor's main tool, but the paragraph says nothing about buying equipment.",
+          "evidence": "Its colours carry precise meanings."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph D",
+          "answer": ["ii"],
+          "explanation": "Paragraph D explains the rules of a race: controls must be visited 'in a fixed order', but 'the route between them is entirely their own choice', and visiting them in the wrong order means disqualification. That is exactly the contrast in heading ii. The electronic chip and the old pin punch are ways of checking visits, not things beginners must buy, so heading viii is wrong.",
+          "evidence": "Each must visit a series of control points in a fixed order, but the route between them is entirely their own choice."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph E",
+          "answer": ["x"],
+          "explanation": "Paragraph E is about who can take part: courses range from routes 'young children can complete on their own' to long, difficult ones, and people in their seventies race regularly. Heading x captures this. Heading v goes too far: the text says older competitors can 'sometimes' beat younger ones, not that they win most races.",
+          "evidence": "Courses are graded by length and technical difficulty"
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph F",
+          "answer": ["vii"],
+          "explanation": "Paragraph F says forest running 'is only the best-known form of the sport' and then describes ski, mountain bike, trail and sprint orienteering, which take the sport to snow, towns and competitors with limited mobility. Heading vii covers these different places and people.",
+          "evidence": "Running through forest is only the best-known form of the sport."
+        },
+        {
+          "n": 7,
+          "prompt": "Paragraph G",
+          "answer": ["iii"],
+          "explanation": "Paragraph G explains that races are 'almost impossible for spectators to follow', but ends by saying that supporters see the sport's 'quiet character' as part of its appeal, as the coach's comment about nobody watching shows. Heading iii combines both ideas.",
+          "evidence": "Supporters argue, however, that the sport's quiet character is part of its appeal."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "What problem did competitors face in early orienteering events?",
+          "choices": [
+            "Only army officers were allowed to enter.",
+            "Their maps did not show the ground clearly.",
+            "Few young people were interested in running.",
+            "They had no compasses to guide them."
+          ],
+          "answer": ["B"],
+          "explanation": "Paragraph B says early events 'relied on ordinary maps that showed little detail of the forest floor', so runners had to guess what lay ahead. A is wrong because 'Civilian competitions followed in the 1890s'. C is a reason the sport was promoted in Sweden, not a problem in the races, and D contradicts the opening sentence, which mentions 'a map and a compass'.",
+          "evidence": "Early events relied on ordinary maps that showed little detail of the forest floor, so competitors often had to guess at what lay ahead."
+        },
+        {
+          "n": 9,
+          "prompt": "According to the writer, what do newcomers to orienteering often misunderstand?",
+          "choices": [
+            "how long it takes to draw a new map",
+            "why the map shows individual boulders",
+            "what the white areas on the map mean",
+            "how contour lines show the shape of the ground"
+          ],
+          "answer": ["C"],
+          "explanation": "Paragraph C says 'White does not mean empty space, as newcomers tend to assume'; in fact it shows open forest that is easy to run through. Boulders and contour lines are mentioned in the paragraph, but nothing suggests that newcomers misunderstand them, and the text never says how long a map takes to draw.",
+          "evidence": "White does not mean empty space, as newcomers tend to assume, but open forest that is easy to run through"
+        },
+        {
+          "n": 10,
+          "prompt": "What does the writer say about older orienteers?",
+          "choices": [
+            "Their ability to read a map can continue to improve.",
+            "They usually finish ahead of younger competitors.",
+            "They tend to choose courses that follow paths.",
+            "They make up the majority of club members."
+          ],
+          "answer": ["A"],
+          "explanation": "Paragraph E reports that club members' 'skill with a map goes on improving long after their running has slowed'. B overstates the text, which says older competitors 'can sometimes' finish ahead, not usually. Courses along paths are described as suitable for young children, and the text never says older people are the majority.",
+          "evidence": "Many club members say that their skill with a map goes on improving long after their running has slowed"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the text for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "table",
+        "title": "Other forms of orienteering",
+        "headers": ["Form", "Key features"],
+        "rows": [
+          ["Ski orienteering", "Map is carried on the [[11]], leaving the hands free for poles"],
+          ["Mountain bike orienteering", "Map is fixed to the handlebars; riders must not leave tracks and [[12]]"],
+          ["Trail orienteering", "Open to wheelchair users; the winner is the competitor with the greatest [[13]]"],
+          ["Sprint orienteering", "Held in towns, parks and campuses; races of about fifteen minutes"]
+        ]
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": ["chest"],
+          "explanation": "In ski orienteering the map is 'fixed to a holder on their chest so that both hands remain free for their poles'. 'Handlebars' belongs to the mountain bike row, not this one.",
+          "evidence": "reading a map fixed to a holder on their chest so that both hands remain free for their poles"
+        },
+        {
+          "n": 12,
+          "answer": ["paths"],
+          "explanation": "Mountain bike riders 'must stay on tracks and paths'; 'must not leave' paraphrases 'must stay on'. 'Tracks' is already in the table, so the missing word is 'paths'.",
+          "evidence": "riders must stay on tracks and paths"
+        },
+        {
+          "n": 13,
+          "answer": ["accuracy"],
+          "explanation": "In trail orienteering 'it is accuracy rather than speed that decides the winner'. 'Speed' is the trap: the text says trail orienteering takes speed out of the contest, and the time limit only sets a maximum.",
+          "evidence": "it is accuracy rather than speed that decides the winner"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "undergrowth", "meaning": "bushes and small plants growing thickly under the trees in a forest" },
+    { "term": "contour lines", "meaning": "lines on a map that join points of the same height, showing hills and valleys" },
+    { "term": "control points", "meaning": "the marked places on an orienteering course that competitors must visit" },
+    { "term": "pin punch", "meaning": "a small tool with pins that presses a pattern of holes into a card" }
+  ]
+}

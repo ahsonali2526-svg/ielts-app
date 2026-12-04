@@ -1,0 +1,142 @@
+{
+  "kind": "listening",
+  "id": "ls-t12-p1",
+  "test": 12,
+  "part": 1,
+  "title": "Hiring a marquee for a family celebration",
+  "blurb": "A woman planning a party for her parents phones a marquee hire firm to choose a tent, sort out the extras and pin down the cost.",
+  "topic": "family",
+  "scenario": "You will hear a woman who is organising a family party talking on the phone to an employee of a marquee hire company.",
+  "speakers": [
+    { "id": "A", "name": "Declan", "role": "Bookings assistant at Brackenridge Marquee Hire", "gender": "male", "accent": "irish" },
+    { "id": "B", "name": "Marisa", "role": "Customer organising a party", "gender": "female", "accent": "canadian" }
+  ],
+  "script": [
+    { "speaker": "A", "text": "Good afternoon, Brackenridge Marquee Hire, Declan speaking." },
+    { "speaker": "B", "text": "Hi there. I'd like to hire a marquee for a party this summer. A friend of mine used you last year and said you were very good." },
+    { "speaker": "A", "text": "That's nice to hear. Can I ask what sort of event it is?" },
+    { "speaker": "B", "text": "It's for my parents. My brother and I were originally planning a surprise party for Dad's seventieth birthday, but he found out and said he'd rather not make a fuss about getting older. So we're celebrating their wedding anniversary instead. They'll have been married forty years this summer." },
+    { "speaker": "A", "text": "Forty years, congratulations to them. And which date were you thinking of?" },
+    { "speaker": "B", "text": "Saturday the 16th of August." },
+    { "speaker": "A", "text": "Let me just check. Ah, I'm sorry, the 16th has gone. We've got a very large wedding that weekend and it's taking most of our equipment." },
+    { "speaker": "B", "text": "Oh, that's a shame. What about the Saturday before? My brother's flying in from Singapore on the 7th, so that would still work for him." },
+    { "speaker": "A", "text": "Saturday the 9th of August. Yes, that's free. Our crew would put the marquee up on the Friday and take it down again first thing on the Monday." },
+    { "speaker": "B", "text": "Perfect, let's go for the 9th, then." },
+    { "speaker": "A", "text": "Lovely. Now, how many guests are you expecting?" },
+    { "speaker": "B", "text": "We sent out sixty invitations." },
+    { "speaker": "A", "text": "And will people be sitting down to eat?" },
+    { "speaker": "B", "text": "Yes, it's a proper sit-down lunch. Oh, but I should say, my mum has just invited the whole choir she sings in, so it's going to be seventy-five now. That's the number we've ordered the food for, anyway." },
+    { "speaker": "A", "text": "In that case I'd suggest our medium marquee. It seats up to eighty at round tables, so there'd still be a bit of space for dancing." },
+    { "speaker": "B", "text": "That sounds about right." },
+    { "speaker": "A", "text": "Where would it go? We need a flat area of grass, because the frame is held down with metal pegs." },
+    { "speaker": "B", "text": "We'd thought about the courtyard at the back of the house, but it's all paving stones." },
+    { "speaker": "A", "text": "That wouldn't really work, I'm afraid. The pegs won't go into paving, and the heavy weights we'd have to use instead cost quite a lot more." },
+    { "speaker": "B", "text": "Right. Well, there's the front lawn. It's big and completely flat. Dad's very proud of it, actually." },
+    { "speaker": "A", "text": "That sounds ideal. I'll make a note of that. Our crew will arrive in a lorry, by the way. Is there somewhere it could park? The lorries are pretty long." },
+    { "speaker": "B", "text": "Our road is quite narrow, and the neighbours wouldn't be happy if it blocked the street all morning. But the village hall is just across the road, and its car park is usually empty on a Friday. I know the caretaker, so I'll ask him." },
+    { "speaker": "A", "text": "Great, I'll put the village hall down as the place for the lorry, then. Now, extras. Lighting first, as it gets dark by about nine in August." },
+    { "speaker": "B", "text": "Yes, we'll probably go on into the evening. What have you got?" },
+    { "speaker": "A", "text": "Our most popular option is the chandeliers. They look very elegant, but they're £85 each, and you'd need two for the medium marquee." },
+    { "speaker": "B", "text": "Hmm, that's more than I want to spend on lights. Is there anything cheaper?" },
+    { "speaker": "A", "text": "We have strings of fairy lights that run along the inside of the roof. They're £40 for the whole marquee." },
+    { "speaker": "B", "text": "Oh, fairy lights would be lovely, and much more Mum's style. Let's have those." },
+    { "speaker": "A", "text": "Done. Then there's the floor. On grass, most customers go for either a wooden floor or carpet laid straight onto the ground." },
+    { "speaker": "B", "text": "Which would you recommend?" },
+    { "speaker": "A", "text": "The wooden floor is best if it's wet, but it adds £300. If the forecast is dry, carpet is fine, and that's £120." },
+    { "speaker": "B", "text": "Dad says the lawn drains really well, so I think we'll take the risk and have the carpet. Could we change our minds if heavy rain is forecast?" },
+    { "speaker": "A", "text": "Yes, up to a week before. Right, let me add all that up. The medium marquee, including tables and chairs, is £595. Then £40 for the lights, £120 for the carpet and £50 for delivery. So that's £805 altogether." },
+    { "speaker": "B", "text": "Oh, is delivery extra? My friend didn't mention that." },
+    { "speaker": "A", "text": "That depends on the distance. Whereabouts are you?" },
+    { "speaker": "B", "text": "We're in Ashby Green." },
+    { "speaker": "A", "text": "Ah, that's within ten miles of our yard, so there's no delivery charge at all. Sorry, I should have asked first. That brings it down to £755." },
+    { "speaker": "B", "text": "That's better. What do you need from me to book it?" },
+    { "speaker": "A", "text": "Just a name for now. We'll email you an invoice for the deposit." },
+    { "speaker": "B", "text": "It's Marisa Trevaskis. That's T-R-E-V-A-S-K-I-S. It's a Cornish name; it comes from my husband's side of the family." },
+    { "speaker": "A", "text": "Is that K-E-S at the end?" },
+    { "speaker": "B", "text": "No, K-I-S. T-R-E-V-A-S-K-I-S." },
+    { "speaker": "A", "text": "Got it, thanks. And what's the best email address for the invoice?" },
+    { "speaker": "B", "text": "It's marisa dot t, that's M-A-R-I-S-A dot T, at hilltopmail dot com." },
+    { "speaker": "A", "text": "Lovely. And a phone number, in case the crew need to reach you on the day?" },
+    { "speaker": "B", "text": "My mobile's best. It's oh seven seven double oh, nine double oh, three eight two." },
+    { "speaker": "A", "text": "Three eight two. Thanks. One last thing. Before the day, could you email us a photo of the lawn? Our crew like to see where the trees and flower beds are before they arrive." },
+    { "speaker": "B", "text": "I could measure it and send you the measurements, if that's more useful." },
+    { "speaker": "A", "text": "Thanks, but the crew measure everything on the day anyway. A photo is far more helpful to them, ideally one taken from the house." },
+    { "speaker": "B", "text": "No problem. I'll take one this weekend and send it over." },
+    { "speaker": "A", "text": "Wonderful. You'll get a confirmation email from us this afternoon, Marisa. Thanks for calling." }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Brackenridge Marquee Hire: booking notes",
+        "text": "# The event\nOccasion: parents' [[1]]\nDate: Saturday [[2]]\nNumber of guests: [[3]]\nMarquee: medium (seats up to 80)\n# The site\nPosition of marquee: on the [[4]]\nLorry can park in the [[5]] car park opposite the house\n# Extras\nLighting: [[6]] (£40)\nFlooring: [[7]] (can be changed up to one week before)\n# Booking\nTotal cost: £[[8]]\nCustomer's name: Marisa [[9]]\nBefore the event: email a [[10]] of the site"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["wedding anniversary", "anniversary"],
+          "explanation": "Marisa first mentions a surprise party for her father's seventieth birthday, so 'birthday' is the trap. Her father did not want a fuss about getting older, so the family is 'celebrating their wedding anniversary instead'.",
+          "evidence": "So we're celebrating their wedding anniversary instead."
+        },
+        {
+          "n": 2,
+          "answer": ["9 August", "9th August", "August 9", "August 9th"],
+          "explanation": "Marisa asks for the 16th, but Declan says that date has gone because of a large wedding. She suggests the Saturday before, and Declan confirms 'Saturday the 9th of August'. The 7th is the day her brother arrives, not the party.",
+          "evidence": "Saturday the 9th of August. Yes, that's free."
+        },
+        {
+          "n": 3,
+          "answer": ["75", "seventy-five"],
+          "explanation": "Sixty invitations went out, but Marisa then corrects herself: her mother has invited her whole choir, 'so it's going to be seventy-five now'. Eighty is the number of seats in the medium marquee, not the number of guests.",
+          "evidence": "so it's going to be seventy-five now"
+        },
+        {
+          "n": 4,
+          "answer": ["front lawn", "lawn"],
+          "explanation": "The courtyard at the back is rejected because it is paved and the pegs will not go into it. Marisa then offers 'the front lawn', which is big and flat, and Declan says it 'sounds ideal'.",
+          "evidence": "Well, there's the front lawn. It's big and completely flat."
+        },
+        {
+          "n": 5,
+          "answer": ["village hall"],
+          "explanation": "The road outside is too narrow, so Marisa suggests the village hall, which is 'just across the road' (opposite the house) and has a car park that is usually empty on Fridays. 'Car park' is already printed after the gap, so the missing words are 'village hall'.",
+          "evidence": "I'll put the village hall down as the place for the lorry"
+        },
+        {
+          "n": 6,
+          "answer": ["fairy lights"],
+          "explanation": "Chandeliers are offered first, but at £85 each Marisa finds them too expensive. The cheaper option at £40 for the whole marquee is fairy lights, and she says 'Let's have those.'",
+          "evidence": "Oh, fairy lights would be lovely, and much more Mum's style. Let's have those."
+        },
+        {
+          "n": 7,
+          "answer": ["carpet"],
+          "explanation": "Declan describes two kinds of flooring. The wooden floor is better in wet weather but costs £300; Marisa decides to 'take the risk and have the carpet'. Declan's answer 'up to a week before' matches the note about changing the choice.",
+          "evidence": "so I think we'll take the risk and have the carpet"
+        },
+        {
+          "n": 8,
+          "answer": ["755"],
+          "explanation": "Declan first totals £805, but that includes £50 for delivery. Ashby Green is within ten miles, so delivery is free, and the total 'comes down to £755'. Listen for the final figure after a correction.",
+          "evidence": "That brings it down to £755."
+        },
+        {
+          "n": 9,
+          "answer": ["Trevaskis"],
+          "explanation": "Marisa spells her surname T-R-E-V-A-S-K-I-S. Declan suggests 'K-E-S' at the end, but she corrects him: it is K-I-S.",
+          "evidence": "No, K-I-S. T-R-E-V-A-S-K-I-S."
+        },
+        {
+          "n": 10,
+          "answer": ["photo", "photograph"],
+          "explanation": "Declan asks for a photo so the crew can see the trees and flower beds. Marisa offers measurements instead, but Declan says the crew measure on the day and 'a photo is far more helpful', so measurements is the wrong answer.",
+          "evidence": "A photo is far more helpful to them, ideally one taken from the house."
+        }
+      ]
+    }
+  ]
+}

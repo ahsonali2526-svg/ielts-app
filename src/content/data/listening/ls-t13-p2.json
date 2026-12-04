@@ -1,0 +1,197 @@
+{
+  "kind": "listening",
+  "id": "ls-t13-p2",
+  "test": 13,
+  "part": 2,
+  "title": "A welcome talk at the Hensford Waterworks Museum",
+  "blurb": "A volunteer guide gives visitors some history and practical information about a Victorian pumping station museum, then explains where everything is on the site plan.",
+  "topic": "history",
+  "scenario": "You will hear a guide talking to people who have just arrived at a museum in a former water pumping station.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Ross Delaney",
+      "role": "Volunteer guide at the waterworks museum",
+      "gender": "male",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Morning, all. It's lovely to see so many of you at the Hensford Waterworks Museum today. I'm Ross, and I give tours here on a voluntary basis. Before you wander off on your own, I'll give you a bit of background and a few practical details, and then I'll show you where everything is on the plan in your leaflet."
+    },
+    {
+      "speaker": "A",
+      "text": "So, a little history first. In the middle of the nineteenth century, Hensford was growing fast, and most people's drinking water came from wells that were badly polluted. After a serious outbreak of disease, the town council decided to build a pumping station that would take water from the river, clean it and pump it up to a reservoir on the hill."
+    },
+    {
+      "speaker": "A",
+      "text": "Work on the building began in 1864, but it took far longer than anyone had planned, and the station didn't actually start supplying the town until 1868. It then ran for more than eighty years, until the steam engines were replaced by electric pumps in 1951. The buildings came very close to being demolished in the 1970s, but a group of local volunteers saved them, and the museum opened in 1983."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, what most people come to see is the pair of huge beam engines in the Engine House, and they really are something when they're running. For many years we steamed them every Saturday, but coal has become so expensive that we simply can't afford to do that any more. So nowadays they're run on the first Sunday of every month, and on bank holidays as well."
+    },
+    {
+      "speaker": "A",
+      "text": "If today's your first visit, I'm afraid you'll only see them standing still, but you'll be very welcome to come back. For those of you with children, there's a trail around the site with ten stops, each one marked by a little blue post. At every stop there's a question to answer, and when the children get it right, one of our volunteers gives them a sticker."
+    },
+    {
+      "speaker": "A",
+      "text": "We used to stamp a card instead, but the ink pads kept drying out, and to be honest, the children much prefer the stickers. Anyone who collects all ten can claim a small prize from the gift shop."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, refreshments. Normally I'd be sending you to our café, but unfortunately it's closed for the whole of this season while the kitchen is being refitted. In the meantime, there's a kiosk in the courtyard selling hot drinks and cakes, and you're very welcome to bring your own food. You'll also find a vending machine by the toilets, but that only sells cold drinks."
+    },
+    {
+      "speaker": "A",
+      "text": "And finally, the water tower. Climbing to the top is one of the highlights of a visit here, because you can see right across the valley. The staircase is quite narrow, so you have to go up with a guide, and you'll need to book at the shop first. We used to take groups of twelve, but after a safety inspection last year that's been reduced, so now there's a maximum of eight people on each climb. Climbs leave every hour from eleven o'clock."
+    },
+    {
+      "speaker": "A",
+      "text": "So that's the practical side covered. If you'd like to turn your leaflets over, you'll find a plan of the site on the back, and I'll take you round it quickly so you know where everything is."
+    },
+    {
+      "speaker": "A",
+      "text": "Right, we're standing just inside the main gate, with Mill Lane behind us. The path straight ahead leads up to the Engine House, which is the large building in the centre of the site, and the path that crosses it, running from west to east, is called Lime Walk. The River Hens runs along the northern edge of the site."
+    },
+    {
+      "speaker": "A",
+      "text": "The first place you'll want is probably the gift shop, since that's where you book the tower climb. Some of you may remember that it used to be in the building over on your left as you come through the gate, but that's now used as staff offices. The shop moved last year, and you'll find it over on your right, beyond the water tower, in the building in the south-east corner, just south of Lime Walk."
+    },
+    {
+      "speaker": "A",
+      "text": "After that, I'd recommend the Boiler House. This is where the coal was burnt to make the steam, and there's a fascinating display about the stokers who worked there. It's the building directly to the west of the Engine House, with a covered passage between the two."
+    },
+    {
+      "speaker": "A",
+      "text": "Please don't confuse it with the building on the other side of the Engine House, to the east, which looks very similar from the outside. That was the coal store, and it isn't open to the public, because the floor isn't safe."
+    },
+    {
+      "speaker": "A",
+      "text": "If you then walk round to the back of the Engine House, you'll come to the filter house, which stands on its own in the middle, between the Engine House and the river. That's where the river water was cleaned by passing it very slowly through beds of sand and gravel, and there's a working model inside that children love."
+    },
+    {
+      "speaker": "A",
+      "text": "From there, if you follow the riverbank to the east, you'll reach the forge, in the north-east corner of the site. All the repairs on the engines were done there by the waterworks' own blacksmith, and on steaming days there's usually a demonstration."
+    },
+    {
+      "speaker": "A",
+      "text": "And lastly, the picnic shelter. Lots of visitors expect it to be near the kiosk in the courtyard, but there simply isn't room there. Instead, it's at the opposite end of the riverbank from the forge, in the north-west corner, so you can eat your lunch looking out over the water."
+    },
+    {
+      "speaker": "A",
+      "text": "OK, I'll stop talking now and let you get going. If anything's unclear later on, just look for someone in a blue fleece like mine."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Hensford Waterworks Museum: visitor information",
+        "text": "# History\n- The pumping station first provided the town with water in [[1]]\n- Steam engines replaced by electric pumps in 1951\n# The beam engines\n- Can be seen working on the first [[2]] of each month and on bank holidays\n# Children's trail\n- Ten stops; children receive a [[3]] for each correct answer\n# Refreshments\n- Café closed this season\n- Hot drinks and cakes from a [[4]] in the courtyard\n# Water tower climb\n- Book at the shop\n- No more than [[5]] people per climb"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["1868"],
+          "explanation": "Building work began in 1864, but the station 'didn't actually start supplying the town until 1868'. 'First provided the town with water' paraphrases 'start supplying the town'. 1864 is the year construction started, so it is the trap.",
+          "evidence": "the station didn't actually start supplying the town until 1868"
+        },
+        {
+          "n": 2,
+          "answer": ["Sunday"],
+          "explanation": "The engines used to be steamed every Saturday, but that stopped because coal became too expensive. Now they run 'on the first Sunday of every month', so Saturday is the distractor.",
+          "evidence": "So nowadays they're run on the first Sunday of every month, and on bank holidays as well."
+        },
+        {
+          "n": 3,
+          "answer": ["sticker"],
+          "explanation": "When children answer a question correctly, a volunteer 'gives them a sticker'. The guide also mentions stamping a card, but that was the old system, which was dropped because the ink pads dried out.",
+          "evidence": "when the children get it right, one of our volunteers gives them a sticker"
+        },
+        {
+          "n": 4,
+          "answer": ["kiosk"],
+          "explanation": "The café is closed for the season, so hot drinks and cakes come from 'a kiosk in the courtyard'. The vending machine is a distractor: it is by the toilets and only sells cold drinks.",
+          "evidence": "there's a kiosk in the courtyard selling hot drinks and cakes"
+        },
+        {
+          "n": 5,
+          "answer": ["8", "eight"],
+          "explanation": "Groups used to be twelve, but after a safety inspection the limit was reduced to 'a maximum of eight people on each climb'. 'No more than' paraphrases 'a maximum of'.",
+          "evidence": "so now there's a maximum of eight people on each climb"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-G, for each place.",
+      "map": {
+        "height": 72,
+        "compass": true,
+        "features": [
+          { "kind": "river", "points": [[4, 5], [50, 7], [96, 5]], "label": "River Hens" },
+          { "kind": "road", "points": [[0, 67], [100, 67]], "label": "Mill Lane" },
+          { "kind": "path", "points": [[50, 63], [50, 41]] },
+          { "kind": "path", "points": [[10, 48], [90, 48]], "label": "Lime Walk" },
+          { "kind": "building", "x": 36, "y": 23, "w": 28, "h": 17, "label": "Engine House" },
+          { "kind": "building", "x": 42, "y": 12, "w": 16, "h": 7, "letter": "E" },
+          { "kind": "building", "x": 8, "y": 12, "w": 16, "h": 9, "letter": "F" },
+          { "kind": "building", "x": 76, "y": 12, "w": 16, "h": 9, "letter": "G" },
+          { "kind": "building", "x": 8, "y": 27, "w": 16, "h": 11, "letter": "C" },
+          { "kind": "building", "x": 76, "y": 27, "w": 16, "h": 11, "letter": "D" },
+          { "kind": "building", "x": 8, "y": 52, "w": 16, "h": 9, "letter": "A" },
+          { "kind": "building", "x": 76, "y": 52, "w": 16, "h": 9, "letter": "B" },
+          { "kind": "point", "icon": "tower", "x": 66, "y": 57, "label": "Water tower" },
+          { "kind": "point", "icon": "gate", "x": 50, "y": 64, "label": "Main gate" },
+          { "kind": "you-are-here", "x": 50, "y": 58 }
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Gift shop",
+          "answer": ["B"],
+          "explanation": "Facing north from the gate, your right is east. The building over on the left (A) used to be the shop but is now staff offices, so it is the trap. The shop is now on your right, 'beyond the water tower', in the south-east corner just south of Lime Walk, which is B.",
+          "evidence": "you'll find it over on your right, beyond the water tower, in the building in the south-east corner, just south of Lime Walk"
+        },
+        {
+          "n": 7,
+          "prompt": "Boiler House",
+          "answer": ["C"],
+          "explanation": "The Boiler House is 'directly to the west of the Engine House', which is C. D, on the east side, looks similar but is the old coal store, which is closed to the public.",
+          "evidence": "It's the building directly to the west of the Engine House, with a covered passage between the two."
+        },
+        {
+          "n": 8,
+          "prompt": "Filter house",
+          "answer": ["E"],
+          "explanation": "The filter house is behind the Engine House and 'stands on its own in the middle, between the Engine House and the river'. The only building in that position is E. F and G are also near the river, but they are in the corners, not in the middle.",
+          "evidence": "you'll come to the filter house, which stands on its own in the middle, between the Engine House and the river"
+        },
+        {
+          "n": 9,
+          "prompt": "Forge",
+          "answer": ["G"],
+          "explanation": "Following the riverbank east from the filter house leads to the forge 'in the north-east corner of the site', which is G. D is also on the east side, but it is next to the Engine House, not in the corner by the river.",
+          "evidence": "you'll reach the forge, in the north-east corner of the site"
+        },
+        {
+          "n": 10,
+          "prompt": "Picnic shelter",
+          "answer": ["F"],
+          "explanation": "Many visitors expect the shelter to be near the kiosk in the courtyard, but there is no room there. It is 'at the opposite end of the riverbank from the forge, in the north-west corner', which is F.",
+          "evidence": "it's at the opposite end of the riverbank from the forge, in the north-west corner"
+        }
+      ]
+    }
+  ]
+}

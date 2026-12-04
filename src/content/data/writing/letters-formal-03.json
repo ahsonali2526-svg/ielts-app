@@ -1,0 +1,468 @@
+{
+  "kind": "writing-letter",
+  "id": "letters-formal-03",
+  "items": [
+    {
+      "id": "lt-formal-3-1",
+      "tone": "formal",
+      "purpose": "complaint",
+      "topic": "food",
+      "title": "A grocery delivery that arrived late and warm",
+      "situation": "You recently ordered food online from a supermarket for home delivery. When the order arrived, there were several problems with it.",
+      "task": "Write a letter to the customer services manager of the supermarket. In your letter:",
+      "bullets": [
+        "give details of your order",
+        "explain what was wrong with the delivery",
+        "say what you would like the supermarket to do"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: purpose and the order",
+          "notes": "Say at once that this is a complaint, then cover the first bullet: order number, delivery slot and what the food was for. Mention only the items that matter later (fish, ice cream, a cake)."
+        },
+        {
+          "label": "Bullet 2: what went wrong",
+          "notes": "Two separate problems: the van came two hours late with broken refrigeration, so chilled and frozen food was spoiled; and a cake was swapped for something else although you had refused substitutions."
+        },
+        {
+          "label": "Bullet 3: what you want",
+          "notes": "A refund for the spoiled items and the delivery charge, with exact amounts, plus a wider request that vans are checked. Keep it proportionate."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "A short standard closing line, then 'Yours faithfully,' and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI wish to complain about a grocery order (number 5531-208) which I placed on your website for delivery last Thursday between 6 and 7 p.m. The order was for a family dinner that weekend and included a whole salmon, two tubs of ice cream and a large chocolate birthday cake.\n\nUnfortunately, the van did not arrive until almost nine o'clock, and the driver admitted that its refrigeration unit had stopped working earlier in the evening. As a result, the ice cream had completely melted and the salmon was barely cool to the touch, so I did not consider it safe to eat. In addition, the cake had been replaced with a packet of plain sponge rolls, even though I had clearly ticked the box refusing substitutions.\n\nI would therefore like a full refund for the three affected items, which came to £46.80, as well as the £4.50 delivery charge. I would also ask you to ensure that refrigeration in your vans is checked before they leave the store, since other customers may otherwise receive chilled food in the same condition.\n\nI look forward to your prompt reply.\n\nYours faithfully,\n\nMarta Kowalczyk",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I wish to complain about a grocery order (number 5531-208)",
+          "why": "'I wish to complain' is a direct, formal way to state your purpose, and the order number comes in the first line, so the company can find the record immediately. Putting the reference in brackets keeps the sentence flowing."
+        },
+        {
+          "phrase": "the driver admitted that its refrigeration unit had stopped working",
+          "why": "Reporting the driver's own admission is stronger than guessing at the cause. 'Admitted' shows the company already knows about the fault."
+        },
+        {
+          "phrase": "the salmon was barely cool to the touch, so I did not consider it safe to eat",
+          "why": "A precise sensory detail explains why the food was thrown away. 'Did not consider it safe' sounds measured, not dramatic."
+        },
+        {
+          "phrase": "even though I had clearly ticked the box refusing substitutions",
+          "why": "'Even though' introduces a contrast that shows the company broke its own rule. The past perfect places the writer's instruction before the delivery."
+        },
+        {
+          "phrase": "which came to £46.80, as well as the £4.50 delivery charge",
+          "why": "Exact amounts make the request easy to act on. 'Come to' is a natural way to give a total."
+        },
+        {
+          "phrase": "since other customers may otherwise receive chilled food in the same condition",
+          "why": "Linking the request to other customers makes it sound responsible rather than purely personal, which strengthens the complaint."
+        }
+      ],
+      "tips": [
+        "The first bullet asks for details of the order, not the whole shopping list. Choose the two or three items that you will complain about later, so the details lead naturally into the second paragraph.",
+        "When there are two separate problems, signal the second one clearly with a linker such as 'In addition' or 'Another problem was'. The examiner can then see at a glance that you have developed the bullet.",
+        "Ask only for what the problem justifies. A refund for the spoiled items and the delivery charge is reasonable; demanding a refund for the whole order would weaken your case."
+      ]
+    },
+    {
+      "id": "lt-formal-3-2",
+      "tone": "formal",
+      "purpose": "request",
+      "topic": "transport",
+      "title": "Bringing back an early-morning bus",
+      "situation": "The bus company in your area has recently stopped running an early-morning service that you and many other people used to get to work.",
+      "task": "Write a letter to the bus company. In your letter:",
+      "bullets": [
+        "explain how you used the service",
+        "describe the effect the change has had on you and other people",
+        "suggest what the company could do"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: which service and how you used it",
+          "notes": "Name the route, the time, the date it stopped and how often you caught it, and why you needed that particular bus (a shift starting at 6.30). This covers the first bullet."
+        },
+        {
+          "label": "Bullet 2: the effect",
+          "notes": "Your own cost (paying a neighbour for lifts, with a weekly figure) and then other people: colleagues in the same situation and workers without cars who may have to give up their jobs."
+        },
+        {
+          "label": "Bullet 3: your suggestions",
+          "notes": "Show you understand the company's position (few passengers early), then make one main request and one fallback idea."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "Ask to be told the decision, then 'Yours faithfully,' and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing about the withdrawal of the 5.40 a.m. number 17 bus from Elmfield to the Northgate industrial estate, which stopped running on 1 March. For the past four years I have caught this bus five mornings a week to begin my shift at a food packaging plant at half past six.\n\nSince the change, the first bus of the day leaves at 6.25, which means I can no longer reach work on time. I now pay a neighbour to drive me, which costs roughly £35 a week, and several of my colleagues are in the same position. Two of the cleaners at our site, neither of whom owns a car, have told me they may have to give up their jobs altogether.\n\nI appreciate that early services carry fewer passengers than those at peak times. However, I would urge you to consider restoring at least one bus before six o'clock on weekdays, even if it follows a shorter route. Should this not be possible, perhaps a shared minibus could be arranged in partnership with the employers on the estate.\n\nI would be grateful if you could inform me of your decision.\n\nYours faithfully,\n\nDaniel Osei",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I am writing about the withdrawal of the 5.40 a.m. number 17 bus",
+          "why": "A formal noun ('the withdrawal of') states the topic precisely, and the time and route number leave no doubt about which service is meant."
+        },
+        {
+          "phrase": "to begin my shift at a food packaging plant at half past six",
+          "why": "This detail explains why only this bus will do, which prepares the reader for the effect described in the next paragraph."
+        },
+        {
+          "phrase": "which costs roughly £35 a week",
+          "why": "A concrete cost turns a general inconvenience into a real problem the company can understand."
+        },
+        {
+          "phrase": "neither of whom owns a car",
+          "why": "'Neither of whom' is a formal relative clause that adds a key fact without starting a new sentence."
+        },
+        {
+          "phrase": "I appreciate that early services carry fewer passengers than those at peak times.",
+          "why": "Acknowledging the company's point of view before making a request is persuasive and keeps the tone reasonable."
+        },
+        {
+          "phrase": "Should this not be possible, perhaps a shared minibus could be arranged",
+          "why": "The inversion 'Should this not be possible' is a formal way of saying 'If this is not possible', and offering a second option shows that the writer is being constructive."
+        }
+      ],
+      "tips": [
+        "When a bullet asks about 'you and other people', cover both. One sentence about your own situation and one or two about others is enough, but neither should be missing.",
+        "A request letter is more persuasive when it shows you understand the other side. A sentence beginning 'I appreciate that...' or 'I understand that...' before your main request makes it sound fair.",
+        "'Suggest what the company could do' invites more than one idea. A main suggestion plus a fallback ('If this is not possible...') covers the bullet fully without making the letter too long."
+      ]
+    },
+    {
+      "id": "lt-formal-3-3",
+      "tone": "formal",
+      "purpose": "application",
+      "topic": "environment",
+      "title": "Applying for a grant to start a repair café",
+      "situation": "Your local council is offering small grants to residents who want to start a project that will benefit the environment in their area.",
+      "task": "Write a letter to the council to apply for a grant. In your letter:",
+      "bullets": [
+        "describe the project you would like to start",
+        "explain how it would benefit the local area",
+        "say what you would spend the money on"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: the application and the project",
+          "notes": "Say what you are applying for and name the project in the first sentence, then explain in one more sentence how it would work (residents bring broken items, volunteers mend them)."
+        },
+        {
+          "label": "Bullet 2: the benefits",
+          "notes": "The environmental benefit first (less waste going to landfill, supported by a figure from a similar project), then a social benefit (older and younger residents meeting and sharing skills)."
+        },
+        {
+          "label": "Bullet 3: the budget",
+          "notes": "Give the total and divide it into two or three clear parts, so the council can see where the money goes."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "Thank the reader, offer further details, then 'Yours faithfully,' and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing to apply for a grant from the Green Neighbourhoods Fund to set up a monthly repair café at the Ashcombe Road community centre. The idea is simple: residents would bring in broken household items, such as lamps, toasters, bicycles and torn clothing, and volunteers would mend them free of charge while showing the owners how to do it themselves.\n\nAt present, a great deal of repairable equipment ends up in the council's waste collection simply because people do not know how to fix it or cannot afford a professional repair. A similar café in a neighbouring town reports that it kept about two tonnes of goods out of landfill in its first year. Beyond the environmental benefit, the sessions would give older residents with practical skills the chance to pass them on and to get to know younger neighbours.\n\nI am requesting £1,200. Roughly half of this would buy basic tools and safety equipment, including an electrical tester, while the remainder would cover hire of the hall for twelve sessions and the printing of leaflets.\n\nThank you for considering my application. I would be happy to provide further details if required.\n\nYours faithfully,\n\nFarah Siddiqui",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I am writing to apply for a grant from the Green Neighbourhoods Fund",
+          "why": "The purpose is stated precisely in the opening line, naming the scheme so that the letter reaches the right person."
+        },
+        {
+          "phrase": "The idea is simple:",
+          "why": "A colon introduces the explanation neatly. This short phrase makes the project sound clear and achievable."
+        },
+        {
+          "phrase": "volunteers would mend them free of charge while showing the owners how to do it themselves",
+          "why": "The conditional 'would' is used throughout for a project that does not exist yet. Describing how it works makes the first bullet concrete."
+        },
+        {
+          "phrase": "ends up in the council's waste collection simply because",
+          "why": "'Ends up' and 'simply because' identify the problem the project solves, which is what the second bullet needs."
+        },
+        {
+          "phrase": "Beyond the environmental benefit,",
+          "why": "This phrase moves smoothly from one kind of benefit to another and shows that the project offers more than the council asked for."
+        },
+        {
+          "phrase": "Roughly half of this would buy basic tools and safety equipment, including an electrical tester, while the remainder would cover",
+          "why": "Splitting the budget with 'half ... while the remainder' shows careful planning. A specific item such as an electrical tester makes the spending believable."
+        }
+      ],
+      "tips": [
+        "In an application, the reader is deciding whether to give you something. Make each bullet answer a question they will ask: what is it, why does it matter, and is the money well planned?",
+        "Use 'would' when you describe a project that has not started yet ('residents would bring', 'volunteers would mend'). Switching to 'will' sounds as if you assume the grant is already yours.",
+        "A budget sounds more convincing when it is broken down. Give a total and then say roughly how it divides between two or three things."
+      ]
+    },
+    {
+      "id": "lt-formal-3-4",
+      "tone": "formal",
+      "purpose": "apology",
+      "topic": "work",
+      "title": "Apologising for missing a job interview",
+      "situation": "You were invited to a job interview at a company last week, but you did not attend and you did not contact the company beforehand.",
+      "task": "Write a letter to the manager who invited you to the interview, Ms Ferreira. In your letter:",
+      "bullets": [
+        "apologise for missing the interview",
+        "explain why you did not attend or contact the company",
+        "ask for another opportunity to be interviewed"
+      ],
+      "salutation": "Dear Ms Ferreira,",
+      "plan": [
+        {
+          "label": "Opening: the apology",
+          "notes": "Apologise in the first sentence and identify the post, the time and the day. Then admit the second failure too: you gave no warning, which wasted the panel's time."
+        },
+        {
+          "label": "Bullet 2: what happened",
+          "notes": "An emergency that explains both problems: why you could not attend (a family member taken to hospital) and why you could not call (phone left at home, office closed by the time you got back, manager away)."
+        },
+        {
+          "label": "Bullet 3: a second chance",
+          "notes": "Show you still want the job and give one reason you are suitable, then ask politely for another interview at any time that suits her."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "A short thank you, then 'Yours sincerely,' because you have used her name."
+        }
+      ],
+      "modelAnswer": "Dear Ms Ferreira,\n\nI am writing to apologise sincerely for failing to attend my interview for the post of logistics coordinator, which was arranged for 10 a.m. last Tuesday. I realise that you and your colleagues had set aside time to meet me, and I very much regret not letting you know that I would be absent.\n\nEarly that morning, my father was taken ill at home and I had to go with him to hospital in the ambulance. In the rush to leave, I left my phone behind and had no means of contacting your office. By the time I returned home that evening, the office had closed. I telephoned the next morning but was told that you were away for the rest of the week, which is why I am writing now.\n\nI remain extremely interested in this position, as it would allow me to build on the experience I gained managing deliveries for a regional supplier. If the post has not yet been filled, I would be most grateful to be considered for another interview on whichever date suits you best.\n\nThank you for your understanding.\n\nYours sincerely,\n\nTomasz Wójcik",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I am writing to apologise sincerely for failing to attend",
+          "why": "A direct, formal apology in the first line. 'Failing to attend' names the fault plainly without softening it."
+        },
+        {
+          "phrase": "I realise that you and your colleagues had set aside time to meet me",
+          "why": "Recognising the cost to the reader is what makes an apology sound genuine rather than routine."
+        },
+        {
+          "phrase": "I very much regret not letting you know",
+          "why": "'Regret' + -ing is a formal way to apologise for a second fault, so the apology covers both faults: missing the interview and not warning the company."
+        },
+        {
+          "phrase": "In the rush to leave, I left my phone behind and had no means of contacting your office.",
+          "why": "This explains the silence, not only the absence. 'Had no means of' is more formal than 'couldn't'."
+        },
+        {
+          "phrase": "which is why I am writing now",
+          "why": "A neat link that explains why the apology comes as a letter and why it is late."
+        },
+        {
+          "phrase": "I would be most grateful to be considered for another interview on whichever date suits you best.",
+          "why": "A polite, flexible request. 'On whichever date suits you best' shows the writer is ready to fit in with the company."
+        }
+      ],
+      "tips": [
+        "When the situation contains two faults (not attending and not telling anyone), apologise for both. Many candidates explain the absence but forget the missing phone call, so the second bullet is only half answered.",
+        "The task gives the manager's name, so open with 'Dear Ms Ferreira,' and close with 'Yours sincerely,'. Using 'Dear Sir or Madam' here would suggest you had not read the task carefully.",
+        "Before asking for a second chance, give one short reason why you still want the job. A request with a reason is more persuasive than a request alone."
+      ]
+    },
+    {
+      "id": "lt-formal-3-5",
+      "tone": "formal",
+      "purpose": "suggestion",
+      "topic": "nature",
+      "title": "Looking after a busy riverside park",
+      "situation": "A park by a river near your home has become very popular, but you feel that it is not being looked after well enough.",
+      "task": "Write a letter to the organisation that manages the park. In your letter:",
+      "bullets": [
+        "explain how you use the park",
+        "describe the problems you have noticed",
+        "suggest how the park could be improved"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: who you are and how you use the park",
+          "notes": "Name the park, say how often you go and what you do there. End with one sentence saying you value the park and want to offer suggestions, so the tone is positive from the start."
+        },
+        {
+          "label": "Bullet 2: two problems",
+          "notes": "Overflowing bins (with the cause: more visitors since a café opened, and the effect on the river and wildlife) and a riverside path with no lighting."
+        },
+        {
+          "label": "Bullet 3: three suggestions",
+          "notes": "Match each suggestion to a problem: bigger bins with lids and recycling, low lights for the path, and an idea to reduce cup waste at the café."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "A one-line thank you, then 'Yours faithfully,' and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing as a regular visitor to Millbrook Riverside Park, where I walk with my children most weekends and often go running on weekday evenings. It is a wonderful space, and I would like to offer a few suggestions about its upkeep.\n\nSince the new café opened last spring, the park has become far busier, but the number of bins has stayed the same. On sunny afternoons they overflow, and cups and wrappers are blown into the river, where I have seen ducks pecking at them. The path along the water's edge is also a concern, as parts of it have no lighting at all and feel unsafe after dark in winter.\n\nI believe a few changes would make a considerable difference. Larger bins with lids, including some for recycling, could be placed near the café and the play area. In addition, low solar-powered lights along the riverside path would improve safety without disturbing wildlife. Finally, the café might be encouraged to offer a small discount to customers who bring their own cups.\n\nThank you for taking these ideas into account.\n\nYours faithfully,\n\nHannah Lindqvist",
+      "modelBand": 8.5,
+      "highlights": [
+        {
+          "phrase": "I am writing as a regular visitor to Millbrook Riverside Park",
+          "why": "Introducing yourself by your connection to the park gives your suggestions authority and answers the first bullet straight away."
+        },
+        {
+          "phrase": "It is a wonderful space, and I would like to offer a few suggestions about its upkeep.",
+          "why": "Starting with praise makes the reader more open to criticism. 'Upkeep' is a precise word for how a place is maintained."
+        },
+        {
+          "phrase": "the park has become far busier, but the number of bins has stayed the same",
+          "why": "The contrast with 'but' explains the cause of the litter problem rather than simply complaining about it."
+        },
+        {
+          "phrase": "where I have seen ducks pecking at them",
+          "why": "A small first-hand observation is more convincing than a general claim that litter harms wildlife."
+        },
+        {
+          "phrase": "would improve safety without disturbing wildlife",
+          "why": "This anticipates an objection (lights could disturb animals) and answers it in the same sentence."
+        },
+        {
+          "phrase": "the café might be encouraged to offer a small discount",
+          "why": "'Might be encouraged to' is a tactful suggestion about a third party that the reader does not directly control."
+        }
+      ],
+      "tips": [
+        "In a suggestion letter, link each idea to a problem you described earlier. The reader can then see why every suggestion is needed, and your letter feels organised.",
+        "Begin with something positive. A sentence of genuine praise before the problems sets a cooperative tone and makes the reader more willing to act.",
+        "Vary the way you make suggestions: 'could be placed', 'would improve', 'might be encouraged to'. Repeating 'I suggest that' three times sounds mechanical."
+      ]
+    },
+    {
+      "id": "lt-formal-3-6",
+      "tone": "formal",
+      "purpose": "request",
+      "topic": "society",
+      "title": "Enquiring about hiring a community hall",
+      "situation": "You are helping to organise a charity event and you would like to hire a hall at a local community centre.",
+      "task": "Write a letter to the manager of the community centre. In your letter:",
+      "bullets": [
+        "describe the event you are planning",
+        "explain what you will need on the day",
+        "ask for information about the cost and the booking arrangements"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: the enquiry and the event",
+          "notes": "State that you are enquiring about hiring the hall and give the date. Then describe the event: who is organising it, what it is, what the money is for and how many guests you expect."
+        },
+        {
+          "label": "Bullet 2: what you need",
+          "notes": "Times (including setting up and clearing away), furniture, equipment, and a question about the kitchen linked to a reason."
+        },
+        {
+          "label": "Bullet 3: your questions",
+          "notes": "Three or four precise questions: hourly rate, any charity discount, deposit and deadline for confirming, and insurance. Vary the way you ask."
+        },
+        {
+          "label": "Closing and sign-off",
+          "notes": "A short closing line, then 'Yours faithfully,' and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI would like to enquire about hiring the main hall at Brookside Community Centre on Saturday 14 June. A group of parents from our local primary school is organising a quiz evening to raise money for a new school library, and we expect around eighty guests, mostly families from the area.\n\nWe would need the hall from 5 p.m. until about 10.30 p.m., which would allow time to set up beforehand and tidy up afterwards. Ideally, we would like twelve round tables with chairs, a microphone and speaker for the quizmaster, and a screen on which to show picture questions. We are also hoping to sell homemade cakes and soft drinks during the interval, so it would be helpful to know whether the kitchen is available.\n\nCould you please tell me the hourly rate for the hall and whether there is any reduction for charity events? I would also like to know how much deposit is required and how far in advance the booking must be confirmed. Finally, please advise me whether we would need to arrange our own insurance.\n\nI look forward to your reply.\n\nYours faithfully,\n\nKenji Watanabe",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I would like to enquire about hiring the main hall",
+          "why": "'Enquire about' + -ing is the standard formal way to begin a letter asking for information."
+        },
+        {
+          "phrase": "to raise money for a new school library",
+          "why": "One phrase gives the purpose of the event, which matters because the writer later asks about a charity discount."
+        },
+        {
+          "phrase": "which would allow time to set up beforehand and tidy up afterwards",
+          "why": "This explains why the booking is longer than the event itself, so the manager understands the request."
+        },
+        {
+          "phrase": "so it would be helpful to know whether the kitchen is available",
+          "why": "An indirect question ('whether the kitchen is available') is more polite than a direct one and is joined to its reason with 'so'."
+        },
+        {
+          "phrase": "Could you please tell me the hourly rate for the hall and whether there is any reduction for charity events?",
+          "why": "A polite direct question that combines two related requests, so the final paragraph does not become a long list."
+        },
+        {
+          "phrase": "please advise me whether we would need to arrange our own insurance",
+          "why": "A third way of asking, used here to avoid repeating 'Could you'. 'Please advise' is typical of formal enquiries. Varying the question forms is a sign of a high band."
+        }
+      ],
+      "tips": [
+        "In an enquiry, the final bullet is usually a list of questions. Vary the forms: one direct question ('Could you please tell me...?'), then indirect ones ('I would also like to know how much...', 'Please advise me whether...').",
+        "Indirect questions use statement word order: 'how far in advance the booking must be confirmed', not 'how far in advance must the booking be confirmed'. This is a very common error in General Training letters.",
+        "Describe the event only as much as the reader needs. The date, the purpose and the number of guests all affect the booking; the names of the organisers do not."
+      ]
+    },
+    {
+      "id": "lt-formal-3-7",
+      "tone": "formal",
+      "purpose": "complaint",
+      "topic": "arts",
+      "title": "A concert refund that never arrived",
+      "situation": "A concert you had bought tickets for was cancelled. The ticket company promised a refund, but you have not received it.",
+      "task": "Write a letter to the ticket company. In your letter:",
+      "bullets": [
+        "give details of the tickets you bought",
+        "explain what has happened since the concert was cancelled",
+        "say what you want the company to do"
+      ],
+      "salutation": "Dear Sir or Madam,",
+      "plan": [
+        {
+          "label": "Opening: the tickets",
+          "notes": "Purpose plus the first bullet in two sentences: when and where you bought the tickets, the performance and date, the price and the order reference."
+        },
+        {
+          "label": "Bullet 2: what has happened since",
+          "notes": "A clear timeline: the cancellation email and the promise it made, the time that has passed, and your attempts to contact the company (emails and phone calls) with no result."
+        },
+        {
+          "label": "Bullet 3: what you want",
+          "notes": "The full amount by a firm date, then a calm statement of what you will do if it does not arrive."
+        },
+        {
+          "label": "Sign-off",
+          "notes": "No separate closing line is needed after a firm final sentence. End with 'Yours faithfully,' and your full name."
+        }
+      ],
+      "modelAnswer": "Dear Sir or Madam,\n\nI am writing regarding two tickets which I bought through your website on 3 January for a performance by the Halvorsen String Quartet at Riverside Hall on 22 February. The tickets cost £38 each, and my order reference is TX-772915.\n\nOn 15 February I received an email informing me that the concert had been cancelled owing to the illness of one of the musicians. The message stated that all customers would be refunded automatically within ten working days. However, more than six weeks have now passed and no money has been returned to my account. In the meantime, I have sent two emails to your customer service address, neither of which has been answered, and I have twice phoned your helpline, only to be cut off after waiting on hold for over forty minutes.\n\nI would therefore ask you to refund the full £76, together with the £5 booking fee, by the end of this month. If the money has not reached my account by then, I shall have no option but to ask my bank to reclaim the payment.\n\nYours faithfully,\n\nLucía Hernández",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "I am writing regarding two tickets which I bought through your website on 3 January",
+          "why": "'Regarding' is a formal alternative to 'about', and the date and website show exactly where the purchase was made."
+        },
+        {
+          "phrase": "owing to the illness of one of the musicians",
+          "why": "'Owing to' + noun is a formal way to give a reason and sounds more controlled than 'because'."
+        },
+        {
+          "phrase": "The message stated that all customers would be refunded automatically within ten working days.",
+          "why": "Reporting the company's own promise is the strongest part of the complaint: the writer only asks the company to keep its word."
+        },
+        {
+          "phrase": "neither of which has been answered",
+          "why": "A formal relative clause that adds a second failure without starting a new sentence."
+        },
+        {
+          "phrase": "only to be cut off after waiting on hold for over forty minutes",
+          "why": "'Only to' + infinitive introduces a disappointing result. It expresses frustration without any rude language."
+        },
+        {
+          "phrase": "I shall have no option but to ask my bank to reclaim the payment",
+          "why": "A firm but polite warning of the next step. 'Shall have no option but to' is a formal fixed phrase."
+        }
+      ],
+      "tips": [
+        "The second bullet asks what has happened since the cancellation, so tell the story in order: the promise, the waiting, your attempts to get help. Time phrases such as 'On 15 February', 'more than six weeks' and 'In the meantime' carry the reader through.",
+        "A complaint can end with a consequence, but keep it reasonable and legal: asking your bank to reclaim a payment is fine, threats or insults are not.",
+        "If your last sentence is already a strong closing, you do not need an extra line such as 'I look forward to hearing from you'. Go straight to 'Yours faithfully,'."
+      ]
+    }
+  ]
+}

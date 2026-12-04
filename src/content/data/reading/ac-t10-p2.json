@@ -1,0 +1,302 @@
+{
+  "kind": "reading",
+  "id": "ac-t10-p2",
+  "module": "academic",
+  "test": 10,
+  "part": 2,
+  "title": "Saving the Wind for Later",
+  "blurb": "Wind and sunshine do not arrive when we need them. Can water, batteries, hot sand and hydrogen fill the gaps?",
+  "topic": "energy",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Saving the Wind for Later",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Electricity has an awkward property: in most cases it must be used at the very moment it is generated. For over a century, power grids dealt with this by adjusting supply to match demand, turning coal and gas power stations up in the early evening when people came home and down again overnight. As wind and solar power provide a growing share of electricity, that approach becomes harder to follow, because nobody can instruct the wind to blow or the sun to shine. On bright, breezy afternoons there may be more electricity than anyone needs; on still winter evenings there may be far too little. The question of how to save energy from one moment for use in another has therefore moved from the margins of engineering to the centre of energy policy."
+        },
+        {
+          "label": "B",
+          "text": "The oldest large-scale answer is pumped hydroelectric storage, and it still accounts for most of the energy that the world's grids are able to store. Such a scheme needs two reservoirs, one higher than the other. When electricity is plentiful and cheap, it is used to pump water uphill; when demand rises, the water is released back down through turbines. Typically 70 to 80 per cent of the energy used for pumping is recovered, and a large plant can generate for many hours. The difficulty lies in finding places to build them. Suitable sites need steep slopes and plenty of water, schemes can take a decade or more to plan and construct, and proposals to flood a valley often meet strong local opposition."
+        },
+        {
+          "label": "C",
+          "text": "Batteries have attracted far more attention in recent years. The price of lithium-ion cells has fallen dramatically, largely because the factories built to supply electric cars have produced them in enormous quantities, and grid-scale battery installations of considerable size are now common. Their great strength is speed: a battery can begin supplying power within a fraction of a second, which makes it ideal for correcting the small, sudden imbalances that would otherwise destabilise a grid. Their weakness is duration. Most installations are designed to discharge for only a few hours, and keeping a city supplied through several windless days would require an impractically large number of them."
+        },
+        {
+          "label": "D",
+          "text": "Engineers have therefore revived some much older physical principles. One approach compresses air and pumps it into sealed underground caverns, releasing it later to drive a turbine. Another stores energy as height, using surplus electricity to raise heavy blocks with cranes, or to haul weights to the top of disused mine shafts, and lowering them again to generate power when it is needed. 'None of this is difficult physics,' says Dr Ines Valcárcel, an engineer at a technical university who has assessed several such projects. 'The question is whether any of them can store and return energy more cheaply than the alternatives. So far, that has not been convincingly demonstrated.'"
+        },
+        {
+          "label": "E",
+          "text": "Not all storage needs to end as electricity. A large share of the energy that people use is consumed as heat, whether to warm buildings or to supply factories that need high temperatures. Several recent projects use surplus electricity to heat inexpensive materials such as sand or crushed rock, held in heavily insulated containers, to several hundred degrees. The stored heat can be drawn off days or even weeks later to warm homes or to serve industrial processes. Since the energy is never turned back into electricity, the losses involved in that conversion are avoided altogether."
+        },
+        {
+          "label": "F",
+          "text": "The hardest problem of all is seasonal. In countries far from the equator, demand peaks in winter, precisely when solar panels produce least. Bridging a gap of several months is far beyond the reach of batteries. One frequently discussed option is to use surplus summer electricity to split water into hydrogen and oxygen, store the hydrogen in underground salt caverns, and burn it or use it in fuel cells during the winter. The weakness of this route is efficiency: after the hydrogen has been produced, compressed, stored and turned back into power, often little more than a third of the original electricity remains."
+        },
+        {
+          "label": "G",
+          "text": "Some analysts argue that the debate focuses too narrowly on storage itself. Kwame Asante, who studies electricity markets at an independent research institute, points out that much of the same balancing can be achieved by changing when energy is used rather than by saving it. Electric cars can be programmed to charge when power is abundant, large consumers can be paid to reduce their demand for short periods, and cables between countries can move surplus electricity from regions where the wind is blowing to regions where it is not. 'The cheapest store,' he says, 'is often the one you never have to build.'"
+        },
+        {
+          "label": "H",
+          "text": "Yet even where the technology is ready, the rules may not be. Many electricity markets were designed decades ago around large power stations, and they do not always reward the services that storage provides, such as responding within seconds to keep the grid stable. In some places, storage operators have even been charged network fees twice, once when they take electricity from the grid and again when they return it. Few experts now expect a single technology to solve the problem. The more likely outcome is a combination of pumped hydro, batteries, heat stores, hydrogen and flexible demand, but how quickly that combination emerges may depend as much on regulators as on engineers."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has eight paragraphs, A-H. Choose the correct heading for paragraphs B-H from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "Rapid and increasingly affordable, but only for hours"
+        },
+        {
+          "key": "ii",
+          "text": "A proven method with geographical limits"
+        },
+        {
+          "key": "iii",
+          "text": "Shifting the timing of demand as an alternative to storage"
+        },
+        {
+          "key": "iv",
+          "text": "Market rules designed for an earlier system"
+        },
+        {
+          "key": "v",
+          "text": "Storing energy as the heat that people need"
+        },
+        {
+          "key": "vi",
+          "text": "Familiar science, unproven economics"
+        },
+        {
+          "key": "vii",
+          "text": "The challenge of keeping summer energy for winter"
+        },
+        {
+          "key": "viii",
+          "text": "The environmental cost of battery materials"
+        },
+        {
+          "key": "ix",
+          "text": "Why fossil-fuel power stations are still essential"
+        },
+        {
+          "key": "x",
+          "text": "The rising cost of water for hydroelectric schemes"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": [
+            "ii"
+          ],
+          "explanation": "Paragraph B explains that pumped hydro is the oldest and most established form of storage and works well, recovering '70 to 80 per cent' of the energy, but that 'The difficulty lies in finding places to build them' because sites need steep slopes and water. That is a proven method limited by geography. Heading x is wrong: the paragraph says schemes need 'plenty of water', but it never mentions the cost of water. Local opposition is only one detail among the difficulties listed, not the main idea of the paragraph.",
+          "evidence": "The difficulty lies in finding places to build them"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": [
+            "i"
+          ],
+          "explanation": "Paragraph C covers three points: battery prices 'have fallen dramatically', their 'great strength is speed', and 'Their weakness is duration' because most discharge 'for only a few hours'. Heading i sums up all three. Heading viii is wrong because the paragraph says nothing about the environmental cost of materials.",
+          "evidence": "Their weakness is duration. Most installations are designed to discharge for only a few hours"
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph D describes compressed air and gravity storage, which are based on 'much older physical principles', and quotes Dr Valcárcel: 'None of this is difficult physics' but cheaper storage 'has not been convincingly demonstrated'. 'Familiar science' matches the old principles and easy physics; 'unproven economics' matches the doubt about cost.",
+          "evidence": "None of this is difficult physics"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": [
+            "v"
+          ],
+          "explanation": "Paragraph E begins 'Not all storage needs to end as electricity' and explains that much energy 'is consumed as heat', so surplus electricity is stored as heat in sand or rock and later used to warm homes or serve industry. Heading v captures this idea of storing energy in the form in which it will be used.",
+          "evidence": "Not all storage needs to end as electricity"
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "Paragraph F opens with 'The hardest problem of all is seasonal' and explains that winter demand peaks when solar output is lowest, then discusses hydrogen as a way of bridging 'a gap of several months'. Heading vii paraphrases this. Hydrogen's low efficiency is part of the discussion, but the paragraph as a whole is about the seasonal challenge.",
+          "evidence": "The hardest problem of all is seasonal"
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "In paragraph G, Kwame Asante argues that balancing 'can be achieved by changing when energy is used rather than by saving it', giving examples such as programming electric cars to charge when power is abundant. Heading iii paraphrases this: 'shifting the timing of demand' matches 'changing when energy is used', and 'as an alternative to storage' matches 'rather than by saving it'.",
+          "evidence": "much of the same balancing can be achieved by changing when energy is used rather than by saving it"
+        },
+        {
+          "n": 7,
+          "prompt": "Paragraph H",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph H says 'Many electricity markets were designed decades ago around large power stations' and do not reward the services storage provides, with operators sometimes charged fees twice. 'Designed for an earlier system' paraphrases 'designed decades ago around large power stations'. The final sentences about a combination of technologies support this point about regulators rather than replacing it.",
+          "evidence": "Many electricity markets were designed decades ago around large power stations"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "According to the writer, the price of lithium-ion batteries has fallen mainly because",
+          "choices": [
+            "governments have paid for large storage installations.",
+            "engineers have found ways to use fewer rare metals.",
+            "production has grown greatly to meet demand from car manufacturers.",
+            "batteries can now be charged and discharged many more times."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph C says the price of lithium-ion cells fell 'largely because the factories built to supply electric cars have produced them in enormous quantities'. Option C paraphrases this. Options A, B and D may sound reasonable, but the passage never mentions government payments, a reduction in rare metals or a longer battery life.",
+          "evidence": "largely because the factories built to supply electric cars have produced them in enormous quantities"
+        },
+        {
+          "n": 9,
+          "prompt": "What is Dr Valcárcel's view of compressed air and gravity storage?",
+          "choices": [
+            "Their main challenge is financial rather than technical.",
+            "They rely on scientific principles that are poorly understood.",
+            "They are only practical where disused mines are available.",
+            "They have already proved cheaper than battery storage."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Dr Valcárcel says 'None of this is difficult physics' and that the real question is whether these systems 'can store and return energy more cheaply than the alternatives'. So the challenge is about cost, not science, which is option A. Option B reverses her view of the physics, option C over-generalises one example (mine shafts), and option D contradicts her statement that lower cost 'has not been convincingly demonstrated'.",
+          "evidence": "The question is whether any of them can store and return energy more cheaply than the alternatives"
+        },
+        {
+          "n": 10,
+          "prompt": "What does the writer identify as the main drawback of using hydrogen to store energy?",
+          "choices": [
+            "It can only be stored for a few weeks at a time.",
+            "Suitable underground storage sites are hard to find.",
+            "Producing it requires very large quantities of water.",
+            "Most of the electricity used to make it is eventually lost."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Paragraph F says 'The weakness of this route is efficiency': once hydrogen has been produced, compressed, stored and turned back into power, 'often little more than a third of the original electricity remains'. Option D sums this up. Salt caverns are mentioned as a place to store hydrogen, not as a problem (B), and the passage says nothing about how long hydrogen can be stored (A) or about the amount of water needed (C).",
+          "evidence": "often little more than a third of the original electricity remains"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary using the list of words, A-H, below.",
+      "options": [
+        {
+          "key": "A",
+          "text": "materials"
+        },
+        {
+          "key": "B",
+          "text": "converted"
+        },
+        {
+          "key": "C",
+          "text": "factories"
+        },
+        {
+          "key": "D",
+          "text": "liquids"
+        },
+        {
+          "key": "E",
+          "text": "sold"
+        },
+        {
+          "key": "F",
+          "text": "households"
+        },
+        {
+          "key": "G",
+          "text": "metals"
+        },
+        {
+          "key": "H",
+          "text": "transmitted"
+        }
+      ],
+      "body": {
+        "kind": "text",
+        "title": "Storing energy as heat",
+        "text": "Heat is one of the main ways in which energy is consumed, so some schemes keep spare electricity in that form. Low-cost [[11]] like sand or rock are raised to temperatures of several hundred degrees and kept in containers that hold in the heat. As the stored energy is never [[12]] back into electricity, nothing is lost in that conversion. Days or even weeks afterwards, the heat can warm buildings or be supplied to [[13]] that depend on very high temperatures."
+      },
+      "items": [
+        {
+          "n": 11,
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph E says projects 'heat inexpensive materials such as sand or crushed rock'. 'Low-cost' paraphrases 'inexpensive', and sand and rock are given as examples of what is heated. They are neither metals (G) nor liquids (D), so 'materials' is the only option that fits.",
+          "evidence": "heat inexpensive materials such as sand or crushed rock"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "B"
+          ],
+          "explanation": "Paragraph E says 'Since the energy is never turned back into electricity, the losses involved in that conversion are avoided altogether'. In the summary, 'never converted back into' paraphrases 'never turned back into', and 'nothing is lost in that conversion' matches 'the losses ... are avoided'. 'Sold' and 'transmitted' do not make sense with 'back into electricity'.",
+          "evidence": "Since the energy is never turned back into electricity, the losses involved in that conversion are avoided altogether"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "C"
+          ],
+          "explanation": "Paragraph E mentions 'factories that need high temperatures' and later 'industrial processes'. 'Households' (F) is a trap: the summary has already covered homes with 'warm buildings', and the passage links high temperatures only with factories.",
+          "evidence": "to supply factories that need high temperatures"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "grid",
+      "meaning": "the network of power lines and stations that carries electricity to users"
+    },
+    {
+      "term": "turbine",
+      "meaning": "a machine with blades that are turned by moving water, air or gas to generate electricity"
+    },
+    {
+      "term": "fuel cells",
+      "meaning": "devices that produce electricity from a chemical reaction, for example between hydrogen and oxygen"
+    }
+  ]
+}

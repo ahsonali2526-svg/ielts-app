@@ -1,0 +1,233 @@
+{
+  "kind": "reading",
+  "id": "gt-t06-s2",
+  "module": "general",
+  "test": 6,
+  "part": 2,
+  "title": "A staff suggestion scheme and a policy on computer work",
+  "blurb": "Read a food manufacturer's guide to its staff suggestion scheme and its policy on working safely at a computer, then find the rules and rewards.",
+  "topic": "work",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "Pendle Valley Foods: The Bright Ideas Suggestion Scheme",
+      "format": "guide",
+      "paragraphs": [
+        {
+          "text": "Many of the best improvements in our factories have come from the people who work in them. The Bright Ideas scheme is open to every employee, including temporary and part-time staff. The only exception is senior managers, since finding improvements is already part of their job."
+        },
+        {
+          "style": "heading",
+          "text": "What makes a good suggestion?"
+        },
+        {
+          "text": "We welcome ideas that save money, reduce waste, improve safety or make work easier for colleagues or customers. Suggestions about pay, personal complaints or matters already being discussed by the staff council cannot be considered under this scheme."
+        },
+        {
+          "style": "heading",
+          "text": "How to make a suggestion"
+        },
+        {
+          "text": "Fill in a suggestion form, which you can pick up in the staff room or print from the intranet, and post it in one of the yellow boxes outside each canteen. Alternatively, you can email it to the scheme coordinator. Please describe the problem first and then explain your solution, including an estimate of any costs if you can. Ideas may be submitted by one person or by a group of up to four colleagues."
+        },
+        {
+          "style": "heading",
+          "text": "What happens next"
+        },
+        {
+          "text": "You will receive an acknowledgement within five working days. Your suggestion will then go to the review panel, made up of six staff members, two of whom are elected by employees. The panel meets on the first Tuesday of every month. If it needs more information, one of its members will arrange a short meeting with you. You will be informed of the panel's decision in writing, normally within six weeks."
+        },
+        {
+          "style": "heading",
+          "text": "Rewards"
+        },
+        {
+          "text": "Every suggestion that is put into practice earns a £25 gift voucher. Where an idea leads to savings that can be measured, the person or group who suggested it will also receive 10% of the money saved in the first year, up to a maximum of £2,000. Ideas that improve safety without saving money may be given a special award of an extra day of paid leave. Successful ideas are announced in the monthly staff newsletter, although you may ask for your name not to be published."
+        },
+        {
+          "style": "note",
+          "text": "Ideas that are turned down may be submitted again after twelve months if circumstances have changed. Scheme coordinator: Priya Raman, extension 418."
+        }
+      ]
+    },
+    {
+      "title": "Pendle Valley Foods: Working Safely at a Computer",
+      "format": "policy",
+      "paragraphs": [
+        {
+          "text": "This policy applies to all employees who normally use a computer for an hour or more at a time as part of their job, whether they work in one of our offices or at home."
+        },
+        {
+          "style": "heading",
+          "text": "Workstation assessment"
+        },
+        {
+          "text": "Every new computer user must complete an online workstation assessment within their first two weeks. It takes about twenty minutes and asks questions about your chair, desk, screen and lighting. If any problems are identified, a trained assessor from the facilities team will visit you to make the necessary adjustments. Staff who work from home on two or more days a week must also complete a separate home-working assessment."
+        },
+        {
+          "style": "heading",
+          "text": "Equipment"
+        },
+        {
+          "text": "Standard equipment for each user includes an adjustable chair, a separate keyboard and mouse, and a screen whose height can be changed. Footrests and document holders are available on request. Sit-stand desks are provided only where our occupational health adviser has confirmed a medical need; we are unable to supply them simply because a member of staff would like one."
+        },
+        {
+          "style": "heading",
+          "text": "Breaks"
+        },
+        {
+          "text": "Look away from your screen regularly and change your position often. We recommend a short break of five to ten minutes in every hour, spent away from your desk if possible. These breaks count as working time and are not taken out of your lunch break."
+        },
+        {
+          "style": "heading",
+          "text": "Eye tests and glasses"
+        },
+        {
+          "text": "Computer users are entitled to a free eye test every two years, or sooner if an optician recommends it. You may book the test with any optician you choose and then claim back the cost, up to £30, through the expenses system. If the optician confirms that you need glasses specifically for screen work, the company will contribute £60 towards a basic pair. Glasses for everyday use, such as for driving or reading, are not covered."
+        },
+        {
+          "style": "heading",
+          "text": "Reporting problems"
+        },
+        {
+          "text": "If you notice any discomfort, for example in your back, neck, shoulders or wrists, tell your line manager as soon as possible. Early action usually stops a minor problem from becoming a serious one."
+        },
+        {
+          "style": "note",
+          "text": "Policy owner: Daniel Osei, Facilities Manager."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the first text, the guide to the Bright Ideas scheme, for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Bright Ideas: key points",
+        "text": "# Who can take part\n- Everyone, including temporary staff, apart from [[1]]\n# Sending in an idea\n- Use the paper form or the intranet version; put it in one of the [[2]] outside the canteens, or email the coordinator\n- Teams: no more than [[3]] people\n# After an idea is sent in\n- Panel of six (two elected) meets on the [[4]] of each month\n- Result sent in writing, usually within [[5]]\n# Rewards\n- Idea used: £25 gift voucher\n- Measurable savings: 10% of first year's savings (maximum £2,000)\n- Safety idea that saves no money: possibly one more day of [[6]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["senior managers"],
+          "explanation": "The guide says the scheme is open to every employee and that 'The only exception is senior managers'; 'apart from' paraphrases 'the only exception is'. Temporary and part-time staff are specifically included, so they are not the answer.",
+          "evidence": "The only exception is senior managers, since finding improvements is already part of their job."
+        },
+        {
+          "n": 2,
+          "answer": ["yellow boxes"],
+          "explanation": "Forms are posted 'in one of the yellow boxes outside each canteen'; 'one of the' before the gap tells you a plural noun is needed. The staff room and the intranet are where you get a form, not where you send it.",
+          "evidence": "post it in one of the yellow boxes outside each canteen"
+        },
+        {
+          "n": 3,
+          "answer": ["4", "four"],
+          "explanation": "Ideas can come from one person 'or by a group of up to four colleagues'; 'no more than' paraphrases 'up to'. Do not confuse this with the six members of the review panel.",
+          "evidence": "Ideas may be submitted by one person or by a group of up to four colleagues."
+        },
+        {
+          "n": 4,
+          "answer": ["first Tuesday"],
+          "explanation": "The guide says 'The panel meets on the first Tuesday of every month'. The five working days mentioned just before refer to the acknowledgement, not to the panel's meetings.",
+          "evidence": "The panel meets on the first Tuesday of every month."
+        },
+        {
+          "n": 5,
+          "answer": ["six weeks", "6 weeks"],
+          "explanation": "You are told the panel's decision 'in writing, normally within six weeks'; 'usually' paraphrases 'normally'. 'Five working days' is the time for the acknowledgement, which comes much earlier.",
+          "evidence": "You will be informed of the panel's decision in writing, normally within six weeks."
+        },
+        {
+          "n": 6,
+          "answer": ["paid leave", "leave"],
+          "explanation": "Safety ideas that save no money 'may be given a special award of an extra day of paid leave'. 'One more day' paraphrases 'an extra day', so the gap needs only 'paid leave'. The gift voucher is given for every idea that is used, not specially for safety ideas.",
+          "evidence": "Ideas that improve safety without saving money may be given a special award of an extra day of paid leave."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text, the policy on working safely at a computer? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "The policy covers employees who work from home as well as those in the company's offices.",
+          "answer": ["TRUE"],
+          "explanation": "The opening sentence says the policy applies to computer users 'whether they work in one of our offices or at home'. Home workers are therefore covered too, so the statement agrees with the text.",
+          "evidence": "whether they work in one of our offices or at home"
+        },
+        {
+          "n": 8,
+          "prompt": "Every new computer user is visited by an assessor during their first two weeks.",
+          "answer": ["FALSE"],
+          "explanation": "New users complete an 'online workstation assessment' themselves. An assessor visits only 'If any problems are identified', so not every new user is visited. The statement contradicts the policy.",
+          "evidence": "If any problems are identified, a trained assessor from the facilities team will visit you to make the necessary adjustments."
+        },
+        {
+          "n": 9,
+          "prompt": "Users must repeat the online assessment if they move to a different desk.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The policy says when new users must complete the online assessment and that some home workers need an extra one. It says nothing about repeating the assessment after a change of desk, so there is no information on this."
+        },
+        {
+          "n": 10,
+          "prompt": "Any member of staff who would like a sit-stand desk will be given one if they ask.",
+          "answer": ["FALSE"],
+          "explanation": "Sit-stand desks are given only when the occupational health adviser has confirmed a medical need, and the policy says 'we are unable to supply them simply because a member of staff would like one'. Wanting one is not enough to receive one, so the statement contradicts the text.",
+          "evidence": "we are unable to supply them simply because a member of staff would like one"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "What does the policy say about short breaks from screen work?",
+          "choices": [
+            "They must be spent away from the desk.",
+            "They should be taken every two hours.",
+            "They are part of the working day.",
+            "They may be added to the lunch break."
+          ],
+          "answer": ["C"],
+          "explanation": "The policy says 'These breaks count as working time', which means they are part of the working day. A is too strong, because leaving the desk is recommended only 'if possible'. B is wrong because the recommendation is a break 'in every hour', and D is wrong because the breaks 'are not taken out of your lunch break', which is a different point.",
+          "evidence": "These breaks count as working time and are not taken out of your lunch break."
+        },
+        {
+          "n": 12,
+          "prompt": "How do staff get their money back for an eye test?",
+          "choices": [
+            "by asking their line manager to approve it",
+            "by using an optician chosen by the company",
+            "by sending the optician's bill to Daniel Osei",
+            "by making a claim through the expenses system"
+          ],
+          "answer": ["D"],
+          "explanation": "Staff 'claim back the cost, up to £30, through the expenses system'. B is the opposite of the text, which says you may use 'any optician you choose'. The line manager is mentioned only for reporting discomfort, and Daniel Osei is named only as the policy owner.",
+          "evidence": "You may book the test with any optician you choose and then claim back the cost, up to £30, through the expenses system."
+        },
+        {
+          "n": 13,
+          "prompt": "The company will pay part of the cost of glasses for staff who",
+          "choices": [
+            "need them only for working at a screen.",
+            "have not had an eye test for two years.",
+            "work from home on two or more days a week.",
+            "need them for driving to work."
+          ],
+          "answer": ["A"],
+          "explanation": "The company contributes £60 'If the optician confirms that you need glasses specifically for screen work'. D is wrong because glasses 'for driving or reading, are not covered'. The two years in B refers to how often staff may have a free test, and working from home on two or more days a week (C) is the condition for an extra home-working assessment, not for help with glasses.",
+          "evidence": "If the optician confirms that you need glasses specifically for screen work, the company will contribute £60 towards a basic pair."
+        }
+      ]
+    }
+  ]
+}

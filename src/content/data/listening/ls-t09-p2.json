@@ -1,0 +1,379 @@
+{
+  "kind": "listening",
+  "id": "ls-t09-p2",
+  "test": 9,
+  "part": 2,
+  "title": "A welcome talk at Ravensholme Mill",
+  "blurb": "A volunteer guide outlines the history of a restored riverside mill, gives practical tips for the day and explains where to find the main buildings on the site.",
+  "topic": "history",
+  "scenario": "You will hear a volunteer guide welcoming a group of visitors to a restored mill and explaining the layout of the site.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Callum",
+      "role": "Volunteer guide at Ravensholme Mill",
+      "gender": "male",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, everyone, and welcome to Ravensholme Mill. I'm Callum, and I volunteer here three days a week. Before you all wander off by yourselves, I'll give you a quick history of the place, and then I'll explain how to find your way around the site. So do keep hold of the plan they gave you at the ticket office."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's start with what the mill actually made. Because the valley was famous for wool, most visitors assume Ravensholme was always a woollen mill. Well, it was eventually, but when the Ashworth family built it in 1791, it was a paper mill, because the soft, clean river water was ideal for paper. It only went over to wool in the 1830s. Cotton, by the way, was never made here: cotton spinning needs a damp climate, and that was always on the other side of the hills."
+    },
+    {
+      "speaker": "A",
+      "text": "The mill kept working right up until 1968. You'll often read that cheap imported cloth finished it off. Imports certainly made life hard, and by then the family had already cut the workforce by half. But what actually closed the doors was the great flood that autumn. The river rose two metres in a single night, the water wrecked the looms on the ground floor, and there simply wasn't the money to replace them."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, a question I'm asked every day is when you can see the waterwheel turning. When the museum first opened, we ran it every hour, but that wore out the wooden paddles far too quickly, and they're expensive to replace. So these days it only turns on Saturdays and Sundays, at eleven and at three. Today's Saturday, so you're in luck. Do get there a few minutes early, because it's quite a sight when the water's let in."
+    },
+    {
+      "speaker": "A",
+      "text": "Something new this season. For years people have asked us about weaving classes, and we'd hoped to start them this summer, but the loom we'd use still needs repairs, so they won't begin until next spring. The café has been asking for an outdoor terrace for a long time too, and that's still waiting for planning permission. What we have managed to launch is a trail for children, with twelve wooden animals hidden around the site."
+    },
+    {
+      "speaker": "A",
+      "text": "And one practical point. The weaving shed gets very noisy when the looms are running, but we hand out ear defenders at the door, so you don't need to bring anything, and there's no need to book for the guided talks. What I would say is that the floors in the old buildings are uneven stone, and the stairs in the main mill are steep, so please make sure you're wearing shoes with a good grip. If you're in sandals, we can lend you boots."
+    },
+    {
+      "speaker": "A",
+      "text": "Okay, if you'd turn to the plan now. At the moment we're just inside the entrance gate, with Ravensholme Lane behind us and the main path running north in front of us, right up through the site. The big building on your right, beside the river, is the main mill, and beyond it, at the top of the plan, is the mill pond that feeds the waterwheel."
+    },
+    {
+      "speaker": "A",
+      "text": "I'll start with the shop, because that's where you pick up the trail sheets for the children. If anyone has an old copy of the plan, you'll see the shop marked in the building on your left, just here by the gate. That's now our education room, for school groups. The shop has moved across to the right-hand side. You'll see the ticket office over there, just to the right of the main path. The shop is the next building along, between the ticket office and the river."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, the café. Walk up the main path until you come to Weavers' Walk, which branches off to the left. The café is the building on the corner just before that junction, on your left as you walk up. If you then turn left along Weavers' Walk, you'll come to the dye house, where the wool was coloured. Keep going all the way to the end of the path, and it's the building on your right. Don't confuse it with the store opposite, on your left."
+    },
+    {
+      "speaker": "A",
+      "text": "The workers' cottages are well worth a visit. Four families lived there in the 1850s, and we've furnished two of the rooms just as they would have been. You'll find the cottages directly north of the dye house, tucked into the north-west corner of the site."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, the blacksmith's forge, where there's a demonstration at half past one. Some people think it's the building on the corner just north of Weavers' Walk, because you can hear hammering from there, but that's the workshop where our volunteers repair the looms. The forge is right at the far end of the main path, facing you as you walk north, so you can't miss it. Have a lovely day, and if any questions come up, I'll be around the site until four."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What did Ravensholme Mill produce when it first opened?",
+          "choices": [
+            "woollen cloth",
+            "cotton thread",
+            "paper"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Callum says most visitors assume it was always a woollen mill, but 'when the Ashworth family built it in 1791, it was a paper mill'. Wool came later, in the 1830s, so A is the trap. Cotton 'was never made here at all'.",
+          "evidence": "when the Ashworth family built it in 1791, it was a paper mill"
+        },
+        {
+          "n": 2,
+          "prompt": "What was the main reason the mill closed in 1968?",
+          "choices": [
+            "damage caused by a flood",
+            "competition from cheaper imports",
+            "a shortage of workers"
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Callum admits that imports 'made life hard', which makes B tempting, but he says 'what actually closed the doors was the great flood', which wrecked the looms. The workforce had been cut by the owners, which is not the same as a shortage of workers.",
+          "evidence": "But what actually closed the doors was the great flood that autumn."
+        },
+        {
+          "n": 3,
+          "prompt": "When does the waterwheel turn now?",
+          "choices": [
+            "once every hour",
+            "only at weekends",
+            "twice a day, every day"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Running it every hour was the old arrangement, which wore out the paddles, so A is wrong. Now it turns 'on Saturdays and Sundays, at eleven and at three'. C is tempting because it does turn twice a day, but only on those two days.",
+          "evidence": "So these days it only turns on Saturdays and Sundays, at eleven and at three."
+        },
+        {
+          "n": 4,
+          "prompt": "What new attraction has opened this season?",
+          "choices": [
+            "weaving classes",
+            "an outdoor café terrace",
+            "a children's trail"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The weaving classes will not begin until next spring, and the terrace is still waiting for planning permission. What they 'have managed to launch' is a trail for children with wooden animals hidden around the site.",
+          "evidence": "What we have managed to launch is a trail for children"
+        },
+        {
+          "n": 5,
+          "prompt": "What does the speaker advise visitors to do?",
+          "choices": [
+            "book a place on a guided talk",
+            "wear suitable shoes",
+            "bring their own ear protection"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Ear defenders are handed out at the door and the talks do not need booking, so A and C are both things visitors do not need to do. Because the floors are uneven and the stairs steep, he asks people to wear 'shoes with a good grip', which is suitable footwear.",
+          "evidence": "so please make sure you're wearing shoes with a good grip"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "map-labelling",
+      "instructions": "Label the plan below. Choose the correct letter, A-H, for each place.",
+      "map": {
+        "height": 78,
+        "compass": true,
+        "features": [
+          {
+            "kind": "road",
+            "points": [
+              [
+                0,
+                72
+              ],
+              [
+                100,
+                72
+              ]
+            ],
+            "label": "Ravensholme Lane"
+          },
+          {
+            "kind": "river",
+            "points": [
+              [
+                91,
+                4
+              ],
+              [
+                89,
+                38
+              ],
+              [
+                92,
+                76
+              ]
+            ],
+            "label": "River Raven"
+          },
+          {
+            "kind": "point",
+            "icon": "bridge",
+            "x": 91,
+            "y": 72
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                50,
+                69
+              ],
+              [
+                50,
+                13
+              ]
+            ],
+            "label": "Main path"
+          },
+          {
+            "kind": "path",
+            "points": [
+              [
+                8,
+                39
+              ],
+              [
+                50,
+                39
+              ]
+            ],
+            "label": "Weavers' Walk"
+          },
+          {
+            "kind": "area",
+            "fill": "water",
+            "shape": "ellipse",
+            "x": 60,
+            "y": 5,
+            "w": 24,
+            "h": 13,
+            "label": "Mill pond"
+          },
+          {
+            "kind": "building",
+            "x": 58,
+            "y": 22,
+            "w": 22,
+            "h": 24,
+            "label": "Main mill"
+          },
+          {
+            "kind": "building",
+            "x": 56,
+            "y": 54,
+            "w": 13,
+            "h": 8,
+            "label": "Ticket office"
+          },
+          {
+            "kind": "area",
+            "fill": "car-park",
+            "x": 8,
+            "y": 57,
+            "w": 20,
+            "h": 11,
+            "label": "Car park"
+          },
+          {
+            "kind": "building",
+            "x": 36,
+            "y": 55,
+            "w": 10,
+            "h": 8,
+            "letter": "A"
+          },
+          {
+            "kind": "building",
+            "x": 10,
+            "y": 43,
+            "w": 14,
+            "h": 8,
+            "letter": "B"
+          },
+          {
+            "kind": "building",
+            "x": 34,
+            "y": 42,
+            "w": 12,
+            "h": 8,
+            "letter": "C"
+          },
+          {
+            "kind": "building",
+            "x": 34,
+            "y": 28,
+            "w": 12,
+            "h": 8,
+            "letter": "D"
+          },
+          {
+            "kind": "building",
+            "x": 10,
+            "y": 28,
+            "w": 14,
+            "h": 8,
+            "letter": "E"
+          },
+          {
+            "kind": "building",
+            "x": 10,
+            "y": 9,
+            "w": 14,
+            "h": 8,
+            "letter": "F"
+          },
+          {
+            "kind": "building",
+            "x": 72,
+            "y": 54,
+            "w": 12,
+            "h": 8,
+            "letter": "G"
+          },
+          {
+            "kind": "building",
+            "x": 44,
+            "y": 4,
+            "w": 12,
+            "h": 8,
+            "letter": "H"
+          },
+          {
+            "kind": "point",
+            "icon": "gate",
+            "x": 50,
+            "y": 70,
+            "label": "Entrance"
+          },
+          {
+            "kind": "you-are-here",
+            "x": 50,
+            "y": 65
+          }
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Shop",
+          "answer": [
+            "G"
+          ],
+          "explanation": "The old plan shows the shop in the building on the left by the gate (A), but that is now the education room. The ticket office is the labelled building just to the right of the main path, and the shop is 'the next building along, between the ticket office and the river', which is G.",
+          "evidence": "The shop is the next building along, between the ticket office and the river."
+        },
+        {
+          "n": 7,
+          "prompt": "Café",
+          "answer": [
+            "C"
+          ],
+          "explanation": "Walking north up the main path, Weavers' Walk branches off to the left. The café is on the corner 'just before that junction', on your left, so it is C. D is on the other corner, north of Weavers' Walk.",
+          "evidence": "The café is the building on the corner just before that junction"
+        },
+        {
+          "n": 8,
+          "prompt": "Dye house",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Turning left along Weavers' Walk means walking west, so your right is north. The dye house is at the end of the path on your right, which is E. B, opposite on the left, is only a store.",
+          "evidence": "Keep going all the way to the end of the path, and it's the building on your right."
+        },
+        {
+          "n": 9,
+          "prompt": "Workers' cottages",
+          "answer": [
+            "F"
+          ],
+          "explanation": "The cottages are 'directly north of the dye house', in the north-west corner of the site. Once you know the dye house is E, the building directly above it in the corner is F.",
+          "evidence": "You'll find the cottages directly north of the dye house, tucked into the north-west corner of the site."
+        },
+        {
+          "n": 10,
+          "prompt": "Blacksmith's forge",
+          "answer": [
+            "H"
+          ],
+          "explanation": "The building on the corner north of Weavers' Walk (D) is the loom workshop, where hammering can be heard, so it is the trap. The forge is 'right at the far end of the main path', facing you as you walk north, which is H.",
+          "evidence": "The forge is right at the far end of the main path, facing you as you walk north"
+        }
+      ]
+    }
+  ]
+}

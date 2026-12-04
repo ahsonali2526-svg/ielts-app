@@ -10,7 +10,8 @@ import {
   Music, Newspaper, Package, Paintbrush, Palette, PartyPopper, PawPrint, PenLine, Plane, Sailboat, School,
   ScrollText, Share2, Shirt, ShoppingBag, Smartphone, Smile, Sofa, Sparkles, Split, Sprout, Store, Sunrise, Telescope,
   TreePine, Trees, Tv, User, Users, UtensilsCrossed, Waves, Wrench, Film, CalendarCheck, CalendarDays, FlaskConical,
-  Volume2, Meh, Candy, Scan, type LucideIcon,
+  Volume2, Meh, Candy, Scan, Library, Sandwich, Ticket, Handshake, Lightbulb, Star, Bot, Wallet, Watch, Rabbit,
+  type LucideIcon,
 } from 'lucide-react';
 import { CUE_CATEGORIES, type CueCardEntry, type Part1Entry } from '@/content';
 import { topicStyle, type TopicKey } from '@/graphics/art';
@@ -57,7 +58,12 @@ const LOOKS: Record<string, readonly [LucideIcon, TopicKey]> = {
   shoes: [Footprints, 'lifestyle'], bags: [ShoppingBag, 'lifestyle'], sunglasses: [Glasses, 'lifestyle'],
   chocolate: [Candy, 'food'], water: [Droplets, 'environment'], fruit: [Apple, 'food'], cooking: [ChefHat, 'food'],
   keys: [KeyRound, 'housing'], mirrors: [Scan, 'lifestyle'], science: [FlaskConical, 'science'],
-  history: [ScrollText, 'history'],
+  history: [ScrollText, 'history'], libraries: [Library, 'education'], picnics: [Sandwich, 'food'],
+  concerts: [Ticket, 'arts'], zoos: [Rabbit, 'nature'], sharing: [Handshake, 'society'], advice: [Lightbulb, 'psychology'],
+  smiling: [Smile, 'psychology'], jewellery: [Gem, 'lifestyle'], volunteering: [HandHeart, 'society'],
+  celebrities: [Star, 'media'], robots: [Bot, 'technology'], scenery: [Mountain, 'travel'],
+  'rivers-and-lakes': [Waves, 'environment'], 'spending-money': [Wallet, 'economy'], 'watches-and-clocks': [Watch, 'lifestyle'],
+  restaurants: [UtensilsCrossed, 'food'], running: [Footprints, 'sport'],
 };
 
 /** Words in a topic name that point at a look, for ids the table does not know yet. */

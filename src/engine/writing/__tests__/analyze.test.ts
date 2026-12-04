@@ -204,6 +204,15 @@ describe('Task 1 signals', () => {
     expect(a.strengths).toContain('A clear overview signal');
   });
 
+  it('accepts "As a whole," and "Broadly," as overview openers, but not "as a whole" mid-sentence', () => {
+    for (const lead of ['As a whole', 'Broadly']) {
+      const a = analyzeWriting([intro, `${lead}, car ownership rose in every town.`, detail, more].join('\n\n'), 'task1');
+      expect(a.overview).toMatchObject({ found: true, paragraph: 1 });
+    }
+    const mid = analyzeWriting([intro, detail, `The town as a whole saw more cars. ${more}`].join('\n\n'), 'task1');
+    expect(mid.overview?.found).toBe(false);
+  });
+
   it('asks for an overview, flags opinions and turns a conclusion into an overview', () => {
     const a = analyzeWriting([intro, detail, more, 'In conclusion, I think cars are bad for my town and we should ban them.'].join('\n\n'), 'task1');
     expect(a.overview?.found).toBe(false);
@@ -315,6 +324,17 @@ describe('letters', () => {
     expect(a.letter).toMatchObject({ greeting: 'Hi Sam', signOff: 'Best wishes', register: 'informal', match: 'ok', purposeEarly: true });
     expect(a.informal.find((f) => f.kind === 'contraction')?.hurts).toBe(false);
     expect(a.informal.some((f) => f.kind === 'question')).toBe(false);
+  });
+
+  it('recognises polite purpose openings without "I am writing"', () => {
+    for (const opening of [
+      'I hope you will not mind my writing with a small request about the parcel.',
+      'I am very sorry to tell you that I cannot come on Friday.',
+      'I start next week, so I thought I would send you a few details now.',
+    ]) {
+      const a = analyzeWriting(`Dear Mrs Hale,\n\n${opening}\n\nThe rest of the letter follows here.\n\nYours sincerely,\nRavi Shah`, 'letter');
+      expect(a.letter?.purposeEarly, opening).toBe(true);
+    }
   });
 
   it('warns about a stiff ending to a friend and an over-friendly one to a company', () => {

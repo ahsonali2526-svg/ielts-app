@@ -1,0 +1,202 @@
+{
+  "kind": "reading",
+  "id": "ac-t10-p1",
+  "module": "academic",
+  "test": 10,
+  "part": 1,
+  "title": "Cold Cargo: The Nineteenth-Century Ice Trade",
+  "blurb": "How a Boston businessman turned frozen ponds into an export that reached India, and why the trade melted away.",
+  "topic": "history",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Cold Cargo: The Nineteenth-Century Ice Trade",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "For most of human history, ice in summer was a luxury enjoyed only by the wealthy. In northern Europe and parts of North America, large estates often had an ice house: a brick or stone building, frequently set partly underground, in which blocks of ice cut from a frozen pond in winter could be stored for months. The ice was used to chill drinks, make desserts and keep meat and fish fresh for a little longer. In hot countries, however, ice was almost unknown, and the idea that it might be carried there across thousands of kilometres of ocean seemed absurd."
+        },
+        {
+          "label": "B",
+          "text": "The man who proved otherwise was Frederic Tudor, a young businessman from Boston. In 1806 he loaded a ship with ice cut from ponds near the city and sent it to the Caribbean island of Martinique. Many people in Boston considered the plan ridiculous, and local newspapers treated it as a joke. Remarkably, much of the ice survived the voyage; the problem was what happened next. There was nowhere suitable to store it, and few people on the island knew what to do with it, so most of the cargo melted before it could be sold. Tudor lost a great deal of money, and in the difficult years that followed his debts grew so large that at one point he was held in a debtors' prison."
+        },
+        {
+          "label": "C",
+          "text": "He did not give up. Tudor realised that success depended on two things: keeping the ice frozen and persuading people that they needed it. To solve the first problem, he built insulated ice houses in the ports he supplied and experimented with materials that could be packed around the blocks during a voyage. The most successful turned out to be sawdust, which was cheap and plentiful because New England's timber mills produced it as waste. To solve the second, he set about creating demand. He persuaded bar owners to serve cold drinks, sometimes supplying the ice free of charge at first, and showed hospitals and households how it could be used to cool patients and preserve food. Once customers had grown used to ice, they were willing to pay for it."
+        },
+        {
+          "label": "D",
+          "text": "Supplying the trade on a large scale required a faster way of harvesting. Early ice cutters worked with axes and hand saws, producing blocks of uneven shape and size. In 1825 Nathaniel Wyeth, who supplied ice to Tudor, introduced a horse-drawn cutting tool that transformed the process. Once a pond had frozen thick enough to bear the weight of men and horses, workers first cleared away any snow from the surface. A horse then dragged a marker across the ice, cutting shallow lines in a criss-cross pattern, and the grooves were deepened with the cutter. Men with saws and iron bars split the ice along these lines into blocks of identical size, which were pushed along a channel of open water to the shore. Because the blocks were regular, they could be stacked tightly in the storehouse, so less of the ice was lost to melting."
+        },
+        {
+          "label": "E",
+          "text": "With these improvements, Tudor's ships began to travel much further. In 1833 a cargo of ice left Boston for Calcutta, a voyage of about four months that crossed the equator twice. A little over half of the cargo survived the journey, and its arrival caused great excitement among the city's British residents. Ice houses were soon built in Calcutta, and later in Madras and Bombay, and for several decades these cities received regular shipments from New England. Watching workers cut ice on Walden Pond in the winter of 1846 to 1847, the writer Henry David Thoreau reflected that water from his pond might end up being drunk in India."
+        },
+        {
+          "label": "F",
+          "text": "By the middle of the nineteenth century, ice from New England was being shipped to ports across the Caribbean, South America and Asia. Within the United States, the spread of the railways allowed ice to reach towns far from any suitable lake, and many homes acquired an icebox: a wooden cabinet lined with metal, in which a block of ice delivered by the iceman kept food cool. Meat producers used ice to keep their goods fresh in specially designed railway wagons. In Europe, Norway also became a major exporter, shipping ice from lakes near its southern coast to Britain; one Norwegian lake was reportedly even renamed after a Massachusetts lake whose ice was fashionable in London."
+        },
+        {
+          "label": "G",
+          "text": "The trade, however, depended on the weather. After unusually mild winters the harvest could fail, and newspapers reported 'ice famines' as prices rose sharply. At the same time, machines that produced ice artificially were becoming more reliable and less expensive. Public opinion also began to turn against natural ice, as many rivers and lakes near growing cities were polluted by sewage and factory waste. Factory-made ice, produced from purified water, came to be seen as the cleaner option. By the early twentieth century, ice plants were producing more than the natural harvest, and when electric refrigerators began to appear in homes in the 1920s and 1930s, the old trade disappeared almost completely."
+        },
+        {
+          "label": "H",
+          "text": "Traces of it remain. Some older Americans still call a refrigerator an icebox, and a number of nineteenth-century ice houses survive as historic buildings. More importantly, the trade changed what people expected. It made cold drinks and fresh food in warm weather part of ordinary life, and it laid the foundations for the chains of cold storage and refrigerated transport on which the modern food industry depends."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Before the ice trade began, even wealthy families in cool countries had no ice during the summer.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph A says that summer ice was 'a luxury enjoyed only by the wealthy' and describes estates storing winter ice 'for months' in an ice house. So wealthy families in cool countries could have ice in summer, which contradicts the statement. The sentence about ice being 'almost unknown' refers to hot countries, not to the wealthy in the north.",
+          "evidence": "large estates often had an ice house"
+        },
+        {
+          "n": 2,
+          "prompt": "Some people in Boston doubted that Tudor's first venture would succeed.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph B says that 'Many people in Boston considered the plan ridiculous' and that newspapers 'treated it as a joke'. People who think a plan is ridiculous expect it to fail, so the statement agrees with the passage.",
+          "evidence": "Many people in Boston considered the plan ridiculous"
+        },
+        {
+          "n": 3,
+          "prompt": "Tudor's family helped him to pay off his debts.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph B tells us that Tudor's debts grew so large that he was 'held in a debtors' prison', but it says nothing about how the debts were paid or whether his family helped. Do not fill the gap with a guess: the answer is NOT GIVEN."
+        },
+        {
+          "n": 4,
+          "prompt": "One reason sawdust was used to pack ice was that it was inexpensive.",
+          "answer": [
+            "TRUE"
+          ],
+          "explanation": "Paragraph C says sawdust 'was cheap and plentiful' because the timber mills produced it as waste. 'Inexpensive' paraphrases 'cheap', and 'partly' fits because the passage also gives a second reason (it was plentiful).",
+          "evidence": "sawdust, which was cheap and plentiful"
+        },
+        {
+          "n": 5,
+          "prompt": "More than half of the ice shipped to Calcutta in 1833 melted on the way.",
+          "answer": [
+            "FALSE"
+          ],
+          "explanation": "Paragraph E says 'A little over half of the cargo survived the journey'. If more than half survived, then less than half was lost, so the statement contradicts the passage. Read the numbers carefully: the statement turns 'survived' into 'melted'.",
+          "evidence": "A little over half of the cargo survived the journey"
+        },
+        {
+          "n": 6,
+          "prompt": "Railway companies charged high prices for transporting ice.",
+          "answer": [
+            "NOT GIVEN"
+          ],
+          "explanation": "Paragraph F says that railways allowed ice 'to reach towns far from any suitable lake', but it gives no information about what the railways charged for carrying it. The topic is mentioned, but the cost of transport is not, so the answer is NOT GIVEN."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "flow",
+        "title": "Harvesting ice after the introduction of Wyeth's cutter",
+        "steps": [
+          "Wait until the ice on the pond can support people and horses.",
+          "Remove any [[7]] lying on top of the ice.",
+          "Use a horse to pull a [[8]] over the surface, making a grid of shallow grooves.",
+          "Make the grooves deeper with the cutter, then separate the blocks using saws and iron bars.",
+          "Push the blocks to the shore through a [[9]] of open water.",
+          "Pack the identical blocks closely together in the storehouse to reduce [[10]]."
+        ]
+      },
+      "items": [
+        {
+          "n": 7,
+          "answer": [
+            "snow"
+          ],
+          "explanation": "Paragraph D says that 'workers first cleared away any snow from the surface'. 'Remove' paraphrases 'cleared away', and 'lying on top of the ice' matches 'from the surface'.",
+          "evidence": "workers first cleared away any snow from the surface"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "marker"
+          ],
+          "explanation": "Paragraph D says 'A horse then dragged a marker across the ice, cutting shallow lines in a criss-cross pattern'. A 'grid of shallow grooves' paraphrases 'shallow lines in a criss-cross pattern'. 'Cutter' is the trap: the cutter was used afterwards to make the grooves deeper, which is the next step in the chart.",
+          "evidence": "A horse then dragged a marker across the ice, cutting shallow lines in a criss-cross pattern"
+        },
+        {
+          "n": 9,
+          "answer": [
+            "channel"
+          ],
+          "explanation": "Paragraph D says the blocks 'were pushed along a channel of open water to the shore'. The flow-chart keeps 'of open water', so the missing noun is 'channel'.",
+          "evidence": "which were pushed along a channel of open water to the shore"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "melting"
+          ],
+          "explanation": "Paragraph D explains that because the blocks were regular, 'they could be stacked tightly in the storehouse, so less of the ice was lost to melting'. 'Pack ... closely together' paraphrases 'stacked tightly', and 'reduce melting' matches 'less of the ice was lost to melting'.",
+          "evidence": "they could be stacked tightly in the storehouse, so less of the ice was lost to melting"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Shortages that followed a mild winter were described in the press as ____.",
+          "answer": [
+            "ice famines",
+            "'ice famines'",
+            "ice famine"
+          ],
+          "explanation": "Paragraph G says that after unusually mild winters 'newspapers reported \"ice famines\" as prices rose sharply'. 'The press' paraphrases 'newspapers', and a failed harvest after a mild winter is the situation described. Two words are needed, and both come straight from the passage.",
+          "evidence": "After unusually mild winters the harvest could fail, and newspapers reported 'ice famines'"
+        },
+        {
+          "n": 12,
+          "prompt": "Ice made in factories was considered cleaner because it was produced from ____.",
+          "answer": [
+            "purified water"
+          ],
+          "explanation": "Paragraph G says that 'Factory-made ice, produced from purified water, came to be seen as the cleaner option.' 'Made in factories' paraphrases 'Factory-made', and 'considered cleaner' matches 'seen as the cleaner option'. 'Sewage' and 'factory waste' are wrong: they describe what polluted natural ice.",
+          "evidence": "Factory-made ice, produced from purified water, came to be seen as the cleaner option"
+        },
+        {
+          "n": 13,
+          "prompt": "Some older people in the United States still use the word ____ to mean a refrigerator.",
+          "answer": [
+            "icebox",
+            "ice box"
+          ],
+          "explanation": "Paragraph H says 'Some older Americans still call a refrigerator an icebox'. 'Older people in the United States' paraphrases 'older Americans'. The icebox was originally the wooden cabinet described in paragraph F, but the question asks what the word is used for today.",
+          "evidence": "Some older Americans still call a refrigerator an icebox"
+        }
+      ]
+    }
+  ]
+}

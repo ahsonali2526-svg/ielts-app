@@ -1,0 +1,327 @@
+{
+  "kind": "listening",
+  "id": "ls-t10-p3",
+  "test": 10,
+  "part": 3,
+  "title": "Planning a project on urban heat",
+  "blurb": "Two geography students and their tutor discuss a project measuring how much warmer a city is than its green spaces, from choosing sites to preparing the temperature loggers.",
+  "topic": "cities",
+  "scenario": "You will hear two geography students, Hana and Marcus, discussing their project on temperatures in their city with their tutor, Dr Mendes.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Carla Mendes",
+      "role": "Geography tutor",
+      "gender": "female",
+      "accent": "american"
+    },
+    {
+      "id": "B",
+      "name": "Hana",
+      "role": "Second-year geography student",
+      "gender": "female",
+      "accent": "australian"
+    },
+    {
+      "id": "C",
+      "name": "Marcus",
+      "role": "Second-year geography student",
+      "gender": "male",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Come in, both of you. So, you've sent me a one-page outline for your project on the urban heat island. Tell me how you landed on this topic."
+    },
+    {
+      "speaker": "C",
+      "text": "Well, we had that lecture on urban climate in week three, which is where we first came across the term, though I can't say it grabbed either of us at the time."
+    },
+    {
+      "speaker": "B",
+      "text": "Then over the summer I was delivering leaflets by bike, and every afternoon I'd ride from the supermarket car park into Elmfield Park. The difference was incredible; leaving the car park felt like stepping out of an oven. I kept wondering whether it was real or just in my head, and when I mentioned it to Marcus, he said we should measure it."
+    },
+    {
+      "speaker": "C",
+      "text": "I'd also seen a news report about heatwaves in big cities, but by then we'd already written half the outline."
+    },
+    {
+      "speaker": "A",
+      "text": "That's a nice starting point, and it's something you can actually measure. Now, your outline says you want to compare Lowbridge with Carrowmore."
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, because Carrowmore's about twice the size, so we thought we could see whether the effect gets stronger as a city grows."
+    },
+    {
+      "speaker": "A",
+      "text": "I understand the appeal, but I'd steer you away from it. Carrowmore is right on the coast, while Lowbridge is a long way inland and surrounded by hills. Any difference you found could be down to the sea or the hills just as easily as the size of the city. You'd have no way of separating them out."
+    },
+    {
+      "speaker": "C",
+      "text": "We did wonder whether we'd have enough loggers for two cities."
+    },
+    {
+      "speaker": "A",
+      "text": "The department has thirty of them, which is plenty. It's the comparison itself that won't work. Stick to one city and compare the built-up areas with the green ones."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. So, within Lowbridge, our first thought was to fix the loggers to lampposts. They're everywhere, and they'd give us a good spread across the city."
+    },
+    {
+      "speaker": "A",
+      "text": "Have you contacted the council about that?"
+    },
+    {
+      "speaker": "C",
+      "text": "We have, actually. They said yes in principle, but every request goes to a committee, and they reckon it'll be about three months before we hear anything. We need to start collecting data next month."
+    },
+    {
+      "speaker": "B",
+      "text": "I was also a bit worried that someone might take them."
+    },
+    {
+      "speaker": "A",
+      "text": "They're small and grey, and nobody knows what they are. But you're right that the timing rules lampposts out. Use university land instead. We've got sites right in the city centre and out at the playing fields."
+    },
+    {
+      "speaker": "B",
+      "text": "The playing fields would be perfect for the green sites."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, how long were you planning to record for?"
+    },
+    {
+      "speaker": "C",
+      "text": "We thought, ideally, a whole year, so we could see the seasons."
+    },
+    {
+      "speaker": "A",
+      "text": "That's far more than a second-year project needs; four weeks in summer will give you plenty. But here's the thing I really want you to take away. Make sure you keep logging through the night, not just in the daytime. The difference between town and country is usually greatest a few hours after sunset, because buildings and roads give back the heat they've soaked up during the day."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, so if we'd only measured in the afternoon, we'd have missed the main effect?"
+    },
+    {
+      "speaker": "A",
+      "text": "Very likely, yes. And what about presenting your results?"
+    },
+    {
+      "speaker": "C",
+      "text": "We were going to put the readings into a table for each site."
+    },
+    {
+      "speaker": "A",
+      "text": "You'll want those tables in an appendix, certainly. But for your main figure, think about the reader. A map of the city, with each site shaded according to how warm it was at night, would show the pattern at a glance. Line graphs are good for comparing two sites over time, but with fifteen sites they'd look like a plate of spaghetti."
+    },
+    {
+      "speaker": "B",
+      "text": "A map it is, then. I've used the mapping software before."
+    },
+    {
+      "speaker": "A",
+      "text": "Good. Now let's go through how you'll prepare each logger, because this is where projects tend to go wrong."
+    },
+    {
+      "speaker": "C",
+      "text": "Well, the first thing we thought of was putting each one inside a small plastic box, to keep the rain off."
+    },
+    {
+      "speaker": "A",
+      "text": "Not a closed box. In direct sun it'll heat up like a greenhouse, and you'll be measuring the box, not the air. What you need is a shield. It's white, so it reflects the sunlight, and it has slats so the air can flow through. The department has one for every logger."
+    },
+    {
+      "speaker": "C",
+      "text": "Should we label them as well? With fifteen of them, I can see us getting confused."
+    },
+    {
+      "speaker": "A",
+      "text": "Definitely. Give each logger and its shield the same number, and keep a list of which number goes to which site."
+    },
+    {
+      "speaker": "B",
+      "text": "Right. And then we can put them out?"
+    },
+    {
+      "speaker": "A",
+      "text": "Not yet. No two loggers are exactly the same, so before anything goes outside, put them all side by side on a bench indoors for twenty-four hours, and compare their readings. If one is consistently higher or lower than the rest, you'll know to correct for it, or leave it out."
+    },
+    {
+      "speaker": "C",
+      "text": "Makes sense. Then mounting them. I was going to say two metres up, so nobody can interfere with them."
+    },
+    {
+      "speaker": "A",
+      "text": "Weather stations usually measure somewhere between 1.25 and 2 metres above the ground. But a lot of your park sites will be on fence posts, and you'll struggle to reach two metres there. So I'd say 1.5 metres for every logger. What matters most is that they're all the same, otherwise your sites won't be comparable."
+    },
+    {
+      "speaker": "C",
+      "text": "OK, 1.5 metres for all of them, then."
+    },
+    {
+      "speaker": "B",
+      "text": "What about trees? Some of the park sites are under trees."
+    },
+    {
+      "speaker": "A",
+      "text": "That's less of a worry, as long as the logger isn't right up against a trunk. What you must do is keep them well away from walls. A wall that's been in the sun all afternoon gives off heat for hours, and that would spoil your night-time data completely."
+    },
+    {
+      "speaker": "C",
+      "text": "And finally we write down where each one is?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, note the exact location, and also take a photograph of each site, always facing the same direction, north, say. Months later, you'll have forgotten what was around each logger."
+    },
+    {
+      "speaker": "B",
+      "text": "So a photo of every site, to remind us whether there was a car park next to it, say. OK, that's really helpful."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "What first gave the students the idea for their project?",
+          "choices": [
+            "a lecture they had attended",
+            "something one of them had noticed",
+            "a news report about heatwaves"
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "Hana felt the heat change between a car park and a park, and 'when I mentioned it to Marcus, he said we should measure it', so the idea came from something she noticed. The lecture (A) taught them the term, but Marcus says it didn't 'grab either of us at the time', and the news report (C) came when 'we'd already written half the outline'.",
+          "evidence": "I kept wondering whether it was real or just in my head, and when I mentioned it to Marcus, he said we should measure it."
+        },
+        {
+          "n": 2,
+          "prompt": "Why does the tutor advise against comparing two cities?",
+          "choices": [
+            "The department does not have enough equipment.",
+            "One of the cities is too small to show the effect.",
+            "Other differences between the cities could explain the results."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "Dr Mendes points out that one city is on the coast and the other is inland among hills, so 'Any difference you found could be down to the sea or the hills' rather than city size. A is wrong because the department has thirty loggers, 'which is plenty'. B is never said; size is the factor the students wanted to test, not a problem.",
+          "evidence": "Any difference you found could be down to the sea or the hills just as easily as the size of the city."
+        },
+        {
+          "n": 3,
+          "prompt": "Why does the tutor rule out using lampposts?",
+          "choices": [
+            "Permission would not come in time.",
+            "The loggers might be stolen.",
+            "The lampposts are in the wrong places."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "The council needs 'about three months' to decide, but the students must start next month, and the tutor says 'the timing rules lampposts out'. B is Hana's worry, but the tutor's reply (the loggers are small and 'nobody knows what they are') suggests theft is unlikely. C is wrong because Hana says lampposts would give 'a good spread across the city'.",
+          "evidence": "But you're right that the timing rules lampposts out."
+        },
+        {
+          "n": 4,
+          "prompt": "What does the tutor stress about collecting the data?",
+          "choices": [
+            "It should continue for a full year.",
+            "It should include the hours of darkness.",
+            "It should be done mainly in the afternoon."
+          ],
+          "answer": [
+            "B"
+          ],
+          "explanation": "The tutor's key point ('the thing I really want you to take away') is to 'keep logging through the night', because the difference is greatest after sunset. A is rejected: four weeks in summer 'will give you plenty'. C is the opposite of her advice, as measuring only in the afternoon would miss the main effect.",
+          "evidence": "Make sure you keep logging through the night, not just in the daytime."
+        },
+        {
+          "n": 5,
+          "prompt": "What will be the main figure in the students' report?",
+          "choices": [
+            "a table of readings for each site",
+            "a set of line graphs",
+            "a shaded map of the city"
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The tutor recommends 'A map of the city, with each site shaded', and Hana accepts: 'A map it is, then'. The tables (A) will go 'in an appendix', not in the main figure, and line graphs (B) would look like spaghetti with fifteen sites.",
+          "evidence": "A map of the city, with each site shaded according to how warm it was at night, would show the pattern at a glance."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "flow-chart-completion",
+      "instructions": "Complete the flow-chart below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "flow",
+        "title": "Preparing and placing the loggers",
+        "steps": [
+          "Each logger is put inside a white [[6]] that allows air to pass through.",
+          "All the loggers are kept together indoors for one day so that their [[7]] can be compared.",
+          "Each logger is fixed [[8]] metres above the ground.",
+          "Every logger is placed a long way from any [[9]].",
+          "The position is recorded, and a [[10]] is taken of each site, always from the same direction."
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": [
+            "shield"
+          ],
+          "explanation": "Marcus suggests a plastic box, but the tutor rejects a closed box because it would heat up 'like a greenhouse'. Instead 'What you need is a shield', which is white and has slats 'so the air can flow through'.",
+          "evidence": "What you need is a shield. It's white, so it reflects the sunlight, and it has slats so the air can flow through."
+        },
+        {
+          "n": 7,
+          "answer": [
+            "readings"
+          ],
+          "explanation": "The loggers sit 'side by side on a bench indoors for twenty-four hours', which the flow-chart calls one day, so that you can 'compare their readings' and spot any logger that is consistently high or low.",
+          "evidence": "put them all side by side on a bench indoors for twenty-four hours, and compare their readings"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "1.5"
+          ],
+          "explanation": "Marcus suggests two metres, but the tutor says that would be hard to reach on fence posts and advises '1.5 metres for every logger'; Marcus confirms '1.5 metres for all of them'. The range of 1.25 to 2 metres describes weather stations in general, not the height the students will use.",
+          "evidence": "So I'd say 1.5 metres for every logger."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "walls",
+            "wall"
+          ],
+          "explanation": "Trees are 'less of a worry', but the loggers must be kept 'well away from walls', which the flow-chart paraphrases as 'a long way from'. A sun-warmed wall gives off heat for hours and would spoil the night-time data.",
+          "evidence": "What you must do is keep them well away from walls."
+        },
+        {
+          "n": 10,
+          "answer": [
+            "photograph",
+            "photo"
+          ],
+          "explanation": "As well as noting the exact location, the students should 'take a photograph of each site, always facing the same direction', and Hana sums it up as 'a photo of every site'. This helps them remember what was around each logger when they write up.",
+          "evidence": "take a photograph of each site, always facing the same direction"
+        }
+      ]
+    }
+  ]
+}

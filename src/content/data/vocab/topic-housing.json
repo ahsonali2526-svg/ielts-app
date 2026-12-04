@@ -1,0 +1,451 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-housing",
+  "title": "Housing and accommodation",
+  "description": "Twenty words and expressions for talking about renting, buying, the state of a home and housing policy in Writing Task 2 and Speaking, from 'landlord' and 'flatmate' to 'rent control' and 'negative equity', each with real collocations, word families and the slips learners most often make.",
+  "category": "topic",
+  "topic": "housing",
+  "items": [
+    {
+      "id": "landlord",
+      "term": "landlord",
+      "pos": "noun",
+      "ipa": "/ˈlændlɔːd/",
+      "definition": "a person or company that owns a house, flat or room and lets other people live in it in return for rent",
+      "example": "My landlord is very good about repairs: when the boiler broke in January, someone came to fix it the same afternoon.",
+      "synonyms": [
+        "property owner"
+      ],
+      "antonyms": [
+        "tenant"
+      ],
+      "collocations": [
+        "a private landlord",
+        "a responsible landlord",
+        "landlords and tenants"
+      ],
+      "family": [
+        "landlady (n)"
+      ],
+      "band": 5,
+      "note": "'Landlady' is sometimes used for a woman, but 'landlord' is the general word, and in essays 'landlords' also covers companies. In Speaking, 'my landlord' sounds far more natural than 'the owner of my flat'.",
+      "tags": [
+        "housing",
+        "renting"
+      ]
+    },
+    {
+      "id": "deposit",
+      "term": "deposit",
+      "pos": "noun",
+      "ipa": "/dɪˈpɒzɪt/",
+      "definition": "money paid at the start of an arrangement: either to a landlord as protection against damage or unpaid rent, or as the first part of the price of a home",
+      "example": "For many young people, the real obstacle is not the monthly repayments but saving a deposit, which can be a fifth of the price of a flat.",
+      "collocations": [
+        "save for a deposit",
+        "put down a deposit",
+        "get your deposit back"
+      ],
+      "family": [
+        "deposit (v)"
+      ],
+      "band": 5,
+      "note": "When you rent, the landlord holds the deposit and returns it when you leave if nothing is damaged. When you buy, it is the part of the price you pay yourself, and a mortgage covers the rest. Use 'on' for the property: 'a deposit on a house'.",
+      "tags": [
+        "housing",
+        "renting",
+        "buying"
+      ]
+    },
+    {
+      "id": "flatmate",
+      "term": "flatmate",
+      "pos": "noun",
+      "ipa": "/ˈflætmeɪt/",
+      "definition": "a person who shares a flat with you, usually someone who is not a relative",
+      "example": "In my second year at university I lived with three flatmates, and we took it in turns to cook dinner.",
+      "synonyms": [
+        "housemate"
+      ],
+      "collocations": [
+        "look for a flatmate",
+        "share with flatmates",
+        "a former flatmate"
+      ],
+      "band": 5,
+      "note": "In British English a 'flatmate' or 'housemate' shares your home, while a 'roommate' usually shares your bedroom, as in a student hall. In American English 'roommate' covers both meanings.",
+      "tags": [
+        "housing",
+        "renting"
+      ]
+    },
+    {
+      "id": "move-out",
+      "term": "move out",
+      "pos": "phrasal verb",
+      "definition": "to leave the home where you have been living and take your belongings with you",
+      "example": "In my country, most young people don't move out of their parents' home until they get married.",
+      "antonyms": [
+        "move in"
+      ],
+      "collocations": [
+        "move out of a flat",
+        "move out of home",
+        "be ready to move out"
+      ],
+      "band": 5,
+      "note": "Use 'of' before the place: 'move out of the house', not 'move out the house'. The opposite is 'move in' ('move into a new flat'), and 'move house' means change from one home to another.",
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "lease",
+      "term": "lease",
+      "pos": "noun",
+      "ipa": "/liːs/",
+      "definition": "a legal agreement in which the owner of a property lets someone use it for a fixed period in return for rent",
+      "example": "We signed a one-year lease, so if we leave before next summer we'll still have to pay rent until it expires.",
+      "synonyms": [
+        "tenancy agreement",
+        "rental agreement"
+      ],
+      "collocations": [
+        "sign a lease",
+        "renew a lease",
+        "a long-term lease"
+      ],
+      "family": [
+        "lease (v)",
+        "leasehold (n)",
+        "leaseholder (n)"
+      ],
+      "band": 6,
+      "note": "For an ordinary rented home, British English often says 'tenancy agreement'; 'lease' is also common for longer agreements and for shops and offices. A lease 'expires' or 'runs out' at the end, and you 'break' it if you leave early.",
+      "tags": [
+        "housing",
+        "renting"
+      ]
+    },
+    {
+      "id": "first-time-buyer",
+      "term": "first-time buyer",
+      "pos": "noun",
+      "definition": "someone who is buying a home for the first time, usually with the help of a mortgage",
+      "example": "Some governments offer tax breaks to first-time buyers, but critics argue that this simply pushes prices even higher.",
+      "collocations": [
+        "help for first-time buyers",
+        "a scheme for first-time buyers",
+        "the average first-time buyer"
+      ],
+      "band": 6,
+      "note": "Hyphenate 'first-time' before a noun. In Task 2 it lets you name the group precisely instead of repeating 'young people who want to buy a house'.",
+      "tags": [
+        "housing",
+        "buying"
+      ]
+    },
+    {
+      "id": "home-ownership",
+      "term": "home ownership",
+      "pos": "noun",
+      "definition": "the situation in which people own the home they live in instead of renting it",
+      "example": "In several countries, home ownership among people in their twenties has fallen because property prices have risen far faster than wages.",
+      "collocations": [
+        "rates of home ownership",
+        "encourage home ownership",
+        "the dream of home ownership"
+      ],
+      "family": [
+        "homeowner (n)"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'home ownership has risen', never 'home ownerships'. A person who owns their home is a 'homeowner', written as one word.",
+      "tags": [
+        "housing",
+        "buying"
+      ]
+    },
+    {
+      "id": "detached",
+      "term": "detached",
+      "pos": "adjective",
+      "ipa": "/dɪˈtætʃt/",
+      "definition": "(of a house) standing on its own and not joined to any other building",
+      "example": "We grew up in a detached house with a big garden, so moving into a small flat in the city was quite a shock.",
+      "collocations": [
+        "a detached house",
+        "a large detached property",
+        "a four-bedroom detached house"
+      ],
+      "band": 6,
+      "note": "A 'semi-detached' house shares one wall with the house next door, and a 'terraced' house is part of a row joined together. Because 'detached' can also describe a person who seems emotionally distant, say 'detached house' to make the meaning clear.",
+      "tags": [
+        "describing-homes"
+      ]
+    },
+    {
+      "id": "damp",
+      "term": "damp",
+      "pos": "adjective",
+      "ipa": "/dæmp/",
+      "definition": "slightly wet in an unpleasant way, especially of walls or rooms where water has got in",
+      "example": "The cheapest flats in the old part of town are often damp and badly insulated, which can harm the health of the people living there.",
+      "collocations": [
+        "damp walls",
+        "a damp basement",
+        "damp and mould"
+      ],
+      "family": [
+        "damp (n)",
+        "dampness (n)"
+      ],
+      "band": 6,
+      "note": "As an uncountable noun, 'damp' means water in the walls: 'The house suffers from damp.' Use 'damp' for buildings and clothes; 'humid' describes warm, wet air or weather.",
+      "tags": [
+        "describing-homes"
+      ]
+    },
+    {
+      "id": "house-hunting",
+      "term": "house-hunting",
+      "pos": "noun",
+      "definition": "the activity of looking for a house or flat to buy or rent",
+      "example": "We spent three months house-hunting before we found a flat that was close to both our jobs and still within our budget.",
+      "collocations": [
+        "go house-hunting",
+        "spend weeks house-hunting",
+        "a house-hunting trip"
+      ],
+      "family": [
+        "house-hunter (n)",
+        "house-hunt (v)"
+      ],
+      "band": 6,
+      "note": "Most often used with 'go' or 'be': 'We're house-hunting at the moment.' It covers looking for flats too, so there is no need to change it to 'flat-hunting'.",
+      "tags": [
+        "housing",
+        "renting",
+        "buying"
+      ]
+    },
+    {
+      "id": "a-roof-over-your-head",
+      "term": "a roof over your head",
+      "pos": "idiom",
+      "definition": "somewhere to live, seen as one of the most basic things a person needs",
+      "example": "Whatever their income, everyone deserves a roof over their head, so housing for the poorest should be a priority for any government.",
+      "collocations": [
+        "have a roof over your head",
+        "keep a roof over your head",
+        "put a roof over someone's head"
+      ],
+      "band": 6,
+      "note": "Change 'your' to match the person: 'a roof over their heads', 'a roof over my head'. It suits Speaking well; in a formal essay, use it once at most or write 'basic shelter'.",
+      "tags": [
+        "housing",
+        "homelessness"
+      ]
+    },
+    {
+      "id": "upkeep",
+      "term": "upkeep",
+      "pos": "noun",
+      "ipa": "/ˈʌpkiːp/",
+      "definition": "the work and money needed to keep a building or place in good condition",
+      "example": "An old farmhouse might look charming, but the upkeep can be enormous, from repairing the roof to heating draughty rooms.",
+      "synonyms": [
+        "maintenance"
+      ],
+      "collocations": [
+        "the cost of upkeep",
+        "the upkeep of a property",
+        "pay for the upkeep"
+      ],
+      "band": 7,
+      "note": "Uncountable, and usually with 'the' or a possessive: 'the upkeep of the garden', 'its upkeep'. It focuses on the ongoing cost and effort of looking after something.",
+      "tags": [
+        "describing-homes",
+        "buying"
+      ]
+    },
+    {
+      "id": "rent-control",
+      "term": "rent control",
+      "pos": "noun",
+      "definition": "a system in which the government limits how much rent landlords can charge or how quickly they can raise it",
+      "example": "Supporters say rent control protects families from sudden increases, while opponents argue that it discourages landlords from building or repairing homes.",
+      "collocations": [
+        "introduce rent controls",
+        "strict rent controls",
+        "lift rent controls"
+      ],
+      "band": 7,
+      "note": "Uncountable for the policy in general ('rent control') and often plural for the specific rules ('rent controls'). A related term is a 'rent cap', a fixed upper limit on increases.",
+      "tags": [
+        "housing",
+        "renting",
+        "policy"
+      ]
+    },
+    {
+      "id": "rough-sleeping",
+      "term": "rough sleeping",
+      "pos": "noun",
+      "definition": "sleeping outside, for example in doorways or parks, because you have no home or shelter",
+      "example": "Rough sleeping is only the most visible form of homelessness; many more people stay on friends' sofas or in hostels.",
+      "collocations": [
+        "tackle rough sleeping",
+        "a rise in rough sleeping",
+        "end rough sleeping"
+      ],
+      "family": [
+        "rough sleeper (n)",
+        "sleep rough (v)"
+      ],
+      "band": 7,
+      "note": "Mainly British. The verb is 'sleep rough' ('more people are sleeping rough this winter'), not 'sleep roughly'. 'Homelessness' is the wider term and also includes people in hostels or temporary accommodation.",
+      "tags": [
+        "homelessness",
+        "policy"
+      ]
+    },
+    {
+      "id": "downsize",
+      "term": "downsize",
+      "pos": "verb",
+      "definition": "to move to a smaller home, usually because you need less space or want to spend less",
+      "example": "Once their children had left home, my neighbours downsized to a two-bedroom flat near the seafront.",
+      "collocations": [
+        "downsize to a smaller property",
+        "decide to downsize",
+        "older homeowners downsizing"
+      ],
+      "family": [
+        "downsizing (n)"
+      ],
+      "band": 7,
+      "note": "In business, 'downsize' means cut the number of employees, so in a housing context say what the person moves to: 'downsize to a bungalow'. In Task 2 it helps with the argument that older people in large homes could free up space for families.",
+      "tags": [
+        "housing",
+        "buying"
+      ]
+    },
+    {
+      "id": "sublet",
+      "term": "sublet",
+      "pos": "verb",
+      "ipa": "/ˌsʌbˈlet/",
+      "definition": "to rent all or part of a home that you rent yourself to another person",
+      "example": "Many tenancy agreements do not allow tenants to sublet without the landlord's written permission.",
+      "collocations": [
+        "sublet a room",
+        "sublet a flat",
+        "illegally sublet"
+      ],
+      "family": [
+        "sublet (n)",
+        "subletting (n)"
+      ],
+      "band": 7,
+      "note": "Irregular, with the same form throughout: sublet, sublet, sublet ('She sublet her flat last summer'). Note the double t in 'subletting'.",
+      "tags": [
+        "housing",
+        "renting"
+      ]
+    },
+    {
+      "id": "vacant",
+      "term": "vacant",
+      "pos": "adjective",
+      "ipa": "/ˈveɪkənt/",
+      "definition": "empty and not being used or lived in",
+      "example": "It seems wrong that so many homes stand vacant while families wait years for somewhere to live.",
+      "synonyms": [
+        "empty",
+        "unoccupied"
+      ],
+      "antonyms": [
+        "occupied"
+      ],
+      "collocations": [
+        "stand vacant",
+        "a vacant property",
+        "vacant land"
+      ],
+      "family": [
+        "vacancy (n)",
+        "vacate (v)"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "More formal than 'empty', so it suits reports and essays ('vacant properties', 'vacant plots'). The noun 'vacancy' means a free room in a hotel or a job that needs filling.",
+      "tags": [
+        "housing",
+        "policy"
+      ]
+    },
+    {
+      "id": "put-down-roots",
+      "term": "put down roots",
+      "pos": "idiom",
+      "definition": "to settle in a place and begin to feel that you belong there, usually by staying for a long time",
+      "example": "Because they rent on short contracts and move every year or two, many young families find it hard to put down roots in a community.",
+      "collocations": [
+        "put down roots in a town",
+        "a chance to put down roots",
+        "never really put down roots"
+      ],
+      "band": 7,
+      "note": "The image is of a plant growing roots into the soil. Do not confuse it with 'go back to your roots', which means return to where you come from. It works well in Task 2 when arguing that stable housing builds stronger communities.",
+      "tags": [
+        "housing",
+        "renting"
+      ]
+    },
+    {
+      "id": "negative-equity",
+      "term": "negative equity",
+      "pos": "noun",
+      "definition": "the situation in which a home is worth less than the money still owed on the loan used to buy it",
+      "example": "When house prices fell sharply, some recent buyers found themselves in negative equity and could not sell without losing money.",
+      "collocations": [
+        "be in negative equity",
+        "fall into negative equity",
+        "trapped in negative equity"
+      ],
+      "band": 8,
+      "note": "Uncountable. 'Equity' is the part of a home's value that the owner really owns once the loan is taken away. Negative equity is mainly a risk when prices fall soon after people buy with a small deposit.",
+      "tags": [
+        "buying",
+        "policy"
+      ]
+    },
+    {
+      "id": "squalid",
+      "term": "squalid",
+      "pos": "adjective",
+      "ipa": "/ˈskwɒlɪd/",
+      "definition": "very dirty and unpleasant, usually because of poverty or neglect",
+      "example": "Inspectors found tenants living in squalid conditions, with broken windows, no heating and rubbish piled up on the stairs.",
+      "synonyms": [
+        "filthy",
+        "wretched"
+      ],
+      "collocations": [
+        "squalid conditions",
+        "a squalid flat",
+        "squalid housing"
+      ],
+      "family": [
+        "squalor (n)"
+      ],
+      "band": 8,
+      "note": "Much stronger than 'dirty': it suggests people are forced to live this way, so avoid it for a merely untidy room. The noun is common in essays: 'living in squalor'.",
+      "tags": [
+        "describing-homes",
+        "homelessness"
+      ]
+    }
+  ]
+}

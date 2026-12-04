@@ -1,0 +1,203 @@
+{
+  "kind": "reading",
+  "id": "gt-t06-s1",
+  "module": "general",
+  "test": 6,
+  "part": 1,
+  "title": "Homes to let and a notice about lift works",
+  "blurb": "Compare five homes advertised by a letting agent, then pick out the practical details in a notice to residents about replacing the lift in their building.",
+  "topic": "housing",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Larchfield Lettings: Homes Available This Month",
+      "format": "advert",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Studio flat, Cooper's Yard: £725 per calendar month. A compact second-floor studio in a converted warehouse, five minutes' walk from Larchfield railway station. The main room has a fold-down bed and a kitchen area along one wall, with a separate shower room. Rent includes water and broadband; tenants pay for their own gas and electricity. Sorry, no pets. Available now."
+        },
+        {
+          "label": "B",
+          "text": "Double room in shared house, Linden Road: £520 per calendar month. Join three working professionals in a quiet, friendly household. Your furnished room has its own washbasin, while the kitchen, bathroom and garden are shared. All bills, including gas, electricity and internet, are covered by the rent, and a cleaner comes in every Friday to look after the shared areas. Minimum let six months. Non-smokers only. Available from 1 September."
+        },
+        {
+          "label": "C",
+          "text": "Two-bedroom flat, Market Parade: £895 per calendar month. A spacious first-floor flat above a bakery in the town centre, with a large living room overlooking the square. Both bedrooms are doubles, and the fitted kitchen has a dishwasher and washing machine. The flat has no parking of its own, but tenants can buy a resident's permit for the Market Street car park at half the usual price. Unfurnished. Available from mid-August."
+        },
+        {
+          "label": "D",
+          "text": "One-bedroom garden flat, Orchard Close: £760 per calendar month. A ground-floor flat in a peaceful cul-de-sac on the edge of town, with its own private garden and shed. One cat or small dog will be considered, subject to an additional deposit. Allocated parking space for one car. Minimum let twelve months. Available now."
+        },
+        {
+          "label": "E",
+          "text": "Three-bedroom house, Fieldgate: £1,150 per calendar month. A family home with two bathrooms and a garage, close to Fieldgate Primary School and the leisure centre. Before new tenants move in, the landlord is happy to repaint the bedrooms in colours of their choice. Solar panels on the roof help to keep electricity bills low. Available from 1 October, when the current tenants leave. Viewings on Saturdays only, by appointment."
+        }
+      ]
+    },
+    {
+      "title": "Rowan Court: Lift Replacement and Other Works",
+      "format": "notice",
+      "paragraphs": [
+        {
+          "label": "F",
+          "text": "Dear Residents, from Monday 6 May the lift at Rowan Court will be replaced with a new, more energy-efficient model. The work is expected to take six weeks, and the lift will be completely out of service for the whole of this period. We apologise for the inconvenience and thank you for your patience."
+        },
+        {
+          "label": "G",
+          "text": "If you find the stairs difficult, or have a health condition that affects your mobility, please contact the building manager before 26 April. A member of staff can carry shopping up to your flat twice a week. We have also reserved two guest rooms on the ground floor for residents who would prefer to stay there during the works. These will be offered free of charge, in the order in which requests are received."
+        },
+        {
+          "label": "H",
+          "text": "The contractors will work from 8:00 am to 5:30 pm, Monday to Friday, with no work at weekends. Wherever possible, the noisiest tasks, such as removing the old lift machinery from the roof, will be carried out before midday."
+        },
+        {
+          "label": "I",
+          "text": "On Wednesday 15 May, the water supply to the building will be turned off between 9:00 am and 1:00 pm while pipes in the lift shaft are moved. Please fill a kettle and some bottles with water beforehand. Taps will run again as soon as the supply is restored."
+        },
+        {
+          "label": "J",
+          "text": "While the lift is out of service, couriers will not be asked to carry parcels upstairs. Instead, they will leave all deliveries in the post room beside the main entrance, which will be open from 7:00 am to 10:00 pm daily. Please collect your parcels within three days."
+        },
+        {
+          "label": "K",
+          "text": "The cycle store at the back of the building will be closed throughout the works, as the contractors will need it for storing their tools and materials. Bicycles can be left in the shelter in the visitors' car park instead, where new locks have been fitted. Lock codes are available from the building manager."
+        },
+        {
+          "label": "L",
+          "text": "Finally, please remember that the corridors and stairs must be kept clear at all times. Furniture, bicycles and other large items left in these areas will be removed. If you have any questions, please call the building manager, Grace Adeyemi, on 01632 960275."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-information",
+      "instructions": "Look at the five advertisements for homes to let, A-E, in the first text. Which advertisement mentions the following? Choose the correct letter, A-E. You may use any letter more than once.",
+      "optionsTitle": "Homes to Let",
+      "allowReuse": true,
+      "options": [
+        { "key": "A", "text": "Studio flat, Cooper's Yard" },
+        { "key": "B", "text": "Double room, Linden Road" },
+        { "key": "C", "text": "Two-bedroom flat, Market Parade" },
+        { "key": "D", "text": "One-bedroom garden flat, Orchard Close" },
+        { "key": "E", "text": "Three-bedroom house, Fieldgate" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "a rent that already includes the cost of gas and electricity",
+          "answer": ["B"],
+          "explanation": "Advertisement B says 'All bills, including gas, electricity and internet, are covered by the rent'. Advertisement A is the trap: its rent includes water and broadband, but tenants there 'pay for their own gas and electricity'. E only says that solar panels keep electricity bills low, which means the tenants still pay them.",
+          "evidence": "All bills, including gas, electricity and internet, are covered by the rent"
+        },
+        {
+          "n": 2,
+          "prompt": "the possibility of keeping an animal",
+          "answer": ["D"],
+          "explanation": "Advertisement D says 'One cat or small dog will be considered', so an animal may be allowed, although an extra deposit is needed. Advertisement A also mentions pets, but only to say 'Sorry, no pets', which is the opposite.",
+          "evidence": "One cat or small dog will be considered, subject to an additional deposit."
+        },
+        {
+          "n": 3,
+          "prompt": "a cheaper place to park a car nearby",
+          "answer": ["C"],
+          "explanation": "The Market Parade flat has no parking of its own, but tenants 'can buy a resident's permit for the Market Street car park at half the usual price'; 'cheaper' paraphrases 'at half the usual price'. Advertisement D includes a parking space, but it says nothing about a reduced price, and the house in E has a garage.",
+          "evidence": "tenants can buy a resident's permit for the Market Street car park at half the usual price"
+        },
+        {
+          "n": 4,
+          "prompt": "a short walk to the railway",
+          "answer": ["A"],
+          "explanation": "The studio in Cooper's Yard is 'five minutes' walk from Larchfield railway station'. The Fieldgate house in E is close to a school and a leisure centre, not a station, and the Market Parade flat is in the town centre, but no station is mentioned there.",
+          "evidence": "five minutes' walk from Larchfield railway station"
+        },
+        {
+          "n": 5,
+          "prompt": "a chance for tenants to decide how some rooms will be decorated",
+          "answer": ["E"],
+          "explanation": "In advertisement E, the landlord will 'repaint the bedrooms in colours of their choice' before the tenants move in, so the tenants decide how those rooms look. No other advertisement mentions decorating; B and C describe furniture, which is a different matter.",
+          "evidence": "the landlord is happy to repaint the bedrooms in colours of their choice"
+        },
+        {
+          "n": 6,
+          "prompt": "an agreement to rent the property for at least a year",
+          "answer": ["D"],
+          "explanation": "Advertisement D says 'Minimum let twelve months', and twelve months is a year. Advertisement B also has a minimum let, but it is only six months, so B does not require a year.",
+          "evidence": "Minimum let twelve months."
+        },
+        {
+          "n": 7,
+          "prompt": "a person who is employed to clean areas used by everyone",
+          "answer": ["B"],
+          "explanation": "In the shared house, 'a cleaner comes in every Friday to look after the shared areas'; 'areas used by everyone' paraphrases 'shared areas'. None of the other homes is shared, and none mentions a cleaner.",
+          "evidence": "a cleaner comes in every Friday to look after the shared areas"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the second text, the notice to Rowan Court residents? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 8,
+          "prompt": "The replacement lift will use less energy than the one it replaces.",
+          "answer": ["TRUE"],
+          "explanation": "The notice says the lift will be replaced with 'a new, more energy-efficient model'. A more energy-efficient lift does the same job with less energy, so the statement agrees with the text.",
+          "evidence": "replaced with a new, more energy-efficient model"
+        },
+        {
+          "n": 9,
+          "prompt": "Residents who move into the ground-floor guest rooms will pay a reduced rate.",
+          "answer": ["FALSE"],
+          "explanation": "The guest rooms 'will be offered free of charge', so residents will pay nothing at all, not a reduced rate. The statement contradicts the notice.",
+          "evidence": "These will be offered free of charge, in the order in which requests are received."
+        },
+        {
+          "n": 10,
+          "prompt": "The noisiest part of the work is expected to be finished during the first week.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "The notice says the noisiest tasks, such as removing the old machinery from the roof, will be done 'before midday' where possible. That tells you the time of day, not the week: the notice never says when in the six weeks the noisy work will happen or end, so there is no information on this."
+        },
+        {
+          "n": 11,
+          "prompt": "The building will be without water for the whole of 15 May.",
+          "answer": ["FALSE"],
+          "explanation": "The water will be turned off on 15 May only 'between 9:00 am and 1:00 pm', which is four hours, not the whole day. The notice also says taps will run again as soon as the supply is restored, so the statement contradicts it.",
+          "evidence": "the water supply to the building will be turned off between 9:00 am and 1:00 pm"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below, using information from the second text, the notice to Rowan Court residents. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 12,
+          "prompt": "Couriers will not take parcels upstairs but will leave them in the ____ next to the main entrance.",
+          "answer": ["post room"],
+          "explanation": "The notice says couriers 'will leave all deliveries in the post room beside the main entrance'; 'next to' paraphrases 'beside'. Do not write 'main entrance': that is where the post room is, not where the parcels are left.",
+          "evidence": "they will leave all deliveries in the post room beside the main entrance"
+        },
+        {
+          "n": 13,
+          "prompt": "Throughout the works, the contractors will keep their tools and materials in the ____.",
+          "answer": ["cycle store"],
+          "explanation": "The cycle store will be closed 'as the contractors will need it for storing their tools and materials'. Residents' bicycles go to the shelter in the visitors' car park instead, so 'shelter' is where the bikes go, not the tools.",
+          "evidence": "The cycle store at the back of the building will be closed throughout the works, as the contractors will need it for storing their tools and materials."
+        },
+        {
+          "n": 14,
+          "prompt": "Residents must not leave large items in the corridors or on the ____.",
+          "answer": ["stairs"],
+          "explanation": "The notice reminds residents that 'the corridors and stairs must be kept clear at all times', and anything left there will be removed. The corridors are already in the sentence, so the missing place is the stairs.",
+          "evidence": "the corridors and stairs must be kept clear at all times"
+        }
+      ]
+    }
+  ]
+}

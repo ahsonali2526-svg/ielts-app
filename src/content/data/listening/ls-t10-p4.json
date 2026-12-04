@@ -1,0 +1,148 @@
+{
+  "kind": "listening",
+  "id": "ls-t10-p4",
+  "test": 10,
+  "part": 4,
+  "title": "Measuring earthquakes: from bronze dragons to smartphones",
+  "blurb": "A lecture on how earthquakes have been detected and measured, from an ancient Chinese instrument to modern magnitude scales, early warnings and phone sensors.",
+  "topic": "science",
+  "scenario": "You will hear part of a lecture in an earth sciences course about the history of detecting and measuring earthquakes.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Dr Miriama Hollis",
+      "role": "Lecturer in earth sciences",
+      "gender": "female",
+      "accent": "new-zealand"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good afternoon. Today's lecture is about how we detect and measure earthquakes, and I want to take you from the very first instrument we know of right up to the networks being built today. Along the way, you'll see that each improvement in measurement didn't just tell us more about earthquakes; it also told us a surprising amount about the inside of the planet."
+    },
+    {
+      "speaker": "A",
+      "text": "We'll start in China, in the year 132. A scholar at the Han court called Zhang Heng built a large bronze vessel with eight dragons around the top, each facing a different direction and each holding a bronze ball in its mouth. Underneath every dragon sat a bronze toad with its mouth wide open. When the ground shook, a mechanism inside released one of the balls, which dropped into the mouth of the toad below with a loud clang."
+    },
+    {
+      "speaker": "A",
+      "text": "Now, the device couldn't tell anyone how strong an earthquake was, or exactly when it had started. What it could do was indicate the direction the shaking had come from. The best-known story about it is that, a few years after it was built, a ball dropped even though nobody in the capital had felt a thing. People mocked it, until a messenger arrived several days later with news of a serious earthquake in a province far to the west."
+    },
+    {
+      "speaker": "A",
+      "text": "Let's jump forward to the late nineteenth century, when the first true seismometers appeared. The principle behind them is inertia. Imagine a heavy mass hanging from a spring inside a frame. When the ground moves, the frame moves with it, but the heavy mass tends to stay where it is. By recording how the frame moves in relation to that mass, you get a picture of the ground's motion."
+    },
+    {
+      "speaker": "A",
+      "text": "Those early instruments traced the movement onto a long strip of paper wrapped around a slowly turning drum, so a quiet day produced a nearly straight line and an earthquake produced a burst of zigzags. Today, of course, it's all recorded digitally."
+    },
+    {
+      "speaker": "A",
+      "text": "These recordings revealed that an earthquake sends out more than one kind of wave. The first to arrive are called P waves, or primary waves. They push and pull the rock in the direction they're travelling, and they can pass through solids, liquids and even gases. Then come the S waves, or secondary waves, which shake the rock from side to side. They're slower, and crucially, they cannot travel through liquids at all."
+    },
+    {
+      "speaker": "A",
+      "text": "This turned out to be enormously important. In the early twentieth century, seismologists noticed that on the far side of the Earth from a large earthquake, S waves simply never arrived. The best explanation was that something in their path was liquid, and that's how we learned that the Earth's outer core is molten. Nobody has ever been there, of course; we know it because of the way these waves behave."
+    },
+    {
+      "speaker": "A",
+      "text": "The two types of wave also tell us where an earthquake happened. Because P waves travel faster, the gap between the arrival of the P waves and the S waves at a recording station tells you how far away the earthquake was: the longer the gap, the greater the distance. But distance alone only gives you a circle on the map."
+    },
+    {
+      "speaker": "A",
+      "text": "With two stations, the circles cross at two points, so you still can't be sure. You need readings from at least three stations, and the place where all three circles meet is where the earthquake started."
+    },
+    {
+      "speaker": "A",
+      "text": "Next, size. The most famous scale is the one developed in 1935 by the American seismologist Charles Richter. It was originally designed for earthquakes in southern California, using one particular type of instrument. The scale is logarithmic, which means that each whole number represents waves ten times bigger on the recording. In terms of energy, though, the difference is even greater: each step up the scale means roughly thirty-two times more energy is released."
+    },
+    {
+      "speaker": "A",
+      "text": "The trouble was that the Richter scale didn't work well for very large earthquakes; above a certain size, the numbers simply stopped going up. So since the late 1970s, seismologists have used what's called the moment magnitude scale. Rather than relying on the height of the waves, it's based on the physical size of the break in the rock: how large an area of the fault slipped, and how far it moved. You'll still hear journalists say 'the Richter scale', but that's rarely what's actually being used."
+    },
+    {
+      "speaker": "A",
+      "text": "Finally, let's look at where things are heading. We still can't predict earthquakes, despite many attempts. But we can now give warnings. Electronic signals travel far faster than seismic waves, so when sensors near the source detect the first shaking, a warning can reach places further away a few seconds before the strongest shaking does. That doesn't sound like much, but it's enough to slow down trains automatically, stop lifts at the nearest floor and give people time to take cover."
+    },
+    {
+      "speaker": "A",
+      "text": "And the newest development is that you may be carrying a seismometer in your pocket. Modern smartphones contain tiny motion sensors, and when thousands of phones in the same area all register shaking at once, that information can be combined to spot an earthquake within seconds. In regions that can't afford expensive monitoring stations, that could make a real difference. Right, that's all for today. Next week we'll move on to volcanoes."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "Detecting and measuring earthquakes",
+        "text": "# The first instrument (China, AD 132)\n- When the ground shook, a ball fell into the mouth of a bronze [[1]]\n- It showed the [[2]] the shaking came from, but not its strength\n# Seismometers (late 19th century)\n- Based on inertia: a heavy [[3]] stays still while the ground moves\n- Early recordings were made on paper around a rotating [[4]]\n# Earthquake waves\n- P waves arrive first; S waves are slower\n- S waves cannot pass through [[5]], which proved that the outer core is molten\n- Finding where an earthquake started requires data from a minimum of [[6]] stations\n# Measuring size\n- Richter scale (1935): each whole number higher means about 32 times more [[7]]\n- Moment magnitude scale: based on how large an area of the [[8]] slipped and how far it moved\n# Recent developments\n- Early warnings can automatically slow down [[9]]\n- Shaking can be detected by combining data from sensors in large numbers of [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["toad"],
+          "explanation": "A released ball 'dropped into the mouth of the toad below'; each dragon had 'a bronze toad with its mouth wide open' underneath it. The dragons held the balls, so 'dragon' is the trap.",
+          "evidence": "Underneath every dragon sat a bronze toad with its mouth wide open."
+        },
+        {
+          "n": 2,
+          "answer": ["direction"],
+          "explanation": "The device 'couldn't tell anyone how strong an earthquake was', but it could 'indicate the direction the shaking had come from'. The notes paraphrase 'indicate' as 'showed'. Timing is also ruled out, as it could not say 'exactly when it had started'.",
+          "evidence": "What it could do was indicate the direction the shaking had come from."
+        },
+        {
+          "n": 3,
+          "answer": ["mass"],
+          "explanation": "In a seismometer the frame moves with the ground, 'but the heavy mass tends to stay where it is'; 'stays still' paraphrases 'stay where it is'. The frame is the part that moves, so it cannot fill the gap.",
+          "evidence": "When the ground moves, the frame moves with it, but the heavy mass tends to stay where it is."
+        },
+        {
+          "n": 4,
+          "answer": ["drum"],
+          "explanation": "Early instruments traced movement onto 'paper wrapped around a slowly turning drum'. 'Rotating' in the notes paraphrases 'turning'.",
+          "evidence": "a long strip of paper wrapped around a slowly turning drum"
+        },
+        {
+          "n": 5,
+          "answer": ["liquids", "liquid"],
+          "explanation": "S waves 'cannot travel through liquids at all', and because they never reach the far side of the Earth, scientists concluded that the outer core is molten. Solids and gases are what P waves can also pass through, so they do not fit.",
+          "evidence": "They're slower, and crucially, they cannot travel through liquids at all."
+        },
+        {
+          "n": 6,
+          "answer": ["three", "3"],
+          "explanation": "Two stations are not enough because their circles 'cross at two points'; 'You need readings from at least three stations'. 'A minimum of' paraphrases 'at least', so two is the distractor.",
+          "evidence": "You need readings from at least three stations"
+        },
+        {
+          "n": 7,
+          "answer": ["energy"],
+          "explanation": "Each step up the Richter scale 'means roughly thirty-two times more energy is released'. The waves on the recording are only ten times bigger, so 'waves' does not go with 32.",
+          "evidence": "each step up the scale means roughly thirty-two times more energy is released"
+        },
+        {
+          "n": 8,
+          "answer": ["fault"],
+          "explanation": "The moment magnitude scale depends on 'how large an area of the fault slipped, and how far it moved'. It does not rely on 'the height of the waves', which was the basis of the older approach.",
+          "evidence": "how large an area of the fault slipped, and how far it moved"
+        },
+        {
+          "n": 9,
+          "answer": ["trains"],
+          "explanation": "A few seconds' warning is 'enough to slow down trains automatically'. Lifts are mentioned too, but they are stopped at the nearest floor rather than slowed down.",
+          "evidence": "it's enough to slow down trains automatically"
+        },
+        {
+          "n": 10,
+          "answer": ["smartphones", "phones"],
+          "explanation": "'Modern smartphones contain tiny motion sensors', and data from 'thousands of phones' can be combined to spot an earthquake. Monitoring stations are the expensive alternative that some regions cannot afford.",
+          "evidence": "Modern smartphones contain tiny motion sensors"
+        }
+      ]
+    }
+  ]
+}

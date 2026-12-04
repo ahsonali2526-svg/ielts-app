@@ -1,0 +1,179 @@
+{
+  "kind": "listening",
+  "id": "ls-t12-p3",
+  "test": 12,
+  "part": 3,
+  "title": "Preparing a presentation on local newspapers",
+  "blurb": "Two media studies students go over their presentation on a struggling town newspaper, deal with feedback from a rehearsal and choose their visuals.",
+  "topic": "media",
+  "scenario": "You will hear two media studies students, Ines and Callum, discussing a presentation they are preparing on the decline of local newspapers.",
+  "speakers": [
+    { "id": "A", "name": "Ines", "role": "Media studies student", "gender": "female", "accent": "american" },
+    { "id": "B", "name": "Callum", "role": "Media studies student", "gender": "male", "accent": "british" }
+  ],
+  "script": [
+    { "speaker": "B", "text": "Right, Ines, we've got a week until the presentation. Shall we go through it all from the beginning, so we can see where the gaps are?" },
+    { "speaker": "A", "text": "Good idea. Actually, I think we should start by explaining why we picked the topic. People always ask that in the questions afterwards anyway." },
+    { "speaker": "B", "text": "Fair enough, though I'm not sure what we'd say. It wasn't Dr Hamid's idea, was it? She wanted us to do something on podcasts." },
+    { "speaker": "A", "text": "No, and I'm glad we didn't, because half the class is doing podcasts. Everyone assumes it was because of your work experience at the Kelsby Gazette, but you didn't even enjoy that much." },
+    { "speaker": "B", "text": "True, I mostly made tea. No, for me it was that report we came across, saying that over a third of the towns in the county don't have a local paper of their own any more. I just didn't believe it at first." },
+    { "speaker": "A", "text": "Me neither. I had to read it twice. So that's our hook, really. Then we move on to the Gazette itself. How did the interview with the editor go? I haven't had a chance to ask you." },
+    { "speaker": "B", "text": "Really well. I went in thinking she'd say printing costs were the big problem, because the price of newsprint has shot up. And she did mention that, but she said they'd coped by printing fewer pages." },
+    { "speaker": "B", "text": "What nearly closed the paper was losing the classified adverts. Job vacancies, houses for sale, second-hand cars: they all moved onto websites within a few years, and those little adverts used to bring in more than half the paper's income." },
+    { "speaker": "A", "text": "So the staff cuts came after that?" },
+    { "speaker": "B", "text": "Exactly. They went from twelve reporters down to four, but she sees that as a result of the problem, not the cause of it." },
+    { "speaker": "A", "text": "And did she give you the figures for the website?" },
+    { "speaker": "B", "text": "She did. I've got them here. I wasn't surprised that most people read it on their phones." },
+    { "speaker": "A", "text": "No, that's true of every news site now. And only about two hundred people pay for the full subscription, which is disappointing, but I expected that too. What I really didn't see coming was which pages get the most visits." },
+    { "speaker": "B", "text": "The planning applications." },
+    { "speaker": "A", "text": "Yes! Who'd have thought it? Thousands of people every week, checking whether someone wants to build an extension next door or turn the old cinema into flats." },
+    { "speaker": "B", "text": "Okay. Now, the rehearsal. Did you read the notes Jamie sent us afterwards?" },
+    { "speaker": "A", "text": "I did. I thought some of it was a bit harsh. He said we spoke too fast, for a start." },
+    { "speaker": "B", "text": "He always says that. I listened back to the recording last night, and honestly, the pace was fine. I don't think we need to slow down." },
+    { "speaker": "A", "text": "Agreed. But he was right about the length. We were nearly five minutes over, and Dr Hamid will stop us at twenty minutes, whatever point we've reached." },
+    { "speaker": "B", "text": "Yes, there's no arguing with that, so we'll have to cut something. What about his point that we didn't explain terms like 'paywall' and 'circulation'?" },
+    { "speaker": "A", "text": "I'd ignore that one. Everyone in that room is studying media. They know perfectly well what a paywall is." },
+    { "speaker": "B", "text": "True. And the opening? He thought it was a bit flat." },
+    { "speaker": "A", "text": "I'm not convinced. When we asked the audience whether they'd bought a local paper this year, they all joined in. That worked. Where I think he had a point was the slides. Some of them were basically whole paragraphs." },
+    { "speaker": "B", "text": "Mm, I suppose we did end up reading straight off them. Fine, we'll cut them down to a few key points each." },
+    { "speaker": "A", "text": "Right, visuals. For the introduction, I was going to use a short video clip of the Gazette's printing press running. There's one on their website." },
+    { "speaker": "B", "text": "The sound system in that seminar room is terrible, though. Remember last week, when half the clips wouldn't play? Why don't we use that photograph of the empty newsroom instead? It says everything, really." },
+    { "speaker": "A", "text": "Okay, the photo. It's quite powerful, actually. Then for the section on advertising, you'd done something, hadn't you?" },
+    { "speaker": "B", "text": "I'd drawn a line graph of their income over twenty years, but it's got five different lines on it. It's a mess." },
+    { "speaker": "A", "text": "What we really want to show is how the income was divided up, and how that's changed. So how about a pie chart? One for twenty years ago and one for now, side by side." },
+    { "speaker": "B", "text": "That would make the point much more clearly. Pie charts it is. And for the editor's part, I know you wanted to play some of my recording." },
+    { "speaker": "A", "text": "Could we? Her voice would really bring it to life." },
+    { "speaker": "B", "text": "I asked her, but she wasn't happy about being recorded for a public presentation. She said we could quote her, though, so I'll put her best line up on the screen, the one about the paper being the town's memory." },
+    { "speaker": "A", "text": "Nice. Then there's the part about the towns that have lost their papers. I thought I'd list every town in the county in a table, showing which ones still have a paper." },
+    { "speaker": "B", "text": "There are over forty towns, though. Nobody's going to read forty rows. If we shade the areas with no paper on a map of the county, people will see the pattern straight away." },
+    { "speaker": "A", "text": "That's much better. Can you draw it, or shall I?" },
+    { "speaker": "B", "text": "I'll do it tonight. I'll keep the colours simple: grey for the towns that still have a paper and dark red for the ones that don't, with a key in the corner so nobody has to guess." },
+    { "speaker": "A", "text": "Perfect. And finally, the website figures. A table again?" },
+    { "speaker": "B", "text": "You do love a table. No, visits have gone up steadily every year for five years, so a line graph would show that best. Just one line this time, I promise." },
+    { "speaker": "A", "text": "Deal. So, who's going to start rewriting the slides?" }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Why did the students choose local newspapers as their topic?",
+          "choices": [
+            "Their tutor recommended the subject.",
+            "They were shocked by a figure in a report.",
+            "Callum had enjoyed working at a newspaper."
+          ],
+          "answer": ["B"],
+          "explanation": "Callum explains that the reason was a report saying over a third of towns in the county have no local paper: 'I just didn't believe it at first', and Ines 'had to read it twice'. A is wrong because Dr Hamid wanted them to do podcasts. C is wrong because Ines says he 'didn't even enjoy' his work experience.",
+          "evidence": "over a third of the towns in the county don't have a local paper of their own any more. I just didn't believe it at first"
+        },
+        {
+          "n": 2,
+          "prompt": "According to the editor, what was the main cause of the Gazette's difficulties?",
+          "choices": [
+            "a reduction in the number of reporters",
+            "the rising price of paper",
+            "the loss of income from small adverts"
+          ],
+          "answer": ["C"],
+          "explanation": "The editor said what 'nearly closed the paper was losing the classified adverts', which had brought in over half the income. Printing costs (B) were mentioned, but the paper 'coped' by printing fewer pages. The staff cuts (A) were 'a result of the problem, not the cause'.",
+          "evidence": "What nearly closed the paper was losing the classified adverts."
+        },
+        {
+          "n": 3,
+          "prompt": "What did Ines find most surprising about the Gazette's website?",
+          "choices": [
+            "which section is visited most often",
+            "how many readers use mobile phones",
+            "how few readers pay for a subscription"
+          ],
+          "answer": ["A"],
+          "explanation": "Ines says 'what I really didn't see coming was which pages get the most visits': the planning applications. Phone use (B) is 'true of every news site', and the low number of subscribers (C) is disappointing, but she 'expected that too'.",
+          "evidence": "What I really didn't see coming was which pages get the most visits."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-select",
+      "instructions": "Choose TWO letters, A-E.",
+      "prompt": "Which TWO criticisms of their rehearsal do the students accept?",
+      "options": [
+        { "key": "A", "text": "They spoke too quickly." },
+        { "key": "B", "text": "There were too many words on the slides." },
+        { "key": "C", "text": "Some specialist terms were not explained." },
+        { "key": "D", "text": "The presentation went on for too long." },
+        { "key": "E", "text": "The beginning was not lively enough." }
+      ],
+      "items": [
+        {
+          "n": 4,
+          "answer": ["D"],
+          "explanation": "Ines says Jamie 'was right about the length' because they were nearly five minutes over, and Callum agrees there is 'no arguing with that'. The pace (A) was fine on the recording, and the terms (C) do not need explaining to media students.",
+          "evidence": "But he was right about the length. We were nearly five minutes over"
+        },
+        {
+          "n": 5,
+          "answer": ["B"],
+          "explanation": "Ines thinks Jamie 'had a point' about the slides, which were 'basically whole paragraphs', and Callum agrees to cut them down. Ines rejects the criticism of the opening (E) because the audience 'all joined in'.",
+          "evidence": "Where I think he had a point was the slides. Some of them were basically whole paragraphs."
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "matching",
+      "instructions": "Which visual aid do the students decide to use for each part of the presentation? Choose FIVE answers from the box and write the correct letter, A-G, next to each part.",
+      "optionsTitle": "Visual aids",
+      "options": [
+        { "key": "A", "text": "a map" },
+        { "key": "B", "text": "a line graph" },
+        { "key": "C", "text": "a video clip" },
+        { "key": "D", "text": "a photograph" },
+        { "key": "E", "text": "pie charts" },
+        { "key": "F", "text": "a quotation on a slide" },
+        { "key": "G", "text": "a table" }
+      ],
+      "items": [
+        {
+          "n": 6,
+          "prompt": "Introduction",
+          "answer": ["D"],
+          "explanation": "Ines planned a video clip of the printing press, but the sound system in the room is unreliable, so they choose 'that photograph of the empty newsroom instead'. Ines agrees: 'Okay, the photo.'",
+          "evidence": "Why don't we use that photograph of the empty newsroom instead?"
+        },
+        {
+          "n": 7,
+          "prompt": "Advertising income",
+          "answer": ["E"],
+          "explanation": "Callum's line graph has five lines and is 'a mess'. To show how the income was divided, Ines suggests two pie charts, and Callum says 'Pie charts it is.' The line graph is used later, for a different section.",
+          "evidence": "That would make the point much more clearly. Pie charts it is."
+        },
+        {
+          "n": 8,
+          "prompt": "The editor's views",
+          "answer": ["F"],
+          "explanation": "Ines would like to play the recording, but the editor did not want to be recorded for a public presentation. She agreed to be quoted, so Callum will 'put her best line up on the screen'. That is a quotation on a slide, not a clip.",
+          "evidence": "She said we could quote her, though, so I'll put her best line up on the screen"
+        },
+        {
+          "n": 9,
+          "prompt": "Towns without a local paper",
+          "answer": ["A"],
+          "explanation": "Ines suggests a table, but Callum says nobody will read forty rows. Shading the areas 'on a map of the county' will show the pattern, and Ines agrees it is 'much better'.",
+          "evidence": "If we shade the areas with no paper on a map of the county, people will see the pattern straight away."
+        },
+        {
+          "n": 10,
+          "prompt": "Visits to the website",
+          "answer": ["B"],
+          "explanation": "Ines suggests a table again, but Callum says the steady rise over five years 'would show' best as 'a line graph', this time with just one line. Ines says 'Deal.'",
+          "evidence": "so a line graph would show that best. Just one line this time, I promise."
+        }
+      ]
+    }
+  ]
+}

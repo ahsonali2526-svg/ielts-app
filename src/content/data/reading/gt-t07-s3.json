@@ -1,0 +1,264 @@
+{
+  "kind": "reading",
+  "id": "gt-t07-s3",
+  "module": "general",
+  "test": 7,
+  "part": 3,
+  "title": "What's in a Name? Place Names and Lost Languages",
+  "blurb": "Why do so few people know what their own town's name means? Place names turn out to be some of the oldest words in any language, if you know how to read them.",
+  "topic": "language",
+  "difficulty": 3,
+  "texts": [
+    {
+      "title": "What's in a Name? Place Names and Lost Languages",
+      "format": "article",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Most of us use place names dozens of times a day without giving them a second thought. They are labels for getting about: the destination on the front of a bus, the town on an envelope, the river we cross on the way to work. Yet ask people what the name of their own town actually means and few can tell you. This is not because the names are meaningless. On the contrary, almost every place name began as a description, a claim of ownership or a reference to something that happened there. The meaning has simply been lost, usually because the name was created in a language that is no longer spoken in the area, or in an older form of the language that is. Toponymy, the study of place names, sets out to recover those meanings, and in doing so it often uncovers a history that no written record preserves."
+        },
+        {
+          "label": "B",
+          "text": "The oldest names on a map are frequently those of rivers. In England, a striking number of rivers have names that come not from English but from the Celtic languages spoken before English arrived. Several are called Avon, a name closely related to the modern Welsh word afon, which simply means 'river'. When English speakers settled beside these rivers, they appear to have taken the local word for a name, so 'the River Avon' amounts to 'the River River'. The same doubling occurs elsewhere: Sahara comes from the Arabic word for desert, which makes 'the Sahara Desert' a repetition too. River names may last so well because a river runs through the land of many communities, all of which need a shared way of referring to it. A village can be abandoned or renamed; a river that flows past dozens of settlements is much harder to rename."
+        },
+        {
+          "label": "C",
+          "text": "Away from the rivers, a map of England reads like a series of layers. Names ending in '-chester' or '-caster', such as Lancaster and Chester itself, generally go back to castra, the Latin word for a military camp, and many mark places where the Romans built forts. Endings such as '-ham' and '-ton' come from Old English and originally referred to a homestead or an enclosed farm. In the north and east, these are joined by '-by' and '-thorpe', both usually linked to Old Norse, the language of Scandinavian settlers who arrived from the ninth century onwards. Because written sources from this period are scarce, historians have used the spread of such endings as evidence of where these settlers actually lived. Plotted on a map, '-by' names cluster heavily in some counties and are almost absent from others, a pattern that says a good deal about where the newcomers farmed and made their homes."
+        },
+        {
+          "label": "D",
+          "text": "The same process can be seen wherever one language has replaced or overlaid another. When Europeans arrived in North America, they often adopted names that were already in use. Mississippi is generally traced to an Ojibwe expression meaning 'great river', and the name Canada is usually explained as coming from an Iroquoian word for a village or settlement, which a French explorer recorded in the 1530s and which was later applied to a far larger area. In cases like these, the borrowed name tended to change shape in the mouths of its new users, who adjusted unfamiliar sounds to fit their own language. Over time, most of the people using the name forgot what it had meant, although the meaning is often still known within the communities whose language it came from."
+        },
+        {
+          "label": "E",
+          "text": "This reshaping is one reason why place names are so easy to misread. When speakers no longer understand a name, they tend to reinterpret it in terms of words they do know, a process called folk etymology. A name that once described a muddy ford might, after centuries of use, come to look as though it refers to a bird or a king, and a local legend may grow up to explain it. Specialists are therefore wary of judging a name by its present form. Dr Mirela Constantin, who researches place names at a university in northern England, calls the modern spelling 'the least reliable witness'. Her method, like that of most toponymists, is to gather every recorded spelling of a name, from early charters and the Domesday survey of 1086 to old maps, and to work out the meaning from the earliest forms. 'If you start with today's spelling,' she says, 'you will usually end up with a good story and the wrong answer.'"
+        },
+        {
+          "label": "F",
+          "text": "While the names of towns and rivers are reasonably secure, the smallest names on the land are disappearing fast. Individual fields, springs, paths and bends in a lane once had names known only to the people who worked or walked there. A few were written down on old estate maps, but many existed only in speech. As farms have merged into larger units and fewer families have stayed in one place for generations, these names have fallen out of use. Volunteer projects in several countries now try to record them before they vanish, mainly by interviewing older residents and comparing their memories with historical documents. Ravi Nathan, a local historian who has helped to run one such survey, believes the effort matters for more than curiosity. 'A field name might tell you that flax was once grown there, or that the ground floods every spring,' he explains. 'Lose the name and you lose a piece of practical knowledge as well as a piece of history.'"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The text has six paragraphs, A-F. Choose the correct heading for each paragraph from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "Clues to who settled where"
+        },
+        {
+          "key": "ii",
+          "text": "The value of local legends as historical evidence"
+        },
+        {
+          "key": "iii",
+          "text": "Small names under threat"
+        },
+        {
+          "key": "iv",
+          "text": "Everyday labels whose meanings have been forgotten"
+        },
+        {
+          "key": "v",
+          "text": "Disputes over renaming towns and cities"
+        },
+        {
+          "key": "vi",
+          "text": "The long life of river names"
+        },
+        {
+          "key": "vii",
+          "text": "The danger of trusting a name's present form"
+        },
+        {
+          "key": "viii",
+          "text": "How new housing developments are named"
+        },
+        {
+          "key": "ix",
+          "text": "Names taken over by newcomers on another continent"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph A",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph A says we use place names constantly, yet few people know what they mean because 'The meaning has simply been lost'. That matches 'Everyday labels whose meanings have been forgotten'. Toponymy is introduced here, but only as the field that tries to recover those meanings.",
+          "evidence": "Yet ask people what the name of their own town actually means and few can tell you."
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph B",
+          "answer": [
+            "vi"
+          ],
+          "explanation": "Paragraph B opens by saying river names are often the oldest on a map and ends by explaining why they last so well. The Avon and Sahara examples support that idea rather than being the main point, so heading vi fits best.",
+          "evidence": "The oldest names on a map are frequently those of rivers."
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph C",
+          "answer": [
+            "i"
+          ],
+          "explanation": "Paragraph C describes layers of Latin, Old English and Old Norse endings, and explains that historians use the spread of '-by' and '-thorpe' as evidence of 'where these settlers actually lived'. Heading ix is wrong because this paragraph is about England, not another continent.",
+          "evidence": "historians have used the spread of such endings as evidence of where these settlers actually lived"
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph D",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "Paragraph D explains how Europeans in North America 'often adopted names that were already in use', such as Mississippi and Canada. 'Taken over by newcomers' paraphrases 'adopted' by people who had just arrived, and North America is the other continent.",
+          "evidence": "When Europeans arrived in North America, they often adopted names that were already in use."
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph E",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "Paragraph E warns that 'Specialists are therefore wary of judging a name by its present form' and quotes Dr Constantin calling the modern spelling 'the least reliable witness'. Heading ii is a trap: legends are mentioned, but as something that grows up around a misread name, not as reliable evidence.",
+          "evidence": "Specialists are therefore wary of judging a name by its present form."
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph F",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph F says 'the smallest names on the land are disappearing fast' and describes efforts to record them. 'Under threat' paraphrases 'disappearing' and 'before they vanish'.",
+          "evidence": "the smallest names on the land are disappearing fast"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "multiple-choice",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "According to the writer, river names may survive longer than other names because",
+          "choices": [
+            "rivers are easier to describe than other features of the landscape.",
+            "newcomers did not understand the language spoken by earlier inhabitants.",
+            "many different communities need a common name for the same river.",
+            "they were written down earlier than the names of most settlements."
+          ],
+          "answer": [
+            "C"
+          ],
+          "explanation": "The writer says river names 'may last so well because a river runs through the land of many communities, all of which need a shared way of referring to it'. B is tempting, because newcomers misunderstanding the local word explains the doubled names like 'River Avon', but not why river names last. Neither A nor D is mentioned.",
+          "evidence": "River names may last so well because a river runs through the land of many communities, all of which need a shared way of referring to it."
+        },
+        {
+          "n": 8,
+          "prompt": "Why have historians studied where names ending in '-by' and '-thorpe' are found?",
+          "choices": [
+            "There are few written records of the settlers who used these endings.",
+            "These endings show where Roman forts were once built.",
+            "The endings are found in roughly equal numbers in every county.",
+            "They help to explain the meaning of older Celtic names."
+          ],
+          "answer": [
+            "A"
+          ],
+          "explanation": "Paragraph C says that 'Because written sources from this period are scarce', historians use the spread of these endings as evidence. B describes '-chester' and '-caster', not '-by'. C contradicts the text, which says '-by' names 'cluster heavily in some counties and are almost absent from others'.",
+          "evidence": "Because written sources from this period are scarce, historians have used the spread of such endings as evidence of where these settlers actually lived."
+        },
+        {
+          "n": 9,
+          "prompt": "What approach does Dr Constantin recommend for finding out what a place name means?",
+          "choices": [
+            "Collecting the stories that local people tell about the name.",
+            "Comparing the name with similar names in other countries.",
+            "Relying mainly on the Domesday survey of 1086.",
+            "Basing conclusions on the oldest recorded versions of the name."
+          ],
+          "answer": [
+            "D"
+          ],
+          "explanation": "Dr Constantin gathers every recorded spelling and works 'out the meaning from the earliest forms'. C is too narrow: the Domesday survey is just one of several sources she uses, along with charters and maps. A is wrong because she warns that starting from the modern name leads to 'a good story and the wrong answer'.",
+          "evidence": "to gather every recorded spelling of a name, from early charters and the Domesday survey of 1086 to old maps, and to work out the meaning from the earliest forms"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "summary-completion",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the text for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "text",
+        "title": "The smallest names",
+        "text": "The names of fields, springs and paths were once known only to the people who used them. Some were recorded on old [[10]] maps, but most were only ever spoken. These names are now being forgotten, partly because farms have [[11]] to form bigger units and partly because families move more often than before. Volunteers are trying to save them, mostly by talking to older [[12]] in the area. One historian argues that the names can hold useful practical [[13]], such as which land is likely to flood."
+      },
+      "items": [
+        {
+          "n": 10,
+          "answer": [
+            "estate"
+          ],
+          "explanation": "Paragraph F says a few names 'were written down on old estate maps'. 'Recorded' paraphrases 'written down'. Do not choose 'charters' or 'Domesday': those are sources for town names in paragraph E, and the gap needs a word that describes maps.",
+          "evidence": "A few were written down on old estate maps"
+        },
+        {
+          "n": 11,
+          "answer": [
+            "merged"
+          ],
+          "explanation": "The text explains that 'farms have merged into larger units'. 'Bigger units' paraphrases 'larger units', and 'merged' fits after 'farms have'.",
+          "evidence": "As farms have merged into larger units"
+        },
+        {
+          "n": 12,
+          "answer": [
+            "residents"
+          ],
+          "explanation": "Volunteers record names 'mainly by interviewing older residents'. 'Talking to' paraphrases 'interviewing', so the missing word is 'residents'.",
+          "evidence": "mainly by interviewing older residents"
+        },
+        {
+          "n": 13,
+          "answer": [
+            "knowledge"
+          ],
+          "explanation": "Ravi Nathan says that if you lose a field name, 'you lose a piece of practical knowledge as well as a piece of history'. His example of ground that floods every spring is the kind of knowledge he means. 'History' is tempting, but it does not follow 'practical' in the text.",
+          "evidence": "Lose the name and you lose a piece of practical knowledge as well as a piece of history."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "toponymy",
+      "meaning": "the study of place names, their origins and their meanings"
+    },
+    {
+      "term": "Old Norse",
+      "meaning": "the language spoken in Scandinavia in the Middle Ages, from which modern Scandinavian languages developed"
+    },
+    {
+      "term": "ford",
+      "meaning": "a shallow place in a river where people can cross on foot or in a vehicle"
+    },
+    {
+      "term": "charters",
+      "meaning": "old official documents that granted land or rights to a person or a town"
+    },
+    {
+      "term": "flax",
+      "meaning": "a plant grown for its fibres, which are made into linen, and for its seeds"
+    }
+  ]
+}

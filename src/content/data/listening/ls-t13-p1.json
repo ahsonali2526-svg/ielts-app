@@ -1,0 +1,283 @@
+{
+  "kind": "listening",
+  "id": "ls-t13-p1",
+  "test": 13,
+  "part": 1,
+  "title": "Booking a holiday cottage for a family week",
+  "blurb": "A caller phones a holiday cottage company to book a week in August for four adults, a baby and a dog, and sorts out the price, parking and arrival details.",
+  "topic": "travel",
+  "scenario": "You will hear a man phoning a company that rents out holiday cottages to book a week's stay for his family.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Maeve",
+      "role": "Bookings assistant at Fallowmere Holiday Cottages",
+      "gender": "female",
+      "accent": "irish"
+    },
+    {
+      "id": "B",
+      "name": "Daniel",
+      "role": "Caller booking a family holiday",
+      "gender": "male",
+      "accent": "canadian"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Good morning, Fallowmere Holiday Cottages, Maeve speaking. How can I help?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, hi. I'm hoping to book one of your cottages for a week in the summer, if you've still got anything free. I sent a message through your website last night, but I thought ringing might be quicker."
+    },
+    {
+      "speaker": "A",
+      "text": "No problem at all. Could I start with your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure. It's Daniel Pereira. That's P-E-R-E-I-R-A."
+    },
+    {
+      "speaker": "A",
+      "text": "P-E-R-E-I-R-A. Lovely. And how many of you would there be, Daniel?"
+    },
+    {
+      "speaker": "B",
+      "text": "Four adults, so that's me, my partner and her parents, plus our baby daughter, who'll be about ten months old by then."
+    },
+    {
+      "speaker": "A",
+      "text": "Right. And did you have a particular cottage in mind?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, the one that caught my eye was Heron Cottage, the one with the big windows looking out over the lake."
+    },
+    {
+      "speaker": "A",
+      "text": "Ah, that's a very popular one. The trouble is that Heron only has two bedrooms, so it really suits a couple or a small family. With four adults and a baby you'd be quite squashed. For a group your size, I'd normally suggest Willow Cottage, which has three bedrooms."
+    },
+    {
+      "speaker": "B",
+      "text": "Willow, OK. Is there anything I should know about it?"
+    },
+    {
+      "speaker": "A",
+      "text": "Only that all the bedrooms are upstairs, and the staircase is fairly steep."
+    },
+    {
+      "speaker": "B",
+      "text": "Hmm. That could be a problem, actually. My partner's dad had an operation on his knee in the spring, and stairs aren't easy for him at the moment."
+    },
+    {
+      "speaker": "A",
+      "text": "Then the Granary would be much better for you. It's a converted barn, it sleeps six, and one of the bedrooms is on the ground floor, with its own shower room right next to it."
+    },
+    {
+      "speaker": "B",
+      "text": "That sounds ideal. Let's go for the Granary, if it's free."
+    },
+    {
+      "speaker": "A",
+      "text": "I'll check. Which dates were you thinking of?"
+    },
+    {
+      "speaker": "B",
+      "text": "We'd arrive on Saturday the fourteenth of August and stay for a week. Oh, hang on a second. Sorry, my partner's just reminded me that her parents can't get away until the following weekend. So it would be Saturday the twenty-first, for seven nights."
+    },
+    {
+      "speaker": "A",
+      "text": "Saturday the twenty-first of August, for seven nights. Yes, the Granary's free that week."
+    },
+    {
+      "speaker": "B",
+      "text": "Great. Now, with the baby, is there any equipment you can provide?"
+    },
+    {
+      "speaker": "A",
+      "text": "Every cottage already has a high chair, so there's no need to bring one of those. We've also got a few cots that we lend to guests, but they have to be asked for in advance. Shall I reserve one for you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, please, that would be a big help. We were going to bring a travel one, but it takes up half the boot."
+    },
+    {
+      "speaker": "A",
+      "text": "Not a problem. I'll make a note to have a cot set up in the main bedroom before you arrive."
+    },
+    {
+      "speaker": "B",
+      "text": "Thanks. And one more thing: we'd really like to bring our dog. He's a spaniel, and he's very well behaved."
+    },
+    {
+      "speaker": "A",
+      "text": "That's fine, the Granary is one of our dog-friendly cottages. There is a charge for dogs, I'm afraid. It used to be twenty-five pounds, but it went up at the start of the year, so it's now thirty pounds for the week."
+    },
+    {
+      "speaker": "B",
+      "text": "That's no problem. Are there any rules we should know about? He tends to follow us everywhere."
+    },
+    {
+      "speaker": "A",
+      "text": "We just ask that dogs stay downstairs and keep off the sofas. There's a fenced garden at the side of the Granary, so he'll have somewhere safe to run around, and there are some lovely walks straight from the door."
+    },
+    {
+      "speaker": "B",
+      "text": "Sounds perfect. So what does the week itself cost? I think the website said £680."
+    },
+    {
+      "speaker": "A",
+      "text": "Ah, that's the price for June. August is our busiest month, so the rate for that week is £720, and then the dog charge goes on top of that."
+    },
+    {
+      "speaker": "B",
+      "text": "OK. And do I need to pay a deposit now?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, we take thirty per cent when you book, and the rest is due six weeks before you arrive."
+    },
+    {
+      "speaker": "B",
+      "text": "Fine. Can I ask about parking? There'll be two cars, because her parents are driving up separately."
+    },
+    {
+      "speaker": "A",
+      "text": "Of course. The lane in front of the cottages is very narrow, so please don't park there. There's a courtyard just behind the Granary, and you can leave both cars in there. You might see cars in the farmyard across the lane, but that's only for the farmer's family, because the tractors need to get in and out."
+    },
+    {
+      "speaker": "B",
+      "text": "Behind the cottage, got it. And what time can we get in on the Saturday?"
+    },
+    {
+      "speaker": "A",
+      "text": "Any time from four o'clock. There's nobody in the office at weekends, so you'll let yourselves in. The keys are in a small key safe beside the front door."
+    },
+    {
+      "speaker": "B",
+      "text": "And how do we find out the code?"
+    },
+    {
+      "speaker": "A",
+      "text": "We'll email it to you the day before you arrive. We used to send it by text message, but the mobile signal round here is so unreliable that some guests didn't receive it until they'd driven back down to the village. Email has worked much better."
+    },
+    {
+      "speaker": "B",
+      "text": "That makes sense."
+    },
+    {
+      "speaker": "A",
+      "text": "Could I take a phone number for you as well, just in case we need to get hold of you while you're travelling?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sure. My mobile is the best one to use. Zero seven seven zero zero, then nine zero zero, four six one. No, wait, sorry, I always get that wrong. The end is four one six."
+    },
+    {
+      "speaker": "A",
+      "text": "Let me read that back: zero seven seven zero zero, nine zero zero, four one six."
+    },
+    {
+      "speaker": "B",
+      "text": "That's right."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. And my last question, if you don't mind: how did you hear about us?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, my sister lives about an hour away from you, and she's always going on about how beautiful the area is. But what actually made us look you up was a magazine. My partner was reading a walking magazine, and there was an article about the lakeside path that mentioned your cottages."
+    },
+    {
+      "speaker": "A",
+      "text": "Oh, how nice. Right, Daniel, I'll send the confirmation and the payment link to the email address you gave in your message last night."
+    },
+    {
+      "speaker": "B",
+      "text": "Brilliant. Thanks so much for your help, Maeve."
+    },
+    {
+      "speaker": "A",
+      "text": "You're very welcome. I hope you all have a wonderful holiday."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "form-completion",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Fallowmere Holiday Cottages: Booking Enquiry",
+        "text": "# Guest details\nName: Daniel [[1]]\nParty: 4 adults and 1 baby\n# Booking\nCottage: [[2]]\nArrival: Saturday [[3]] August, for 7 nights\nEquipment requested: a [[4]]\nDog: allowed, charge of £[[5]] per week\nRate for the week: £[[6]] (dog charge extra)\nDeposit: 30%\n# Arrival\nParking: in the [[7]] behind the cottage\nCheck-in from 4 pm; key safe code sent by [[8]] the day before\n# Other details\nMobile: [[9]]\nHeard about the cottages through a [[10]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["Pereira"],
+          "explanation": "Daniel spells his surname letter by letter, 'P-E-R-E-I-R-A', and Maeve repeats it back. Listen carefully to the order of the vowels: E, then E-I.",
+          "evidence": "It's Daniel Pereira. That's P-E-R-E-I-R-A."
+        },
+        {
+          "n": 2,
+          "answer": ["Granary"],
+          "explanation": "Three cottages are mentioned. Heron is too small (only two bedrooms) and Willow has all its bedrooms upstairs, which is a problem for Daniel's partner's father. The Granary has a ground-floor bedroom, and Daniel chooses it: 'Let's go for the Granary'.",
+          "evidence": "Then the Granary would be much better for you. It's a converted barn, it sleeps six, and one of the bedrooms is on the ground floor"
+        },
+        {
+          "n": 3,
+          "answer": ["21", "21st", "twenty-first"],
+          "explanation": "Daniel first says the fourteenth of August, but then corrects himself because his partner's parents cannot travel until the following weekend. Maeve confirms 'Saturday the twenty-first of August', so 14 is the trap.",
+          "evidence": "So it would be Saturday the twenty-first, for seven nights."
+        },
+        {
+          "n": 4,
+          "answer": ["cot"],
+          "explanation": "A high chair is mentioned first, but every cottage already has one, so it does not need to be requested. Cots must be asked for in advance, and Daniel says yes when Maeve offers to reserve one.",
+          "evidence": "I'll make a note to have a cot set up in the main bedroom before you arrive."
+        },
+        {
+          "n": 5,
+          "answer": ["30", "thirty"],
+          "explanation": "The dog charge 'used to be twenty-five pounds', but it has gone up, so the current figure is thirty pounds for the week. £25 is the old price and the distractor.",
+          "evidence": "so it's now thirty pounds for the week"
+        },
+        {
+          "n": 6,
+          "answer": ["720"],
+          "explanation": "Daniel remembers £680 from the website, but Maeve explains that is the June price. August is high season, so the weekly rate is £720, with the dog charge added on top (which is why the form says 'dog charge extra').",
+          "evidence": "August is our busiest month, so the rate for that week is £720"
+        },
+        {
+          "n": 7,
+          "answer": ["courtyard"],
+          "explanation": "Guests must not park in the narrow lane, and the farmyard across the lane is only for the farmer's family. Both cars can go in the courtyard 'just behind the Granary', which matches 'behind the cottage' on the form.",
+          "evidence": "There's a courtyard just behind the Granary, and you can leave both cars in there."
+        },
+        {
+          "n": 8,
+          "answer": ["email", "e-mail"],
+          "explanation": "The code used to be sent by text message, but the poor mobile signal meant guests did not always get it, so it is now emailed the day before arrival. 'Text' is the old method and the distractor.",
+          "evidence": "We'll email it to you the day before you arrive."
+        },
+        {
+          "n": 9,
+          "answer": ["07700 900416", "07700900416"],
+          "explanation": "Daniel first ends the number with 'four six one', then corrects it to 'four one six'. Maeve reads back the whole number, ending four one six, and Daniel confirms it.",
+          "evidence": "Let me read that back: zero seven seven zero zero, nine zero zero, four one six."
+        },
+        {
+          "n": 10,
+          "answer": ["magazine"],
+          "explanation": "Daniel's sister has often praised the area, and he also mentions the website, but what 'actually made us look you up' was an article in a walking magazine. 'Heard about the cottages through' paraphrases 'made us look you up'.",
+          "evidence": "But what actually made us look you up was a magazine."
+        }
+      ]
+    }
+  ]
+}

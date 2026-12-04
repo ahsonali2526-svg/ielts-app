@@ -1,0 +1,286 @@
+{
+  "kind": "listening",
+  "id": "ls-t10-p1",
+  "test": 10,
+  "part": 1,
+  "title": "Arranging driving lessons",
+  "blurb": "A woman phones a driving school to restart her lessons after a long break, giving her details and choosing between lesson packages.",
+  "topic": "transport",
+  "scenario": "You will hear a woman phoning a driving school to arrange a course of driving lessons.",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Greg",
+      "role": "Office manager at Swiftlane School of Motoring",
+      "gender": "male",
+      "accent": "australian"
+    },
+    {
+      "id": "B",
+      "name": "Sunita",
+      "role": "Learner driver",
+      "gender": "female",
+      "accent": "british"
+    }
+  ],
+  "script": [
+    {
+      "speaker": "A",
+      "text": "Swiftlane School of Motoring, Greg speaking."
+    },
+    {
+      "speaker": "B",
+      "text": "Hello. I'm hoping to book some driving lessons. I started learning a few years ago, but then I moved away for work and never finished, and now I really need to get my licence."
+    },
+    {
+      "speaker": "A",
+      "text": "No problem at all, we get a lot of people coming back after a break. Let me take some details first. Can I have your name?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it's Sunita Prescott."
+    },
+    {
+      "speaker": "A",
+      "text": "And how do you spell your surname?"
+    },
+    {
+      "speaker": "B",
+      "text": "P-R-E-S-C-O-T-T."
+    },
+    {
+      "speaker": "A",
+      "text": "Lovely. And you said you've had some lessons before. Roughly how many lessons would that be?"
+    },
+    {
+      "speaker": "B",
+      "text": "I think about eight. Oh, no, hang on, it must have been ten, because I remember buying a block of ten and using all of them before I moved."
+    },
+    {
+      "speaker": "A",
+      "text": "Ten lessons, OK. That's useful, though after a few years away you'll probably feel a bit rusty at first. Have you passed your theory test?"
+    },
+    {
+      "speaker": "B",
+      "text": "I did, just before I moved. But a friend told me it doesn't last for ever. Is that right?"
+    },
+    {
+      "speaker": "A",
+      "text": "I'm afraid so. A theory test pass is only valid for two years, and if you don't pass the practical test in that time, you have to sit the theory again. When did you take it?"
+    },
+    {
+      "speaker": "B",
+      "text": "Oh dear, it must be nearly three years ago now. So I'll have to do it all over again."
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, but it's not a problem for your lessons; you can start those straight away. You just can't book the practical test until you've passed the theory again. Anyway, which day of the week suits you best?"
+    },
+    {
+      "speaker": "B",
+      "text": "Well, I work shifts at the hospital, so weekends are no good. I was going to say Thursdays, but they've just changed the rota and I'm on lates on Thursdays now. So Tuesday would be best, any time during the day."
+    },
+    {
+      "speaker": "A",
+      "text": "Tuesday daytime, that's actually one of our quieter days, so that's easy. And where would you like the instructor to pick you up? Most people go for their home address."
+    },
+    {
+      "speaker": "B",
+      "text": "I live quite a way out, in one of the villages, so that's not ideal. Could they meet me in town? There's a library on Grange Street, just round the corner from the bus station. If they could pick me up outside the library, that'd be perfect."
+    },
+    {
+      "speaker": "A",
+      "text": "That's fine, our instructors know it well. Next question: do you want to learn in a manual car or an automatic?"
+    },
+    {
+      "speaker": "B",
+      "text": "My first lessons were in a manual, so I was going to carry on with that. But I'm planning to buy a small electric car once I've passed, and they're all automatic. So I think it makes more sense to learn in an automatic."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd agree. And it does mean you'll probably need fewer lessons overall, because there's no clutch or gears to worry about. So, an automatic. Right, now shall I run through the prices and packages for you?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, please."
+    },
+    {
+      "speaker": "A",
+      "text": "OK. First of all, you can just pay as you go, lesson by lesson. A single lesson is £38. We used to do one-hour lessons, but people found they spent half the time getting out of the town centre, so all our lessons are now ninety minutes long."
+    },
+    {
+      "speaker": "B",
+      "text": "Ninety minutes. That sounds better, actually."
+    },
+    {
+      "speaker": "A",
+      "text": "Most people think so. Then there's the block of ten lessons, which works out cheaper. As well as the ten lessons, it comes with a free mock test. You drive a whole test route with a different instructor, who marks you in exactly the same way as an examiner would on the day."
+    },
+    {
+      "speaker": "B",
+      "text": "That would be really useful. What does the block cost? I think I saw £360 on your website."
+    },
+    {
+      "speaker": "A",
+      "text": "Ah, the website's a little out of date, I'm afraid. We reduced it in the spring, so it's £345 now."
+    },
+    {
+      "speaker": "B",
+      "text": "Oh, that's good news. And I saw something about an intensive course?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, that's for people who want to pass quickly. It's thirty hours of lessons and it costs £990. Some schools squeeze that into a single week, but we found people were exhausted by the end of it, so we spread it out over two weeks, and you take the test at the end."
+    },
+    {
+      "speaker": "B",
+      "text": "I don't think I could get two whole weeks off work, to be honest. I'll go for the block of ten. How do I pay for that?"
+    },
+    {
+      "speaker": "A",
+      "text": "We ask for the full amount before the first lesson. We used to accept cash, but our instructors didn't like carrying it around, so it's bank transfer only now. I'll email you our account details."
+    },
+    {
+      "speaker": "B",
+      "text": "That's fine. Brilliant, thanks so much for your help."
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "note-completion",
+      "instructions": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "text",
+        "title": "Swiftlane School of Motoring: New Pupil",
+        "text": "# Pupil details\nName: Sunita [[1]]\nPrevious experience: [[2]] lessons, a few years ago\n# Lesson arrangements\nPreferred day: [[3]] (daytime)\nPick-up point: outside the [[4]] on Grange Street\nType of car: [[5]]"
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": [
+            "Prescott"
+          ],
+          "explanation": "Sunita spells her surname letter by letter: P-R-E-S-C-O-T-T. Make sure you write the double T at the end.",
+          "evidence": "P-R-E-S-C-O-T-T."
+        },
+        {
+          "n": 2,
+          "answer": [
+            "10",
+            "ten"
+          ],
+          "explanation": "She first guesses 'about eight', then corrects herself: 'it must have been ten', because she bought a block of ten and used them all. Greg confirms 'Ten lessons', so 8 is the trap.",
+          "evidence": "Oh, no, hang on, it must have been ten"
+        },
+        {
+          "n": 3,
+          "answer": [
+            "Tuesday",
+            "Tuesdays"
+          ],
+          "explanation": "Weekends are no good, and Thursdays are now ruled out because of her new shifts, so 'Tuesday would be best, any time during the day'. Thursday is the distractor.",
+          "evidence": "So Tuesday would be best, any time during the day."
+        },
+        {
+          "n": 4,
+          "answer": [
+            "library"
+          ],
+          "explanation": "Her home in a village is 'not ideal', so she asks to be picked up 'outside the library' on Grange Street. The bus station is only mentioned to say where the library is.",
+          "evidence": "If they could pick me up outside the library, that'd be perfect."
+        },
+        {
+          "n": 5,
+          "answer": [
+            "automatic"
+          ],
+          "explanation": "Her first lessons were in a manual, but because she plans to buy an electric car, 'it makes more sense to learn in an automatic', and Greg confirms 'So, an automatic'. Manual is the trap.",
+          "evidence": "So I think it makes more sense to learn in an automatic."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "body": {
+        "kind": "table",
+        "title": "Lessons and prices",
+        "headers": [
+          "Item",
+          "Details",
+          "Cost"
+        ],
+        "rows": [
+          [
+            "Single lesson",
+            "each lesson lasts [[6]] minutes",
+            "£38"
+          ],
+          [
+            "Block of ten lessons",
+            "includes a [[7]] at no extra cost",
+            "£[[8]]"
+          ],
+          [
+            "Intensive course",
+            "30 hours, spread over [[9]] weeks",
+            "£990"
+          ],
+          [
+            "Payment",
+            "full amount before first lesson, by [[10]] only",
+            "-"
+          ]
+        ]
+      },
+      "items": [
+        {
+          "n": 6,
+          "answer": [
+            "90",
+            "ninety"
+          ],
+          "explanation": "The school 'used to do one-hour lessons', but now 'all our lessons are now ninety minutes long'. Sixty minutes describes the old system, so it is wrong.",
+          "evidence": "so all our lessons are now ninety minutes long"
+        },
+        {
+          "n": 7,
+          "answer": [
+            "mock test"
+          ],
+          "explanation": "The block 'comes with a free mock test', in which a different instructor marks you as an examiner would. 'At no extra cost' in the table paraphrases 'free'.",
+          "evidence": "it comes with a free mock test"
+        },
+        {
+          "n": 8,
+          "answer": [
+            "345"
+          ],
+          "explanation": "Sunita saw £360 on the website, but Greg says it is out of date: 'it's £345 now'. So 360 is the trap.",
+          "evidence": "We reduced it in the spring, so it's £345 now."
+        },
+        {
+          "n": 9,
+          "answer": [
+            "2",
+            "two"
+          ],
+          "explanation": "Some schools fit the course into one week, but Swiftlane found people were exhausted, 'so we spread it out over two weeks'. One week is what other schools do.",
+          "evidence": "so we spread it out over two weeks"
+        },
+        {
+          "n": 10,
+          "answer": [
+            "bank transfer"
+          ],
+          "explanation": "The school 'used to accept cash', but now 'it's bank transfer only'. Write both words: 'transfer' on its own does not say what kind of payment it is. Email is only how Greg will send the account details, not how to pay.",
+          "evidence": "so it's bank transfer only now"
+        }
+      ]
+    }
+  ]
+}

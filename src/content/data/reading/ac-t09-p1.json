@@ -1,0 +1,168 @@
+{
+  "kind": "reading",
+  "id": "ac-t09-p1",
+  "module": "academic",
+  "test": 9,
+  "part": 1,
+  "title": "Forests Between the Tides",
+  "blurb": "How mangrove trees survive in salty, airless mud, and why the coasts they grow on depend on them.",
+  "topic": "nature",
+  "difficulty": 1,
+  "texts": [
+    {
+      "title": "Forests Between the Tides",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Along many tropical and subtropical coastlines, wherever rivers meet the sea and the shore turns to soft grey mud, there are forests unlike any others. Twice a day the tide floods in around their trunks, and twice a day it drains away again, leaving their roots exposed to the air. These are mangroves, a name that refers not to a single plant but to around seventy species of trees and shrubs. They come from several unrelated plant families, and each has found its own way of surviving in salty, waterlogged ground. Together they cover roughly 150,000 square kilometres, an area about the size of Bangladesh and found in more than a hundred countries."
+        },
+        {
+          "label": "B",
+          "text": "Salt is the first difficulty. Sea water kills most land plants within days, because it draws moisture out of their tissues. Mangroves have solved this problem in more than one way. Some, such as the red mangrove of the Americas and West Africa, keep the salt out at the source: thin membranes in their roots act as a filter, letting almost fresh water through while holding back the great majority of the salt. Others, including the black mangrove, allow more salt into their sap and then get rid of it through tiny glands on the surface of their leaves. On a dry afternoon, crystals can sometimes be seen glittering on the foliage. A few species take a third approach, moving surplus salt into older leaves, which turn yellow and are shed."
+        },
+        {
+          "label": "C",
+          "text": "Mud presents a second problem. In waterlogged soil the spaces between particles are filled with water rather than air, so there is very little oxygen, and yet living roots cannot function without it. The red mangrove lifts itself clear of the difficulty on prop roots, which arch outwards from the trunk and lower branches before plunging into the mud, so that the tree appears to stand on stilts. The black mangrove has a different arrangement. From roots spreading just below the surface, it sends up hundreds of upright shoots, each about the thickness of a pencil. These structures, known as pneumatophores, stick out of the mud around the tree like the bristles of a brush, and when the tide is out they take in air through small pores in their bark."
+        },
+        {
+          "label": "D",
+          "text": "Mangroves also have an unusual way of producing the next generation. In most flowering plants the seed falls to the ground and stays dormant until conditions are right for growth. In many mangroves, by contrast, the seed germinates while the fruit is still attached to the parent tree. The red mangrove produces a long, cigar-shaped seedling called a propagule, which may hang from its branch for several months and can grow to around 30 centimetres in length. When it finally drops, it may become stuck in the soft mud and put out roots within a few days. If it lands in the water instead, it floats, and the propagules of some species can remain alive at sea for several months, which helps to explain how mangroves have reached so many distant shores."
+        },
+        {
+          "label": "E",
+          "text": "Below the waterline, the tangle of roots creates a sheltered nursery. Young fish, crabs and prawns hide there from larger predators, feeding on fallen leaves. Many fish that are later caught far out at sea spend the first part of their lives in such places, so the health of offshore fisheries can depend on forests that the fishing boats never see. Above the water, mangroves support birds, bats, monkeys and reptiles. In the Sundarbans, the largest single mangrove forest in the world, which spreads across the delta of the Ganges, Brahmaputra and Meghna rivers in India and Bangladesh, Bengal tigers swim from island to island in search of prey."
+        },
+        {
+          "label": "F",
+          "text": "Coastal communities benefit in more direct ways as well. The dense network of roots slows the movement of water, reducing the force of waves and protecting the shore from erosion during storms. Because slower water drops the sediment it is carrying, some mangrove forests gradually build up the land on which they stand. After the Indian Ocean tsunami of 2004, several reports suggested that villages sheltered behind belts of intact mangroves had suffered less damage than those on cleared coasts, although researchers still disagree about how large this protective effect was against a wave of such power."
+        },
+        {
+          "label": "G",
+          "text": "Mangroves have recently attracted attention for another reason: their ability to store carbon. Most of this carbon is held not in the trees themselves but in the soil beneath them. Because the mud is so short of oxygen, fallen leaves, twigs and dead roots decay extremely slowly, and over centuries they build up into deep, carbon-rich deposits. Measured per hectare, a mangrove forest can hold up to four times as much carbon as a typical tropical forest on land. When mangroves are cleared and their soil is dug up or dried out, much of this stored carbon may be released into the atmosphere."
+        },
+        {
+          "label": "H",
+          "text": "Despite all this, mangroves have been cleared on a large scale, mainly to make way for shrimp and fish ponds, rice fields and coastal building. Estimates vary, but somewhere between a fifth and a third of the world's mangroves are thought to have been lost since 1980, although the rate of loss has slowed in recent years. Many countries now run replanting schemes, with mixed results. In numerous projects, seedlings were planted on open mudflats where mangroves had never grown, or too low on the shore, where they spent too long underwater each day, and most of them died. Specialists now argue that it is usually better to restore the natural tidal flow to a damaged site and let the trees return by themselves."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "table-completion",
+      "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "body": {
+        "kind": "table",
+        "title": "How some mangroves cope with difficult conditions",
+        "headers": ["Problem", "Species", "How the plant copes"],
+        "rows": [
+          ["salt in the water", "red mangrove", "a filter of [[1]] in the roots holds back most of the salt"],
+          ["salt in the water", "black mangrove", "salt is pushed out through [[2]] on the leaf surface"],
+          ["salt in the water", "a few species", "surplus salt is sent to [[3]] leaves, which later change colour and drop off"],
+          ["lack of oxygen in the mud", "red mangrove", "[[4]] roots hold the tree up as if on stilts"],
+          ["lack of oxygen in the mud", "black mangrove", "pencil-thin shoots called [[5]] absorb air at low tide"],
+          ["producing young", "red mangrove", "the seed [[6]] before it leaves the parent tree"]
+        ]
+      },
+      "items": [
+        {
+          "n": 1,
+          "answer": ["membranes"],
+          "explanation": "Paragraph B says that in the red mangrove 'thin membranes in their roots act as a filter'. 'Holds back most of the salt' paraphrases 'holding back the great majority of the salt'. 'Glands' belongs to the black mangrove, not the red one.",
+          "evidence": "thin membranes in their roots act as a filter, letting almost fresh water through while holding back the great majority of the salt"
+        },
+        {
+          "n": 2,
+          "answer": ["glands"],
+          "explanation": "Paragraph B explains that the black mangrove gets rid of salt 'through tiny glands on the surface of their leaves'. 'Pushed out' paraphrases 'get rid of'. 'Crystals' is tempting, but crystals are the salt that appears on the leaves, not the way out.",
+          "evidence": "Others, including the black mangrove, allow more salt into their sap and then get rid of it through tiny glands on the surface of their leaves."
+        },
+        {
+          "n": 3,
+          "answer": ["older"],
+          "explanation": "At the end of paragraph B, a few species move 'surplus salt into older leaves, which turn yellow and are shed'. 'Change colour' paraphrases 'turn yellow', and 'drop off' paraphrases 'are shed'. 'Yellow' is a trap: it describes what happens to the leaves after the salt arrives, which the table already gives as 'change colour'.",
+          "evidence": "A few species take a third approach, moving surplus salt into older leaves, which turn yellow and are shed."
+        },
+        {
+          "n": 4,
+          "answer": ["prop"],
+          "explanation": "Paragraph C says the red mangrove 'lifts itself clear of the difficulty on prop roots', so that the tree 'appears to stand on stilts'. The table's 'as if on stilts' points straight to this sentence. The other root structures in the paragraph, the pneumatophores, belong to the black mangrove.",
+          "evidence": "The red mangrove lifts itself clear of the difficulty on prop roots"
+        },
+        {
+          "n": 5,
+          "answer": ["pneumatophores"],
+          "explanation": "Paragraph C describes the black mangrove's upright shoots, 'each about the thickness of a pencil', and gives their name: 'pneumatophores'. 'Absorb air at low tide' paraphrases 'when the tide is out they take in air'. 'Shoots' is already in the table, so the gap needs their special name.",
+          "evidence": "These structures, known as pneumatophores, stick out of the mud around the tree"
+        },
+        {
+          "n": 6,
+          "answer": ["germinates"],
+          "explanation": "Paragraph D says that in many mangroves 'the seed germinates while the fruit is still attached to the parent tree'. 'Before it leaves the parent tree' paraphrases 'while the fruit is still attached'. 'Floats' describes what happens after the seedling falls, not before.",
+          "evidence": "In many mangroves, by contrast, the seed germinates while the fruit is still attached to the parent tree."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "true-false-not-given",
+      "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+        {
+          "n": 7,
+          "prompt": "All mangrove species are closely related to one another.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph A says mangroves 'come from several unrelated plant families'. This contradicts the idea that they are closely related. The word 'mangrove' is a name for trees that share a way of life, not a single family.",
+          "evidence": "They come from several unrelated plant families"
+        },
+        {
+          "n": 8,
+          "prompt": "A red mangrove seedling may stay on its parent tree for a long time before it falls.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph D says the red mangrove's propagule 'may hang from its branch for several months'. 'Stay on its parent tree for a long time' paraphrases this. The statement uses 'may', just as the text does.",
+          "evidence": "which may hang from its branch for several months"
+        },
+        {
+          "n": 9,
+          "prompt": "Red mangrove propagules can survive at sea for longer than those of any other mangrove.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph D says only that 'the propagules of some species can remain alive at sea for several months'. It does not say which species these are, and it never compares the red mangrove with others, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 10,
+          "prompt": "Tigers in the Sundarbans cross water to move between islands.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph E says that in the Sundarbans 'Bengal tigers swim from island to island in search of prey'. 'Cross water to move between islands' paraphrases 'swim from island to island'.",
+          "evidence": "Bengal tigers swim from island to island in search of prey"
+        },
+        {
+          "n": 11,
+          "prompt": "Researchers agree on how much mangroves reduced the damage caused by the 2004 tsunami.",
+          "answer": ["FALSE"],
+          "explanation": "Paragraph F says that 'researchers still disagree about how large this protective effect was'. The statement says the opposite. Do not be misled by the reports that villages behind mangroves suffered less: the disagreement is about the size of the effect.",
+          "evidence": "researchers still disagree about how large this protective effect was against a wave of such power"
+        },
+        {
+          "n": 12,
+          "prompt": "Mangroves take in carbon from the air faster than any other kind of forest.",
+          "answer": ["NOT GIVEN"],
+          "explanation": "Paragraph G compares how much carbon a mangrove forest can hold per hectare with a tropical forest on land. It says nothing about how quickly mangroves take carbon in, or about every other kind of forest, so the answer is NOT GIVEN."
+        },
+        {
+          "n": 13,
+          "prompt": "Some replanting projects failed because young trees were placed where mangroves had not previously grown.",
+          "answer": ["TRUE"],
+          "explanation": "Paragraph H says that in numerous projects seedlings 'were planted on open mudflats where mangroves had never grown' and 'most of them died'. 'Young trees' paraphrases 'seedlings', and 'had not previously grown' paraphrases 'had never grown'.",
+          "evidence": "seedlings were planted on open mudflats where mangroves had never grown"
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "delta", "meaning": "a flat area of land where a river splits into several channels before it reaches the sea" },
+    { "term": "sediment", "meaning": "sand, mud and small stones carried along by water and then left behind" },
+    { "term": "tsunami", "meaning": "a very large and destructive sea wave, usually caused by an earthquake under the sea" }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-bar-02",
+  "items": [
+    {
+      "id": "t1-bar-7",
+      "visualType": "bar",
+      "topic": "health",
+      "title": "Daily steps in six occupations",
+      "prompt": "The chart below shows the average number of steps taken per day by people in six occupations, on working days and on days off.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Average daily steps by occupation, working days and days off",
+          "xLabel": "Occupation",
+          "yLabel": "Average steps per day",
+          "unit": "steps",
+          "horizontal": true,
+          "categories": [
+            "Postal worker",
+            "Nurse",
+            "Retail assistant",
+            "Teacher",
+            "Office worker",
+            "Taxi driver"
+          ],
+          "series": [
+            {
+              "name": "Working day",
+              "values": [
+                16800,
+                11200,
+                9800,
+                8600,
+                4300,
+                3100
+              ]
+            },
+            {
+              "name": "Day off",
+              "values": [
+                6900,
+                7400,
+                6500,
+                7100,
+                6800,
+                5900
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Working days vary hugely between jobs, days off much less. Four jobs walk more at work; office workers and taxi drivers walk more on days off.",
+        "keyFeatures": [
+          "Postal workers: 16,800 steps on working days, the highest bar and well over twice their day-off figure (6,900).",
+          "Nurses 11,200, retail assistants 9,800, teachers 8,600 at work; all four of these jobs fall to 6,500-7,400 on days off.",
+          "Office workers: 4,300 at work against 6,800 on days off.",
+          "Taxi drivers: lowest on both kinds of day (3,100 and 5,900)."
+        ],
+        "grouping": "Split the jobs by direction of change: the four active jobs, which walk more at work, in the first detail paragraph; the other two jobs, which walk more on days off, in the second."
+      },
+      "modelAnswer": "The bar chart compares the average daily step counts of people in six occupations, distinguishing between days at work and days off.\n\nOverall, working days produced far greater variation between occupations than days off, when step counts were broadly similar for everyone. In four of the jobs, people walked more while working, but office workers and taxi drivers were more active on their days off.\n\nPostal workers stood out on working days, averaging 16,800 steps, the highest figure on the chart and well over twice as many as on their free days. Nurses followed with 11,200, ahead of retail assistants (9,800) and teachers (8,600). For all four of these groups, a day off brought the total down to between 6,500 and 7,400 steps.\n\nThe remaining two occupations showed the opposite pattern. Office workers managed only 4,300 steps on a typical working day but 6,800 when off work, while taxi drivers recorded the lowest working-day figure of all, 3,100, rising to 5,900 on their days off. Even so, this was the smallest day-off total among the six occupations, so taxi drivers remained the least active group on both kinds of day.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "far greater variation between occupations",
+          "why": "The overview compares the spread of the two sets of bars, a feature that only appears when you look at the chart as a whole."
+        },
+        {
+          "phrase": "broadly similar for everyone",
+          "why": "'Broadly' admits small differences (5,900 to 7,400) while still making a clear general point."
+        },
+        {
+          "phrase": "stood out on working days",
+          "why": "Introduces the longest bar as a standout, so the figure that follows has a purpose."
+        },
+        {
+          "phrase": "well over twice as many as on their free days",
+          "why": "A multiple compares two bars of the same job without needing a calculated number. 'Well over' keeps it accurate (16,800 against 6,900)."
+        },
+        {
+          "phrase": "brought the total down to between 6,500 and 7,400 steps",
+          "why": "One range covers four day-off bars at once, which keeps the paragraph short."
+        },
+        {
+          "phrase": "showed the opposite pattern",
+          "why": "Links the second detail paragraph to the first and to the overview, giving the report a clear structure."
+        },
+        {
+          "phrase": "the least active group on both kinds of day",
+          "why": "Ends with a comparison across both series, proving that the writer has read every bar."
+        }
+      ],
+      "tips": [
+        "Horizontal bars are still a bar chart: compare the lengths just as you would heights, and call it a 'bar chart' in your introduction.",
+        "Look for the categories that break the main pattern. Two jobs where people walk more on days off are worth an overview sentence of their own.",
+        "Group the jobs by what their bars do, not by the order of the chart, so each paragraph makes a point.",
+        "Steps are countable: say 'fewer steps', not 'less steps', and write large numbers with a comma (16,800)."
+      ]
+    },
+    {
+      "id": "t1-bar-8",
+      "visualType": "bar",
+      "topic": "science",
+      "title": "Research grants awarded to six academic fields",
+      "prompt": "The chart below shows the amount of money that a national science fund in one country awarded for research in six academic fields in 2014 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Research funding awarded by field, 2014 and 2024",
+          "xLabel": "Field",
+          "yLabel": "Funding ($ million)",
+          "unit": "$ million",
+          "categories": [
+            "Medicine",
+            "Engineering",
+            "Computing",
+            "Environmental science",
+            "Physics",
+            "Social sciences"
+          ],
+          "series": [
+            {
+              "name": "2014",
+              "values": [
+                420,
+                260,
+                90,
+                70,
+                150,
+                110
+              ]
+            },
+            {
+              "name": "2024",
+              "values": [
+                510,
+                240,
+                310,
+                185,
+                120,
+                95
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Medicine received most in both years. Computing and environmental science grew rapidly; engineering, physics and social sciences fell.",
+        "keyFeatures": [
+          "Medicine: $420m to $510m, first in both years.",
+          "Computing: $90m (second lowest) to $310m, more than tripling and moving into second place ahead of engineering.",
+          "Environmental science: lowest in 2014 ($70m), up to $185m.",
+          "Falls: engineering $260m to $240m, physics $150m to $120m, social sciences $110m to $95m (the lowest in 2024)."
+        ],
+        "grouping": "Put the three fields that gained (medicine, computing, environmental science) in the first detail paragraph, ordered so that computing's overtaking of engineering is clear. Put the three that lost in the second."
+      },
+      "modelAnswer": "The bar chart compares the amount of research funding, in millions of dollars, that a national science fund awarded to six academic fields in 2014 and 2024.\n\nOverall, medicine received the most money in both years. The most notable development, however, was the rapid growth in grants for computing and environmental science, while the remaining three fields lost funding.\n\nMedical research attracted $420 million in 2014, well ahead of engineering, which was awarded $260 million. A decade later, the medical budget had increased to $510 million, keeping it comfortably in first place. Computing, by contrast, began with only $90 million, the second-lowest figure, but more than tripled its funding to $310 million, overtaking engineering to rank second. Environmental science showed a similar, if smaller, surge, from the lowest amount of all ($70 million) to $185 million.\n\nEngineering, physics and the social sciences all received less money in 2024. Engineering slipped from $260 million to $240 million and physics from $150 million to $120 million. Funding for the social sciences also fell, from $110 million to $95 million, which left the field with the smallest allocation of the six by the end of the period.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "The most notable development, however,",
+          "why": "Moves the overview from the biggest category to the biggest change, so it covers both size and trend."
+        },
+        {
+          "phrase": "keeping it comfortably in first place",
+          "why": "Tells the reader that the leader stayed ahead without listing the gap as a figure."
+        },
+        {
+          "phrase": "more than tripled its funding to $310 million",
+          "why": "A multiple is the clearest way to express growth from a small starting figure; 'more than' keeps it accurate."
+        },
+        {
+          "phrase": "overtaking engineering to rank second",
+          "why": "Reports a change in ranking, which shows the writer has compared all the 2024 bars, not just one pair."
+        },
+        {
+          "phrase": "a similar, if smaller, surge",
+          "why": "'If smaller' qualifies the comparison in two words, linking environmental science back to computing."
+        },
+        {
+          "phrase": "slipped from $260 million to $240 million",
+          "why": "'Slipped' signals a small fall, so the verb itself matches the size of the change."
+        },
+        {
+          "phrase": "the smallest allocation of the six",
+          "why": "Ends the report with a ranking point that is easy to miss: a field that was fourth in 2014 finished last."
+        }
+      ],
+      "tips": [
+        "Match your verbs to the size of the change: 'slipped' or 'fell marginally' for small falls, 'surged' or 'more than tripled' for large rises.",
+        "With two years per category, group the categories that rose and those that fell instead of describing all of 2014 and then all of 2024.",
+        "Write money consistently: '$420 million' each time, not a mix of '$420m', '420 million dollars' and '$0.42 billion'.",
+        "Do not guess why computing received more money. Task 1 describes the chart; it does not explain it."
+      ]
+    },
+    {
+      "id": "t1-bar-9",
+      "visualType": "bar",
+      "topic": "government",
+      "title": "How residents contacted their local council",
+      "prompt": "The chart below shows the methods that residents of one town used to contact their local council in 2013, 2017, 2021 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "title": "Contacts with the local council by method, 2013-2025",
+          "xLabel": "Year",
+          "yLabel": "Share of all contacts",
+          "unit": "%",
+          "stacked": true,
+          "categories": [
+            "2013",
+            "2017",
+            "2021",
+            "2025"
+          ],
+          "series": [
+            {
+              "name": "Telephone",
+              "values": [
+                52,
+                44,
+                33,
+                24
+              ]
+            },
+            {
+              "name": "In person",
+              "values": [
+                28,
+                20,
+                12,
+                8
+              ]
+            },
+            {
+              "name": "Email",
+              "values": [
+                12,
+                18,
+                20,
+                16
+              ]
+            },
+            {
+              "name": "Online form",
+              "values": [
+                8,
+                16,
+                30,
+                38
+              ]
+            },
+            {
+              "name": "Mobile app",
+              "values": [
+                0,
+                2,
+                5,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "A shift from traditional to digital contact: phone and in-person contact fell at every point; online forms became the main method by 2025; the app grew from nothing.",
+        "keyFeatures": [
+          "Telephone: 52% in 2013, falling at each point to 24% in 2025.",
+          "In person: 28% down to 8%, less than a third of its starting share.",
+          "Online form: 8%, 16%, 30%, then 38% in 2025, overtaking the telephone after 2021.",
+          "Mobile app: absent in 2013, 2% in 2017, 14% in 2025.",
+          "Email: up from 12% to a peak of 20% in 2021, then down to 16%."
+        ],
+        "grouping": "Put the two traditional methods, which only fell, in the first detail paragraph. Use the second for the digital methods: online forms and the app, which only rose, and email, which rose and then fell."
+      },
+      "modelAnswer": "The stacked bar chart illustrates how residents of one town got in touch with their local council in four survey years between 2013 and 2025, with each bar divided among five methods.\n\nOverall, there was a clear move away from traditional forms of contact towards digital ones. The shares of calls and visits declined steadily, while online forms became the most common method by 2025 and a mobile app, absent at the start, gained a noticeable share.\n\nIn 2013, more than half of all contacts (52%) were made by phone, and a further 28% took place in person. Both figures fell at every survey point. By 2025, phone calls made up only 24% of contacts, and visits to council offices just 8%, less than a third of their original share.\n\nOnline forms, which represented a mere 8% in 2013, rose to 16% and then 30%, before reaching 38% in the final year, by which time they had overtaken the telephone. The app did not feature at all in 2013 but attracted 2% in 2017 and 14% in 2025. Email followed a different pattern, increasing from 12% to a peak of 20% in 2021 and then slipping back to 16%.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "with each bar divided among five methods",
+          "why": "Tells the reader how a stacked bar works, so later figures are understood as parts of one whole."
+        },
+        {
+          "phrase": "a clear move away from traditional forms of contact towards digital ones",
+          "why": "Groups five series into two families, which turns a crowded chart into a one-sentence overview."
+        },
+        {
+          "phrase": "Both figures fell at every survey point",
+          "why": "Covers six falls (three for each method) in one short sentence and saves the figures for the start and end."
+        },
+        {
+          "phrase": "less than a third of their original share",
+          "why": "A fraction comparing the first and last segment (28% and 8%) shows the scale of the fall."
+        },
+        {
+          "phrase": "by which time they had overtaken the telephone",
+          "why": "The past perfect places the crossover before 2025 without claiming an exact year the chart does not show."
+        },
+        {
+          "phrase": "did not feature at all in 2013",
+          "why": "A precise way to report a zero value instead of writing '0%'."
+        },
+        {
+          "phrase": "followed a different pattern",
+          "why": "Signals that email is the exception to both groups, which keeps the paragraph logically ordered."
+        }
+      ],
+      "tips": [
+        "In a stacked bar chart, read the size of each segment, not the height of its top edge. Here every bar is the whole of that year's contacts.",
+        "Because the figures are shares, a fall in one method means a rise somewhere else. Say 'made up', 'accounted for' or 'represented', not 'the number of calls fell', since the chart gives no totals.",
+        "Look for the category that rises and then falls (email here). It does not fit the main trend and deserves its own sentence.",
+        "The chart shows four survey years only, so a crossover is reported as 'by 2025', not as a specific year in between."
+      ]
+    }
+  ]
+}

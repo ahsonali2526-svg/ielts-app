@@ -1,0 +1,823 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-map-02",
+  "items": [
+    {
+      "id": "t1-map-7",
+      "visualType": "map",
+      "topic": "transport",
+      "title": "A town railway station in 2006 and today",
+      "prompt": "The maps below show Linden Cross railway station and the land around it in 2006 and today.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "maps",
+          "title": "Linden Cross station in 2006 and today",
+          "maps": [
+            {
+              "caption": "2006",
+              "spec": {
+                "height": 70,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "railway",
+                    "points": [
+                      [
+                        0,
+                        28
+                      ],
+                      [
+                        100,
+                        28
+                      ]
+                    ],
+                    "label": "Railway line"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "field",
+                    "x": 8,
+                    "y": 5,
+                    "w": 84,
+                    "h": 13,
+                    "label": "Waste ground"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 22,
+                    "y": 31,
+                    "w": 56,
+                    "h": 4,
+                    "label": "Platform"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 8,
+                    "y": 40,
+                    "w": 16,
+                    "h": 12,
+                    "label": "Taxi rank"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 43,
+                    "y": 40,
+                    "w": 14,
+                    "h": 10,
+                    "label": "Ticket office"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 66,
+                    "y": 40,
+                    "w": 26,
+                    "h": 14,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "bus-stop",
+                    "x": 30,
+                    "y": 57,
+                    "label": "Bus stop"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        62
+                      ],
+                      [
+                        100,
+                        62
+                      ]
+                    ],
+                    "label": "Station Road"
+                  }
+                ]
+              }
+            },
+            {
+              "caption": "Today",
+              "spec": {
+                "height": 70,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "railway",
+                    "points": [
+                      [
+                        0,
+                        28
+                      ],
+                      [
+                        100,
+                        28
+                      ]
+                    ],
+                    "label": "Railway line"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 8,
+                    "y": 5,
+                    "w": 26,
+                    "h": 12,
+                    "label": "Cycle hub"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 58,
+                    "y": 5,
+                    "w": 34,
+                    "h": 12,
+                    "label": "Multi-storey car park"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 22,
+                    "y": 20,
+                    "w": 56,
+                    "h": 4,
+                    "label": "Platform 2"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "bridge",
+                    "x": 50,
+                    "y": 28,
+                    "label": "Footbridge"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 22,
+                    "y": 31,
+                    "w": 56,
+                    "h": 4,
+                    "label": "Platform 1"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 8,
+                    "y": 40,
+                    "w": 16,
+                    "h": 12,
+                    "label": "Taxi rank"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 36,
+                    "y": 40,
+                    "w": 28,
+                    "h": 11,
+                    "label": "Ticket hall and café"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 66,
+                    "y": 40,
+                    "w": 26,
+                    "h": 14,
+                    "label": "Bus interchange"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        62
+                      ],
+                      [
+                        100,
+                        62
+                      ]
+                    ],
+                    "label": "Station Road"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "The station has grown, mainly onto the waste ground north of the railway, and now has two platforms; facilities for buses, cyclists and drivers have been improved, while the railway line, Station Road and the taxi rank are unchanged.",
+        "keyFeatures": [
+          "A second platform has been built on the northern side of the line and is linked to the first by a footbridge.",
+          "The small ticket office has been replaced by a much larger ticket hall and café.",
+          "The car park east of the ticket office is now a bus interchange, and the bus stop on Station Road has gone.",
+          "The waste ground has been developed: a multi-storey car park in the east and a cycle hub in the west.",
+          "No change: the railway line, Station Road and the taxi rank at the western end."
+        ],
+        "grouping": "Paragraph 3 covers the station itself (platforms, footbridge, ticket building); paragraph 4 covers how passengers reach it (buses, car parking, cycling, taxis)."
+      },
+      "modelAnswer": "The maps show how Linden Cross railway station and its surroundings have changed since 2006.\n\nThe most noticeable change is that the station has expanded across the railway line onto what used to be waste ground, so it now serves trains from two platforms rather than one. There is also far more provision for buses, cyclists and drivers, although the railway line, Station Road and the taxi rank are unchanged.\n\nIn 2006, there was a single platform south of the line, and the only station building was a small ticket office between the platform and Station Road. Today, a second platform stands to the north, and the two are connected by a footbridge. The ticket office has been replaced by a much larger ticket hall and café.\n\nAccess has also been reorganised. The car park to the east of the ticket office has been converted into a bus interchange, and the bus stop on Station Road has been removed. North of the railway, a multi-storey car park now occupies the eastern part of the former waste ground, with a cycle hub to the west. The taxi rank, however, remains in its original position at the western end of the site.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "has expanded across the railway line onto what used to be waste ground",
+          "why": "'What used to be' names the earlier use of the land neatly, and 'across the railway line' locates the growth."
+        },
+        {
+          "phrase": "from two platforms rather than one",
+          "why": "A short comparison that turns a new building into a change in how the station works."
+        },
+        {
+          "phrase": "are connected by a footbridge",
+          "why": "Reports a new feature by what it does on the map (linking the platforms), which is more informative than just naming it."
+        },
+        {
+          "phrase": "has been replaced by a much larger ticket hall and café",
+          "why": "'Replaced by' with a comparative adjective reports both the new use and the change of size."
+        },
+        {
+          "phrase": "has been converted into a bus interchange",
+          "why": "'Converted into' reports a change of use on the same site, which is different from a feature being demolished and replaced."
+        },
+        {
+          "phrase": "now occupies the eastern part of the former waste ground",
+          "why": "'Occupies' and 'the former' are precise location and change words that avoid repeating 'has been built'."
+        },
+        {
+          "phrase": "remains in its original position",
+          "why": "A clear way to report a feature that has not changed, placed last so that the report ends on the contrast."
+        }
+      ],
+      "tips": [
+        "A railway or main road often divides a map in two. Here the line separates the old station (south) from the new development (north), which helps you plan the overview.",
+        "With 'today' as the second map, use the present perfect passive for the changes ('has been converted', 'has been removed') and the past simple for 2006.",
+        "Do not forget features that disappeared, such as the bus stop. Something that has gone is as much a change as something new.",
+        "Name what stayed the same in the overview or at the end. One sentence on the unchanged features shows the examiner you compared both maps carefully."
+      ]
+    },
+    {
+      "id": "t1-map-8",
+      "visualType": "map",
+      "topic": "cities",
+      "title": "Plans to pedestrianise a town centre",
+      "prompt": "The plans below show the centre of the town of Kelbrook as it is now and a proposal to close its High Street to traffic.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "maps",
+          "title": "Kelbrook town centre: present and proposed",
+          "maps": [
+            {
+              "caption": "Present",
+              "spec": {
+                "height": 72,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "building",
+                    "x": 8,
+                    "y": 8,
+                    "w": 22,
+                    "h": 20,
+                    "label": "Bank"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 36,
+                    "y": 8,
+                    "w": 28,
+                    "h": 20,
+                    "label": "Department store"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 70,
+                    "y": 8,
+                    "w": 22,
+                    "h": 20,
+                    "label": "Post office"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        0,
+                        36
+                      ],
+                      [
+                        100,
+                        36
+                      ]
+                    ],
+                    "width": 6,
+                    "label": "High Street"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "bus-stop",
+                    "x": 66,
+                    "y": 41,
+                    "label": "Bus stop"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        50,
+                        36
+                      ],
+                      [
+                        50,
+                        72
+                      ]
+                    ],
+                    "label": "Mill Lane"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 8,
+                    "y": 44,
+                    "w": 36,
+                    "h": 20,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 56,
+                    "y": 44,
+                    "w": 18,
+                    "h": 20,
+                    "label": "Cinema"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 78,
+                    "y": 44,
+                    "w": 14,
+                    "h": 20,
+                    "label": "Petrol station"
+                  }
+                ]
+              }
+            },
+            {
+              "caption": "Proposed",
+              "spec": {
+                "height": 72,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "building",
+                    "x": 8,
+                    "y": 8,
+                    "w": 22,
+                    "h": 20,
+                    "label": "Bank"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 36,
+                    "y": 8,
+                    "w": 12,
+                    "h": 20,
+                    "label": "Shops"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 52,
+                    "y": 8,
+                    "w": 12,
+                    "h": 20,
+                    "label": "Library"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 70,
+                    "y": 8,
+                    "w": 22,
+                    "h": 20,
+                    "label": "Post office"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 4,
+                    "y": 32,
+                    "w": 92,
+                    "h": 8,
+                    "label": "High Street (pedestrian zone)"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "tree",
+                    "x": 22,
+                    "y": 36
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "fountain",
+                    "x": 50,
+                    "y": 36,
+                    "label": "Fountain"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "tree",
+                    "x": 78,
+                    "y": 36
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        50,
+                        44
+                      ],
+                      [
+                        50,
+                        72
+                      ]
+                    ],
+                    "label": "Mill Lane"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "bus-stop",
+                    "x": 55,
+                    "y": 68,
+                    "label": "Bus stop"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "plaza",
+                    "x": 8,
+                    "y": 44,
+                    "w": 36,
+                    "h": 20,
+                    "label": "Market square"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 56,
+                    "y": 44,
+                    "w": 18,
+                    "h": 20,
+                    "label": "Cinema"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "garden",
+                    "x": 78,
+                    "y": 44,
+                    "w": 14,
+                    "h": 20,
+                    "label": "Pocket park"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "The scheme would make the centre largely traffic-free: the High Street would become a pedestrian zone and the two sites used by cars would become open spaces, while most buildings would stay.",
+        "keyFeatures": [
+          "The High Street would be pedestrianised, with trees and a fountain; Mill Lane would no longer join it.",
+          "The bank and the post office would stay; the department store would be split into shops and a library.",
+          "The car park in the south-west would become a market square and the petrol station in the south-east a pocket park; the cinema would remain.",
+          "The bus stop would move from the High Street to Mill Lane."
+        ],
+        "grouping": "Paragraph 3 covers the High Street and the buildings on its northern side; paragraph 4 covers the area south of it, including Mill Lane and the bus stop."
+      },
+      "modelAnswer": "The plans compare Kelbrook town centre now with a proposal to close its High Street to traffic.\n\nOverall, the scheme would turn the town centre into a largely car-free public space. The High Street would become a pedestrian zone, and both sites that are currently used by cars would be given over to open space, while most buildings would be kept.\n\nAt the moment, the High Street runs from west to east through the centre, with a bank, a department store and a post office along its northern side. Under the proposal, it would be pedestrianised and planted with trees, with a fountain where Mill Lane now meets it. The bank and the post office would be unaffected, but the department store is to be divided into shops and a library.\n\nSouth of the High Street, the car park in the south-west would be replaced by a market square, and the petrol station in the south-east would make way for a small pocket park. The cinema between them would remain as it is. Mill Lane would no longer connect with the High Street, and the High Street bus stop would be relocated to Mill Lane.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "would be given over to open space",
+          "why": "'Given over to' is a natural way to describe land changing to a new use, and the conditional 'would' suits a proposal."
+        },
+        {
+          "phrase": "runs from west to east through the centre",
+          "why": "Locates the main street with compass directions before describing what is planned for it."
+        },
+        {
+          "phrase": "where Mill Lane now meets it",
+          "why": "Uses an existing feature as a reference point to place a new one precisely."
+        },
+        {
+          "phrase": "is to be divided into shops and a library",
+          "why": "'Is to be' is a formal way to report a planned change and varies the long run of 'would' clauses."
+        },
+        {
+          "phrase": "would make way for a small pocket park",
+          "why": "'Make way for' reports one feature being removed so that another can take its place."
+        },
+        {
+          "phrase": "would remain as it is",
+          "why": "A concise way to say that a feature is not affected by the plan."
+        },
+        {
+          "phrase": "would be relocated to Mill Lane",
+          "why": "'Relocated' is more precise than 'moved' and shows the bus stop is the same facility in a new place."
+        }
+      ],
+      "tips": [
+        "When the second map is a plan, the changes have not happened yet. Use 'would', 'will' or 'is to be' with a passive ('would be replaced'), and the present simple for what is there now.",
+        "Use the main street as your frame: describe what lies along it first, then the area to the south. A clear spatial order is easier to follow than a list of changes.",
+        "Look for changes in how features connect, not only in what they are. Here Mill Lane would no longer meet the High Street, which is a change worth its own sentence.",
+        "Do not judge the plan. Words such as 'better', 'attractive' or 'sensible' are opinions; describe only what the plans show."
+      ]
+    },
+    {
+      "id": "t1-map-9",
+      "visualType": "map",
+      "topic": "travel",
+      "title": "A farm converted into a holiday park",
+      "prompt": "The maps below show Brackwater Farm in 1995 and the same site today, after its conversion into a holiday park.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "maps",
+          "title": "Brackwater Farm in 1995 and today",
+          "maps": [
+            {
+              "caption": "1995 (farm)",
+              "spec": {
+                "height": 74,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        8,
+                        0
+                      ],
+                      [
+                        8,
+                        74
+                      ]
+                    ],
+                    "label": "Ferry Lane"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "farmland",
+                    "x": 16,
+                    "y": 5,
+                    "w": 36,
+                    "h": 16,
+                    "label": "Wheat field"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "field",
+                    "x": 58,
+                    "y": 5,
+                    "w": 34,
+                    "h": 16,
+                    "label": "Sheep pasture"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 28,
+                    "y": 24,
+                    "w": 14,
+                    "h": 9,
+                    "label": "Farmhouse"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 48,
+                    "y": 24,
+                    "w": 16,
+                    "h": 9,
+                    "label": "Barn"
+                  },
+                  {
+                    "kind": "path",
+                    "points": [
+                      [
+                        8,
+                        37
+                      ],
+                      [
+                        52,
+                        37
+                      ]
+                    ],
+                    "label": "Farm track"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "farmland",
+                    "x": 16,
+                    "y": 44,
+                    "w": 40,
+                    "h": 22,
+                    "label": "Vegetable field"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "water",
+                    "shape": "ellipse",
+                    "x": 66,
+                    "y": 44,
+                    "w": 18,
+                    "h": 12,
+                    "label": "Pond"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "forest",
+                    "x": 62,
+                    "y": 60,
+                    "w": 30,
+                    "h": 9,
+                    "label": "Woodland"
+                  }
+                ]
+              }
+            },
+            {
+              "caption": "Today (holiday park)",
+              "spec": {
+                "height": 74,
+                "compass": true,
+                "features": [
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        8,
+                        0
+                      ],
+                      [
+                        8,
+                        74
+                      ]
+                    ],
+                    "label": "Ferry Lane"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "residential",
+                    "x": 16,
+                    "y": 5,
+                    "w": 36,
+                    "h": 16,
+                    "label": "Holiday cabins"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "field",
+                    "x": 58,
+                    "y": 5,
+                    "w": 34,
+                    "h": 16,
+                    "label": "Campsite"
+                  },
+                  {
+                    "kind": "point",
+                    "icon": "tent",
+                    "x": 75,
+                    "y": 13
+                  },
+                  {
+                    "kind": "building",
+                    "x": 28,
+                    "y": 24,
+                    "w": 14,
+                    "h": 9,
+                    "label": "Reception and shop"
+                  },
+                  {
+                    "kind": "building",
+                    "x": 48,
+                    "y": 24,
+                    "w": 16,
+                    "h": 9,
+                    "label": "Restaurant"
+                  },
+                  {
+                    "kind": "road",
+                    "points": [
+                      [
+                        8,
+                        37
+                      ],
+                      [
+                        88,
+                        37
+                      ]
+                    ],
+                    "label": "Access road"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "car-park",
+                    "x": 16,
+                    "y": 44,
+                    "w": 18,
+                    "h": 22,
+                    "label": "Car park"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "park",
+                    "x": 38,
+                    "y": 44,
+                    "w": 18,
+                    "h": 22,
+                    "label": "Play area"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "water",
+                    "shape": "ellipse",
+                    "x": 62,
+                    "y": 42,
+                    "w": 26,
+                    "h": 15,
+                    "label": "Fishing lake"
+                  },
+                  {
+                    "kind": "area",
+                    "fill": "forest",
+                    "x": 62,
+                    "y": 60,
+                    "w": 30,
+                    "h": 9,
+                    "label": "Woodland"
+                  },
+                  {
+                    "kind": "path",
+                    "points": [
+                      [
+                        64,
+                        65
+                      ],
+                      [
+                        90,
+                        65
+                      ]
+                    ],
+                    "label": "Nature trail"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Farming has disappeared and the site now offers accommodation and leisure, but the two old buildings have been reused and the woodland has been kept.",
+        "keyFeatures": [
+          "The farm track from Ferry Lane has become a longer access road.",
+          "The farmhouse is now the reception and shop, and the barn is a restaurant.",
+          "North of the road, the wheat field has become holiday cabins and the sheep pasture a campsite.",
+          "South of the road, the vegetable field is now a car park and a play area, and the pond has been enlarged into a fishing lake.",
+          "The woodland remains, with a nature trail through it."
+        ],
+        "grouping": "Paragraph 3 covers the road, the two buildings and the land to the north; paragraph 4 covers the southern half (field, pond, woodland)."
+      },
+      "modelAnswer": "The maps illustrate Brackwater Farm in 1995 and the same site at present, now that it has become a holiday park.\n\nAs a whole, agriculture has disappeared from the site and has given way to tourist accommodation and leisure facilities. Nevertheless, the original buildings have been reused rather than knocked down, and the woodland in the south-east corner has been preserved.\n\nIn 1995, the farm was reached by a track leading east from Ferry Lane, and this has since been extended and upgraded to an access road. The farmhouse and the barn beside it have been converted into a reception and shop and a restaurant respectively. To the north, the wheat field is now covered with holiday cabins, while the sheep pasture has been turned into a campsite.\n\nThe southern half of the site has changed just as much. The former vegetable field has been divided between a car park in the west and a play area in the east, and the pond beyond them has been enlarged to create a fishing lake. The woodland to the south of the lake remains, although a nature trail has been laid through it.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "has given way to tourist accommodation and leisure facilities",
+          "why": "'Give way to' reports one kind of land use being replaced by another and sums up the whole change in the overview."
+        },
+        {
+          "phrase": "have been reused rather than knocked down",
+          "why": "Notes what did not happen, which sharpens the contrast between continuity and change."
+        },
+        {
+          "phrase": "has since been extended and upgraded to an access road",
+          "why": "'Has since been' links the 1995 description to the present, and two participles report a change in length and in type."
+        },
+        {
+          "phrase": "a reception and shop and a restaurant respectively",
+          "why": "'Respectively' matches two buildings to their new uses in order without a second sentence."
+        },
+        {
+          "phrase": "is now covered with holiday cabins",
+          "why": "A simple present with now is a useful alternative to the present perfect passive in a map report."
+        },
+        {
+          "phrase": "has been divided between a car park in the west and a play area in the east",
+          "why": "Reports one area being split in two and locates both new parts in the same clause."
+        },
+        {
+          "phrase": "has been enlarged to create a fishing lake",
+          "why": "Covers a change of size and a change of use together."
+        }
+      ],
+      "tips": [
+        "Check whether old buildings have been demolished or reused. Here the footprints are identical, so 'converted into' is accurate and 'replaced by' would be wrong.",
+        "Changes of size count: the pond is larger and the track is longer. Compare the outlines of features as well as their labels.",
+        "Use location language to keep the reader oriented: 'to the north', 'in the south-east corner', 'beyond them', 'to the south of the lake'.",
+        "Report the past and the present in the right tenses: past simple for 1995 ('the farm was reached by a track') and present perfect for the changes since then."
+      ]
+    }
+  ]
+}

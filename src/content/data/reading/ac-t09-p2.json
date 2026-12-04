@@ -1,0 +1,272 @@
+{
+  "kind": "reading",
+  "id": "ac-t09-p2",
+  "module": "academic",
+  "test": 9,
+  "part": 2,
+  "title": "A Short-Sighted Generation",
+  "blurb": "Far more children now need glasses to see the board than their grandparents did. Researchers are asking why, and what can be done.",
+  "topic": "health",
+  "difficulty": 2,
+  "texts": [
+    {
+      "title": "A Short-Sighted Generation",
+      "paragraphs": [
+        {
+          "label": "A",
+          "text": "Two or three generations ago, short-sightedness was a minor nuisance that affected a minority of young people. It has since become one of the most common health conditions on the planet. In several cities in East Asia, between eight and nine in every ten students now leave school unable to see clearly at a distance without glasses, and although rates in Europe and North America are lower, they too have climbed steadily. One widely quoted projection suggests that by the middle of this century around half of the world's population could be affected. Some medical researchers now describe the trend in language usually reserved for infectious disease: as an epidemic."
+        },
+        {
+          "label": "B",
+          "text": "The condition, known to doctors as myopia, is largely a matter of shape. In a normal eye, light from a distant object is focused precisely on the retina, the layer of light-sensitive cells at the back of the eye. In a myopic eye, the eyeball has grown too long from front to back, so the light comes to a focus slightly in front of the retina, and distant objects look blurred while nearby ones stay sharp. Myopia typically appears in childhood and gets progressively worse until the eye stops growing, often in the late teens or early twenties. As a rule, the younger a child is when it begins, the more severe it eventually becomes."
+        },
+        {
+          "label": "C",
+          "text": "The consequences can go well beyond the inconvenience of wearing glasses. Spectacles and contact lenses correct the blur, but they do nothing to change the length of the eye. In severe cases, the stretching of the eyeball thins the retina and the tissues around it, raising the risk of retinal detachment, glaucoma and a form of degeneration that destroys central vision. These complications usually appear decades after the myopia itself, which means that today's short-sighted children may face serious sight loss in old age. Unlike blurred distance vision, much of this damage cannot be put right."
+        },
+        {
+          "label": "D",
+          "text": "Myopia does run in families: a child with two short-sighted parents is considerably more likely to develop it than a child with none. Yet the human gene pool cannot change in a few decades, so heredity alone cannot account for so rapid a rise. Dr Priya Nair, an epidemiologist in Singapore, points out that children who share the same ethnic background can show strikingly different rates depending on where they are brought up. 'Genes decide who is vulnerable,' she says, 'but it is the way children now live that decides who actually becomes short-sighted.'"
+        },
+        {
+          "label": "E",
+          "text": "For well over a century, the obvious suspect was close work. Scholars, it was often observed, seemed especially prone to poor distance vision, and generations of children were warned that reading in dim light would ruin their eyes. The modern version of the theory blames smartphones and tablets. However, when researchers have measured how much time children actually spend on close work, the connection has turned out to be weaker and less consistent than expected. Professor Jonas Becker, a vision scientist in Germany, suspects that close work may matter less in itself than as a sign of something else. 'A child bent over a book or a screen,' he notes, 'is almost always a child indoors.'"
+        },
+        {
+          "label": "F",
+          "text": "That observation points to what is now the leading explanation. Study after study has found that children who spend more time outdoors are less likely to become short-sighted, and it seems to make little difference whether they are playing sport or simply sitting in a park. What matters, it appears, is light. Even on an overcast day, the light outdoors is many times brighter than in a well-lit classroom. Dr Amara Osei, a researcher in Ghana who studies how the retina responds to light, explains that bright light seems to trigger the release of dopamine, a chemical messenger in the retina that slows the growth of the eye. School trials in which children were given an extra lesson outdoors each day have reported fewer new cases than in comparison schools."
+        },
+        {
+          "label": "G",
+          "text": "For children who are already short-sighted, several treatments can slow the condition's progress. Eye drops containing a low dose of atropine, a drug traditionally used at higher strength to widen the pupil, have been shown to reduce the rate at which myopia worsens. Specially designed spectacle lenses and soft contact lenses, which alter how light falls on the outer parts of the retina, have a similar effect, as do rigid lenses worn overnight to reshape the front of the eye. None of these methods reverses existing myopia, however, and few are available everywhere. Dr Sofia Marquez, an optometrist in Chile, worries that many parents have never heard of them. 'When a child is given ordinary glasses and can see the board again,' she says, 'the family naturally assumes the matter is settled.'"
+        },
+        {
+          "label": "H",
+          "text": "How far societies should go in response is still argued over. Some education authorities have lengthened outdoor breaks or experimented with classrooms that admit more daylight. Dr Lars Holm, a public health researcher in Denmark, believes such measures should become standard. In his view, myopia should be handled in the same way as tooth decay, through routine checks and prevention in schools, rather than left to individual parents to notice and treat. Others are more cautious, pointing out that school timetables are already crowded and that the long-term benefits of the newer treatments have yet to be established. What is no longer in doubt is that the way children spend their days is shaping the way they will see the world."
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "g1",
+      "type": "matching-headings",
+      "instructions": "The passage has eight paragraphs, A-H. Choose the correct heading for paragraphs B-G from the list of headings below.",
+      "optionsTitle": "List of Headings",
+      "options": [
+        {
+          "key": "i",
+          "text": "Hidden dangers that emerge many years later"
+        },
+        {
+          "key": "ii",
+          "text": "Screens identified as the main cause"
+        },
+        {
+          "key": "iii",
+          "text": "Why inheritance cannot explain the whole trend"
+        },
+        {
+          "key": "iv",
+          "text": "What goes wrong inside the eye"
+        },
+        {
+          "key": "v",
+          "text": "Ways of holding back a condition that is already present"
+        },
+        {
+          "key": "vi",
+          "text": "Why some children recover without any treatment"
+        },
+        {
+          "key": "vii",
+          "text": "An old suspect loses some of its credibility"
+        },
+        {
+          "key": "viii",
+          "text": "A treatment that restores normal vision"
+        },
+        {
+          "key": "ix",
+          "text": "The protective effect of time spent in daylight"
+        }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "prompt": "Paragraph B",
+          "answer": [
+            "iv"
+          ],
+          "explanation": "Paragraph B explains the mechanism of myopia: the eyeball grows 'too long from front to back', so light focuses in front of the retina. This matches 'What goes wrong inside the eye'. Heading vi is a trap: the paragraph says myopia gets worse until the eye stops growing, not that children recover.",
+          "evidence": "In a myopic eye, the eyeball has grown too long from front to back, so the light comes to a focus slightly in front of the retina"
+        },
+        {
+          "n": 2,
+          "prompt": "Paragraph C",
+          "answer": [
+            "i"
+          ],
+          "explanation": "Paragraph C describes retinal detachment, glaucoma and degeneration, complications that 'usually appear decades after the myopia itself'. 'Emerge many years later' paraphrases this. Glasses are mentioned only to show that they do not prevent these dangers.",
+          "evidence": "These complications usually appear decades after the myopia itself"
+        },
+        {
+          "n": 3,
+          "prompt": "Paragraph D",
+          "answer": [
+            "iii"
+          ],
+          "explanation": "Paragraph D accepts that myopia runs in families but argues that 'heredity alone cannot account for so rapid a rise'. 'Inheritance' paraphrases 'heredity', and 'the whole trend' refers to the rapid rise. Dr Nair's comment supports the same main idea.",
+          "evidence": "Yet the human gene pool cannot change in a few decades, so heredity alone cannot account for so rapid a rise."
+        },
+        {
+          "n": 4,
+          "prompt": "Paragraph E",
+          "answer": [
+            "vii"
+          ],
+          "explanation": "Paragraph E describes close work, 'the obvious suspect' for over a century, and then reports that its link with myopia is 'weaker and less consistent than expected'. That is an old suspect losing credibility. Heading ii is a trap: smartphones are mentioned, but the paragraph does not say they are the main cause.",
+          "evidence": "the connection has turned out to be weaker and less consistent than expected"
+        },
+        {
+          "n": 5,
+          "prompt": "Paragraph F",
+          "answer": [
+            "ix"
+          ],
+          "explanation": "Paragraph F reports that children who spend more time outdoors 'are less likely to become short-sighted' and that bright light seems to be the reason. This matches 'the protective effect of time spent in daylight'.",
+          "evidence": "children who spend more time outdoors are less likely to become short-sighted"
+        },
+        {
+          "n": 6,
+          "prompt": "Paragraph G",
+          "answer": [
+            "v"
+          ],
+          "explanation": "Paragraph G is about treatments for 'children who are already short-sighted' that 'slow the condition's progress'. 'Holding back' paraphrases 'slow'. Heading viii is a trap: the paragraph states that 'None of these methods reverses existing myopia'.",
+          "evidence": "For children who are already short-sighted, several treatments can slow the condition's progress."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "matching-features",
+      "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A-E.",
+      "optionsTitle": "List of People",
+      "options": [
+        {
+          "key": "A",
+          "text": "Priya Nair"
+        },
+        {
+          "key": "B",
+          "text": "Jonas Becker"
+        },
+        {
+          "key": "C",
+          "text": "Amara Osei"
+        },
+        {
+          "key": "D",
+          "text": "Sofia Marquez"
+        },
+        {
+          "key": "E",
+          "text": "Lars Holm"
+        }
+      ],
+      "items": [
+        {
+          "n": 7,
+          "prompt": "A simple fix for one symptom can stop families from looking for further help.",
+          "answer": [
+            "D"
+          ],
+          "explanation": "Dr Marquez worries that parents have not heard of the treatments that slow myopia, because once ordinary glasses let a child 'see the board again', the family 'assumes the matter is settled'. The glasses are the 'simple fix for one symptom' (blur), and assuming the matter is settled means they look no further. Dr Holm also mentions parents, but his point is about who should organise prevention.",
+          "evidence": "'When a child is given ordinary glasses and can see the board again,' she says, 'the family naturally assumes the matter is settled.'"
+        },
+        {
+          "n": 8,
+          "prompt": "Children of the same origin can be affected very differently according to their surroundings.",
+          "answer": [
+            "A"
+          ],
+          "explanation": "Dr Nair points out that children 'who share the same ethnic background can show strikingly different rates depending on where they are brought up'. 'The same origin' paraphrases 'the same ethnic background', and 'according to their surroundings' paraphrases 'depending on where they are brought up'. Professor Becker also talks about surroundings (being indoors), but he does not compare children of the same background.",
+          "evidence": "children who share the same ethnic background can show strikingly different rates depending on where they are brought up"
+        },
+        {
+          "n": 9,
+          "prompt": "Close work may be linked with myopia mainly because of where it usually takes place.",
+          "answer": [
+            "B"
+          ],
+          "explanation": "Professor Becker suspects close work matters 'less in itself than as a sign of something else', because a child reading or using a screen 'is almost always a child indoors'. 'Where it usually takes place' refers to being indoors. Dr Osei explains why outdoor light helps, but she says nothing about close work.",
+          "evidence": "close work may matter less in itself than as a sign of something else"
+        },
+        {
+          "n": 10,
+          "prompt": "The way children's teeth are looked after could serve as a model for tackling myopia.",
+          "answer": [
+            "E"
+          ],
+          "explanation": "Dr Holm says myopia 'should be handled in the same way as tooth decay', with routine checks and prevention in schools. Recognising that tooth decay is about how children's teeth are looked after leads to E. No other person compares myopia with another health problem.",
+          "evidence": "In his view, myopia should be handled in the same way as tooth decay, through routine checks and prevention in schools"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "sentence-completion",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+        {
+          "n": 11,
+          "prompt": "Short sight generally gets worse until the eye has finished ____, which often happens between the late teens and the early twenties.",
+          "answer": [
+            "growing"
+          ],
+          "explanation": "Paragraph B says myopia 'gets progressively worse until the eye stops growing, often in the late teens or early twenties'. 'Gets worse' paraphrases 'gets progressively worse', and 'has finished growing' paraphrases 'stops growing'. 'Childhood' is when myopia begins, not when it stops worsening.",
+          "evidence": "gets progressively worse until the eye stops growing, often in the late teens or early twenties"
+        },
+        {
+          "n": 12,
+          "prompt": "Even when the sky is cloudy, outdoor light is far brighter than the light in a ____.",
+          "answer": [
+            "well-lit classroom",
+            "classroom"
+          ],
+          "explanation": "Paragraph F says that 'Even on an overcast day, the light outdoors is many times brighter than in a well-lit classroom'. 'Cloudy' paraphrases 'overcast', and 'far brighter' paraphrases 'many times brighter'. Both 'well-lit classroom' and 'classroom' are accepted.",
+          "evidence": "Even on an overcast day, the light outdoors is many times brighter than in a well-lit classroom."
+        },
+        {
+          "n": 13,
+          "prompt": "A weak form of the drug ____, given as eye drops, can slow down the worsening of myopia.",
+          "answer": [
+            "atropine"
+          ],
+          "explanation": "Paragraph G says that 'Eye drops containing a low dose of atropine' reduce 'the rate at which myopia worsens'. 'A weak form' paraphrases 'a low dose'. 'Dopamine' is a trap: it is a chemical messenger in the eye, not a drug given as eye drops.",
+          "evidence": "Eye drops containing a low dose of atropine, a drug traditionally used at higher strength to widen the pupil, have been shown to reduce the rate at which myopia worsens."
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "glaucoma",
+      "meaning": "an eye disease that damages the nerve connecting the eye to the brain and can lead to blindness"
+    },
+    {
+      "term": "retinal detachment",
+      "meaning": "a serious condition in which the light-sensitive layer at the back of the eye pulls away from the tissue that supports it"
+    },
+    {
+      "term": "epidemiologist",
+      "meaning": "a scientist who studies how often diseases occur in different groups of people and why"
+    },
+    {
+      "term": "optometrist",
+      "meaning": "a health professional who tests eyesight and prescribes glasses or contact lenses"
+    }
+  ]
+}

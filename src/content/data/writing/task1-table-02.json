@@ -1,0 +1,328 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-table-02",
+  "items": [
+    {
+      "id": "t1-table-7",
+      "visualType": "table",
+      "topic": "housing",
+      "title": "Renting a home in five cities",
+      "prompt": "The table below gives information about rented housing in five cities in 2024: the percentage of households that rented their home, the average monthly rent, the average floor area of a rented flat and the share of household income spent on rent.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "Rented housing in five cities, 2024",
+          "columns": [
+            "City",
+            "Households renting (%)",
+            "Average monthly rent ($)",
+            "Average floor area (m²)",
+            "Rent as share of income (%)"
+          ],
+          "rows": [
+            [
+              "City A",
+              62,
+              1840,
+              58,
+              38
+            ],
+            [
+              "City B",
+              48,
+              1310,
+              71,
+              29
+            ],
+            [
+              "City C",
+              35,
+              960,
+              84,
+              24
+            ],
+            [
+              "City D",
+              57,
+              1520,
+              52,
+              41
+            ],
+            [
+              "City E",
+              29,
+              720,
+              90,
+              21
+            ]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Renting is most common where it is most expensive, and those cities also have the smallest flats. City A has the highest rent, City E the lowest rent and the largest flats, and City D the heaviest burden on income.",
+        "keyFeatures": [
+          "City A: 62% renting, $1,840 a month, 58 m², 38% of income.",
+          "City D: 57% renting, $1,520, the smallest flats (52 m²) and the highest share of income (41%).",
+          "City E: 29% renting, $720 (less than half City A's rent), 90 m², 21% of income.",
+          "City C: 35%, $960, 84 m², 24%; City B sits between the two groups on every measure."
+        ],
+        "grouping": "Group the cities rather than the columns: the two expensive, high-renting cities (A and D) in one paragraph, the two cheap, low-renting cities (C and E) and the middle city (B) in the other."
+      },
+      "modelAnswer": "The table compares the rental housing market in five cities in 2024 in terms of how common renting was, how much it cost and how much space tenants had.\n\nOverall, renting was most widespread where it was most expensive, and tenants in those places had the least room. City A was the costliest of the five and City E the cheapest, with the largest homes, although housing costs took the biggest bite out of income in City D.\n\nSome 62% of households in City A were tenants, paying an average of $1,840 monthly for only 58 m². City D was broadly similar: 57% lived in rented accommodation, at $1,520 for the smallest flats anywhere (52 m²). Yet rent there took 41% of income, slightly more than in A (38%).\n\nBy contrast, just 29% rented in City E, where a typical charge of $720 was less than half that in City A and secured 90 m² of space. Of the remaining two, C showed a comparable picture, with 35% leasing homes for $960 and enjoying 84 m². Finally, B fell between the two groups on every measure: 48% were renting, devoting 29% of their earnings to rent.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "how common renting was, how much it cost and how much space tenants had",
+          "why": "Paraphrases four column headings as three short clauses instead of listing them word for word."
+        },
+        {
+          "phrase": "renting was most widespread where it was most expensive",
+          "why": "The overview links two columns to reveal a pattern, which is what a strong table report should do."
+        },
+        {
+          "phrase": "took the biggest bite out of income",
+          "why": "A natural, precise idiom for the highest share of income, used to avoid repeating 'percentage'."
+        },
+        {
+          "phrase": "City D was broadly similar",
+          "why": "Grouping cities that behave alike keeps the report organised and stops it becoming a list."
+        },
+        {
+          "phrase": "Yet rent there took 41% of income",
+          "why": "'Yet' flags a surprising detail: City D's rent is lower than City A's, but its share of income is higher."
+        },
+        {
+          "phrase": "less than half that in City A",
+          "why": "Compares two values ($720 and $1,840) in words, which is more meaningful than quoting both on their own."
+        },
+        {
+          "phrase": "fell between the two groups on every measure",
+          "why": "One sentence deals with the middle case, so there is no need to repeat all four of its figures."
+        }
+      ],
+      "tips": [
+        "A table with many columns rewards grouping by rows: find the cities that behave alike and describe them together.",
+        "Your overview should connect columns (high rent goes with more renting and smaller flats), not just name the highest value in each.",
+        "You do not have to quote every cell. Choose the figures that support your groups and summarise the middle case in a phrase.",
+        "Look for the exception that breaks the pattern (City D's income share) and point it out with a contrast word such as 'yet' or 'however'."
+      ]
+    },
+    {
+      "id": "t1-table-8",
+      "visualType": "table",
+      "topic": "transport",
+      "title": "Journeys on public transport in one city",
+      "prompt": "The table below shows the number of passenger journeys made on five types of public transport in one city in 2004, 2014 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "Passenger journeys on public transport in one city (millions)",
+          "columns": [
+            "Type of transport",
+            "2004",
+            "2014",
+            "2024"
+          ],
+          "rows": [
+            [
+              "Bus",
+              212,
+              184,
+              151
+            ],
+            [
+              "Metro",
+              96,
+              148,
+              205
+            ],
+            [
+              "Suburban rail",
+              61,
+              70,
+              74
+            ],
+            [
+              "Tram",
+              "Not yet open",
+              22,
+              47
+            ],
+            [
+              "Ferry",
+              5.2,
+              4.1,
+              3.6
+            ],
+            [
+              "Total",
+              374.2,
+              428.1,
+              480.6
+            ]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Total use of public transport grows steadily. The metro overtakes the bus as the busiest service, the new tram becomes a significant part of the network, and the ferry declines.",
+        "keyFeatures": [
+          "Total: 374.2 million, 428.1 million, 480.6 million.",
+          "Metro: 96 million to 205 million (more than doubled, up 109 million).",
+          "Bus: 212 million to 151 million (down 61 million); more than twice the metro's figure in 2004, overtaken by 2024.",
+          "Tram: not open in 2004, 22 million in 2014, 47 million in 2024 (more than doubled).",
+          "Suburban rail 61 to 74 million; ferry 5.2 to 3.6 million."
+        ],
+        "grouping": "First detail paragraph: the total and the two biggest services (metro and bus), whose positions swap. Second: the three smaller services."
+      },
+      "modelAnswer": "The table gives the number of passenger journeys, in millions, made on five forms of public transport in one city in 2004, 2014 and 2024.\n\nOverall, public transport use grew steadily. The metro replaced the bus as the most heavily used service, and the tram, which did not exist in 2004, became a significant part of the network, while ferry travel declined.\n\nTotal journeys rose from 374.2 million in 2004 to 428.1 million a decade later and reached 480.6 million in 2024. Much of this growth came from the metro, whose passenger numbers more than doubled from 96 million to 205 million, an increase of 109 million. Meanwhile, bus journeys fell from 212 million to 151 million, so the bus, which had carried more than twice as many passengers as the metro in 2004, had been clearly overtaken by the end of the period.\n\nThe tram, not yet open at the start, carried 22 million passengers in 2014 and over twice that number, 47 million, ten years later. Suburban rail grew more modestly, from 61 million to 74 million, whereas the ferry, always the least used service, slipped from 5.2 million to 3.6 million.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "in millions",
+          "why": "States the unit once in the introduction so that every later figure is clear."
+        },
+        {
+          "phrase": "The metro replaced the bus as the most heavily used service",
+          "why": "The overview reports the change in first place, the single most important feature of the table."
+        },
+        {
+          "phrase": "which did not exist in 2004",
+          "why": "Explains the 'Not yet open' cell in natural words instead of treating it as a zero."
+        },
+        {
+          "phrase": "Much of this growth came from the metro",
+          "why": "Links the total to its biggest contributor, so the paragraph moves logically from the whole to a part."
+        },
+        {
+          "phrase": "an increase of 109 million",
+          "why": "A difference between two values in the same row gives the size of the change, not just its direction."
+        },
+        {
+          "phrase": "had been clearly overtaken by the end of the period",
+          "why": "The past perfect places the overtaking before the final point in time."
+        },
+        {
+          "phrase": "always the least used service",
+          "why": "A short relative phrase gives the ferry's rank across all three years without extra figures."
+        }
+      ],
+      "tips": [
+        "If a table has a total row, use it early in the report: it gives the general trend for your overview and first detail paragraph.",
+        "When two categories swap places, say so in the overview and give the figures in the body.",
+        "A cell such as 'Not yet open' is information. Describe it in words; do not report it as 0.",
+        "Keep the unit consistent: if the table is in millions, write '205 million' every time, never just '205'."
+      ]
+    },
+    {
+      "id": "t1-table-9",
+      "visualType": "table",
+      "topic": "communication",
+      "title": "Letters, parcels and post offices in one country",
+      "prompt": "The table below shows the number of letters and parcels delivered by the national postal service of one country and the number of post offices it operated, every five years from 1995 to 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "table",
+          "title": "National postal service: deliveries and post offices, 1995-2025",
+          "columns": [
+            "Year",
+            "Letters delivered (millions)",
+            "Parcels delivered (millions)",
+            "Post offices"
+          ],
+          "rows": [
+            [
+              "1995",
+              1960,
+              62,
+              2450
+            ],
+            [
+              "2000",
+              2040,
+              68,
+              2410
+            ],
+            [
+              "2005",
+              1890,
+              79,
+              2280
+            ],
+            [
+              "2010",
+              1610,
+              96,
+              2050
+            ],
+            [
+              "2015",
+              1240,
+              138,
+              1820
+            ],
+            [
+              "2020",
+              780,
+              230,
+              1530
+            ],
+            [
+              "2025",
+              620,
+              264,
+              1470
+            ]
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Letters fall dramatically after peaking in 2000, parcels more than quadruple, and the number of post offices goes down in every period.",
+        "keyFeatures": [
+          "Letters: 1,960 million (1995), peak of 2,040 million (2000), then 1,610 million (2010), 780 million (2020) and 620 million (2025), less than a third of the peak.",
+          "The fall in letters speeds up until 2020, then slows.",
+          "Parcels: 62 million (1995), 96 million (2010), 138 million (2015), 230 million (2020), 264 million (2025).",
+          "Post offices: 2,450 to 1,470, a reduction of about two-fifths, falling in every five-year period."
+        ],
+        "grouping": "One detail paragraph for letters, one for parcels; the post offices fit at the end of the second, linked with 'meanwhile'."
+      },
+      "modelAnswer": "The table provides data on a national postal service between 1995 and 2025, showing at five-year intervals how many letters and parcels it delivered and how many post offices it ran.\n\nOverall, the service changed from one dominated by letters to one in which parcels played a far bigger part. Letter deliveries fell dramatically after 2000, parcel deliveries rose more than fourfold, and the network of post offices contracted steadily.\n\nLetter volumes edged up from 1,960 million in 1995 to a peak of 2,040 million in 2000. From then on they declined at an increasing rate, reaching 1,610 million in 2010 and only 780 million in 2020. The fall slowed in the final five years, but by 2025 only 620 million were delivered, less than a third of the peak figure.\n\nParcels followed the reverse path. Only 62 million were handled in 1995, and growth was gradual until 2010, when the figure stood at 96 million. It then accelerated, to 138 million in 2015 and 230 million in 2020, before ending at 264 million. Meanwhile, the number of post offices went down in every five-year period, from 2,450 in 1995 to 1,470 in 2025, a reduction of about two-fifths.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "at five-year intervals",
+          "why": "Tells the reader how often the data was recorded, which matters when describing the speed of a change."
+        },
+        {
+          "phrase": "changed from one dominated by letters to one in which parcels played a far bigger part",
+          "why": "The overview sums up the whole table as a shift between two categories, without any figures."
+        },
+        {
+          "phrase": "to a peak of 2,040 million in 2000",
+          "why": "Naming the peak explains why the decline is measured from 2000, not from the first year."
+        },
+        {
+          "phrase": "declined at an increasing rate",
+          "why": "Describes the speed of the change as well as its direction: the falls grow larger in each period up to 2020."
+        },
+        {
+          "phrase": "less than a third of the peak figure",
+          "why": "Turns 620 against 2,040 into a fraction that shows the scale of the decline."
+        },
+        {
+          "phrase": "Parcels followed the reverse path",
+          "why": "A four-word topic sentence that sets up the contrast for the whole paragraph."
+        },
+        {
+          "phrase": "a reduction of about two-fifths",
+          "why": "A fraction gives the size of the fall in post offices without introducing a new figure that is not in the table."
+        }
+      ],
+      "tips": [
+        "When the rows are years, the table works like a line graph: describe the direction, the speed and any peak of each column.",
+        "Do not report every year. Pick the start, the end, the peak and the points where the pace changes.",
+        "Keep the units from the column headings: '620 million letters', not '620 letters'.",
+        "A third column that moves in the same direction as another can be added at the end of a paragraph with 'meanwhile' or 'at the same time'."
+      ]
+    }
+  ]
+}

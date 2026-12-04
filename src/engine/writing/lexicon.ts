@@ -174,7 +174,7 @@ export const ED_ADJECTIVES = new Set(
 
 /** Task 1 overview signals. */
 export const OVERVIEW_SIGNALS =
-  /\b(?:overall|in general|generally speaking|broadly speaking|in broad terms|on the whole|(?:taken|seen|looked at|viewed) as a whole|at first glance|it is (?:clear|evident|noticeable|apparent|striking) (?:that|from)|it can be seen that|the (?:most |main |key |clearest )?(?:striking|notable|noticeable|significant|obvious|important|key|main|clear|overall) (?:feature|point|trend|change|difference|pattern|development|contrast)s?|in summary|to summari[sz]e|in brief|what stands out)\b/i;
+  /^\s*(?:as a whole|broadly),|\b(?:overall|in general|generally speaking|broadly speaking|in broad terms|on the whole|(?:taken|seen|looked at|viewed) as a whole|at first glance|it is (?:clear|evident|noticeable|apparent|striking) (?:that|from)|it can be seen that|the (?:most |main |key |clearest )?(?:striking|notable|noticeable|significant|obvious|important|key|main|clear|overall) (?:feature|point|trend|change|difference|pattern|development|contrast)s?|in summary|to summari[sz]e|in brief|what stands out)\b/i;
 
 /** Task 2 position signals. */
 export const POSITION_SIGNALS =
@@ -201,7 +201,7 @@ export const PLAIN_WORDS: readonly string[] = ['very', 'really', 'big', 'good', 
 export const OPINION_PROMPT = /\b(?:agree or disagree|your (?:own )?opinion|your view|do you think|positive or negative|outweigh|which do you (?:prefer|think)|is this a (?:good|positive|negative)|to what extent)\b/i;
 
 export const PURPOSE_SIGNALS =
-  /\b(?:i am writing|i['’]m writing|i write to|i would (?:very much |really |also )?like to|i['’]d (?:very much |really |also )?(?:like|love) to|i wanted to|i want to|i wish to|i am (?:contacting|getting in touch)|i['’]m getting in touch|i regret to (?:inform|tell|say)|i am (?:pleased|delighted|sorry) to|just to let you know|i thought i['’]d|the reason (?:i am|i['’]m) writing|i must|thank(?:s| you)(?: so much| very much| again)? for|could you|would you (?:be able|mind|like)|i was wondering|why don['’]t you|do you fancy|how would you like|come (?:and|to) (?:stay|visit|spend|see)|guess what|i['’]ve got (?:some )?(?:news|a favour)|i have (?:some )?(?:news|a favour))\b/i;
+  /\b(?:i am writing|i['’]m writing|i write to|i would (?:very much |really |also )?like to|i['’]d (?:very much |really |also )?(?:like|love) to|i wanted to|i want to|i wish to|i am (?:contacting|getting in touch)|i['’]m getting in touch|i regret to (?:inform|tell|say)|i am (?:very |so |really |truly )?(?:pleased|delighted|sorry) to|i hope you (?:don['’]t|do not|won['’]t|will not) mind (?:me|my) writing|just to let you know|i thought i(?:['’]d| would)|the reason (?:i am|i['’]m) writing|i must|thank(?:s| you)(?: so much| very much| again)? for|could you|would you (?:be able|mind|like)|i was wondering|why don['’]t you|do you fancy|how would you like|come (?:and|to) (?:stay|visit|spend|see)|guess what|i['’]ve got (?:some )?(?:news|a favour)|i have (?:some )?(?:news|a favour))\b/i;
 
 /**
  * A letter to a friend often gives its reason as congratulations, an apology, thanks, news, a plan or a favour

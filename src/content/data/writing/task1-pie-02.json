@@ -1,0 +1,422 @@
+{
+  "kind": "writing-task1",
+  "id": "task1-pie-02",
+  "items": [
+    {
+      "id": "t1-pie-7",
+      "visualType": "pie",
+      "topic": "media",
+      "title": "Where younger and older adults get their news",
+      "prompt": "The pie charts below show the main source of news for adults aged 18-34 and for adults aged 55 and over in one country in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "Main source of news by age group, 2024",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "Aged 18-34",
+              "slices": [
+                {
+                  "label": "Social media",
+                  "value": 41
+                },
+                {
+                  "label": "News websites and apps",
+                  "value": 23
+                },
+                {
+                  "label": "Television",
+                  "value": 14
+                },
+                {
+                  "label": "Podcasts and online video",
+                  "value": 12
+                },
+                {
+                  "label": "Radio",
+                  "value": 4
+                },
+                {
+                  "label": "Friends and family",
+                  "value": 4
+                },
+                {
+                  "label": "Printed newspapers",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "title": "Aged 55 and over",
+              "slices": [
+                {
+                  "label": "Television",
+                  "value": 46
+                },
+                {
+                  "label": "Printed newspapers",
+                  "value": 17
+                },
+                {
+                  "label": "News websites and apps",
+                  "value": 15
+                },
+                {
+                  "label": "Radio",
+                  "value": 13
+                },
+                {
+                  "label": "Social media",
+                  "value": 6
+                },
+                {
+                  "label": "Friends and family",
+                  "value": 2
+                },
+                {
+                  "label": "Podcasts and online video",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "The two age groups rely on almost opposite sources: online media dominate for the younger adults and television dominates for the older ones. Friends and family are a minor source for both.",
+        "keyFeatures": [
+          "18-34: social media 41% and news websites and apps 23%, together 64%, nearly two-thirds; podcasts and online video add 12%.",
+          "18-34: television only 14%; radio 4% and printed newspapers 2%.",
+          "55+: television 46%, almost half; printed newspapers 17% and radio 13%.",
+          "55+: news websites and apps 15%, social media 6%, podcasts and online video 1%.",
+          "Friends and family: 4% of younger and 2% of older adults."
+        ],
+        "grouping": "One detail paragraph per age group. Start each with that group's leading source, then contrast it with the sources that matter most to the other group."
+      },
+      "modelAnswer": "The pie charts compare where adults aged 18-34 and those aged 55 and over obtained most of their news in one country in 2024.\n\nOverall, the groups relied on almost opposite sources. Younger adults turned mainly to online media, with social media the most popular choice, whereas older adults depended heavily on television, print and radio. Friends and family were a minor source for both.\n\nAmong 18- to 34-year-olds, social media was the main source for 41% and news websites and apps for another 23%, so together these two online sources were the main choice of nearly two-thirds (64%). Podcasts and online video added a further 12%. Television, by contrast, was named by only 14%, and radio and printed newspapers by just 4% and 2% respectively.\n\nFor people aged 55 and over, the picture was reversed. Almost half (46%) relied mainly on television, followed by printed newspapers (17%) and radio (13%). News websites and apps were the main source for 15%, but social media was chosen by only 6%, less than a sixth of the younger figure, and podcasts and online video by a mere 1%. Friends and family were mentioned by 4% of younger and 2% of older adults.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "obtained most of their news",
+          "why": "Paraphrases 'main source of news' with a verb phrase instead of repeating the noun phrase from the task."
+        },
+        {
+          "phrase": "the groups relied on almost opposite sources",
+          "why": "The overview states the big contrast in a few words and leaves every percentage for the detail paragraphs."
+        },
+        {
+          "phrase": "together these two online sources were the main choice of nearly two-thirds (64%)",
+          "why": "Adding two related slices (41% and 23%) turns two separate facts into one clear finding, and naming exactly which sources are added keeps the claim accurate."
+        },
+        {
+          "phrase": "by just 4% and 2% respectively",
+          "why": "'Respectively' pairs two figures with two categories neatly, so small slices can be covered in a single clause."
+        },
+        {
+          "phrase": "the picture was reversed",
+          "why": "A short linking sentence signals that the second paragraph mirrors the first, which makes the comparison easy to follow."
+        },
+        {
+          "phrase": "less than a sixth of the younger figure",
+          "why": "Compares the same slice across the two charts (6% against 41%) instead of reporting it in isolation."
+        },
+        {
+          "phrase": "a mere 1%",
+          "why": "'A mere' signals how small a figure is without adding any opinion about it."
+        }
+      ],
+      "tips": [
+        "When two pies show two groups rather than two years, write about differences, not changes: 'older adults relied on', not 'news habits fell'.",
+        "Give each group its own detail paragraph when the groups behave in opposite ways, and point back to the other group with phrases such as 'by contrast' and 'the picture was reversed'.",
+        "Do not cover every slice in the same detail. Group the tiny slices (4%, 2%, 1%) into one quick sentence.",
+        "A pie shows what share of each group chose a source, not how many people did. Do not claim that more older adults watched television in total."
+      ]
+    },
+    {
+      "id": "t1-pie-8",
+      "visualType": "pie",
+      "topic": "language",
+      "title": "Foreign languages studied by secondary pupils",
+      "prompt": "The pie charts below show the main foreign language studied by secondary school pupils in one country in 2000, 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "Main foreign language studied by secondary pupils, 2000, 2010 and 2020",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "2000",
+              "slices": [
+                {
+                  "label": "French",
+                  "value": 44
+                },
+                {
+                  "label": "German",
+                  "value": 27
+                },
+                {
+                  "label": "Spanish",
+                  "value": 18
+                },
+                {
+                  "label": "Mandarin Chinese",
+                  "value": 2
+                },
+                {
+                  "label": "Arabic",
+                  "value": 1
+                },
+                {
+                  "label": "Other",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "title": "2010",
+              "slices": [
+                {
+                  "label": "French",
+                  "value": 35
+                },
+                {
+                  "label": "German",
+                  "value": 19
+                },
+                {
+                  "label": "Spanish",
+                  "value": 29
+                },
+                {
+                  "label": "Mandarin Chinese",
+                  "value": 6
+                },
+                {
+                  "label": "Arabic",
+                  "value": 3
+                },
+                {
+                  "label": "Other",
+                  "value": 8
+                }
+              ]
+            },
+            {
+              "title": "2020",
+              "slices": [
+                {
+                  "label": "French",
+                  "value": 26
+                },
+                {
+                  "label": "German",
+                  "value": 11
+                },
+                {
+                  "label": "Spanish",
+                  "value": 37
+                },
+                {
+                  "label": "Mandarin Chinese",
+                  "value": 14
+                },
+                {
+                  "label": "Arabic",
+                  "value": 5
+                },
+                {
+                  "label": "Other",
+                  "value": 7
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "French and German, the leading languages in 2000, both decline steadily, while Spanish rises to first place by 2020. Mandarin Chinese grows fastest in relative terms, from a very small base.",
+        "keyFeatures": [
+          "French: 44%, 35%, 26%; German: 27%, 19%, 11% (less than half its 2000 share). Together 71% in 2000.",
+          "Spanish: 18%, 29%, 37%, overtaking French to become the most studied language by 2020.",
+          "Mandarin Chinese: 2%, 6%, 14%, a sevenfold increase.",
+          "Arabic: 1% to 5%; Other: 8%, 8%, 7% (stable)."
+        ],
+        "grouping": "Three pies over time: follow each language across the three years instead of describing one pie after another. Put the three big European languages in one paragraph and the smaller languages in the other."
+      },
+      "modelAnswer": "The pie charts show which foreign language secondary school pupils in one country studied as their main option in 2000, 2010 and 2020.\n\nThe most noticeable change is the decline of French and German, the two leading languages at the start of the period, alongside the rise of Spanish, which had become the most widely studied language by 2020. Mandarin Chinese, although still a minority choice, grew the most in relative terms.\n\nIn 2000, French was studied by 44% of pupils and German by 27%, together accounting for 71%. Both then lost ground steadily: French fell to 35% in 2010 and 26% in 2020, while German shrank to 19% and then to just 11%, less than half its original share. Spanish moved in the opposite direction, climbing from 18% to 29% and finally to 37%, which put it ahead of French in the last year.\n\nAmong the smaller languages, Mandarin Chinese showed the most rapid relative growth, from only 2% to 6% and then 14%, a sevenfold increase. Arabic also gained ground, rising from 1% to 5%. The share of pupils studying other languages hardly changed, at 8% in the first two years and 7% in 2020.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "studied as their main option",
+          "why": "A light paraphrase of 'main foreign language studied' that keeps the meaning exact."
+        },
+        {
+          "phrase": "the decline of French and German, the two leading languages at the start of the period",
+          "why": "The overview names the main trends and the change in rank order without quoting a single figure."
+        },
+        {
+          "phrase": "together accounting for 71%",
+          "why": "Adding two slices of the same pie shows how dominant the two languages were at the start."
+        },
+        {
+          "phrase": "Both then lost ground steadily",
+          "why": "Summarises two parallel downward trends in four words before giving the figures."
+        },
+        {
+          "phrase": "less than half its original share",
+          "why": "Interprets the change (27% to 11%) as a proportion, which shows understanding rather than simple copying."
+        },
+        {
+          "phrase": "Spanish moved in the opposite direction",
+          "why": "A clear contrast signal that links the rising language to the falling ones in the same paragraph."
+        },
+        {
+          "phrase": "a sevenfold increase",
+          "why": "A precise multiplier (2% to 14%) is the strongest way to show growth from a tiny starting point."
+        },
+        {
+          "phrase": "hardly changed",
+          "why": "Stable categories deserve a short mention; 'hardly changed' covers a one-point difference accurately."
+        }
+      ],
+      "tips": [
+        "With three pies over time, trace each category through all three years ('fell to 35% in 2010 and 26% in 2020') rather than describing the charts one by one.",
+        "Say when the rank order changes: here Spanish ends the period in first place.",
+        "Be careful with growth from small numbers. A rise from 2% to 14% is a sevenfold increase, but 14% is still a minority share, so say both.",
+        "Choose varied verbs for falls and rises (lost ground, shrank, climbed, gained ground) so the report does not repeat 'increased' and 'decreased'."
+      ]
+    },
+    {
+      "id": "t1-pie-9",
+      "visualType": "pie",
+      "topic": "arts",
+      "title": "Tickets sold at an arts centre by type of event",
+      "prompt": "The pie charts below show the proportion of tickets sold for different types of event at a town's arts centre in 2015 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+      "visuals": [
+        {
+          "kind": "pie",
+          "title": "Tickets sold at an arts centre by type of event, 2015 and 2025",
+          "unit": "%",
+          "pies": [
+            {
+              "title": "2015",
+              "slices": [
+                {
+                  "label": "Theatre",
+                  "value": 34
+                },
+                {
+                  "label": "Live music",
+                  "value": 26
+                },
+                {
+                  "label": "Cinema screenings",
+                  "value": 18
+                },
+                {
+                  "label": "Comedy",
+                  "value": 8
+                },
+                {
+                  "label": "Dance",
+                  "value": 7
+                },
+                {
+                  "label": "Workshops and classes",
+                  "value": 4
+                },
+                {
+                  "label": "Talks and readings",
+                  "value": 3
+                }
+              ]
+            },
+            {
+              "title": "2025",
+              "slices": [
+                {
+                  "label": "Theatre",
+                  "value": 22
+                },
+                {
+                  "label": "Live music",
+                  "value": 29
+                },
+                {
+                  "label": "Cinema screenings",
+                  "value": 9
+                },
+                {
+                  "label": "Comedy",
+                  "value": 17
+                },
+                {
+                  "label": "Dance",
+                  "value": 6
+                },
+                {
+                  "label": "Workshops and classes",
+                  "value": 12
+                },
+                {
+                  "label": "Talks and readings",
+                  "value": 5
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "plan": {
+        "overview": "Sales become more evenly spread. Live music replaces theatre as the largest category, cinema screenings fall sharply, and comedy and workshops grow strongly.",
+        "keyFeatures": [
+          "2015: theatre 34%, live music 26%, cinema screenings 18% (together over three-quarters).",
+          "2025: theatre down to 22%, live music up to 29% (now the largest), cinema screenings halved to 9%.",
+          "Comedy 8% to 17% (more than doubled); workshops and classes 4% to 12% (three times as large).",
+          "Talks and readings 3% to 5%; dance almost unchanged (7% to 6%)."
+        ],
+        "grouping": "First detail paragraph: the three big categories of 2015 and how their order changed. Second: the smaller categories, most of which grew."
+      },
+      "modelAnswer": "The two charts break down the tickets sold by a town arts centre in 2015 and 2025 according to the kind of event they were for.\n\nOverall, sales became more evenly spread across the different types of event. Theatre lost its position as the leading attraction to live music and cinema screenings declined sharply, whereas comedy, as well as workshops and classes, took a much larger share.\n\nIn 2015, theatre was the most popular category, accounting for 34% of tickets, ahead of live music at 26% and cinema screenings at 18%. These three alone made up over three-quarters of all sales. Ten years later, the share for theatre had dropped to 22%, while live music edged up to 29% and became the largest category. Cinema screenings suffered the steepest proportional fall, halving to 9%.\n\nThe smaller categories mostly grew. Comedy, which had represented only 8% of tickets in 2015, more than doubled its share to 17%, and workshops and classes trebled, from 4% to 12%. Talks and readings also increased slightly, from 3% to 5%. Dance was the only minor category to remain almost unchanged, at 7% and then 6%.",
+      "modelBand": 9,
+      "highlights": [
+        {
+          "phrase": "break down the tickets sold",
+          "why": "'Break down' is a natural verb for a pie chart because it divides a whole into parts."
+        },
+        {
+          "phrase": "sales became more evenly spread",
+          "why": "An overview can describe the shape of the data as a whole, not just the biggest slice."
+        },
+        {
+          "phrase": "Theatre lost its position as the leading attraction to live music",
+          "why": "Reports a change in first place, one of the most important features of any pair of pies."
+        },
+        {
+          "phrase": "These three alone made up over three-quarters of all sales",
+          "why": "Combining the three largest slices (78%) shows how concentrated sales were at the start, using a fraction instead of yet another percentage."
+        },
+        {
+          "phrase": "halving to 9%",
+          "why": "'Halving' interprets the fall from 18% precisely in one word."
+        },
+        {
+          "phrase": "more than doubled its share",
+          "why": "Says 'share', not 'sales': the pies give proportions, not the number of tickets sold."
+        },
+        {
+          "phrase": "Dance was the only minor category to remain almost unchanged",
+          "why": "Picking out the exception to the trend shows that the writer has checked every slice."
+        }
+      ],
+      "tips": [
+        "Look for a change in first place between the two pies and put it in your overview.",
+        "With seven slices, do not give every figure the same weight: group the big three, then the small ones.",
+        "Use multipliers and fractions (halving, more than doubled, trebled, three-quarters) to interpret changes, but check each one against the numbers.",
+        "Pies show proportions only. Unless the total is given, you cannot say that more tickets were sold for comedy in 2025, only that comedy took a larger share."
+      ]
+    }
+  ]
+}
