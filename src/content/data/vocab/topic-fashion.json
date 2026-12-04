@@ -1,0 +1,1383 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-fashion",
+  "title": "Fashion, clothes and appearance",
+  "description": "Seventy words and expressions for describing clothes and personal style in Speaking, and for discussing fast fashion and its environmental cost, school and work uniforms, appearance and self-image, and the clothing industry in Writing Task 2 and Speaking Part 3, from 'scruffy' and 'hand-me-downs' to 'textile waste' and 'beauty standards', with collocations, word families and notes on common slips.",
+  "category": "topic",
+  "topic": "lifestyle",
+  "items": [
+    {
+      "id": "outfit",
+      "term": "outfit",
+      "pos": "noun",
+      "ipa": "/ˈaʊtfɪt/",
+      "definition": "a set of clothes that you wear together, especially for a particular occasion",
+      "example": "For my cousin's wedding I spent weeks choosing an outfit, and in the end I wore something I already owned.",
+      "collocations": [
+        "a new outfit",
+        "a smart outfit",
+        "a wedding outfit",
+        "put together an outfit"
+      ],
+      "band": 5,
+      "note": "Countable and very natural in Speaking Part 2: 'I bought a whole new outfit for the interview.' It sounds more natural than 'a dress set' or 'a clothes'.",
+      "tags": [
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "wardrobe",
+      "term": "wardrobe",
+      "pos": "noun",
+      "ipa": "/ˈwɔːdrəʊb/",
+      "definition": "all the clothes that one person owns; also the tall cupboard in which clothes are kept",
+      "example": "Most of my wardrobe is plain and practical: dark trousers and a few shirts that go with almost everything.",
+      "collocations": [
+        "a varied wardrobe",
+        "a winter wardrobe",
+        "update your wardrobe",
+        "the back of the wardrobe"
+      ],
+      "band": 5,
+      "note": "Both meanings are common in British English; American English usually calls the cupboard a 'closet'. Use the singular for someone's whole collection: 'Her wardrobe is mostly black.'",
+      "tags": [
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "dress-code",
+      "term": "dress code",
+      "pos": "noun",
+      "ipa": "/ˈdres kəʊd/",
+      "definition": "a set of rules about what clothes people must or should wear in a particular place or at a particular event",
+      "example": "My office relaxed its dress code a few years ago, and now hardly anyone wears a tie unless they are meeting clients.",
+      "collocations": [
+        "a strict dress code",
+        "a relaxed dress code",
+        "enforce a dress code",
+        "break the dress code"
+      ],
+      "band": 6,
+      "note": "Useful in essays about workplaces and schools: 'Some argue that a strict dress code makes staff look more professional.' The verb is usually 'have', 'introduce', 'enforce' or 'relax'.",
+      "tags": [
+        "uniforms",
+        "work"
+      ]
+    },
+    {
+      "id": "smart-casual",
+      "term": "smart-casual",
+      "pos": "adjective",
+      "ipa": "/ˌsmɑːt ˈkæʒuəl/",
+      "definition": "describes clothes that are neat and fairly formal but not as formal as a suit, such as trousers and a shirt without a tie",
+      "example": "The invitation said smart-casual, so I wore chinos and a collared shirt rather than jeans and a T-shirt.",
+      "collocations": [
+        "smart-casual clothes",
+        "a smart-casual dress code",
+        "dress smart-casual"
+      ],
+      "band": 6,
+      "note": "Hyphenated before a noun ('smart-casual clothes'). In British English 'smart' about clothes means neat and formal, not clever.",
+      "tags": [
+        "describing-clothes",
+        "work"
+      ]
+    },
+    {
+      "id": "dress-up",
+      "term": "dress up",
+      "pos": "phrasal verb",
+      "ipa": "/ˌdres ˈʌp/",
+      "definition": "to put on clothes that are more formal or special than the ones you usually wear",
+      "example": "In my family we always dress up for Eid, even the younger children who normally live in tracksuits.",
+      "collocations": [
+        "dress up for a party",
+        "get dressed up",
+        "dress up for special occasions",
+        "dress up for work"
+      ],
+      "band": 5,
+      "note": "'Dress up as' means wearing a costume to look like someone else: 'The children dressed up as superheroes.' Do not confuse 'dress up' with 'get dressed', which simply means putting your clothes on.",
+      "tags": [
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "dress-down",
+      "term": "dress down",
+      "pos": "phrasal verb",
+      "ipa": "/ˌdres ˈdaʊn/",
+      "definition": "to wear clothes that are more casual than usual, especially in a place where formal clothes are expected",
+      "example": "Many tech companies encourage staff to dress down, partly to show that they value results more than appearances.",
+      "collocations": [
+        "dress down at work",
+        "dress down on Fridays",
+        "a dress-down day"
+      ],
+      "band": 7,
+      "note": "The opposite of 'dress up'. British offices sometimes have a 'dress-down Friday', when staff may wear jeans.",
+      "tags": [
+        "work",
+        "uniforms"
+      ]
+    },
+    {
+      "id": "well-dressed",
+      "term": "well-dressed",
+      "pos": "adjective",
+      "ipa": "/ˌwel ˈdrest/",
+      "definition": "wearing attractive, good-quality or fashionable clothes",
+      "example": "The best-dressed person I know is my grandfather, who still irons his shirts every morning at the age of eighty.",
+      "collocations": [
+        "well-dressed guests",
+        "a well-dressed man",
+        "always well-dressed"
+      ],
+      "band": 5,
+      "note": "Hyphenate it before a noun ('a well-dressed woman') but not usually after a verb ('She is always well dressed'). 'Smartly dressed' is a close alternative.",
+      "tags": [
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "scruffy",
+      "term": "scruffy",
+      "pos": "adjective",
+      "ipa": "/ˈskrʌfi/",
+      "definition": "untidy and rather dirty or worn, used about clothes or a person's appearance",
+      "example": "As a student I was quite scruffy, but once I started working with clients I realised that appearance does affect how people treat you.",
+      "collocations": [
+        "look scruffy",
+        "scruffy jeans",
+        "a bit scruffy",
+        "scruffy clothes"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "Mildly informal and slightly critical, so it suits Speaking. The opposite is 'smart' or 'neat'.",
+      "tags": [
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "baggy",
+      "term": "baggy",
+      "pos": "adjective",
+      "ipa": "/ˈbæɡi/",
+      "definition": "hanging loosely from the body; too big or not tight",
+      "example": "In summer I prefer baggy cotton clothes because they let the air circulate and keep me cool.",
+      "collocations": [
+        "baggy trousers",
+        "a baggy jumper",
+        "baggy clothes",
+        "go baggy at the knees"
+      ],
+      "band": 5,
+      "note": "Neutral or slightly informal. Its opposite in fit is 'tight' or 'fitted'; 'loose' is a more neutral word for the same idea.",
+      "tags": [
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "fashion-conscious",
+      "term": "fashion-conscious",
+      "pos": "adjective",
+      "ipa": "/ˈfæʃn ˌkɒnʃəs/",
+      "definition": "very interested in fashion and careful to wear clothes that are currently popular",
+      "example": "Teenagers tend to be far more fashion-conscious than their parents, partly because they are constantly comparing themselves with friends online.",
+      "collocations": [
+        "highly fashion-conscious",
+        "fashion-conscious teenagers",
+        "fashion-conscious consumers"
+      ],
+      "band": 7,
+      "note": "Neutral, not critical. Compare 'fashion victim', which mocks someone who follows trends without judgement.",
+      "tags": [
+        "style"
+      ]
+    },
+    {
+      "id": "fashion-victim",
+      "term": "fashion victim",
+      "pos": "noun",
+      "ipa": "/ˈfæʃn ˌvɪktɪm/",
+      "definition": "a person who follows every new fashion, even when the clothes do not suit them or look silly",
+      "example": "I was a real fashion victim at fifteen and bought whatever my favourite singers were wearing, however ridiculous it looked.",
+      "collocations": [
+        "a total fashion victim",
+        "become a fashion victim"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Humorous and critical, so use it about yourself or in a light way in Speaking. In an essay, 'people who follow trends uncritically' sounds more neutral.",
+      "tags": [
+        "style"
+      ]
+    },
+    {
+      "id": "fashion-statement",
+      "term": "fashion statement",
+      "pos": "noun",
+      "ipa": "/ˈfæʃn ˌsteɪtmənt/",
+      "definition": "clothing or an accessory worn to attract attention or to show something about the wearer's personality or opinions",
+      "example": "For some young people, wearing second-hand clothes has become a fashion statement as much as a way of saving money.",
+      "collocations": [
+        "make a fashion statement",
+        "a bold fashion statement",
+        "more of a fashion statement"
+      ],
+      "band": 7,
+      "note": "The usual verb is 'make': 'He was not trying to make a fashion statement; he just liked the jacket.'",
+      "tags": [
+        "style"
+      ]
+    },
+    {
+      "id": "out-of-fashion",
+      "term": "out of fashion",
+      "pos": "phrase",
+      "ipa": "/ˌaʊt əv ˈfæʃn/",
+      "definition": "no longer popular or considered stylish",
+      "example": "Clothes go out of fashion so quickly now that some people replace perfectly good items every season.",
+      "collocations": [
+        "go out of fashion",
+        "fall out of fashion",
+        "completely out of fashion"
+      ],
+      "band": 6,
+      "note": "The opposite is 'in fashion'. Use 'go' or 'fall' for the change: 'Flared trousers went out of fashion and then came back.'",
+      "tags": [
+        "style",
+        "fast-fashion"
+      ]
+    },
+    {
+      "id": "make-a-comeback",
+      "term": "make a comeback",
+      "pos": "phrase",
+      "ipa": "/ˌmeɪk ə ˈkʌmbæk/",
+      "definition": "to become popular or fashionable again after a period of being forgotten",
+      "example": "Styles from the nineties have made a comeback, so I keep borrowing old jackets from my mother.",
+      "collocations": [
+        "make a big comeback",
+        "make a surprising comeback",
+        "a style that is making a comeback"
+      ],
+      "band": 6,
+      "note": "Used for fashions, products and people. Write 'comeback' as one word when it is a noun.",
+      "tags": [
+        "style"
+      ]
+    },
+    {
+      "id": "all-the-rage",
+      "term": "all the rage",
+      "pos": "idiom",
+      "ipa": "/ˌɔːl ðə ˈreɪdʒ/",
+      "definition": "very fashionable and popular for a period of time",
+      "example": "When I was at school, chunky trainers were all the rage, and anyone wearing plain shoes felt left out.",
+      "collocations": [
+        "be all the rage",
+        "all the rage among teenagers",
+        "all the rage at the moment"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Informal and a little old-fashioned in tone, which makes it effective in Speaking. Do not use it in Writing Task 2.",
+      "tags": [
+        "style",
+        "idioms"
+      ]
+    },
+    {
+      "id": "in-vogue",
+      "term": "in vogue",
+      "pos": "phrase",
+      "ipa": "/ɪn ˈvəʊɡ/",
+      "definition": "fashionable or popular at a particular time",
+      "example": "Minimalist interiors and neutral colours are very much in vogue, although I suspect bright colours will return before long.",
+      "collocations": [
+        "very much in vogue",
+        "come into vogue",
+        "be back in vogue"
+      ],
+      "band": 8,
+      "note": "Slightly formal; it can describe ideas and methods as well as clothes: 'This teaching approach is in vogue again.'",
+      "tags": [
+        "style"
+      ]
+    },
+    {
+      "id": "dressed-to-the-nines",
+      "term": "dressed to the nines",
+      "pos": "idiom",
+      "ipa": "/ˌdrest tə ðə ˈnaɪnz/",
+      "definition": "wearing your most elegant and expensive clothes",
+      "example": "Everyone at the graduation dinner was dressed to the nines, and I felt slightly underdressed in my ordinary suit.",
+      "collocations": [
+        "get dressed to the nines",
+        "be dressed to the nines"
+      ],
+      "band": 8,
+      "register": "informal",
+      "note": "Informal and only for Speaking. Keep the fixed form; do not say 'dressed to the nine' or 'dressed in nines'.",
+      "tags": [
+        "idioms",
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "fit-like-a-glove",
+      "term": "fit like a glove",
+      "pos": "idiom",
+      "ipa": "/ˌfɪt laɪk ə ˈɡlʌv/",
+      "definition": "to be exactly the right size and shape for someone",
+      "example": "The jacket I had made by a local tailor fits like a glove, which is something I have never found in a chain store.",
+      "collocations": [
+        "fits like a glove",
+        "fitted like a glove"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "It is about size, not colour or style. For appearance, use 'suit': 'That colour really suits you.'",
+      "tags": [
+        "idioms",
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "suit",
+      "term": "suit",
+      "pos": "verb",
+      "ipa": "/suːt/",
+      "definition": "to make someone look attractive; to be right for a particular person or situation",
+      "example": "Bright colours have never suited me, so most of what I wear is navy, grey or black.",
+      "collocations": [
+        "really suit someone",
+        "suit you down to the ground",
+        "suit the occasion"
+      ],
+      "family": [
+        "suitable (adj)",
+        "suitability (n)"
+      ],
+      "band": 6,
+      "note": "Transitive with no preposition: 'Red suits you', not 'Red suits to you'. Compare 'fit', which is about size: 'These shoes don't fit me.'",
+      "tags": [
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "accessory",
+      "term": "accessory",
+      "pos": "noun",
+      "ipa": "/əkˈsesəri/",
+      "definition": "an extra item such as a bag, belt, scarf or piece of jewellery that you wear or carry with clothes to complete an outfit",
+      "example": "I rarely buy new clothes, but I like changing accessories such as scarves and watches to make an old outfit look different.",
+      "collocations": [
+        "a fashion accessory",
+        "the perfect accessory",
+        "match your accessories"
+      ],
+      "family": [
+        "accessorise (v)"
+      ],
+      "band": 6,
+      "note": "Usually countable and often plural. In British English the related verb is spelled 'accessorise'.",
+      "tags": [
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "footwear",
+      "term": "footwear",
+      "pos": "noun",
+      "ipa": "/ˈfʊtweə(r)/",
+      "definition": "shoes, boots and other things that people wear on their feet",
+      "example": "Schools often specify not only the uniform but also the footwear, banning trainers in favour of plain black shoes.",
+      "collocations": [
+        "comfortable footwear",
+        "sensible footwear",
+        "appropriate footwear",
+        "the footwear industry"
+      ],
+      "band": 6,
+      "note": "Uncountable: 'a lot of footwear', not 'footwears'. It is more formal than 'shoes' and common in rules and product descriptions.",
+      "tags": [
+        "describing-clothes",
+        "uniforms"
+      ]
+    },
+    {
+      "id": "formal-attire",
+      "term": "formal attire",
+      "pos": "noun",
+      "ipa": "/ˌfɔːml əˈtaɪə(r)/",
+      "definition": "clothes suitable for an important or official occasion, such as a suit or an evening dress",
+      "example": "Some candidates believe that formal attire at a job interview matters less than it used to, especially in creative industries.",
+      "collocations": [
+        "require formal attire",
+        "wear formal attire",
+        "dressed in formal attire"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "'Attire' is formal and uncountable, so it suits writing and invitations. In everyday speech, 'formal clothes' or 'smart clothes' sounds more natural.",
+      "tags": [
+        "work",
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "chic",
+      "term": "chic",
+      "pos": "adjective",
+      "ipa": "/ʃiːk/",
+      "definition": "fashionable and elegant in a simple, stylish way",
+      "example": "My aunt manages to look chic in a plain white shirt and black trousers, proof that style does not depend on spending a lot.",
+      "collocations": [
+        "effortlessly chic",
+        "a chic outfit",
+        "look chic",
+        "simple but chic"
+      ],
+      "band": 7,
+      "note": "Borrowed from French and pronounced like 'sheek', not 'chick'. It is also a noun: 'Parisian chic'.",
+      "tags": [
+        "style",
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "flamboyant",
+      "term": "flamboyant",
+      "pos": "adjective",
+      "ipa": "/flæmˈbɔɪənt/",
+      "definition": "very confident and colourful in a way that attracts attention, used about clothes, style or personality",
+      "example": "My uncle has very flamboyant taste in shirts, so you can always spot him in a crowd.",
+      "collocations": [
+        "a flamboyant style",
+        "flamboyant clothes",
+        "a flamboyant personality"
+      ],
+      "family": [
+        "flamboyance (n)",
+        "flamboyantly (adv)"
+      ],
+      "band": 7,
+      "note": "Can be admiring or slightly critical depending on context. It describes both clothes and character.",
+      "tags": [
+        "style"
+      ]
+    },
+    {
+      "id": "tailored",
+      "term": "tailored",
+      "pos": "adjective",
+      "ipa": "/ˈteɪləd/",
+      "definition": "made to fit the body closely and neatly; also, designed for a particular person or purpose",
+      "example": "A tailored jacket can make even an inexpensive outfit look smart, which is why I think it is worth paying for one good one.",
+      "collocations": [
+        "a tailored suit",
+        "a tailored jacket",
+        "beautifully tailored",
+        "tailored to your needs"
+      ],
+      "family": [
+        "tailor (n, v)",
+        "tailoring (n)"
+      ],
+      "band": 7,
+      "note": "The second meaning is useful in essays: 'courses tailored to individual learners'. Usually followed by 'to' ('tailored to individual needs'), though 'tailored for' is also used, especially with a group: 'courses tailored for beginners'.",
+      "tags": [
+        "describing-clothes",
+        "industry"
+      ]
+    },
+    {
+      "id": "bespoke",
+      "term": "bespoke",
+      "pos": "adjective",
+      "ipa": "/bɪˈspəʊk/",
+      "definition": "made specially for one customer according to their own measurements or wishes",
+      "example": "In some cities a bespoke suit costs little more than a designer one, so many professionals prefer to have their clothes made.",
+      "collocations": [
+        "a bespoke suit",
+        "bespoke tailoring",
+        "a bespoke service"
+      ],
+      "band": 8,
+      "note": "Mainly British. Now widely used outside fashion for anything custom-made: 'bespoke software', 'a bespoke training programme'.",
+      "tags": [
+        "industry",
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "off-the-peg",
+      "term": "off-the-peg",
+      "pos": "adjective",
+      "ipa": "/ˌɒf ðə ˈpeɡ/",
+      "definition": "made in standard sizes and sold ready to wear, rather than made for one particular person",
+      "example": "Off-the-peg clothes rarely fit perfectly, but they are far cheaper and quicker to buy than anything made to measure.",
+      "collocations": [
+        "off-the-peg clothes",
+        "an off-the-peg suit",
+        "buy off the peg"
+      ],
+      "band": 8,
+      "note": "British; American English says 'off-the-rack'. Hyphenate it before a noun but not after a verb: 'I bought it off the peg.'",
+      "tags": [
+        "industry",
+        "describing-clothes"
+      ]
+    },
+    {
+      "id": "hand-me-downs",
+      "term": "hand-me-downs",
+      "pos": "noun",
+      "ipa": "/ˈhænd mi daʊnz/",
+      "definition": "clothes that were worn by an older brother, sister or relative and then given to a younger one",
+      "example": "As the youngest of four, I grew up in hand-me-downs and did not own a brand-new coat until I was twelve.",
+      "collocations": [
+        "wear hand-me-downs",
+        "grow up in hand-me-downs",
+        "hand-me-down clothes"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "Usually plural as a noun. Before a noun it is singular: 'a hand-me-down jumper'. It is informal and good for Speaking about childhood.",
+      "tags": [
+        "describing-clothes",
+        "slow-fashion"
+      ]
+    },
+    {
+      "id": "capsule-wardrobe",
+      "term": "capsule wardrobe",
+      "pos": "noun",
+      "ipa": "/ˌkæpsjuːl ˈwɔːdrəʊb/",
+      "definition": "a small collection of good-quality, versatile clothes that can be worn together in many combinations",
+      "example": "Building a capsule wardrobe forced me to think about what I actually wear, and I now buy far fewer clothes.",
+      "collocations": [
+        "build a capsule wardrobe",
+        "a minimalist capsule wardrobe",
+        "a capsule wardrobe of thirty items"
+      ],
+      "band": 8,
+      "note": "A useful idea for essays on overconsumption: it presents a practical alternative to buying cheap clothes every season.",
+      "tags": [
+        "slow-fashion"
+      ]
+    },
+    {
+      "id": "sportswear",
+      "term": "sportswear",
+      "pos": "noun",
+      "ipa": "/ˈspɔːtsweə(r)/",
+      "definition": "clothes designed for playing sport, which many people now also wear as everyday casual clothing",
+      "example": "These days sportswear is worn everywhere, from university lectures to shopping trips, not just at the gym.",
+      "collocations": [
+        "a sportswear brand",
+        "the sportswear market",
+        "casual sportswear"
+      ],
+      "band": 5,
+      "note": "Uncountable. 'Activewear' and 'athleisure' are newer words for sports clothes worn as fashion.",
+      "tags": [
+        "describing-clothes",
+        "industry"
+      ]
+    },
+    {
+      "id": "workwear",
+      "term": "workwear",
+      "pos": "noun",
+      "ipa": "/ˈwɜːkweə(r)/",
+      "definition": "clothes worn for work, either protective clothing for manual jobs or smart clothes for office jobs",
+      "example": "Many employers now provide workwear for staff in factories and warehouses, which removes a cost for low-paid workers.",
+      "collocations": [
+        "protective workwear",
+        "office workwear",
+        "a workwear allowance"
+      ],
+      "band": 6,
+      "note": "Uncountable. 'Work clothes' is a more everyday alternative.",
+      "tags": [
+        "work",
+        "uniforms"
+      ]
+    },
+    {
+      "id": "school-uniform",
+      "term": "school uniform",
+      "pos": "noun",
+      "ipa": "/ˌskuːl ˈjuːnɪfɔːm/",
+      "definition": "a set of clothes in a particular style and colour that all the pupils at a school must wear",
+      "example": "Supporters of school uniform argue that it reduces bullying over clothes, since no child can show off expensive brands.",
+      "collocations": [
+        "wear school uniform",
+        "a compulsory school uniform",
+        "the cost of school uniform",
+        "abolish school uniform"
+      ],
+      "band": 5,
+      "note": "British English often uses it without an article as an uncountable noun: 'Pupils must wear school uniform.' 'A uniform' (countable) is also correct.",
+      "tags": [
+        "uniforms"
+      ]
+    },
+    {
+      "id": "garment",
+      "term": "garment",
+      "pos": "noun",
+      "ipa": "/ˈɡɑːmənt/",
+      "definition": "a single piece of clothing",
+      "example": "It can take thousands of litres of water to produce a single cotton garment, a fact few shoppers ever consider.",
+      "collocations": [
+        "the garment industry",
+        "garment workers",
+        "a garment factory",
+        "garment production"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "More formal than 'piece of clothing' and common in reports on manufacturing. Use 'the garment industry' or 'garment workers' to sound precise in essays.",
+      "tags": [
+        "industry"
+      ]
+    },
+    {
+      "id": "textile-waste",
+      "term": "textile waste",
+      "pos": "noun",
+      "ipa": "/ˌtekstaɪl ˈweɪst/",
+      "definition": "unwanted clothing and fabric that is thrown away, both by consumers and by factories",
+      "example": "Most textile waste ends up in landfill or is burnt, even though a large share of it could be reused or recycled.",
+      "collocations": [
+        "reduce textile waste",
+        "tonnes of textile waste",
+        "post-consumer textile waste"
+      ],
+      "family": [
+        "textile (n, adj)"
+      ],
+      "band": 7,
+      "note": "Uncountable. 'Textiles' are fabrics in general; 'textile' is also used as an adjective: 'the textile industry'.",
+      "tags": [
+        "fast-fashion",
+        "environment"
+      ]
+    },
+    {
+      "id": "synthetic-fibres",
+      "term": "synthetic fibres",
+      "pos": "noun",
+      "ipa": "/sɪnˌθetɪk ˈfaɪbəz/",
+      "definition": "man-made materials such as polyester and nylon that are produced from chemicals, often derived from oil",
+      "example": "Because synthetic fibres are cheap and hard-wearing, they now account for most of the fibre used to make clothes worldwide.",
+      "collocations": [
+        "made from synthetic fibres",
+        "shed synthetic fibres",
+        "natural and synthetic fibres"
+      ],
+      "family": [
+        "synthetic (adj)"
+      ],
+      "band": 7,
+      "note": "British spelling is 'fibre'; American is 'fiber'. The contrast is 'natural fibres' such as cotton, wool and silk.",
+      "tags": [
+        "fast-fashion",
+        "environment"
+      ]
+    },
+    {
+      "id": "microplastics",
+      "term": "microplastics",
+      "pos": "noun",
+      "ipa": "/ˈmaɪkrəʊˌplæstɪks/",
+      "definition": "extremely small pieces of plastic, some of which are released from synthetic clothes when they are washed",
+      "example": "Every time synthetic clothes are washed, they can release microplastics that pass through treatment plants and into rivers and seas.",
+      "collocations": [
+        "release microplastics",
+        "microplastics in the ocean",
+        "microplastic pollution"
+      ],
+      "band": 7,
+      "note": "Usually plural as a noun; singular as an adjective before a noun: 'microplastic pollution'.",
+      "tags": [
+        "fast-fashion",
+        "environment"
+      ]
+    },
+    {
+      "id": "water-intensive",
+      "term": "water-intensive",
+      "pos": "adjective",
+      "ipa": "/ˌwɔːtər ɪnˈtensɪv/",
+      "definition": "needing a very large amount of water",
+      "example": "Cotton is a water-intensive crop, so growing it in dry regions can put serious pressure on local rivers.",
+      "collocations": [
+        "a water-intensive crop",
+        "water-intensive farming",
+        "highly water-intensive"
+      ],
+      "band": 8,
+      "note": "Built like 'energy-intensive' and 'labour-intensive'. It is a precise, academic way to describe environmental cost in Task 2.",
+      "tags": [
+        "environment",
+        "industry"
+      ]
+    },
+    {
+      "id": "dye",
+      "term": "dye",
+      "pos": "noun",
+      "ipa": "/daɪ/",
+      "definition": "a substance used to change the colour of cloth, hair or other materials",
+      "example": "In some manufacturing regions, waste water from factories using chemical dyes has turned rivers unnatural colours.",
+      "collocations": [
+        "chemical dyes",
+        "natural dyes",
+        "toxic dyes",
+        "fabric dye"
+      ],
+      "family": [
+        "dye (v)",
+        "dyeing (n)"
+      ],
+      "band": 7,
+      "note": "Also a verb: 'dye', 'dyed', 'dyeing'. Keep the 'e' in 'dyeing' so it is not confused with 'dying' (from 'die').",
+      "tags": [
+        "industry",
+        "environment"
+      ]
+    },
+    {
+      "id": "slow-fashion",
+      "term": "slow fashion",
+      "pos": "noun",
+      "ipa": "/ˌsləʊ ˈfæʃn/",
+      "definition": "an approach to clothing that favours buying fewer, better-made items, keeping them for longer and caring about how they are produced",
+      "example": "Advocates of slow fashion argue that paying more for one well-made shirt is cheaper in the long run than buying five that fall apart.",
+      "collocations": [
+        "embrace slow fashion",
+        "the slow fashion movement",
+        "a shift towards slow fashion"
+      ],
+      "band": 7,
+      "note": "Uncountable. It is the deliberate opposite of 'fast fashion', so pairing the two makes a clear contrast in an essay.",
+      "tags": [
+        "slow-fashion"
+      ]
+    },
+    {
+      "id": "upcycle",
+      "term": "upcycle",
+      "pos": "verb",
+      "ipa": "/ˈʌpsaɪkl/",
+      "definition": "to turn old or unwanted items into something new that is more useful or valuable",
+      "example": "My sister upcycles old jeans into bags and sells them online, which earns her some pocket money and keeps the fabric out of landfill.",
+      "collocations": [
+        "upcycle old clothes",
+        "upcycled furniture",
+        "upcycled fashion"
+      ],
+      "family": [
+        "upcycling (n)",
+        "upcycled (adj)"
+      ],
+      "band": 7,
+      "note": "Different from 'recycle', where material is broken down to make something new; upcycling keeps the item and transforms it.",
+      "tags": [
+        "slow-fashion",
+        "environment"
+      ]
+    },
+    {
+      "id": "clothes-swap",
+      "term": "clothes swap",
+      "pos": "noun",
+      "ipa": "/ˈkləʊðz ˌswɒp/",
+      "definition": "an event where people bring clothes they no longer want and exchange them for other people's",
+      "example": "Our university holds a clothes swap every term, and it has become a popular way for students to refresh their wardrobes for free.",
+      "collocations": [
+        "hold a clothes swap",
+        "organise a clothes swap",
+        "a community clothes swap"
+      ],
+      "band": 6,
+      "note": "Countable. 'Clothes' has no singular form, so it stays 'clothes' even before another noun.",
+      "tags": [
+        "slow-fashion"
+      ]
+    },
+    {
+      "id": "mend",
+      "term": "mend",
+      "pos": "verb",
+      "ipa": "/mend/",
+      "definition": "to repair something that is torn or broken, especially clothes",
+      "example": "Very few young people today know how to mend a torn shirt, so damaged clothes are often simply thrown away.",
+      "collocations": [
+        "mend clothes",
+        "mend a hole",
+        "get something mended"
+      ],
+      "band": 6,
+      "note": "In British English 'mend' is common for clothes, shoes and simple objects; 'repair' is more general and slightly more formal.",
+      "tags": [
+        "slow-fashion"
+      ]
+    },
+    {
+      "id": "micro-trend",
+      "term": "micro-trend",
+      "pos": "noun",
+      "ipa": "/ˈmaɪkrəʊ ˌtrend/",
+      "definition": "a fashion that becomes very popular extremely quickly, often through social media, and disappears within weeks or months",
+      "example": "Social media now produces micro-trends so fast that some brands design, make and sell a new style within a couple of weeks.",
+      "collocations": [
+        "a passing micro-trend",
+        "chase micro-trends",
+        "driven by micro-trends"
+      ],
+      "band": 8,
+      "note": "Also spelled 'microtrend'. Useful when discussing why clothing is used for such a short time before being discarded.",
+      "tags": [
+        "fast-fashion"
+      ]
+    },
+    {
+      "id": "clothing-rental",
+      "term": "clothing rental",
+      "pos": "noun",
+      "ipa": "/ˈkləʊðɪŋ ˌrentl/",
+      "definition": "the practice of paying to borrow clothes for a short time instead of buying them",
+      "example": "Clothing rental is growing in popularity for weddings and parties, where people may only wear an outfit once.",
+      "collocations": [
+        "a clothing rental service",
+        "clothing rental platforms",
+        "the rise of clothing rental"
+      ],
+      "band": 7,
+      "note": "Uncountable as a practice. The verb is 'rent', though British English often says 'hire' for clothes: 'I hired a suit for the ceremony.'",
+      "tags": [
+        "slow-fashion",
+        "industry"
+      ]
+    },
+    {
+      "id": "pre-loved",
+      "term": "pre-loved",
+      "pos": "adjective",
+      "ipa": "/ˌpriː ˈlʌvd/",
+      "definition": "previously owned and used by someone else; a warmer, more positive word for 'second-hand'",
+      "example": "Online marketplaces for pre-loved clothes have made buying used items feel normal rather than embarrassing.",
+      "collocations": [
+        "pre-loved clothes",
+        "pre-loved designer bags",
+        "buy pre-loved"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Mainly used in marketing and informal speech. In formal writing, 'second-hand' or 'used' is more neutral.",
+      "tags": [
+        "slow-fashion"
+      ]
+    },
+    {
+      "id": "resale",
+      "term": "resale",
+      "pos": "noun",
+      "ipa": "/ˈriːseɪl/",
+      "definition": "the act of selling something that you have bought or used, usually to another consumer",
+      "example": "The resale of used clothing has become a large business, and some major brands now buy back and resell their own products.",
+      "collocations": [
+        "the resale market",
+        "resale value",
+        "resale platforms"
+      ],
+      "family": [
+        "resell (v)",
+        "reseller (n)"
+      ],
+      "band": 7,
+      "note": "Uncountable. 'Resale value' means how much money something will be worth when you sell it later.",
+      "tags": [
+        "slow-fashion",
+        "industry"
+      ]
+    },
+    {
+      "id": "organic-cotton",
+      "term": "organic cotton",
+      "pos": "noun",
+      "ipa": "/ɔːˌɡænɪk ˈkɒtn/",
+      "definition": "cotton grown without artificial chemicals such as pesticides and fertilisers",
+      "example": "Clothes made from organic cotton tend to cost more, but some buyers are willing to pay extra for the lower environmental impact.",
+      "collocations": [
+        "made from organic cotton",
+        "certified organic cotton",
+        "an organic cotton T-shirt"
+      ],
+      "band": 7,
+      "note": "Uncountable. Be careful in essays: 'organic' does not automatically mean less water is used, so avoid overstating the benefits.",
+      "tags": [
+        "environment",
+        "industry"
+      ]
+    },
+    {
+      "id": "the-fur-trade",
+      "term": "the fur trade",
+      "pos": "noun",
+      "ipa": "/ðə ˈfɜː ˌtreɪd/",
+      "definition": "the business of breeding or trapping animals for their fur and selling it, especially to make clothes",
+      "example": "Several fashion houses have stopped using real fur in response to growing criticism of the fur trade.",
+      "collocations": [
+        "ban the fur trade",
+        "oppose the fur trade",
+        "the global fur trade"
+      ],
+      "band": 7,
+      "note": "Used with 'the'. Compare 'fake fur' or 'faux fur', which imitates real fur.",
+      "tags": [
+        "industry"
+      ]
+    },
+    {
+      "id": "mass-produced",
+      "term": "mass-produced",
+      "pos": "adjective",
+      "ipa": "/ˌmæs prəˈdjuːst/",
+      "definition": "made in very large quantities using machines and standard designs",
+      "example": "Mass-produced clothing has made fashion affordable for millions of people, but it has also encouraged them to treat clothes as disposable.",
+      "collocations": [
+        "mass-produced clothing",
+        "cheap mass-produced goods",
+        "mass-produced in factories"
+      ],
+      "family": [
+        "mass production (n)",
+        "mass-produce (v)"
+      ],
+      "band": 7,
+      "note": "Hyphenated before a noun. The noun is 'mass production': 'the mass production of clothing'.",
+      "tags": [
+        "industry",
+        "fast-fashion"
+      ]
+    },
+    {
+      "id": "overproduction",
+      "term": "overproduction",
+      "pos": "noun",
+      "ipa": "/ˌəʊvəprəˈdʌkʃn/",
+      "definition": "the production of more goods than people need or can buy",
+      "example": "Overproduction is a serious problem in the clothing industry, where unsold stock is sometimes destroyed rather than discounted.",
+      "collocations": [
+        "chronic overproduction",
+        "overproduction of clothing",
+        "tackle overproduction"
+      ],
+      "family": [
+        "overproduce (v)"
+      ],
+      "band": 7,
+      "note": "Uncountable. A good partner for 'overconsumption' in essays: one concerns what is made, the other what is bought.",
+      "tags": [
+        "fast-fashion",
+        "industry"
+      ]
+    },
+    {
+      "id": "haute-couture",
+      "term": "haute couture",
+      "pos": "noun",
+      "ipa": "/ˌəʊt kuˈtjʊə(r)/",
+      "definition": "the design and making of expensive, high-quality clothes by leading fashion designers, often made individually for each customer",
+      "example": "Haute couture is bought by only a tiny number of customers, yet the ideas shown on its catwalks often filter down to ordinary shops.",
+      "collocations": [
+        "a haute couture collection",
+        "haute couture houses",
+        "the world of haute couture"
+      ],
+      "band": 8,
+      "note": "Borrowed from French and pronounced the French way. It is uncountable and refers to the very top of the market.",
+      "tags": [
+        "industry"
+      ]
+    },
+    {
+      "id": "catwalk",
+      "term": "catwalk",
+      "pos": "noun",
+      "ipa": "/ˈkætwɔːk/",
+      "definition": "the long narrow stage that models walk along to show clothes at a fashion show",
+      "example": "Critics argue that the extremely thin models seen on the catwalk set unhealthy expectations for young viewers.",
+      "collocations": [
+        "on the catwalk",
+        "catwalk shows",
+        "catwalk models",
+        "straight from the catwalk"
+      ],
+      "band": 7,
+      "note": "British English; American English often uses 'runway'. The phrase 'from catwalk to high street' describes cheap copies of designer styles.",
+      "tags": [
+        "industry",
+        "appearance"
+      ]
+    },
+    {
+      "id": "fashion-week",
+      "term": "fashion week",
+      "pos": "noun",
+      "ipa": "/ˈfæʃn ˌwiːk/",
+      "definition": "a series of events in a city, lasting about a week, at which designers show their new collections",
+      "example": "Some critics question whether fashion week events justify the emissions caused by flying designers, models and buyers around the world.",
+      "collocations": [
+        "attend fashion week",
+        "during fashion week",
+        "London Fashion Week"
+      ],
+      "band": 6,
+      "note": "Capitalised when it names a specific event: 'Paris Fashion Week'.",
+      "tags": [
+        "industry"
+      ]
+    },
+    {
+      "id": "fashion-house",
+      "term": "fashion house",
+      "pos": "noun",
+      "ipa": "/ˈfæʃn ˌhaʊs/",
+      "definition": "a company that designs and sells expensive, fashionable clothes, usually under the name of its founder",
+      "example": "Many traditional fashion houses now produce cheaper lines as well, in an attempt to reach younger customers.",
+      "collocations": [
+        "a leading fashion house",
+        "a luxury fashion house",
+        "a Parisian fashion house"
+      ],
+      "band": 7,
+      "note": "Countable. Compare 'designer label', which is the brand name attached to the clothes.",
+      "tags": [
+        "industry"
+      ]
+    },
+    {
+      "id": "living-wage",
+      "term": "living wage",
+      "pos": "noun",
+      "ipa": "/ˌlɪvɪŋ ˈweɪdʒ/",
+      "definition": "a level of pay that is high enough for a worker to afford basic needs such as food, housing and healthcare",
+      "example": "Campaigners argue that clothing brands should guarantee a living wage to the workers who make their products, even if prices rise slightly.",
+      "collocations": [
+        "pay a living wage",
+        "earn a living wage",
+        "campaign for a living wage"
+      ],
+      "band": 7,
+      "note": "Different from 'minimum wage', which is the lowest legal pay; a living wage is often higher and is based on the real cost of living.",
+      "tags": [
+        "industry",
+        "work"
+      ]
+    },
+    {
+      "id": "working-conditions",
+      "term": "working conditions",
+      "pos": "noun",
+      "ipa": "/ˈwɜːkɪŋ kənˌdɪʃnz/",
+      "definition": "the physical environment, hours, pay and safety of a job",
+      "example": "Following several factory disasters, there is now more public pressure on clothing companies to improve working conditions in their supply chains.",
+      "collocations": [
+        "poor working conditions",
+        "improve working conditions",
+        "safe working conditions",
+        "appalling working conditions"
+      ],
+      "band": 6,
+      "note": "Almost always plural. Good for problem-solution essays: 'appalling working conditions' or 'unsafe working conditions'.",
+      "tags": [
+        "industry",
+        "work"
+      ]
+    },
+    {
+      "id": "the-rag-trade",
+      "term": "the rag trade",
+      "pos": "noun",
+      "ipa": "/ðə ˈræɡ treɪd/",
+      "definition": "an informal name for the clothing industry, especially the business of making and selling clothes",
+      "example": "My grandfather worked in the rag trade for forty years, first in a factory and later running his own small clothing shop.",
+      "collocations": [
+        "work in the rag trade",
+        "a career in the rag trade"
+      ],
+      "band": 8,
+      "register": "informal",
+      "note": "Informal and mainly British. Use it in Speaking only; in an essay write 'the clothing industry' or 'the garment industry'.",
+      "tags": [
+        "industry"
+      ]
+    },
+    {
+      "id": "collection",
+      "term": "collection",
+      "pos": "noun",
+      "ipa": "/kəˈlekʃn/",
+      "definition": "a range of new clothes produced by a designer or company for a particular season",
+      "example": "The new collection draws heavily on traditional embroidery from the designer's home region.",
+      "collocations": [
+        "a new collection",
+        "the spring collection",
+        "launch a collection",
+        "a limited-edition collection"
+      ],
+      "band": 6,
+      "note": "In fashion it is countable and linked to a season. The verb is usually 'launch', 'show' or 'unveil'.",
+      "tags": [
+        "industry",
+        "fast-fashion"
+      ]
+    },
+    {
+      "id": "physical-appearance",
+      "term": "physical appearance",
+      "pos": "noun",
+      "ipa": "/ˌfɪzɪkl əˈpɪərəns/",
+      "definition": "the way a person looks, including their face, body and clothes",
+      "example": "Research suggests that people sometimes make judgements about a person's competence based on physical appearance alone.",
+      "collocations": [
+        "judged on physical appearance",
+        "obsessed with physical appearance",
+        "changes in physical appearance"
+      ],
+      "family": [
+        "appear (v)"
+      ],
+      "band": 6,
+      "note": "Uncountable in this sense. 'Appearance' alone is often enough: 'She takes great care over her appearance.'",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "id": "self-image",
+      "term": "self-image",
+      "pos": "noun",
+      "ipa": "/ˌself ˈɪmɪdʒ/",
+      "definition": "the opinion that you have of yourself, especially of your appearance and abilities",
+      "example": "Being teased about their clothes or weight at school can leave some children with a negative self-image that lasts well into adulthood.",
+      "collocations": [
+        "a positive self-image",
+        "a negative self-image",
+        "damage your self-image"
+      ],
+      "band": 7,
+      "note": "Countable but usually singular. Compare 'self-esteem', which is how much you value yourself; self-image is the picture you hold of yourself.",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "id": "judge-a-book-by-its-cover",
+      "term": "judge a book by its cover",
+      "pos": "idiom",
+      "ipa": "/ˌdʒʌdʒ ə ˈbʊk baɪ ɪts ˈkʌvə(r)/",
+      "definition": "to form an opinion about someone or something based only on how they look",
+      "example": "My first boss always wore old jumpers, but he was the sharpest person in the company, which taught me not to judge a book by its cover.",
+      "collocations": [
+        "never judge a book by its cover",
+        "you can't judge a book by its cover"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "Usually negative: 'You can't judge a book by its cover.' Well known, so use it once and naturally in Speaking, not in Writing.",
+      "tags": [
+        "appearance",
+        "idioms"
+      ]
+    },
+    {
+      "id": "look-the-part",
+      "term": "look the part",
+      "pos": "idiom",
+      "ipa": "/ˌlʊk ðə ˈpɑːt/",
+      "definition": "to have an appearance that suits a particular job or role",
+      "example": "If you want clients to trust you with their money, you need to look the part, which usually means a suit and polished shoes.",
+      "collocations": [
+        "really look the part",
+        "dress to look the part"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Informal and fixed; do not change 'the part'. It is useful when discussing whether clothes affect how people are treated at work.",
+      "tags": [
+        "appearance",
+        "work",
+        "idioms"
+      ]
+    },
+    {
+      "id": "well-groomed",
+      "term": "well-groomed",
+      "pos": "adjective",
+      "ipa": "/ˌwel ˈɡruːmd/",
+      "definition": "having a neat, clean and carefully cared-for appearance, especially hair and nails",
+      "example": "Airline cabin crew are expected to be well-groomed at all times, and some companies have detailed rules about hair and make-up.",
+      "collocations": [
+        "a well-groomed beard",
+        "a well-groomed appearance",
+        "well-groomed staff"
+      ],
+      "family": [
+        "grooming (n)",
+        "groom (v)"
+      ],
+      "band": 7,
+      "note": "Positive and neutral in register. 'Grooming' is the noun: 'personal grooming'. Hyphenate it before a noun.",
+      "tags": [
+        "appearance",
+        "work"
+      ]
+    },
+    {
+      "id": "beauty-standards",
+      "term": "beauty standards",
+      "pos": "noun",
+      "ipa": "/ˈbjuːti ˌstændədz/",
+      "definition": "the ideas that a society shares about what kind of face and body is attractive",
+      "example": "Unrealistic beauty standards promoted in advertising may lead some young people to feel permanently dissatisfied with how they look.",
+      "collocations": [
+        "unrealistic beauty standards",
+        "Western beauty standards",
+        "challenge beauty standards"
+      ],
+      "band": 7,
+      "note": "Usually plural. Often paired with 'unrealistic' or 'narrow' in essays about media and advertising.",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "id": "airbrushed",
+      "term": "airbrushed",
+      "pos": "adjective",
+      "ipa": "/ˈeəbrʌʃt/",
+      "definition": "used about a photograph that has been changed, usually digitally, to make a person look more attractive",
+      "example": "Some countries now require advertisers to label airbrushed images so that viewers know the photo has been altered.",
+      "collocations": [
+        "airbrushed images",
+        "heavily airbrushed",
+        "airbrushed models"
+      ],
+      "family": [
+        "airbrush (v)",
+        "airbrushing (n)"
+      ],
+      "band": 8,
+      "note": "Also a verb: 'The photo was airbrushed.' 'Retouched' and 'edited' are close alternatives.",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "id": "cosmetic-surgery",
+      "term": "cosmetic surgery",
+      "pos": "noun",
+      "ipa": "/kɒzˌmetɪk ˈsɜːdʒəri/",
+      "definition": "medical operations that are done to improve a person's appearance rather than their health",
+      "example": "Cosmetic surgery appears to be growing in popularity among young adults, which worries some doctors because the risks are often underestimated.",
+      "collocations": [
+        "have cosmetic surgery",
+        "undergo cosmetic surgery",
+        "the cosmetic surgery industry"
+      ],
+      "band": 6,
+      "note": "Uncountable. 'Plastic surgery' is close in meaning but also includes repair after injury. The verb is 'have' or 'undergo', not 'do'.",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "id": "vanity",
+      "term": "vanity",
+      "pos": "noun",
+      "ipa": "/ˈvænəti/",
+      "definition": "too much interest in and pride about your own appearance or achievements",
+      "example": "Some people dismiss an interest in clothes as vanity, but for many it is simply a way of expressing who they are.",
+      "collocations": [
+        "pure vanity",
+        "out of vanity",
+        "personal vanity"
+      ],
+      "family": [
+        "vain (adj)"
+      ],
+      "band": 8,
+      "note": "Uncountable and critical. The adjective 'vain' means too proud of your looks: 'He's quite vain about his hair.'",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "id": "superficial",
+      "term": "superficial",
+      "pos": "adjective",
+      "ipa": "/ˌsuːpəˈfɪʃl/",
+      "definition": "caring only about things that are easy to see, such as appearance, rather than about more important qualities",
+      "example": "Critics claim that a culture obsessed with clothes and looks is superficial, but fashion can also be a serious creative industry.",
+      "collocations": [
+        "a superficial society",
+        "superficial judgements",
+        "rather superficial"
+      ],
+      "family": [
+        "superficially (adv)",
+        "superficiality (n)"
+      ],
+      "band": 7,
+      "note": "Critical in tone. It can also mean 'not deep or serious' about an injury or understanding: 'a superficial wound', 'a superficial knowledge of the subject'.",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "id": "skin-deep",
+      "term": "skin-deep",
+      "pos": "adjective",
+      "ipa": "/ˌskɪn ˈdiːp/",
+      "definition": "only on the surface and not affecting deeper qualities",
+      "example": "The saying that beauty is only skin-deep reminds us that character matters far more than appearance in the long run.",
+      "collocations": [
+        "beauty is only skin-deep",
+        "merely skin-deep"
+      ],
+      "band": 7,
+      "note": "Most often in the fixed saying 'Beauty is only skin-deep.' After a verb it is often written without a hyphen: 'Their friendliness was only skin deep.'",
+      "tags": [
+        "appearance"
+      ]
+    },
+    {
+      "id": "good-looks",
+      "term": "good looks",
+      "pos": "noun",
+      "ipa": "/ˌɡʊd ˈlʊks/",
+      "definition": "an attractive appearance, especially an attractive face",
+      "example": "Some studies suggest that good looks can bring advantages in job interviews, which raises questions about fairness in hiring.",
+      "collocations": [
+        "rely on your good looks",
+        "natural good looks",
+        "striking good looks"
+      ],
+      "band": 6,
+      "note": "Always plural with this meaning: 'his good looks', not 'his good look'. 'Looks' alone can also mean appearance: 'judged on their looks'.",
+      "tags": [
+        "appearance"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1454 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-animals",
+  "title": "Animals, pets and wildlife",
+  "description": "Seventy words and expressions for discussing our relationship with animals in Writing Task 2 and Speaking Part 3: owning and caring for pets, zoos and animals used for entertainment, the ethics of animal testing, protecting wildlife and the debate over farm animals and eating meat, from 'rehome' and 'cruelty-free' to 'flagship species' and 'flexitarian', with collocations, word families and notes on common slips.",
+  "category": "topic",
+  "topic": "nature",
+  "items": [
+    {
+      "id": "pet-ownership",
+      "term": "pet ownership",
+      "pos": "noun",
+      "ipa": "/ˈpet ˌəʊnəʃɪp/",
+      "definition": "the fact of having an animal at home as a pet, including the duties of looking after it",
+      "example": "Pet ownership rose in many countries during the pandemic, but some shelters later reported a rise in animals being given up by owners who could no longer care for them.",
+      "collocations": [
+        "responsible pet ownership",
+        "the cost of pet ownership",
+        "rates of pet ownership"
+      ],
+      "family": [
+        "pet owner (n)",
+        "own (v)"
+      ],
+      "band": 6,
+      "note": "A useful formal noun for essays: 'the benefits of pet ownership' sounds more academic than 'having a pet'. The person is a 'pet owner'.",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "companion-animal",
+      "term": "companion animal",
+      "pos": "noun",
+      "ipa": "/kəmˈpænjən ˌænɪml/",
+      "definition": "an animal such as a dog or cat that is kept mainly for company rather than for work or food",
+      "example": "Some welfare charities prefer the term 'companion animal' because they feel that 'pet' makes an animal sound like a possession.",
+      "synonyms": [
+        "pet"
+      ],
+      "collocations": [
+        "keep a companion animal",
+        "the needs of companion animals",
+        "companion animals such as dogs and cats"
+      ],
+      "band": 7,
+      "note": "More formal than 'pet' and common in academic and charity writing, so it is a good way to avoid repeating 'pet' in an essay.",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "animal-lover",
+      "term": "animal lover",
+      "pos": "noun",
+      "ipa": "/ˈænɪml ˌlʌvə(r)/",
+      "definition": "a person who is very fond of animals and cares about how they are treated",
+      "example": "As a lifelong animal lover, I find it hard to watch documentaries about the way some puppies are bred for sale.",
+      "collocations": [
+        "a keen animal lover",
+        "a nation of animal lovers",
+        "be a big animal lover"
+      ],
+      "band": 5,
+      "note": "Natural in Speaking: 'I'm a real animal lover, so...'. Do not say 'an animals lover'; the first noun stays singular.",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "mans-best-friend",
+      "term": "man's best friend",
+      "pos": "idiom",
+      "ipa": "/ˌmænz ˌbest ˈfrend/",
+      "definition": "a traditional way of referring to the dog, because dogs are thought to be loyal companions to people",
+      "example": "Dogs are often called man's best friend, and studies showing how well they read human faces suggest the bond is more than a saying.",
+      "collocations": [
+        "known as man's best friend",
+        "truly man's best friend",
+        "often called man's best friend"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "A fixed expression that always means the dog. Fine in Speaking, but in an essay use it once at most and never as your opening line.",
+      "tags": [
+        "pets",
+        "idioms"
+      ]
+    },
+    {
+      "id": "a-dog-person",
+      "term": "a dog person",
+      "pos": "phrase",
+      "ipa": "/ə ˈdɒɡ ˌpɜːsn/",
+      "definition": "someone who prefers dogs to other animals, especially to cats",
+      "example": "I'm definitely a dog person: dogs are so pleased to see you, whereas cats seem to put up with their owners rather than enjoy them.",
+      "collocations": [
+        "be a dog person",
+        "more of a dog person",
+        "not really a dog person"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "The same pattern gives 'a cat person' and even 'a morning person'. It is conversational, so keep it for Speaking rather than Writing.",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "stray",
+      "term": "stray",
+      "pos": "adjective",
+      "ipa": "/streɪ/",
+      "definition": "used to describe a pet animal that has no home or has become lost and lives on the streets",
+      "example": "In some cities, stray dogs gather in packs and can be a real danger to children walking to school.",
+      "collocations": [
+        "stray dogs",
+        "stray cats",
+        "a stray animal"
+      ],
+      "family": [
+        "stray (n)"
+      ],
+      "band": 6,
+      "note": "Also a noun: 'The shelter takes in hundreds of strays every year.' The adjective goes before the noun; do not write 'a dog which is stray'.",
+      "tags": [
+        "pets",
+        "welfare"
+      ]
+    },
+    {
+      "id": "animal-shelter",
+      "term": "animal shelter",
+      "pos": "noun",
+      "ipa": "/ˈænɪml ˌʃeltə(r)/",
+      "definition": "a place where lost, unwanted or badly treated animals are looked after until new owners can be found for them",
+      "example": "Instead of buying a puppy, my family adopted a two-year-old dog from a local animal shelter.",
+      "synonyms": [
+        "rescue centre",
+        "animal rescue"
+      ],
+      "collocations": [
+        "a local animal shelter",
+        "adopt from an animal shelter",
+        "volunteer at an animal shelter"
+      ],
+      "band": 5,
+      "note": "In British English 'rescue centre' and 'animal rescue' are just as common. You 'adopt' an animal from a shelter rather than 'buy' it.",
+      "tags": [
+        "pets",
+        "welfare"
+      ]
+    },
+    {
+      "id": "rehome",
+      "term": "rehome",
+      "pos": "verb",
+      "ipa": "/ˌriːˈhəʊm/",
+      "definition": "to find a new home for a pet whose owner can no longer keep it",
+      "example": "Every January, many rescue charities struggle to rehome puppies that were given as Christmas presents and then abandoned.",
+      "collocations": [
+        "rehome a dog",
+        "be rehomed",
+        "struggle to rehome"
+      ],
+      "family": [
+        "rehoming (n)"
+      ],
+      "band": 7,
+      "note": "Mainly British and often passive: 'The cats were rehomed with local families.' The noun is 'rehoming', as in 'a rehoming centre'.",
+      "tags": [
+        "pets",
+        "welfare"
+      ]
+    },
+    {
+      "id": "neuter",
+      "term": "neuter",
+      "pos": "verb",
+      "ipa": "/ˈnjuːtə(r)/",
+      "definition": "to remove part of an animal's sex organs so that it cannot produce young",
+      "example": "Several councils offer to have pets neutered for free, hoping to cut the number of unwanted kittens born each spring.",
+      "collocations": [
+        "neuter a cat",
+        "have a pet neutered",
+        "neutered males"
+      ],
+      "family": [
+        "neutering (n)",
+        "neutered (adj)"
+      ],
+      "band": 7,
+      "note": "Usually with 'have': 'We had our dog neutered.' 'Neuter' can be used for both sexes, while 'spay' is used only for females.",
+      "tags": [
+        "pets",
+        "welfare"
+      ]
+    },
+    {
+      "id": "microchip",
+      "term": "microchip",
+      "pos": "verb",
+      "ipa": "/ˈmaɪkrəʊtʃɪp/",
+      "definition": "to put a tiny electronic device under an animal's skin so that it can be identified and returned if it gets lost",
+      "example": "In the UK it is a legal requirement to microchip dogs, which makes it far easier to reunite lost pets with their owners.",
+      "collocations": [
+        "microchip a dog",
+        "be microchipped",
+        "compulsory microchipping"
+      ],
+      "family": [
+        "microchip (n)",
+        "microchipping (n)"
+      ],
+      "band": 7,
+      "note": "Also a noun: 'The vet scanned the cat for a microchip.' Note the double 'p' in 'microchipped' and 'microchipping'.",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "pedigree",
+      "term": "pedigree",
+      "pos": "adjective",
+      "ipa": "/ˈpedɪɡriː/",
+      "definition": "used to describe an animal whose parents and ancestors are all of the same breed and are officially recorded",
+      "example": "Some pedigree dogs suffer serious breathing problems because they have been bred for a particular look rather than for good health.",
+      "collocations": [
+        "a pedigree dog",
+        "pedigree cats",
+        "pedigree breeds"
+      ],
+      "family": [
+        "pedigree (n)"
+      ],
+      "band": 7,
+      "note": "Often contrasted with 'mixed-breed' or the informal 'mongrel'. As a noun it means the record of an animal's ancestors: 'a dog with a long pedigree'.",
+      "tags": [
+        "pets",
+        "welfare"
+      ]
+    },
+    {
+      "id": "house-trained",
+      "term": "house-trained",
+      "pos": "adjective",
+      "ipa": "/ˈhaʊs ˌtreɪnd/",
+      "definition": "used to describe a pet that has learned to go to the toilet outside or in a special place, not inside the house",
+      "example": "Adopting an older dog can suit busy families, since it is usually already house-trained.",
+      "collocations": [
+        "fully house-trained",
+        "be house-trained",
+        "get a puppy house-trained"
+      ],
+      "band": 6,
+      "note": "British English; American English says 'housebroken'. Keep the hyphen before a noun too: 'a house-trained puppy'.",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "on-a-lead",
+      "term": "on a lead",
+      "pos": "phrase",
+      "ipa": "/ɒn ə ˈliːd/",
+      "definition": "held by a long strap that is fixed to an animal's collar, so that it cannot run off",
+      "example": "Dogs must be kept on a lead in many city parks, especially near playgrounds and ponds.",
+      "synonyms": [
+        "on a leash"
+      ],
+      "collocations": [
+        "keep a dog on a lead",
+        "walk a dog on a lead",
+        "dogs must be on a lead"
+      ],
+      "band": 6,
+      "note": "British English; American English uses 'on a leash'. The opposite is 'off the lead': 'He lets the dog off the lead on the beach.'",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "vet",
+      "term": "vet",
+      "pos": "noun",
+      "ipa": "/vet/",
+      "definition": "a person whose job is to give medical care to animals that are ill or injured",
+      "example": "Many owners only realise how expensive animals are when the first large vet bill arrives after an accident.",
+      "collocations": [
+        "take a pet to the vet",
+        "vet bills",
+        "a qualified vet"
+      ],
+      "family": [
+        "veterinary (adj)",
+        "veterinarian (n)"
+      ],
+      "band": 5,
+      "note": "Short for 'veterinary surgeon' in British English; Americans also say 'veterinarian'. 'The vet's' can mean the place: 'She's at the vet's.'",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "pamper",
+      "term": "pamper",
+      "pos": "verb",
+      "ipa": "/ˈpæmpə(r)/",
+      "definition": "to give a person or animal a lot of attention and treat them in a very generous or comfortable way",
+      "example": "Some owners pamper their dogs with birthday cakes and designer coats, which critics see as treating animals like toddlers.",
+      "collocations": [
+        "pamper a pet",
+        "be pampered",
+        "a pampered lifestyle"
+      ],
+      "family": [
+        "pampered (adj)"
+      ],
+      "band": 6,
+      "note": "Often slightly critical, suggesting too much care: 'pampered pets'. Compare 'spoil', which suggests the animal or child then behaves badly.",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "low-maintenance",
+      "term": "low-maintenance",
+      "pos": "adjective",
+      "ipa": "/ˌləʊ ˈmeɪntənəns/",
+      "definition": "needing very little time, money or effort to look after",
+      "example": "For people who work long hours, a low-maintenance pet such as a goldfish may be a more realistic choice than a puppy.",
+      "antonyms": [
+        "high-maintenance"
+      ],
+      "collocations": [
+        "a low-maintenance pet",
+        "relatively low-maintenance",
+        "fairly low-maintenance"
+      ],
+      "band": 6,
+      "note": "Usually hyphenated, in all positions. The opposite, 'high-maintenance', can also describe a person who needs a lot of attention.",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "puppy-farm",
+      "term": "puppy farm",
+      "pos": "noun",
+      "ipa": "/ˈpʌpi ˌfɑːm/",
+      "definition": "a business that breeds large numbers of dogs for profit, often keeping them in poor conditions with little care for their health",
+      "example": "Puppies bought online without seeing the mother may well come from a puppy farm, where hygiene and welfare are often poor.",
+      "synonyms": [
+        "puppy mill"
+      ],
+      "collocations": [
+        "crack down on puppy farms",
+        "a puppy farm raid",
+        "buy from a puppy farm"
+      ],
+      "family": [
+        "puppy farming (n)",
+        "puppy farmer (n)"
+      ],
+      "band": 7,
+      "note": "British English; American English says 'puppy mill'. It is a strongly negative term, so use it for clearly bad practices, not for every breeder.",
+      "tags": [
+        "pets",
+        "welfare"
+      ]
+    },
+    {
+      "id": "pet-friendly",
+      "term": "pet-friendly",
+      "pos": "adjective",
+      "ipa": "/ˌpet ˈfrendli/",
+      "definition": "allowing pets or suitable for people who have pets",
+      "example": "Finding pet-friendly rented accommodation is so difficult that some tenants feel forced to give up their animals.",
+      "collocations": [
+        "pet-friendly accommodation",
+        "a pet-friendly hotel",
+        "make workplaces more pet-friendly"
+      ],
+      "band": 6,
+      "note": "Follows the same pattern as 'child-friendly' and 'eco-friendly'. Keep the hyphen in all positions.",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "assistance-dog",
+      "term": "assistance dog",
+      "pos": "noun",
+      "ipa": "/əˈsɪstəns ˌdɒɡ/",
+      "definition": "a dog that is specially trained to help a disabled person, for example by guiding someone who is blind",
+      "example": "In the UK, shops and taxi drivers are generally not allowed to turn away a customer with an assistance dog.",
+      "synonyms": [
+        "guide dog",
+        "service dog"
+      ],
+      "collocations": [
+        "a trained assistance dog",
+        "use an assistance dog",
+        "assistance dogs for the blind"
+      ],
+      "band": 6,
+      "note": "A 'guide dog' helps blind people; 'assistance dog' is the wider term. American English often says 'service dog'.",
+      "tags": [
+        "pets",
+        "working-animals"
+      ]
+    },
+    {
+      "id": "animal-assisted-therapy",
+      "term": "animal-assisted therapy",
+      "pos": "noun",
+      "ipa": "/ˌænɪml əˌsɪstɪd ˈθerəpi/",
+      "definition": "the use of contact with animals such as dogs or horses to help people recover from illness or cope with stress",
+      "example": "Some hospitals and care homes now use animal-assisted therapy, and staff report that patients seem calmer after a visit from a trained dog.",
+      "collocations": [
+        "a form of animal-assisted therapy",
+        "animal-assisted therapy programmes",
+        "the benefits of animal-assisted therapy"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A formal term suited to Writing. In Speaking you can simply say 'therapy dogs' or 'bringing dogs into hospitals'.",
+      "tags": [
+        "pets",
+        "working-animals"
+      ]
+    },
+    {
+      "id": "put-to-sleep",
+      "term": "put to sleep",
+      "pos": "phrase",
+      "ipa": "/ˌpʊt tə ˈsliːp/",
+      "definition": "to kill a sick, old or unwanted animal painlessly, usually with an injection",
+      "example": "When our old cat became too ill to eat, the vet gently advised us to have her put to sleep.",
+      "synonyms": [
+        "euthanise",
+        "put down"
+      ],
+      "collocations": [
+        "have an animal put to sleep",
+        "be put to sleep",
+        "the decision to put a pet to sleep"
+      ],
+      "band": 6,
+      "note": "A polite way to talk about a painful subject; the formal word is 'euthanise'. Usually passive or with 'have': 'We had to have him put to sleep.'",
+      "tags": [
+        "pets"
+      ]
+    },
+    {
+      "id": "feral",
+      "term": "feral",
+      "pos": "adjective",
+      "ipa": "/ˈferəl/",
+      "definition": "used to describe an animal that was once kept by people, or comes from such animals, but now lives wild",
+      "example": "Feral cats are thought to kill large numbers of birds every year, which is why some conservationists call for them to be controlled.",
+      "collocations": [
+        "feral cats",
+        "feral pigeons",
+        "a feral population"
+      ],
+      "band": 7,
+      "note": "Different from 'wild': a feral animal belongs to a domestic species but no longer lives with people.",
+      "tags": [
+        "pets",
+        "conservation"
+      ]
+    },
+    {
+      "id": "zookeeper",
+      "term": "zookeeper",
+      "pos": "noun",
+      "ipa": "/ˈzuːkiːpə(r)/",
+      "definition": "a person whose job is to feed and look after the animals in a zoo",
+      "example": "When I was little, I wanted to be a zookeeper, mainly because I thought they spent all day playing with penguins.",
+      "collocations": [
+        "an experienced zookeeper",
+        "work as a zookeeper",
+        "zookeepers and vets"
+      ],
+      "band": 5,
+      "note": "One word in modern British English, though 'zoo keeper' is also seen. The workplace is a 'zoo', not a 'zoo park'.",
+      "tags": [
+        "zoos"
+      ]
+    },
+    {
+      "id": "safari-park",
+      "term": "safari park",
+      "pos": "noun",
+      "ipa": "/səˈfɑːri ˌpɑːk/",
+      "definition": "a large park where wild animals live in fairly open spaces and visitors drive through to look at them",
+      "example": "Safari parks give animals more room than traditional zoos, although the climate may still be very different from their natural home.",
+      "synonyms": [
+        "wildlife park"
+      ],
+      "collocations": [
+        "visit a safari park",
+        "a drive-through safari park",
+        "animals in a safari park"
+      ],
+      "band": 6,
+      "note": "A safari park keeps animals in large enclosed grounds; 'go on safari' means travelling to watch animals in the wild, usually in Africa.",
+      "tags": [
+        "zoos"
+      ]
+    },
+    {
+      "id": "petting-zoo",
+      "term": "petting zoo",
+      "pos": "noun",
+      "ipa": "/ˈpetɪŋ ˌzuː/",
+      "definition": "a small zoo where children can touch and feed gentle animals such as goats, rabbits and lambs",
+      "example": "For city children who have never seen a real sheep, a trip to a petting zoo can be a memorable first lesson about farm life.",
+      "synonyms": [
+        "city farm",
+        "children's farm"
+      ],
+      "collocations": [
+        "take children to a petting zoo",
+        "a small petting zoo",
+        "petting zoo animals"
+      ],
+      "band": 6,
+      "note": "British English also says 'children's farm' or 'city farm'. 'Pet' as a verb means to stroke an animal gently.",
+      "tags": [
+        "zoos"
+      ]
+    },
+    {
+      "id": "performing-animal",
+      "term": "performing animal",
+      "pos": "noun",
+      "ipa": "/pəˌfɔːmɪŋ ˈænɪml/",
+      "definition": "an animal that has been trained to do tricks in front of an audience, for example in a circus",
+      "example": "Dozens of countries have banned wild performing animals from travelling circuses, partly because the training methods can be harsh.",
+      "collocations": [
+        "ban performing animals",
+        "the use of performing animals",
+        "performing animals in circuses"
+      ],
+      "band": 7,
+      "note": "Usually plural in general statements. A clear example to use in essays on whether animals should be used for entertainment.",
+      "tags": [
+        "zoos",
+        "welfare"
+      ]
+    },
+    {
+      "id": "natural-behaviour",
+      "term": "natural behaviour",
+      "pos": "noun",
+      "ipa": "/ˌnætʃrəl bɪˈheɪvjə(r)/",
+      "definition": "the actions an animal would normally carry out in the wild, such as hunting, digging or living in groups",
+      "example": "Critics argue that even large enclosures prevent animals from showing their natural behaviour, such as travelling long distances.",
+      "collocations": [
+        "express natural behaviour",
+        "show natural behaviour",
+        "restrict natural behaviour"
+      ],
+      "band": 7,
+      "note": "British spelling is 'behaviour'. It is usually uncountable, but welfare scientists also use the plural 'natural behaviours'.",
+      "tags": [
+        "zoos",
+        "welfare"
+      ]
+    },
+    {
+      "id": "animal-rights",
+      "term": "animal rights",
+      "pos": "noun",
+      "ipa": "/ˌænɪml ˈraɪts/",
+      "definition": "the idea that animals should not be used or harmed by people, for example for food, research or entertainment",
+      "example": "Animal rights groups have campaigned for decades against the use of animals in circuses and fashion.",
+      "collocations": [
+        "animal rights activists",
+        "animal rights campaigners",
+        "the animal rights movement"
+      ],
+      "band": 6,
+      "note": "Not the same as 'animal welfare': welfare campaigners want animals treated well when we use them, whereas rights campaigners reject using them at all.",
+      "tags": [
+        "welfare",
+        "ethics"
+      ]
+    },
+    {
+      "id": "mistreat",
+      "term": "mistreat",
+      "pos": "verb",
+      "ipa": "/ˌmɪsˈtriːt/",
+      "definition": "to treat a person or animal cruelly or unfairly",
+      "example": "Undercover filming has revealed that some farms mistreat animals behind closed doors, which has led to calls for cameras in every barn.",
+      "synonyms": [
+        "ill-treat",
+        "abuse"
+      ],
+      "collocations": [
+        "mistreat animals",
+        "be badly mistreated",
+        "accused of mistreating"
+      ],
+      "family": [
+        "mistreatment (n)"
+      ],
+      "band": 7,
+      "note": "A slightly formal verb that avoids repeating 'cruel'. The noun is 'mistreatment'; 'ill-treat' and 'ill-treatment' mean the same.",
+      "tags": [
+        "welfare"
+      ]
+    },
+    {
+      "id": "inflict",
+      "term": "inflict",
+      "pos": "verb",
+      "ipa": "/ɪnˈflɪkt/",
+      "definition": "to make someone or something suffer something unpleasant, such as pain or damage",
+      "example": "No fashion trend, campaigners say, can justify the suffering that fur farming inflicts on millions of animals.",
+      "collocations": [
+        "inflict pain on",
+        "inflict suffering on",
+        "inflict unnecessary harm"
+      ],
+      "family": [
+        "infliction (n)"
+      ],
+      "band": 7,
+      "note": "The pattern is 'inflict + noun + on'. Do not say 'inflict an animal with pain'; say 'inflict pain on an animal'.",
+      "tags": [
+        "welfare",
+        "testing"
+      ]
+    },
+    {
+      "id": "educational-value",
+      "term": "educational value",
+      "pos": "noun",
+      "ipa": "/ˌedʒuˌkeɪʃənl ˈvæljuː/",
+      "definition": "how useful something is for teaching people or helping them learn",
+      "example": "Supporters of zoos point to their educational value, though it is hard to measure how much a quick visit really teaches children.",
+      "collocations": [
+        "have educational value",
+        "little educational value",
+        "of real educational value"
+      ],
+      "band": 7,
+      "note": "Useful in both sides of the zoo debate: 'Zoos claim an educational value that research does not always support.'",
+      "tags": [
+        "zoos"
+      ]
+    },
+    {
+      "id": "spectacle",
+      "term": "spectacle",
+      "pos": "noun",
+      "ipa": "/ˈspektəkl/",
+      "definition": "an unusual or impressive event or sight, especially one put on for an audience to watch",
+      "example": "Turning wild animals into a spectacle for paying crowds sends children the message that animals exist to entertain us.",
+      "collocations": [
+        "a public spectacle",
+        "a grand spectacle",
+        "turn animals into a spectacle"
+      ],
+      "band": 8,
+      "note": "Can be neutral ('a dazzling spectacle') or critical. 'Make a spectacle of yourself' means to behave in a silly way in public.",
+      "tags": [
+        "zoos",
+        "ethics"
+      ]
+    },
+    {
+      "id": "bullfighting",
+      "term": "bullfighting",
+      "pos": "noun",
+      "ipa": "/ˈbʊlfaɪtɪŋ/",
+      "definition": "a traditional public event, especially in Spain and parts of Latin America, in which a person fights and usually kills a bull",
+      "example": "Bullfighting is a clear example of a tradition that some regard as cultural heritage and others as plain cruelty.",
+      "collocations": [
+        "ban bullfighting",
+        "the tradition of bullfighting",
+        "opponents of bullfighting"
+      ],
+      "family": [
+        "bullfight (n)",
+        "bullfighter (n)"
+      ],
+      "band": 6,
+      "note": "Uncountable. The event is 'a bullfight' and the fighter 'a bullfighter'. A good example for essays on tradition versus animal welfare.",
+      "tags": [
+        "welfare",
+        "ethics"
+      ]
+    },
+    {
+      "id": "blood-sport",
+      "term": "blood sport",
+      "pos": "noun",
+      "ipa": "/ˈblʌd ˌspɔːt/",
+      "definition": "a sport or activity in which animals are hunted or made to fight and are often killed",
+      "example": "Many people who eat meat still feel uneasy about blood sports, because the animal is killed for fun rather than for food.",
+      "collocations": [
+        "ban blood sports",
+        "take part in blood sports",
+        "opposition to blood sports"
+      ],
+      "band": 8,
+      "note": "Usually plural and usually disapproving. Examples include fox hunting, dog fighting and cockfighting.",
+      "tags": [
+        "welfare",
+        "ethics"
+      ]
+    },
+    {
+      "id": "barbaric",
+      "term": "barbaric",
+      "pos": "adjective",
+      "ipa": "/bɑːˈbærɪk/",
+      "definition": "extremely cruel and violent, in a way that seems unacceptable in a civilised society",
+      "example": "To many visitors, the sight of a bear dancing on a chain for tourists seems frankly barbaric.",
+      "synonyms": [
+        "savage"
+      ],
+      "collocations": [
+        "a barbaric practice",
+        "a barbaric tradition",
+        "utterly barbaric"
+      ],
+      "family": [
+        "barbarity (n)",
+        "barbarian (n)"
+      ],
+      "band": 7,
+      "note": "A very strong word; in an essay, hedge it: 'what many regard as a barbaric practice'. The noun 'barbarity' is formal.",
+      "tags": [
+        "welfare",
+        "ethics"
+      ]
+    },
+    {
+      "id": "marine-park",
+      "term": "marine park",
+      "pos": "noun",
+      "ipa": "/məˌriːn ˈpɑːk/",
+      "definition": "a place where sea animals such as dolphins, whales and seals are kept in large pools, often performing shows for visitors",
+      "example": "Footage of orcas swimming in circles in small concrete tanks has turned many tourists against marine parks.",
+      "collocations": [
+        "visit a marine park",
+        "dolphins in marine parks",
+        "close down marine parks"
+      ],
+      "band": 7,
+      "note": "Also used for a protected area of sea, as in 'the Great Barrier Reef Marine Park', so make the meaning clear from context.",
+      "tags": [
+        "zoos",
+        "welfare"
+      ]
+    },
+    {
+      "id": "laboratory-animal",
+      "term": "laboratory animal",
+      "pos": "noun",
+      "ipa": "/ləˈbɒrətri ˌænɪml/",
+      "definition": "an animal such as a mouse, rat or rabbit that is kept in a laboratory and used in scientific experiments",
+      "example": "Strict rules usually govern how laboratory animals are housed, but critics question whether any cage can meet their needs.",
+      "synonyms": [
+        "lab animal",
+        "test animal"
+      ],
+      "collocations": [
+        "the use of laboratory animals",
+        "the welfare of laboratory animals",
+        "replace laboratory animals"
+      ],
+      "band": 7,
+      "note": "'Lab animal' is the informal short form. Note the British stress 'laBORatory', unlike American 'LABoratory'.",
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "guinea-pig",
+      "term": "guinea pig",
+      "pos": "idiom",
+      "ipa": "/ˈɡɪni ˌpɪɡ/",
+      "definition": "a person or thing used to test whether something new works, such as a drug, product or idea",
+      "example": "Volunteers in early drug trials are, in a sense, human guinea pigs, so they must be fully informed of the risks.",
+      "collocations": [
+        "act as a guinea pig",
+        "human guinea pigs",
+        "use people as guinea pigs"
+      ],
+      "band": 6,
+      "note": "Literally a small furry pet; the figurative sense comes from its long use in experiments. 'Be a guinea pig for' is the usual pattern.",
+      "tags": [
+        "testing",
+        "idioms"
+      ]
+    },
+    {
+      "id": "cruelty-free",
+      "term": "cruelty-free",
+      "pos": "adjective",
+      "ipa": "/ˌkruːəlti ˈfriː/",
+      "definition": "used to describe products, especially cosmetics, that have been made without being tested on animals",
+      "example": "Younger shoppers increasingly check for a cruelty-free label before buying shampoo or make-up.",
+      "collocations": [
+        "cruelty-free cosmetics",
+        "certified cruelty-free",
+        "a cruelty-free brand"
+      ],
+      "band": 6,
+      "note": "Usually before a noun, with a hyphen. Note that 'cruelty-free' is about testing; it does not always mean the product is vegan.",
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "vivisection",
+      "term": "vivisection",
+      "pos": "noun",
+      "ipa": "/ˌvɪvɪˈsekʃn/",
+      "definition": "the practice of doing experiments on live animals for scientific research, especially operations",
+      "example": "The debate over vivisection is far from new; campaigners were protesting against it more than a century ago.",
+      "collocations": [
+        "oppose vivisection",
+        "anti-vivisection campaigners",
+        "the ethics of vivisection"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A loaded word used mostly by opponents. In a neutral essay, 'animal experimentation' or 'research on animals' is safer.",
+      "tags": [
+        "testing",
+        "ethics"
+      ]
+    },
+    {
+      "id": "medical-research",
+      "term": "medical research",
+      "pos": "noun",
+      "ipa": "/ˌmedɪkl rɪˈsɜːtʃ/",
+      "definition": "scientific study that aims to understand diseases and find new ways to prevent or treat them",
+      "example": "Few people would deny that some medical research on animals has led to treatments that saved human lives.",
+      "collocations": [
+        "fund medical research",
+        "advances in medical research",
+        "carry out medical research"
+      ],
+      "band": 6,
+      "note": "A neutral term often used alongside 'animal testing' in Task 2. To sound balanced, contrast it with testing for cosmetics, which many people find much harder to justify.",
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "cosmetics",
+      "term": "cosmetics",
+      "pos": "noun",
+      "ipa": "/kɒzˈmetɪks/",
+      "definition": "substances such as creams, lipstick and powder that people put on their face or body to look more attractive",
+      "example": "Testing cosmetics on animals is much harder to defend than testing medicines, since nobody's life depends on a new lipstick.",
+      "synonyms": [
+        "make-up",
+        "beauty products"
+      ],
+      "collocations": [
+        "test cosmetics on animals",
+        "the cosmetics industry",
+        "natural cosmetics"
+      ],
+      "family": [
+        "cosmetic (adj)"
+      ],
+      "band": 6,
+      "note": "Usually plural. The adjective 'cosmetic' also means 'only on the surface': 'cosmetic changes to the law'.",
+      "tags": [
+        "testing"
+      ]
+    },
+    {
+      "id": "a-necessary-evil",
+      "term": "a necessary evil",
+      "pos": "idiom",
+      "ipa": "/ə ˌnesəsəri ˈiːvl/",
+      "definition": "something unpleasant or harmful that you accept because it is needed to achieve a more important result",
+      "example": "Many scientists regard animal research as a necessary evil, hoping it will become unnecessary as alternatives improve.",
+      "collocations": [
+        "accept it as a necessary evil",
+        "see it as a necessary evil",
+        "at best a necessary evil"
+      ],
+      "band": 7,
+      "note": "A neat way to concede a point in an essay. Usually with 'a', and often after 'see', 'regard' or 'accept' something 'as'.",
+      "tags": [
+        "testing",
+        "idioms"
+      ]
+    },
+    {
+      "id": "the-greater-good",
+      "term": "the greater good",
+      "pos": "phrase",
+      "ipa": "/ðə ˌɡreɪtə ˈɡʊd/",
+      "definition": "the benefit of most people or of society as a whole, which may be more important than the interests of an individual",
+      "example": "Supporters of animal research argue that the suffering of a few animals is justified for the greater good of human health.",
+      "collocations": [
+        "for the greater good",
+        "serve the greater good",
+        "make sacrifices for the greater good"
+      ],
+      "band": 7,
+      "note": "Almost always in 'for the greater good'. Useful when presenting a view you then question: 'Some claim it is for the greater good, but...'",
+      "tags": [
+        "testing",
+        "ethics"
+      ]
+    },
+    {
+      "id": "moral-status",
+      "term": "moral status",
+      "pos": "noun",
+      "ipa": "/ˌmɒrəl ˈsteɪtəs/",
+      "definition": "the degree to which a being's interests should be considered when people decide what is right or wrong to do to it",
+      "example": "Much of the debate about animal research comes down to whether animals have the same moral status as humans.",
+      "collocations": [
+        "have moral status",
+        "the moral status of animals",
+        "grant moral status to"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A philosophical term that strengthens a Task 2 argument. Usually uncountable: 'the moral status of animals', 'the same moral status as humans'.",
+      "tags": [
+        "ethics",
+        "testing"
+      ]
+    },
+    {
+      "id": "feel-pain",
+      "term": "feel pain",
+      "pos": "phrase",
+      "ipa": "/ˌfiːl ˈpeɪn/",
+      "definition": "to be able to experience physical suffering",
+      "example": "Since there is growing evidence that fish can feel pain, some scientists argue that fishing for sport is harder to justify than people assume.",
+      "collocations": [
+        "the ability to feel pain",
+        "capable of feeling pain",
+        "feel pain in the same way"
+      ],
+      "band": 6,
+      "note": "'Pain' is usually uncountable here: say 'feel pain', not 'feel a pain', unless you mean one particular ache.",
+      "tags": [
+        "ethics",
+        "testing"
+      ]
+    },
+    {
+      "id": "draw-the-line",
+      "term": "draw the line",
+      "pos": "idiom",
+      "ipa": "/ˌdrɔː ðə ˈlaɪn/",
+      "definition": "to set a limit on what you are willing to accept or do",
+      "example": "I eat meat, but I draw the line at products from animals that are kept in cages too small to turn around in.",
+      "collocations": [
+        "draw the line at",
+        "where to draw the line",
+        "have to draw the line somewhere"
+      ],
+      "band": 7,
+      "note": "The pattern is 'draw the line at + noun or -ing'. 'The question is where to draw the line' is a handy phrase for Speaking Part 3.",
+      "tags": [
+        "ethics",
+        "idioms"
+      ]
+    },
+    {
+      "id": "a-slippery-slope",
+      "term": "a slippery slope",
+      "pos": "idiom",
+      "ipa": "/ə ˌslɪpəri ˈsləʊp/",
+      "definition": "a situation in which one action is likely to lead to a series of similar but worse actions that are hard to stop",
+      "example": "Opponents warn that allowing gene editing in farm animals could be a slippery slope towards editing humans.",
+      "collocations": [
+        "a slippery slope towards",
+        "the start of a slippery slope",
+        "a slippery slope argument"
+      ],
+      "band": 7,
+      "note": "Use it carefully in essays: examiners may see 'slippery slope' reasoning as weak unless you explain each step.",
+      "tags": [
+        "ethics",
+        "idioms"
+      ]
+    },
+    {
+      "id": "flagship-species",
+      "term": "flagship species",
+      "pos": "noun",
+      "ipa": "/ˈflæɡʃɪp ˌspiːʃiːz/",
+      "definition": "a popular, well-known animal, such as the giant panda or the tiger, used to win public support for protecting a whole habitat",
+      "example": "By raising money to save a flagship species like the tiger, charities can also protect the forest and the many less famous creatures within it.",
+      "collocations": [
+        "act as a flagship species",
+        "a flagship species for conservation",
+        "choose a flagship species"
+      ],
+      "band": 8,
+      "note": "'Species' is the same in the singular and the plural: 'one flagship species', 'several flagship species'.",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "human-wildlife-conflict",
+      "term": "human-wildlife conflict",
+      "pos": "noun",
+      "ipa": "/ˌhjuːmən ˈwaɪldlaɪf ˌkɒnflɪkt/",
+      "definition": "problems that arise when wild animals and people compete for space or food, for example when animals damage crops or attack livestock",
+      "example": "As farms spread into forests, cases of human-wildlife conflict, such as elephants raiding crops, are becoming more common.",
+      "collocations": [
+        "reduce human-wildlife conflict",
+        "cases of human-wildlife conflict",
+        "a source of human-wildlife conflict"
+      ],
+      "band": 8,
+      "note": "A key term for essays on why local people sometimes oppose conservation. It is uncountable when used in general.",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "wildlife-corridor",
+      "term": "wildlife corridor",
+      "pos": "noun",
+      "ipa": "/ˈwaɪldlaɪf ˌkɒrɪdɔː(r)/",
+      "definition": "a strip of natural land that connects two areas of habitat so that animals can move safely between them",
+      "example": "Planting a wildlife corridor of hedges and trees between two isolated woods could let small populations of dormice mix and breed again.",
+      "synonyms": [
+        "green corridor"
+      ],
+      "collocations": [
+        "create a wildlife corridor",
+        "a network of wildlife corridors",
+        "act as a wildlife corridor"
+      ],
+      "band": 8,
+      "note": "A good example of a practical solution in a problem-solution essay. Bridges built for animals are often called 'green bridges'.",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "national-park",
+      "term": "national park",
+      "pos": "noun",
+      "ipa": "/ˌnæʃnəl ˈpɑːk/",
+      "definition": "a large area of land that is protected by the government because of its natural beauty, plants or animals",
+      "example": "Visitor numbers to some national parks have grown so fast that rangers now limit how many cars can enter each day.",
+      "collocations": [
+        "create a national park",
+        "a national park ranger",
+        "within a national park"
+      ],
+      "band": 5,
+      "note": "Capitalise it only as part of a name: 'Yosemite National Park', but 'a national park in Kenya'.",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "ranger",
+      "term": "ranger",
+      "pos": "noun",
+      "ipa": "/ˈreɪndʒə(r)/",
+      "definition": "a person whose job is to look after and protect a park, forest or area of countryside and the animals in it",
+      "example": "Rangers in some reserves risk their lives every day to protect rhinos from armed gangs.",
+      "synonyms": [
+        "warden"
+      ],
+      "collocations": [
+        "a park ranger",
+        "a wildlife ranger",
+        "train and equip rangers"
+      ],
+      "band": 6,
+      "note": "Often with a defining noun: 'park ranger', 'forest ranger'. In British English the countryside job may also be called a 'warden'.",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "endemic",
+      "term": "endemic",
+      "pos": "adjective",
+      "ipa": "/enˈdemɪk/",
+      "definition": "living or growing naturally in only one particular area and nowhere else in the world",
+      "example": "Island species are especially vulnerable because many of them are endemic, so a single disaster could wipe them out entirely.",
+      "collocations": [
+        "endemic to",
+        "endemic species",
+        "an endemic bird"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "The pattern is 'endemic to + place': 'Lemurs are endemic to Madagascar.' In medicine, 'endemic' describes a disease that is always present in an area.",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "cull",
+      "term": "cull",
+      "pos": "verb",
+      "ipa": "/kʌl/",
+      "definition": "to kill some of the animals in a group, usually to reduce their numbers or to stop a disease from spreading",
+      "example": "The decision to cull thousands of birds after an outbreak of flu was criticised by some, but officials said it was the only way to stop it spreading.",
+      "collocations": [
+        "cull deer",
+        "a badger cull",
+        "be culled"
+      ],
+      "family": [
+        "cull (n)",
+        "culling (n)"
+      ],
+      "band": 7,
+      "note": "Also a noun: 'a cull'. Often passive. It is a neutral, official word; opponents may prefer 'slaughter' to show disapproval.",
+      "tags": [
+        "conservation",
+        "farming"
+      ]
+    },
+    {
+      "id": "whaling",
+      "term": "whaling",
+      "pos": "noun",
+      "ipa": "/ˈweɪlɪŋ/",
+      "definition": "the activity of hunting and killing whales for their meat, oil or other products",
+      "example": "Although commercial whaling has been largely banned since the 1980s, a few countries still hunt whales each year.",
+      "collocations": [
+        "commercial whaling",
+        "a ban on whaling",
+        "a whaling nation"
+      ],
+      "family": [
+        "whaler (n)",
+        "whale (n)"
+      ],
+      "band": 7,
+      "note": "Uncountable. Related words are 'whaler' (a person or ship that hunts whales) and 'whale-watching', a popular form of tourism.",
+      "tags": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "wildlife-tourism",
+      "term": "wildlife tourism",
+      "pos": "noun",
+      "ipa": "/ˈwaɪldlaɪf ˌtʊərɪzəm/",
+      "definition": "travel that is organised so that people can see wild animals, either in nature or in places such as sanctuaries",
+      "example": "Well-run wildlife tourism can give local communities a reason to protect animals, but badly run trips may stress the very creatures people come to see.",
+      "collocations": [
+        "responsible wildlife tourism",
+        "the growth of wildlife tourism",
+        "income from wildlife tourism"
+      ],
+      "band": 7,
+      "note": "Compare 'ecotourism', a broader term for travel that aims to protect nature. Riding elephants or holding cubs is often given as unethical wildlife tourism.",
+      "tags": [
+        "conservation",
+        "zoos"
+      ]
+    },
+    {
+      "id": "battery-farming",
+      "term": "battery farming",
+      "pos": "noun",
+      "ipa": "/ˈbætri ˌfɑːmɪŋ/",
+      "definition": "a way of keeping hens in rows of small cages inside large buildings so that they produce as many eggs as cheaply as possible",
+      "example": "Battery farming has been banned in the EU since 2012, but campaigners argue that the larger cages that replaced it are only a little better.",
+      "collocations": [
+        "an end to battery farming",
+        "battery-farmed eggs",
+        "the cruelty of battery farming"
+      ],
+      "family": [
+        "battery hen (n)",
+        "battery cage (n)"
+      ],
+      "band": 7,
+      "note": "Mainly British. The birds are 'battery hens' and their cages 'battery cages'; the opposite is 'free-range'.",
+      "tags": [
+        "farming",
+        "welfare"
+      ]
+    },
+    {
+      "id": "cage-free",
+      "term": "cage-free",
+      "pos": "adjective",
+      "ipa": "/ˌkeɪdʒ ˈfriː/",
+      "definition": "used to describe hens, or their eggs, that are not kept in cages, although the birds may still be indoors",
+      "example": "Several food chains have promised to use only cage-free eggs, but campaigners say this does not always mean the hens go outside.",
+      "collocations": [
+        "cage-free eggs",
+        "go cage-free",
+        "cage-free hens"
+      ],
+      "band": 6,
+      "note": "Not the same as 'free-range': cage-free hens may live in a crowded barn, while free-range hens must have access to the outdoors.",
+      "tags": [
+        "farming",
+        "welfare"
+      ]
+    },
+    {
+      "id": "high-welfare",
+      "term": "high-welfare",
+      "pos": "adjective",
+      "ipa": "/ˌhaɪ ˈwelfeə(r)/",
+      "definition": "produced in a way that gives farm animals good living conditions, such as more space and access to the outdoors",
+      "example": "Choosing high-welfare meat costs more, so some families compromise by eating less meat of better quality.",
+      "antonyms": [
+        "low-welfare"
+      ],
+      "collocations": [
+        "high-welfare meat",
+        "high-welfare farming",
+        "higher-welfare standards"
+      ],
+      "band": 7,
+      "note": "British labelling term, usually before a noun with a hyphen. The comparative 'higher-welfare' is very common on packaging.",
+      "tags": [
+        "farming",
+        "welfare"
+      ]
+    },
+    {
+      "id": "meat-eater",
+      "term": "meat-eater",
+      "pos": "noun",
+      "ipa": "/ˈmiːt ˌiːtə(r)/",
+      "definition": "a person who eats meat",
+      "example": "In my family, my sister is the only vegetarian, and the rest of us are enthusiastic meat-eaters.",
+      "synonyms": [
+        "carnivore"
+      ],
+      "collocations": [
+        "a committed meat-eater",
+        "meat-eaters and vegetarians",
+        "a nation of meat-eaters"
+      ],
+      "band": 5,
+      "note": "Everyday English; for animals the scientific word is 'carnivore'. The verb phrase is 'eat meat', not 'meat-eat'.",
+      "tags": [
+        "diet"
+      ]
+    },
+    {
+      "id": "meat-consumption",
+      "term": "meat consumption",
+      "pos": "noun",
+      "ipa": "/ˈmiːt kənˌsʌmpʃn/",
+      "definition": "the amount of meat that people eat, especially in a country or across the world",
+      "example": "Global meat consumption has risen steadily as incomes have grown, putting heavy pressure on land and water.",
+      "collocations": [
+        "reduce meat consumption",
+        "per capita meat consumption",
+        "rising meat consumption"
+      ],
+      "band": 6,
+      "note": "A formal phrase for Task 2 and Task 1 data. Use 'consumption of meat' to vary it, and avoid 'meat consuming'.",
+      "tags": [
+        "diet",
+        "farming"
+      ]
+    },
+    {
+      "id": "omnivore",
+      "term": "omnivore",
+      "pos": "noun",
+      "ipa": "/ˈɒmnɪvɔː(r)/",
+      "definition": "an animal or person that eats both plants and meat",
+      "example": "Some argue that because humans evolved as omnivores, eating meat is natural, but others reply that being natural does not make it necessary.",
+      "collocations": [
+        "humans as omnivores",
+        "a natural omnivore",
+        "be an omnivore"
+      ],
+      "family": [
+        "omnivorous (adj)"
+      ],
+      "band": 7,
+      "note": "Compare 'carnivore' (eats meat) and 'herbivore' (eats plants). The adjective 'omnivorous' can also mean interested in everything: 'an omnivorous reader'.",
+      "tags": [
+        "diet"
+      ]
+    },
+    {
+      "id": "vegan",
+      "term": "vegan",
+      "pos": "noun",
+      "ipa": "/ˈviːɡən/",
+      "definition": "a person who does not eat or use any animal products, such as meat, fish, eggs, milk or leather",
+      "example": "When I first became a vegan, eating out was difficult, but now almost every cafe in my town has at least one vegan option.",
+      "collocations": [
+        "become a vegan",
+        "a strict vegan",
+        "vegan options"
+      ],
+      "family": [
+        "vegan (adj)",
+        "veganism (n)"
+      ],
+      "band": 5,
+      "note": "Also an adjective: 'a vegan diet'. A vegetarian avoids meat and fish but may eat eggs and dairy; a vegan avoids all animal products.",
+      "tags": [
+        "diet"
+      ]
+    },
+    {
+      "id": "flexitarian",
+      "term": "flexitarian",
+      "pos": "noun",
+      "ipa": "/ˌfleksɪˈteəriən/",
+      "definition": "a person who eats mainly plant-based food but sometimes eats meat or fish",
+      "example": "Rather than going fully vegetarian, many young people describe themselves as flexitarians who eat meat only at weekends.",
+      "collocations": [
+        "become a flexitarian",
+        "a flexitarian diet",
+        "the rise of flexitarians"
+      ],
+      "family": [
+        "flexitarian (adj)",
+        "flexitarianism (n)"
+      ],
+      "band": 8,
+      "note": "A blend of 'flexible' and 'vegetarian'. Also an adjective: 'a flexitarian approach'. A useful middle position in Task 2 conclusions.",
+      "tags": [
+        "diet"
+      ]
+    },
+    {
+      "id": "lab-grown-meat",
+      "term": "lab-grown meat",
+      "pos": "noun",
+      "ipa": "/ˌlæb ˌɡrəʊn ˈmiːt/",
+      "definition": "meat produced by growing animal cells in a laboratory or factory rather than by raising and killing animals",
+      "example": "If lab-grown meat ever becomes as cheap as ordinary meat, it could reduce both animal suffering and the land needed for farming.",
+      "synonyms": [
+        "cultivated meat",
+        "cultured meat"
+      ],
+      "collocations": [
+        "produce lab-grown meat",
+        "the cost of lab-grown meat",
+        "approve lab-grown meat for sale"
+      ],
+      "band": 7,
+      "note": "Producers prefer the terms 'cultivated meat' or 'cultured meat', which sound less artificial. Uncountable.",
+      "tags": [
+        "diet",
+        "farming"
+      ]
+    },
+    {
+      "id": "meat-substitute",
+      "term": "meat substitute",
+      "pos": "noun",
+      "ipa": "/ˈmiːt ˌsʌbstɪtjuːt/",
+      "definition": "a food such as tofu or a plant-based burger that is used instead of meat",
+      "example": "Meat substitutes have improved so much that some diners cannot tell the difference in a blind taste test.",
+      "synonyms": [
+        "meat alternative"
+      ],
+      "collocations": [
+        "plant-based meat substitutes",
+        "the market for meat substitutes",
+        "a popular meat substitute"
+      ],
+      "band": 7,
+      "note": "'Substitute for' is the pattern: 'a substitute for meat'. 'Meat alternative' is a common synonym on menus and packaging.",
+      "tags": [
+        "diet"
+      ]
+    },
+    {
+      "id": "zoonotic-disease",
+      "term": "zoonotic disease",
+      "pos": "noun",
+      "ipa": "/ˌzəʊəˌnɒtɪk dɪˈziːz/",
+      "definition": "an illness that can be passed from animals to humans",
+      "example": "Scientists warn that crowded markets selling live wild animals increase the risk of a zoonotic disease spreading to people.",
+      "collocations": [
+        "the spread of zoonotic diseases",
+        "the risk of zoonotic disease",
+        "a new zoonotic disease"
+      ],
+      "family": [
+        "zoonosis (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A precise term for essays linking wildlife trade or intensive farming to public health. The noun 'zoonosis' (plural 'zoonoses') is more technical.",
+      "tags": [
+        "farming",
+        "conservation"
+      ]
+    },
+    {
+      "id": "working-animal",
+      "term": "working animal",
+      "pos": "noun",
+      "ipa": "/ˈwɜːkɪŋ ˌænɪml/",
+      "definition": "an animal that is kept to do a job for people, such as pulling loads, herding sheep or guiding blind people",
+      "example": "In many rural areas, donkeys and horses are still essential working animals, yet they rarely receive proper veterinary care.",
+      "collocations": [
+        "the welfare of working animals",
+        "use working animals",
+        "working animals such as donkeys"
+      ],
+      "band": 7,
+      "note": "Contrast with 'companion animal' (a pet) and 'farm animal' (kept for food). 'Working dog' is common for sheepdogs and police dogs.",
+      "tags": [
+        "working-animals",
+        "farming"
+      ]
+    },
+    {
+      "id": "beast-of-burden",
+      "term": "beast of burden",
+      "pos": "idiom",
+      "ipa": "/ˌbiːst əv ˈbɜːdn/",
+      "definition": "an animal, such as a donkey, ox or camel, used for carrying heavy loads; also used of a person who is made to do hard work",
+      "example": "For thousands of years the horse was a beast of burden, but today most horses in rich countries are kept for sport or pleasure.",
+      "collocations": [
+        "be treated like a beast of burden",
+        "used as a beast of burden",
+        "beasts of burden such as donkeys"
+      ],
+      "band": 8,
+      "note": "Literary and a little old-fashioned. The plural is 'beasts of burden'. Used of people, it suggests unfair treatment.",
+      "tags": [
+        "working-animals",
+        "idioms"
+      ]
+    }
+  ]
+}

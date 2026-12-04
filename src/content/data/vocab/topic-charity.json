@@ -1,0 +1,1455 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-charity",
+  "title": "Charity, aid and volunteering",
+  "description": "Seventy words and expressions for discussing charity, volunteering and international aid in Writing Task 2 and Speaking Part 3: how people give and raise money, why they help, community support and philanthropy, the debate over whether aid works, and poverty and inequality, from 'lend a hand' and 'worthy cause' to 'tied aid' and 'paternalistic', with collocations, word families and notes on common slips.",
+  "category": "topic",
+  "topic": "society",
+  "items": [
+    {
+      "id": "give-to-charity",
+      "term": "give to charity",
+      "pos": "phrase",
+      "ipa": "/ˌɡɪv tə ˈtʃærəti/",
+      "definition": "to give money or goods to an organisation that helps people, animals or causes in need",
+      "example": "Surveys suggest that older people give to charity more regularly than the young, although younger donors are more likely to give online.",
+      "collocations": [
+        "give regularly to charity",
+        "give generously to charity",
+        "encourage people to give to charity"
+      ],
+      "band": 5,
+      "note": "No article: 'give to charity', not 'give to the charity' unless you mean one particular organisation. The more formal noun phrase is 'charitable giving'.",
+      "tags": [
+        "giving"
+      ]
+    },
+    {
+      "id": "worthy-cause",
+      "term": "worthy cause",
+      "pos": "noun",
+      "ipa": "/ˌwɜːði ˈkɔːz/",
+      "definition": "an aim or organisation that deserves support because it helps people or does something good",
+      "example": "With so many worthy causes asking for help, it is hardly surprising that people struggle to decide which ones to support.",
+      "synonyms": [
+        "good cause"
+      ],
+      "collocations": [
+        "donate to a worthy cause",
+        "support a worthy cause",
+        "go to a worthy cause",
+        "a very worthy cause"
+      ],
+      "band": 6,
+      "note": "Often used to justify a cost or effort: 'It's for a worthy cause.' 'Good cause' means the same and is slightly less formal; British speakers also say 'It's all in a good cause'.",
+      "tags": [
+        "giving"
+      ]
+    },
+    {
+      "id": "in-aid-of",
+      "term": "in aid of",
+      "pos": "phrase",
+      "ipa": "/ɪn ˈeɪd əv/",
+      "definition": "in order to raise money for a particular charity or group of people",
+      "example": "Our school holds a quiz night every spring in aid of a children's hospital, and it usually raises a few thousand pounds.",
+      "collocations": [
+        "a concert in aid of",
+        "a collection in aid of",
+        "a sale in aid of local charities"
+      ],
+      "band": 6,
+      "note": "Mainly British. In informal speech 'What's all this in aid of?' means 'What is the reason for this?'",
+      "tags": [
+        "giving",
+        "fundraising"
+      ]
+    },
+    {
+      "id": "sponsored-walk",
+      "term": "sponsored walk",
+      "pos": "noun",
+      "ipa": "/ˌspɒnsəd ˈwɔːk/",
+      "definition": "a walk that someone does to raise money, in which friends and family promise to give an amount for completing it",
+      "example": "When I was at primary school, we did a sponsored walk around the park to raise money for new playground equipment.",
+      "collocations": [
+        "do a sponsored walk",
+        "organise a sponsored walk",
+        "take part in a sponsored walk"
+      ],
+      "family": [
+        "sponsor (v)",
+        "sponsorship (n)"
+      ],
+      "band": 5,
+      "note": "Mainly British. The same pattern works for other events: 'a sponsored swim', 'a sponsored silence'. The verb is 'sponsor someone' (promise them money).",
+      "tags": [
+        "fundraising"
+      ]
+    },
+    {
+      "id": "telethon",
+      "term": "telethon",
+      "pos": "noun",
+      "ipa": "/ˈtelɪθɒn/",
+      "definition": "a long television programme, often lasting several hours, in which people are asked to phone in and give money to charity",
+      "example": "Annual telethons can raise huge sums in a single evening, but critics say they encourage people to give once a year and then forget about the cause.",
+      "collocations": [
+        "an annual telethon",
+        "a charity telethon",
+        "raise money in a telethon"
+      ],
+      "band": 7,
+      "note": "A blend of 'television' and 'marathon'. Countable: 'a telethon', 'telethons'.",
+      "tags": [
+        "fundraising",
+        "media"
+      ]
+    },
+    {
+      "id": "emergency-appeal",
+      "term": "emergency appeal",
+      "pos": "noun",
+      "ipa": "/ɪˈmɜːdʒənsi əˌpiːl/",
+      "definition": "an urgent request by a charity or aid organisation for money to help people affected by a disaster or crisis",
+      "example": "Within hours of the earthquake, several aid agencies had launched emergency appeals, and the public response was remarkably fast.",
+      "collocations": [
+        "launch an emergency appeal",
+        "respond to an emergency appeal",
+        "an emergency appeal for flood victims"
+      ],
+      "band": 6,
+      "note": "'Appeal' here is a noun meaning a public request for help; 'appeal for' is the usual pattern: 'an appeal for donations'.",
+      "tags": [
+        "fundraising",
+        "aid"
+      ]
+    },
+    {
+      "id": "tax-deductible",
+      "term": "tax-deductible",
+      "pos": "adjective",
+      "ipa": "/ˌtæks dɪˈdʌktəbl/",
+      "definition": "(of money you spend or give) able to be taken away from your income before the tax you owe is calculated",
+      "example": "Some governments make donations tax-deductible in the hope that wealthier citizens will give more of their income to good causes.",
+      "collocations": [
+        "tax-deductible donations",
+        "fully tax-deductible",
+        "make gifts tax-deductible"
+      ],
+      "family": [
+        "deduct (v)",
+        "deduction (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Hyphenated. Used mainly about donations and business costs. When talking about the tax system in general, British English often speaks of 'tax relief' on donations.",
+      "tags": [
+        "giving",
+        "policy"
+      ]
+    },
+    {
+      "id": "overheads",
+      "term": "overheads",
+      "pos": "noun",
+      "ipa": "/ˈəʊvəhedz/",
+      "definition": "the regular costs of running an organisation, such as rent, salaries and electricity, rather than the money spent on its actual work",
+      "example": "Many donors want to know what share of their gift is spent on overheads before they choose which charity to support.",
+      "synonyms": [
+        "running costs",
+        "administrative costs"
+      ],
+      "collocations": [
+        "high overheads",
+        "keep overheads low",
+        "cover overheads"
+      ],
+      "band": 7,
+      "note": "British English uses the plural 'overheads'; American English usually says 'overhead'. Be careful: low overheads do not always mean a charity is more effective.",
+      "tags": [
+        "giving",
+        "organisations"
+      ]
+    },
+    {
+      "id": "donor-fatigue",
+      "term": "donor fatigue",
+      "pos": "noun",
+      "ipa": "/ˈdəʊnə fəˌtiːɡ/",
+      "definition": "a situation in which people become less willing to give money because they have been asked too often or see no end to a problem",
+      "example": "Long-running crises often suffer from donor fatigue, as the public gradually loses interest once a disaster is no longer in the news.",
+      "collocations": [
+        "suffer from donor fatigue",
+        "a sign of donor fatigue",
+        "combat donor fatigue"
+      ],
+      "band": 8,
+      "note": "Uncountable. 'Compassion fatigue' is close, but it describes people caring less about suffering in general, not only giving less money.",
+      "tags": [
+        "giving",
+        "attitudes"
+      ]
+    },
+    {
+      "id": "bequest",
+      "term": "bequest",
+      "pos": "noun",
+      "ipa": "/bɪˈkwest/",
+      "definition": "money or property that someone leaves to a person or organisation in their will after they die",
+      "example": "Several large museums and hospitals depend partly on bequests from people who wanted to leave something useful behind.",
+      "synonyms": [
+        "legacy"
+      ],
+      "collocations": [
+        "leave a bequest",
+        "a generous bequest",
+        "a bequest to a charity"
+      ],
+      "family": [
+        "bequeath (v)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal. In everyday speech people say 'leave money to a charity in your will'. The verb 'bequeath' is even more formal.",
+      "tags": [
+        "giving",
+        "philanthropy"
+      ]
+    },
+    {
+      "id": "in-kind",
+      "term": "in kind",
+      "pos": "phrase",
+      "ipa": "/ɪn ˈkaɪnd/",
+      "definition": "in the form of goods or services rather than money",
+      "example": "Local businesses often prefer to help in kind, for example by donating food or offering free meeting rooms, rather than writing a cheque.",
+      "collocations": [
+        "donations in kind",
+        "help in kind",
+        "pay in kind"
+      ],
+      "band": 7,
+      "note": "Before a noun it is often hyphenated: 'in-kind donations'. Do not confuse it with 'respond in kind', which means to treat someone the way they treated you.",
+      "tags": [
+        "giving"
+      ]
+    },
+    {
+      "id": "feel-good-factor",
+      "term": "feel-good factor",
+      "pos": "noun",
+      "ipa": "/ˈfiːlɡʊd ˌfæktə/",
+      "definition": "a feeling of happiness and confidence, often shared by many people, that comes from something positive happening",
+      "example": "Part of the appeal of volunteering is the feel-good factor, although for many people the main reason is simply that the work needs doing.",
+      "collocations": [
+        "add to the feel-good factor",
+        "a big feel-good factor",
+        "boost the feel-good factor"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Usually with 'the'. Useful in Speaking; in an essay, 'personal satisfaction' is a more neutral alternative.",
+      "tags": [
+        "attitudes",
+        "volunteering"
+      ]
+    },
+    {
+      "id": "token-gesture",
+      "term": "token gesture",
+      "pos": "noun",
+      "ipa": "/ˌtəʊkən ˈdʒestʃə/",
+      "definition": "a small action that is done to show support or good intentions but that has little real effect",
+      "example": "Critics described the company's donation as a token gesture, pointing out that it was less than the firm spent on a single advertising campaign.",
+      "collocations": [
+        "a token gesture",
+        "a mere token gesture",
+        "little more than a token gesture"
+      ],
+      "band": 7,
+      "note": "Usually critical. 'Token' alone can be an adjective with the same idea: 'a token payment', 'token support'.",
+      "tags": [
+        "attitudes",
+        "philanthropy"
+      ]
+    },
+    {
+      "id": "virtue-signalling",
+      "term": "virtue signalling",
+      "pos": "noun",
+      "ipa": "/ˈvɜːtʃuː ˌsɪɡnəlɪŋ/",
+      "definition": "the act of publicly expressing support for a good cause mainly to make yourself look good rather than to help",
+      "example": "Some people dismiss celebrity charity posts as virtue signalling, but even a selfish motive can still raise money and awareness.",
+      "collocations": [
+        "accuse sb of virtue signalling",
+        "dismiss sth as virtue signalling",
+        "a form of virtue signalling"
+      ],
+      "family": [
+        "virtue-signal (v)"
+      ],
+      "band": 8,
+      "register": "informal",
+      "note": "Disapproving and fairly informal. British spelling has double 'l' (American: virtue signaling). The verb is 'virtue-signal'.",
+      "tags": [
+        "attitudes"
+      ]
+    },
+    {
+      "id": "corporate-giving",
+      "term": "corporate giving",
+      "pos": "noun",
+      "ipa": "/ˌkɔːpərət ˈɡɪvɪŋ/",
+      "definition": "money, goods or staff time that companies give to charities and community projects",
+      "example": "Corporate giving can do a great deal of good, but some argue that companies would help more simply by paying fair wages and their full share of tax.",
+      "collocations": [
+        "a corporate giving programme",
+        "increase corporate giving",
+        "levels of corporate giving"
+      ],
+      "band": 7,
+      "note": "Uncountable. It is narrower than 'corporate social responsibility', which also covers how a company treats its workers and the environment.",
+      "tags": [
+        "philanthropy",
+        "business"
+      ]
+    },
+    {
+      "id": "recipient",
+      "term": "recipient",
+      "pos": "noun",
+      "ipa": "/rɪˈsɪpiənt/",
+      "definition": "a person, group or country that receives something, such as money, help or an award",
+      "example": "Aid is more likely to succeed when recipients are asked what they actually need instead of being sent whatever donors think is best.",
+      "antonyms": [
+        "donor"
+      ],
+      "collocations": [
+        "aid recipients",
+        "the intended recipients",
+        "the main recipient of"
+      ],
+      "family": [
+        "receive (v)"
+      ],
+      "band": 6,
+      "note": "Formal but common in essays, usually followed by 'of': 'recipients of food aid'. Its opposite in giving is 'donor'.",
+      "tags": [
+        "aid",
+        "giving"
+      ]
+    },
+    {
+      "id": "goodwill",
+      "term": "goodwill",
+      "pos": "noun",
+      "ipa": "/ˌɡʊdˈwɪl/",
+      "definition": "friendly and helpful feelings towards other people, and a willingness to help them",
+      "example": "Small charities often survive on the goodwill of local people who give a few hours a week without expecting anything in return.",
+      "collocations": [
+        "a gesture of goodwill",
+        "rely on the goodwill of",
+        "build goodwill"
+      ],
+      "band": 6,
+      "note": "Uncountable, written as one word. In business 'goodwill' can also mean the value of a company's good reputation.",
+      "tags": [
+        "attitudes",
+        "community"
+      ]
+    },
+    {
+      "id": "give-away",
+      "term": "give away",
+      "pos": "phrasal verb",
+      "ipa": "/ˌɡɪv əˈweɪ/",
+      "definition": "to give something to someone without asking for money in return, especially something valuable",
+      "example": "A few of the world's richest people have promised to give away most of their fortune, though how they choose to spend it raises its own questions.",
+      "collocations": [
+        "give away a fortune",
+        "give money away",
+        "give away food that would be wasted"
+      ],
+      "family": [
+        "giveaway (n)"
+      ],
+      "band": 5,
+      "note": "Separable: 'give it away', not 'give away it'. The noun 'giveaway' usually means a free product used to attract customers.",
+      "tags": [
+        "philanthropy",
+        "giving"
+      ]
+    },
+    {
+      "id": "lend-a-hand",
+      "term": "lend a hand",
+      "pos": "idiom",
+      "ipa": "/ˌlend ə ˈhænd/",
+      "definition": "to help someone with a task, especially a practical one",
+      "example": "When the community garden was flooded, dozens of neighbours turned up at the weekend to lend a hand with the clean-up.",
+      "collocations": [
+        "lend a hand with the housework",
+        "always ready to lend a hand",
+        "offer to lend a hand"
+      ],
+      "band": 5,
+      "note": "Neutral and friendly, ideal for Speaking. The longer form 'lend a helping hand' is also common.",
+      "tags": [
+        "volunteering",
+        "idioms"
+      ]
+    },
+    {
+      "id": "make-a-difference",
+      "term": "make a difference",
+      "pos": "phrase",
+      "ipa": "/ˌmeɪk ə ˈdɪfrəns/",
+      "definition": "to have a good effect on a situation or on someone's life",
+      "example": "Many people believe that one volunteer cannot change much, but helping a single child to read can make a real difference to that child's future.",
+      "collocations": [
+        "make a real difference",
+        "make a big difference to",
+        "make a difference in people's lives"
+      ],
+      "band": 5,
+      "note": "Use 'to' for the person or thing affected: 'make a difference to someone'. Avoid repeating it too often in one essay; 'have a positive impact on' is a useful alternative.",
+      "tags": [
+        "volunteering",
+        "attitudes"
+      ]
+    },
+    {
+      "id": "pitch-in",
+      "term": "pitch in",
+      "pos": "phrasal verb",
+      "ipa": "/ˌpɪtʃ ˈɪn/",
+      "definition": "to join with other people to help with work or to give money for something",
+      "example": "In my village, everyone pitches in when an elderly resident needs their house repaired, so the cost never falls on one family.",
+      "synonyms": [
+        "chip in",
+        "muck in"
+      ],
+      "collocations": [
+        "everyone pitches in",
+        "pitch in with the work",
+        "pitch in to help"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "Informal and intransitive: you 'pitch in' or 'pitch in with something', but you cannot 'pitch in someone'.",
+      "tags": [
+        "volunteering",
+        "community"
+      ]
+    },
+    {
+      "id": "befriend",
+      "term": "befriend",
+      "pos": "verb",
+      "ipa": "/bɪˈfrend/",
+      "definition": "to become a friend to someone, especially someone who is lonely or needs support",
+      "example": "Some charities train volunteers to befriend isolated older people, visiting them once a week for a chat and a cup of tea.",
+      "collocations": [
+        "befriend lonely people",
+        "a befriending scheme",
+        "befriend a newcomer"
+      ],
+      "family": [
+        "befriending (n)"
+      ],
+      "band": 7,
+      "note": "Takes a direct object with no preposition: 'befriend someone', not 'befriend with someone'. 'Befriending' is used in Britain for volunteer visiting services.",
+      "tags": [
+        "volunteering",
+        "community"
+      ]
+    },
+    {
+      "id": "mentor",
+      "term": "mentor",
+      "pos": "noun",
+      "ipa": "/ˈmentɔː/",
+      "definition": "an experienced person who gives advice and support to a younger or less experienced person over a period of time",
+      "example": "Teenagers from low-income families who have a mentor are often more confident about applying to university.",
+      "collocations": [
+        "act as a mentor",
+        "a volunteer mentor",
+        "a mentor to young people"
+      ],
+      "family": [
+        "mentor (v)",
+        "mentoring (n)",
+        "mentee (n)"
+      ],
+      "band": 6,
+      "note": "Also a verb: 'She mentors two school leavers.' The person being mentored is sometimes called a 'mentee'.",
+      "tags": [
+        "volunteering",
+        "education"
+      ]
+    },
+    {
+      "id": "community-centre",
+      "term": "community centre",
+      "pos": "noun",
+      "ipa": "/kəˈmjuːnəti ˌsentə/",
+      "definition": "a building where people from a local area can meet for activities, classes and events",
+      "example": "The community centre near my home runs free English classes for refugees, and almost all the teachers are volunteers.",
+      "collocations": [
+        "a local community centre",
+        "run a community centre",
+        "at the community centre"
+      ],
+      "band": 5,
+      "note": "British spelling 'centre' (American: center). Use 'at' or 'in': 'a class at the community centre'.",
+      "tags": [
+        "community"
+      ]
+    },
+    {
+      "id": "sense-of-purpose",
+      "term": "sense of purpose",
+      "pos": "noun",
+      "ipa": "/ˌsens əv ˈpɜːpəs/",
+      "definition": "the feeling that your life or activities have a meaning and an aim",
+      "example": "For many retired people, volunteering provides a sense of purpose that they lost when they stopped working.",
+      "collocations": [
+        "give sb a sense of purpose",
+        "a strong sense of purpose",
+        "lack a sense of purpose"
+      ],
+      "band": 6,
+      "note": "Usually with 'a'. Useful when arguing that volunteering benefits the volunteer as well as those they help.",
+      "tags": [
+        "volunteering",
+        "attitudes"
+      ]
+    },
+    {
+      "id": "civic-engagement",
+      "term": "civic engagement",
+      "pos": "noun",
+      "ipa": "/ˌsɪvɪk ɪnˈɡeɪdʒmənt/",
+      "definition": "the ways in which people take an active part in the life of their community, such as volunteering, voting or joining local groups",
+      "example": "Some educators argue that compulsory community projects at school would increase civic engagement among young adults.",
+      "collocations": [
+        "promote civic engagement",
+        "levels of civic engagement",
+        "encourage civic engagement"
+      ],
+      "family": [
+        "civic (adj)",
+        "engage (v)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal and uncountable, suited to Task 2. In Speaking, 'getting involved in the local community' sounds more natural.",
+      "tags": [
+        "community",
+        "volunteering"
+      ]
+    },
+    {
+      "id": "community-led",
+      "term": "community-led",
+      "pos": "adjective",
+      "ipa": "/kəˌmjuːnəti ˈled/",
+      "definition": "organised and controlled by the local people who are affected, rather than by the government or outside organisations",
+      "example": "Community-led projects tend to last longer because residents feel that the project belongs to them.",
+      "collocations": [
+        "community-led projects",
+        "a community-led approach",
+        "community-led initiatives"
+      ],
+      "band": 7,
+      "note": "Hyphenated before a noun. Similar compounds include 'volunteer-led' and 'student-led'.",
+      "tags": [
+        "community",
+        "development"
+      ]
+    },
+    {
+      "id": "lifeline",
+      "term": "lifeline",
+      "pos": "noun",
+      "ipa": "/ˈlaɪflaɪn/",
+      "definition": "something that someone depends on to survive or to get through a very difficult situation",
+      "example": "For isolated older people, a weekly phone call from a volunteer can be a lifeline rather than just a pleasant chat.",
+      "collocations": [
+        "a vital lifeline",
+        "a lifeline for",
+        "throw sb a lifeline"
+      ],
+      "band": 7,
+      "note": "Countable: 'a lifeline'. The pattern 'a lifeline for someone' is the most common.",
+      "tags": [
+        "community",
+        "volunteering"
+      ]
+    },
+    {
+      "id": "reach-out-to",
+      "term": "reach out to",
+      "pos": "phrasal verb",
+      "ipa": "/ˌriːtʃ ˈaʊt tə/",
+      "definition": "to make an effort to contact and offer help or support to a group of people",
+      "example": "Charities increasingly use social media to reach out to young people who would never walk into an advice centre.",
+      "collocations": [
+        "reach out to vulnerable groups",
+        "reach out to the community",
+        "reach out to young people"
+      ],
+      "family": [
+        "outreach (n)"
+      ],
+      "band": 6,
+      "note": "In business emails 'reach out' simply means 'contact', which some readers find overused; in this topic it means offering help.",
+      "tags": [
+        "community",
+        "volunteering"
+      ]
+    },
+    {
+      "id": "good-samaritan",
+      "term": "good Samaritan",
+      "pos": "noun",
+      "ipa": "/ˌɡʊd səˈmærɪtən/",
+      "definition": "a person who helps a stranger in trouble without expecting any reward",
+      "example": "The injured cyclist was taken to hospital by a good Samaritan who happened to be driving past.",
+      "collocations": [
+        "thanks to a good Samaritan",
+        "act as a good Samaritan",
+        "good Samaritan laws"
+      ],
+      "band": 7,
+      "note": "Keep the capital 'S'. It comes from a story in the Bible, but it is used freely in everyday English with no religious meaning.",
+      "tags": [
+        "attitudes",
+        "community"
+      ]
+    },
+    {
+      "id": "heart-of-gold",
+      "term": "heart of gold",
+      "pos": "idiom",
+      "ipa": "/ˌhɑːt əv ˈɡəʊld/",
+      "definition": "a very kind and generous nature",
+      "example": "My grandfather never had much money, but he had a heart of gold and would give his last coin to anyone who asked.",
+      "collocations": [
+        "have a heart of gold",
+        "someone with a heart of gold",
+        "a heart of gold beneath a tough exterior"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "Informal and warm; good for describing a person in Speaking Part 2. Usually with 'have' or 'with'.",
+      "tags": [
+        "attitudes",
+        "idioms"
+      ]
+    },
+    {
+      "id": "selfless",
+      "term": "selfless",
+      "pos": "adjective",
+      "ipa": "/ˈselfləs/",
+      "definition": "caring more about other people's needs than your own",
+      "example": "Nurses who worked through the pandemic were widely praised for their selfless dedication, though many also felt they deserved better pay.",
+      "antonyms": [
+        "selfish"
+      ],
+      "collocations": [
+        "a selfless act",
+        "selfless dedication",
+        "selfless devotion to"
+      ],
+      "family": [
+        "selflessly (adv)",
+        "selflessness (n)"
+      ],
+      "band": 6,
+      "note": "Positive. Do not confuse it with 'selfish', which looks similar but means the opposite. The noun is 'selflessness'.",
+      "tags": [
+        "attitudes"
+      ]
+    },
+    {
+      "id": "altruism",
+      "term": "altruism",
+      "pos": "noun",
+      "ipa": "/ˈæltruɪzəm/",
+      "definition": "the attitude of caring about others and acting to help them, even when it brings you no benefit",
+      "example": "Psychologists still debate whether pure altruism exists, since helping others usually makes the helper feel good too.",
+      "antonyms": [
+        "selfishness"
+      ],
+      "collocations": [
+        "pure altruism",
+        "an act of altruism",
+        "motivated by altruism"
+      ],
+      "family": [
+        "altruistic (adj)",
+        "altruist (n)"
+      ],
+      "band": 7,
+      "note": "Uncountable. The adjective 'altruistic' and the person 'altruist' are useful in essays discussing why people give.",
+      "tags": [
+        "attitudes"
+      ]
+    },
+    {
+      "id": "self-interest",
+      "term": "self-interest",
+      "pos": "noun",
+      "ipa": "/ˌself ˈɪntrəst/",
+      "definition": "concern for your own advantage, rather than for the good of others",
+      "example": "Rich countries often give aid partly out of self-interest, since a stable world is good for their own trade and security.",
+      "collocations": [
+        "out of self-interest",
+        "act in your own self-interest",
+        "enlightened self-interest"
+      ],
+      "family": [
+        "self-interested (adj)"
+      ],
+      "band": 7,
+      "note": "'Enlightened self-interest' means helping others because you understand that it will also benefit you in the long run.",
+      "tags": [
+        "attitudes",
+        "aid"
+      ]
+    },
+    {
+      "id": "well-intentioned",
+      "term": "well-intentioned",
+      "pos": "adjective",
+      "ipa": "/ˌwel ɪnˈtenʃənd/",
+      "definition": "trying to help or do good, but sometimes having a bad or unexpected result",
+      "example": "Well-intentioned volunteers who build schools abroad sometimes take jobs that local builders badly need.",
+      "synonyms": [
+        "well-meaning"
+      ],
+      "collocations": [
+        "well-intentioned but misguided",
+        "a well-intentioned policy",
+        "well-intentioned efforts"
+      ],
+      "band": 7,
+      "note": "Often followed by 'but' to show that the result was disappointing. 'Well-meaning' is a close synonym.",
+      "tags": [
+        "attitudes",
+        "aid"
+      ]
+    },
+    {
+      "id": "pay-it-forward",
+      "term": "pay it forward",
+      "pos": "idiom",
+      "ipa": "/ˌpeɪ ɪt ˈfɔːwəd/",
+      "definition": "to respond to someone's kindness by doing something kind for another person rather than for the person who helped you",
+      "example": "A stranger once paid for my train ticket when I lost my wallet, so now I try to pay it forward whenever I see someone in difficulty.",
+      "collocations": [
+        "pay it forward by helping others",
+        "a chance to pay it forward",
+        "the idea of paying it forward"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Informal and fixed: always 'it'. Good in Speaking when describing an act of kindness.",
+      "tags": [
+        "attitudes",
+        "idioms"
+      ]
+    },
+    {
+      "id": "random-acts-of-kindness",
+      "term": "random acts of kindness",
+      "pos": "phrase",
+      "ipa": "/ˌrændəm ˌækts əv ˈkaɪndnəs/",
+      "definition": "small kind actions done for strangers without being asked and without expecting anything back",
+      "example": "Simple random acts of kindness, such as helping someone carry heavy shopping, can make a busy city feel much friendlier.",
+      "collocations": [
+        "perform random acts of kindness",
+        "small random acts of kindness",
+        "encourage random acts of kindness"
+      ],
+      "band": 6,
+      "note": "The singular 'a random act of kindness' is also common. A natural, friendly phrase for Speaking Part 2 and 3.",
+      "tags": [
+        "community",
+        "attitudes"
+      ]
+    },
+    {
+      "id": "charity-begins-at-home",
+      "term": "charity begins at home",
+      "pos": "idiom",
+      "ipa": "/ˌtʃærəti bɪˌɡɪnz ət ˈhəʊm/",
+      "definition": "a saying meaning that you should look after your own family or country before you help others",
+      "example": "Opponents of foreign aid often say that charity begins at home and that the money should be spent on poverty in their own country.",
+      "collocations": [
+        "say that charity begins at home",
+        "the view that charity begins at home",
+        "argue that charity begins at home"
+      ],
+      "band": 7,
+      "note": "A fixed saying, so do not change the words. In an essay, introduce it as a view you are discussing rather than using it as your own argument.",
+      "tags": [
+        "aid",
+        "idioms"
+      ]
+    },
+    {
+      "id": "ngo",
+      "term": "NGO",
+      "pos": "noun",
+      "ipa": "/ˌen dʒiː ˈəʊ/",
+      "definition": "non-governmental organisation: a group, often a charity, that works on social or environmental problems and is independent of the government",
+      "example": "In remote regions, NGOs sometimes run health clinics because the state has no money to build its own.",
+      "synonyms": [
+        "non-governmental organisation"
+      ],
+      "collocations": [
+        "an international NGO",
+        "a local NGO",
+        "NGOs working in the region"
+      ],
+      "band": 6,
+      "note": "Say each letter. Write 'an NGO' (not 'a NGO') because the first sound is a vowel. The full form 'non-governmental organisation' suits a first mention in an essay.",
+      "tags": [
+        "aid",
+        "organisations"
+      ]
+    },
+    {
+      "id": "non-profit",
+      "term": "non-profit",
+      "pos": "adjective",
+      "ipa": "/ˌnɒn ˈprɒfɪt/",
+      "definition": "(of an organisation) existing to provide a service or help people rather than to make money for owners",
+      "example": "A non-profit housing association can keep rents lower because it does not need to pay money to shareholders.",
+      "synonyms": [
+        "not-for-profit"
+      ],
+      "collocations": [
+        "a non-profit organisation",
+        "on a non-profit basis",
+        "the non-profit sector"
+      ],
+      "band": 6,
+      "note": "Mainly American. British English more often says 'not-for-profit' or 'non-profit-making'. The noun use 'She works for a non-profit' is American; in British English say 'a not-for-profit organisation' or 'a charity'.",
+      "tags": [
+        "organisations"
+      ]
+    },
+    {
+      "id": "aid-worker",
+      "term": "aid worker",
+      "pos": "noun",
+      "ipa": "/ˈeɪd ˌwɜːkə/",
+      "definition": "a person who works for an organisation that gives practical help to people affected by war, disaster or poverty",
+      "example": "Aid workers in conflict areas often face serious danger, yet they are the ones who make sure food and medicine actually arrive.",
+      "collocations": [
+        "international aid workers",
+        "humanitarian aid workers",
+        "the safety of aid workers"
+      ],
+      "band": 6,
+      "note": "Countable. Do not confuse with 'volunteer': many aid workers are paid, trained professionals.",
+      "tags": [
+        "aid"
+      ]
+    },
+    {
+      "id": "relief-effort",
+      "term": "relief effort",
+      "pos": "noun",
+      "ipa": "/rɪˈliːf ˌefət/",
+      "definition": "the organised work of providing food, shelter and medical care to people after a disaster",
+      "example": "The relief effort was slowed down by damaged roads, so supplies had to be dropped from helicopters.",
+      "collocations": [
+        "the international relief effort",
+        "coordinate the relief effort",
+        "hamper the relief effort"
+      ],
+      "band": 7,
+      "note": "Usually 'the relief effort' when talking about one disaster. The plural 'relief efforts' is used for several organisations' work.",
+      "tags": [
+        "aid",
+        "disasters"
+      ]
+    },
+    {
+      "id": "disaster-relief",
+      "term": "disaster relief",
+      "pos": "noun",
+      "ipa": "/dɪˈzɑːstə rɪˌliːf/",
+      "definition": "help such as food, water, shelter and medical care given to people after a natural or man-made disaster",
+      "example": "Spending on disaster relief tends to attract more public support than long-term development, because the need is easy to see on television.",
+      "collocations": [
+        "provide disaster relief",
+        "a disaster relief fund",
+        "disaster relief operations"
+      ],
+      "band": 7,
+      "note": "Uncountable. Compare it with 'development aid', which aims at long-term improvements rather than immediate survival.",
+      "tags": [
+        "aid",
+        "disasters"
+      ]
+    },
+    {
+      "id": "food-aid",
+      "term": "food aid",
+      "pos": "noun",
+      "ipa": "/ˈfuːd eɪd/",
+      "definition": "food given to people or countries that cannot produce or buy enough, especially during a crisis",
+      "example": "Food aid can save lives during a famine, but if it continues for too long it may push local farmers out of business.",
+      "collocations": [
+        "emergency food aid",
+        "distribute food aid",
+        "rely on food aid"
+      ],
+      "band": 6,
+      "note": "Uncountable: say 'food aid', not 'food aids'. A useful example when discussing the risks of aid harming local markets.",
+      "tags": [
+        "aid",
+        "poverty"
+      ]
+    },
+    {
+      "id": "tied-aid",
+      "term": "tied aid",
+      "pos": "noun",
+      "ipa": "/ˌtaɪd ˈeɪd/",
+      "definition": "aid that must be spent on goods or services from the country that gives it",
+      "example": "Critics argue that tied aid benefits the donor's own companies as much as the people it is supposed to help.",
+      "antonyms": [
+        "untied aid"
+      ],
+      "collocations": [
+        "the practice of tied aid",
+        "end tied aid",
+        "reduce tied aid"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "The opposite is 'untied aid', which the recipient can spend wherever it gets the best value.",
+      "tags": [
+        "aid",
+        "development"
+      ]
+    },
+    {
+      "id": "aid-dependency",
+      "term": "aid dependency",
+      "pos": "noun",
+      "ipa": "/ˈeɪd dɪˌpendənsi/",
+      "definition": "a situation in which a country or community relies on aid for so long that it struggles to support itself",
+      "example": "To avoid aid dependency, many organisations now combine emergency help with training that helps people earn their own income.",
+      "collocations": [
+        "create aid dependency",
+        "reduce aid dependency",
+        "a risk of aid dependency"
+      ],
+      "band": 8,
+      "note": "Uncountable. A key term in 'Does foreign aid do more harm than good?' essays; present it as a risk, not a certainty.",
+      "tags": [
+        "aid",
+        "development"
+      ]
+    },
+    {
+      "id": "debt-relief",
+      "term": "debt relief",
+      "pos": "noun",
+      "ipa": "/ˈdet rɪˌliːf/",
+      "definition": "the cancelling or reducing of money that a poor country owes, so that it can spend more on its own people",
+      "example": "Debt relief can free up money for schools and hospitals that would otherwise be spent on interest payments to foreign lenders.",
+      "collocations": [
+        "grant debt relief",
+        "debt relief for poorer countries",
+        "a debt relief programme"
+      ],
+      "band": 7,
+      "note": "Uncountable. The 'b' in 'debt' is silent: /det/.",
+      "tags": [
+        "aid",
+        "development"
+      ]
+    },
+    {
+      "id": "the-developed-world",
+      "term": "the developed world",
+      "pos": "noun",
+      "ipa": "/ðə dɪˌveləpt ˈwɜːld/",
+      "definition": "the richer, more industrialised countries of the world, considered as a group",
+      "example": "Lifestyles in the developed world use far more resources per person, which is why some argue these countries have a greater duty to help.",
+      "antonyms": [
+        "the developing world"
+      ],
+      "collocations": [
+        "countries in the developed world",
+        "across the developed world",
+        "the gap between the developed world and the rest"
+      ],
+      "band": 6,
+      "note": "Always with 'the'. Some writers prefer 'high-income countries', which sounds less like a judgement about other nations.",
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "id": "the-global-south",
+      "term": "the Global South",
+      "pos": "noun",
+      "ipa": "/ðə ˌɡləʊbl ˈsaʊθ/",
+      "definition": "the lower-income countries of the world, mostly in Africa, Asia and Latin America, considered as a group",
+      "example": "Many researchers now use the term 'the Global South' because they feel that calling countries 'developing' suggests they are behind.",
+      "collocations": [
+        "countries in the Global South",
+        "the Global South and the Global North",
+        "across the Global South"
+      ],
+      "band": 8,
+      "note": "Capital letters and 'the'. It describes economic and political position rather than exact geography: some southern countries such as Australia are not included.",
+      "tags": [
+        "development"
+      ]
+    },
+    {
+      "id": "war-torn",
+      "term": "war-torn",
+      "pos": "adjective",
+      "ipa": "/ˈwɔː tɔːn/",
+      "definition": "badly damaged or divided by war",
+      "example": "Rebuilding schools in war-torn regions is often one of the first goals of international aid once the fighting stops.",
+      "collocations": [
+        "a war-torn country",
+        "war-torn regions",
+        "war-torn cities"
+      ],
+      "band": 7,
+      "note": "Used before a noun and hyphenated. Similar forms: 'storm-damaged', 'drought-hit'.",
+      "tags": [
+        "aid",
+        "disasters"
+      ]
+    },
+    {
+      "id": "sanitation",
+      "term": "sanitation",
+      "pos": "noun",
+      "ipa": "/ˌsænɪˈteɪʃn/",
+      "definition": "the systems that keep places clean and healthy, especially by providing clean water and removing human waste",
+      "example": "Investing in basic sanitation can save more lives than building new hospitals, because it stops diseases spreading in the first place.",
+      "collocations": [
+        "poor sanitation",
+        "access to basic sanitation",
+        "improve sanitation"
+      ],
+      "band": 7,
+      "note": "Uncountable. Often paired with clean water: 'water and sanitation projects'.",
+      "tags": [
+        "development",
+        "health"
+      ]
+    },
+    {
+      "id": "clean-drinking-water",
+      "term": "clean drinking water",
+      "pos": "noun",
+      "ipa": "/ˌkliːn ˈdrɪŋkɪŋ ˌwɔːtə/",
+      "definition": "water that is safe for people to drink without making them ill",
+      "example": "Access to clean drinking water means children in rural areas spend less time walking to fetch water and more time at school.",
+      "collocations": [
+        "access to clean drinking water",
+        "a supply of clean drinking water",
+        "lack clean drinking water"
+      ],
+      "band": 5,
+      "note": "Uncountable: say 'clean drinking water', not 'a clean drinking water'. 'Safe drinking water' is used in the same way.",
+      "tags": [
+        "development",
+        "health"
+      ]
+    },
+    {
+      "id": "microfinance",
+      "term": "microfinance",
+      "pos": "noun",
+      "ipa": "/ˈmaɪkrəʊfaɪnæns/",
+      "definition": "small loans and other financial services for poor people, especially those who cannot borrow from ordinary banks",
+      "example": "Microfinance has helped some women start small businesses, although studies disagree on how much it reduces poverty overall.",
+      "collocations": [
+        "access to microfinance",
+        "a microfinance scheme",
+        "microfinance institutions"
+      ],
+      "family": [
+        "microloan (n)"
+      ],
+      "band": 8,
+      "note": "Uncountable, written as one word. A single small loan is a 'microloan'.",
+      "tags": [
+        "development",
+        "poverty"
+      ]
+    },
+    {
+      "id": "teach-a-man-to-fish",
+      "term": "teach a man to fish",
+      "pos": "idiom",
+      "ipa": "/ˌtiːtʃ ə ˌmæn tə ˈfɪʃ/",
+      "definition": "used to say that it is better to teach people skills so that they can support themselves than simply to give them what they need",
+      "example": "Supporters of training programmes often quote the saying 'teach a man to fish', arguing that skills last longer than donations.",
+      "collocations": [
+        "the idea of teaching a man to fish",
+        "the principle of teaching a man to fish",
+        "quote 'teach a man to fish'"
+      ],
+      "band": 7,
+      "note": "The full saying is 'Give a man a fish and you feed him for a day; teach a man to fish and you feed him for a lifetime.' Gender-neutral versions such as 'teach someone to fish' are also used.",
+      "tags": [
+        "aid",
+        "idioms"
+      ]
+    },
+    {
+      "id": "top-down",
+      "term": "top-down",
+      "pos": "adjective",
+      "ipa": "/ˌtɒp ˈdaʊn/",
+      "definition": "(of a plan or decision) made by people in authority and then given to others to carry out, without much discussion with them",
+      "example": "A top-down approach to development, where experts decide everything in the capital city, often ignores what villagers actually need.",
+      "antonyms": [
+        "bottom-up"
+      ],
+      "collocations": [
+        "a top-down approach",
+        "top-down planning",
+        "a top-down decision"
+      ],
+      "band": 7,
+      "note": "The opposite is 'bottom-up', meaning that ideas come from ordinary people or local groups. Both are hyphenated before a noun.",
+      "tags": [
+        "development",
+        "aid"
+      ]
+    },
+    {
+      "id": "paternalistic",
+      "term": "paternalistic",
+      "pos": "adjective",
+      "ipa": "/pəˌtɜːnəˈlɪstɪk/",
+      "definition": "deciding what is best for other people instead of letting them make their own choices, even when you mean to help them",
+      "example": "Giving vouchers instead of cash can seem paternalistic, as if poor families could not be trusted to spend money sensibly.",
+      "collocations": [
+        "a paternalistic attitude",
+        "overly paternalistic",
+        "a paternalistic approach to aid"
+      ],
+      "family": [
+        "paternalism (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Usually critical. The noun is 'paternalism'. A strong word for essays that question how aid or welfare is given.",
+      "tags": [
+        "aid",
+        "attitudes"
+      ]
+    },
+    {
+      "id": "counterproductive",
+      "term": "counterproductive",
+      "pos": "adjective",
+      "ipa": "/ˌkaʊntəprəˈdʌktɪv/",
+      "definition": "having the opposite effect to the one that was intended",
+      "example": "Sending second-hand clothes to poorer countries can be counterproductive if it destroys the local textile industry.",
+      "collocations": [
+        "prove counterproductive",
+        "be counterproductive in the long run",
+        "a counterproductive policy"
+      ],
+      "band": 7,
+      "note": "Usually written as one word, though 'counter-productive' is also seen in British English. Often used after 'prove' or 'be': 'The ban proved counterproductive.'",
+      "tags": [
+        "aid",
+        "attitudes"
+      ]
+    },
+    {
+      "id": "sticking-plaster",
+      "term": "sticking plaster",
+      "pos": "noun",
+      "ipa": "/ˈstɪkɪŋ ˌplɑːstə/",
+      "definition": "(used figuratively) a quick, temporary solution that hides a problem without dealing with its real cause",
+      "example": "Some campaigners call food banks a sticking plaster: they help families get through the week but do nothing about the low wages that make them necessary.",
+      "synonyms": [
+        "quick fix",
+        "stopgap"
+      ],
+      "collocations": [
+        "a sticking-plaster solution",
+        "little more than a sticking plaster",
+        "a sticking plaster over the problem"
+      ],
+      "band": 8,
+      "note": "British; literally a small piece of material used to cover a cut. Hyphenate it before a noun: 'a sticking-plaster approach'.",
+      "tags": [
+        "poverty",
+        "aid"
+      ]
+    },
+    {
+      "id": "misappropriate",
+      "term": "misappropriate",
+      "pos": "verb",
+      "ipa": "/ˌmɪsəˈprəʊprieɪt/",
+      "definition": "to take money that belongs to an organisation or that you are responsible for and use it dishonestly for yourself",
+      "example": "Donors are less willing to give when there are reports that officials have misappropriated aid money.",
+      "collocations": [
+        "misappropriate funds",
+        "misappropriate donations",
+        "accused of misappropriating"
+      ],
+      "family": [
+        "misappropriation (n)"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal and usually used with money: 'misappropriate funds'. The noun 'misappropriation' is common in news reports.",
+      "tags": [
+        "aid",
+        "organisations"
+      ]
+    },
+    {
+      "id": "destitute",
+      "term": "destitute",
+      "pos": "adjective",
+      "ipa": "/ˈdestɪtjuːt/",
+      "definition": "so poor that you have no money, food or home",
+      "example": "The war left thousands of families destitute, with nothing but the clothes they had escaped in.",
+      "collocations": [
+        "leave sb destitute",
+        "destitute families",
+        "completely destitute"
+      ],
+      "family": [
+        "destitution (n)"
+      ],
+      "band": 7,
+      "note": "Stronger than 'poor'. 'The destitute' can be used as a plural noun for destitute people. The noun is 'destitution'.",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "absolute-poverty",
+      "term": "absolute poverty",
+      "pos": "noun",
+      "ipa": "/ˌæbsəluːt ˈpɒvəti/",
+      "definition": "a situation in which people do not have enough money for basic needs such as food, shelter and clean water",
+      "example": "The number of people living in absolute poverty has fallen in many regions, but progress has been very uneven.",
+      "antonyms": [
+        "relative poverty"
+      ],
+      "collocations": [
+        "live in absolute poverty",
+        "lift people out of absolute poverty",
+        "rates of absolute poverty"
+      ],
+      "band": 7,
+      "note": "Compare 'relative poverty'. In an essay, define which one you mean, because the two lead to very different arguments.",
+      "tags": [
+        "poverty"
+      ]
+    },
+    {
+      "id": "relative-poverty",
+      "term": "relative poverty",
+      "pos": "noun",
+      "ipa": "/ˌrelətɪv ˈpɒvəti/",
+      "definition": "a situation in which people have much less money than most others in their society, even if they can meet their basic needs",
+      "example": "Even in rich countries, children growing up in relative poverty may miss out on school trips and activities their classmates take for granted.",
+      "antonyms": [
+        "absolute poverty"
+      ],
+      "collocations": [
+        "live in relative poverty",
+        "measure relative poverty",
+        "a rise in relative poverty"
+      ],
+      "band": 7,
+      "note": "It is measured against the average income in a society, so it can rise even when everyone is getting richer.",
+      "tags": [
+        "poverty",
+        "inequality"
+      ]
+    },
+    {
+      "id": "the-haves-and-the-have-nots",
+      "term": "the haves and the have-nots",
+      "pos": "idiom",
+      "ipa": "/ðə ˌhævz ən ðə ˌhæv ˈnɒts/",
+      "definition": "rich people and poor people, especially when the difference between them is great",
+      "example": "Some fear that if technology is only available to the wealthy, the gap between the haves and the have-nots will grow even wider.",
+      "collocations": [
+        "the gap between the haves and the have-nots",
+        "divide into the haves and the have-nots",
+        "a society of haves and have-nots"
+      ],
+      "band": 7,
+      "register": "informal",
+      "note": "Informal but often used in journalism. 'Have-nots' needs the hyphen.",
+      "tags": [
+        "inequality",
+        "idioms"
+      ]
+    },
+    {
+      "id": "live-hand-to-mouth",
+      "term": "live hand to mouth",
+      "pos": "idiom",
+      "ipa": "/ˌlɪv ˌhænd tə ˈmaʊθ/",
+      "definition": "to have only just enough money to buy what you need each day, with nothing left to save",
+      "example": "Families who live hand to mouth cannot cope with sudden costs such as a broken fridge or a medical bill.",
+      "collocations": [
+        "be forced to live hand to mouth",
+        "live hand to mouth on low wages",
+        "a hand-to-mouth existence"
+      ],
+      "band": 7,
+      "note": "Hyphenate it when it comes before a noun: 'a hand-to-mouth existence'. The form 'live from hand to mouth' is also common.",
+      "tags": [
+        "poverty",
+        "idioms"
+      ]
+    },
+    {
+      "id": "food-parcel",
+      "term": "food parcel",
+      "pos": "noun",
+      "ipa": "/ˈfuːd ˌpɑːsl/",
+      "definition": "a box or bag of basic food items given free to people who cannot afford to buy enough to eat",
+      "example": "Volunteers at the local food bank say demand for food parcels rises sharply every January, when many families are still paying off winter bills.",
+      "collocations": [
+        "hand out food parcels",
+        "receive a food parcel",
+        "an emergency food parcel"
+      ],
+      "band": 6,
+      "note": "Mainly British; American English often says 'food box' or 'food package'. Countable: 'three food parcels'.",
+      "tags": [
+        "poverty",
+        "giving"
+      ]
+    },
+    {
+      "id": "food-insecurity",
+      "term": "food insecurity",
+      "pos": "noun",
+      "ipa": "/ˌfuːd ˌɪnsɪˈkjʊərəti/",
+      "definition": "a situation in which people do not have reliable access to enough affordable, healthy food",
+      "example": "Food insecurity is not only a problem in poor countries; some working families in wealthy cities skip meals at the end of the month.",
+      "collocations": [
+        "tackle food insecurity",
+        "experience food insecurity",
+        "rising food insecurity"
+      ],
+      "family": [
+        "food-insecure (adj)"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Uncountable and fairly formal. 'Food security' is the positive goal: everyone having enough food all the time.",
+      "tags": [
+        "poverty",
+        "food"
+      ]
+    },
+    {
+      "id": "soup-kitchen",
+      "term": "soup kitchen",
+      "pos": "noun",
+      "ipa": "/ˈsuːp ˌkɪtʃɪn/",
+      "definition": "a place where free meals are given to people who are homeless or very poor",
+      "example": "During the winter months the local soup kitchen serves more than a hundred hot meals a night, all cooked by volunteers.",
+      "collocations": [
+        "volunteer at a soup kitchen",
+        "run a soup kitchen",
+        "queue at a soup kitchen"
+      ],
+      "band": 6,
+      "note": "The meals are not always soup; the name is historical. Stress the first word: SOUP kitchen.",
+      "tags": [
+        "poverty",
+        "volunteering"
+      ]
+    },
+    {
+      "id": "dependency-culture",
+      "term": "dependency culture",
+      "pos": "noun",
+      "ipa": "/dɪˈpendənsi ˌkʌltʃə/",
+      "definition": "a situation in which people are thought to rely on state benefits or charity instead of trying to support themselves",
+      "example": "Politicians who warn of a dependency culture often call for cuts to welfare, while their opponents say most claimants want to work.",
+      "collocations": [
+        "create a dependency culture",
+        "fears of a dependency culture",
+        "break a dependency culture"
+      ],
+      "band": 8,
+      "note": "A loaded term, mostly used by critics of welfare and aid. In an essay, attribute it ('some argue that...') rather than stating it as fact.",
+      "tags": [
+        "poverty",
+        "attitudes"
+      ]
+    },
+    {
+      "id": "dignity",
+      "term": "dignity",
+      "pos": "noun",
+      "ipa": "/ˈdɪɡnəti/",
+      "definition": "the respect and value that every person deserves, and the feeling of being respected",
+      "example": "Many food banks now let people choose their own items, which gives visitors more dignity than receiving a fixed bag of groceries.",
+      "collocations": [
+        "treat people with dignity",
+        "preserve sb's dignity",
+        "a loss of dignity"
+      ],
+      "family": [
+        "dignified (adj)"
+      ],
+      "band": 6,
+      "note": "Uncountable. A strong argument word in essays about how charity is given: help should 'respect people's dignity'.",
+      "tags": [
+        "poverty",
+        "attitudes"
+      ]
+    },
+    {
+      "id": "the-working-poor",
+      "term": "the working poor",
+      "pos": "noun",
+      "ipa": "/ðə ˌwɜːkɪŋ ˈpɔː/",
+      "definition": "people who have jobs but whose income is still too low to escape poverty",
+      "example": "The rise of the working poor challenges the common belief that a job is always the best route out of poverty.",
+      "collocations": [
+        "support for the working poor",
+        "among the working poor",
+        "tax credits for the working poor"
+      ],
+      "band": 7,
+      "note": "Always with 'the' and a plural verb: 'The working poor are...'.",
+      "tags": [
+        "poverty",
+        "work"
+      ]
+    }
+  ]
+}

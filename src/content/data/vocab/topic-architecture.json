@@ -1,0 +1,1407 @@
+{
+  "kind": "vocab-deck",
+  "id": "topic-architecture",
+  "title": "Buildings and architecture",
+  "description": "Seventy words and expressions for describing buildings in Speaking Part 2 and discussing architecture in Writing Task 2 and Speaking Part 3: modern versus traditional styles, protecting old buildings, the design of public spaces and greener ways to build, from 'courtyard' and 'open-plan' to 'embodied carbon' and 'hostile architecture', with collocations, word families and notes on common slips.",
+  "category": "topic",
+  "topic": "cities",
+  "items": [
+    {
+      "id": "architecture",
+      "term": "architecture",
+      "pos": "noun",
+      "ipa": "/ˈɑːkɪtektʃə(r)/",
+      "definition": "the design of buildings, or the art and profession of planning them; also the style in which a building is designed",
+      "example": "The architecture in the old part of the city is a mixture of Mughal, colonial and modern styles, which makes it fascinating to walk around.",
+      "collocations": [
+        "modern architecture",
+        "traditional architecture",
+        "study architecture",
+        "a fine example of Islamic architecture"
+      ],
+      "family": [
+        "architect (n)",
+        "architectural (adj)",
+        "architecturally (adv)"
+      ],
+      "band": 5,
+      "note": "Uncountable: say 'the architecture of the city', not 'the architectures'. The person is an 'architect', and the adjective is 'architectural'.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "skyscraper",
+      "term": "skyscraper",
+      "pos": "noun",
+      "ipa": "/ˈskaɪskreɪpə(r)/",
+      "definition": "a very tall modern building in a city, usually used for offices or flats",
+      "example": "Some cities compete to build the tallest skyscraper, even though such towers are expensive to heat, cool and maintain.",
+      "collocations": [
+        "a glass skyscraper",
+        "a 60-storey skyscraper",
+        "build a skyscraper",
+        "skyscrapers dominate the city centre"
+      ],
+      "band": 5,
+      "note": "Use it for very tall buildings only; a ten-floor office block is not usually called a skyscraper. 'Tower block' in British English normally means a tall block of council or rented flats.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "facade",
+      "term": "facade",
+      "pos": "noun",
+      "ipa": "/fəˈsɑːd/",
+      "definition": "the front of a building, especially a large or attractive one that faces the street",
+      "example": "The developers kept the original stone facade of the old bank but built a completely new office block behind it.",
+      "collocations": [
+        "a stone facade",
+        "the front facade",
+        "restore the facade",
+        "an elegant facade"
+      ],
+      "band": 7,
+      "note": "Also spelt 'façade'. It can also mean a false appearance, as in 'a facade of calm', so make the context clear in an essay.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "ground-floor",
+      "term": "ground floor",
+      "pos": "noun",
+      "ipa": "/ˌɡraʊnd ˈflɔː(r)/",
+      "definition": "the floor of a building that is at the same level as the street",
+      "example": "The library is on the ground floor, so people in wheelchairs and parents with buggies can get in without using the lift.",
+      "collocations": [
+        "on the ground floor",
+        "a ground-floor flat",
+        "the ground floor of the building"
+      ],
+      "band": 5,
+      "note": "In British English the floor above is the 'first floor'; in American English the ground floor is called the 'first floor'. Use 'on', not 'in': 'on the ground floor'.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "courtyard",
+      "term": "courtyard",
+      "pos": "noun",
+      "ipa": "/ˈkɔːtjɑːd/",
+      "definition": "an open space without a roof that is surrounded by walls or buildings",
+      "example": "Our university's main building is arranged around a shady courtyard where students sit between lectures in the warmer months.",
+      "collocations": [
+        "a central courtyard",
+        "an inner courtyard",
+        "a shady courtyard",
+        "be built around a courtyard"
+      ],
+      "band": 6,
+      "note": "A good detail for Speaking Part 2: 'It's built around a central courtyard with a fountain in the middle.'",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "dome",
+      "term": "dome",
+      "pos": "noun",
+      "ipa": "/dəʊm/",
+      "definition": "a round roof shaped like half a ball, often found on mosques, churches and important public buildings",
+      "example": "The first thing you notice as you approach the mosque is its huge white dome, which seems to glow at sunset.",
+      "collocations": [
+        "a white dome",
+        "a golden dome",
+        "the dome of the mosque",
+        "a huge dome"
+      ],
+      "family": [
+        "domed (adj)"
+      ],
+      "band": 6,
+      "note": "The adjective is 'domed': 'a domed ceiling'. Do not confuse it with 'doom', which means death or disaster.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "interior",
+      "term": "interior",
+      "pos": "noun",
+      "ipa": "/ɪnˈtɪəriə(r)/",
+      "definition": "the inside part of a building or room",
+      "example": "From the street the hotel looks fairly plain, but the interior is full of carved wood and hand-painted tiles.",
+      "antonyms": [
+        "exterior"
+      ],
+      "collocations": [
+        "a modern interior",
+        "the interior of the building",
+        "a beautifully decorated interior",
+        "a spacious interior"
+      ],
+      "band": 6,
+      "note": "Also an adjective: 'interior walls', 'an interior designer'. In Speaking, contrast it with the outside: 'The exterior is quite plain, but the interior is stunning.'",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "natural-light",
+      "term": "natural light",
+      "pos": "noun",
+      "ipa": "/ˌnætʃrəl ˈlaɪt/",
+      "definition": "light from the sun rather than from lamps",
+      "example": "Offices with plenty of natural light tend to be more pleasant places to work, and they need less electricity during the day.",
+      "collocations": [
+        "plenty of natural light",
+        "let in natural light",
+        "be flooded with natural light",
+        "a lack of natural light"
+      ],
+      "band": 5,
+      "note": "Uncountable: 'a lot of natural light', not 'many natural lights'. 'Flooded with natural light' is a vivid phrase for describing a building you like.",
+      "tags": [
+        "describing",
+        "design"
+      ]
+    },
+    {
+      "id": "open-plan",
+      "term": "open-plan",
+      "pos": "adjective",
+      "ipa": "/ˌəʊpən ˈplæn/",
+      "definition": "describes a building or room that has few or no inside walls, so that one large area is used for several purposes",
+      "example": "Open-plan offices were meant to encourage teamwork, but many employees complain that they are too noisy to concentrate in.",
+      "collocations": [
+        "an open-plan office",
+        "an open-plan kitchen",
+        "an open-plan layout",
+        "open-plan living"
+      ],
+      "band": 6,
+      "note": "Used before a noun with a hyphen: 'an open-plan office'. After a verb people usually say 'The office is open plan', often without the hyphen.",
+      "tags": [
+        "describing",
+        "design"
+      ]
+    },
+    {
+      "id": "red-brick",
+      "term": "red-brick",
+      "pos": "adjective",
+      "ipa": "/ˌred ˈbrɪk/",
+      "definition": "built of red bricks",
+      "example": "The street is lined with red-brick houses built over a century ago for workers at the nearby textile mills.",
+      "collocations": [
+        "a red-brick building",
+        "red-brick houses",
+        "a red-brick terrace"
+      ],
+      "band": 6,
+      "note": "Hyphenated before a noun. In Britain 'a red-brick university' also means one of the large universities founded in industrial cities in the late 19th century.",
+      "tags": [
+        "describing",
+        "materials"
+      ]
+    },
+    {
+      "id": "concrete",
+      "term": "concrete",
+      "pos": "noun",
+      "ipa": "/ˈkɒŋkriːt/",
+      "definition": "a hard building material made by mixing cement, sand, small stones and water",
+      "example": "Producing cement for concrete releases large amounts of carbon dioxide, so engineers are testing lower-carbon mixes.",
+      "collocations": [
+        "reinforced concrete",
+        "a concrete building",
+        "pour concrete",
+        "concrete and glass"
+      ],
+      "band": 5,
+      "note": "Uncountable as a material: 'made of concrete', not 'a concrete'. As an adjective it also means 'specific', as in 'concrete evidence', so check which meaning you need.",
+      "tags": [
+        "materials"
+      ]
+    },
+    {
+      "id": "timber-framed",
+      "term": "timber-framed",
+      "pos": "adjective",
+      "ipa": "/ˌtɪmbə ˈfreɪmd/",
+      "definition": "built with a structure of wooden beams, often visible on the outside walls",
+      "example": "The village is famous for its timber-framed cottages, some of which have stood for more than four hundred years.",
+      "collocations": [
+        "a timber-framed house",
+        "timber-framed buildings",
+        "a timber-framed cottage"
+      ],
+      "family": [
+        "timber (n)",
+        "timber frame (n)"
+      ],
+      "band": 7,
+      "note": "'Timber' is British English for wood used in building; American English usually says 'lumber' for the material. Modern timber-framed homes are often promoted as a lower-carbon option.",
+      "tags": [
+        "describing",
+        "materials"
+      ]
+    },
+    {
+      "id": "glass-fronted",
+      "term": "glass-fronted",
+      "pos": "adjective",
+      "ipa": "/ˌɡlɑːs ˈfrʌntɪd/",
+      "definition": "having a front wall made mainly or completely of glass",
+      "example": "A glass-fronted office tower may look impressive, but it can overheat badly in summer unless it is properly shaded.",
+      "collocations": [
+        "a glass-fronted building",
+        "a glass-fronted office block",
+        "a glass-fronted cafe"
+      ],
+      "band": 7,
+      "note": "A neat, precise adjective for Speaking Part 2. Compare 'stone-fronted' and 'brick-fronted', formed the same way.",
+      "tags": [
+        "describing",
+        "materials"
+      ]
+    },
+    {
+      "id": "ornate",
+      "term": "ornate",
+      "pos": "adjective",
+      "ipa": "/ɔːˈneɪt/",
+      "definition": "decorated with a lot of complicated patterns or shapes",
+      "example": "Visitors often spend more time looking up at the ornate ceiling than at the paintings on the walls.",
+      "antonyms": [
+        "plain"
+      ],
+      "collocations": [
+        "an ornate ceiling",
+        "ornate carvings",
+        "an ornate facade",
+        "highly ornate"
+      ],
+      "family": [
+        "ornately (adv)"
+      ],
+      "band": 7,
+      "note": "It usually describes decoration in older buildings and can be neutral or slightly critical, suggesting too much detail. The opposite style is 'plain' or 'simple'.",
+      "tags": [
+        "describing",
+        "styles"
+      ]
+    },
+    {
+      "id": "decorative",
+      "term": "decorative",
+      "pos": "adjective",
+      "ipa": "/ˈdekərətɪv/",
+      "definition": "added to make something look attractive rather than for a practical purpose",
+      "example": "Traditional houses in the region have decorative wooden balconies that also provide shade from the afternoon sun.",
+      "collocations": [
+        "decorative tiles",
+        "decorative features",
+        "purely decorative",
+        "a decorative pattern"
+      ],
+      "family": [
+        "decorate (v)",
+        "decoration (n)"
+      ],
+      "band": 6,
+      "note": "Stress is on the first syllable: DEC-or-a-tive. 'Purely decorative' means it has no practical use at all.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "understated",
+      "term": "understated",
+      "pos": "adjective",
+      "ipa": "/ˌʌndəˈsteɪtɪd/",
+      "definition": "attractive in a simple and quiet way, without trying to impress",
+      "example": "The new museum is surprisingly understated, with plain stone walls that let the surrounding gardens take centre stage.",
+      "collocations": [
+        "understated elegance",
+        "an understated design",
+        "quietly understated"
+      ],
+      "band": 8,
+      "note": "A positive word, unlike 'plain' or 'dull'. 'Understated elegance' is a natural, high-level collocation for describing a building you admire.",
+      "tags": [
+        "describing",
+        "styles"
+      ]
+    },
+    {
+      "id": "grand",
+      "term": "grand",
+      "pos": "adjective",
+      "ipa": "/ɡrænd/",
+      "definition": "large and impressive in size or appearance, often designed to show wealth or importance",
+      "example": "Many grand railway stations from the 19th century were designed to make travellers feel that they were entering a great city.",
+      "collocations": [
+        "a grand entrance",
+        "a grand building",
+        "a grand staircase",
+        "on a grand scale"
+      ],
+      "family": [
+        "grandeur (n)"
+      ],
+      "band": 6,
+      "note": "The noun is 'grandeur': 'the grandeur of the palace'. 'On a grand scale' means very large and ambitious.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "sleek",
+      "term": "sleek",
+      "pos": "adjective",
+      "ipa": "/sliːk/",
+      "definition": "having a smooth, simple shape that looks modern and stylish",
+      "example": "The old bus station has been replaced by a sleek glass building with digital timetables and automatic doors.",
+      "collocations": [
+        "a sleek design",
+        "sleek lines",
+        "a sleek modern building"
+      ],
+      "band": 7,
+      "note": "Usually positive and associated with modern design, cars and gadgets. 'Clean lines' is a similar phrase: 'a building with sleek, clean lines'.",
+      "tags": [
+        "describing",
+        "styles"
+      ]
+    },
+    {
+      "id": "airy",
+      "term": "airy",
+      "pos": "adjective",
+      "ipa": "/ˈeəri/",
+      "definition": "having a lot of space and fresh air, so that a place feels open and pleasant",
+      "example": "The new classrooms are bright and airy, which teachers say helps children stay alert in the afternoons.",
+      "collocations": [
+        "light and airy",
+        "a bright, airy room",
+        "an airy space"
+      ],
+      "band": 7,
+      "note": "Usually paired with 'light' or 'bright': 'light and airy'. The opposite feeling is 'stuffy' or 'gloomy'.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "tower-over",
+      "term": "tower over",
+      "pos": "phrasal verb",
+      "ipa": "/ˈtaʊər ˌəʊvə(r)/",
+      "definition": "to be much taller than the things around it",
+      "example": "The new hotel towers over the old market, and some residents feel it has spoilt the view of the hills.",
+      "collocations": [
+        "tower over the city",
+        "tower over the surrounding buildings",
+        "towering over the street"
+      ],
+      "family": [
+        "towering (adj)"
+      ],
+      "band": 7,
+      "note": "The adjective 'towering' is also useful: 'towering apartment blocks'. It often suggests that something is too big for its setting.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "award-winning",
+      "term": "award-winning",
+      "pos": "adjective",
+      "ipa": "/əˈwɔːd ˌwɪnɪŋ/",
+      "definition": "having won a prize for being of very high quality",
+      "example": "The award-winning library was designed with the help of local teenagers, who asked for more quiet corners and fewer rules.",
+      "collocations": [
+        "an award-winning building",
+        "an award-winning architect",
+        "an award-winning design"
+      ],
+      "band": 6,
+      "note": "Always hyphenated before a noun. In essays, remember that an award for design does not prove a building works well for the people who use it.",
+      "tags": [
+        "describing"
+      ]
+    },
+    {
+      "id": "stained-glass",
+      "term": "stained glass",
+      "pos": "noun",
+      "ipa": "/ˌsteɪnd ˈɡlɑːs/",
+      "definition": "coloured glass arranged to form pictures or patterns, often used in the windows of religious buildings",
+      "example": "When the afternoon sun shines through the stained glass, the whole floor of the hall is covered in patches of colour.",
+      "collocations": [
+        "stained-glass windows",
+        "a stained-glass panel",
+        "medieval stained glass"
+      ],
+      "band": 7,
+      "note": "Uncountable as a material. Add a hyphen before a noun: 'a stained-glass window'.",
+      "tags": [
+        "describing",
+        "materials"
+      ]
+    },
+    {
+      "id": "purpose-built",
+      "term": "purpose-built",
+      "pos": "adjective",
+      "ipa": "/ˌpɜːpəs ˈbɪlt/",
+      "definition": "made for a particular use rather than adapted from something else",
+      "example": "Instead of renting rooms above shops, the clinic finally moved into a purpose-built centre with proper access for disabled patients.",
+      "collocations": [
+        "a purpose-built facility",
+        "a purpose-built centre",
+        "purpose-built student accommodation"
+      ],
+      "band": 7,
+      "note": "Mainly British. It is the opposite of a building that has been 'converted': 'a converted warehouse' versus 'a purpose-built gallery'.",
+      "tags": [
+        "describing",
+        "design"
+      ]
+    },
+    {
+      "id": "modernist",
+      "term": "modernist",
+      "pos": "adjective",
+      "ipa": "/ˈmɒdənɪst/",
+      "definition": "belonging to the 20th-century style of architecture that uses simple shapes, flat roofs, large windows and little decoration",
+      "example": "The modernist housing estates of the 1960s were built quickly and cheaply, and opinion is still divided on whether they have aged well.",
+      "collocations": [
+        "modernist architecture",
+        "a modernist building",
+        "modernist design"
+      ],
+      "family": [
+        "modernism (n)",
+        "modernist (n)"
+      ],
+      "band": 8,
+      "note": "It names a particular historical style, not anything new. For something simply recent, use 'modern' or 'contemporary'.",
+      "tags": [
+        "styles"
+      ]
+    },
+    {
+      "id": "brutalist",
+      "term": "brutalist",
+      "pos": "adjective",
+      "ipa": "/ˈbruːtəlɪst/",
+      "definition": "belonging to a style of architecture from the 1950s to the 1970s that uses large, heavy blocks of bare concrete",
+      "example": "Brutalist buildings are often called ugly, yet more and more people now argue that the best examples deserve protection.",
+      "collocations": [
+        "brutalist architecture",
+        "a brutalist building",
+        "a brutalist estate"
+      ],
+      "family": [
+        "brutalism (n)"
+      ],
+      "band": 8,
+      "note": "It refers to the style, not to cruelty, so do not confuse it with 'brutal'. The name is usually linked to the French 'béton brut' ('raw concrete'). The noun is 'brutalism', often with a capital 'B'.",
+      "tags": [
+        "styles"
+      ]
+    },
+    {
+      "id": "futuristic",
+      "term": "futuristic",
+      "pos": "adjective",
+      "ipa": "/ˌfjuːtʃəˈrɪstɪk/",
+      "definition": "looking very modern and unusual, as if it belongs to the future",
+      "example": "The city's new airport has a futuristic design, with a curved roof that looks like a giant wave.",
+      "collocations": [
+        "a futuristic design",
+        "a futuristic building",
+        "look futuristic"
+      ],
+      "band": 6,
+      "note": "Stress falls on the third syllable: fu-tu-RIS-tic. It describes appearance, so do not use it to mean 'in the future'.",
+      "tags": [
+        "styles"
+      ]
+    },
+    {
+      "id": "ultra-modern",
+      "term": "ultra-modern",
+      "pos": "adjective",
+      "ipa": "/ˌʌltrə ˈmɒdn/",
+      "definition": "extremely modern in design or equipment",
+      "example": "Next to the old fort, the ultra-modern visitor centre looks almost like a spaceship that has landed by mistake.",
+      "collocations": [
+        "an ultra-modern building",
+        "ultra-modern design",
+        "an ultra-modern office"
+      ],
+      "band": 6,
+      "note": "Written with a hyphen. It is stronger than 'modern' and can be neutral or slightly critical, depending on the context.",
+      "tags": [
+        "styles"
+      ]
+    },
+    {
+      "id": "vernacular-architecture",
+      "term": "vernacular architecture",
+      "pos": "noun",
+      "ipa": "/vəˌnækjələr ˈɑːkɪtektʃə(r)/",
+      "definition": "the traditional style of building in a particular region, using local materials and methods suited to the local climate",
+      "example": "Mud-brick vernacular architecture keeps homes cool in desert regions, which is why some modern architects are studying it again.",
+      "collocations": [
+        "traditional vernacular architecture",
+        "local vernacular architecture",
+        "draw on vernacular architecture"
+      ],
+      "band": 8,
+      "note": "A precise term for Task 2 essays on traditional versus modern buildings. 'Vernacular' on its own can also mean the everyday language of a place.",
+      "tags": [
+        "styles",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "identikit",
+      "term": "identikit",
+      "pos": "adjective",
+      "ipa": "/aɪˈdentɪkɪt/",
+      "definition": "looking exactly the same as many others, in a way that seems boring and unoriginal",
+      "example": "Critics complain that city centres around the world are filling up with identikit glass towers that could be anywhere.",
+      "collocations": [
+        "identikit buildings",
+        "identikit housing estates",
+        "identikit high streets"
+      ],
+      "band": 8,
+      "note": "Mainly British, used only before a noun and almost always critical; sometimes written with a capital 'I'. In a formal essay, 'uniform' or 'standardised' sounds more neutral.",
+      "tags": [
+        "styles"
+      ]
+    },
+    {
+      "id": "characterless",
+      "term": "characterless",
+      "pos": "adjective",
+      "ipa": "/ˈkærəktələs/",
+      "definition": "without any interesting or unusual features",
+      "example": "Many of the apartment blocks built during the boom are practical but characterless, and residents feel little attachment to them.",
+      "collocations": [
+        "a characterless building",
+        "characterless housing",
+        "dull and characterless"
+      ],
+      "family": [
+        "character (n)"
+      ],
+      "band": 7,
+      "note": "Critical. The positive opposite is the phrase 'full of character'.",
+      "tags": [
+        "styles"
+      ]
+    },
+    {
+      "id": "full-of-character",
+      "term": "full of character",
+      "pos": "phrase",
+      "ipa": "/ˌfʊl əv ˈkærəktə(r)/",
+      "definition": "having interesting and attractive features that make a place feel special",
+      "example": "Our old house was cold in winter, but it was full of character, with wooden floors that creaked and windows that looked out over the river.",
+      "synonyms": [
+        "characterful"
+      ],
+      "collocations": [
+        "a house full of character",
+        "be full of character",
+        "an area full of character"
+      ],
+      "band": 6,
+      "note": "Very natural in Speaking Part 2 when you describe an old building you like. In this sense 'character' is uncountable, so do not say 'full of characters'.",
+      "tags": [
+        "styles",
+        "describing"
+      ]
+    },
+    {
+      "id": "in-keeping-with",
+      "term": "in keeping with",
+      "pos": "phrase",
+      "ipa": "/ɪn ˈkiːpɪŋ wɪð/",
+      "definition": "suitable for or matching the style of the place or things around it",
+      "example": "Planners in historic towns usually require new shopfronts to be in keeping with the buildings around them.",
+      "collocations": [
+        "in keeping with the surroundings",
+        "in keeping with the character of the area",
+        "very much in keeping with"
+      ],
+      "band": 7,
+      "note": "Often used in planning discussions. The opposite is 'out of keeping with': 'a design out of keeping with the old street'.",
+      "tags": [
+        "styles",
+        "preservation"
+      ]
+    },
+    {
+      "id": "out-of-place",
+      "term": "out of place",
+      "pos": "phrase",
+      "ipa": "/ˌaʊt əv ˈpleɪs/",
+      "definition": "not suitable for or not matching the place or situation it is in",
+      "example": "A huge glass shopping centre would look completely out of place in a quiet village of stone cottages.",
+      "collocations": [
+        "look out of place",
+        "feel out of place",
+        "completely out of place"
+      ],
+      "band": 6,
+      "note": "Usually after 'look' or 'seem'. Do not confuse it with 'out of the question', which means impossible.",
+      "tags": [
+        "styles"
+      ]
+    },
+    {
+      "id": "sympathetic",
+      "term": "sympathetic",
+      "pos": "adjective",
+      "ipa": "/ˌsɪmpəˈθetɪk/",
+      "definition": "of a building or change: designed to suit the style and character of its surroundings",
+      "example": "A sympathetic extension can give an old school the space it needs without spoiling its appearance.",
+      "collocations": [
+        "a sympathetic design",
+        "sympathetic to its surroundings",
+        "a sympathetic restoration"
+      ],
+      "family": [
+        "sympathetically (adv)"
+      ],
+      "band": 8,
+      "note": "This is a specialised use; in everyday English 'sympathetic' means showing understanding of someone's problems. In planning contexts it is high-level and precise.",
+      "tags": [
+        "styles",
+        "preservation"
+      ]
+    },
+    {
+      "id": "clash-with",
+      "term": "clash with",
+      "pos": "phrasal verb",
+      "ipa": "/ˈklæʃ wɪð/",
+      "definition": "to look ugly or wrong next to something because the styles or colours do not match",
+      "example": "Many residents felt that the bright metal cladding clashed with the old stone buildings on either side.",
+      "collocations": [
+        "clash with the surroundings",
+        "clash with the existing buildings",
+        "clash badly with"
+      ],
+      "family": [
+        "clash (n)"
+      ],
+      "band": 7,
+      "note": "Used for colours, styles and designs. The noun is also 'clash': 'a clash of architectural styles'.",
+      "tags": [
+        "styles"
+      ]
+    },
+    {
+      "id": "a-sense-of-place",
+      "term": "a sense of place",
+      "pos": "phrase",
+      "ipa": "/ə ˌsens əv ˈpleɪs/",
+      "definition": "the feeling that a place has its own identity and character, which people can recognise and feel attached to",
+      "example": "Using local stone and traditional roof shapes can give a new housing development a sense of place.",
+      "collocations": [
+        "create a sense of place",
+        "a strong sense of place",
+        "lack a sense of place"
+      ],
+      "band": 7,
+      "note": "A useful phrase for arguing that design matters beyond function. It is often contrasted with places that 'could be anywhere'.",
+      "tags": [
+        "styles",
+        "design"
+      ]
+    },
+    {
+      "id": "form-follows-function",
+      "term": "form follows function",
+      "pos": "idiom",
+      "ipa": "/ˌfɔːm ˌfɒləʊz ˈfʌŋkʃn/",
+      "definition": "the principle that the shape of a building should come from its purpose rather than from decoration",
+      "example": "Some argue that public buildings should prioritise usefulness, in line with the idea that form follows function, while others believe beauty is a public good in itself.",
+      "collocations": [
+        "the principle that form follows function",
+        "the idea that form follows function"
+      ],
+      "band": 8,
+      "note": "A well-known design principle, so introduce it rather than just dropping it in: 'the idea that form follows function'. Do not overuse it in one essay.",
+      "tags": [
+        "design",
+        "styles"
+      ]
+    },
+    {
+      "id": "concrete-jungle",
+      "term": "concrete jungle",
+      "pos": "idiom",
+      "ipa": "/ˌkɒŋkriːt ˈdʒʌŋɡl/",
+      "definition": "a city area full of large, ugly buildings and with very few trees or green spaces",
+      "example": "Growing up in a concrete jungle, many children rarely see a field or a forest until they are teenagers.",
+      "collocations": [
+        "a concrete jungle",
+        "live in a concrete jungle",
+        "turn into a concrete jungle"
+      ],
+      "band": 6,
+      "register": "informal",
+      "note": "Informal and critical, so it suits Speaking better than a formal essay. In writing, 'a densely built area with little greenery' is more neutral.",
+      "tags": [
+        "styles"
+      ]
+    },
+    {
+      "id": "period-features",
+      "term": "period features",
+      "pos": "noun",
+      "ipa": "/ˈpɪəriəd ˌfiːtʃəz/",
+      "definition": "original details from the time when an old building was built, such as fireplaces, mouldings or tiled floors",
+      "example": "Estate agents often mention period features in adverts because many buyers will pay more for a house with original fireplaces.",
+      "collocations": [
+        "original period features",
+        "retain period features",
+        "a house with period features"
+      ],
+      "band": 7,
+      "note": "Usually plural. 'Period' here means a particular historical time, as in 'a period drama'.",
+      "tags": [
+        "preservation",
+        "describing"
+      ]
+    },
+    {
+      "id": "architectural-merit",
+      "term": "architectural merit",
+      "pos": "noun",
+      "ipa": "/ˌɑːkɪtektʃərəl ˈmerɪt/",
+      "definition": "the quality or value of a building's design that makes it worth protecting",
+      "example": "Not every old building has architectural merit, so councils have to decide which ones are genuinely worth the cost of saving.",
+      "collocations": [
+        "of architectural merit",
+        "have architectural merit",
+        "little architectural merit"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "Formal; it suits Task 2 essays on whether old buildings should be protected. 'A building of architectural merit' is the usual pattern.",
+      "tags": [
+        "preservation"
+      ]
+    },
+    {
+      "id": "crumbling",
+      "term": "crumbling",
+      "pos": "adjective",
+      "ipa": "/ˈkrʌmblɪŋ/",
+      "definition": "of a building or structure: slowly breaking into pieces because it is old or not cared for",
+      "example": "The crumbling walls of the old city are a reminder of its past, but repairing them properly would cost millions.",
+      "collocations": [
+        "crumbling walls",
+        "a crumbling building",
+        "crumbling infrastructure"
+      ],
+      "family": [
+        "crumble (v)"
+      ],
+      "band": 6,
+      "note": "From the verb 'crumble'. 'Crumbling infrastructure' is a strong phrase for essays about neglected roads, bridges and schools.",
+      "tags": [
+        "preservation"
+      ]
+    },
+    {
+      "id": "structurally-sound",
+      "term": "structurally sound",
+      "pos": "phrase",
+      "ipa": "/ˌstrʌktʃərəli ˈsaʊnd/",
+      "definition": "strong and safe, with no serious damage to the main parts of a building",
+      "example": "Engineers found that the old cinema was still structurally sound, which made converting it far cheaper than knocking it down.",
+      "collocations": [
+        "structurally sound buildings",
+        "remain structurally sound",
+        "be declared structurally sound"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "'Sound' here means in good condition, not a noise. The opposite is 'structurally unsafe'.",
+      "tags": [
+        "preservation"
+      ]
+    },
+    {
+      "id": "bulldoze",
+      "term": "bulldoze",
+      "pos": "verb",
+      "ipa": "/ˈbʊldəʊz/",
+      "definition": "to destroy buildings with a large, powerful machine in order to clear land",
+      "example": "Whole streets of old houses were bulldozed in the 1970s to make room for a ring road that few people now defend.",
+      "collocations": [
+        "bulldoze houses",
+        "be bulldozed to make way for",
+        "bulldoze a site"
+      ],
+      "family": [
+        "bulldozer (n)"
+      ],
+      "band": 7,
+      "note": "Often passive and critical: 'be bulldozed'. Informally it can also mean forcing a plan through without listening: 'bulldoze a plan through'.",
+      "tags": [
+        "preservation"
+      ]
+    },
+    {
+      "id": "repurpose",
+      "term": "repurpose",
+      "pos": "verb",
+      "ipa": "/ˌriːˈpɜːpəs/",
+      "definition": "to change something, such as an old building, so that it can be used for a new purpose",
+      "example": "An unused railway warehouse in my city has been repurposed as a covered market and arts space.",
+      "collocations": [
+        "repurpose old buildings",
+        "be repurposed as",
+        "repurpose industrial sites"
+      ],
+      "family": [
+        "repurposing (n)"
+      ],
+      "band": 7,
+      "note": "Often passive with 'as': 'repurposed as offices'. A useful middle path in essays between demolition and preserving a building unchanged.",
+      "tags": [
+        "preservation",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "facelift",
+      "term": "facelift",
+      "pos": "noun",
+      "ipa": "/ˈfeɪslɪft/",
+      "definition": "work that improves the appearance of a building or area without changing it completely",
+      "example": "The old town hall was given a facelift before the anniversary celebrations, with new paint, cleaned stonework and better lighting.",
+      "collocations": [
+        "give sth a facelift",
+        "need a facelift",
+        "a much-needed facelift"
+      ],
+      "band": 7,
+      "note": "Figurative but neutral, common in journalism and fine in essays. It suggests the change is mainly on the surface, unlike a full 'renovation'.",
+      "tags": [
+        "preservation"
+      ]
+    },
+    {
+      "id": "intact",
+      "term": "intact",
+      "pos": "adjective",
+      "ipa": "/ɪnˈtækt/",
+      "definition": "complete and not damaged, despite age or difficult events",
+      "example": "Remarkably, the inside of the theatre survived the fire intact, including its painted ceiling.",
+      "collocations": [
+        "remain intact",
+        "survive intact",
+        "largely intact",
+        "keep sth intact"
+      ],
+      "band": 7,
+      "note": "Most often used after verbs such as 'remain', 'survive' and 'keep': 'The mosaics have survived largely intact.' The opposite idea is 'damaged' or 'partly destroyed'.",
+      "tags": [
+        "preservation"
+      ]
+    },
+    {
+      "id": "symmetrical",
+      "term": "symmetrical",
+      "pos": "adjective",
+      "ipa": "/sɪˈmetrɪkl/",
+      "definition": "having two halves that match each other exactly in size, shape and position",
+      "example": "The palace is almost perfectly symmetrical, with identical wings on either side of the main entrance.",
+      "collocations": [
+        "perfectly symmetrical",
+        "a symmetrical facade",
+        "a symmetrical design"
+      ],
+      "family": [
+        "symmetry (n)",
+        "symmetrically (adv)"
+      ],
+      "antonyms": [
+        "asymmetrical"
+      ],
+      "band": 6,
+      "note": "Stress the second syllable: sym-MET-ri-cal; the noun 'symmetry' is stressed on the first: SYM-me-try. Useful in Speaking Part 2 to describe the shape of a building.",
+      "tags": [
+        "describing",
+        "styles"
+      ]
+    },
+    {
+      "id": "town-square",
+      "term": "town square",
+      "pos": "noun",
+      "ipa": "/ˌtaʊn ˈskweə(r)/",
+      "definition": "an open public area in the centre of a town, often surrounded by shops, cafes and important buildings",
+      "example": "Every Friday evening the town square fills with families, food stalls and teenagers practising tricks on their skateboards.",
+      "collocations": [
+        "the main town square",
+        "a busy town square",
+        "in the town square"
+      ],
+      "band": 5,
+      "note": "Use 'in the town square' for activities there. In cities, 'square' or 'plaza' is common: 'the main square'.",
+      "tags": [
+        "public-space"
+      ]
+    },
+    {
+      "id": "meeting-place",
+      "term": "meeting place",
+      "pos": "noun",
+      "ipa": "/ˈmiːtɪŋ ˌpleɪs/",
+      "definition": "a place where people regularly meet each other",
+      "example": "In many neighbourhoods the local mosque or temple is not only a place of worship but also an important meeting place.",
+      "collocations": [
+        "a popular meeting place",
+        "a community meeting place",
+        "a natural meeting place"
+      ],
+      "band": 5,
+      "note": "A simple, flexible phrase for essays about the social role of public buildings, parks and libraries.",
+      "tags": [
+        "public-space"
+      ]
+    },
+    {
+      "id": "urban-design",
+      "term": "urban design",
+      "pos": "noun",
+      "ipa": "/ˌɜːbən dɪˈzaɪn/",
+      "definition": "the planning and design of streets, public spaces and groups of buildings so that a city works well and is pleasant to use",
+      "example": "Good urban design can reduce crime by making streets busier and easier to see, without relying only on cameras.",
+      "collocations": [
+        "good urban design",
+        "poor urban design",
+        "urban design principles"
+      ],
+      "band": 7,
+      "note": "Broader than the design of a single building: it covers how buildings, streets and spaces work together.",
+      "tags": [
+        "public-space",
+        "design"
+      ]
+    },
+    {
+      "id": "focal-point",
+      "term": "focal point",
+      "pos": "noun",
+      "ipa": "/ˈfəʊkl pɔɪnt/",
+      "definition": "the thing in a place that attracts people's attention or becomes the centre of activity",
+      "example": "The fountain in the middle of the park has become a focal point for the whole community.",
+      "collocations": [
+        "a focal point for the community",
+        "the focal point of the square",
+        "act as a focal point"
+      ],
+      "band": 7,
+      "note": "Used for buildings and features and for activities: 'a focal point for local life'.",
+      "tags": [
+        "public-space",
+        "design"
+      ]
+    },
+    {
+      "id": "hostile-architecture",
+      "term": "hostile architecture",
+      "pos": "noun",
+      "ipa": "/ˌhɒstaɪl ˈɑːkɪtektʃə(r)/",
+      "definition": "design features in public spaces, such as sloping benches or metal studs, that are intended to stop people sleeping, sitting or gathering there",
+      "example": "Critics of hostile architecture argue that it simply moves rough sleepers elsewhere instead of helping them.",
+      "collocations": [
+        "examples of hostile architecture",
+        "the use of hostile architecture",
+        "a form of hostile architecture"
+      ],
+      "band": 8,
+      "note": "Also called 'defensive architecture' by its supporters. A strong topic word for essays on who public space is really for.",
+      "tags": [
+        "public-space",
+        "design"
+      ]
+    },
+    {
+      "id": "street-furniture",
+      "term": "street furniture",
+      "pos": "noun",
+      "ipa": "/ˈstriːt ˌfɜːnɪtʃə(r)/",
+      "definition": "objects placed in streets for public use, such as benches, lamps, bins and signs",
+      "example": "Simple street furniture such as benches and drinking fountains can make a city centre far more welcoming for older people.",
+      "collocations": [
+        "well-designed street furniture",
+        "install street furniture",
+        "cluttered with street furniture"
+      ],
+      "band": 7,
+      "note": "Uncountable, like 'furniture': 'a piece of street furniture', not 'a street furniture'.",
+      "tags": [
+        "public-space",
+        "design"
+      ]
+    },
+    {
+      "id": "step-free-access",
+      "term": "step-free access",
+      "pos": "noun",
+      "ipa": "/ˌstep friː ˈækses/",
+      "definition": "a way into a building or station that does not involve stairs, for example a ramp or a lift",
+      "example": "When the old museum was renovated, the council insisted on step-free access to every gallery, including a lift to the upper floor.",
+      "collocations": [
+        "provide step-free access",
+        "step-free access to platforms",
+        "lack step-free access"
+      ],
+      "band": 7,
+      "note": "Mainly British. A precise term for essays on making public buildings accessible to disabled and elderly people.",
+      "tags": [
+        "public-space",
+        "design"
+      ]
+    },
+    {
+      "id": "well-lit",
+      "term": "well-lit",
+      "pos": "adjective",
+      "ipa": "/ˌwel ˈlɪt/",
+      "definition": "having enough light, especially at night, so that people can see clearly and feel safe",
+      "example": "Many women say they are more likely to walk home at night if the route is well lit and busy.",
+      "collocations": [
+        "a well-lit street",
+        "well-lit public spaces",
+        "a well-lit car park"
+      ],
+      "band": 6,
+      "note": "Hyphenated before a noun ('a well-lit path'), often without the hyphen after a verb ('The path is well lit'). The opposite is 'poorly lit' or 'badly lit'.",
+      "tags": [
+        "public-space",
+        "design"
+      ]
+    },
+    {
+      "id": "car-free",
+      "term": "car-free",
+      "pos": "adjective",
+      "ipa": "/ˌkɑː ˈfriː/",
+      "definition": "where cars are not allowed",
+      "example": "When the main shopping street became car-free, cafes put tables outside and the area felt far more relaxed.",
+      "collocations": [
+        "a car-free zone",
+        "car-free streets",
+        "a car-free day",
+        "go car-free"
+      ],
+      "band": 6,
+      "note": "Formed like 'smoke-free' and 'step-free'. In essays, it pairs naturally with arguments about air quality and safer streets.",
+      "tags": [
+        "public-space"
+      ]
+    },
+    {
+      "id": "mixed-use",
+      "term": "mixed-use",
+      "pos": "adjective",
+      "ipa": "/ˌmɪkst ˈjuːs/",
+      "definition": "describes a building or area that combines homes, shops, offices or leisure facilities in the same place",
+      "example": "Mixed-use developments, with flats above shops and offices, keep streets busy in the evening as well as during working hours.",
+      "collocations": [
+        "a mixed-use development",
+        "a mixed-use building",
+        "mixed-use neighbourhoods"
+      ],
+      "band": 8,
+      "register": "formal",
+      "note": "A planning term, so it is formal and precise. Contrast it with areas that are 'purely residential' or 'purely commercial'.",
+      "tags": [
+        "public-space",
+        "design"
+      ]
+    },
+    {
+      "id": "open-to-the-public",
+      "term": "open to the public",
+      "pos": "phrase",
+      "ipa": "/ˌəʊpən tə ðə ˈpʌblɪk/",
+      "definition": "available for anyone to visit or use",
+      "example": "The old governor's house is now open to the public at weekends, and entry is free for students.",
+      "collocations": [
+        "be open to the public",
+        "remain open to the public",
+        "not open to the public"
+      ],
+      "band": 5,
+      "note": "Use after 'be'. For a first opening, say 'opened to the public in 2015'.",
+      "tags": [
+        "public-space",
+        "preservation"
+      ]
+    },
+    {
+      "id": "seating",
+      "term": "seating",
+      "pos": "noun",
+      "ipa": "/ˈsiːtɪŋ/",
+      "definition": "the seats provided in a place",
+      "example": "The new square looks impressive in photos, but there is almost no seating, so people walk straight through instead of staying.",
+      "collocations": [
+        "outdoor seating",
+        "public seating",
+        "plenty of seating",
+        "a lack of seating"
+      ],
+      "band": 5,
+      "note": "Uncountable: 'There isn't enough seating', not 'enough seatings'. For one item, say 'a seat' or 'a bench'.",
+      "tags": [
+        "public-space"
+      ]
+    },
+    {
+      "id": "building-materials",
+      "term": "building materials",
+      "pos": "noun",
+      "ipa": "/ˈbɪldɪŋ məˌtɪəriəlz/",
+      "definition": "the substances, such as stone, brick, wood, steel and concrete, that are used to build things",
+      "example": "The price of building materials has gone up steeply over the past few years, which partly explains why new homes cost so much.",
+      "collocations": [
+        "local building materials",
+        "sustainable building materials",
+        "the cost of building materials"
+      ],
+      "band": 5,
+      "note": "Usually plural. Contrast 'building materials' with 'raw materials', which are natural resources before they are processed.",
+      "tags": [
+        "materials",
+        "sustainability"
+      ]
+    },
+    {
+      "id": "green-roof",
+      "term": "green roof",
+      "pos": "noun",
+      "ipa": "/ˌɡriːn ˈruːf/",
+      "definition": "a roof that is partly or completely covered with plants",
+      "example": "Green roofs can soak up rainwater, lower indoor temperatures in hot weather and give insects and birds somewhere to live in the city.",
+      "collocations": [
+        "install a green roof",
+        "a building with a green roof",
+        "green roofs and walls"
+      ],
+      "band": 7,
+      "note": "Countable: 'a green roof', 'green roofs'. The related term 'green wall' or 'living wall' describes plants grown on the side of a building.",
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "ventilation",
+      "term": "ventilation",
+      "pos": "noun",
+      "ipa": "/ˌventɪˈleɪʃn/",
+      "definition": "the process or system that lets fresh air into a building and stale air out",
+      "example": "Good ventilation in classrooms is now recognised as important for both concentration and health.",
+      "collocations": [
+        "natural ventilation",
+        "poor ventilation",
+        "improve ventilation",
+        "a ventilation system"
+      ],
+      "family": [
+        "ventilate (v)",
+        "ventilated (adj)"
+      ],
+      "band": 7,
+      "note": "Uncountable. 'Natural ventilation' means using windows and the shape of the building instead of machines, which saves energy.",
+      "tags": [
+        "sustainability",
+        "design"
+      ]
+    },
+    {
+      "id": "air-conditioning",
+      "term": "air conditioning",
+      "pos": "noun",
+      "ipa": "/ˈeə kənˌdɪʃənɪŋ/",
+      "definition": "a system that keeps the air in a building cool and dry",
+      "example": "Traditional houses with thick walls and shaded courtyards stayed cool long before air conditioning became common.",
+      "collocations": [
+        "turn on the air conditioning",
+        "rely on air conditioning",
+        "central air conditioning"
+      ],
+      "family": [
+        "air-conditioned (adj)",
+        "air conditioner (n)"
+      ],
+      "band": 5,
+      "note": "Uncountable; do not say 'an air conditioning'. The machine itself is 'an air conditioner'. Informally, people say 'the AC' or 'the air con'.",
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "double-glazing",
+      "term": "double glazing",
+      "pos": "noun",
+      "ipa": "/ˌdʌbl ˈɡleɪzɪŋ/",
+      "definition": "windows with two layers of glass, which keep heat in and noise out",
+      "example": "Fitting double glazing in older homes can cut heating bills, although planners sometimes object if the windows are historic.",
+      "collocations": [
+        "install double glazing",
+        "fit double glazing",
+        "have double glazing"
+      ],
+      "family": [
+        "double-glazed (adj)"
+      ],
+      "band": 6,
+      "note": "Mainly British; uncountable. The adjective is 'double-glazed': 'double-glazed windows'.",
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "embodied-carbon",
+      "term": "embodied carbon",
+      "pos": "noun",
+      "ipa": "/ɪmˌbɒdid ˈkɑːbən/",
+      "definition": "the carbon dioxide released in producing materials and constructing a building, as opposed to the carbon from the energy it uses once people are living or working in it",
+      "example": "Because of embodied carbon, knocking down a building and replacing it with an energy-efficient one is not always the greener choice.",
+      "collocations": [
+        "reduce embodied carbon",
+        "high embodied carbon",
+        "the embodied carbon of concrete"
+      ],
+      "band": 8,
+      "note": "A strong, precise term for Task 2 essays arguing for reusing old buildings. Explain it briefly the first time you use it.",
+      "tags": [
+        "sustainability"
+      ]
+    },
+    {
+      "id": "reclaimed",
+      "term": "reclaimed",
+      "pos": "adjective",
+      "ipa": "/rɪˈkleɪmd/",
+      "definition": "of building materials: taken from an old building so that they can be used again",
+      "example": "The cafe's tables and floor are made from reclaimed timber, which gives the place a warm, slightly rustic feel.",
+      "collocations": [
+        "reclaimed wood",
+        "reclaimed bricks",
+        "reclaimed materials"
+      ],
+      "band": 7,
+      "note": "Used before the noun. 'Reclaimed land' is a different meaning: land taken from the sea or made usable again.",
+      "tags": [
+        "sustainability",
+        "materials"
+      ]
+    },
+    {
+      "id": "prefabricated",
+      "term": "prefabricated",
+      "pos": "adjective",
+      "ipa": "/ˌpriːˈfæbrɪkeɪtɪd/",
+      "definition": "made in sections in a factory and then put together on the building site",
+      "example": "Prefabricated homes can be built in weeks rather than months, which could help to ease shortages in fast-growing cities.",
+      "collocations": [
+        "prefabricated homes",
+        "prefabricated buildings",
+        "prefabricated panels"
+      ],
+      "family": [
+        "prefab (n)",
+        "prefabrication (n)"
+      ],
+      "band": 7,
+      "note": "Informally shortened to 'prefab', which in Britain often brings to mind the temporary homes built after the Second World War.",
+      "tags": [
+        "sustainability",
+        "materials"
+      ]
+    },
+    {
+      "id": "low-rise",
+      "term": "low-rise",
+      "pos": "adjective",
+      "ipa": "/ˈləʊ raɪz/",
+      "definition": "of a building: having only a few floors",
+      "example": "Some planners argue that low-rise neighbourhoods with plenty of terraced houses can be just as dense as tower blocks.",
+      "antonyms": [
+        "high-rise"
+      ],
+      "collocations": [
+        "low-rise housing",
+        "a low-rise building",
+        "low-rise development"
+      ],
+      "band": 6,
+      "note": "Hyphenated before a noun. Useful when discussing density: building 'up' with tall towers versus 'out' with low-rise homes.",
+      "tags": [
+        "design"
+      ]
+    },
+    {
+      "id": "building-regulations",
+      "term": "building regulations",
+      "pos": "noun",
+      "ipa": "/ˈbɪldɪŋ reɡjuˌleɪʃnz/",
+      "definition": "official rules about how buildings must be designed and built, for example for safety and energy use",
+      "example": "Builders who ignore building regulations to save money may put future residents at risk, for example by leaving out fire doors.",
+      "collocations": [
+        "comply with building regulations",
+        "tighten building regulations",
+        "strict building regulations"
+      ],
+      "band": 7,
+      "register": "formal",
+      "note": "Usually plural in British English. In American English the usual term is 'building codes'.",
+      "tags": [
+        "sustainability",
+        "design"
+      ]
+    },
+    {
+      "id": "long-lasting",
+      "term": "long-lasting",
+      "pos": "adjective",
+      "ipa": "/ˌlɒŋ ˈlɑːstɪŋ/",
+      "definition": "continuing to work well or stay in good condition for a long time",
+      "example": "Stone and brick are long-lasting materials, so buildings made from them can be repaired and reused for centuries.",
+      "collocations": [
+        "long-lasting materials",
+        "a long-lasting effect",
+        "long-lasting damage"
+      ],
+      "band": 6,
+      "note": "Hyphenated before a noun. It describes things and effects, while 'durable' focuses on resisting wear.",
+      "tags": [
+        "sustainability",
+        "materials"
+      ]
+    }
+  ]
+}

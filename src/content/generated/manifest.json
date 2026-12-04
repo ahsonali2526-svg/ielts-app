@@ -3,35 +3,35 @@
   "articles": 60,
   "bandSamples": 12,
   "confusedPairs": 80,
-  "cueCards": 136,
+  "cueCards": 150,
   "faqs": 90,
-  "grammarExercises": 844,
-  "grammarLessons": 52,
+  "grammarExercises": 1036,
+  "grammarLessons": 60,
   "letters": 50,
   "listeningMinutes": 620,
   "listeningQuestions": 1000,
   "listeningSets": 100,
   "mistakes": 200,
   "mockTests": 34,
-  "modelAnswers": 1877,
+  "modelAnswers": 2027,
   "myths": 40,
   "paraphrases": 90,
-  "part1Questions": 721,
-  "part1Topics": 143,
-  "part3Questions": 680,
+  "part1Questions": 766,
+  "part1Topics": 152,
+  "part3Questions": 750,
   "pronunciationItems": 284,
-  "questions": 3534,
+  "questions": 3726,
   "readingQuestions": 1360,
   "readingSets": 102,
   "readingWords": 88978,
   "spellingWords": 200,
   "studyPlans": 6,
   "task1": 72,
-  "task2": 182,
+  "task2": 203,
   "tips": 210,
-  "uniqueVocabTerms": 3474,
-  "vocabDecks": 56,
-  "vocabItems": 3590
+  "uniqueVocabTerms": 3894,
+  "vocabDecks": 62,
+  "vocabItems": 4010
  },
  "reading": [
   {
@@ -4226,6 +4226,21 @@
    }
   },
   {
+   "id": "topic-advertising",
+   "file": "vocab/topic-advertising.json",
+   "title": "Advertising and marketing",
+   "description": "Seventy words and expressions for discussing advertising in Writing Task 2 and Speaking Part 3: how adverts persuade, how advertising is regulated, marketing to children, influencers and sponsorship, brands and customer loyalty, and public information campaigns, from 'jingle' and 'ad break' to 'self-regulation' and 'shock tactics', with collocations, word families and notes on common slips.",
+   "category": "topic",
+   "topic": "media",
+   "count": 70,
+   "bands": {
+    "5": 7,
+    "6": 23,
+    "7": 33,
+    "8": 7
+   }
+  },
+  {
    "id": "topic-agriculture",
    "file": "vocab/topic-agriculture.json",
    "title": "Farming and food production",
@@ -4238,6 +4253,36 @@
     "6": 19,
     "7": 24,
     "8": 8
+   }
+  },
+  {
+   "id": "topic-animals",
+   "file": "vocab/topic-animals.json",
+   "title": "Animals, pets and wildlife",
+   "description": "Seventy words and expressions for discussing our relationship with animals in Writing Task 2 and Speaking Part 3: owning and caring for pets, zoos and animals used for entertainment, the ethics of animal testing, protecting wildlife and the debate over farm animals and eating meat, from 'rehome' and 'cruelty-free' to 'flagship species' and 'flexitarian', with collocations, word families and notes on common slips.",
+   "category": "topic",
+   "topic": "nature",
+   "count": 70,
+   "bands": {
+    "5": 7,
+    "6": 23,
+    "7": 28,
+    "8": 12
+   }
+  },
+  {
+   "id": "topic-architecture",
+   "file": "vocab/topic-architecture.json",
+   "title": "Buildings and architecture",
+   "description": "Seventy words and expressions for describing buildings in Speaking Part 2 and discussing architecture in Writing Task 2 and Speaking Part 3: modern versus traditional styles, protecting old buildings, the design of public spaces and greener ways to build, from 'courtyard' and 'open-plan' to 'embodied carbon' and 'hostile architecture', with collocations, word families and notes on common slips.",
+   "category": "topic",
+   "topic": "cities",
+   "count": 70,
+   "bands": {
+    "5": 11,
+    "6": 20,
+    "7": 28,
+    "8": 11
    }
   },
   {
@@ -4268,6 +4313,21 @@
     "6": 30,
     "7": 24,
     "8": 6
+   }
+  },
+  {
+   "id": "topic-charity",
+   "file": "vocab/topic-charity.json",
+   "title": "Charity, aid and volunteering",
+   "description": "Seventy words and expressions for discussing charity, volunteering and international aid in Writing Task 2 and Speaking Part 3: how people give and raise money, why they help, community support and philanthropy, the debate over whether aid works, and poverty and inequality, from 'lend a hand' and 'worthy cause' to 'tied aid' and 'paternalistic', with collocations, word families and notes on common slips.",
+   "category": "topic",
+   "topic": "society",
+   "count": 70,
+   "bands": {
+    "5": 7,
+    "6": 20,
+    "7": 30,
+    "8": 13
    }
   },
   {
@@ -4406,6 +4466,21 @@
    }
   },
   {
+   "id": "topic-fashion",
+   "file": "vocab/topic-fashion.json",
+   "title": "Fashion, clothes and appearance",
+   "description": "Seventy words and expressions for describing clothes and personal style in Speaking, and for discussing fast fashion and its environmental cost, school and work uniforms, appearance and self-image, and the clothing industry in Writing Task 2 and Speaking Part 3, from 'scruffy' and 'hand-me-downs' to 'textile waste' and 'beauty standards', with collocations, word families and notes on common slips.",
+   "category": "topic",
+   "topic": "lifestyle",
+   "count": 70,
+   "bands": {
+    "5": 7,
+    "6": 20,
+    "7": 32,
+    "8": 11
+   }
+  },
+  {
    "id": "topic-food",
    "file": "vocab/topic-food.json",
    "title": "Food and agriculture",
@@ -4508,6 +4583,21 @@
     "6": 20,
     "7": 34,
     "8": 10
+   }
+  },
+  {
+   "id": "topic-leisure",
+   "file": "vocab/topic-leisure.json",
+   "title": "Free time, hobbies and leisure",
+   "description": "Seventy words and expressions for talking about hobbies and free time in Speaking Parts 1 to 3 and discussing work-life balance, screen time versus active leisure, clubs and community activities and the leisure industry in Writing Task 2, from 'bookworm' and 'me time' to 'time-poor' and 'the experience economy', with collocations, word families and notes on common slips.",
+   "category": "topic",
+   "topic": "lifestyle",
+   "count": 70,
+   "bands": {
+    "5": 13,
+    "6": 29,
+    "7": 20,
+    "8": 8
    }
   },
   {
@@ -4792,6 +4882,15 @@
    "exercises": 14
   },
   {
+   "id": "participle-adjectives-ed-and-ing",
+   "file": "grammar/participle-adjectives-ed-and-ing.json",
+   "title": "Bored or boring? -ed and -ing adjectives and where adjectives go",
+   "category": "adjectives-adverbs",
+   "level": "foundation",
+   "summary": "Use -ing adjectives for the thing that causes a feeling and -ed adjectives for the person who has it, and learn which adjectives go only after a verb or only before a noun.",
+   "exercises": 24
+  },
+  {
    "id": "modals-ability-obligation-advice",
    "file": "grammar/modals-ability-obligation-advice.json",
    "title": "Modal verbs: ability, obligation and advice",
@@ -4999,6 +5098,15 @@
    "exercises": 24
   },
   {
+   "id": "irregular-and-academic-plurals",
+   "file": "grammar/irregular-and-academic-plurals.json",
+   "title": "Irregular and academic plurals: children, criteria, phenomena and news",
+   "category": "nouns-articles",
+   "level": "intermediate",
+   "summary": "Use the right plural for common irregular nouns and for Greek and Latin words such as criteria and phenomena, and recognise nouns that look plural but are singular, nouns that are only plural, and the one of the + plural noun pattern.",
+   "exercises": 24
+  },
+  {
    "id": "causative-have-and-get",
    "file": "grammar/causative-have-and-get.json",
    "title": "The causative: have and get something done",
@@ -5044,6 +5152,15 @@
    "exercises": 24
   },
   {
+   "id": "prepositions-for-numbers-and-change",
+   "file": "grammar/prepositions-for-numbers-and-change.json",
+   "title": "Prepositions for numbers and change: by, to, at, of and in",
+   "category": "prepositions",
+   "level": "intermediate",
+   "summary": "Choose the right small word around a number in Task 1: by for the size of a change, to for the new level, at for a level at one moment, and of and in after nouns such as a rise.",
+   "exercises": 24
+  },
+  {
    "id": "complex-sentences",
    "file": "grammar/complex-sentences.json",
    "title": "Building complex sentences",
@@ -5059,6 +5176,15 @@
    "category": "sentence-structure",
    "level": "intermediate",
    "summary": "Put a question inside a polite opener or a statement ('Could you tell me where the exit is?', 'It is unclear whether the plan will work') by using statement word order, and introduce yes/no questions with if or whether.",
+   "exercises": 24
+  },
+  {
+   "id": "introductory-it-and-there",
+   "file": "grammar/introductory-it-and-there.json",
+   "title": "Introductory it and there",
+   "category": "sentence-structure",
+   "level": "intermediate",
+   "summary": "Use it as an empty subject for weather, time and distance and to move a long subject to the end, and use there + be to say that something exists.",
    "exercises": 24
   },
   {
@@ -5096,6 +5222,15 @@
    "level": "intermediate",
    "summary": "Choose the present perfect simple for results and numbers, and the present perfect continuous for activities, how long they have lasted and trends that are still going on.",
    "exercises": 14
+  },
+  {
+   "id": "stative-and-dynamic-verbs",
+   "file": "grammar/stative-and-dynamic-verbs.json",
+   "title": "Stative and dynamic verbs: states, actions and verbs with two meanings",
+   "category": "tenses",
+   "level": "intermediate",
+   "summary": "Recognise the verbs that describe states, keep them out of continuous forms in every tense, and choose the right form for verbs such as think, have, see, taste, appear and weigh, which can describe either a state or an action.",
+   "exercises": 24
   },
   {
    "id": "tenses-for-describing-data",
@@ -5170,6 +5305,24 @@
    "exercises": 14
   },
   {
+   "id": "past-modals-criticism-and-regret",
+   "file": "grammar/past-modals-criticism-and-regret.json",
+   "title": "Past modals for criticism and regret: should have, could have, needn't have",
+   "category": "modals-conditionals",
+   "level": "advanced",
+   "summary": "Judge past actions, express regret and talk about missed chances and broken plans with should have, ought to have, could have, needn't have, was supposed to and would have liked to.",
+   "exercises": 24
+  },
+  {
+   "id": "recommend-suggest-and-the-subjunctive",
+   "file": "grammar/recommend-suggest-and-the-subjunctive.json",
+   "title": "Recommend, suggest and the subjunctive",
+   "category": "modals-conditionals",
+   "level": "advanced",
+   "summary": "After verbs, adjectives and nouns of recommendation and necessity, use that + base form, that + should + base form or, in less formal British English, a normal tense, and avoid patterns such as suggest someone to do.",
+   "exercises": 24
+  },
+  {
    "id": "wish-and-unreal-past",
    "file": "grammar/wish-and-unreal-past.json",
    "title": "Wish, if only and the unreal past",
@@ -5222,6 +5375,15 @@
    "level": "advanced",
    "summary": "Put the auxiliary before the subject after a fronted negative or limiting expression such as Never, Rarely, Not only, Only when or Under no circumstances, and use Had, Were and Should to make formal conditionals without if.",
    "exercises": 14
+  },
+  {
+   "id": "future-in-the-past",
+   "file": "grammar/future-in-the-past.json",
+   "title": "Future in the past: was going to, would, was about to and was to",
+   "category": "tenses",
+   "level": "advanced",
+   "summary": "Stand at a moment in the past and look forward from it, choosing the form that shows whether the event was a plan, a prediction, an arrangement, something about to happen or something that really happened later.",
+   "exercises": 24
   },
   {
    "id": "future-perfect-and-continuous",
@@ -7611,6 +7773,174 @@
    "topic": "food",
    "title": "Indoor farms in the city",
    "prompt": "In a number of cities, salad leaves, herbs and some fruit are now grown all year round in indoor farms, where plants are stacked in layers under artificial light and grown without soil.\n\nIs this a positive or negative development?"
+  },
+  {
+   "id": "t2-globalisation-7",
+   "file": "writing/task2-25.json",
+   "essayType": "opinion",
+   "topic": "globalisation",
+   "title": "Graduates who emigrate after state-funded study",
+   "prompt": "In some countries, many doctors, engineers and other graduates move abroad soon after completing degrees that were paid for largely by the state. Some people think these graduates should be required to work in their own country for a fixed number of years before they are allowed to leave.\n\nTo what extent do you agree or disagree?"
+  },
+  {
+   "id": "t2-government-7",
+   "file": "writing/task2-25.json",
+   "essayType": "two-part",
+   "topic": "government",
+   "title": "Few voters in local elections",
+   "prompt": "In many towns and cities, only a small proportion of adults vote when councillors and other local leaders are elected, even though these elections decide matters such as rubbish collection, parks and local roads.\n\nWhy do so few people vote in local elections? Does it matter if local decisions are made by representatives chosen by a small minority?"
+  },
+  {
+   "id": "t2-health-7",
+   "file": "writing/task2-25.json",
+   "essayType": "two-part",
+   "topic": "health",
+   "title": "Searching online for symptoms",
+   "prompt": "Many people now look up their symptoms on the internet before, or instead of, seeing a doctor.\n\nWhy has this become so common? Does this habit do more good than harm?"
+  },
+  {
+   "id": "t2-history-6",
+   "file": "writing/task2-25.json",
+   "essayType": "positive-negative",
+   "topic": "history",
+   "title": "Adding colour and movement to old photographs",
+   "prompt": "Old black-and-white photographs and films are increasingly being restored with computer software, which adds colour, sharpens faded images and sometimes even makes faces in still photographs appear to move. Many of these images are then shared widely online.\n\nIs this a positive or negative development?"
+  },
+  {
+   "id": "t2-housing-7",
+   "file": "writing/task2-25.json",
+   "essayType": "discussion",
+   "topic": "housing",
+   "title": "New homes on open land or old industrial sites",
+   "prompt": "Some people believe that new housing should be built mainly on open land at the edge of towns, where building is quicker and cheaper. Others think that new homes should be built only on land that has been used before, such as old factory sites and disused railway yards, even if this costs more.\n\nDiscuss both views and give your own opinion."
+  },
+  {
+   "id": "t2-language-6",
+   "file": "writing/task2-25.json",
+   "essayType": "problem-solution",
+   "topic": "language",
+   "title": "Children losing their parents' language",
+   "prompt": "In families that have moved to a new country, children often grow up speaking the local language fluently but gradually lose the ability to speak their parents' first language.\n\nWhat problems can this cause, and what can be done to help children keep their family language?"
+  },
+  {
+   "id": "t2-lifestyle-6",
+   "file": "writing/task2-25.json",
+   "essayType": "advantages-disadvantages",
+   "topic": "lifestyle",
+   "title": "Saving hard in order to stop work early",
+   "prompt": "Some young professionals now live very cheaply and save well over half of their income, hoping to have enough money to stop working altogether by the age of forty or forty-five.\n\nDo the advantages of this way of life outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-media-7",
+   "file": "writing/task2-26.json",
+   "essayType": "advantages-disadvantages",
+   "topic": "media",
+   "title": "News that only subscribers can read",
+   "prompt": "A growing number of newspapers and news websites now allow only paying subscribers to read most of their articles, instead of offering their reporting free of charge and relying on income from advertising.\n\nDo the advantages of this development outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-nature-6",
+   "file": "writing/task2-26.json",
+   "essayType": "problem-solution",
+   "topic": "nature",
+   "title": "Introduced species that take over",
+   "prompt": "Plants and animals that people have carried from one part of the world to another, deliberately or by accident, sometimes escape into the wild and spread rapidly, pushing out the species that were already there.\n\nWhat problems does this cause, and what measures could be taken to deal with it?"
+  },
+  {
+   "id": "t2-psychology-6",
+   "file": "writing/task2-26.json",
+   "essayType": "discussion",
+   "topic": "psychology",
+   "title": "Does more choice make people happier?",
+   "prompt": "Some people believe that having a wide range of choices, from the products we buy to the careers we follow, makes people happier. Others argue that too much choice leaves people anxious and less satisfied with the decisions they make.\n\nDiscuss both views and give your own opinion."
+  },
+  {
+   "id": "t2-science-7",
+   "file": "writing/task2-26.json",
+   "essayType": "opinion",
+   "topic": "science",
+   "title": "When scientific advice changes",
+   "prompt": "Scientific advice to the public sometimes changes over time, for example about which foods are healthy or how best to avoid certain illnesses. Some people argue that this shows ordinary people should not trust what scientists tell them.\n\nTo what extent do you agree or disagree?"
+  },
+  {
+   "id": "t2-society-7",
+   "file": "writing/task2-26.json",
+   "essayType": "two-part",
+   "topic": "society",
+   "title": "Young and old leading separate lives",
+   "prompt": "In many places, young people and older people now rarely spend time together outside their own families.\n\nWhy is this the case? What could be done to bring different generations into closer contact?"
+  },
+  {
+   "id": "t2-space-6",
+   "file": "writing/task2-26.json",
+   "essayType": "positive-negative",
+   "topic": "space",
+   "title": "New national space agencies",
+   "prompt": "In recent years, many countries that have never had a space programme, including some with limited national budgets, have set up their own space agencies and put their first satellites into orbit, often with help from other nations.\n\nIs this a positive or negative development?"
+  },
+  {
+   "id": "t2-sport-7",
+   "file": "writing/task2-26.json",
+   "essayType": "discussion",
+   "topic": "sport",
+   "title": "Equal prize money for men and women",
+   "prompt": "Some people believe that men and women who compete in the same sport should receive equal prize money. Others argue that prize money should reflect the income that each competition earns from spectators, broadcasters and sponsors.\n\nDiscuss both views and give your own opinion."
+  },
+  {
+   "id": "t2-technology-7",
+   "file": "writing/task2-27.json",
+   "essayType": "discussion",
+   "topic": "technology",
+   "title": "Paying for apps with money or with data",
+   "prompt": "Many popular apps and websites are free to use because the companies behind them collect information about their users and use it to show targeted advertising. Some people think this is a fair arrangement. Others believe these companies should be required to offer a paid version that does not collect users' personal data for advertising.\n\nDiscuss both views and give your own opinion."
+  },
+  {
+   "id": "t2-transport-7",
+   "file": "writing/task2-27.json",
+   "essayType": "advantages-disadvantages",
+   "topic": "transport",
+   "title": "Lower speed limits on city streets",
+   "prompt": "A growing number of cities have reduced the speed limit on most of their streets from 50 to 30 kilometres per hour, keeping higher limits only on a few main roads.\n\nDo the advantages of this policy outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-travel-7",
+   "file": "writing/task2-27.json",
+   "essayType": "two-part",
+   "topic": "travel",
+   "title": "Holidays closer to home",
+   "prompt": "In many countries, more people are choosing to spend their holidays in their own country instead of travelling abroad.\n\nWhy are more people making this choice? Should governments do more to encourage it?"
+  },
+  {
+   "id": "t2-work-7",
+   "file": "writing/task2-27.json",
+   "essayType": "opinion",
+   "topic": "work",
+   "title": "Making every salary visible at work",
+   "prompt": "In a few companies, every employee can see exactly how much each of their colleagues is paid. Some people think that all employers should be required by law to make salaries open to staff in this way.\n\nTo what extent do you agree or disagree?"
+  },
+  {
+   "id": "t2-crime-8",
+   "file": "writing/task2-27.json",
+   "essayType": "positive-negative",
+   "topic": "crime",
+   "title": "Offenders meeting their victims",
+   "prompt": "In some countries, people who have committed crimes such as burglary or assault can be offered a meeting with their victim, organised by a trained mediator. At the meeting, the victim describes how the crime has affected them, and the offender may apologise and agree to make up for some of the harm.\n\nIs this a positive or negative development?"
+  },
+  {
+   "id": "t2-education-8",
+   "file": "writing/task2-27.json",
+   "essayType": "problem-solution",
+   "topic": "education",
+   "title": "Schools that cannot keep their teachers",
+   "prompt": "In many countries, schools are finding it increasingly difficult to recruit teachers, and a large number of those who join the profession leave within their first few years.\n\nWhat problems does this cause, and what measures could be taken to solve them?"
+  },
+  {
+   "id": "t2-environment-8",
+   "file": "writing/task2-27.json",
+   "essayType": "opinion",
+   "topic": "environment",
+   "title": "Unsold food from supermarkets",
+   "prompt": "Large supermarkets throw away a considerable amount of food that is still fit to eat, often because it is close to its sell-by date or its packaging is slightly damaged. Some people think that supermarkets should be required by law to give all such food to charities instead.\n\nTo what extent do you agree or disagree?"
   }
  ],
  "bandSamples": [
@@ -8760,6 +9090,69 @@
    "topic": "Puzzles",
    "frame": "general",
    "questions": 5
+  },
+  {
+   "id": "p1-flowers",
+   "file": "speaking/part1-16.json",
+   "topic": "Flowers",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-napping",
+   "file": "speaking/part1-16.json",
+   "topic": "Napping",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-birds",
+   "file": "speaking/part1-16.json",
+   "topic": "Birds",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-fireworks",
+   "file": "speaking/part1-16.json",
+   "topic": "Fireworks",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-cakes-and-desserts",
+   "file": "speaking/part1-16.json",
+   "topic": "Cakes and desserts",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-dreams",
+   "file": "speaking/part1-16.json",
+   "topic": "Dreams",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-dictionaries",
+   "file": "speaking/part1-16.json",
+   "topic": "Dictionaries",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-t-shirts",
+   "file": "speaking/part1-16.json",
+   "topic": "T-shirts",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-diaries",
+   "file": "speaking/part1-16.json",
+   "topic": "Diaries",
+   "frame": "general",
+   "questions": 5
   }
  ],
  "cueCards": [
@@ -9242,6 +9635,90 @@
    "file": "speaking/cue-mixed-06.json",
    "category": "decision",
    "title": "Describe a decision you made to look after an animal."
+  },
+  {
+   "id": "cc-mixed-7-1",
+   "file": "speaking/cue-mixed-07.json",
+   "category": "person",
+   "title": "Describe someone you met only briefly who has stayed in your memory."
+  },
+  {
+   "id": "cc-mixed-7-2",
+   "file": "speaking/cue-mixed-07.json",
+   "category": "person",
+   "title": "Describe someone you know who started a completely different career later in life."
+  },
+  {
+   "id": "cc-mixed-7-3",
+   "file": "speaking/cue-mixed-07.json",
+   "category": "place",
+   "title": "Describe a public swimming pool or sports centre that you know well."
+  },
+  {
+   "id": "cc-mixed-7-4",
+   "file": "speaking/cue-mixed-07.json",
+   "category": "object",
+   "title": "Describe a handwritten note or card that you have kept."
+  },
+  {
+   "id": "cc-mixed-7-5",
+   "file": "speaking/cue-mixed-07.json",
+   "category": "activity",
+   "title": "Describe an activity you took up after watching other people doing it."
+  },
+  {
+   "id": "cc-mixed-7-6",
+   "file": "speaking/cue-mixed-07.json",
+   "category": "event",
+   "title": "Describe a public talk or lecture you went to that you found interesting."
+  },
+  {
+   "id": "cc-mixed-7-7",
+   "file": "speaking/cue-mixed-07.json",
+   "category": "experience",
+   "title": "Describe your first day at a new job or place of study."
+  },
+  {
+   "id": "cc-mixed-8-1",
+   "file": "speaking/cue-mixed-08.json",
+   "category": "person",
+   "title": "Describe someone you know who always tells you the truth, even when it is hard to hear."
+  },
+  {
+   "id": "cc-mixed-8-2",
+   "file": "speaking/cue-mixed-08.json",
+   "category": "place",
+   "title": "Describe a school you went to as a child."
+  },
+  {
+   "id": "cc-mixed-8-3",
+   "file": "speaking/cue-mixed-08.json",
+   "category": "place",
+   "title": "Describe a place in your area that you think should be improved."
+  },
+  {
+   "id": "cc-mixed-8-4",
+   "file": "speaking/cue-mixed-08.json",
+   "category": "object",
+   "title": "Describe something you bought that you later regretted buying."
+  },
+  {
+   "id": "cc-mixed-8-5",
+   "file": "speaking/cue-mixed-08.json",
+   "category": "media",
+   "title": "Describe a poem you learned at school that you still remember."
+  },
+  {
+   "id": "cc-mixed-8-6",
+   "file": "speaking/cue-mixed-08.json",
+   "category": "plan",
+   "title": "Describe a surprise you are planning for someone."
+  },
+  {
+   "id": "cc-mixed-8-7",
+   "file": "speaking/cue-mixed-08.json",
+   "category": "decision",
+   "title": "Describe an offer that you decided to turn down."
   },
   {
    "id": "cc-object-1-1",

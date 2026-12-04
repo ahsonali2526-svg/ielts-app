@@ -1,0 +1,507 @@
+{
+  "kind": "grammar-lesson",
+  "id": "prepositions-for-numbers-and-change",
+  "title": "Prepositions for numbers and change: by, to, at, of and in",
+  "category": "prepositions",
+  "level": "intermediate",
+  "summary": "Choose the right small word around a number in Task 1: by for the size of a change, to for the new level, at for a level at one moment, and of and in after nouns such as a rise.",
+  "whyItMatters": "Almost every Task 1 report depends on a handful of prepositions, and a wrong one changes the facts: rose by 30% and rose to 30% are different statements. Repeated slips such as increased with or peaked in 12% are accuracy errors that hold down your Grammatical Range and Accuracy score, while using the verb, noun, rate and proportion patterns correctly lets you describe the same data in several structures, which shows range.",
+  "sections": [
+    {
+      "heading": "Verbs of change: by, to and from ... to",
+      "body": "Trend verbs such as *rise, increase, grow, fall, drop, decline* and *decrease* can be followed by three different prepositions, and each one gives the reader a different number.\n\n| Preposition | Tells the reader | Example |\n| --- | --- | --- |\n| **by** + amount | the size of the change | *Rents rose **by** £50 a month.* |\n| **to** + figure | the end point (the new level) | *Rents rose **to** £650 a month.* |\n| **from** X **to** Y | the starting point and the end point | *Rents rose **from** £600 **to** £650 a month.* |\n\n**Combining them.** To give both the size of the change and the new level, put **by** first and **to** second: *Rents rose **by** £50 **to** £650.* (So they started at £600.) After a *from ... to* clause you can add the size as a noun phrase: *Rents rose from £600 to £650, **an increase of** £50.*\n\n**No preposition for the amount:**\n\n- *double, triple, halve* already contain the size, so they never take **by**; use **to** for the new level, or **from** ... **to**: *Rents doubled **to** £1,200* (they started at £600), *Rents doubled **from** £600 **to** £1,200*.\n- *reach* and *hit* take the figure directly: *Rents **reached** £650*, not *reached to £650*.\n\nNever use *with* or *in* for the amount: *rose by 5%*, not *rose with 5%*.\n\nWhen the figures are themselves percentages, a change from 20% to 25% is a rise of **five percentage points**; *by 25%* would describe the relative change. The tense of the verb is covered in *Tenses for describing data*; this lesson is about the words that follow it. A one-table summary of these patterns is in *Prepositions of time and place*.",
+      "examples": [
+        {
+          "en": "The price of a monthly rail pass rose by £12 to £96 between 2015 and 2020.",
+          "note": "By gives the size of the change, to the new price. It started at £84."
+        },
+        {
+          "en": "Attendance at evening classes fell from 1,500 to 1,100, a drop of 400.",
+          "note": "From ... to gives both figures; the noun phrase adds the size."
+        },
+        {
+          "en": "The number of public charging points doubled to 8,000 in three years.",
+          "note": "Double contains the size, so it takes no by; to gives the new level. The starting figure was 4,000."
+        },
+        {
+          "en": "Average household waste reached 450 kg a year in 2012.",
+          "note": "Reach takes the figure with no preposition."
+        },
+        {
+          "en": "Car journeys into the centre dropped by about a fifth after the new charge was introduced.",
+          "note": "By can also introduce a fraction."
+        }
+      ]
+    },
+    {
+      "heading": "Nouns of change: a rise of 5% in prices",
+      "body": "When you use a noun instead of a verb (*a rise, an increase, a fall, a drop, a decline, a decrease*), the prepositions change. The lesson *Dependent prepositions* introduces *in* and *of*; here is the full pattern for data.\n\n| Pattern | Tells the reader | Example |\n| --- | --- | --- |\n| a rise **of** + amount | the size | *a rise **of** 5%* |\n| a rise **in** + thing | what changed | *a rise **in** prices* |\n| a rise **of** + amount + **in** + thing | both | *a rise **of** 5% **in** prices* |\n| a rise **in** + thing + **from** X **to** Y | what changed, and both figures | *a rise **in** prices **from** £4 **to** £5* |\n| a fall **to** + figure | the new level | *a fall **to** 3%* |\n\n**The number in front.** You can also put the amount before the noun, where it works like an adjective: *a 5% rise in prices, a £50 increase in rent, a two-point fall in unemployment*. Then there is no *of*, and the unit stays singular: *a two-point fall*, not *a two-points fall*.\n\n**Verbs that introduce the noun:** *there was, saw, experienced, recorded, showed*: *The 1990s **saw** a sharp rise in car ownership.*\n\n**Growth** is usually uncountable in reports: *growth of 3%*, *annual growth of 3%* (*a growth of 3%* is also possible), and *the growth of* can also mean 'the development of': *the growth of online shopping*.",
+      "examples": [
+        {
+          "en": "There was a fall of 6% in the number of people who drive to work.",
+          "note": "Of + the amount, then in + what changed."
+        },
+        {
+          "en": "The decade saw a 40% increase in the use of shared bicycles.",
+          "note": "The figure goes before the noun, so there is no of."
+        },
+        {
+          "en": "Figures show a drop in average class size from 32 to 27.",
+          "note": "In + what changed, then from ... to for the two figures."
+        },
+        {
+          "en": "Exports experienced a fall to their lowest level since 1998.",
+          "note": "A fall to + the new level."
+        }
+      ]
+    },
+    {
+      "heading": "Levels and patterns: stand at, peak at, level off at, fluctuate between",
+      "body": "To give the level at one moment, or where a line settles, use **at** + the figure.\n\n| Verb | Use | Example |\n| --- | --- | --- |\n| **stand at** | the level at a given time | *In 2000, the figure **stood at** 40%.* |\n| **peak at** / reach a peak **of** | the highest point | *Sales **peaked at** 12,000.* / *Sales **reached a peak of** 12,000.* |\n| hit / fall to **a low of** | the lowest point | *Sales **fell to a low of** 2,000.* |\n| **level off at**, **stabilise at** | stopped changing at that level | *The rate **levelled off at** about 70%.* |\n| **remain at**, **stay at** | did not change | *The rate **remained at** 4% for three years.* |\n| **fluctuate between** X **and** Y | went up and down within a range | *Prices **fluctuated between** £3 **and** £4.* |\n| **fluctuate around** X | went up and down close to one figure | *Prices **fluctuated around** £3.50.* |\n\n**Peak as a verb takes at; peak as a noun takes of.** The year comes after **in**: *Sales peaked **at** 12,000 **in** 2011*, never *peaked in 12,000*.\n\n**Remain** and **stay** can also take an adjective, then **at**: *remained **stable at** 4%, stayed **unchanged at** 4%*.\n\nWith **fluctuate between**, the pair is always **between ... and**, never *between ... to* or *from ... and*.\n\nWords for approximation go between **at** and the number: *stood at **around** 40%, peaked at **just under** 12,000*.",
+      "examples": [
+        {
+          "en": "In 1995, the average age of first-time buyers stood at 28.",
+          "note": "Stand at for the level at a given time."
+        },
+        {
+          "en": "Membership peaked at 14,000 in 2008 and then fell to a low of 9,500 in 2013.",
+          "note": "At for the figure, in for the year."
+        },
+        {
+          "en": "After 2015, the proportion of homes with a garden levelled off at about two thirds.",
+          "note": "Level off at: the change stopped at that level."
+        },
+        {
+          "en": "Interest rates remained unchanged at 0.5% for most of the decade.",
+          "note": "Remain + adjective + at."
+        },
+        {
+          "en": "Daily temperatures fluctuated between 18°C and 26°C during the month.",
+          "note": "Between ... and for a range."
+        }
+      ]
+    },
+    {
+      "heading": "Rates and periods: at a rate of, over, during, in and by",
+      "body": "**The speed of a change:** *at a rate of* + figure + time unit: *grew **at a rate of** 3% **a** year* (or *per year*, *per annum*). You can also say *at a steady rate, at a rapid rate, at an average rate of*. Never *with a rate of* or *in a rate of*.\n\n**Per and a** both mean 'for each': *£12 per hour / £12 an hour, 3 litres per person / a person*.\n\n**The whole period:**\n\n- **over** the period: the change from start to finish: *Prices rose **over** the period shown.*\n- **during** + a named period: when something happened inside it: *Prices fell **during** the recession.*\n- **throughout** the period: all the time, without a break: *Coal remained the main fuel **throughout** the decade.*\n\n**Points in time:**\n\n- **in** + a year, month or decade: *in 2012, in March, in the 1990s*\n- **from** 2000 **to** 2010, **between** 2000 **and** 2010: a period\n- **by** + a year: at that time at the latest, the result so far\n\n| Sentence | Meaning |\n| --- | --- |\n| *Sales doubled **in** 2010.* | The doubling happened during that year. |\n| ***By** 2010, sales had doubled.* | They had doubled at some point up to 2010. |\n\nThe lesson *Prepositions of time and place* compares *by* and *until*, and *Tenses for describing data* explains why *by* + a past year usually takes the past perfect.",
+      "examples": [
+        {
+          "en": "The city's population grew at an average rate of 2% a year between 1990 and 2010.",
+          "note": "At a rate of + figure + time unit."
+        },
+        {
+          "en": "Water bills rose steadily over the period, apart from a small dip in 2009.",
+          "note": "Over for the change across the whole period."
+        },
+        {
+          "en": "In the 1980s, most households had only one television.",
+          "note": "In + a decade."
+        },
+        {
+          "en": "By 2025, the airport is expected to handle 30 million passengers a year.",
+          "note": "By + a year: at that time at the latest."
+        }
+      ]
+    },
+    {
+      "heading": "Comparing and proportions: compared with, as a proportion of, the share of",
+      "body": "**Compared with / compared to** set two figures side by side, usually after a comma. Both are accepted in British English; *compared with* is the more traditional choice in formal writing: *Women made up 58% of graduates, **compared with** 42% for men.* (*Than* only follows a comparative form such as *higher*.)\n\n**Parts of a whole:**\n\n| Pattern | Example |\n| --- | --- |\n| **as a proportion of / as a percentage of** + the whole | *Health spending **as a proportion of** GDP rose from 7% to 9%.* |\n| X**'s share of** + the whole | *Rail**'s share of** freight transport fell to 9%.* |\n| **the share of** X **in** + the whole | ***the share of** women **in** parliament* |\n| **account for** + amount **of** the whole | *Coal **accounted for** 40% **of** electricity generation.* |\n| **make up / represent** + amount **of** the whole | *Students **made up** a third **of** the audience.* |\n| **one in** / **three out of** + number | *one **in** five adults, three **out of** ten adults* |\n\n**Account** needs **for**; *make up* and *represent* take the figure directly (*made up 30%*, not *made up of 30%*). Verb agreement after percentages is covered in *Subject-verb agreement*.",
+      "examples": [
+        {
+          "en": "In 2010, 35% of journeys were made by bus, compared with 22% in 2020.",
+          "note": "Compared with after a comma, then the second figure."
+        },
+        {
+          "en": "Spending on education as a proportion of the national budget stayed at around 12%.",
+          "note": "As a proportion of + the whole."
+        },
+        {
+          "en": "Online retailers' share of the book market rose from 10% to 45% over the period.",
+          "note": "X's share of + the whole."
+        },
+        {
+          "en": "Imported food accounted for just over a third of all food sold in the country.",
+          "note": "Account for + amount + of + the whole."
+        },
+        {
+          "en": "Roughly one in four respondents said they never cooked at home.",
+          "note": "One in + number for a proportion of people."
+        }
+      ]
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "The number of tourists increased with 2,000 in 2018.",
+      "right": "The number of tourists increased by 2,000 in 2018.",
+      "why": "The size of a change follows by, never with."
+    },
+    {
+      "wrong": "Average rent reached to £800 a month.",
+      "right": "Average rent reached £800 a month.",
+      "why": "Reach takes its figure directly, with no preposition. Rose to is correct, but reached to is not."
+    },
+    {
+      "wrong": "The chart shows a sharp rise of tourism after 2010.",
+      "right": "The chart shows a sharp rise in tourism after 2010.",
+      "why": "After a rise, an increase or a fall, in introduces the thing that changed; of introduces the amount."
+    },
+    {
+      "wrong": "Unemployment peaked in 12% in 2009.",
+      "right": "Unemployment peaked at 12% in 2009.",
+      "why": "A level is given with at; in is for the year."
+    },
+    {
+      "wrong": "Prices fluctuated from £3 and £4 throughout the year.",
+      "right": "Prices fluctuated between £3 and £4 throughout the year.",
+      "why": "A range after fluctuate is between ... and. From goes with to, not with and."
+    },
+    {
+      "wrong": "Online sales grew in a rate of 10% a year.",
+      "right": "Online sales grew at a rate of 10% a year.",
+      "why": "The fixed phrase for speed of change is at a rate of."
+    }
+  ],
+  "ieltsUse": [
+    {
+      "where": "writing-task-1",
+      "tip": "Give the size of a change and the new level in one clause with by + to, then switch to a noun pattern in the next sentence so that you are not repeating rose and fell.",
+      "example": "Bus use fell by 4 percentage points to 18%, while cycling saw a rise of 6 points over the same period."
+    },
+    {
+      "where": "writing-task-1",
+      "tip": "When you compare groups or describe parts of a total, compared with, account for and share of let you set figures side by side precisely.",
+      "example": "Housing accounted for the largest share of household spending, at 34% in 2000 compared with 39% in 2020."
+    },
+    {
+      "where": "writing-task-2",
+      "tip": "If you support an argument with a general figure, keep the prepositions exact, because a wrong one can make your evidence say something else.",
+      "example": "In many large cities, rents appear to have risen at a much faster rate than wages, which makes it harder for young people to save."
+    },
+    {
+      "where": "speaking",
+      "tip": "In Part 3, approximate figures with by, to and at sound natural and show control even without exact data.",
+      "example": "I'd say rents in my area have gone up by about a third in five years, so a small flat that cost £600 a month now costs about £800."
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "gap",
+      "id": "ex-01",
+      "prompt": "The average price of a swimming lesson rose ____ £8 in 2010 to £11 in 2020.",
+      "hint": "(preposition)",
+      "answers": [
+        "from"
+      ],
+      "explanation": "The sentence gives the starting figure and the end point, each with its year, so the pattern is from ... to: from £8 in 2010 to £11 in 2020. By would give the size of the change, which here is £3."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-02",
+      "prompt": "The unemployment rate rose ____ two percentage points, from 5% to 7%.",
+      "options": [
+        "to",
+        "by",
+        "of",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "Two percentage points is the size of the change (5% + 2 = 7%), so the verb takes by. To would give the new level, which is 7%, not two points."
+    },
+    {
+      "kind": "match",
+      "id": "ex-03",
+      "prompt": "Match each phrase with its meaning.",
+      "pairs": [
+        [
+          "rose by 20",
+          "the increase was 20"
+        ],
+        [
+          "rose to 20",
+          "went up and ended at 20"
+        ],
+        [
+          "stood at 20",
+          "was 20 at a given time (no movement described)"
+        ],
+        [
+          "levelled off at 20",
+          "stopped changing and stayed near 20"
+        ],
+        [
+          "fluctuated around 20",
+          "went up and down, close to 20"
+        ]
+      ],
+      "explanation": "By gives the size of a change and to the end point. Stand at describes the level at one moment, level off at says that a change stopped at that level, and fluctuate around describes movement up and down near one figure."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-04",
+      "prompt": "The number of members fell from 420 to 380, a drop ____ 40 in just two years.",
+      "hint": "(preposition)",
+      "answers": [
+        "of"
+      ],
+      "explanation": "After the noun drop, the amount follows of: a drop of 40 (420 minus 380). In would introduce the thing that changed, not the amount."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-05",
+      "segments": [
+        "The number of",
+        "overseas students",
+        "increased with 3,000",
+        "to 18,000",
+        "between 2012 and 2018."
+      ],
+      "errorIndex": 2,
+      "correction": "increased by 3,000",
+      "explanation": "The size of a change follows by, never with: increased by 3,000 to 18,000, so the figure started at 15,000."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-06",
+      "prompt": "Attendance at the city's music festival peaked ____ 85,000 in 2016 and then declined.",
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
+      "answer": 1,
+      "explanation": "The verb peak takes at before the figure: peaked at 85,000. In is used for the year that follows (in 2016)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-07",
+      "prompt": "Only 18% of adults over 65 shopped online in 2012, compared ____ 61% of those aged 25 to 34.",
+      "hint": "(preposition)",
+      "answers": [
+        "with",
+        "to"
+      ],
+      "explanation": "Compared with and compared to are both accepted in British English for setting two figures side by side; with is the more traditional choice in formal writing."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-08",
+      "prompt": "Which sentence says that the final figure was 30%?",
+      "options": [
+        "Car ownership rose by 30%.",
+        "Car ownership rose to 30%.",
+        "There was a 30% rise in car ownership.",
+        "There was a rise of 30% in car ownership."
+      ],
+      "answer": 1,
+      "explanation": "To + figure gives the end point. The other three all describe the size of the increase (by 30%, a 30% rise, a rise of 30%), not the new level."
+    },
+    {
+      "kind": "order",
+      "id": "ex-09",
+      "prompt": "Put the words in order to make a sentence.",
+      "tokens": [
+        "Sales",
+        "fell",
+        "by 15%",
+        "to 340 units",
+        "in March."
+      ],
+      "explanation": "When a sentence gives both the size of the change and the new level, by comes before to. A 15% fall to 340 units means sales started at 400."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-10",
+      "prompt": "Monthly rainfall fluctuated ____ 40 mm and 70 mm throughout the year.",
+      "hint": "(preposition)",
+      "answers": [
+        "between"
+      ],
+      "explanation": "A range after fluctuate uses between ... and. From would need to, and the and in the sentence shows that between is required."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-11",
+      "prompt": "There was a rise ____ 12% in the cost of renting a flat over the five years.",
+      "options": [
+        "in",
+        "of",
+        "at",
+        "with"
+      ],
+      "answer": 1,
+      "explanation": "After the noun rise, of introduces the amount (12%), and in introduces the thing that changed (in the cost of renting). In is already used later in the sentence for the thing."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-12",
+      "segments": [
+        "Average house prices",
+        "rose by 20%,",
+        "from £200,000",
+        "to £240,000,",
+        "over the decade."
+      ],
+      "errorIndex": -1,
+      "explanation": "There is no error. By gives the size of the change, from ... to gives the two figures (20% of £200,000 is £40,000), and over covers the whole period."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-13",
+      "prompt": "Electricity generated from wind grew ____ a rate of roughly 8% a year.",
+      "hint": "(preposition)",
+      "answers": [
+        "at"
+      ],
+      "explanation": "The fixed phrase for the speed of a change is at a rate of, followed by the figure and the time unit (a year or per year)."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-14",
+      "prompt": "'By 2018, membership of the club had tripled.' What does this mean?",
+      "options": [
+        "Membership tripled at some point up to 2018.",
+        "Membership tripled during 2018 and not before.",
+        "Membership began to triple after 2018.",
+        "Membership tripled again every year after 2018."
+      ],
+      "answer": 0,
+      "explanation": "By + a year means at that time at the latest, so the tripling was complete by 2018 but could have happened earlier. Tripled in 2018 would place it in that one year."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-15",
+      "segments": [
+        "Oil production",
+        "reached to",
+        "a peak of",
+        "3 million barrels a day",
+        "in 1998."
+      ],
+      "errorIndex": 1,
+      "correction": "reached",
+      "explanation": "Reach takes its object directly, with no preposition: reached a peak of 3 million barrels. Of after peak is correct because peak is a noun here."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-16",
+      "prompt": "After a decade of steady growth, ticket sales levelled off ____ about 2 million a year.",
+      "hint": "(preposition)",
+      "answers": [
+        "at"
+      ],
+      "explanation": "Level off takes at before the figure where the change stopped: levelled off at about 2 million. The word for approximation (about) goes between at and the number."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-17",
+      "prompt": "Coal ____ 45% of electricity generation in 2000 but only 20% in 2020.",
+      "options": [
+        "accounted for",
+        "accounted",
+        "made up of",
+        "consisted"
+      ],
+      "answer": 0,
+      "explanation": "Account needs for: accounted for 45% of. Made up of is wrong, because make up takes the figure directly (made up 45%). Consist is followed by of and cannot take a percentage like this."
+    },
+    {
+      "kind": "order",
+      "id": "ex-18",
+      "prompt": "Put the words in order to make a sentence.",
+      "tokens": [
+        "Rail fares",
+        "rose by 4%,",
+        "compared with",
+        "a rise of 2%",
+        "in wages."
+      ],
+      "explanation": "Compared with follows the comma and introduces the second figure. In the noun phrase, of gives the amount (2%) and in gives the thing that changed (wages)."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-19",
+      "prompt": "The survey found a sharp fall ____ the number of young people who buy printed newspapers.",
+      "hint": "(preposition)",
+      "answers": [
+        "in"
+      ],
+      "explanation": "After a fall, a rise or a decline, in introduces the thing that changed: a fall in the number. Of would introduce an amount."
+    },
+    {
+      "kind": "spot",
+      "id": "ex-20",
+      "segments": [
+        "There was",
+        "a steady increase",
+        "of the proportion",
+        "of households with solar panels",
+        "over the period."
+      ],
+      "errorIndex": 2,
+      "correction": "in the proportion",
+      "explanation": "The thing that changed follows in after increase: an increase in the proportion. The second of is correct, because the proportion of households is a separate phrase."
+    },
+    {
+      "kind": "mcq",
+      "id": "ex-21",
+      "prompt": "The exchange rate fluctuated ____ 1.2 for most of the year, never moving more than a few cents either way.",
+      "options": [
+        "around",
+        "between",
+        "by",
+        "to"
+      ],
+      "answer": 0,
+      "explanation": "Fluctuate around + one figure means it went up and down close to that figure. Between would need two figures joined by and."
+    },
+    {
+      "kind": "order",
+      "id": "ex-22",
+      "prompt": "Put the words in order to make a sentence.",
+      "tokens": [
+        "The population",
+        "grew",
+        "at a rate of",
+        "about 1% a year",
+        "over the decade."
+      ],
+      "explanation": "At a rate of is followed by the figure and the time unit (about 1% a year). Over the decade comes at the end and covers the whole period."
+    },
+    {
+      "kind": "gap",
+      "id": "ex-23",
+      "prompt": "In 2019, spending on road repairs fell by £300 million ____ £1.2 billion, its lowest level of the decade.",
+      "hint": "(preposition)",
+      "answers": [
+        "to"
+      ],
+      "explanation": "By gives the size of the fall (£300 million), and to gives the new level, which the sentence calls its lowest level. So spending started at £1.5 billion."
+    },
+    {
+      "kind": "match",
+      "id": "ex-24",
+      "prompt": "Match each beginning with its ending.",
+      "pairs": [
+        [
+          "Membership rose by 50,",
+          "from 150 to 200."
+        ],
+        [
+          "Membership rose by 50%,",
+          "from 200 to 300."
+        ],
+        [
+          "Membership rose to 50,",
+          "an increase of 20 from 30."
+        ],
+        [
+          "Membership fell to 50,",
+          "a fall of 100 in a single year."
+        ]
+      ],
+      "explanation": "Check the numbers: 150 to 200 is a rise of 50, and 200 to 300 is a rise of 50%. Rose to 50 gives the end point, so it fits an increase of 20 from 30. Fell to 50 is the only fall, so it takes a fall of 100 (from 150)."
+    }
+  ]
+}
