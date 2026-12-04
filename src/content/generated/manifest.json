@@ -3,35 +3,35 @@
   "articles": 60,
   "bandSamples": 12,
   "confusedPairs": 80,
-  "cueCards": 115,
+  "cueCards": 122,
   "faqs": 90,
-  "grammarExercises": 580,
-  "grammarLessons": 41,
+  "grammarExercises": 652,
+  "grammarLessons": 44,
   "letters": 50,
-  "listeningMinutes": 325,
-  "listeningQuestions": 520,
-  "listeningSets": 52,
+  "listeningMinutes": 450,
+  "listeningQuestions": 720,
+  "listeningSets": 72,
   "mistakes": 200,
-  "mockTests": 19,
-  "modelAnswers": 1570,
+  "mockTests": 26,
+  "modelAnswers": 1678,
   "myths": 40,
   "paraphrases": 90,
-  "part1Questions": 586,
-  "part1Topics": 116,
-  "part3Questions": 575,
+  "part1Questions": 631,
+  "part1Topics": 125,
+  "part3Questions": 610,
   "pronunciationItems": 284,
-  "questions": 2190,
-  "readingQuestions": 760,
-  "readingSets": 57,
-  "readingWords": 49857,
+  "questions": 2742,
+  "readingQuestions": 1040,
+  "readingSets": 78,
+  "readingWords": 68461,
   "spellingWords": 200,
   "studyPlans": 6,
   "task1": 68,
-  "task2": 140,
+  "task2": 161,
   "tips": 210,
-  "uniqueVocabTerms": 2934,
-  "vocabDecks": 48,
-  "vocabItems": 3050
+  "uniqueVocabTerms": 3054,
+  "vocabDecks": 50,
+  "vocabItems": 3170
  },
  "reading": [
   {
@@ -678,6 +678,222 @@
    ]
   },
   {
+   "id": "ac-t13-p1",
+   "file": "reading/ac-t13-p1.json",
+   "module": "academic",
+   "test": 13,
+   "part": 1,
+   "title": "Stone That Grows: How Caves Decorate Themselves",
+   "blurb": "How dripping water hollows out limestone and then fills caves with stalactites, stalagmites and stranger shapes, and why these formations are so easily harmed.",
+   "topic": "nature",
+   "difficulty": 1,
+   "questions": 13,
+   "words": 903,
+   "types": [
+    "true-false-not-given",
+    "flow-chart-completion",
+    "multiple-select"
+   ]
+  },
+  {
+   "id": "ac-t13-p2",
+   "file": "reading/ac-t13-p2.json",
+   "module": "academic",
+   "test": 13,
+   "part": 2,
+   "title": "Written in Wood",
+   "blurb": "How tree rings are matched across living trees, old beams and buried timber to reconstruct past climate, and the puzzles that still complicate the record.",
+   "topic": "environment",
+   "difficulty": 2,
+   "questions": 13,
+   "words": 942,
+   "types": [
+    "matching-headings",
+    "matching-features",
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "ac-t13-p3",
+   "file": "reading/ac-t13-p3.json",
+   "module": "academic",
+   "test": 13,
+   "part": 3,
+   "title": "Minds Without Brains?",
+   "blurb": "Plants sense, signal and respond in surprisingly sophisticated ways, but does calling this 'intelligence' help science or mislead the public? A writer weighs the argument.",
+   "topic": "science",
+   "difficulty": 3,
+   "questions": 14,
+   "words": 944,
+   "types": [
+    "yes-no-not-given",
+    "multiple-choice",
+    "summary-completion"
+   ]
+  },
+  {
+   "id": "ac-t14-p1",
+   "file": "reading/ac-t14-p1.json",
+   "module": "academic",
+   "test": 14,
+   "part": 1,
+   "title": "Voices of Bronze: The Craft of the Bell Founder",
+   "blurb": "How founders mixed their metal, built moulds from clay and tuned the results, from an ancient Chinese tomb to the church towers of Europe, and why even famous bells sometimes crack.",
+   "topic": "history",
+   "difficulty": 1,
+   "questions": 13,
+   "words": 950,
+   "types": [
+    "true-false-not-given",
+    "flow-chart-completion",
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "ac-t14-p2",
+   "file": "reading/ac-t14-p2.json",
+   "module": "academic",
+   "test": 14,
+   "part": 2,
+   "title": "Seeing Through the Trees: Archaeology from the Air",
+   "blurb": "Laser scans from aircraft have uncovered lost cities beneath tropical forests. But what do the images really show, and who should be allowed to see them?",
+   "topic": "history",
+   "difficulty": 2,
+   "questions": 13,
+   "words": 880,
+   "types": [
+    "matching-features",
+    "multiple-select",
+    "summary-completion"
+   ]
+  },
+  {
+   "id": "ac-t14-p3",
+   "file": "reading/ac-t14-p3.json",
+   "module": "academic",
+   "test": 14,
+   "part": 3,
+   "title": "Whose Hand? The Cult of the Master",
+   "blurb": "A painting can lose most of its value overnight when experts decide that an assistant painted it. The writer argues that our obsession with the master's own hand is a modern habit that distorts how we see the art of the past.",
+   "topic": "arts",
+   "difficulty": 3,
+   "questions": 14,
+   "words": 944,
+   "types": [
+    "matching-headings",
+    "multiple-choice",
+    "yes-no-not-given"
+   ]
+  },
+  {
+   "id": "ac-t15-p1",
+   "file": "reading/ac-t15-p1.json",
+   "module": "academic",
+   "test": 15,
+   "part": 1,
+   "title": "Finding the Balance: How the Bicycle Took Shape",
+   "blurb": "From a wooden running machine to the safety bicycle and the air-filled tyre: how a century of experiments produced the bicycle we ride today.",
+   "topic": "transport",
+   "difficulty": 1,
+   "questions": 13,
+   "words": 947,
+   "types": [
+    "true-false-not-given",
+    "table-completion",
+    "multiple-select"
+   ]
+  },
+  {
+   "id": "ac-t15-p2",
+   "file": "reading/ac-t15-p2.json",
+   "module": "academic",
+   "test": 15,
+   "part": 2,
+   "title": "Concrete That Mends Itself",
+   "blurb": "Bacteria, capsules and shape-changing fibres: can concrete be taught to seal its own cracks, and is it worth paying for?",
+   "topic": "technology",
+   "difficulty": 2,
+   "questions": 13,
+   "words": 937,
+   "types": [
+    "matching-information",
+    "flow-chart-completion",
+    "matching-features"
+   ]
+  },
+  {
+   "id": "ac-t15-p3",
+   "file": "reading/ac-t15-p3.json",
+   "module": "academic",
+   "test": 15,
+   "part": 3,
+   "title": "The Case for Friction",
+   "blurb": "Designers have spent decades making everything effortless. One writer argues that a little difficulty, placed in the right spot, is good for us.",
+   "topic": "technology",
+   "difficulty": 3,
+   "questions": 14,
+   "words": 948,
+   "types": [
+    "multiple-choice",
+    "yes-no-not-given",
+    "summary-completion"
+   ]
+  },
+  {
+   "id": "ac-t16-p1",
+   "file": "reading/ac-t16-p1.json",
+   "module": "academic",
+   "test": 16,
+   "part": 1,
+   "title": "Going, Going, Gone: How Auctions Set a Price",
+   "blurb": "From Roman salerooms to flower clocks, sealed envelopes and last-second online bids: how the main kinds of auction work and the problems each one solves.",
+   "topic": "economy",
+   "difficulty": 1,
+   "questions": 13,
+   "words": 938,
+   "types": [
+    "true-false-not-given",
+    "table-completion",
+    "short-answer"
+   ]
+  },
+  {
+   "id": "ac-t16-p2",
+   "file": "reading/ac-t16-p2.json",
+   "module": "academic",
+   "test": 16,
+   "part": 2,
+   "title": "Neither Home Nor Work: In Search of the Third Place",
+   "blurb": "Cafés, launderettes and libraries can hold a neighbourhood together. Researchers ask why these informal meeting places matter, why so many are struggling and whether they can be created on purpose.",
+   "topic": "society",
+   "difficulty": 2,
+   "questions": 13,
+   "words": 896,
+   "types": [
+    "matching-headings",
+    "matching-features",
+    "summary-completion"
+   ]
+  },
+  {
+   "id": "ac-t16-p3",
+   "file": "reading/ac-t16-p3.json",
+   "module": "academic",
+   "test": 16,
+   "part": 3,
+   "title": "A Gentle Push: The Nudge Reconsidered",
+   "blurb": "Small changes to the way choices are presented were welcomed as a cheap and gentle way to improve behaviour. The writer argues that nudges work best alongside serious policy, not in place of it.",
+   "topic": "psychology",
+   "difficulty": 3,
+   "questions": 14,
+   "words": 940,
+   "types": [
+    "multiple-choice",
+    "yes-no-not-given",
+    "matching-sentence-endings"
+   ]
+  },
+  {
    "id": "gt-t01-s1",
    "file": "reading/gt-t01-s1.json",
    "module": "general",
@@ -1047,6 +1263,168 @@
    "words": 915,
    "types": [
     "matching-headings",
+    "multiple-choice",
+    "summary-completion"
+   ]
+  },
+  {
+   "id": "gt-t08-s1",
+   "file": "reading/gt-t08-s1.json",
+   "module": "general",
+   "test": 8,
+   "part": 1,
+   "title": "Local transport services and a tenants' repairs guide",
+   "blurb": "Compare five ways of getting around one town without a car of your own, then find out how tenants of a housing association get repairs done.",
+   "topic": "transport",
+   "difficulty": 1,
+   "questions": 14,
+   "words": 818,
+   "types": [
+    "matching-information",
+    "true-false-not-given",
+    "short-answer"
+   ]
+  },
+  {
+   "id": "gt-t08-s2",
+   "file": "reading/gt-t08-s2.json",
+   "module": "general",
+   "test": 8,
+   "part": 2,
+   "title": "A lone working policy and an accident reporting procedure",
+   "blurb": "Read how a heritage charity keeps staff safe when they work alone, then follow the steps for reporting an accident or a near miss.",
+   "topic": "work",
+   "difficulty": 2,
+   "questions": 13,
+   "words": 664,
+   "types": [
+    "true-false-not-given",
+    "note-completion",
+    "multiple-choice"
+   ]
+  },
+  {
+   "id": "gt-t08-s3",
+   "file": "reading/gt-t08-s3.json",
+   "module": "general",
+   "test": 8,
+   "part": 3,
+   "title": "Stone Upon Stone: The Craft of Dry Stone Walling",
+   "blurb": "Walls built without a drop of mortar have shaped the countryside for centuries. Find out how they are made, why they nearly vanished and who is building them now.",
+   "topic": "culture",
+   "difficulty": 3,
+   "questions": 13,
+   "words": 937,
+   "types": [
+    "matching-headings",
+    "multiple-choice",
+    "summary-completion"
+   ]
+  },
+  {
+   "id": "gt-t09-s1",
+   "file": "reading/gt-t09-s1.json",
+   "module": "general",
+   "test": 9,
+   "part": 1,
+   "title": "A mobile health unit, a volunteer car scheme and a hearing aid drop-in",
+   "blurb": "Follow a mobile health unit round its weekly stops, check who can use a volunteer car scheme, then find the details of a free hearing aid session at the library.",
+   "topic": "health",
+   "difficulty": 1,
+   "questions": 14,
+   "words": 834,
+   "types": [
+    "table-completion",
+    "true-false-not-given",
+    "short-answer"
+   ]
+  },
+  {
+   "id": "gt-t09-s2",
+   "file": "reading/gt-t09-s2.json",
+   "module": "general",
+   "test": 9,
+   "part": 2,
+   "title": "Applying to a heritage trust and a new starter's first week",
+   "blurb": "Learn how a group of museums recruits its staff, then read a manager's email planning a new visitor assistant's induction week.",
+   "topic": "work",
+   "difficulty": 2,
+   "questions": 13,
+   "words": 741,
+   "types": [
+    "multiple-choice",
+    "matching-features",
+    "sentence-completion"
+   ]
+  },
+  {
+   "id": "gt-t09-s3",
+   "file": "reading/gt-t09-s3.json",
+   "module": "general",
+   "test": 9,
+   "part": 3,
+   "title": "The Long Way Home: The Journey of the European Eel",
+   "blurb": "Born in a sea without coasts and raised in rivers thousands of kilometres away, the European eel makes one of nature's strangest journeys, and fewer eels are completing it every year.",
+   "topic": "nature",
+   "difficulty": 3,
+   "questions": 13,
+   "words": 945,
+   "types": [
+    "matching-information",
+    "true-false-not-given",
+    "summary-completion"
+   ]
+  },
+  {
+   "id": "gt-t10-s1",
+   "file": "reading/gt-t10-s1.json",
+   "module": "general",
+   "test": 10,
+   "part": 1,
+   "title": "Evening classes and a climbing centre",
+   "blurb": "Choose between five evening classes at a local college, then pick out the rules and prices in a guide for first-time visitors to a climbing centre.",
+   "topic": "lifestyle",
+   "difficulty": 1,
+   "questions": 14,
+   "words": 834,
+   "types": [
+    "matching-information",
+    "true-false-not-given",
+    "short-answer"
+   ]
+  },
+  {
+   "id": "gt-t10-s2",
+   "file": "reading/gt-t10-s2.json",
+   "module": "general",
+   "test": 10,
+   "part": 2,
+   "title": "A qualifications funding scheme and a career break policy",
+   "blurb": "Read how an engineering firm helps staff pay for professional qualifications, then find out what happens to pay, benefits and jobs during an unpaid career break.",
+   "topic": "work",
+   "difficulty": 2,
+   "questions": 13,
+   "words": 714,
+   "types": [
+    "sentence-completion",
+    "true-false-not-given",
+    "multiple-select"
+   ]
+  },
+  {
+   "id": "gt-t10-s3",
+   "file": "reading/gt-t10-s3.json",
+   "module": "general",
+   "test": 10,
+   "part": 3,
+   "title": "Black Lead: The Surprising History of the Pencil",
+   "blurb": "Follow the humble pencil from a valley in northern England to factories across the world, by way of a war, a famous writer and a court case.",
+   "topic": "history",
+   "difficulty": 3,
+   "questions": 13,
+   "words": 948,
+   "types": [
+    "matching-information",
     "multiple-choice",
     "summary-completion"
    ]
@@ -2104,6 +2482,415 @@
     "new-zealand"
    ],
    "hasMap": false
+  },
+  {
+   "id": "ls-t14-p1",
+   "file": "listening/ls-t14-p1.json",
+   "test": 14,
+   "part": 1,
+   "title": "Booking a weekend at the potter's wheel as a gift",
+   "blurb": "A man phones a countryside pottery studio to book a beginners' weekend on the wheel as a birthday present for his mother, and sorts out dates, diet, directions and a gift voucher.",
+   "topic": "arts",
+   "questions": 10,
+   "words": 868,
+   "seconds": 347,
+   "types": [
+    "form-completion"
+   ],
+   "accents": [
+    "british",
+    "australian"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t14-p2",
+   "file": "listening/ls-t14-p2.json",
+   "test": 14,
+   "part": 2,
+   "title": "Ride Ashbury: a new city cycling scheme",
+   "blurb": "On local radio, a council transport officer explains who a new cycling scheme is for, how its training, bike loans and bike hangars will work, and where to find everything along a new canal-side route.",
+   "topic": "transport",
+   "questions": 10,
+   "words": 1043,
+   "seconds": 417,
+   "types": [
+    "multiple-choice",
+    "map-labelling"
+   ],
+   "accents": [
+    "british",
+    "new-zealand"
+   ],
+   "hasMap": true
+  },
+  {
+   "id": "ls-t14-p3",
+   "file": "listening/ls-t14-p3.json",
+   "test": 14,
+   "part": 3,
+   "title": "Planning a study of plate waste in the dining hall",
+   "blurb": "Two sustainability students and their tutor narrow down a project on food left uneaten in the university refectory, choose how to measure it and weigh up each source of data.",
+   "topic": "food",
+   "questions": 10,
+   "words": 981,
+   "seconds": 392,
+   "types": [
+    "multiple-choice",
+    "multiple-select",
+    "matching"
+   ],
+   "accents": [
+    "american",
+    "british",
+    "canadian"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t14-p4",
+   "file": "listening/ls-t14-p4.json",
+   "test": 14,
+   "part": 4,
+   "title": "Sand, fire and breath: a history of glass making",
+   "blurb": "A lecture tracing glass from volcanic obsidian and the first beads to Roman glassblowing, Venetian secrecy, lead crystal, float glass and recycling.",
+   "topic": "history",
+   "questions": 10,
+   "words": 978,
+   "seconds": 391,
+   "types": [
+    "note-completion"
+   ],
+   "accents": [
+    "australian"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t15-p1",
+   "file": "listening/ls-t15-p1.json",
+   "test": 15,
+   "part": 1,
+   "title": "Renting a self-storage unit",
+   "blurb": "A woman who is going to work abroad for six months phones a self-storage company to rent a unit for the contents of her flat and finds out about prices, rules and access.",
+   "topic": "housing",
+   "questions": 10,
+   "words": 896,
+   "seconds": 358,
+   "types": [
+    "form-completion"
+   ],
+   "accents": [
+    "british",
+    "irish"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t15-p2",
+   "file": "listening/ls-t15-p2.json",
+   "test": 15,
+   "part": 2,
+   "title": "A welcome talk at Ashcombe Botanic Garden",
+   "blurb": "A guide welcomes a group of visitors to a botanic garden, explains its history and what is new or closed this season, and then shows them where everything is on the plan.",
+   "topic": "nature",
+   "questions": 10,
+   "words": 881,
+   "seconds": 352,
+   "types": [
+    "multiple-choice",
+    "map-labelling"
+   ],
+   "accents": [
+    "american"
+   ],
+   "hasMap": true
+  },
+  {
+   "id": "ls-t15-p3",
+   "file": "listening/ls-t15-p3.json",
+   "test": 15,
+   "part": 3,
+   "title": "Discussing a case study of a cinema's revival",
+   "blurb": "A business student talks through her case study of a small independent cinema with her tutor, who questions her sources and comments on each of the cinema's marketing activities.",
+   "topic": "business",
+   "questions": 10,
+   "words": 908,
+   "seconds": 363,
+   "types": [
+    "multiple-choice",
+    "matching"
+   ],
+   "accents": [
+    "canadian",
+    "british"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t15-p4",
+   "file": "listening/ls-t15-p4.json",
+   "test": 15,
+   "part": 4,
+   "title": "Finding the way: how migrating birds navigate",
+   "blurb": "A zoology lecture on the compasses and maps that migrating birds use, from the sun and stars to the Earth's magnetic field and the sense of smell.",
+   "topic": "nature",
+   "questions": 10,
+   "words": 900,
+   "seconds": 360,
+   "types": [
+    "note-completion"
+   ],
+   "accents": [
+    "australian"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t16-p1",
+   "file": "listening/ls-t16-p1.json",
+   "test": 16,
+   "part": 1,
+   "title": "Joining a local running club",
+   "blurb": "A runner phones a club's membership secretary to ask about joining, and sorts out her pace group, training nights, fees and what to bring to her first session.",
+   "topic": "sport",
+   "questions": 10,
+   "words": 830,
+   "seconds": 332,
+   "types": [
+    "form-completion"
+   ],
+   "accents": [
+    "australian",
+    "british"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t16-p2",
+   "file": "listening/ls-t16-p2.json",
+   "test": 16,
+   "part": 2,
+   "title": "An orientation talk for new food bank volunteers",
+   "blurb": "The volunteer coordinator at a community food bank tells new volunteers how the charity began, how their first shifts will work and which donations it can accept, then shows them round the building.",
+   "topic": "society",
+   "questions": 10,
+   "words": 946,
+   "seconds": 378,
+   "types": [
+    "multiple-choice",
+    "multiple-select",
+    "matching"
+   ],
+   "accents": [
+    "american"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t16-p3",
+   "file": "listening/ls-t16-p3.json",
+   "test": 16,
+   "part": 3,
+   "title": "Comparing studies of sleep and memory",
+   "blurb": "Two psychology students planning a joint assignment discuss why they chose their topic, how to organise it, the weaknesses of five studies and what advice to give other students.",
+   "topic": "psychology",
+   "questions": 10,
+   "words": 966,
+   "seconds": 386,
+   "types": [
+    "multiple-choice",
+    "matching",
+    "multiple-select"
+   ],
+   "accents": [
+    "australian",
+    "american"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t16-p4",
+   "file": "listening/ls-t16-p4.json",
+   "test": 16,
+   "part": 4,
+   "title": "Who owns the catch? How fishing quotas work",
+   "blurb": "A lecture on why governments began limiting how many fish can be caught, how quotas are set and shared out, and the problems that quota systems have created.",
+   "topic": "environment",
+   "questions": 10,
+   "words": 906,
+   "seconds": 362,
+   "types": [
+    "note-completion"
+   ],
+   "accents": [
+    "british"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t17-p1",
+   "file": "listening/ls-t17-p1.json",
+   "test": 17,
+   "part": 1,
+   "title": "Reporting a missing suitcase at the airport",
+   "blurb": "A passenger whose suitcase did not arrive after a rerouted flight reports it at an airport baggage desk and finds out about delivery and what he can claim while he waits.",
+   "topic": "travel",
+   "questions": 10,
+   "words": 814,
+   "seconds": 326,
+   "types": [
+    "form-completion",
+    "note-completion"
+   ],
+   "accents": [
+    "british",
+    "australian"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t17-p2",
+   "file": "listening/ls-t17-p2.json",
+   "test": 17,
+   "part": 2,
+   "title": "New services at Ashby Town Library",
+   "blurb": "The manager of a newly refurbished town library explains its longer opening hours, a Library of Things and other new services, then shows visitors where everything is on the ground floor.",
+   "topic": "society",
+   "questions": 10,
+   "words": 999,
+   "seconds": 400,
+   "types": [
+    "multiple-choice",
+    "map-labelling"
+   ],
+   "accents": [
+    "new-zealand"
+   ],
+   "hasMap": true
+  },
+  {
+   "id": "ls-t17-p3",
+   "file": "listening/ls-t17-p3.json",
+   "test": 17,
+   "part": 3,
+   "title": "Preparing a presentation on rooftop gardens",
+   "blurb": "Two students plan a presentation on rooftop gardens in cities, choosing their focus, deciding how to handle costs and a small survey, and agreeing what to say about five case studies.",
+   "topic": "cities",
+   "questions": 10,
+   "words": 887,
+   "seconds": 355,
+   "types": [
+    "multiple-select",
+    "multiple-choice",
+    "matching"
+   ],
+   "accents": [
+    "american",
+    "irish"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t17-p4",
+   "file": "listening/ls-t17-p4.json",
+   "test": 17,
+   "part": 4,
+   "title": "Water for the city: supply systems of the ancient world",
+   "blurb": "A lecture on how ancient societies brought water to their towns, from Minoan clay pipes and Persian qanats to the tunnel of Eupalinos and the Roman aqueducts.",
+   "topic": "history",
+   "questions": 10,
+   "words": 992,
+   "seconds": 397,
+   "types": [
+    "note-completion"
+   ],
+   "accents": [
+    "british"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t18-p1",
+   "file": "listening/ls-t18-p1.json",
+   "test": 18,
+   "part": 1,
+   "title": "Joining a language exchange scheme",
+   "blurb": "A woman phones a community language exchange to register as a member, gives the details needed to find her a partner and hears about the scheme's group events.",
+   "topic": "language",
+   "questions": 10,
+   "words": 933,
+   "seconds": 373,
+   "types": [
+    "form-completion",
+    "table-completion"
+   ],
+   "accents": [
+    "new-zealand",
+    "american"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t18-p2",
+   "file": "listening/ls-t18-p2.json",
+   "test": 18,
+   "part": 2,
+   "title": "A welcome talk at Larchwood Lakes Holiday Park",
+   "blurb": "The manager of a lakeside holiday park greets newly arrived guests, explains the park's rules and news for the season, then shows them where the main facilities are on the site plan.",
+   "topic": "travel",
+   "questions": 10,
+   "words": 861,
+   "seconds": 344,
+   "types": [
+    "multiple-choice",
+    "map-labelling"
+   ],
+   "accents": [
+    "australian"
+   ],
+   "hasMap": true
+  },
+  {
+   "id": "ls-t18-p3",
+   "file": "listening/ls-t18-p3.json",
+   "test": 18,
+   "part": 3,
+   "title": "Discussing a dissertation on hedges and traffic noise",
+   "blurb": "A geography student and her supervisor talk through her dissertation on whether a roadside hedge makes traffic noise more bearable for residents, from the pilot study to the limitations and the data she still has to sort out.",
+   "topic": "cities",
+   "questions": 10,
+   "words": 1003,
+   "seconds": 401,
+   "types": [
+    "multiple-choice",
+    "multiple-select",
+    "matching"
+   ],
+   "accents": [
+    "british",
+    "canadian"
+   ],
+   "hasMap": false
+  },
+  {
+   "id": "ls-t18-p4",
+   "file": "listening/ls-t18-p4.json",
+   "test": 18,
+   "part": 4,
+   "title": "Giving reefs a foundation: structure and survival in coral restoration",
+   "blurb": "A marine science lecture on why a damaged reef needs solid structure to recover, from artificial reefs and steel frames that hold loose rubble in place to electrified steel, heat-tolerant corals and frozen coral sperm.",
+   "topic": "environment",
+   "questions": 10,
+   "words": 956,
+   "seconds": 382,
+   "types": [
+    "note-completion"
+   ],
+   "accents": [
+    "irish"
+   ],
+   "hasMap": false
   }
  ],
  "vocabDecks": [
@@ -2430,6 +3217,21 @@
    }
   },
   {
+   "id": "topic-agriculture",
+   "file": "vocab/topic-agriculture.json",
+   "title": "Farming and food production",
+   "description": "Sixty words for talking about how food is grown and raised: crops, livestock, soil and water, farm technology, rural livelihoods and the journey from field to shop, with the collocations and usage traps that sharpen essays on food security and sustainable farming.",
+   "category": "topic",
+   "topic": "food",
+   "count": 60,
+   "bands": {
+    "5": 9,
+    "6": 19,
+    "7": 24,
+    "8": 8
+   }
+  },
+  {
    "id": "topic-business",
    "file": "vocab/topic-business.json",
    "title": "Business and consumers",
@@ -2730,6 +3532,21 @@
    }
   },
   {
+   "id": "topic-space",
+   "file": "vocab/topic-space.json",
+   "title": "Space and astronomy",
+   "description": "Sixty words and expressions for discussing astronomy, space exploration, its costs and benefits and the future of human spaceflight in Writing Task 2 and Speaking Part 3, with collocations, word families and the usage notes that help you sound precise rather than vague.",
+   "category": "topic",
+   "topic": "space",
+   "count": 60,
+   "bands": {
+    "5": 8,
+    "6": 26,
+    "7": 21,
+    "8": 5
+   }
+  },
+  {
    "id": "topic-sport",
    "file": "vocab/topic-sport.json",
    "title": "Sport and leisure",
@@ -2975,6 +3792,15 @@
    "exercises": 14
   },
   {
+   "id": "so-such-too-enough",
+   "file": "grammar/so-such-too-enough.json",
+   "title": "So, such, too and enough",
+   "category": "adjectives-adverbs",
+   "level": "intermediate",
+   "summary": "Use so and such to make a quality stronger or to introduce a result, too to say that something is more than is acceptable, and enough to say that there is the right amount, each with its own word order.",
+   "exercises": 24
+  },
+  {
    "id": "relative-clauses",
    "file": "grammar/relative-clauses.json",
    "title": "Relative clauses",
@@ -3074,6 +3900,15 @@
    "exercises": 14
   },
   {
+   "id": "indirect-questions",
+   "file": "grammar/indirect-questions.json",
+   "title": "Indirect and embedded questions",
+   "category": "sentence-structure",
+   "level": "intermediate",
+   "summary": "Put a question inside a polite opener or a statement ('Could you tell me where the exit is?', 'It is unclear whether the plan will work') by using statement word order, and introduce yes/no questions with if or whether.",
+   "exercises": 24
+  },
+  {
    "id": "past-perfect-and-narrative-tenses",
    "file": "grammar/past-perfect-and-narrative-tenses.json",
    "title": "Past perfect and narrative tenses",
@@ -3099,6 +3934,15 @@
    "level": "intermediate",
    "summary": "Let the chart's time frame choose your tense: past simple for finished periods, present perfect for periods up to now, the past perfect with 'by' a past date, and projection language or the future perfect for forecasts.",
    "exercises": 14
+  },
+  {
+   "id": "used-to-and-would",
+   "file": "grammar/used-to-and-would.json",
+   "title": "Used to, would, be used to and get used to",
+   "category": "tenses",
+   "level": "intermediate",
+   "summary": "Use used to and would for past habits that have changed, and be used to or get used to + -ing or a noun to say that something is, or is becoming, normal and familiar for you.",
+   "exercises": 24
   },
   {
    "id": "word-formation",
@@ -5232,6 +6076,174 @@
    "topic": "sport",
    "title": "Esports at the Olympic Games",
    "prompt": "Competitive video gaming, often called esports, now attracts millions of viewers and offers large prizes to professional players. Some people believe that esports should be recognised as a sport and included in major international events such as the Olympic Games.\n\nTo what extent do you agree or disagree?"
+  },
+  {
+   "id": "t2-arts-6",
+   "file": "writing/task2-19.json",
+   "essayType": "problem-solution",
+   "topic": "arts",
+   "title": "Artists who cannot earn a living",
+   "prompt": "Many musicians, writers and illustrators now find it hard to earn a living from their work, even though their songs, stories and pictures may be seen or heard by thousands of people online.\n\nWhy is this the case? What can be done to help these artists earn a fair income?"
+  },
+  {
+   "id": "t2-business-6",
+   "file": "writing/task2-19.json",
+   "essayType": "advantages-disadvantages",
+   "topic": "business",
+   "title": "Companies owned by their employees",
+   "prompt": "In some companies, most of the shares are owned by the people who work there, so employees receive part of the profits each year and have a say in major decisions.\n\nDo the advantages of this type of ownership outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-cities-6",
+   "file": "writing/task2-19.json",
+   "essayType": "two-part",
+   "topic": "cities",
+   "title": "Empty shops and offices in city centres",
+   "prompt": "In many cities, a large number of shops and offices in the centre now stand empty.\n\nWhy is this happening? Should these empty buildings be turned into homes?"
+  },
+  {
+   "id": "t2-communication-5",
+   "file": "writing/task2-19.json",
+   "essayType": "positive-negative",
+   "topic": "communication",
+   "title": "Voice messages instead of calls and texts",
+   "prompt": "Instead of making phone calls or typing text messages, many people now communicate mainly by sending short recorded voice messages to each other.\n\nIs this a positive or negative development?"
+  },
+  {
+   "id": "t2-crime-6",
+   "file": "writing/task2-19.json",
+   "essayType": "positive-negative",
+   "topic": "crime",
+   "title": "Community work instead of short prison terms",
+   "prompt": "In a number of countries, people found guilty of minor crimes such as shoplifting or vandalism are increasingly ordered to do unpaid work in the community, for example cleaning parks or repairing public buildings, instead of being sent to prison for a few months.\n\nIs this a positive or negative development?"
+  },
+  {
+   "id": "t2-culture-6",
+   "file": "writing/task2-19.json",
+   "essayType": "two-part",
+   "topic": "culture",
+   "title": "Celebrating festivals from other countries",
+   "prompt": "Festivals and celebrations that began in other countries are becoming popular in many places, with shops, restaurants and schools holding special events for them.\n\nWhy has this happened? Is it a positive or negative development?"
+  },
+  {
+   "id": "t2-economy-5",
+   "file": "writing/task2-19.json",
+   "essayType": "advantages-disadvantages",
+   "topic": "economy",
+   "title": "Towns that depend on one industry",
+   "prompt": "In some towns and regions, most jobs and much of the local income depend on a single industry, such as tourism, mining or car manufacturing.\n\nDo the advantages of this situation outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-education-6",
+   "file": "writing/task2-20.json",
+   "essayType": "positive-negative",
+   "topic": "education",
+   "title": "Two-year university degrees",
+   "prompt": "Some universities now offer degree courses that can be completed in two years instead of the usual three or four, with students studying through the summer months and taking much shorter breaks.\n\nIs this a positive or negative development?"
+  },
+  {
+   "id": "t2-energy-5",
+   "file": "writing/task2-20.json",
+   "essayType": "two-part",
+   "topic": "energy",
+   "title": "Why people waste energy they could save",
+   "prompt": "Many people know that leaving lights, heating and electrical appliances switched on when they are not needed wastes energy, yet they continue to do so.\n\nWhy do people behave in this way? What is the most effective way to change this behaviour?"
+  },
+  {
+   "id": "t2-environment-6",
+   "file": "writing/task2-20.json",
+   "essayType": "advantages-disadvantages",
+   "topic": "environment",
+   "title": "Paying farmers to return land to nature",
+   "prompt": "In some countries, governments pay farmers to stop farming part of their land and allow it to return to natural habitats such as woodland, wetland and wild grassland.\n\nDo the advantages of this policy outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-family-6",
+   "file": "writing/task2-20.json",
+   "essayType": "problem-solution",
+   "topic": "family",
+   "title": "Grandparents as regular childcare",
+   "prompt": "In many countries, grandparents now look after their grandchildren on a regular basis while the children's parents are at work.\n\nWhat problems can this arrangement cause, and how could these problems be reduced?"
+  },
+  {
+   "id": "t2-food-5",
+   "file": "writing/task2-20.json",
+   "essayType": "positive-negative",
+   "topic": "food",
+   "title": "Dinner from a delivery app",
+   "prompt": "In many cities, a growing number of people now order most of their evening meals through food delivery apps instead of cooking at home.\n\nIs this a positive or negative development?"
+  },
+  {
+   "id": "t2-globalisation-6",
+   "file": "writing/task2-20.json",
+   "essayType": "problem-solution",
+   "topic": "globalisation",
+   "title": "Depending on distant factories for essentials",
+   "prompt": "Many countries now depend on factories in a small number of other countries for essential goods such as medicines, electronic components and protective equipment, so that a problem in one place can cause shortages around the world.\n\nWhat problems does this situation cause, and what measures could be taken to reduce them?"
+  },
+  {
+   "id": "t2-government-6",
+   "file": "writing/task2-20.json",
+   "essayType": "advantages-disadvantages",
+   "topic": "government",
+   "title": "Publishing every item of public spending",
+   "prompt": "In some countries, the government publishes online the details of almost every payment it makes, from large building contracts to the travel expenses of individual officials, so that any citizen can see how public money is spent.\n\nDo the advantages of this policy outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-health-6",
+   "file": "writing/task2-21.json",
+   "essayType": "positive-negative",
+   "topic": "health",
+   "title": "Seeing the doctor by video call",
+   "prompt": "In many countries, a growing number of medical appointments now take place by video call or telephone instead of face to face, and some clinics offer a remote consultation as the first option for most patients.\n\nIs this a positive or negative development?"
+  },
+  {
+   "id": "t2-history-5",
+   "file": "writing/task2-21.json",
+   "essayType": "two-part",
+   "topic": "history",
+   "title": "Tracing family history",
+   "prompt": "In many countries, a growing number of people are researching their family history, using online archives of old records and, in some cases, DNA tests to find out about their ancestors.\n\nWhy are so many people interested in their family history? What can they gain from finding out about it?"
+  },
+  {
+   "id": "t2-housing-6",
+   "file": "writing/task2-21.json",
+   "essayType": "advantages-disadvantages",
+   "topic": "housing",
+   "title": "Renting a home for life",
+   "prompt": "In some countries, a growing number of people in their thirties and forties are renting their homes long term rather than buying a property, and many expect to rent for the rest of their lives.\n\nDo the advantages of renting a home for life outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-language-5",
+   "file": "writing/task2-21.json",
+   "essayType": "advantages-disadvantages",
+   "topic": "language",
+   "title": "Foreign languages from the age of five",
+   "prompt": "In a number of countries, children now begin learning a foreign language in their first year of primary school, at the age of five or six, instead of waiting until they are eleven or twelve.\n\nDo the advantages of this change outweigh the disadvantages?"
+  },
+  {
+   "id": "t2-lifestyle-5",
+   "file": "writing/task2-21.json",
+   "essayType": "problem-solution",
+   "topic": "lifestyle",
+   "title": "Not getting enough sleep",
+   "prompt": "Surveys in many countries suggest that a large proportion of adults regularly sleep less than they need, often because of long working hours, late-night use of phones and other screens, and busy social lives.\n\nWhat problems does a lack of sleep cause, and what can be done to help people sleep more?"
+  },
+  {
+   "id": "t2-media-6",
+   "file": "writing/task2-21.json",
+   "essayType": "two-part",
+   "topic": "media",
+   "title": "The popularity of reality television",
+   "prompt": "Reality television programmes, in which members of the public compete against each other or are filmed going about their daily lives, attract very large audiences in many countries.\n\nWhy are these programmes so popular? What effects do they have on the people who watch them?"
+  },
+  {
+   "id": "t2-nature-5",
+   "file": "writing/task2-21.json",
+   "essayType": "positive-negative",
+   "topic": "nature",
+   "title": "Feeding wild animals in towns",
+   "prompt": "In many towns and cities, it has become increasingly common for people to feed wild animals, for example by putting out seed for garden birds, throwing bread to ducks in parks or leaving food out for foxes and other mammals.\n\nIs this a positive or negative development?"
   }
  ],
  "bandSamples": [
@@ -6192,6 +7204,69 @@
    "topic": "Running",
    "frame": "general",
    "questions": 5
+  },
+  {
+   "id": "p1-driving",
+   "file": "speaking/part1-13.json",
+   "topic": "Driving",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-hairstyles",
+   "file": "speaking/part1-13.json",
+   "topic": "Hairstyles",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-smells",
+   "file": "speaking/part1-13.json",
+   "topic": "Smells and perfume",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-fixing-things",
+   "file": "speaking/part1-13.json",
+   "topic": "Fixing things",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-camping",
+   "file": "speaking/part1-13.json",
+   "topic": "Camping",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-fishing",
+   "file": "speaking/part1-13.json",
+   "topic": "Fishing",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-bridges",
+   "file": "speaking/part1-13.json",
+   "topic": "Bridges",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-rules",
+   "file": "speaking/part1-13.json",
+   "topic": "Rules",
+   "frame": "general",
+   "questions": 5
+  },
+  {
+   "id": "p1-flying",
+   "file": "speaking/part1-13.json",
+   "topic": "Flying and airports",
+   "frame": "general",
+   "questions": 5
   }
  ],
  "cueCards": [
@@ -6548,6 +7623,48 @@
    "file": "speaking/cue-mixed-03.json",
    "category": "decision",
    "title": "Describe a decision you made to stop doing something you had done for a long time."
+  },
+  {
+   "id": "cc-mixed-4-1",
+   "file": "speaking/cue-mixed-04.json",
+   "category": "plan",
+   "title": "Describe a move to a new home that you are planning."
+  },
+  {
+   "id": "cc-mixed-4-2",
+   "file": "speaking/cue-mixed-04.json",
+   "category": "plan",
+   "title": "Describe a challenge you are planning to do to raise money for a good cause."
+  },
+  {
+   "id": "cc-mixed-4-3",
+   "file": "speaking/cue-mixed-04.json",
+   "category": "decision",
+   "title": "Describe a time when you had to choose between two events that were happening at the same time."
+  },
+  {
+   "id": "cc-mixed-4-4",
+   "file": "speaking/cue-mixed-04.json",
+   "category": "decision",
+   "title": "Describe a decision you made to change the way you travel to work or to your place of study."
+  },
+  {
+   "id": "cc-mixed-4-5",
+   "file": "speaking/cue-mixed-04.json",
+   "category": "activity",
+   "title": "Describe an activity you regularly do with an older member of your family."
+  },
+  {
+   "id": "cc-mixed-4-6",
+   "file": "speaking/cue-mixed-04.json",
+   "category": "object",
+   "title": "Describe a kitchen appliance or tool that your household uses a lot."
+  },
+  {
+   "id": "cc-mixed-4-7",
+   "file": "speaking/cue-mixed-04.json",
+   "category": "media",
+   "title": "Describe a podcast or radio programme that you listen to regularly."
   },
   {
    "id": "cc-object-1-1",
@@ -7777,6 +8894,102 @@
    "cueCard": "cc-media-1-3"
   },
   {
+   "id": "academic-13",
+   "module": "academic",
+   "number": 13,
+   "listening": [
+    "ls-t13-p1",
+    "ls-t13-p2",
+    "ls-t13-p3",
+    "ls-t13-p4"
+   ],
+   "reading": [
+    "ac-t13-p1",
+    "ac-t13-p2",
+    "ac-t13-p3"
+   ],
+   "writingTask1": "t1-variety-1",
+   "writingTask2": "t2-language-4",
+   "speakingPart1": [
+    "p1-work",
+    "p1-television",
+    "p1-noise"
+   ],
+   "cueCard": "cc-media-1-6"
+  },
+  {
+   "id": "academic-14",
+   "module": "academic",
+   "number": 14,
+   "listening": [
+    "ls-t14-p1",
+    "ls-t14-p2",
+    "ls-t14-p3",
+    "ls-t14-p4"
+   ],
+   "reading": [
+    "ac-t14-p1",
+    "ac-t14-p2",
+    "ac-t14-p3"
+   ],
+   "writingTask1": "t1-variety-6",
+   "writingTask2": "t2-energy-3",
+   "speakingPart1": [
+    "p1-study",
+    "p1-weekends",
+    "p1-memory"
+   ],
+   "cueCard": "cc-mixed-1-1"
+  },
+  {
+   "id": "academic-15",
+   "module": "academic",
+   "number": 15,
+   "listening": [
+    "ls-t15-p1",
+    "ls-t15-p2",
+    "ls-t15-p3",
+    "ls-t15-p4"
+   ],
+   "reading": [
+    "ac-t15-p1",
+    "ac-t15-p2",
+    "ac-t15-p3"
+   ],
+   "writingTask1": "t1-bar-5",
+   "writingTask2": "t2-nature-2",
+   "speakingPart1": [
+    "p1-hometown",
+    "p1-time-management",
+    "p1-learning-languages"
+   ],
+   "cueCard": "cc-mixed-1-4"
+  },
+  {
+   "id": "academic-16",
+   "module": "academic",
+   "number": 16,
+   "listening": [
+    "ls-t16-p1",
+    "ls-t16-p2",
+    "ls-t16-p3",
+    "ls-t16-p4"
+   ],
+   "reading": [
+    "ac-t16-p1",
+    "ac-t16-p2",
+    "ac-t16-p3"
+   ],
+   "writingTask1": "t1-line-1",
+   "writingTask2": "t2-space-1",
+   "speakingPart1": [
+    "p1-your-home",
+    "p1-noise",
+    "p1-parks"
+   ],
+   "cueCard": "cc-mixed-1-7"
+  },
+  {
    "id": "general-1",
    "module": "general",
    "number": 1,
@@ -7943,6 +9156,78 @@
     "p1-clothes"
    ],
    "cueCard": "cc-mixed-1-1"
+  },
+  {
+   "id": "general-8",
+   "module": "general",
+   "number": 8,
+   "listening": [
+    "ls-t11-p1",
+    "ls-t11-p2",
+    "ls-t11-p3",
+    "ls-t11-p4"
+   ],
+   "reading": [
+    "gt-t08-s1",
+    "gt-t08-s2",
+    "gt-t08-s3"
+   ],
+   "writingTask1": "lt-semi-formal-1-1",
+   "writingTask2": "t2-language-2",
+   "speakingPart1": [
+    "p1-the-area",
+    "p1-festivals",
+    "p1-films"
+   ],
+   "cueCard": "cc-mixed-1-4"
+  },
+  {
+   "id": "general-9",
+   "module": "general",
+   "number": 9,
+   "listening": [
+    "ls-t12-p1",
+    "ls-t12-p2",
+    "ls-t12-p3",
+    "ls-t12-p4"
+   ],
+   "reading": [
+    "gt-t09-s1",
+    "gt-t09-s2",
+    "gt-t09-s3"
+   ],
+   "writingTask1": "lt-semi-formal-1-6",
+   "writingTask2": "t2-energy-1",
+   "speakingPart1": [
+    "p1-daily-routine",
+    "p1-friends",
+    "p1-the-news"
+   ],
+   "cueCard": "cc-mixed-1-7"
+  },
+  {
+   "id": "general-10",
+   "module": "general",
+   "number": 10,
+   "listening": [
+    "ls-t13-p1",
+    "ls-t13-p2",
+    "ls-t13-p3",
+    "ls-t13-p4"
+   ],
+   "reading": [
+    "gt-t10-s1",
+    "gt-t10-s2",
+    "gt-t10-s3"
+   ],
+   "writingTask1": "lt-semi-formal-3-2",
+   "writingTask2": "t2-history-4",
+   "speakingPart1": [
+    "p1-work",
+    "p1-clothes",
+    "p1-mornings"
+   ],
+   "cueCard": "cc-mixed-2-3"
   }
  ]
 }
