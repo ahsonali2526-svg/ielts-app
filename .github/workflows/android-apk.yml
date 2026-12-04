@@ -30,6 +30,14 @@ jobs:
           # Keeps Gradle's downloads between builds, so Maven Central is asked less often (it can rate-limit).
           cache: gradle
 
+      # Keeps one debug signing key across builds. Without this, every build is signed with a new key
+      # and Android refuses to install it over the previous APK.
+      - name: Keep the same signing key between builds
+        uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: cloud-nine-debug-keystore-v1
+
       - name: Install dependencies
         run: npm ci
 
@@ -49,7 +57,7 @@ jobs:
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon || (echo 'Retrying once after a download error'; sleep 60; ./gradlew assembleDebug --no-daemon)
+          ./gradlew assembleDebug --no-daemon -PbuildNumber="$GITHUB_RUN_NUMBER" || (echo 'Retrying once after a download error'; sleep 60; ./gradlew assembleDebug --no-daemon -PbuildNumber="$GITHUB_RUN_NUMBER")
 
       - name: Name the APK
         run: |
