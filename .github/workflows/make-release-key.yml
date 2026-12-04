@@ -1,0 +1,40 @@
+name: Make a release key
+
+# Run this once, by hand, from the Actions tab. It makes a permanent signing key for the app
+# and puts the four values for the repo secrets in a download that is deleted after 1 day.
+# Nothing is printed in the log. Costs nothing.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  key:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Make the key and the secret values
+        run: |
+          set +x
+          mkdir -p out
+          PASS=$(openssl rand -base64 24 | tr -dc 'A-Za-z0-9' | head -c 24)
+          keytool -genkeypair -keystore release.jks -storetype PKCS12 -storepass "$PASS" -keypass "$PASS" \
+            -alias cloudnine -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Cloud Nine IELTS" > /dev/null 2>&1
+          base64 -w0 release.jks > out/ANDROID_KEYSTORE_BASE64.txt
+          printf '%s' "$PASS" > out/ANDROID_KEYSTORE_PASSWORD.txt
+          printf '%s' "$PASS" > out/ANDROID_KEY_PASSWORD.txt
+          printf '%s' "cloudnine" > out/ANDROID_KEY_ALIAS.txt
+          cp release.jks out/cloud-nine-release-key.jks
+          echo 'Made the key. Download "release-key" from this run, then add the four secrets.'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-key
+          path: out/
+          retention-days: 1
