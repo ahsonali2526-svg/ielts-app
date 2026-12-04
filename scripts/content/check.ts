@@ -44,24 +44,51 @@ const AMERICAN: Record<string, string> = {
 };
 /** -ize / -yze words are written -ise / -yse in this bank. */
 const IZE = /\b([a-z]+?)(iz|yz)(e|es|ed|ing|ation|ations|er|ers)\b/gi;
-const IZE_OK = new Set(['size', 'sizes', 'sized', 'sizing', 'seize', 'seizes', 'seized', 'seizing', 'prize', 'prizes', 'prized', 'capsize', 'capsized', 'resize', 'resized', 'downsize', 'downsized', 'downsizing', 'oversized', 'bite-size', 'baize', 'maize', 'citizen']);
+const IZE_OK = new Set(['size', 'sizes', 'sized', 'sizing', 'seize', 'seizes', 'seized', 'seizing', 'prize', 'prizes', 'prized', 'capsize', 'capsized', 'resize', 'resized', 'downsize', 'downsized', 'downsizing', 'oversized', 'bite-size', 'baize', 'maize', 'citizen', 'citizens', 'denizen', 'denizens', 'belize']); // denizen is -ize in British English too; Belize is a proper noun
 const FILLER = [
   /in today'?s (?:world|society|modern world)/i, /in this day and age/i, /in the modern era/i, /\bas an ai\b/i, /\bdelve\b/i,
   /\btapestry\b/i, /it is important to note that/i, /plays? a pivotal role/i, /\bnavigat(?:e|ing) the complexities\b/i,
 ];
 
-/** Strings that are deliberately learner-like (band 6 answers, band samples) keep their slips: skip spelling there. */
-function proseStrings(value: unknown, path: string, out: { path: string; text: string; learner: boolean }[]) {
+type Prose = { path: string; text: string; learner: boolean; misspelling: boolean; siblings: string };
+
+/**
+ * Strings that are deliberately learner-like (band 6 answers, band samples) keep their slips: skip spelling there.
+ * A `misspellings` list (spelling decks) holds wrong spellings on purpose: skip spelling there too.
+ * `siblings` is the other text of the same object (a confused-words entry's meaning, for instance), used only to
+ * tell whether "program" means software.
+ */
+function proseStrings(value: unknown, path: string, out: Prose[], siblings = '') {
   if (typeof value === 'string') {
-    out.push({ path, text: value, learner: /\.band6\.text$|\.samples\[\d+\]\.text$/.test(path) });
+    out.push({
+      path, text: value, siblings,
+      learner: /\.band6\.text$|\.samples\[\d+\]\.text$/.test(path),
+      misspelling: /\.misspellings\[\d+\]$/.test(path),
+    });
   } else if (Array.isArray(value)) {
-    value.forEach((v, i) => proseStrings(v, `${path}[${i}]`, out));
+    value.forEach((v, i) => proseStrings(v, `${path}[${i}]`, out, siblings));
   } else if (value && typeof value === 'object') {
+    const own = Object.values(value).filter((v): v is string => typeof v === 'string').join(' ');
     for (const [k, v] of Object.entries(value)) {
       if (k === 'id' || k === 'kind' || k === 'answer' || k === 'evidence') continue; // evidence repeats the text
-      proseStrings(v, `${path}.${k}`, out);
+      proseStrings(v, `${path}.${k}`, out, own);
     }
   }
+}
+
+/** The sentence of `text` around character `at` (split at . ! ? and line breaks). */
+function sentenceAt(text: string, at: number): string {
+  const before = text.slice(0, at).search(/[^.!?\n]*$/);
+  const after = text.slice(at).search(/[.!?\n]/);
+  return text.slice(before, after < 0 ? text.length : at + after);
+}
+/** A note that teaches the contrast names the other spelling as American in the same sentence: "skilful (American: skillful)". */
+const LABELLED_AMERICAN = /\b(?:American|US|AmE)\b/;
+/** A stock phrase quoted as an example of what not to write: "stock openers such as 'In this day and age'". */
+const QUOTES = `'"‘’“”`;
+const WARNED_OFF = /\b(?:stock|tired|clich[eé]s?|clich[eé]d|memori[sz]ed|formulaic|overused|avoid)\b/i;
+function quotedAsBadExample(text: string, at: number, length: number): boolean {
+  return QUOTES.includes(text[at - 1] ?? '') && QUOTES.includes(text[at + length] ?? '') && WARNED_OFF.test(sentenceAt(text, at));
 }
 
 /* ------------------------------------------------------------------ originality */
@@ -185,17 +212,25 @@ for (const [i, { file, data }] of loaded.entries()) {
   errors.push(...res.errors);
   warnings.push(...res.warnings);
 
-  const strings: { path: string; text: string; learner: boolean }[] = [];
+  const strings: Prose[] = [];
   proseStrings(data, '', strings);
   for (const s of strings) {
     if (/—/.test(s.text)) errors.push(`${s.path}: em dash; use a comma, colon, semicolon or brackets`);
-    for (const f of FILLER) if (f.test(s.text)) errors.push(`${s.path}: stock phrase "${s.text.match(f)?.[0]}"`);
-    if (s.learner) continue;
+    for (const f of FILLER) {
+      for (const m of s.text.matchAll(new RegExp(f.source, 'gi'))) {
+        if (!quotedAsBadExample(s.text, m.index, m[0].length)) errors.push(`${s.path}: stock phrase "${m[0]}"`);
+      }
+    }
+    if (s.learner || s.misspelling) continue;
+    const labelled = (at: number) => LABELLED_AMERICAN.test(sentenceAt(s.text, at));
     for (const m of s.text.matchAll(/\b[A-Za-z]+\b/g)) {
       const w = m[0].toLowerCase();
-      if (AMERICAN[w] && !(w.startsWith('program') && /computer|software|app\b|coding/i.test(s.text))) errors.push(`${s.path}: American spelling "${m[0]}" (British: ${AMERICAN[w]})`);
+      const software = w.startsWith('program') && /computer|software|app\b|coding/i.test(`${s.text} ${s.siblings}`);
+      if (AMERICAN[w] && !software && !labelled(m.index)) errors.push(`${s.path}: American spelling "${m[0]}" (British: ${AMERICAN[w]})`);
     }
-    for (const m of s.text.matchAll(IZE)) if (!IZE_OK.has(m[0].toLowerCase())) errors.push(`${s.path}: "-ize/-yze" spelling "${m[0]}"; this bank uses -ise/-yse`);
+    for (const m of s.text.matchAll(IZE)) {
+      if (!IZE_OK.has(m[0].toLowerCase()) && !labelled(m.index)) errors.push(`${s.path}: "-ize/-yze" spelling "${m[0]}"; this bank uses -ise/-yse`);
+    }
   }
 
   // Originality: long prose shared with any other file (bank or this batch).

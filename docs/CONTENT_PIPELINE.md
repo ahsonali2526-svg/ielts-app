@@ -30,7 +30,10 @@ check everything a machine can. Counts in reports are the items that passed, nev
 - The validator: schema, lengths, paragraph labels, question counts and order, verbatim evidence, typed answers
   that appear in the text within the word limit, answer letters spread across positions.
 - House style: British spelling (a list of American forms and every -ize/-yze word), no em dashes, no stock filler
-  ("In today's world", "delve" ...). Band 6 answers and band samples keep their deliberate slips.
+  ("In today's world", "delve" ...). Band 6 answers and band samples keep their deliberate slips. Notes that teach
+  the contrast are not flagged: a spelling in a sentence that labels it American ("skilful (American: skillful)"),
+  a `misspellings` list, and a stock phrase in quotes in a sentence that warns against it ("avoid stock openers
+  such as 'In this day and age'").
 - Originality: no run of eight words shared with any other file in the bank (common letter openings excepted), no
   item id used twice, warnings for near-duplicate titles and Task 2 questions.
 - Writing Task 1: every number in the model answer is in the visual, or is a difference or sum of two of its values.
