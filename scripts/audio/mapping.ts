@@ -56,6 +56,18 @@ function spin(seed: string): number {
  * Speaker id -> voice id for one script, plus `narrator` when `withNarrator`. Throws only when the catalogue has no
  * voice of a gender at all (a broken catalogue, caught by the tests).
  */
+/**
+ * Voices picked by hand, by script and speaker, where the audio check found the rotation's choice unclear on an
+ * answer in every take while other voices said it clearly. Used only when the voice exists, has the speaker's
+ * gender and is not already taken in the script.
+ */
+export const VOICE_CHOICES: Readonly<Record<string, Readonly<Record<string, string>>>> = {
+  // vctk-p302 said "P, E, R, E, I, R, A" so that the first E was heard as D, in three takes.
+  'ls-t13-p1': { B: 'vctk-p316' },
+  // alba's "starlings kept" was heard as "stallings kit" in three takes (a short sentence in alba was fine).
+  'ls-t15-p4': { A: 'vctk-p225' },
+};
+
 export function assignScriptVoices(catalogue: Catalogue, scriptId: string, speakers: readonly MapSpeaker[], withNarrator: boolean): Record<string, string> {
   const used = new Set<string>();
   const out: Record<string, string> = {};
@@ -64,8 +76,9 @@ export function assignScriptVoices(catalogue: Catalogue, scriptId: string, speak
     const gender = speaker.gender === 'male' ? 'male' : 'female';
     const accent = speaker.accent && catalogue.fallback[speaker.accent] ? speaker.accent : 'british';
     const accents = [accent, ...(catalogue.fallback[accent] ?? []), 'british'];
-    let chosen: string | undefined;
-    for (const a of accents) {
+    const picked = VOICE_CHOICES[scriptId]?.[speaker.id];
+    let chosen: string | undefined = picked && catalogue.voices[picked]?.gender === gender && !used.has(picked) ? picked : undefined;
+    for (const a of chosen ? [] : accents) {
       const candidates = rotate(pool(catalogue, a, gender), spin(`${scriptId}|${a}|${gender}|${index}`));
       chosen = candidates.find((id) => !used.has(id));
       if (chosen) break;

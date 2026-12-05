@@ -8,7 +8,7 @@ import { buildInterview } from '@/features/speaking/logic/interview';
 import { cueSubject as realCueSubject, lowerFirst as realLowerFirst } from '@/features/speaking/logic/topics';
 import type { CueCard, SpeakingPart1 } from '@/content';
 import { findRecordedPhrase, findRecordedScript, type AudioManifest } from '@/lib/speech/recorded';
-import { assignScriptVoices, pool, type Catalogue } from '../../scripts/audio/mapping';
+import { assignScriptVoices, pool, VOICE_CHOICES, type Catalogue } from '../../scripts/audio/mapping';
 import { buildPlan, readContent, type Plan } from '../../scripts/audio/plan';
 import { cueSubject, examinerLines, lowerFirst, SOUND_CHECK_TEXT } from '../../scripts/audio/phrases';
 import { RETAKES, speakable } from '../../scripts/audio/speakable';
@@ -63,6 +63,18 @@ describe('voice choice', () => {
     expect(catalogue.voices[a.B ?? '']?.accent).toBe('australian'); // New Zealand man: Australian is nearest
     expect(catalogue.voices[a.C ?? '']?.accent).toBe('canadian');
     expect(a.narrator).toBeUndefined();
+  });
+
+  it('uses a voice picked by hand where it exists and fits, and the rotation otherwise', () => {
+    for (const [scriptId, picks] of Object.entries(VOICE_CHOICES)) {
+      const set = content.listening.find((l) => l.id === scriptId);
+      expect(set, scriptId).toBeDefined();
+      const voices = assignScriptVoices(catalogue, scriptId, set?.speakers ?? [], true);
+      for (const [speaker, voice] of Object.entries(picks)) expect(voices[speaker], `${scriptId} ${speaker}`).toBe(voice);
+    }
+    const male = [{ id: 'B', gender: 'male', accent: 'canadian' }];
+    expect(catalogue.voices[assignScriptVoices(catalogue, 'ls-t15-p4', [{ id: 'A', gender: 'male' }], false).A ?? '']?.gender).toBe('male');
+    expect(assignScriptVoices(catalogue, 'ls-t13-p1', male, false).B).toBe('vctk-p316');
   });
 
   it('only uses models with a recorded licence', () => {

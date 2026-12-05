@@ -8,7 +8,8 @@ build) and if a recording cannot play.
 ## How it is made
 
 1. `npx tsx scripts/audio/plan.ts` reads every listening set and every speaking question in `src/content/data`,
-   picks a voice for each speaker (`mapping.ts`) and writes `.audio/plan.json`: one clip per listening turn and
+   picks a voice for each speaker (`mapping.ts`; a few by hand in `VOICE_CHOICES`, where the audio check
+   found the usual choice unclear on an answer) and writes `.audio/plan.json`: one clip per listening turn and
    narrator introduction, one per examiner sentence (`phrases.ts`). Text goes through the app's own
    `normaliseForSpeech`, then `speakable.ts` (prices, years, decades, times on the hour and number words, which the
    phonemiser reads the wrong way, the A before "dot" in a spelled email address, and a spelled V, said
