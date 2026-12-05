@@ -1,6 +1,7 @@
 /**
- * The ScriptPlayer's brain: loads voices, gives each speaker one (respecting the learner's accent and speed
- * settings), owns the ScriptSession and turns its events into React state. The view components only render the
+ * The ScriptPlayer's brain: plays the script's recording when the app ships one (made at build time, see
+ * scripts/audio), otherwise loads the device's voices and gives each speaker one (respecting the learner's accent and
+ * speed settings). It owns the session (recorded or spoken) and turns its events into React state. The view components only render the
  * `ScriptPlayerModel` this returns, so every state can also be drawn on its own (see demo/StateGallery.tsx).
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -8,11 +9,17 @@ import {
   assignVoices,
   describeVoice,
   estimateScriptSeconds,
+  findRecordedScript,
+  getAudioManifestNow,
   isTtsSupported,
+  loadAudioManifest,
   loadVoices,
   NARRATOR,
   onVoicesChanged,
+  RecordedScriptSession,
   ScriptSession,
+  type AudioManifest,
+  type ManifestVoice,
   type ScriptState,
   type SpeakerVoice,
   type TtsError,
@@ -23,7 +30,7 @@ import { accentLabel, preferredAccent, speakerStyles, type ScriptSpeaker, type S
 import { buildTimeline, rateFor, skipTarget, type Speed, type TimelineSegment } from '../logic/timeline';
 
 export type PlayerMode = 'exam' | 'practice';
-/** checking = voices still loading; no-voice = the engine lists no English voice. */
+/** checking = recordings or voices still loading; no-voice = no recording and the engine lists no English voice. */
 export type PlayerSupport = 'checking' | 'ready' | 'no-voice' | 'unsupported';
 export type FallbackReason = 'unsupported' | 'no-voice' | 'error';
 
@@ -73,6 +80,8 @@ export interface ScriptPlayerModel {
   styles: Record<string, SpeakerStyle>;
   /** Speaker id (and 'narrator') -> "British voice", "Default voice". */
   voiceLabels: Record<string, string>;
+  /** Playing the recording shipped with the app (not the device's voices). */
+  recorded: boolean;
   transcriptOpen: boolean;
   readingDone: boolean;
   actions: PlayerActions;
@@ -83,6 +92,15 @@ export function voiceLabel(entry: SpeakerVoice | undefined): string {
   const accent = accentLabel(describeVoice(entry.voice).accent);
   return accent ? `${accent} voice` : 'English voice';
 }
+
+/** "British voice" for a recorded speaker. */
+export function recordedVoiceLabel(voice: ManifestVoice | undefined): string {
+  const accent = accentLabel(voice?.accent);
+  return accent ? `${accent} voice` : 'Recorded voice';
+}
+
+/** What both kinds of session offer the player. */
+type Playback = Pick<ScriptSession, 'state' | 'play' | 'pause' | 'stop' | 'seekTo' | 'setRate' | 'destroy'>;
 
 const sameTurn = (a: { speaker: string; text: string }, b: { speaker: string; text: string }) => a.speaker === b.speaker && a.text === b.text;
 const sameSpeaker = (a: ScriptSpeaker, b: ScriptSpeaker) =>
@@ -110,10 +128,31 @@ export function useScriptPlayer(options: ScriptPlayerOptions): ScriptPlayerModel
   const [transcriptOpen, setTranscriptOpen] = useState(false);
   const [readingDone, setReadingDone] = useState(false);
   const [built, setBuilt] = useState(0);
+  // Recordings: undefined while the manifest loads, then the manifest or null (none in this build).
+  const [manifest, setManifest] = useState<AudioManifest | null | undefined>(getAudioManifestNow);
+  const [recordingFailed, setRecordingFailed] = useState(false);
+  /** After a recording fails, the spoken session picks up at this turn. */
+  const resumeAt = useRef<number | null>(null);
 
-  const session = useRef<ScriptSession | null>(null);
-  const live = useRef({ turn, progress, started, speed, baseRate, support });
-  live.current = { turn, progress, started, speed, baseRate, support };
+  useEffect(() => {
+    if (manifest !== undefined) return undefined;
+    let alive = true;
+    void loadAudioManifest().then((m) => {
+      if (alive) setManifest(m);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [manifest]);
+
+  const recording = useMemo(() => (manifest ? findRecordedScript(manifest, { scenario, speakers, script }) : null), [manifest, scenario, speakers, script]);
+  const useRecording = recording !== null && !recordingFailed;
+  // With a recording the device's voices do not matter; while the manifest loads, wait rather than show "no voice".
+  const modelSupport: PlayerSupport = useRecording ? 'ready' : manifest === undefined && support !== 'ready' ? 'checking' : support;
+
+  const session = useRef<Playback | null>(null);
+  const live = useRef({ turn, progress, started, speed, baseRate, support: modelSupport });
+  live.current = { turn, progress, started, speed, baseRate, support: modelSupport };
 
   // Voices arrive late (or never): listen, but never swap voices under a recording that is already playing.
   useEffect(() => {
@@ -138,28 +177,34 @@ export function useScriptPlayer(options: ScriptPlayerOptions): ScriptPlayerModel
   const voices = useMemo(() => assignVoices(speakers, voiceList, preferredAccent(accentSetting)), [speakers, voiceList, accentSetting]);
   const timeline = useMemo(() => buildTimeline(script, scenario), [script, scenario]);
   const styles = useMemo(() => speakerStyles(speakers), [speakers]);
-  const estimatedSeconds = useMemo(() => estimateScriptSeconds(script, { narrator: scenario, voices, rate: rateFor(baseRate, speed) }), [script, scenario, voices, baseRate, speed]);
+  const estimatedSeconds = useMemo(() => {
+    const rate = rateFor(baseRate, speed);
+    // The constructors have no side effects: they only measure.
+    if (useRecording && recording) return new RecordedScriptSession({ turns: script, narrator: scenario, clips: recording.clips, rate }).estimatedSeconds;
+    return estimateScriptSeconds(script, { narrator: scenario, voices, rate });
+  }, [script, scenario, voices, baseRate, speed, useRecording, recording]);
   const voiceLabels = useMemo(() => {
     const out: Record<string, string> = {};
+    if (useRecording && recording) {
+      for (const s of speakers) out[s.id] = recordedVoiceLabel(recording.voices[s.id]);
+      out[NARRATOR] = recordedVoiceLabel(recording.voices[NARRATOR]);
+      return out;
+    }
     for (const s of speakers) out[s.id] = voiceLabel(voices[s.id]);
     out[NARRATOR] = voiceLabel(voices[NARRATOR]);
     return out;
-  }, [speakers, voices]);
+  }, [speakers, voices, useRecording, recording]);
 
-  const canBuild = support === 'ready' || support === 'no-voice';
+  const canBuild = useRecording || support === 'ready' || support === 'no-voice';
   useEffect(() => {
     if (!canBuild) return undefined;
-    const s = new ScriptSession({
-      turns: script,
-      voices,
-      narrator: scenario,
-      rate: rateFor(live.current.baseRate, live.current.speed),
-      onTurn: (index) => {
+    const events = {
+      onTurn: (index: number) => {
         setTurn(index);
         onTurn.current?.(index);
       },
       onProgress: setProgress,
-      onState: (next) => {
+      onState: (next: ScriptState) => {
         setState(next);
         if (next === 'playing') setError(null);
         if (next === 'idle') {
@@ -170,23 +215,36 @@ export function useScriptPlayer(options: ScriptPlayerOptions): ScriptPlayerModel
         }
       },
       onEnd: () => onEnded.current?.(),
-      onError: (e) => {
+      onError: (e: TtsError) => {
         setError(e);
         if (e.code === 'unsupported') setSupport('unsupported');
         // Blocked for want of a tap (autoStart without a gesture): show the start gate again.
         if (e.code === 'not-allowed') setStarted(false);
+        // The recording would not play on this device: read the rest aloud from the same turn instead.
+        if (e.code === 'failed' && useRecording) {
+          resumeAt.current = live.current.turn;
+          setRecordingFailed(true);
+        }
       },
-    });
+    };
+    const rate = rateFor(live.current.baseRate, live.current.speed);
+    const s: Playback =
+      useRecording && recording
+        ? new RecordedScriptSession({ turns: script, narrator: scenario, clips: recording.clips, rate, ...events })
+        : new ScriptSession({ turns: script, voices, narrator: scenario, rate, ...events });
     session.current = s;
     setState('idle');
     setProgress(0);
     setTurn(null);
+    const pickUp = resumeAt.current;
+    resumeAt.current = null;
+    if (pickUp !== null) s.seekTo(pickUp);
     setBuilt((n) => n + 1);
     return () => {
       s.destroy();
       if (session.current === s) session.current = null;
     };
-  }, [canBuild, script, scenario, voices, onTurn, onEnded]);
+  }, [canBuild, useRecording, recording, script, scenario, voices, onTurn, onEnded]);
 
   useEffect(() => {
     session.current?.setRate(rateFor(baseRate, speed));
@@ -206,6 +264,8 @@ export function useScriptPlayer(options: ScriptPlayerOptions): ScriptPlayerModel
     const before = content.current;
     if (before.script === script && before.scenario === scenario && before.speakers === speakers) return;
     content.current = { script, scenario, speakers };
+    setRecordingFailed(false);
+    resumeAt.current = null;
     setStarted(false);
     setTranscriptOpen(false);
     setReadingDone(false);
@@ -275,5 +335,5 @@ export function useScriptPlayer(options: ScriptPlayerOptions): ScriptPlayerModel
     actions.start();
   }, [autoStart, built, actions]);
 
-  return { mode, support, state, started, turn, progress, error, speed, estimatedSeconds, timeline, styles, voiceLabels, transcriptOpen, readingDone, actions };
+  return { mode, support: modelSupport, state, started, turn, progress, error, speed, estimatedSeconds, timeline, styles, voiceLabels, recorded: useRecording, transcriptOpen, readingDone, actions };
 }

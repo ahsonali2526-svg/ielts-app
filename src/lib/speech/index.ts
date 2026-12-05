@@ -31,6 +31,18 @@ export type {
   TtsErrorCode,
 } from './tts';
 
+/* ---------- recorded audio (made at build time, shipped in the app) ---------- */
+export {
+  canPlayRecordings,
+  findRecordedPhrase,
+  findRecordedScript,
+  getAudioManifestNow,
+  loadAudioManifest,
+  playRecordedPhrase,
+  RecordedScriptSession,
+} from './recorded';
+export type { AudioManifest, ManifestVoice, RecordedClip, RecordedScript } from './recorded';
+
 /* ---------- voices ---------- */
 export {
   assignVoices,

@@ -39,6 +39,7 @@ export function playerModel(data: ScriptData, patch: Partial<ScriptPlayerModel>)
     timeline: buildTimeline(data.script, data.scenario),
     styles: speakerStyles(data.speakers),
     voiceLabels,
+    recorded: false,
     transcriptOpen: false,
     readingDone: false,
     actions: PLAYER_ACTIONS,

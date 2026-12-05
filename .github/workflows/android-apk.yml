@@ -14,7 +14,8 @@ permissions:
 jobs:
   apk:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # The first build after a big content change voices hours of audio (later builds reuse the cached clips).
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
 
@@ -58,6 +59,69 @@ jobs:
 
       - name: Content checks
         run: npm run content:validate
+
+      # Recorded audio: every listening script and examiner line is voiced here with free, open Piper voices and
+      # shipped inside the APK, so Listening never depends on the phone's own voices (scripts/audio/VOICES.md).
+      # Clips are named by a hash of voice + text, so the cache keeps them and only new or changed text is voiced.
+      - name: Plan the recorded audio
+        id: audio-plan
+        run: |
+          npx tsx scripts/audio/plan.ts
+          echo "key=$(cat .audio/plan.json scripts/audio/synth.py | sha256sum | cut -c1-40)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Piper and ffmpeg
+        run: |
+          python -m pip install --quiet --disable-pip-version-check piper-tts==1.9.0
+          if ! ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libopus; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -hide_banner -version | head -1
+          echo "CPU cores: $(nproc)"
+
+      - name: Audio generator tests
+        run: python -m unittest discover -s scripts/audio -p 'test_*.py'
+
+      - name: Keep the voice models between builds
+        uses: actions/cache@v4
+        with:
+          path: .audio/voices
+          key: piper-voices-${{ hashFiles('scripts/audio/voices.json') }}
+
+      - name: Restore the recorded clips
+        id: audio-clips
+        uses: actions/cache/restore@v4
+        with:
+          path: .audio/clips
+          key: audio-clips-${{ steps.audio-plan.outputs.key }}
+          restore-keys: audio-clips-
+
+      - name: Download the voices and check their licences
+        run: python scripts/audio/synth.py fetch
+
+      - name: Voice the new clips
+        run: python scripts/audio/synth.py synth
+
+      # A build that stops part-way still keeps what it voiced, so the next one carries on from there.
+      - name: Keep the clips voiced so far
+        if: (failure() || cancelled()) && steps.audio-clips.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .audio/clips
+          key: audio-clips-partial-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Save the recorded clips
+        if: steps.audio-clips.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .audio/clips
+          key: audio-clips-${{ steps.audio-plan.outputs.key }}
+
+      - name: Put the recordings into the app
+        run: python scripts/audio/synth.py finalise
 
       - name: Build the web app (content index, typecheck, bundle)
         run: npm run build
@@ -106,6 +170,11 @@ jobs:
           mkdir -p out
           cp android/app/build/outputs/apk/release/app-release.apk "out/cloud-nine-ielts-${GITHUB_SHA::7}.apk"
           ls -l out
+          apk="out/cloud-nine-ielts-${GITHUB_SHA::7}.apk"
+          clips=$(unzip -l "$apk" | grep -c 'assets/public/audio/c/.*\.ogg' || true)
+          size=$(du -m "$apk" | cut -f1)
+          echo "APK: ${size} MB, ${clips} recorded clips inside"
+          echo "APK: ${size} MB, ${clips} recorded clips inside" >> "$GITHUB_STEP_SUMMARY"
 
       - uses: actions/upload-artifact@v4
         with:

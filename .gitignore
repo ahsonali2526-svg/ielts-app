@@ -10,3 +10,7 @@ android/app/src/main/assets/public
 android/app/src/main/assets/capacitor.config.json
 android/app/src/main/assets/capacitor.plugins.json
 out
+# Recorded audio (made in CI by scripts/audio, shipped in the APK, never committed)
+.audio
+public/audio
+__pycache__

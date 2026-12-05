@@ -6,13 +6,19 @@
  *
  * Call `speak` straight from a tap or click (iOS only lets a page speak during a gesture). It uses the learner's
  * speed and accent settings unless told otherwise, stops on unmount and on a route change, and never throws.
+ * Lines recorded at build time (examiner questions, the sound check) play from the app's own audio, sentence by
+ * sentence, unless the caller asks for a particular accent or gender; anything else is read by the device's voices.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
+  findRecordedPhrase,
+  getAudioManifestNow,
   getVoicesNow,
   isTtsSupported,
+  loadAudioManifest,
   loadVoices,
   pickVoice,
+  playRecordedPhrase,
   speak as speakText,
   type Accent,
   type SpeakHandle,
@@ -57,6 +63,7 @@ export function useSpeak(): UseSpeak {
   useEffect(() => {
     // Warm the voice list so the first tap can pick a voice synchronously (inside the gesture).
     if (supported) void loadVoices();
+    void loadAudioManifest(); // so the first tap finds a recorded line synchronously, inside the gesture
     return () => {
       handle.current?.cancel();
       handle.current = null;
@@ -82,20 +89,25 @@ export function useSpeak(): UseSpeak {
       }
       let mine: SpeakHandle | null = null;
       let endedAtOnce = false; // an engine that fails synchronously ends before `mine` is assigned
-      mine = speakText(text, {
-        voice,
-        lang: accentLang(accent),
-        rate: options.rate ?? rate,
-        onError: (e) => setError(e),
-        onEnd: (outcome) => {
-          if (mine === null) endedAtOnce = true;
-          else if (handle.current === mine) {
-            handle.current = null;
-            setSpeaking(false);
-          }
-          options.onEnd?.(outcome);
-        },
-      });
+      const onEnd = (outcome: SpeakOutcome) => {
+        if (mine === null) endedAtOnce = true;
+        else if (handle.current === mine) {
+          handle.current = null;
+          setSpeaking(false);
+        }
+        options.onEnd?.(outcome);
+      };
+      const recordedVoiceFits = (options.accent === undefined || options.accent === 'british') && options.gender === undefined;
+      const recorded = recordedVoiceFits ? findRecordedPhrase(getAudioManifestNow() ?? null, text) : null;
+      mine = recorded
+        ? playRecordedPhrase(recorded, { rate: options.rate ?? rate, onError: (e) => setError(e), onEnd })
+        : speakText(text, {
+            voice,
+            lang: accentLang(accent),
+            rate: options.rate ?? rate,
+            onError: (e) => setError(e),
+            onEnd,
+          });
       if (!endedAtOnce) {
         handle.current = mine;
         setSpeaking(true);

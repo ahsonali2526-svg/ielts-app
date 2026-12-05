@@ -390,6 +390,18 @@ function release(owner: Owner): void {
   if (activeOwner === owner) activeOwner = null;
 }
 
+/**
+ * For the recorded-audio players (`./recorded`): take the floor like a script session does, so any speech or other
+ * recording stops (and is told to pause), and give it back when done. One sound at a time across the whole app.
+ */
+export function claimSpeech(owner: { preempt: () => void }): void {
+  takeOver(owner);
+}
+
+export function releaseSpeech(owner: { preempt: () => void }): void {
+  release(owner);
+}
+
 /** Stop whatever this module is saying (a one-off `speak` is cancelled, a `ScriptSession` is paused). */
 export function stopSpeaking(): void {
   const owner = activeOwner;

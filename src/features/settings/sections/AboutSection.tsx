@@ -97,6 +97,10 @@ export function AboutSection({ meta, index }: { meta: SectionMeta; index: number
         <p className="flex items-center gap-1.5 text-xs text-faint">
           <Wifi aria-hidden="true" className="size-3.5" /> Works without internet once loaded. Some voices need a connection.
         </p>
+        <p className="text-xs leading-snug text-faint">
+          Recordings are voiced with Piper using free voices from the VCTK corpus, Hi-Fi TTS, LibriVox, LJ Speech and OpenSLR (CC BY 4.0, CC BY-SA 4.0,
+          CC0 and public domain).
+        </p>
       </div>
     </SettingsSection>
   );
