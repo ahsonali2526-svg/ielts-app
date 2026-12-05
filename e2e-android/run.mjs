@@ -298,28 +298,46 @@ async function main() {
       },
       screen: (n) => d.screen(n),
     };
-    try {
-      if (d.page) await dismissCelebrations(d.page);
-      await withTimeout(check.run(ctx), (check.timeout ?? 180000) * TIMEOUT_SCALE, check.id);
-    } catch (e) {
-      rec.problems.push(`Stopped: ${e.message.split('\n').slice(0, 3).join(' ')}`.slice(0, 900));
-      console.log(`   ✗ ${e.message.split('\n')[0]}`);
+    // Google Play services on the emulator image can update itself mid-run; its persistent process then dies and
+    // Android kills every app that uses its font provider, ours included. That is the test phone, not the app, so a
+    // check stopped by it is run once more and the note says why.
+    const gmsKills = () =>
+      new Set(d.android ? sh(`logcat -d | grep -E "Killing [0-9]+:${PKG}/.*depends on provider com\\.google\\.android\\.gms" || true`).split('\n').filter(Boolean) : []);
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      const killsBefore = gmsKills();
+      const problemsBefore = rec.problems.length;
       try {
-        await d.shot(`${check.id}-at-failure`);
-        const seen = `Screen at failure: ${(await bodyText(d.page)).slice(0, 400)}`;
-        rec.notes.push(seen);
-        console.log(`   · ${seen}`);
-      } catch {
-        /* the page is gone */
-      }
-      // A broken connection (app crash) is retried once, so the next check starts clean.
-      if (d.android && /closed|Target|disconnected|crash/i.test(e.message) && adb(['get-state'], { allowFail: true, timeout: 15000 }).trim() === 'device') {
+        if (d.page) await dismissCelebrations(d.page);
+        await withTimeout(check.run(ctx), (check.timeout ?? 180000) * TIMEOUT_SCALE, check.id);
+      } catch (e) {
+        rec.problems.push(`Stopped: ${e.message.split('\n').slice(0, 3).join(' ')}`.slice(0, 900));
+        console.log(`   ✗ ${e.message.split('\n')[0]}`);
         try {
-          await d.launch();
-        } catch (e2) {
-          rec.problems.push(`Reconnect failed: ${e2.message.split('\n')[0]}`);
+          await d.shot(`${check.id}-at-failure`);
+          const seen = `Screen at failure: ${(await bodyText(d.page)).slice(0, 400)}`;
+          rec.notes.push(seen);
+          console.log(`   · ${seen}`);
+        } catch {
+          /* the page is gone */
+        }
+        // A broken connection (app crash) is retried once, so the next check starts clean.
+        if (d.android && /closed|Target|disconnected|crash/i.test(e.message) && adb(['get-state'], { allowFail: true, timeout: 15000 }).trim() === 'device') {
+          try {
+            await d.launch();
+          } catch (e2) {
+            rec.problems.push(`Reconnect failed: ${e2.message.split('\n')[0]}`);
+          }
+        }
+        if (attempt === 1 && d.android && /closed|Target|disconnected/i.test(e.message) && [...gmsKills()].some((l) => !killsBefore.has(l))) {
+          const why = `Run again: during the first try Android killed the app because Google Play services restarted on the emulator (logcat: "Killing ${PKG} ... depends on provider com.google.android.gms"). The first try stopped with: ${e.message.split('\n')[0]}`;
+          rec.problems.splice(problemsBefore);
+          rec.notes.push(why.slice(0, 600));
+          console.log(`   · ${why.slice(0, 300)}`);
+          if (!d.page || d.page.isClosed()) await d.launch().catch(() => undefined);
+          continue;
         }
       }
+      break;
     }
     rec.ms = Date.now() - t0;
     if (rec.pageErrors.length) rec.problems.push(`${rec.pageErrors.length} uncaught error(s) in the app`);
