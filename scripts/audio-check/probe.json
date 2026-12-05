@@ -1,0 +1,13 @@
+[
+  {"name": "V in Lindqvist (as now)", "text": "It's L, I, N, D, Q, V, I, S, T.", "expect": "lindqvist"},
+  {"name": "V in Lindqvist, v doubled", "text": "It's L, I, N, D, Q,[[vvˈiː,]] I, S, T.", "expect": "lindqvist"},
+  {"name": "V in Lindqvist, v long", "text": "It's L, I, N, D, Q,[[vːˈiː,]] I, S, T.", "expect": "lindqvist"},
+  {"name": "V in Deverell (as now)", "text": "It's D, E, V, E, R, E, double L.", "expect": "deverell"},
+  {"name": "V in Deverell, v doubled", "text": "It's D, E,[[vvˈiː,]] E, R, E, double L.", "expect": "deverell"},
+  {"name": "V in Trevaskis (as now)", "text": "No, K, I, S. T, R, E, V, A, S, K, I, S.", "expect": "trevaskis"},
+  {"name": "V in Trevaskis, v doubled", "text": "No, K, I, S. T, R, E,[[vvˈiː,]] A, S, K, I, S.", "expect": "trevaskis"},
+  {"name": "E in Pereira (as now)", "text": "That's P, E, R, E, I, R, A.", "expect": "pereira"},
+  {"name": "E in Pereira, glottal start", "text": "That's P,[[ʔˈiː,]] R,[[ʔˈiː,]] I, R, A.", "expect": "pereira"},
+  {"name": "courtship", "text": "But it's best known as part of courtship.", "expect": "courtship"},
+  {"name": "starlings", "text": "This came from experiments in the 19 fifties using starlings kept in round cages.", "expect": "starlings"}
+]

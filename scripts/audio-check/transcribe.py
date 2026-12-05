@@ -5,6 +5,11 @@
     python3 scripts/audio-check/transcribe.py recheck --ids flagged.json --shard 0 --of 4 --model medium.en
         each flagged clip again with a larger model, and the same text voiced by two other voices
         (Piper, from scripts/audio/synth.py) -> .audio/check/recheck-0.jsonl
+    python3 scripts/audio-check/transcribe.py probe --texts scripts/audio-check/probe.json --shard 0 --of 4
+        before changing how something is written for speech: each text of probe.json ({"name", "text", "expect"})
+        voiced by every voice of shard 0, encoded like a real clip, and transcribed -> .audio/check/probe-0.jsonl
+    python3 scripts/audio-check/transcribe.py summary .audio/check/probe-*.jsonl
+        how often each probe text was heard as expected, over all voices
 
 A word that a larger model hears right in the clip was the small model's mistake. A word that is wrong in the clip
 but right in other voices is that voice's problem; wrong in every voice, it is the text (how it is written for speech).
@@ -63,6 +68,20 @@ def load_audio(source) -> "object":
     if result.returncode != 0:
         raise RuntimeError(f"ffmpeg could not decode {source if data is None else 'audio'}: {result.stderr.decode(errors='replace')[-300:]}")
     return np.frombuffer(result.stdout, dtype=np.float32).copy()
+
+
+def as_clip(wav: bytes, bitrate: int) -> bytes:
+    """WAV bytes encoded exactly as a real clip is (Ogg Opus at the plan's bitrate), so other voices are heard
+    through the same codec as the clip they are compared with."""
+    import tempfile  # noqa: PLC0415
+
+    sys.path.insert(0, str(ROOT / "scripts" / "audio"))
+    import synth  # noqa: PLC0415
+
+    with tempfile.TemporaryDirectory() as folder:
+        dest = Path(folder) / "clip.ogg"
+        synth.encode(wav, dest, bitrate)
+        return dest.read_bytes()
 
 
 class Recogniser:
@@ -147,16 +166,51 @@ def run_recheck(plan: dict, ids: List[str], shard: int, of: int, model: str, cli
                 if (clip["id"], f"voice:{voice}") in seen:
                     continue
                 wav, _rate = piper(voice, clip["text"])  # type: ignore[misc]
-                text, secs = rec(wav)
+                text, secs = rec(as_clip(wav, int(plan.get("bitrate", 24))))
                 write_line(out, {"id": clip["id"], "variant": f"voice:{voice}", "model": model, "text": text, "seconds": round(secs, 2)})
             if n % 20 == 0 or n == len(mine):
                 print(f"  {n}/{len(mine)} clips rechecked in {(time.time() - started) / 60:.1f} min", flush=True)
     print(f"Recheck shard {shard}/{of}: {len(mine)} clips with {model} in {(time.time() - started) / 60:.1f} min", flush=True)
 
 
+def run_probe(plan: dict, probes: List[dict], shard: int, of: int, model: str, out_path: Path) -> None:
+    sys.path.insert(0, str(ROOT / "scripts" / "audio"))
+    import synth  # noqa: PLC0415
+
+    voices = sorted(plan["voices"])
+    mine = [v for i, v in enumerate(sorted(voices, key=lambda v: (plan["voices"][v]["model"], v))) if i % of == shard]
+    rec = Recogniser(model)
+    piper = synth.PiperSynth(plan, keep=1)
+    started = time.time()
+    with open(out_path, "a", encoding="utf-8") as out:
+        for voice in mine:
+            for probe in probes:
+                wav, _rate = piper(voice, probe["text"])
+                text, secs = rec(as_clip(wav, int(plan.get("bitrate", 24))))
+                write_line(out, {"name": probe["name"], "voice": voice, "expect": probe["expect"], "model": model, "text": text, "seconds": round(secs, 2)})
+            print(f"  {voice} done, {(time.time() - started) / 60:.1f} min", flush=True)
+
+
+def summarise_probes(paths: List[Path]) -> str:
+    from normalise import compact, count_in  # noqa: PLC0415
+
+    rows = [json.loads(line) for p in paths for line in p.read_text(encoding="utf-8").splitlines() if line.strip()]
+    lines = []
+    by_name: Dict[str, List[dict]] = {}
+    for row in rows:
+        by_name.setdefault(row["name"], []).append(row)
+    for name, group in by_name.items():
+        good = [r for r in group if count_in(compact(r["expect"]), compact(r["text"] or "")) > 0]
+        bad = sorted(f"{r['voice']}: {r['text']}" for r in group if r not in good)
+        lines.append(f"{name}: heard as expected in {len(good)}/{len(group)} voices")
+        lines.extend(f"    {b}" for b in bad)
+    return "\n".join(lines)
+
+
 def main(argv: Optional[Iterable[str]] = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("mode", choices=["first", "recheck"])
+    parser.add_argument("mode", choices=["first", "recheck", "probe", "summary"])
+    parser.add_argument("files", nargs="*", help="summary: probe .jsonl files")
     parser.add_argument("--shard", type=int, default=0)
     parser.add_argument("--of", type=int, default=1)
     parser.add_argument("--model", default="small.en")
@@ -164,16 +218,23 @@ def main(argv: Optional[Iterable[str]] = None) -> int:
     parser.add_argument("--clips", default=str(WORK / "clips"))
     parser.add_argument("--ids", help="recheck: JSON list of clip ids")
     parser.add_argument("--voices", type=int, default=2, help="recheck: other voices per clip")
+    parser.add_argument("--texts", help="probe: JSON list of {name, text, expect}")
     parser.add_argument("--out", help="output .jsonl (appended to, so a re-run carries on)")
     args = parser.parse_args(list(argv) if argv is not None else None)
     if not 0 <= args.shard < args.of:
         parser.error("--shard must be 0 .. --of - 1")
+    if args.mode == "summary":
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        print(summarise_probes([Path(f) for f in args.files]))
+        return 0
     plan = json.loads(Path(args.plan).read_text(encoding="utf-8"))
     CHECK.mkdir(parents=True, exist_ok=True)
     out = Path(args.out or CHECK / f"{args.mode}-{args.shard}.jsonl")
     print(f"CPU cores: {os.cpu_count()}", flush=True)
     if args.mode == "first":
         run_first(plan, args.shard, args.of, args.model, Path(args.clips), out)
+    elif args.mode == "probe":
+        run_probe(plan, json.loads(Path(args.texts).read_text(encoding="utf-8")), args.shard, args.of, args.model, out)
     else:
         ids = json.loads(Path(args.ids).read_text(encoding="utf-8"))
         run_recheck(plan, ids, args.shard, args.of, args.model, Path(args.clips), out, args.voices)

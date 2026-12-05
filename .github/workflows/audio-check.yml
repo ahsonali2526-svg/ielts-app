@@ -11,6 +11,10 @@ on:
         description: 'Only write and publish the report again, from the transcripts of this earlier run (its id)'
         required: false
         default: ''
+      probe:
+        description: 'Only try the texts of this file (for example scripts/audio-check/probe.json) in every voice'
+        required: false
+        default: ''
   push:
     branches: [main]
     paths:
@@ -23,7 +27,7 @@ permissions:
   actions: read
 
 concurrency:
-  group: audio-check
+  group: audio-check-${{ github.event.inputs.probe && 'probe' || 'check' }}
   cancel-in-progress: true
 
 env:
@@ -33,7 +37,7 @@ env:
 
 jobs:
   prepare:
-    if: ${{ !github.event.inputs.report_from_run }}
+    if: ${{ !github.event.inputs.report_from_run && !github.event.inputs.probe }}
     runs-on: ubuntu-latest
     timeout-minutes: 150
     outputs:
@@ -327,3 +331,71 @@ jobs:
             --title "Recorded audio check (${checked})" \
             --notes "Automatic check of the recorded listening and examiner audio of commit ${checked}, run ${FROM_RUN}. For checking only; nothing to install here." \
             --prerelease
+
+  # Before changing how something is written for speech (scripts/audio/speakable.ts): hear each way of writing it in
+  # every voice, encoded like a real clip, and see which one the recogniser hears right most often.
+  probe:
+    if: ${{ github.event.inputs.probe }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx tsx scripts/audio/plan.ts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/audio-check/requirements.txt
+      - name: Install the recogniser, Piper and ffmpeg
+        run: |
+          python -m pip install --quiet --disable-pip-version-check -r scripts/audio-check/requirements.txt piper-tts==1.9.0
+          if ! ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libopus; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-${{ env.RECHECK_MODEL }}-v1
+      - uses: actions/cache@v4
+        with:
+          path: .audio/voices
+          key: piper-voices-${{ hashFiles('scripts/audio/voices.json') }}
+      - run: python scripts/audio/synth.py fetch
+      - name: Voice and hear each text
+        env:
+          PROBE: ${{ github.event.inputs.probe }}
+        run: python scripts/audio-check/transcribe.py probe --texts "$PROBE" --shard ${{ matrix.shard }} --of 6 --model ${{ env.RECHECK_MODEL }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-check-probe-${{ matrix.shard }}
+          path: .audio/check/probe-${{ matrix.shard }}.jsonl
+          retention-days: 7
+
+  probe-summary:
+    needs: probe
+    if: ${{ !cancelled() && github.event.inputs.probe }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet --disable-pip-version-check whisper-normalizer==1.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audio-check-probe-*
+          path: .audio/check
+          merge-multiple: true
+      - name: How often each text was heard right
+        run: |
+          python scripts/audio-check/transcribe.py summary .audio/check/probe-*.jsonl | tee summary.txt
+          { echo '```'; cat summary.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
