@@ -428,7 +428,7 @@ export const checks = [
         t.note(`After stopping: ${after.slice(after.indexOf('Question 1 of 6'), after.indexOf('Question 1 of 6') + 400)}`);
         if (ERROR_BOUNDARY.test(after)) t.fail('Error screen after recording');
         if (/cannot play the take back/i.test(after)) {
-          if (probe.bytes > 0) t.fail(`The take cannot be played back ("This browser cannot play the take back"), although the WebView's own recorder got ${probe.bytes} bytes of ${probe.mime || 'audio'} in 3 s`);
+          if (probe.bytes > 0) t.fail(`After recording, the take screen says "Listen back" and "This browser cannot play the take back": in the app the phone writes the answer down instead of recording it, so there is nothing to hear, although the WebView can record (its own recorder got ${probe.bytes} bytes of ${probe.mime || 'audio'} in 3 s)`);
           else t.note('The take cannot be played back, but the WebView\'s own recorder got no audio either, so the emulator microphone is the likely cause');
         }
       } else t.fail('No "Start recording" button');
