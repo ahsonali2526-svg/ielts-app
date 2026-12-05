@@ -227,7 +227,9 @@ async function main() {
       console.log(`   ✗ ${e.message.split('\n')[0]}`);
       try {
         await d.shot(`${check.id}-at-failure`);
-        rec.notes.push(`Screen at failure: ${(await bodyText(d.page)).slice(0, 400)}`);
+        const seen = `Screen at failure: ${(await bodyText(d.page)).slice(0, 400)}`;
+        rec.notes.push(seen);
+        console.log(`   · ${seen}`);
       } catch {
         /* the page is gone */
       }

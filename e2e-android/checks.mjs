@@ -71,11 +71,11 @@ export const checks = [
       const p = t.page;
       await tap(p, /Let's begin/);
       await p.getByPlaceholder(/For example/).fill('Tester');
-      await tap(p, /^Continue$/);
+      await onboardingNext(t, 'name');
       await tapText(p, 'Academic');
-      await tap(p, /^Continue$/);
+      await onboardingNext(t, 'test type');
       await t.shot('onboarding-target');
-      await tap(p, /^Continue$/);
+      await onboardingNext(t, 'target band');
       await tap(p, /I don't know yet/, { role: 'radio' });
       await tap(p, /Start the test/);
       await t.shot('placement-intro');
@@ -202,7 +202,7 @@ export const checks = [
         const link = await visible(p.getByRole('link', { name: new RegExp(`^${name}`) }));
         if (!link) {
           t.fail(`Practise sheet has no ${name} link`);
-          await p.keyboard.press('Escape').catch(() => undefined);
+          await p.evaluate(() => document.activeElement instanceof HTMLElement && document.activeElement.blur()).catch(() => undefined);
           continue;
         }
         await press(link);
@@ -1062,6 +1062,23 @@ export const checks = [
     },
   },
 ];
+
+/** Presses Continue on a welcome step, waiting for it to be enabled (the phone keyboard and slow frames can delay it). */
+async function onboardingNext(t, step) {
+  const p = t.page;
+  await p.evaluate(() => document.activeElement instanceof HTMLElement && document.activeElement.blur()).catch(() => undefined);
+  for (let i = 0; i < 20; i += 1) {
+    const b = await visible(p.getByRole('button', { name: /^Continue$/ }), { enabled: true });
+    if (b) {
+      await press(b, 600);
+      return;
+    }
+    if (i === 5) await fillVisible(p);
+    await sleep(1000);
+  }
+  await t.shot(`onboarding-stuck-${step}`);
+  throw new Error(`Welcome step "${step}": Continue never became available (${(await bodyText(p)).slice(0, 300)})`);
+}
 
 /** The app's own "not found" screens (route or content item), not ordinary words in an article. */
 const NOT_FOUND = /floated away|We could not find (it|that)|\b(Page|Deck|Drill|Game|Lesson|Mock test|Passage|Recording|Result|Sample|Task|Article) not found\b/;

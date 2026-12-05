@@ -192,11 +192,13 @@ jobs:
           FILES=("$OUT/report.md")
           for f in out/android-checks-shots.zip "$OUT/results.json" "$OUT/logcat.txt.gz" "$OUT/logcat-crash.txt" "$OUT/host.txt" "$OUT/host-memory.txt"; do [ -f "$f" ] && FILES+=("$f"); done
           cat "$OUT/report.md" >> "$GITHUB_STEP_SUMMARY"
+          # No --target: the tag goes on the newest commit of main. A tag on an older commit whose workflow files differ
+          # from main's needs the "workflows" permission, which this token does not have (that was the HTTP 403).
           gh release delete android-checks --yes --cleanup-tag || true
           gh release create android-checks "${FILES[@]}" \
             --title "Android checks of ${SHA7} (${RESULT})" \
             --notes-file notes.md \
-            --prerelease --target "$CHECK_SHA"
+            --prerelease
 
       # A second copy of everything (also the case when the release could not be made).
       - name: Keep the report as a run artifact
