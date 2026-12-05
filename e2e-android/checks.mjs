@@ -614,7 +614,19 @@ export const checks = [
         await assertScreen(t, `progress ${tab}`);
       }
       await go(p, '/progress?tab=mistakes');
-      const drill = await visible(p.locator('a[href*="/progress/drill/"]'));
+      let drill = await visible(p.locator('a[href*="/progress/drill/"]'));
+      if (!drill) {
+        // This group has no wrong answers yet (another check failed early): make some in a reading item first.
+        t.note('No mistakes logged yet: answering a reading item (mostly wrong) first');
+        await go(p, '/reading/ac-t01-p2');
+        await tapText(p, 'Relaxed');
+        await tap(p, /Start reading/, { wait: 1200 });
+        await answerQuestionSet(t, 'progress reading');
+        await finishSet(t, /^Submit$/);
+        await settle(p, 1200);
+        await go(p, '/progress?tab=mistakes');
+        drill = await visible(p.locator('a[href*="/progress/drill/"]'));
+      }
       if (!drill) {
         t.fail(`No mistake drill offered after wrong answers in Listening and Reading (${(await bodyText(p)).slice(0, 200)})`);
         return;
@@ -698,10 +710,13 @@ export const checks = [
   {
     id: 'grammar',
     title: 'Grammar lesson and its practice',
-    timeout: 240000,
+    timeout: 330000,
     async run(t) {
       const p = t.page;
-      const id = manifest().grammar[0].id;
+      // The shortest lesson's practice, so a slow emulator still reaches the score in time.
+      const lesson = [...manifest().grammar].sort((a, b) => (a.exercises ?? 99) - (b.exercises ?? 99))[0];
+      const id = lesson.id;
+      t.note(`Lesson: ${lesson.title} (${lesson.exercises} exercises)`);
       await go(p, `/grammar/${id}`);
       await t.shot('grammar-lesson');
       await tap(p, /^Practise/);

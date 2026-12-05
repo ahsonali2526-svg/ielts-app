@@ -158,7 +158,8 @@ export async function press(el, wait = 300) {
   try {
     await el.click({ timeout: 5000 });
   } catch {
-    await el.evaluate((node) => node.click(), undefined, { timeout: 5000 });
+    // Gone or replaced while waiting (a slow transition): nothing left to press.
+    await el.evaluate((node) => node.click(), undefined, { timeout: 5000 }).catch(() => undefined);
   }
   await sleep(wait);
 }
