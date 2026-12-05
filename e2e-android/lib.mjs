@@ -158,7 +158,7 @@ export async function press(el, wait = 300) {
   try {
     await el.click({ timeout: 5000 });
   } catch {
-    await el.evaluate((node) => node.click());
+    await el.evaluate((node) => node.click(), undefined, { timeout: 5000 });
   }
   await sleep(wait);
 }
@@ -305,7 +305,7 @@ export async function answerPickers(page, max = 12) {
     const slot = await visible(page.getByRole('button', { name: /no answer yet/i }), { enabled: true });
     if (!slot) break;
     await slot.scrollIntoViewIfNeeded().catch(() => undefined);
-    await slot.click({ timeout: 5000 }).catch(() => slot.evaluate((el) => el.click()));
+    await slot.click({ timeout: 5000 }).catch(() => slot.evaluate((el) => el.click(), undefined, { timeout: 5000 }).catch(() => undefined));
     await sleep(350);
     // A different option for each slot: in matching, picking one already used moves it from the other slot.
     const options = page.getByRole('option');
@@ -319,7 +319,7 @@ export async function answerPickers(page, max = 12) {
       await page.keyboard.press('Escape').catch(() => undefined);
       break;
     }
-    await option.click({ timeout: 5000 }).catch(() => option.evaluate((el) => el.click()));
+    await option.click({ timeout: 5000 }).catch(() => option.evaluate((el) => el.click(), undefined, { timeout: 5000 }).catch(() => undefined));
     await sleep(350);
     n += 1;
   }
@@ -330,8 +330,9 @@ export async function answerPickers(page, max = 12) {
  * Runs a one-question-at-a-time exercise (ExerciseRunner, placement parts, games with Check buttons): answer, Check,
  * Continue, until `stop` matches the screen or nothing can be pressed.
  */
-export async function exerciseLoop(page, { stop, max = 40, advance = /^(Check|Check answers?|Submit|Continue|Next|Next question|Finish|See (my )?results?|Done|Save and continue|Got it)\b/i } = {}) {
+export async function exerciseLoop(page, { stop, max = 40, advance = /^(Check|Check answers?|Submit|Continue|Next|Next question|Finish|See (my )?results?|Done|Save and continue|Got it|Let's go)\b/i } = {}) {
   const log = [];
+  let idle = 0;
   for (let i = 0; i < max; i += 1) {
     await dismissCelebrations(page);
     const t = await bodyText(page);
@@ -344,16 +345,30 @@ export async function exerciseLoop(page, { stop, max = 40, advance = /^(Check|Ch
     await sleep(150);
     const b = await visible(page.getByRole('button', { name: advance }), { enabled: true });
     if (b) {
+      idle = 0;
       log.push((await b.innerText().catch(() => '?')).trim().split('\n')[0]);
-      await b.click({ timeout: 5000 }).catch(() => b.evaluate((el) => el.click()));
+      await b.click({ timeout: 5000 }).catch(() => b.evaluate((el) => el.click(), undefined, { timeout: 5000 }).catch(() => undefined));
       await sleep(450);
       continue;
     }
     const skip = await visible(page.getByRole('button', { name: /^Skip$/ }), { enabled: true });
     if (skip) {
+      idle = 0;
       log.push('Skip');
-      await skip.click().catch(() => skip.evaluate((el) => el.click()));
+      await skip.click({ timeout: 5000 }).catch(() => skip.evaluate((el) => el.click(), undefined, { timeout: 5000 }).catch(() => undefined));
       await sleep(400);
+      continue;
+    }
+    // A countdown ("3, 2, 1, Tap to skip") or a slow transition: tap through it, or wait a moment and look again.
+    const countdown = await visible(page.getByText(/^Tap to skip$/));
+    if (countdown) {
+      await countdown.click({ timeout: 3000 }).catch(() => undefined);
+      await sleep(800);
+      continue;
+    }
+    idle += 1;
+    if (idle <= 3) {
+      await sleep(1200);
       continue;
     }
     log.push('nothing to press');

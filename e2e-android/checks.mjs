@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  ERROR_BOUNDARY, PKG, adb, press, answerPickers, bodyText, exerciseLoop, fillVisible, go, has, installSoundSpy, readSoundSpy,
+  ERROR_BOUNDARY, PKG, adb, press, dismissCelebrations, answerPickers, bodyText, exerciseLoop, fillVisible, go, has, installSoundSpy, readSoundSpy,
   repoPath, screencap, settle, sh, sleep, tap, tapText, uiDump, uiFind, uiTap, visible, waitText,
 } from './lib.mjs';
 
@@ -394,6 +394,7 @@ export const checks = [
         const during = await bodyText(p);
         t.note(`While recording: ${during.match(/\d:\d\d[^|]{0,80}/)?.[0] ?? ''}`);
         if (/microphone (is )?(blocked|not allowed|denied)|permission/i.test(during)) t.fail('Recording was refused: microphone permission problem');
+        if (/No microphone found/i.test(during)) t.fail('The app says "No microphone found" when recording starts');
         await sleep(6000);
         const stop = await visible(p.getByRole('button', { name: /Stop|I have finished|Finish/i }), { enabled: true });
         if (stop) {
@@ -436,14 +437,15 @@ export const checks = [
       if (/No English voice found/i.test(await bodyText(p))) t.fail('Mock Listening shows "No English voice found"');
       await fillVisible(p);
       await tap(p, /Leave the test/);
-      const leave = await visible(p.getByRole('button', { name: /^Leave/ }), { enabled: true });
+      const leave = await dialogButton(p, /^Leave$/);
       if (leave) await press(leave);
+      else t.fail('No "Leave" button in the leave-the-test question');
       await settle(p);
       await t.shot('mock-left');
 
       // Reading only: three passages, then Finish Reading.
       await go(p, '/mock/academic-1?scope=reading');
-      await tap(p, /Start Reading|Start/, { wait: 1500 });
+      await startSection(t, 'Reading');
       for (let part = 1; part <= 3; part += 1) {
         const tab = await visible(p.getByRole('radio', { name: new RegExp(`^Part ${part}$`) }));
         if (tab) {
@@ -470,7 +472,7 @@ export const checks = [
 
       // Writing only: both tasks, then mark yourself.
       await go(p, '/mock/academic-1?scope=writing');
-      await tap(p, /Start Writing|Start/, { wait: 1500 });
+      await startSection(t, 'Writing');
       for (let task = 1; task <= 2; task += 1) {
         const tab = await visible(p.getByRole('radio', { name: new RegExp(`Task ${task}`) }));
         if (tab) {
@@ -518,12 +520,27 @@ export const checks = [
         t.fail(`No mistake drill offered after wrong answers in Listening and Reading (${(await bodyText(p)).slice(0, 200)})`);
         return;
       }
-      await press(drill);
-      await settle(p);
+      // Some drills need the full passage ("These mistakes need the full set"); find one that can start here.
+      const hrefs = await p.locator('a[href*="/progress/drill/"]').evaluateAll((els) => [...new Set(els.map((e) => e.getAttribute('href')))]);
+      let start = null;
+      for (const href of hrefs.slice(0, 6)) {
+        await go(p, href.replace(/^#/, ''));
+        start = await visible(p.getByRole('button', { name: /^Start the drill/ }), { enabled: true });
+        if (start) break;
+        t.note(`${href}: ${(await bodyText(p)).match(/These mistakes need the full set|Nothing left to drill here/)?.[0] ?? 'no Start button'}`);
+      }
       await t.shot('mistake-drill');
-      const log = await exerciseLoop(p, { stop: /You scored|Drill complete|All done|Well done|Round complete|right|correct out of|\d+ of \d+ right/i, max: 40 });
+      if (!start) {
+        t.note('No drill could start here (all mistakes need the full set); the drill screen itself was checked');
+        await assertScreen(t, 'mistake drill');
+        return;
+      }
+      await press(start, 1200);
+      const DRILL_END = /Practise again|Every mistake cleared|Nicely done|Good practice|Still open|Back to the mistake log/;
+      const log = await exerciseLoop(p, { stop: DRILL_END, max: 100 });
       t.note(`Drill: ${log.join(', ')}`);
       await t.shot('mistake-drill-end');
+      if (!DRILL_END.test(await bodyText(p))) t.fail('The mistake drill did not reach its result screen');
       await assertScreen(t, 'mistake drill');
     },
   },
@@ -544,7 +561,7 @@ export const checks = [
         const text = await bodyText(p);
         if (!text) t.fail(`${href}: blank`);
         else if (ERROR_BOUNDARY.test(text)) t.fail(`${href}: error screen`);
-        else if (/Page not found|can't find that page|cannot find/i.test(text)) t.fail(`${href}: not found`);
+        else if (NOT_FOUND.test(text)) t.fail(`${href}: not found`);
       }
     },
   },
@@ -589,7 +606,7 @@ export const checks = [
       await go(p, `/grammar/${id}`);
       await t.shot('grammar-lesson');
       await tap(p, /^Practise/);
-      const log = await exerciseLoop(p, { stop: /You scored|Lesson complete|Practice complete|Your score|out of \d+|\d+ of \d+ (right|correct)/i, max: 70 });
+      const log = await exerciseLoop(p, { stop: /Practise again|Lesson complete|Practice complete/i, max: 120 });
       t.note(`Practice: ${log.length} steps, ended with ${log.slice(-3).join(', ')}`);
       await t.shot('grammar-end');
       if (!log.includes('stop')) t.fail(`Grammar practice did not reach a score (${(await bodyText(p)).slice(0, 200)})`);
@@ -605,12 +622,15 @@ export const checks = [
       await t.shot('games');
       await go(p, '/games/daily-challenge');
       if (await has(p, /^Start|Play|Begin/)) await tap(p, /^(Start|Play|Begin)/);
-      const log = await exerciseLoop(p, { stop: /You scored|Challenge complete|Come back tomorrow|out of 10|\d+ of 10|\d+\/10/i, max: 30 });
+      const log = await exerciseLoop(p, { stop: /Play again|You scored|Challenge complete|Come back tomorrow/i, max: 40 });
       t.note(`Daily challenge: ${log.join(', ')}`);
       await t.shot('daily-challenge-end');
       if (!log.includes('stop')) t.fail('The daily challenge did not reach a score');
       await go(p, '/games/word-match');
       await tap(p, /^Start$/, { wait: 1000 });
+      const skip = await visible(p.getByText(/^Tap to skip$/));
+      if (skip) await skip.click({ timeout: 3000 }).catch(() => undefined);
+      await sleep(3000);
       const cards = p.locator('main button:not([disabled])');
       const n = await cards.count();
       for (let i = 0; i < Math.min(n, 6); i += 1) await cards.nth(i).click({ timeout: 3000 }).catch(() => undefined);
@@ -720,8 +740,7 @@ export const checks = [
       const theme = () => t.page.evaluate(() => ({ cls: document.documentElement.className, data: document.documentElement.dataset.theme ?? '', bg: getComputedStyle(document.body).backgroundColor, scheme: matchMedia('(prefers-color-scheme: dark)').matches }));
       const isDark = (th) => /dark/.test(th.cls) || th.data === 'dark' || (() => { const m = th.bg.match(/\d+/g); return m ? (Number(m[0]) + Number(m[1]) + Number(m[2])) / 3 < 90 : false; })();
       await go(p, '/settings?section=appearance');
-      await tapText(p, 'Dark');
-      await sleep(800);
+      await chooseTheme(p, 'dark');
       const dark = await theme();
       await go(p, '/');
       await t.shot('dark-home');
@@ -731,7 +750,7 @@ export const checks = [
       if (!isDark(dark)) t.fail('Choosing Dark did not make the app dark');
       // Auto follows the phone.
       await go(p, '/settings?section=appearance');
-      await tapText(p, 'Auto');
+      await chooseTheme(p, 'system');
       if (t.d.android) {
         sh('cmd uimode night yes');
         await sleep(2500);
@@ -745,7 +764,7 @@ export const checks = [
         await sleep(2000);
       }
       await go(t.page, '/settings?section=appearance');
-      await tapText(t.page, 'Light');
+      await chooseTheme(t.page, 'light');
     },
   },
   {
@@ -758,35 +777,21 @@ export const checks = [
       sh(`pm grant ${PKG} android.permission.POST_NOTIFICATIONS`);
       await go(p, '/settings?section=reminders');
       await t.shot('reminders-before');
-      const sw = p.locator('[role=switch]');
-      const rows = await p.evaluate(() => [...document.querySelectorAll('[role=switch]')].map((el) => {
-        let n = el;
-        for (let i = 0; i < 6 && n; i += 1) n = n.parentElement;
-        return `${el.getAttribute('aria-checked')} ${(n?.textContent ?? '').replace(/\s+/g, ' ').slice(0, 80)}`;
-      }));
-      t.note(`Switches: ${rows.join(' | ')}`);
-      const daily = p.locator('[role=switch]').filter({ has: p.locator('xpath=.') });
-      void daily;
-      const idx = rows.findIndex((r) => /Daily reminder/.test(r));
-      const target = idx >= 0 ? sw.nth(idx) : null;
+      const target = await switchFor(p, 'Daily reminder');
       if (!target) {
-        t.fail('No Daily reminder switch');
+        t.fail(`No Daily reminder switch (${(await bodyText(p)).slice(0, 300)})`);
         return;
       }
       if ((await target.getAttribute('aria-checked')) !== 'true') {
-        await press(target);
-        await sleep(2500);
+        await press(target, 2500);
       }
       await t.screen('reminders-after-switch-phone');
       await t.shot('reminders-on');
       const checked = await target.getAttribute('aria-checked');
-      if (checked !== 'true') t.fail(`Daily reminder switch is still off after tapping it (${(await bodyText(p)).match(/Daily reminder[^|]{0,120}/)?.[0] ?? ''})`);
+      if (checked !== 'true') t.fail(`Daily reminder switch is still off after tapping it (${(await bodyText(p)).match(/Daily reminder[^|]{0,160}/)?.[0] ?? ''})`);
       // Streak saver as well, so two kinds are scheduled.
-      const sIdx = rows.findIndex((r) => /Streak saver/.test(r));
-      if (sIdx >= 0 && (await sw.nth(sIdx).getAttribute('aria-checked')) !== 'true') {
-        await press(sw.nth(sIdx));
-        await sleep(1500);
-      }
+      const streak = await switchFor(p, 'Streak saver');
+      if (streak && (await streak.getAttribute('aria-checked')) !== 'true') await press(streak, 1500);
       await sleep(2000);
       const alarms = sh(`dumpsys alarm | grep -B1 -A4 ${PKG}`);
       const count = (alarms.match(new RegExp(PKG, 'g')) ?? []).length;
@@ -979,9 +984,10 @@ export const checks = [
         const text = await bodyText(p);
         const main = await p.evaluate(() => (document.querySelector('main')?.innerText ?? document.body.innerText).trim().length).catch(() => 0);
         if (!text || main < 20) t.fail(`${route}: blank or nearly blank screen`);
-        else if (ERROR_BOUNDARY.test(text)) t.fail(`${route}: error screen (${text.match(ERROR_BOUNDARY)?.[0]})`);
+        // /kit is the design gallery: it shows error and not-found states as specimens, so only real errors count there.
+        else if (route !== '/kit' && ERROR_BOUNDARY.test(text)) t.fail(`${route}: error screen (${text.match(ERROR_BOUNDARY)?.[0]})`);
         else if (route !== '/this-route-does-not-exist' && /Coming soon/.test(text) && /being built/.test(text)) t.fail(`${route}: placeholder screen`);
-        else if (route !== '/this-route-does-not-exist' && /Page not found|can't find that page/i.test(text)) t.fail(`${route}: not found screen`);
+        else if (route !== '/kit' && !/does-not-exist/.test(route) && NOT_FOUND.test(text)) t.fail(`${route}: not found screen`);
         if (t.d.current.pageErrors.length > errorsBefore) t.fail(`${route}: uncaught error ${t.d.current.pageErrors.at(-1)}`);
       }
     },
@@ -1057,6 +1063,55 @@ export const checks = [
   },
 ];
 
+/** The app's own "not found" screens (route or content item), not ordinary words in an article. */
+const NOT_FOUND = /floated away|We could not find (it|that)|\b(Page|Deck|Drill|Game|Lesson|Mock test|Passage|Recording|Result|Sample|Task|Article) not found\b/;
+
+/** Gets past the "saved sitting" choice and the section intro: presses Start buttons until the section's own screen shows. */
+async function startSection(t, name) {
+  const p = t.page;
+  for (let i = 0; i < 4; i += 1) {
+    const exact = await visible(p.getByRole('button', { name: new RegExp(`^Start ${name}\\b`, 'i') }), { enabled: true });
+    const instead = await visible(p.getByRole('button', { name: /^Start .* instead/i }), { enabled: true });
+    const b = instead || exact;
+    if (!b) return;
+    await press(b, 1500);
+    await settle(p, 800);
+  }
+  t.fail(`The ${name} section did not start after pressing Start`);
+}
+
+/** A button inside the open dialog (confirmations), never one behind it. */
+async function dialogButton(p, name) {
+  return visible(p.locator('[role=dialog], [role=alertdialog]').getByRole('button', { name }), { enabled: true });
+}
+
+/** Picks a theme in Settings > Appearance by its radio value (system, light or dark). */
+async function chooseTheme(p, value) {
+  const ok = await p.evaluate((v) => {
+    const input = document.querySelector(`input[type=radio][value="${v}"]`);
+    if (!input) return false;
+    (input.closest('label') ?? input).click();
+    return true;
+  }, value);
+  if (!ok) throw new Error(`No ${value} theme option`);
+  await sleep(900);
+}
+
+/** The switch in the settings row titled `title`. */
+async function switchFor(p, title) {
+  const tag = `c9-${title.replace(/\W+/g, '-').toLowerCase()}`;
+  const found = await p.evaluate(({ title, tag }) => {
+    const leaf = [...document.querySelectorAll('main *')].find((e) => e.children.length === 0 && e.textContent?.trim() === title);
+    let n = leaf;
+    while (n && !n.querySelector('[role=switch]')) n = n.parentElement;
+    const sw = n?.querySelector('[role=switch]');
+    if (!sw) return false;
+    sw.setAttribute('data-c9-check', tag);
+    return true;
+  }, { title, tag });
+  return found ? p.locator(`[data-c9-check="${tag}"]`) : null;
+}
+
 /** Every route in the router, with real ids from the content manifest. */
 function allRoutes() {
   const m = manifest();
@@ -1118,13 +1173,15 @@ async function finishSet(t, name) {
   const p = t.page;
   await tap(p, name);
   await sleep(400);
-  for (const c of [/^Finish now$/, /^Submit( anyway| now)?$/, /^Finish$/, /^Yes/]) {
-    if (await has(p, c)) {
-      await tap(p, c);
+  for (const c of [/^Finish now$/, /^Submit( anyway| now)?$/, /^Finish/, /^Yes/, /^End/]) {
+    const b = await dialogButton(p, c);
+    if (b) {
+      await press(b, 500);
       break;
     }
   }
   await settle(p);
+  await dismissCelebrations(p);
 }
 
 export { answerQuestionSet, finishSet, assertScreen, ESSAY, manifest, adb, screencap, uiDump, uiFind, uiTap, go };

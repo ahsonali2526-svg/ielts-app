@@ -125,8 +125,14 @@ class Driver {
     try {
       await this.page.screenshot({ path: full, timeout: 20000 });
     } catch (e) {
-      if (!this.android) throw e;
-      screencap(full);
+      if (this.android) screencap(full);
+      else {
+        const ok = await this.page.screenshot({ path: full, timeout: 15000, animations: 'disabled', caret: 'initial' }).then(() => true, () => false);
+        if (!ok) {
+          this.current?.notes.push(`Screenshot "${name}" timed out (${String(e.message ?? e).split('\n')[0]})`);
+          return base;
+        }
+      }
     }
     this.current?.shots.push(base);
     return base;
@@ -195,7 +201,11 @@ async function main() {
         rec.problems.push(m);
         console.log(`   ✗ ${m}`);
       },
-      shot: (n) => d.shot(n),
+      // Celebration pop-ups (badges, levels) cover results; close them first so the screenshot shows the screen.
+      shot: async (n) => {
+        if (d.page) await dismissCelebrations(d.page);
+        return d.shot(n);
+      },
       screen: (n) => d.screen(n),
     };
     try {
