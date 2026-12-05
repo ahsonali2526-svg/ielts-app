@@ -387,6 +387,27 @@ export const checks = [
         const spy2 = await readSoundSpy(p);
         if (!(spy2.start > 0 || spy2.mediaPlaying > 0)) t.fail('The examiner did not read the question aloud (no speech started)');
       }
+      // The WebView's own recorder, with nothing of the app's around it: tells an emulator without microphone sound
+      // apart from an app problem when the take cannot be played back.
+      const probe = await p
+        .evaluate(async () => {
+          const out = { bytes: 0, chunks: 0, mime: '', error: '' };
+          try {
+            const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            const types = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus'];
+            const mimeType = types.find((m) => window.MediaRecorder?.isTypeSupported?.(m)) || '';
+            const rec = new MediaRecorder(stream, mimeType ? { mimeType } : {});
+            out.mime = rec.mimeType || mimeType;
+            rec.ondataavailable = (e) => { if (e.data && e.data.size) { out.chunks += 1; out.bytes += e.data.size; } };
+            await new Promise((resolve) => { rec.onstop = resolve; rec.start(500); setTimeout(() => rec.stop(), 3000); });
+            stream.getTracks().forEach((tr) => tr.stop());
+          } catch (e) {
+            out.error = String(e);
+          }
+          return out;
+        }, undefined, { timeout: 20000 })
+        .catch((e) => ({ bytes: 0, chunks: 0, mime: '', error: `probe failed: ${e.message}` }));
+      t.note(`WebView recorder on its own (3 s): ${JSON.stringify(probe)}`);
       if (await has(p, /Start recording/)) {
         await tap(p, /Start recording/, { wait: 1500 });
         await t.shot('speaking-recording');
@@ -405,6 +426,10 @@ export const checks = [
         await t.shot('speaking-after-recording');
         t.note(`After stopping: ${after.slice(after.indexOf('Question 1 of 6'), after.indexOf('Question 1 of 6') + 400)}`);
         if (ERROR_BOUNDARY.test(after)) t.fail('Error screen after recording');
+        if (/cannot play the take back/i.test(after)) {
+          if (probe.bytes > 0) t.fail(`The take cannot be played back ("This browser cannot play the take back"), although the WebView's own recorder got ${probe.bytes} bytes of ${probe.mime || 'audio'} in 3 s`);
+          else t.note('The take cannot be played back, but the WebView\'s own recorder got no audio either, so the emulator microphone is the likely cause');
+        }
       } else t.fail('No "Start recording" button');
       // The no-microphone route.
       await go(p, '/speaking/part1/p1-work');
