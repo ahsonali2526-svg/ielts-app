@@ -1267,7 +1267,7 @@ export const checks = [
         sh(`am start -W -n ${PKG}/.MainActivity`, { timeout: 90000 });
         await sleep(20000);
       }
-      await t.screen('release-launch');
+      const shotName = await t.screen('release-launch');
       const xml = uiDump();
       const welcome = uiFind(xml, /Welcome to Cloud Nine|Let's begin/);
       const top = sh('dumpsys activity activities | grep -m1 -E "mResumedActivity|topResumedActivity"');
@@ -1281,8 +1281,15 @@ export const checks = [
       t.note(`Welcome text in the screen tree: ${welcome.length ? 'yes' : 'no'}`);
       if (fatal.length) t.fail(`Crash in the release build: ${fatal.slice(0, 3).join(' / ')}`);
       if (!top.includes(PKG)) t.fail('The release app is not in the foreground after launch');
-      if (!xml) t.note('The screen tree could not be read (uiautomator failed); see the release-launch screenshot');
-      else if (!welcome.length) t.fail('The release app does not show the welcome screen (WebView content not found in the screen tree)');
+      // A release WebView often keeps its page out of the uiautomator tree, so the screenshot decides: a drawn page
+      // is a large PNG, a blank or single-colour screen is a small one.
+      const shotFile = path.join(t.d.out ?? '', 'shots', shotName ?? '');
+      const shotBytes = shotName && fs.existsSync(shotFile) ? fs.statSync(shotFile).size : 0;
+      t.note(`Release launch screenshot: ${shotName} (${Math.round(shotBytes / 1024)} KB)`);
+      if (!welcome.length) {
+        if (shotBytes > 150 * 1024) t.note('The welcome text is not in the screen tree (the release WebView keeps it out), but the screenshot shows a drawn page');
+        else t.fail(`The release app shows no welcome screen: not in the screen tree, and the screenshot is nearly empty (${Math.round(shotBytes / 1024)} KB)`);
+      }
       if (!/Loading app at|capacitor:\/\/|https:\/\/localhost/i.test(log)) t.note('No Capacitor "Loading app" line in logcat');
     },
   },

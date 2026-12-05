@@ -41,6 +41,7 @@ class Driver {
     this.mode = MODE;
     this.android = MODE === 'android';
     this.page = null;
+    this.out = OUT;
     this.shotIndex = 0;
     this.current = null; // the running check's record
     this.facts = {}; // environment facts for the report
