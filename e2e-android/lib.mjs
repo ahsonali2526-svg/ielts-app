@@ -326,6 +326,25 @@ export async function answerPickers(page, max = 12) {
   return n;
 }
 
+/** "Match the pairs" boards: taps each unpaired left card, then an unpaired right card. */
+export async function answerMatchPairs(page) {
+  const board = page.getByRole('group', { name: 'Match the pairs' });
+  if (!(await board.count().catch(() => 0))) return 0;
+  let n = 0;
+  for (let i = 0; i < 10; i += 1) {
+    const left = await visible(board.getByRole('group', { name: 'Left column' }).getByRole('button', { pressed: false }), { enabled: true });
+    if (!left) break;
+    await left.click({ timeout: 5000 }).catch(() => left.evaluate((el) => el.click(), undefined, { timeout: 5000 }).catch(() => undefined));
+    await sleep(300);
+    const right = await visible(board.getByRole('group', { name: 'Right column' }).getByRole('button', { pressed: false }), { enabled: true });
+    if (!right) break;
+    await right.click({ timeout: 5000 }).catch(() => right.evaluate((el) => el.click(), undefined, { timeout: 5000 }).catch(() => undefined));
+    await sleep(400);
+    n += 1;
+  }
+  return n;
+}
+
 /**
  * Runs a one-question-at-a-time exercise (ExerciseRunner, placement parts, games with Check buttons): answer, Check,
  * Continue, until `stop` matches the screen or nothing can be pressed.
@@ -342,6 +361,7 @@ export async function exerciseLoop(page, { stop, max = 40, advance = /^(Check|Ch
     }
     await fillVisible(page);
     await answerPickers(page, 4);
+    await answerMatchPairs(page);
     await sleep(150);
     const b = await visible(page.getByRole('button', { name: advance }), { enabled: true });
     if (b) {

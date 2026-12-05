@@ -244,6 +244,20 @@ async function main() {
       console.log('   (the app was not running: relaunching it before this check)');
       await d.launch().catch((e) => rec.notes.push(`Relaunch before the check failed: ${e.message.split('\n')[0]}`));
     }
+    // Checks after the welcome setup need a learner: if onboarding failed earlier in this group, write one so its
+    // failure is reported once and does not cascade into every later check.
+    if (!fatal && !['device', 'first-launch', 'onboarding', 'release-apk', 'reset'].includes(check.id) && d.page) {
+      const onboarded = await d.page.evaluate(() => /"onboarded":true/.test(localStorage.getItem('c9.profile') || '')).catch(() => true);
+      if (!onboarded) {
+        console.log('   (no learner has finished the welcome setup: writing one before this check)');
+        try {
+          await seedLearner(d);
+          rec.notes.push('The welcome setup had not been finished, so a learner was written to the app storage first');
+        } catch (e) {
+          rec.notes.push(`Writing a learner first failed: ${e.message.split('\n')[0]}`);
+        }
+      }
+    }
     d.current = rec;
     const t0 = Date.now();
     console.log(`\n▶ ${check.id}: ${check.title}`);

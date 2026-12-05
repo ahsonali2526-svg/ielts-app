@@ -273,7 +273,11 @@ export const checks = [
       await t.shot('audio-diagnostics');
       await go(p, '/settings?section=sound');
       await installSoundSpy(p);
-      const test = await visible(p.getByRole('button', { name: /Test the voice/ }), { enabled: true });
+      let test = null;
+      for (let i = 0; i < 10 && !test; i += 1) {
+        test = await visible(p.getByRole('button', { name: /Test the voice/ }), { enabled: true });
+        if (!test) await sleep(1000);
+      }
       if (test) {
         await press(test);
         await sleep(6000);
@@ -281,7 +285,10 @@ export const checks = [
         t.note(`Settings "Test the voice": ${JSON.stringify(spy)}`);
         await t.shot('settings-test-voice');
         if (!(spy.start > 0 || spy.mediaPlaying > 0)) t.fail('Settings "Test the voice" did not start any speech or audio');
-      } else t.fail('Settings has no "Test the voice" button');
+      } else {
+        await t.shot('settings-sound-no-test-button');
+        t.fail(`Settings has no "Test the voice" button (${await p.evaluate(() => location.hash)}: ${(await bodyText(p)).slice(0, 200)})`);
+      }
     },
   },
   {
@@ -819,6 +826,10 @@ export const checks = [
     async run(t) {
       const p = t.page;
       sh(`pm grant ${PKG} android.permission.POST_NOTIFICATIONS`);
+      // Baseline: what Android already holds for the app before any reminder is turned on.
+      const baseline = pendingAlarms();
+      t.note(`Pending alarms before reminders were turned on: ${baseline.length}`);
+      t.d.facts['Alarms before reminders (dumpsys alarm)'] = alarmDetail() || '(none)';
       await go(p, '/settings?section=reminders');
       await t.shot('reminders-before');
       const target = await switchFor(p, 'Daily reminder');
@@ -1066,6 +1077,9 @@ export const checks = [
         // Only pending alarms count: dumpsys also keeps past statistics that name the app.
         const pending = pendingAlarms();
         t.note(`Pending alarms after reset: ${pending.length}${pending.length ? ` (${pending.slice(0, 3).join(' / ')})` : ''}`);
+        t.d.facts['Alarms after reset (dumpsys alarm)'] = alarmDetail() || '(none)';
+        // Everything else dumpsys alarm says about the app (statistics, wakeup history), for comparison.
+        t.d.facts['All dumpsys alarm lines naming the app after reset'] = sh(`dumpsys alarm | grep ${PKG} | head -40`).trim() || '(none)';
         if (pending.length) t.fail(`${pending.length} alarms are still scheduled after reset`);
       }
     },
@@ -1135,6 +1149,11 @@ async function onboardingNext(t, step) {
 }
 
 /** The welcome setup's "Step N of 8" number, or 0 when it is not showing. */
+/** Every dumpsys alarm line about the app with the lines after it (tag, type, operation/intent). */
+function alarmDetail() {
+  return sh(`dumpsys alarm | grep -A5 -E "Alarm\\{[^}]*${PKG}"`).trim().slice(0, 6000);
+}
+
 /** The app's pending alarms in dumpsys alarm (not the past statistics). */
 function pendingAlarms() {
   return sh(`dumpsys alarm | grep -E "Alarm\\{[^}]*${PKG}"`).split('\n').map((l) => l.trim()).filter(Boolean);
