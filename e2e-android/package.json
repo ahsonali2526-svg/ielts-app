@@ -1,0 +1,12 @@
+{
+  "name": "cloud-nine-android-checks",
+  "private": true,
+  "type": "module",
+  "description": "Drives the real Android app on an emulator (see .github/workflows/android-checks.yml).",
+  "scripts": {
+    "checks": "node run.mjs --mode android"
+  },
+  "dependencies": {
+    "playwright-core": "1.63.0"
+  }
+}

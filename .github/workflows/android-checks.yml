@@ -1,0 +1,184 @@
+name: Android checks
+
+# Runs the real Android app on an Android emulator and goes through every screen and feature: onboarding and the
+# placement test, each skill, the phone's voices, the microphone, mock tests, progress, settings (reminders, backup,
+# restore, reset), restart, back button, dark mode, offline and every route. A debug build of the same commit is driven
+# with Playwright through the WebView's debugging socket; the release APK from the "android-test" release gets a clean
+# install and launch check.
+#
+# The report and the screenshots go on the "android-checks" pre-release (recreated each run), so they can be read
+# without downloading Actions artifacts. Free: GitHub-hosted runners on a public repo, open-source tools only.
+on:
+  workflow_run:
+    workflows: ["Android APK"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Commit to check (empty for the newest on main)
+        required: false
+        default: ''
+      only:
+        description: Run only these checks (comma-separated ids, empty for all)
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-checks
+  cancel-in-progress: true
+
+env:
+  API_LEVEL: 34
+  TARGET: google_apis_playstore
+  ARCH: x86_64
+  PROFILE: pixel_5
+
+jobs:
+  checks:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CHECK_SHA: ${{ github.event.workflow_run.head_sha || inputs.ref || github.sha }}
+      OUT: out/android-checks
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.CHECK_SHA }}
+
+      - name: Resolve the commit
+        run: |
+          SHA=$(git rev-parse HEAD)
+          echo "CHECK_SHA=$SHA" >> "$GITHUB_ENV"
+          echo "SHA7=${SHA::7}" >> "$GITHUB_ENV"
+          git log -1 --format='Checking %h: %s'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build the web app
+        run: npm run build
+
+      - name: Copy the web app into the Android project
+        run: npx cap sync android
+
+      # A debuggable build: Capacitor turns on WebView debugging for it, which the checks need. Release builds are
+      # never changed by this workflow.
+      - name: Build the debug APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          build() { ./gradlew assembleDebug --no-daemon; }
+          build || (echo 'Retrying once after a download error'; sleep 60; build)
+          ls -l app/build/outputs/apk/debug/
+          echo "DEBUG_APK=$PWD/app/build/outputs/apk/debug/app-debug.apk" >> "$GITHUB_ENV"
+
+      - name: Download the release APK of this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p release-apk
+          if gh release download android-test --pattern "cloud-nine-ielts-${SHA7}.apk" --dir release-apk; then
+            echo "RELEASE_APK=$PWD/release-apk/cloud-nine-ielts-${SHA7}.apk" >> "$GITHUB_ENV"
+            ls -l release-apk
+          else
+            echo "No release APK for ${SHA7} on android-test; the release smoke check will be skipped."
+          fi
+
+      - name: Install the check tools
+        working-directory: e2e-android
+        run: npm ci --no-audit --no-fund
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Keep the emulator image and snapshot between runs
+        uses: actions/cache@v4
+        id: avd-cache
+        with:
+          path: |
+            ~/.android/avd/*
+            ~/.android/adb*
+          key: avd-${{ env.API_LEVEL }}-${{ env.TARGET }}-${{ env.ARCH }}-${{ env.PROFILE }}-v1
+
+      - name: Make the emulator snapshot
+        if: steps.avd-cache.outputs.cache-hit != 'true'
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ env.API_LEVEL }}
+          target: ${{ env.TARGET }}
+          arch: ${{ env.ARCH }}
+          profile: ${{ env.PROFILE }}
+          ram-size: 4096M
+          disk-size: 6000M
+          force-avd-creation: false
+          emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none -camera-front none
+          disable-animations: false
+          emulator-boot-timeout: 900
+          script: echo "Made the emulator snapshot."
+
+      - name: Run the checks on the emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ env.API_LEVEL }}
+          target: ${{ env.TARGET }}
+          arch: ${{ env.ARCH }}
+          profile: ${{ env.PROFILE }}
+          ram-size: 4096M
+          disk-size: 6000M
+          force-avd-creation: false
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none -camera-front none
+          disable-animations: true
+          emulator-boot-timeout: 900
+          script: bash e2e-android/emulator.sh
+        env:
+          ONLY: ${{ inputs.only }}
+
+      - name: Publish the report and screenshots
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$OUT"
+          [ -f "$OUT/report.md" ] || echo "# Android checks did not produce a report" > "$OUT/report.md"
+          (cd "$OUT" && zip -qr ../android-checks-shots.zip shots 2>/dev/null || true)
+          gzip -kf "$OUT/logcat.txt" 2>/dev/null || true
+          RESULT=$([ "$(cat "$OUT/exit-code" 2>/dev/null)" = "0" ] && echo "passed" || echo "found problems")
+          {
+            echo "Emulator checks of commit ${SHA7} ${RESULT}. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo
+            sed -n '1,80p' "$OUT/report.md"
+          } > notes.md
+          FILES=("$OUT/report.md")
+          for f in out/android-checks-shots.zip "$OUT/results.json" "$OUT/logcat.txt.gz" "$OUT/logcat-crash.txt"; do [ -f "$f" ] && FILES+=("$f"); done
+          gh release delete android-checks --yes --cleanup-tag || true
+          gh release create android-checks "${FILES[@]}" \
+            --title "Android checks of ${SHA7} (${RESULT})" \
+            --notes-file notes.md \
+            --prerelease --target "$CHECK_SHA"
+          cat "$OUT/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Fail when a check failed
+        if: always()
+        run: |
+          CODE=$(cat "$OUT/exit-code" 2>/dev/null || echo 1)
+          echo "Checks exit code: $CODE"
+          [ "$CODE" = "0" ]
