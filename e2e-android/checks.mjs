@@ -202,7 +202,7 @@ export const checks = [
         const link = await visible(p.getByRole('link', { name: new RegExp(`^${name}`) }));
         if (!link) {
           t.fail(`Practise sheet has no ${name} link`);
-          await p.evaluate(() => document.activeElement instanceof HTMLElement && document.activeElement.blur()).catch(() => undefined);
+          await p.keyboard.press('Escape').catch(() => undefined);
           continue;
         }
         await press(link);
