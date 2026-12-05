@@ -87,7 +87,10 @@ class Driver {
       await settle(this.page);
       return;
     }
+    const oldPid = appPid();
     sh(`am force-stop ${PKG}`);
+    // Wait for the old process to be gone, so the new WebView is not mistaken for the dying one.
+    for (let i = 0; i < 20 && oldPid && appPid() === oldPid; i += 1) await sleep(250);
     if (clear) {
       sh(`pm clear ${PKG}`);
       this.grant();
@@ -109,8 +112,21 @@ class Driver {
       const wv = pid ? this.device.webViews().find((w) => w.pkg() === PKG && String(w.pid()) === pid) : null;
       if (wv) {
         this.page = await wv.page();
+        if (this.page.isClosed()) {
+          await sleep(500);
+          continue;
+        }
         this.attach(this.page);
-        await this.page.waitForFunction(() => document.readyState === 'complete' && (document.getElementById('root')?.children.length ?? 0) > 0, null, { timeout: 60000 });
+        try {
+          await this.page.waitForFunction(() => document.readyState === 'complete' && (document.getElementById('root')?.children.length ?? 0) > 0, null, { timeout: 60000 });
+        } catch (e) {
+          // The page went away while loading (an old process ending): look again.
+          if (/closed/i.test(e.message) && Date.now() < deadline) {
+            await sleep(500);
+            continue;
+          }
+          throw e;
+        }
         await settle(this.page, 1200);
         return;
       }
