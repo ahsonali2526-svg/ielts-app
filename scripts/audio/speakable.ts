@@ -8,7 +8,8 @@
  *   "1850s"  -> "18 fifties"     (espeak says "eighteen fifty z" for "18 50s"), "1900s" -> "19 hundreds", "70s" -> "seventies"
  *   "9:00"   -> "9 o'clock"      (espeak says "nine zero zero"), "9:00 am" -> "9 am", "13:00" -> "13 hundred"
  *   "sixty-five" -> "sixty five"  (said as one word, recognisers and listeners hear "six to five")
- *   "S, A dot T" -> "S, A, dot, T" (so the A is read as the letter, not "uh")
+ *   "S, A dot T" -> "S, A, dot, T" (so the A is read as the letter, not "uh"), and a spelled V with a longer v
+ *   a few lines listed in RETAKES are voiced again
  * Four-digit numbers in the content are years (quantities are written with a comma, "1,700"), so any 1100 to 1999
  * or 2010 to 2099 not inside a longer number is read as a year.
  */
@@ -61,18 +62,58 @@ const SPELL_ITEM = String.raw`(?:(?:[Dd]ouble|[Tt]riple) )?[A-Z0-9]`;
 const SPELLED_RUN = new RegExp(String.raw`(^|[^\p{L}\p{N}'])(${SPELL_ITEM}(?:(?:, | dot )${SPELL_ITEM})+)(?![\p{L}\p{N}'])`, 'gu');
 
 /**
- * "M, A, R, I, S, A dot T" -> "M, A, R, I, S, A, dot, T": with "dot" set off by commas, the A before it is read as
- * the letter, not the article "uh". Other spelled runs stay as they are, one sentence with a comma between letters:
- * read as separate sentences ("D. E. V."), Piper clips the start of each letter and D is heard as E or V.
+ * The letter V as raw phonemes with a doubled v: Piper says the plain letter so softly that it is heard as B (the
+ * audio check's probe, every voice: "L, I, N, D, Q, V" heard right in 10 of 48 voices, with the longer v in 21; the
+ * three names with a V together went from 37 to 82 of 144). Inside the block goes the comma after it, as Piper drops
+ * a comma that follows a raw block.
+ */
+const SPOKEN_V = '[[vvˈiː,]]';
+
+/**
+ * A spelled run as Piper should read it: "M, A, R, I, S, A dot T" -> "M, A, R, I, S, A, dot, T" (with "dot" set off
+ * by commas the A before it is the letter, not the article "uh"), and a V inside a run of three letters or more is
+ * said with SPOKEN_V. Otherwise the run stays one sentence with a comma between letters: read as separate sentences
+ * ("D. E. V."), Piper clipped the start of each letter and D was heard as E or V.
  */
 function spellRun(match: string, lead: string, run: string): string {
-  if (!run.includes(' dot ') || !/[A-Z]/.test(run)) return match;
-  return `${lead}${run.split(' dot ').join(', dot, ')}`;
+  if (!/[A-Z]/.test(run)) return match;
+  const items = run.split(' dot ').join(', dot, ').split(', ');
+  const inner = (i: number) => items[i] === 'V' && items.length >= 3 && i > 0 && i < items.length - 1;
+  let out = items[0] ?? '';
+  for (let i = 1; i < items.length; i++) {
+    if (inner(i)) out += `,${SPOKEN_V}`;
+    else out += `${inner(i - 1) ? ' ' : ', '}${items[i]}`;
+  }
+  return `${lead}${out}`;
+}
+
+/**
+ * Lines voiced again. Piper never says a line exactly the same way twice, and now and then one take is unclear in
+ * one place while other takes and voices are clear (the audio check heard "courtship" as "torture" in one clip, and
+ * the same words were right in every other voice). A line containing one of these phrases gets a new take: spaces
+ * at the end change the clip's id but no sound in it. Raise the number to take it once more.
+ */
+export const RETAKES: ReadonlyArray<readonly [phrase: string, take: number]> = [
+  ['best known as part of courtship', 1],
+  ["We're with the Meadowbank Animal Clinic now", 1],
+  ["It's Daniel Pereira. That's P, E, R, E, I, R, A", 1],
+  ['using starlings kept in round cages', 1],
+  ["We've put in sixty machines", 1],
+  ['they either had a ninety minute nap', 1],
+  ["I'm afraid the 10th is fully booked", 1],
+  ['one hall out of four', 1],
+  ['A, L, L, A, R, D, I, C, E?', 1],
+];
+
+function retake(text: string): string {
+  const found = RETAKES.find(([phrase]) => text.includes(phrase));
+  return found ? `${text}${' '.repeat(found[1])}` : text;
 }
 
 export function speakable(text: string): string {
   let t = text;
   t = t.replace(NUMBER_HYPHEN, '$1 ');
+  t = retake(t);
   t = t.replace(SPELLED_RUN, spellRun);
   t = t.replace(/([£$€])\s?(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?(?![\d])/g, (_m, symbol: string, whole: string, fraction: string | undefined) => money(symbol, whole, fraction));
   t = t.replace(/\b(\d{1,2}):00(?!\d)(\s?[ap]\.?m\.?(?![a-z]))?/gi, (_m, hour: string, ampm: string | undefined) => onTheHour(hour, ampm));

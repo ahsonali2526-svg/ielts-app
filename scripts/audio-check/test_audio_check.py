@@ -55,6 +55,9 @@ class Normalise(unittest.TestCase):
         say, heard = compact("M. A. R. I. S. A. Dot. T, at hilltopmail dot com."), compact("M-A-R-I-S-A.T at hilltopmail.com")
         self.assertEqual(say.replace("dot", ""), heard.replace("dot", ""))
 
+    def test_raw_phonemes_in_a_clip_text(self):
+        self.same("It's L, I, N, D, Q,[[vvˈiː,]] I, S, T.", "It's L-I-N-D-Q-V-I-S-T.")
+
     def test_british_and_american_spelling(self):
         self.same("the colour of the centre", "the color of the center")
 

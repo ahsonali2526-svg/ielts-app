@@ -11,7 +11,8 @@ build) and if a recording cannot play.
    picks a voice for each speaker (`mapping.ts`) and writes `.audio/plan.json`: one clip per listening turn and
    narrator introduction, one per examiner sentence (`phrases.ts`). Text goes through the app's own
    `normaliseForSpeech`, then `speakable.ts` (prices, years, decades, times on the hour and number words, which the
-   phonemiser reads the wrong way, and the A before "dot" in a spelled email address).
+   phonemiser reads the wrong way, the A before "dot" in a spelled email address, and a spelled V, said
+   with a longer v so it is not heard as B; lines in `RETAKES` are voiced again where one take came out unclear).
 2. `python3 scripts/audio/synth.py all` downloads the voice models from
    [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices), checks each model card still states the
    licence listed below (the build stops if not), voices the missing clips with

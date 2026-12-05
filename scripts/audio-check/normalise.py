@@ -38,6 +38,9 @@ def _whisper():
 
 def _pre(text: str) -> str:
     t = text.replace("’", "'").replace("‘", "'")
+    # Raw phonemes in a clip's text (scripts/audio/speakable.ts): the spelled V, "[[vvˈiː,]]", is the letter V.
+    t = re.sub(r"\[\[\s*v+ː?ˈiː\s*([,.?!]?)\s*\]\]", r" V\1 ", t)
+    t = re.sub(r"\[\[[^\]]*\]\]", " ", t)
     # "CB2" -> "CB 2", "1TN" -> "1 TN" (but "21st", "1850s", "3D" stay readable: suffixes are handled later).
     t = re.sub(r"(?<=[A-Za-z])(?=\d)", " ", t)
     t = re.sub(r"(?<=\d)(?=[A-Za-z]{2,}\b)(?!(?:st|nd|rd|th|s)\b)", " ", t)

@@ -11,7 +11,7 @@ import { findRecordedPhrase, findRecordedScript, type AudioManifest } from '@/li
 import { assignScriptVoices, pool, type Catalogue } from '../../scripts/audio/mapping';
 import { buildPlan, readContent, type Plan } from '../../scripts/audio/plan';
 import { cueSubject, examinerLines, lowerFirst, SOUND_CHECK_TEXT } from '../../scripts/audio/phrases';
-import { speakable } from '../../scripts/audio/speakable';
+import { RETAKES, speakable } from '../../scripts/audio/speakable';
 import catalogueJson from '../../scripts/audio/voices.json';
 import { SOUND_CHECK_TEXT as APP_SOUND_CHECK } from '@/engine/audio/parts/SoundCheck';
 
@@ -164,12 +164,26 @@ describe('speakable', () => {
 
   it('keeps a spelled name in one sentence, with "dot" set off so the A before it is the letter', () => {
     // As separate sentences ("D. E. V."), Piper clipped the start of each letter: the audio check heard D as E or V.
-    expect(speakable("It's D, E, V, E, R, E, double L.")).toBe("It's D, E, V, E, R, E, double L.");
     expect(speakable('Is that R, I, D, G, W, E, L, L?')).toBe('Is that R, I, D, G, W, E, L, L?');
     expect(speakable("It's marisa dot t, that's M, A, R, I, S, A dot T, at hilltopmail dot com.")).toBe(
       "It's marisa dot t, that's M, A, R, I, S, A, dot, T, at hilltopmail dot com.",
     );
     expect(speakable("It's B, A, 2, 7, R, M. Score 3 dot 5.")).toBe("It's B, A, 2, 7, R, M. Score 3 dot 5.");
+  });
+
+  it('says a spelled V with a longer v, so it is not heard as B', () => {
+    expect(speakable("It's D, E, V, E, R, E, double L.")).toBe("It's D, E,[[vvˈiː,]] E, R, E, double L.");
+    expect(speakable('Q, V, I, S, T. Got it.')).toBe('Q,[[vvˈiː,]] I, S, T. Got it.');
+    expect(speakable('Henry V, I think. Is it A, V or C? V, A, T.')).toBe('Henry V, I think. Is it A, V or C? V, A, T.');
+  });
+
+  it('voices the lines in RETAKES again without changing a word', () => {
+    for (const [phrase, take] of RETAKES) {
+      const said = speakable(`So ${phrase} and more.`);
+      expect(said.length - said.trimEnd().length).toBe(take);
+      expect(said.trimEnd().endsWith(' and more.')).toBe(true);
+    }
+    expect(speakable('Nothing to take again.')).toBe('Nothing to take again.');
   });
 
   it('leaves lists and short letter pairs alone', () => {
