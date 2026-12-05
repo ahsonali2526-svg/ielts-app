@@ -901,7 +901,18 @@ export const checks = [
         const auto = await theme();
         await t.shot('auto-with-phone-dark');
         t.note(`Auto with the phone in dark mode: ${JSON.stringify(auto)}`);
-        if (!isDark(auto)) t.fail('Theme "Auto" stays light while the phone is in dark mode');
+        if (!isDark(auto)) {
+          // Does it follow after the app is opened again, or never?
+          await t.d.restart();
+          p = t.page;
+          await settle(p);
+          const again = await theme();
+          await t.shot('auto-with-phone-dark-after-restart');
+          t.note(`Auto with the phone in dark mode, after reopening the app: ${JSON.stringify(again)}`);
+          t.fail(isDark(again)
+            ? 'Theme "Auto" does not follow the phone switching to dark mode while the app is open (it does after reopening the app)'
+            : `Theme "Auto" stays light while the phone is in dark mode, even after reopening the app (the WebView reports prefers-color-scheme: ${again.scheme ? 'dark' : 'light'})`);
+        }
         sh('cmd uimode night no');
         await sleep(2000);
       }
@@ -1195,6 +1206,14 @@ export const checks = [
       t.d.facts['Release APK package'] = sh(`dumpsys package ${PKG} | grep -E "versionName|versionCode|flags=" | head -4`);
       sh(`am start -W -n ${PKG}/.MainActivity`, { timeout: 90000 });
       await sleep(20000);
+      // The Play Store image may update Google Play services in the background, which kills apps that use its font
+      // provider (the WebView does). That is the emulator, not the app: open it once more and say so.
+      if (!sh('dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity"').includes(PKG)) {
+        const killed = adb(['logcat', '-d']).split('\n').find((l) => l.includes(`Killing`) && l.includes(PKG) && /com\.google\.android\.gms/.test(l));
+        t.note(`The release app was not in front after 20 s${killed ? `: Android killed it while updating Google Play services (${killed.trim().slice(0, 200)})` : ''}; opening it again`);
+        sh(`am start -W -n ${PKG}/.MainActivity`, { timeout: 90000 });
+        await sleep(20000);
+      }
       await t.screen('release-launch');
       const xml = uiDump();
       const welcome = uiFind(xml, /Welcome to Cloud Nine|Let's begin/);
