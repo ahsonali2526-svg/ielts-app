@@ -33,6 +33,8 @@ CHECK = WORK / "check"
 # Other voices for the cross-check: different models, so one voice's quirk does not hide in another of the same model.
 ALT_VOICES = ["alba", "northern-male", "cori", "joe", "kristin"]
 
+PAD_SECONDS = 0.5  # silence added before and after each clip for the recogniser (see load_audio)
+
 
 def shard_of(items: List[dict], shard: int, of: int, weight=lambda c: len(c["text"])) -> List[dict]:
     """Greedy split by weight (longest first, each to the lightest shard): every shard gets about the same work."""
@@ -69,7 +71,7 @@ def load_audio(source) -> "object":
         raise RuntimeError(f"ffmpeg could not decode {source if data is None else 'audio'}: {result.stderr.decode(errors='replace')[-300:]}")
     # Half a second of silence either side: Whisper often skips words said in the very first moment of a recording
     # (a clip that starts "Q, V, I, S, T" came back as "Got it"), which a listener, hearing the turn before, does not.
-    pad = np.zeros(8000, dtype=np.float32)
+    pad = np.zeros(int(16000 * PAD_SECONDS), dtype=np.float32)
     return np.concatenate([pad, np.frombuffer(result.stdout, dtype=np.float32), pad])
 
 
@@ -106,7 +108,7 @@ class Recogniser:
             vad_filter=False,
         )
         text = " ".join(s.text.strip() for s in segments).strip()
-        return text, float(info.duration)
+        return text, max(0.0, float(info.duration) - 2 * PAD_SECONDS)
 
 
 def write_line(out, row: dict) -> None:
