@@ -135,30 +135,18 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
-      - name: Keep the emulator image and snapshot between runs
-        uses: actions/cache@v4
-        id: avd-cache
-        with:
-          path: |
-            ~/.android/avd/*
-            ~/.android/adb*
-          key: avd-${{ env.API_LEVEL }}-${{ env.TARGET }}-${{ env.ARCH }}-${{ env.PROFILE }}-v1
-
-      - name: Make the emulator snapshot
-        if: steps.avd-cache.outputs.cache-hit != 'true'
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: ${{ env.API_LEVEL }}
-          target: ${{ env.TARGET }}
-          arch: ${{ env.ARCH }}
-          profile: ${{ env.PROFILE }}
-          ram-size: 4096M
-          disk-size: 6000M
-          force-avd-creation: false
-          emulator-options: -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none -camera-front none
-          disable-animations: false
-          emulator-boot-timeout: 900
-          script: echo "Made the emulator snapshot."
+      # A silent sound card for the emulator (PulseAudio with a null sink): the phone's voices then really play and
+      # finish, and the microphone records silence, as on a phone in a quiet room.
+      - name: Give the emulator a sound card
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends pulseaudio pulseaudio-utils
+          pulseaudio --check 2>/dev/null || pulseaudio -D --exit-idle-time=-1
+          sleep 2
+          pactl load-module module-null-sink sink_name=c9null sink_properties=device.description=c9null
+          pactl set-default-sink c9null
+          pactl set-default-source c9null.monitor
+          pactl info | grep -E 'Default (Sink|Source)'
 
       - name: Run the checks on the emulator
         uses: reactivecircus/android-emulator-runner@v2
@@ -169,8 +157,7 @@ jobs:
           profile: ${{ env.PROFILE }}
           ram-size: 4096M
           disk-size: 6000M
-          force-avd-creation: false
-          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none -camera-front none
+          emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -no-boot-anim -camera-back none -camera-front none
           disable-animations: true
           emulator-boot-timeout: 900
           script: bash e2e-android/emulator.sh
@@ -193,13 +180,23 @@ jobs:
             sed -n '1,80p' "$OUT/report.md"
           } > notes.md
           FILES=("$OUT/report.md")
-          for f in out/android-checks-shots.zip "$OUT/results.json" "$OUT/logcat.txt.gz" "$OUT/logcat-crash.txt"; do [ -f "$f" ] && FILES+=("$f"); done
+          for f in out/android-checks-shots.zip "$OUT/results.json" "$OUT/logcat.txt.gz" "$OUT/logcat-crash.txt" "$OUT/host.txt"; do [ -f "$f" ] && FILES+=("$f"); done
+          cat "$OUT/report.md" >> "$GITHUB_STEP_SUMMARY"
           gh release delete android-checks --yes --cleanup-tag || true
           gh release create android-checks "${FILES[@]}" \
             --title "Android checks of ${SHA7} (${RESULT})" \
             --notes-file notes.md \
             --prerelease --target "$CHECK_SHA"
-          cat "$OUT/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      # A second copy of everything (also the case when the release could not be made).
+      - name: Keep the report as a run artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-checks
+          path: ${{ env.OUT }}
+          retention-days: 14
+          if-no-files-found: warn
 
       - name: Fail when a check failed
         if: always()

@@ -22,6 +22,8 @@ const MODE = arg('mode', 'android');
 const OUT = path.resolve(arg('out', 'out/android-checks'));
 const URL_ = arg('url', 'http://127.0.0.1:4188/');
 const ONLY = (arg('only', '') || '').split(',').filter(Boolean);
+// Stop starting new checks after this long, so the report is always written and published.
+const DEADLINE_MS = Number(process.env.CHECKS_DEADLINE_MIN || 80) * 60000;
 const SKIP = (arg('skip', '') || '').split(',').filter(Boolean);
 const RELEASE_APK = arg('release-apk', '');
 
@@ -180,9 +182,18 @@ async function main() {
       rec.notes.push(check.only === 'android' ? 'Android only' : check.needsRelease ? 'No release APK given' : 'Web only');
       continue;
     }
+    if (!fatal && d.android && adb(['get-state'], { allowFail: true, timeout: 15000 }).trim() !== 'device') {
+      fatal = new Error(`the emulator stopped responding (adb lost the device) during the check before "${check.id}"`);
+      d.facts['Emulator lost'] = fatal.message;
+    }
+    if (!fatal && Date.now() - started > DEADLINE_MS) {
+      fatal = new Error(`the run passed its ${Math.round(DEADLINE_MS / 60000)} minute limit`);
+      d.facts['Time limit'] = fatal.message;
+    }
     if (fatal) {
       rec.status = 'fail';
-      rec.problems.push(`Could not start: ${fatal.message}`);
+      rec.problems.push(`Not run: ${fatal.message}`);
+      console.log(`\n▶ ${check.id}: not run (${fatal.message})`);
       continue;
     }
     d.current = rec;
@@ -221,7 +232,7 @@ async function main() {
         /* the page is gone */
       }
       // A broken connection (app crash) is retried once, so the next check starts clean.
-      if (d.android && /closed|Target|disconnected|crash/i.test(e.message)) {
+      if (d.android && /closed|Target|disconnected|crash/i.test(e.message) && adb(['get-state'], { allowFail: true, timeout: 15000 }).trim() === 'device') {
         try {
           await d.launch();
         } catch (e2) {

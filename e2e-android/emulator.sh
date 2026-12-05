@@ -38,4 +38,12 @@ echo $? > "$OUT/exit-code"
 
 kill "$LOGCAT_PID" 2>/dev/null || true
 adb logcat -d -b crash > "$OUT/logcat-crash.txt" 2>&1 || true
+# The runner's side, for when the emulator itself stops: is it still there, and did the host run out of memory?
+{
+  echo "adb devices:"; adb devices
+  echo; echo "Emulator processes:"; pgrep -af 'qemu|emulator' || echo "none"
+  echo; echo "Memory:"; free -m
+  echo; echo "Kernel messages about killed processes:"; sudo dmesg 2>/dev/null | grep -iE 'oom|killed process' | tail -20 || true
+} > "$OUT/host.txt" 2>&1
+cat "$OUT/host.txt"
 exit 0
