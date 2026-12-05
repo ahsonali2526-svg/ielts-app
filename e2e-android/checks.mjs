@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  ERROR_BOUNDARY, PKG, adb, press, dismissCelebrations, answerPickers, bodyText, exerciseLoop, fillVisible, go, has, installSoundSpy, readSoundSpy,
+  ERROR_BOUNDARY, PKG, adb, appPid, press, dismissCelebrations, answerPickers, bodyText, exerciseLoop, fillVisible, go, has, installSoundSpy, readSoundSpy,
   repoPath, screencap, settle, sh, sleep, tap, tapText, uiDump, uiFind, uiTap, visible, waitText,
 } from './lib.mjs';
 
@@ -416,30 +416,94 @@ export const checks = [
         }, undefined, { timeout: 20000 })
         .catch((e) => ({ bytes: 0, chunks: 0, mime: '', error: `probe failed: ${e.message}` }));
       t.note(`WebView recorder on its own (3 s): ${JSON.stringify(probe)}`);
-      if (await has(p, /Start recording/)) {
+      // One take: record about 6 s, stop, and return the screen text after stopping.
+      const takeOnce = async (label) => {
         await tap(p, /Start recording/, { wait: 1500 });
-        await t.shot('speaking-recording');
-        if (t.d.android) await t.screen('speaking-recording-phone');
+        await t.shot(`speaking-recording-${label}`);
         const during = await bodyText(p);
-        t.note(`While recording: ${during.match(/\d:\d\d[^|]{0,80}/)?.[0] ?? ''}`);
-        if (/microphone (is )?(blocked|not allowed|denied)|permission/i.test(during)) t.fail('Recording was refused: microphone permission problem');
-        if (/No microphone found/i.test(during)) t.fail('The app says "No microphone found" when recording starts');
+        t.note(`While recording (${label}): ${during.match(/\d:\d\d[^|]{0,80}/)?.[0] ?? ''}`);
+        if (/microphone (is )?(blocked|not allowed|denied)|permission/i.test(during)) t.fail(`Recording (${label}) was refused: microphone permission problem`);
+        if (/No microphone found/i.test(during)) t.fail(`The app says "No microphone found" when recording starts (${label})`);
         await sleep(6000);
         const stop = await visible(p.getByRole('button', { name: /Stop|I have finished|Finish/i }), { enabled: true });
         if (stop) {
           await press(stop);
-          await sleep(3000);
-        } else t.fail('No Stop button while recording');
+          await sleep(3500);
+        } else t.fail(`No Stop button while recording (${label})`);
         const after = await bodyText(p);
-        await t.shot('speaking-after-recording');
-        t.note(`After stopping: ${after.slice(after.indexOf('Question 1 of 6'), after.indexOf('Question 1 of 6') + 400)}`);
-        if (ERROR_BOUNDARY.test(after)) t.fail('Error screen after recording');
-        if (/cannot play the take back/i.test(after)) {
-          if (probe.bytes > 0) t.fail(`After recording, the take screen says "Listen back" and "This browser cannot play the take back": in the app the phone writes the answer down instead of recording it, so there is nothing to hear, although the WebView can record (its own recorder got ${probe.bytes} bytes of ${probe.mime || 'audio'} in 3 s)`);
-          else t.note('The take cannot be played back, but the WebView\'s own recorder got no audio either, so the emulator microphone is the likely cause');
+        await t.shot(`speaking-after-${label}`);
+        const at = Math.max(0, after.indexOf('Your take'));
+        t.note(`After stopping (${label}): ${after.slice(at, at + 300)}`);
+        if (ERROR_BOUNDARY.test(after)) t.fail(`Error screen after recording (${label})`);
+        if (/This browser/i.test(after)) t.fail(`The take screen says "This browser" (${label}): ${after.match(/[^.]*This browser[^.]*\./i)?.[0]}`);
+        return after;
+      };
+      const capture = p.getByRole('radiogroup', { name: /How to take your answer/ });
+      const hasChoice = (await capture.count().catch(() => 0)) > 0;
+      t.note(`Choice under the microphone: ${hasChoice ? 'shown' : 'not shown'} (sound card: ${process.env.AUDIO_MODE === 'pulse' ? 'PulseAudio' : 'none, -no-audio'})`);
+      if (t.d.android && !hasChoice) t.fail('No "Record to play back" / "Write my words" choice under the microphone');
+      if (!t.d.android && probe.error) t.note(`No microphone in this browser (${probe.error}): recording not tried`);
+      else if (await has(p, /Start recording/)) {
+        // Default: "Record to play back". The take must have an audio player that plays and advances.
+        if (hasChoice) {
+          const audioOpt = capture.getByRole('radio', { name: 'Record to play back' });
+          if ((await audioOpt.getAttribute('aria-checked').catch(() => null)) !== 'true') t.fail('"Record to play back" is not the default choice');
+        }
+        const after = await takeOnce('record');
+        if (/cannot play the take back|no recording to play back|nothing to play back/i.test(after)) {
+          t.fail(`With "Record to play back" the take has no audio to play (the WebView's own recorder got ${probe.bytes} bytes)`);
+        }
+        const player = p.getByLabel('Play your recording');
+        if (await player.count().catch(() => 0)) {
+          const played = await player
+            .first()
+            .evaluate(async (a) => {
+              const out = { src: (a.currentSrc || a.src || '').slice(0, 30), error: '', time: 0, duration: a.duration };
+              try {
+                await a.play();
+              } catch (e) {
+                out.error = `${e.name}: ${e.message}`;
+              }
+              await new Promise((r) => setTimeout(r, 2500));
+              out.time = a.currentTime;
+              out.ended = a.ended;
+              out.mediaError = a.error ? a.error.code : null;
+              a.pause();
+              return out;
+            }, undefined, { timeout: 20000 })
+            .catch((e) => ({ error: `evaluate failed: ${e.message.split('\n')[0]}`, time: 0 }));
+          t.note(`Take playback: ${JSON.stringify(played)}`);
+          if (!(played.time > 0 || played.ended)) t.fail(`The take's audio player did not advance (${JSON.stringify(played)})`);
+          if (/Listen back/.test(after)) t.note('Take screen says "Listen back" with a player: as expected');
+        } else t.fail('The take has no "Play your recording" audio player');
+
+        // "Write my words": the copy must say the words were written down and there is nothing to play.
+        if (hasChoice) {
+          await go(p, '/speaking');
+          await go(p, '/speaking/part1/p1-work');
+          const cap2 = p.getByRole('radiogroup', { name: /How to take your answer/ });
+          const words = cap2.getByRole('radio', { name: 'Write my words' });
+          if (await words.count().catch(() => 0)) {
+            await press(words.first(), 800);
+            const note = await bodyText(p);
+            t.note(`"Write my words" note: ${note.match(/On this phone, Speaking writes[^.]*\.[^.]*\./)?.[0] ?? '(not shown)'}`);
+            const afterWords = await takeOnce('words');
+            if (/Listen back/.test(afterWords)) t.fail('With "Write my words" the take screen still says "Listen back"');
+            if (await p.getByLabel('Play your recording').count().catch(() => 0)) t.fail('With "Write my words" the take still shows an audio player');
+            const copy = afterWords.match(/Your words were written down instead of recorded[^.]*\.|There is no recording to play back[^.]*\./)?.[0];
+            t.note(`"Write my words" take copy: ${copy ?? '(none)'}`);
+            if (!copy) t.fail('With "Write my words" the take screen does not say there is nothing to play back');
+            else if (!/written down/.test(copy)) t.note('No words were recognised on the emulator (no speech), so the take shows the no-recording copy rather than the written-down copy');
+            // Leave the default choice for later checks.
+            await go(p, '/speaking');
+            await go(p, '/speaking/part1/p1-work');
+            const back = p.getByRole('radiogroup', { name: /How to take your answer/ }).getByRole('radio', { name: 'Record to play back' });
+            if (await back.count().catch(() => 0)) await press(back.first(), 500);
+          } else t.fail('No "Write my words" option');
         }
       } else t.fail('No "Start recording" button');
       // The no-microphone route.
+      await go(p, '/speaking');
       await go(p, '/speaking/part1/p1-work');
       if (await has(p, /Practise without recording/)) {
         await tap(p, /Practise without recording/);
@@ -729,57 +793,84 @@ export const checks = [
   },
   {
     id: 'back-button',
-    title: 'Android back button moves back through screens, then leaves from Home',
+    title: 'Android back button: previous screens, then Home, then minimised; closes a sheet; asks before leaving a practice',
     only: 'android',
-    timeout: 120000,
+    timeout: 180000,
     async run(t) {
       let p = t.page;
       await go(p, '/');
       await go(p, '/listening');
       await go(p, '/listening/ls-t01-p2');
       // The WebView can still answer for a moment after the activity has finished, so ask Android what is in front.
+      const front = () => sh('dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity"');
       const back = async () => {
         sh('input keyevent KEYCODE_BACK');
         await sleep(2500);
-        const top = sh('dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity"');
-        if (!top.includes(PKG)) return `(app closed; in front: ${top.replace(/\s+/g, ' ').trim().slice(0, 120)})`;
-        return t.page.evaluate(() => location.hash).catch(() => '(app closed)');
+        const top = front();
+        if (!top.includes(PKG)) return `(app not in front: ${top.replace(/\s+/g, ' ').trim().slice(0, 120)})`;
+        return t.page.evaluate(() => location.hash).catch(() => '(page gone)');
+      };
+      const relaunch = async () => {
+        await t.d.restart();
+        p = t.page;
       };
       const h1 = await back();
       await t.screen('after-back-1');
-      if (h1.startsWith('(app closed')) {
-        t.fail(`The first back press on a listening item closed the app instead of going back to Listening ${h1}`);
-        await t.d.restart();
-      } else {
-        const h2 = await back();
-        t.note(`Back from /listening/ls-t01-p2 -> ${h1}; again -> ${h2}`);
-        if (h1 !== '#/listening') t.fail(`Back from a listening item went to ${h1}, expected #/listening`);
-        if (h2 !== '#/' && h2 !== '#') t.fail(`Back from Listening went to ${h2}, expected Home`);
-        if (h2.startsWith('(app closed')) await t.d.restart();
+      const h2 = h1.startsWith('#') ? await back() : '(not tried)';
+      if (h2.startsWith('#')) await t.screen('after-back-2');
+      const pidBefore = appPid();
+      const h3 = h2.startsWith('#') ? await back() : '(not tried)';
+      t.note(`Back from #/listening/ls-t01-p2 -> ${h1}; again -> ${h2}; again -> ${h3}`);
+      if (h1 !== '#/listening') t.fail(`Back from a listening item went to ${h1}, expected #/listening`);
+      else if (h2 !== '#/' && h2 !== '#') t.fail(`Back from Listening went to ${h2}, expected Home`);
+      else {
+        // Back on Home: the app goes to the background (minimised), still running and not crashed.
+        const pidAfter = appPid();
+        await t.screen('after-back-on-home');
+        const crash = adb(['logcat', '-d', '-b', 'crash']);
+        t.note(`Back on Home: ${h3}; app process ${pidBefore} -> ${pidAfter || 'none'}`);
+        if (crash.includes(`Process: ${PKG}`)) t.fail('The app crashed after the back button');
+        else if (!h3.startsWith('(app not in front')) t.fail(`Back on Home did not minimise the app (still showing ${h3})`);
+        else if (!pidAfter) t.fail('Back on Home ended the app instead of minimising it');
       }
-      p = t.page;
+      await relaunch();
+
+      // Back with the Practise sheet open closes the sheet and stays on Home.
       await go(p, '/');
-      // Back on an open sheet closes the sheet, not the screen.
       await tap(p, /^Practise$/);
-      await sleep(500);
-      const h3 = await back();
-      if (h3.startsWith('(app closed')) {
-        t.fail(`Back with the Practise sheet open closed the app ${h3}`);
-        await t.d.restart();
-        return;
+      await sleep(800);
+      const sheetBefore = Boolean(await visible(p.getByRole('link', { name: /^Listening/ })));
+      const h4 = await back();
+      const sheetAfter = h4.startsWith('#') ? Boolean(await visible(p.getByRole('link', { name: /^Listening/ }))) : false;
+      t.note(`Back with the Practise sheet ${sheetBefore ? 'open' : 'not found'} -> ${h4}, sheet ${sheetAfter ? 'still open' : 'closed'}`);
+      await t.shot('after-back-sheet');
+      if (!h4.startsWith('#')) {
+        t.fail(`Back with the Practise sheet open left the app ${h4}`);
+        await relaunch();
+      } else {
+        if (h4 !== '#/' && h4 !== '#') t.fail(`Back with the Practise sheet open left Home (${h4})`);
+        if (sheetBefore && sheetAfter) t.fail('Back with the Practise sheet open did not close the sheet');
       }
-      const sheetOpen = await visible(p.getByRole('link', { name: /^Listening/ }));
-      t.note(`Back with the Practise sheet open -> ${h3}, sheet ${sheetOpen ? 'still open' : 'closed'}`);
-      if (h3 !== '#/' && h3 !== '#') t.fail(`Back with the Practise sheet open left Home (${h3})`);
-      // Back on Home: the app should go to the background without crashing.
-      sh('input keyevent KEYCODE_BACK');
-      await sleep(2000);
-      const resumed = sh('dumpsys activity activities | grep -m1 -E "mResumedActivity|topResumedActivity"');
-      t.note(`Back on Home: ${resumed.trim()}`);
-      await t.screen('after-back-on-home');
-      const crash = adb(['logcat', '-d', '-b', 'crash']);
-      if (crash.includes(PKG)) t.fail('The app crashed after the back button');
-      await t.d.restart();
+
+      // Back in a practice with an answer given asks "Leave this practice?".
+      const id = manifest().grammar[0].id;
+      await go(p, `/grammar/${id}`);
+      await tap(p, /^Practise/);
+      const steps = await exerciseLoop(p, { max: 2 });
+      const h5 = await back();
+      await sleep(500);
+      const asked = h5.startsWith('#') && (await has(p, /^Keep going$/));
+      await t.shot('after-back-in-practice');
+      t.note(`Back in a grammar practice after ${steps.join(', ')} -> ${h5}, "Leave this practice?" ${asked ? 'shown' : 'not shown'}`);
+      if (!h5.startsWith('#')) {
+        t.fail(`Back in a practice with an answer given left the app ${h5}`);
+        await relaunch();
+      } else if (!asked || !/Leave this practice\?/.test(await bodyText(p))) t.fail(`Back in a practice with an answer given did not ask "Leave this practice?" (now on ${h5})`);
+      else {
+        await tap(p, /^Keep going$/);
+        const h6 = await t.page.evaluate(() => location.hash);
+        if (h6 !== h5) t.fail(`"Keep going" did not stay in the practice (${h6})`);
+      }
     },
   },
   {
