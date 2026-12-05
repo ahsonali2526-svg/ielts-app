@@ -1,0 +1,4 @@
+# Audio check (scripts/audio-check): free, open-source speech recognition and Whisper's own text normaliser.
+faster-whisper==1.2.1
+ctranslate2==4.9.0
+whisper-normalizer==1.0.1

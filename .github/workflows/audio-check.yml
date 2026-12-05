@@ -1,0 +1,305 @@
+name: Audio check
+
+# Listens to every recorded clip (scripts/audio) with a free, open-source speech recogniser (faster-whisper) and
+# compares what it hears with what the clip should say, so a mispronounced answer (a spelled name, a phone number,
+# a price, a time) is found before a learner meets it. The report goes on the "audio-check" pre-release.
+# See scripts/audio-check. Runs on GitHub's free build minutes; nothing here costs money or needs a secret.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/audio/**'
+      - 'scripts/audio-check/**'
+      - 'src/content/data/listening/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio-check
+  cancel-in-progress: true
+
+env:
+  FIRST_MODEL: small.en
+  RECHECK_MODEL: medium.en
+  SHARDS: 16
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    outputs:
+      key: ${{ steps.audio-plan.outputs.key }}
+      started: ${{ steps.start.outputs.at }}
+    steps:
+      - id: start
+        run: echo "at=$(date -u +%s)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # The same plan and cache key as the "Android APK" workflow, so the clips it voiced are restored, not voiced again.
+      - name: Plan the recorded audio
+        id: audio-plan
+        run: |
+          npx tsx scripts/audio/plan.ts
+          echo "key=$(cat .audio/plan.json scripts/audio/synth.py | sha256sum | cut -c1-40)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore the recorded clips
+        id: audio-clips
+        uses: actions/cache/restore@v4
+        with:
+          path: .audio/clips
+          key: audio-clips-${{ steps.audio-plan.outputs.key }}
+          restore-keys: audio-clips-
+
+      # Only when the APK build has not voiced this plan yet (for example it is still running): voice what is missing.
+      - name: Install Piper and ffmpeg
+        if: steps.audio-clips.outputs.cache-hit != 'true'
+        run: |
+          python -m pip install --quiet --disable-pip-version-check piper-tts==1.9.0
+          if ! ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libopus; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Keep the voice models between builds
+        if: steps.audio-clips.outputs.cache-hit != 'true'
+        uses: actions/cache@v4
+        with:
+          path: .audio/voices
+          key: piper-voices-${{ hashFiles('scripts/audio/voices.json') }}
+
+      - name: Voice the missing clips
+        if: steps.audio-clips.outputs.cache-hit != 'true'
+        run: |
+          python scripts/audio/synth.py fetch
+          python scripts/audio/synth.py synth
+
+      - name: Save the recorded clips
+        if: steps.audio-clips.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .audio/clips
+          key: audio-clips-${{ steps.audio-plan.outputs.key }}
+
+      - name: What each clip must say (answers placed in their turns)
+        run: |
+          python -m pip install --quiet --disable-pip-version-check -r scripts/audio-check/requirements.txt
+          python -m unittest discover -s scripts/audio-check -p 'test_*.py'
+          python scripts/audio-check/targets.py
+          echo "Clips: $(ls .audio/clips | wc -l)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-check-plan
+          path: |
+            .audio/plan.json
+            .audio/check/targets.json
+          retention-days: 7
+
+  transcribe:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/audio-check/requirements.txt
+
+      - run: python -m pip install --quiet --disable-pip-version-check -r scripts/audio-check/requirements.txt
+
+      - name: Keep the recogniser model between runs
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-${{ env.FIRST_MODEL }}-v1
+
+      - name: Restore the recorded clips
+        uses: actions/cache/restore@v4
+        with:
+          path: .audio/clips
+          key: audio-clips-${{ needs.prepare.outputs.key }}
+          fail-on-cache-miss: true
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio-check-plan
+          path: .audio
+
+      - name: Transcribe this shard
+        run: python scripts/audio-check/transcribe.py first --shard ${{ matrix.shard }} --of ${{ env.SHARDS }} --model ${{ env.FIRST_MODEL }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-check-first-${{ matrix.shard }}
+          path: .audio/check/first-${{ matrix.shard }}.jsonl
+          retention-days: 7
+
+  triage:
+    needs: [prepare, transcribe]
+    if: ${{ !cancelled() && needs.prepare.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      shards: ${{ steps.triage.outputs.shards }}
+      count: ${{ steps.triage.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet --disable-pip-version-check whisper-normalizer==1.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio-check-plan
+          path: .audio
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audio-check-first-*
+          path: .audio/check
+          merge-multiple: true
+      - name: Pick the clips to hear again
+        id: triage
+        run: |
+          python scripts/audio-check/report.py triage --out .audio/check | tee triage.txt
+          grep -E '^(shards|count)=' triage.txt >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-check-flagged
+          path: .audio/check/flagged.json
+          retention-days: 7
+
+  recheck:
+    needs: [prepare, triage]
+    if: ${{ !cancelled() && needs.triage.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.triage.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/audio-check/requirements.txt
+
+      - name: Install the recogniser, Piper and ffmpeg
+        run: |
+          python -m pip install --quiet --disable-pip-version-check -r scripts/audio-check/requirements.txt piper-tts==1.9.0
+          if ! ffmpeg -hide_banner -encoders 2>/dev/null | grep -q libopus; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Keep the recogniser model between runs
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-${{ env.RECHECK_MODEL }}-v1
+
+      - name: Keep the voice models between builds
+        uses: actions/cache@v4
+        with:
+          path: .audio/voices
+          key: piper-voices-${{ hashFiles('scripts/audio/voices.json') }}
+
+      - name: Restore the recorded clips
+        uses: actions/cache/restore@v4
+        with:
+          path: .audio/clips
+          key: audio-clips-${{ needs.prepare.outputs.key }}
+          fail-on-cache-miss: true
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio-check-plan
+          path: .audio
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio-check-flagged
+          path: .audio/check
+
+      - name: Download the voices and check their licences
+        run: python scripts/audio/synth.py fetch
+
+      - name: Hear the flagged clips again, and in two other voices
+        run: |
+          python scripts/audio-check/transcribe.py recheck --ids .audio/check/flagged.json \
+            --shard ${{ matrix.shard }} --of ${{ needs.triage.outputs.count }} --model ${{ env.RECHECK_MODEL }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-check-recheck-${{ matrix.shard }}
+          path: .audio/check/recheck-${{ matrix.shard }}.jsonl
+          retention-days: 7
+
+  report:
+    needs: [prepare, triage, recheck]
+    if: ${{ !cancelled() && needs.triage.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --quiet --disable-pip-version-check whisper-normalizer==1.0.1
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio-check-plan
+          path: .audio
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audio-check-first-*
+          path: .audio/check
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: audio-check-recheck-*
+          path: .audio/check
+          merge-multiple: true
+
+      - name: Write the report
+        env:
+          STARTED: ${{ needs.prepare.outputs.started }}
+          RECHECK: ${{ needs.recheck.result }}
+        run: |
+          minutes=$(( ($(date -u +%s) - STARTED) / 60 ))
+          timing="{\"whole run\": \"${minutes} min\", \"recheck jobs\": \"${RECHECK}\"}"
+          python scripts/audio-check/report.py final --out out --models "$FIRST_MODEL,$RECHECK_MODEL" --timing "$timing"
+          cat out/report.md | head -40 >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Put the report on the Releases page
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete audio-check --yes --cleanup-tag || true
+          gh release create audio-check out/report.md out/report.csv out/summary.json \
+            --title "Recorded audio check (${GITHUB_SHA::7})" \
+            --notes "Automatic check of the recorded listening and examiner audio of commit ${GITHUB_SHA::7}, run ${GITHUB_RUN_ID}. For checking only; nothing to install here." \
+            --prerelease --target "$GITHUB_SHA"
