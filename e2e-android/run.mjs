@@ -328,12 +328,12 @@ async function main() {
             rec.problems.push(`Reconnect failed: ${e2.message.split('\n')[0]}`);
           }
         }
-        if (attempt === 1 && d.android && /closed|Target|disconnected/i.test(e.message) && [...gmsKills()].some((l) => !killsBefore.has(l))) {
+        if (attempt === 1 && d.android && [...gmsKills()].some((l) => !killsBefore.has(l))) {
           const why = `Run again: during the first try Android killed the app because Google Play services restarted on the emulator (logcat: "Killing ${PKG} ... depends on provider com.google.android.gms"). The first try stopped with: ${e.message.split('\n')[0]}`;
           rec.problems.splice(problemsBefore);
           rec.notes.push(why.slice(0, 600));
           console.log(`   · ${why.slice(0, 300)}`);
-          if (!d.page || d.page.isClosed()) await d.launch().catch(() => undefined);
+          if (!d.page || d.page.isClosed() || !appPid()) await d.launch().catch(() => undefined);
           continue;
         }
       }
