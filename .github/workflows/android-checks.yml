@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       ref:
-        description: Commit to check (empty for the newest on main)
+        description: Commit to check (empty for the commit of the APK on the android-test release)
         required: false
         default: ''
       only:
@@ -31,12 +31,17 @@ on:
         description: Emulator graphics (swiftshader_indirect, guest, ...)
         required: false
         default: swiftshader_indirect
+      audio:
+        description: Emulator sound (none = no sound card; pulse = a silent PulseAudio sound card)
+        required: false
+        default: none
 
 permissions:
   contents: write
 
 concurrency:
-  group: android-checks
+  # Trial runs with another sound setting may run beside the normal one.
+  group: android-checks-${{ inputs.audio || 'none' }}
   cancel-in-progress: false
 
 env:
@@ -51,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 130
     env:
-      CHECK_SHA: ${{ github.event.workflow_run.head_sha || inputs.ref || github.sha }}
+      CHECK_SHA: ${{ github.event.workflow_run.head_sha || inputs.ref || 'android-test' }}
       OUT: out/android-checks
     steps:
       - uses: actions/checkout@v4
@@ -146,6 +151,7 @@ jobs:
       # A silent sound card for the emulator (PulseAudio with a null sink): the phone's voices then really play and
       # finish, and the microphone records silence, as on a phone in a quiet room.
       - name: Give the emulator a sound card
+        if: ${{ inputs.audio == 'pulse' }}
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q --no-install-recommends pulseaudio pulseaudio-utils
@@ -155,6 +161,8 @@ jobs:
           pactl set-default-sink c9null
           pactl set-default-source c9null.monitor
           pactl info | grep -E 'Default (Sink|Source)'
+          echo "PULSE_SERVER=unix:$(pactl info | sed -n 's/^Server String: //p')" >> "$GITHUB_ENV"
+          echo "QEMU_AUDIO_DRV=pa" >> "$GITHUB_ENV"
 
       - name: Run the checks on the emulator
         timeout-minutes: 100
@@ -166,12 +174,13 @@ jobs:
           profile: ${{ env.PROFILE }}
           ram-size: ${{ inputs.ram || '4096M' }}
           disk-size: 6000M
-          emulator-options: -no-snapshot -no-window -gpu ${{ inputs.gpu || 'swiftshader_indirect' }} -no-boot-anim -camera-back none -camera-front none
+          emulator-options: -no-snapshot -no-window -gpu ${{ inputs.gpu || 'swiftshader_indirect' }} -no-boot-anim -camera-back none -camera-front none ${{ inputs.audio != 'pulse' && '-no-audio' || '' }}
           disable-animations: true
           emulator-boot-timeout: 900
           script: bash e2e-android/emulator.sh
         env:
           ONLY: ${{ inputs.only }}
+          AUDIO_MODE: ${{ inputs.audio || 'none' }}
 
       - name: Publish the report and screenshots
         if: always()

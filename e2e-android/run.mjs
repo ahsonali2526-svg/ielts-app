@@ -254,6 +254,12 @@ async function main() {
     if (/FATAL EXCEPTION|beginning of crash/.test(crashes) && crashes.includes(PKG)) d.facts['Crash buffer'] = crashes.slice(0, 3000);
   }
   await d.browser?.close().catch(() => undefined);
+  if (d.android) {
+    d.facts['Sound'] =
+      process.env.AUDIO_MODE === 'pulse'
+        ? 'The emulator had a silent PulseAudio sound card: audio played into it, but nobody listened to it.'
+        : 'The emulator ran without a sound card (-no-audio), because it shut down within a minute of playing sound with one. Playback was checked from the app side only (audio elements playing and advancing, speech start and end events); real sound output was not checked.';
+  }
   writeReport(results, d.facts, Date.now() - started);
   const failed = results.filter((r) => r.status === 'fail');
   console.log(`\n${results.length} checks: ${results.filter((r) => r.status === 'pass').length} passed, ${failed.length} failed, ${results.filter((r) => r.status === 'skip').length} skipped.`);
