@@ -195,6 +195,9 @@ async function seedLearner(d) {
   await d.page.reload();
   await d.page.waitForFunction(() => document.readyState === 'complete' && (document.getElementById('root')?.children.length ?? 0) > 0, null, { timeout: 60000 });
   await settle(d.page, 1500);
+  // Before the reload the app (not yet onboarded) sent '#/' back to the welcome setup, so go Home now it has the learner.
+  await d.page.evaluate(() => { location.hash = '#/'; });
+  await settle(d.page, 1500);
   await sleep(4000); // give the WebView time to commit the seeded storage before any check restarts the app
   const text = await bodyText(d.page);
   if (/welcome/.test(await d.page.evaluate(() => location.hash)) || !/Tester/.test(text)) throw new Error(`Seeding a learner did not reach Home (${text.slice(0, 200)})`);
