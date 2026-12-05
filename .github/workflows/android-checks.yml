@@ -31,9 +31,9 @@ on:
         required: false
         default: 4096M
       gpu:
-        description: Emulator graphics (swiftshader_indirect, guest, ...)
+        description: Emulator graphics (guest, swiftshader_indirect, ...)
         required: false
-        default: swiftshader_indirect
+        default: guest
       audio:
         description: Emulator sound (none = no sound card; pulse = a silent PulseAudio sound card)
         required: false
@@ -160,7 +160,8 @@ jobs:
       CHECKS_TIMEOUT: 50m
       CHECKS_DEADLINE_MIN: 45
       AUDIO_MODE: ${{ inputs.audio || 'none' }}
-      GPU: ${{ inputs.gpu || 'swiftshader_indirect' }}
+      # Graphics drawn inside the phone: slower, but with swiftshader_indirect the whole emulator froze within minutes.
+      GPU: ${{ inputs.gpu || 'guest' }}
     steps:
       # Only the check scripts are needed here (the app comes as an APK), from this workflow's own commit.
       - uses: actions/checkout@v4
