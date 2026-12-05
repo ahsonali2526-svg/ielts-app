@@ -48,9 +48,15 @@ RELEASE_ARGS=()
 if [ -n "${RELEASE_APK:-}" ] && [ -f "$RELEASE_APK" ]; then RELEASE_ARGS=(--release-apk "$RELEASE_APK"); fi
 ONLY_ARGS=()
 if [ -n "${ONLY:-}" ]; then ONLY_ARGS=(--only "$ONLY"); fi
+if [ -n "${GROUP:-}" ]; then ONLY_ARGS+=(--group "$GROUP"); fi
+if [ "${SEED:-}" = "true" ]; then ONLY_ARGS+=(--seed); fi
 
-timeout 95m node e2e-android/run.mjs --mode android --out "$OUT" "${RELEASE_ARGS[@]}" "${ONLY_ARGS[@]}"
+timeout "${CHECKS_TIMEOUT:-95m}" node e2e-android/run.mjs --mode android --out "$OUT" "${RELEASE_ARGS[@]}" "${ONLY_ARGS[@]}"
 echo $? > "$OUT/exit-code"
+# Mark a lost emulator, so the workflow can run this group again on a new one.
+if [ "$(a get-state 2>/dev/null | tr -d '\r')" != "device" ] || grep -q '"Emulator lost"' "$OUT/results.json" 2>/dev/null; then
+  echo "The emulator stopped during this group." > "$OUT/emulator-lost"
+fi
 
 kill "$LOGCAT_PID" "$MEM_PID" 2>/dev/null || true
 a logcat -d -b crash > "$OUT/logcat-crash.txt" 2>&1 || true
@@ -59,6 +65,7 @@ a logcat -d -b crash > "$OUT/logcat-crash.txt" 2>&1 || true
   echo "adb devices:"; a devices
   echo; echo "Emulator processes:"; pgrep -af 'qemu|emulator' || echo "none"
   echo; echo "Memory:"; free -m
+  echo; echo "Emulator crash reports:"; ls -laR /tmp/android-runner/emu-crash-* 2>/dev/null | tail -30 || echo "none"
   echo; echo "Kernel messages about killed processes:"; timeout 30 sudo dmesg 2>/dev/null | grep -iE 'oom|killed process|qemu|segfault' | tail -20 || true
 } > "$OUT/host.txt" 2>&1
 

@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ACTIVITY, PKG, adb, appPid, bodyText, dismissCelebrations, mkdirp, playwright, screencap, settle, sh, sleep, slug } from './lib.mjs';
 import { checks } from './checks.mjs';
+import { writeReport } from './report.mjs';
 
 const argv = process.argv.slice(2);
 const arg = (n, d) => {
@@ -26,6 +27,10 @@ const ONLY = (arg('only', '') || '').split(',').filter(Boolean);
 const DEADLINE_MS = Number(process.env.CHECKS_DEADLINE_MIN || 80) * 60000;
 const SKIP = (arg('skip', '') || '').split(',').filter(Boolean);
 const RELEASE_APK = arg('release-apk', '');
+// A group of checks running on its own emulator: its screenshots get the group's name as a prefix.
+const GROUP = arg('group', '');
+// Start from a learner who has finished the welcome setup, for groups that do not run onboarding themselves.
+const SEED = argv.includes('--seed');
 
 mkdirp(path.join(OUT, 'shots'));
 
@@ -117,7 +122,7 @@ class Driver {
 
   file(name, ext = 'png') {
     this.shotIndex += 1;
-    const base = `${String(this.shotIndex).padStart(3, '0')}-${slug(name)}.${ext}`;
+    const base = `${GROUP ? `${slug(GROUP)}-` : ''}${String(this.shotIndex).padStart(3, '0')}-${slug(name)}.${ext}`;
     return { base, full: path.join(OUT, 'shots', base) };
   }
 
@@ -162,6 +167,32 @@ async function withTimeout(promise, ms, label) {
   }
 }
 
+/**
+ * A fresh install with the welcome setup already done (name Tester, Academic, target 7.0), written to the app's own
+ * storage before it reads it, so a group can start straight at Home without going through onboarding.
+ */
+async function seedLearner(d) {
+  await d.launch({ clear: true });
+  await d.page.evaluate(() => {
+    const today = new Date();
+    const day = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
+    localStorage.setItem(
+      'c9.profile',
+      JSON.stringify({
+        state: {
+          profile: { name: 'Tester', module: 'academic', targetBand: 7, currentBand: 5.5, testDate: null, dailyGoalMin: 20, onboarded: true, createdAt: day, avatar: 0 },
+          settings: { theme: 'light', sound: true, motion: 'system', fontScale: 1, ttsRate: 1, ttsAccent: 'auto', hints: true },
+        },
+        version: 1,
+      }),
+    );
+  });
+  await d.launch();
+  const text = await bodyText(d.page);
+  if (/welcome/.test(await d.page.evaluate(() => location.hash)) || !/Tester/.test(text)) throw new Error(`Seeding a learner did not reach Home (${text.slice(0, 200)})`);
+  d.facts[`Start (${GROUP || 'run'})`] = 'A learner who had finished the welcome setup (Tester, Academic, target 7.0) was written to the app storage before this group.';
+}
+
 async function main() {
   const d = new Driver();
   const results = [];
@@ -169,6 +200,7 @@ async function main() {
   let fatal = null;
   try {
     await d.start();
+    if (SEED) await seedLearner(d);
   } catch (e) {
     fatal = e;
   }
@@ -260,59 +292,10 @@ async function main() {
         ? 'The emulator had a silent PulseAudio sound card: audio played into it, but nobody listened to it.'
         : 'The emulator ran without a sound card (-no-audio), because it shut down within a minute of playing sound with one. Playback was checked from the app side only (audio elements playing and advancing, speech start and end events); real sound output was not checked.';
   }
-  writeReport(results, d.facts, Date.now() - started);
+  writeReport(OUT, { mode: MODE, sha: process.env.CHECK_SHA || 'local', group: GROUP, results, facts: d.facts, ms: Date.now() - started });
   const failed = results.filter((r) => r.status === 'fail');
   console.log(`\n${results.length} checks: ${results.filter((r) => r.status === 'pass').length} passed, ${failed.length} failed, ${results.filter((r) => r.status === 'skip').length} skipped.`);
   process.exit(failed.length ? 1 : 0);
-}
-
-function md(s) {
-  return String(s).replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
-}
-
-function writeReport(results, facts, ms) {
-  const icon = { pass: 'PASS', fail: '**FAIL**', skip: 'skip' };
-  const lines = [];
-  lines.push(`# Android checks: ${results.filter((r) => r.status === 'fail').length ? 'some checks failed' : 'all checks passed'}`);
-  lines.push('');
-  lines.push(`Mode: ${MODE}. Commit: ${process.env.CHECK_SHA || 'local'}. Run time: ${Math.round(ms / 60000)} min. Generated ${new Date().toISOString()}.`);
-  lines.push('');
-  lines.push('| Check | Result | Time | Problems |');
-  lines.push('| --- | --- | --- | --- |');
-  for (const r of results) lines.push(`| ${md(r.id)}: ${md(r.title)} | ${icon[r.status]} | ${Math.round(r.ms / 1000)} s | ${md(r.problems.join('; ').slice(0, 300))} |`);
-  lines.push('');
-  if (Object.keys(facts).length) {
-    lines.push('## Device facts');
-    lines.push('');
-    for (const [k, v] of Object.entries(facts)) {
-      lines.push(`### ${k}`);
-      lines.push('');
-      lines.push('```');
-      lines.push(String(v).trim().slice(0, 6000));
-      lines.push('```');
-      lines.push('');
-    }
-  }
-  lines.push('## Details');
-  for (const r of results) {
-    lines.push('');
-    lines.push(`### ${r.id}: ${r.title} (${r.status})`);
-    lines.push('');
-    for (const p of r.problems) lines.push(`- Problem: ${p}`);
-    for (const n of r.notes) lines.push(`- ${n}`);
-    if (r.pageErrors.length) {
-      lines.push('- Uncaught errors:');
-      for (const e of [...new Set(r.pageErrors)].slice(0, 15)) lines.push(`  - \`${e.replace(/`/g, "'")}\``);
-    }
-    if (r.consoleErrors.length) {
-      lines.push(`- Console errors (${r.consoleErrors.length}):`);
-      for (const e of [...new Set(r.consoleErrors)].slice(0, 15)) lines.push(`  - \`${e.replace(/`/g, "'")}\``);
-    }
-    if (r.shots.length) lines.push(`- Screenshots: ${r.shots.join(', ')}`);
-  }
-  fs.writeFileSync(path.join(OUT, 'report.md'), `${lines.join('\n')}\n`);
-  fs.writeFileSync(path.join(OUT, 'results.json'), JSON.stringify({ facts, results }, null, 2));
-  console.log(`Report: ${path.join(OUT, 'report.md')}`);
 }
 
 main().catch((e) => {

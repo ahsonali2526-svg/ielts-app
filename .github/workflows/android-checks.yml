@@ -1,13 +1,16 @@
 name: Android checks
 
-# Runs the real Android app on an Android emulator and goes through every screen and feature: onboarding and the
+# Runs the real Android app on Android emulators and goes through every screen and feature: onboarding and the
 # placement test, each skill, the phone's voices, the microphone, mock tests, progress, settings (reminders, backup,
 # restore, reset), restart, back button, dark mode, offline and every route. A debug build of the same commit is driven
 # with Playwright through the WebView's debugging socket; the release APK from the "android-test" release gets a clean
 # install and launch check.
 #
-# The report and the screenshots go on the "android-checks" pre-release (recreated each run), so they can be read
-# without downloading Actions artifacts. Free: GitHub-hosted runners on a public repo, open-source tools only.
+# The checks run in four groups, each on its own fresh emulator in parallel, so one stuck emulator cannot take every
+# check with it; a group whose emulator stops is run once more on a new one. Groups after the first start from a
+# learner who has finished the welcome setup. One report and the screenshots go on the "android-checks" pre-release
+# (recreated each run), so they can be read without downloading Actions artifacts. Free: GitHub-hosted runners on a
+# public repo, open-source tools only.
 on:
   workflow_run:
     workflows: ["Android APK"]
@@ -49,34 +52,32 @@ env:
   TARGET: google_apis_playstore
   ARCH: x86_64
   PROFILE: pixel_5
+  # The check groups. Each runs on its own emulator; keep every check id in exactly one group.
+  CHECK_GROUPS: >-
+    setup=device,first-launch,onboarding,home,practise-sheet,phone-voices;
+    skills=listening,reading,writing,speaking;
+    learning=mock-test,progress,learn,vocabulary,grammar,word-game,tools;
+    settings=restart,back-button,dark-mode,reminders,backup-share,restore,offline,all-routes,reset,release-apk
 
 jobs:
-  checks:
+  build:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 130
-    env:
-      CHECK_SHA: ${{ github.event.workflow_run.head_sha || inputs.ref || 'android-test' }}
-      OUT: out/android-checks
+    timeout-minutes: 40
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+      sha7: ${{ steps.commit.outputs.sha7 }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ env.CHECK_SHA }}
-
-      # The checks themselves always come from this workflow's own commit, so an older app commit can be checked too.
-      - uses: actions/checkout@v4
-        with:
-          path: .checks
-      - name: Use the newest checks
-        run: |
-          rm -rf e2e-android
-          cp -r .checks/e2e-android e2e-android
-          rm -rf .checks
+          ref: ${{ github.event.workflow_run.head_sha || inputs.ref || 'android-test' }}
 
       - name: Resolve the commit
+        id: commit
         run: |
           SHA=$(git rev-parse HEAD)
-          echo "CHECK_SHA=$SHA" >> "$GITHUB_ENV"
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+          echo "sha7=${SHA::7}" >> "$GITHUB_OUTPUT"
           echo "SHA7=${SHA::7}" >> "$GITHUB_ENV"
           git log -1 --format='Checking %h: %s'
 
@@ -98,12 +99,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p release-apk
-          if gh release download android-test --pattern "cloud-nine-ielts-${SHA7}.apk" --dir release-apk; then
-            echo "RELEASE_APK=$PWD/release-apk/cloud-nine-ielts-${SHA7}.apk" >> "$GITHUB_ENV"
-            ls -l release-apk
+          mkdir -p apks
+          if gh release download android-test --pattern "cloud-nine-ielts-${SHA7}.apk" --dir apks; then
+            mv "apks/cloud-nine-ielts-${SHA7}.apk" apks/release.apk
+            echo "RELEASE_APK=$PWD/apks/release.apk" >> "$GITHUB_ENV"
           else
-            echo "No release APK for ${SHA7} on android-test; the release smoke check will be skipped."
+            echo "No release APK for ${SHA7} on android-test; the release launch check will be skipped."
           fi
 
       # The release build carries recorded audio (voiced in the "Android APK" workflow, which takes a while). The debug
@@ -135,23 +136,84 @@ jobs:
           chmod +x gradlew
           build() { ./gradlew assembleDebug --no-daemon; }
           build || (echo 'Retrying once after a download error'; sleep 60; build)
-          ls -l app/build/outputs/apk/debug/
-          echo "DEBUG_APK=$PWD/app/build/outputs/apk/debug/app-debug.apk" >> "$GITHUB_ENV"
+          cp app/build/outputs/apk/debug/app-debug.apk ../apks/debug.apk
+          ls -l ../apks
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apks
+          path: apks
+          retention-days: 3
+
+  checks:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [setup, skills, learning, settings]
+    env:
+      CHECK_SHA: ${{ needs.build.outputs.sha }}
+      GROUP: ${{ matrix.group }}
+      OUT: out/${{ matrix.group }}
+      CHECKS_TIMEOUT: 50m
+      CHECKS_DEADLINE_MIN: 45
+      AUDIO_MODE: ${{ inputs.audio || 'none' }}
+      GPU: ${{ inputs.gpu || 'swiftshader_indirect' }}
+    steps:
+      # Only the check scripts are needed here (the app comes as an APK), from this workflow's own commit.
+      - uses: actions/checkout@v4
+
+      - name: Pick this group's checks
+        id: plan
+        run: |
+          LIST=$(echo "$CHECK_GROUPS" | tr ';' '\n' | sed 's/^ *//' | grep "^${GROUP}=" | cut -d= -f2)
+          if [ -n "${{ inputs.only }}" ]; then
+            LIST=$(comm -12 <(echo "$LIST" | tr ',' '\n' | sort) <(echo "${{ inputs.only }}" | tr ',' '\n' | sort) | paste -sd, -)
+          fi
+          echo "ONLY=$LIST" >> "$GITHUB_ENV"
+          echo "run=$([ -n "$LIST" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          # Every group but the first starts from a learner who has finished the welcome setup.
+          echo "SEED=$([ "$GROUP" = setup ] && echo false || echo true)" >> "$GITHUB_ENV"
+          # The other graphics mode, for a second try when the emulator stops.
+          echo "GPU_RETRY=$([ "$GPU" = guest ] && echo swiftshader_indirect || echo guest)" >> "$GITHUB_ENV"
+          echo "Group $GROUP: ${LIST:-nothing to run}"
+
+      - uses: actions/setup-node@v4
+        if: steps.plan.outputs.run == 'true'
+        with:
+          node-version: 22
 
       - name: Install the check tools
+        if: steps.plan.outputs.run == 'true'
         working-directory: e2e-android
         run: npm ci --no-audit --no-fund
 
+      - uses: actions/download-artifact@v4
+        if: steps.plan.outputs.run == 'true'
+        with:
+          name: apks
+          path: apks
+
+      - name: Find the APKs
+        if: steps.plan.outputs.run == 'true'
+        run: |
+          echo "DEBUG_APK=$PWD/apks/debug.apk" >> "$GITHUB_ENV"
+          if [ -f apks/release.apk ]; then echo "RELEASE_APK=$PWD/apks/release.apk" >> "$GITHUB_ENV"; fi
+          ls -l apks
+
       - name: Enable KVM
+        if: steps.plan.outputs.run == 'true'
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
-      # A silent sound card for the emulator (PulseAudio with a null sink): the phone's voices then really play and
-      # finish, and the microphone records silence, as on a phone in a quiet room.
+      # Only for trials: a silent PulseAudio sound card. By default the emulator has no sound card (-no-audio), because
+      # it stopped within a minute of playing sound with one; playback is then checked from the app side.
       - name: Give the emulator a sound card
-        if: ${{ inputs.audio == 'pulse' }}
+        if: steps.plan.outputs.run == 'true' && inputs.audio == 'pulse'
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q --no-install-recommends pulseaudio pulseaudio-utils
@@ -160,12 +222,12 @@ jobs:
           pactl load-module module-null-sink sink_name=c9null sink_properties=device.description=c9null
           pactl set-default-sink c9null
           pactl set-default-source c9null.monitor
-          pactl info | grep -E 'Default (Sink|Source)'
           echo "PULSE_SERVER=unix:$(pactl info | sed -n 's/^Server String: //p')" >> "$GITHUB_ENV"
           echo "QEMU_AUDIO_DRV=pa" >> "$GITHUB_ENV"
 
       - name: Run the checks on the emulator
-        timeout-minutes: 100
+        if: steps.plan.outputs.run == 'true'
+        timeout-minutes: 60
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: ${{ env.API_LEVEL }}
@@ -174,32 +236,97 @@ jobs:
           profile: ${{ env.PROFILE }}
           ram-size: ${{ inputs.ram || '4096M' }}
           disk-size: 6000M
-          emulator-options: -no-snapshot -no-window -gpu ${{ inputs.gpu || 'swiftshader_indirect' }} -no-boot-anim -camera-back none -camera-front none ${{ inputs.audio != 'pulse' && '-no-audio' || '' }}
+          emulator-options: -no-snapshot -no-window -gpu ${{ env.GPU }} -no-boot-anim -camera-back none -camera-front none ${{ inputs.audio != 'pulse' && '-no-audio' || '' }}
           disable-animations: true
           emulator-boot-timeout: 900
           script: bash e2e-android/emulator.sh
-        env:
-          ONLY: ${{ inputs.only }}
-          AUDIO_MODE: ${{ inputs.audio || 'none' }}
+
+      # When the emulator stopped part-way, the whole group runs again on a new emulator with the other graphics mode.
+      - name: Keep the first try
+        if: always() && steps.plan.outputs.run == 'true' && hashFiles(format('{0}/emulator-lost', env.OUT)) != ''
+        run: |
+          mv "$OUT" "$OUT-first-try"
+          mkdir -p "$OUT"
+          cp "$OUT-first-try/logcat.txt" "$OUT/logcat-first-try.txt" 2>/dev/null || true
+          cp "$OUT-first-try/host-memory.txt" "$OUT/host-memory-first-try.txt" 2>/dev/null || true
+          echo "First try stopped; running again with -gpu $GPU_RETRY" | tee "$OUT/retried"
+
+      - name: Run the checks again on a new emulator
+        if: always() && steps.plan.outputs.run == 'true' && hashFiles(format('{0}/retried', env.OUT)) != ''
+        timeout-minutes: 60
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ env.API_LEVEL }}
+          target: ${{ env.TARGET }}
+          arch: ${{ env.ARCH }}
+          profile: ${{ env.PROFILE }}
+          ram-size: ${{ inputs.ram || '4096M' }}
+          disk-size: 6000M
+          emulator-options: -no-snapshot -no-window -gpu ${{ env.GPU_RETRY }} -no-boot-anim -camera-back none -camera-front none ${{ inputs.audio != 'pulse' && '-no-audio' || '' }}
+          disable-animations: true
+          emulator-boot-timeout: 900
+          script: bash e2e-android/emulator.sh
+
+      - name: Keep this group's results
+        if: always() && steps.plan.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-checks-${{ matrix.group }}
+          path: ${{ env.OUT }}
+          retention-days: 14
+          if-no-files-found: warn
+
+  report:
+    needs: [build, checks]
+    if: always() && needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CHECK_SHA: ${{ needs.build.outputs.sha }}
+      SHA7: ${{ needs.build.outputs.sha7 }}
+      OUT: out/android-checks
+      ONLY: ${{ inputs.only }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: android-checks-*
+          path: groups
+
+      - name: Merge the groups into one report
+        run: |
+          ls groups || true
+          DIRS=()
+          for g in setup skills learning settings; do DIRS+=("groups/android-checks-$g"); done
+          node e2e-android/merge.mjs --out "$OUT" "${DIRS[@]}"
 
       - name: Publish the report and screenshots
-        if: always()
         timeout-minutes: 10
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p "$OUT"
-          [ -f "$OUT/report.md" ] || echo "# Android checks did not produce a report" > "$OUT/report.md"
-          (cd "$OUT" && zip -qr ../android-checks-shots.zip shots 2>/dev/null || true)
-          gzip -kf "$OUT/logcat.txt" 2>/dev/null || true
-          RESULT=$([ "$(cat "$OUT/exit-code" 2>/dev/null)" = "0" ] && echo "passed" || echo "found problems")
+          (cd "$OUT" && zip -qr ../android-checks-shots.zip shots)
+          mkdir -p out/logs
+          for g in groups/android-checks-*; do
+            n=${g#groups/android-checks-}
+            for f in "$g"/logcat*.txt "$g"/host*.txt "$g"/logcat-crash.txt; do
+              [ -f "$f" ] && cp "$f" "out/logs/$n-$(basename "$f")"
+            done
+          done
+          (cd out/logs && zip -qr ../android-checks-logs.zip . 2>/dev/null || true)
+          RESULT=$([ "$(cat "$OUT/exit-code")" = "0" ] && echo "passed" || echo "found problems")
           {
             echo "Emulator checks of commit ${SHA7} ${RESULT}. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
             echo
-            sed -n '1,80p' "$OUT/report.md"
+            sed -n '1,60p' "$OUT/report.md"
           } > notes.md
-          FILES=("$OUT/report.md")
-          for f in out/android-checks-shots.zip "$OUT/results.json" "$OUT/logcat.txt.gz" "$OUT/logcat-crash.txt" "$OUT/host.txt" "$OUT/host-memory.txt"; do [ -f "$f" ] && FILES+=("$f"); done
+          FILES=("$OUT/report.md" "$OUT/results.json" out/android-checks-shots.zip)
+          [ -f out/android-checks-logs.zip ] && FILES+=(out/android-checks-logs.zip)
           cat "$OUT/report.md" >> "$GITHUB_STEP_SUMMARY"
           # No --target: the tag goes on the newest commit of main. A tag on an older commit whose workflow files differ
           # from main's needs the "workflows" permission, which this token does not have (that was the HTTP 403).
@@ -209,18 +336,7 @@ jobs:
             --notes-file notes.md \
             --prerelease
 
-      # A second copy of everything (also the case when the release could not be made).
-      - name: Keep the report as a run artifact
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: android-checks
-          path: ${{ env.OUT }}
-          retention-days: 14
-          if-no-files-found: warn
-
       - name: Fail when a check failed
-        if: always()
         run: |
           CODE=$(cat "$OUT/exit-code" 2>/dev/null || echo 1)
           echo "Checks exit code: $CODE"
