@@ -159,6 +159,7 @@ jobs:
       OUT: out/${{ matrix.group }}
       CHECKS_TIMEOUT: 50m
       CHECKS_DEADLINE_MIN: 45
+      TIMEOUT_SCALE: 2
       AUDIO_MODE: ${{ inputs.audio || 'none' }}
       # Graphics drawn inside the phone: slower, but with swiftshader_indirect the whole emulator froze within minutes.
       GPU: ${{ inputs.gpu || 'guest' }}

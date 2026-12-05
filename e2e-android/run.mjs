@@ -31,6 +31,8 @@ const RELEASE_APK = arg('release-apk', '');
 const GROUP = arg('group', '');
 // Start from a learner who has finished the welcome setup, for groups that do not run onboarding themselves.
 const SEED = argv.includes('--seed');
+// Slower emulators (graphics drawn inside the phone) get proportionally longer per check.
+const TIMEOUT_SCALE = Number(process.env.TIMEOUT_SCALE || 1);
 
 mkdirp(path.join(OUT, 'shots'));
 
@@ -253,7 +255,7 @@ async function main() {
     };
     try {
       if (d.page) await dismissCelebrations(d.page);
-      await withTimeout(check.run(ctx), check.timeout ?? 180000, check.id);
+      await withTimeout(check.run(ctx), (check.timeout ?? 180000) * TIMEOUT_SCALE, check.id);
     } catch (e) {
       rec.problems.push(`Stopped: ${e.message.split('\n').slice(0, 3).join(' ')}`.slice(0, 900));
       console.log(`   ✗ ${e.message.split('\n')[0]}`);

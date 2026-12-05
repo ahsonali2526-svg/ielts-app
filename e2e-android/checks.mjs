@@ -447,11 +447,13 @@ export const checks = [
       await go(p, '/mock/academic-1?scope=reading');
       await startSection(t, 'Reading');
       for (let part = 1; part <= 3; part += 1) {
-        const tab = await visible(p.getByRole('radio', { name: new RegExp(`^Part ${part}$`) }));
+        // The passage switcher: "Passage 2" on wide screens, just "2" on phones (inside the "Passages" group).
+        const group = p.getByRole('radiogroup', { name: /Passages|Sections/ });
+        const tab = (await visible(group.getByRole('radio', { name: new RegExp(`^(Passage |Section )?${part}$`) }))) ?? (await visible(p.getByRole('radio', { name: new RegExp(`^(Passage|Section|Part) ${part}$`) })));
         if (tab) {
           await press(tab);
           await sleep(600);
-        }
+        } else if (part > 1) t.fail(`No switch to passage ${part} in the mock Reading section`);
         await answerQuestionSet(t, `mock reading part ${part}`);
       }
       await t.shot('mock-reading-answered');
