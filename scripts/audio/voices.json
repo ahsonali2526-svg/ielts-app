@@ -8,7 +8,6 @@
     "en_GB-alba-medium": { "path": "en/en_GB/alba/medium", "licence": "CC BY 4.0", "cardMustContain": "creativecommons.org/licenses/by/4.0" },
     "en_US-kristin-medium": { "path": "en/en_US/kristin/medium", "licence": "Public domain", "cardMustContain": "public domain" },
     "en_US-ljspeech-medium": { "path": "en/en_US/ljspeech/medium", "licence": "Public domain", "cardMustContain": "public domain" },
-    "en_US-john-medium": { "path": "en/en_US/john/medium", "licence": "Public domain", "cardMustContain": "public domain" },
     "en_US-norman-medium": { "path": "en/en_US/norman/medium", "licence": "Public domain", "cardMustContain": "public domain" },
     "en_US-joe-medium": { "path": "en/en_US/joe/medium", "licence": "CC0", "cardMustContain": "CC0" }
   },
@@ -50,7 +49,6 @@
 
     "vctk-p303": { "model": "en_GB-vctk-medium", "speaker": "p303", "accent": "canadian", "gender": "female" },
     "vctk-p307": { "model": "en_GB-vctk-medium", "speaker": "p307", "accent": "canadian", "gender": "female" },
-    "vctk-p312": { "model": "en_GB-vctk-medium", "speaker": "p312", "accent": "canadian", "gender": "female" },
     "vctk-p317": { "model": "en_GB-vctk-medium", "speaker": "p317", "accent": "canadian", "gender": "female" },
     "vctk-p343": { "model": "en_GB-vctk-medium", "speaker": "p343", "accent": "canadian", "gender": "female" },
     "vctk-p302": { "model": "en_GB-vctk-medium", "speaker": "p302", "accent": "canadian", "gender": "male" },
@@ -67,7 +65,6 @@
     "vctk-p306": { "model": "en_GB-vctk-medium", "speaker": "p306", "accent": "american", "gender": "female" },
     "vctk-p318": { "model": "en_GB-vctk-medium", "speaker": "p318", "accent": "american", "gender": "female" },
     "vctk-p341": { "model": "en_GB-vctk-medium", "speaker": "p341", "accent": "american", "gender": "female" },
-    "john": { "model": "en_US-john-medium", "accent": "american", "gender": "male" },
     "norman": { "model": "en_US-norman-medium", "accent": "american", "gender": "male" },
     "joe": { "model": "en_US-joe-medium", "accent": "american", "gender": "male" },
     "vctk-p311": { "model": "en_GB-vctk-medium", "speaker": "p311", "accent": "american", "gender": "male" },

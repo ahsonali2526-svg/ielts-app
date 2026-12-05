@@ -33,11 +33,25 @@ class Normalise(unittest.TestCase):
         self.same("which brings it down to 96 pounds", "which brings it down to £96")
         self.same("12 pounds 50", "£12.50")
         self.same("we pushed it back to 6:30", "we pushed it back to 6.30")
+        self.same("it starts at 8 o'clock", "it starts at 8:00")
+        self.same("it starts at eight o'clock", "it starts at 8 oclock")
         self.same("the ninth of May", "the 9th of May")
         self.assertEqual(tokens("the 9th of May"), ["the", "9", "may"])
         self.same("19 99", "1999")
         self.same("19 oh 3", "1903")
         self.same("twenty per cent", "20%")
+
+    def test_words_that_only_look_like_numbers(self):
+        self.assertEqual(tokens("without any one bee"), ["without", "any", "one", "bee"])
+        self.assertEqual(tokens("Oh, you're right"), ["oh", "you", "are", "right"])
+        self.assertEqual(tokens("Napoleon the Third")[-1], tokens("Napoleon III")[-1])
+        self.same("December the second", "December 2")
+        self.assertEqual(tagged("No, not one.")[-1], ("one", "word"))
+
+    def test_dictated_letters(self):
+        self.same("It's D. E. V. E. R. E. Double L.", "It's D-E-V-E-R-E-L-L.")
+        say, heard = compact("M. A. R. I. S. A. Dot. T, at hilltopmail dot com."), compact("M-A-R-I-S-A.T at hilltopmail.com")
+        self.assertEqual(say.replace("dot", ""), heard.replace("dot", ""))
 
     def test_british_and_american_spelling(self):
         self.same("the colour of the centre", "the color of the center")

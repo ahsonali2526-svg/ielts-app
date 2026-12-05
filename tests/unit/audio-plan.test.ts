@@ -146,6 +146,42 @@ describe('speakable', () => {
     expect(speakable('Only £1 and £0.50 and $3.05.')).toBe('Only 1 pound and 50 p and 3 dollars 5.');
     expect(speakable('Built in 1884, closed in 1905, rebuilt in 1900 and again in 2015.')).toBe('Built in 18 84, closed in 19 oh 5, rebuilt in 19 hundred and again in 20 15.');
     expect(speakable('In 2005 at 10:40, 1,700 people and 15.25 metres; room 1999b.')).toBe('In 2005 at 10:40, 1,700 people and 15.25 metres; room 1999b.');
-    expect(speakable('In the 1990s, B1999 and 1999.')).toBe('In the 19 90s, B1999 and 19 99.');
+    expect(speakable('In the 1990s, B1999 and 1999.')).toBe('In the 19 nineties, B1999 and 19 99.');
+  });
+
+  it('says decades as words, not "fifty z"', () => {
+    expect(speakable('In the 1850s and the 1900s, and again in the 2000s.')).toBe('In the 18 fifties and the 19 hundreds, and again in the two thousands.');
+    expect(speakable("Back in the 70s, the '60s and the early 1020s; people in their 20s.")).toBe('Back in the seventies, the sixties and the early 10 twenties; people in their twenties.');
+    expect(speakable('From 100s of shops, 850s and 00s.')).toBe('From 100s of shops, 850s and 00s.');
+  });
+
+  it('splits number words so "sixty-five" is not heard as "six to five"', () => {
+    expect(speakable("It's forty-five pounds for people over sixty-five, and a ninety-minute nap. Twenty-one!")).toBe(
+      "It's forty five pounds for people over sixty five, and a ninety minute nap. Twenty one!",
+    );
+    expect(speakable('A well-known, twenty-something pre-war plan.')).toBe('A well-known, twenty something pre-war plan.');
+  });
+
+  it('dictates spelled names one letter at a time, with a pause after each', () => {
+    expect(speakable("It's D, E, V, E, R, E, double L.")).toBe("It's D. E. V. E. R. E. Double L.");
+    expect(speakable('Is that R, I, D, G, W, E, L, L?')).toBe('Is that R. I. D. G. W. E. L. L?');
+    expect(speakable('Is that O, R, C, H, A, R, D, as in apple trees?')).toBe('Is that O. R. C. H. A. R. D, as in apple trees?');
+    expect(speakable('E, double L. Sorry.')).toBe('E. Double L. Sorry.');
+    expect(speakable("It's marisa dot t, that's M, A, R, I, S, A dot T, at hilltopmail dot com.")).toBe(
+      "It's marisa dot t, that's M. A. R. I. S. A. Dot. T, at hilltopmail dot com.",
+    );
+    expect(speakable("It's B, A, 2, 7, R, M. It's B, S, 3, oh, hang on.")).toBe("It's B. A. 2. 7. R. M. It's B. S. 3, oh, hang on.");
+  });
+
+  it('leaves lists and short letter pairs alone', () => {
+    expect(speakable('Choose A, B or C. Questions 1, 2, 3 and 4. A W, H in them. I was in coach C, I think.')).toBe(
+      'Choose A, B or C. Questions 1, 2, 3 and 4. A W, H in them. I was in coach C, I think.',
+    );
+  });
+
+  it('says a time on the hour as people do, not "nine zero zero"', () => {
+    expect(speakable('Open from 9:00 until 3:30.')).toBe("Open from 9 o'clock until 3:30.");
+    expect(speakable('From 9:00 am to 1:00 p.m., and 7:00 to 9:00pm.')).toBe("From 9 am to 1 p.m., and 7 o'clock to 9pm.");
+    expect(speakable('The last train is at 13:00, the first at 0:00, and 10:05 is fine.')).toBe('The last train is at 13 hundred, the first at 0 hundred, and 10:05 is fine.');
   });
 });

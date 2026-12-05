@@ -22,7 +22,8 @@ ORDINALS = {
     "fourteenth": "14", "fifteenth": "15", "sixteenth": "16", "seventeenth": "17", "eighteenth": "18",
     "nineteenth": "19", "twentieth": "20", "thirtieth": "30",
 }
-WORD_DIGITS = {"one": "1"}  # Whisper's normaliser leaves a lone "1" as "one"
+ROMAN = {"ii": "2", "iii": "3", "iv": "4", "vi": "6", "vii": "7", "viii": "8", "ix": "9", "xi": "11", "xii": "12",
+         "xiii": "13", "xiv": "14", "xv": "15", "xvi": "16"}  # "Napoleon III", "Louis XV"
 # Spoken-form words that mean nothing on paper (a price said "96 pounds" is written "£96").
 MONTHS = {"january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"}
 FILLER = {"pounds", "pound", "pence", "dollars", "dollar", "euros", "euro", "cents", "percent"}
@@ -42,6 +43,8 @@ def _pre(text: str) -> str:
     t = re.sub(r"(?<=\d)(?=[A-Za-z]{2,}\b)(?!(?:st|nd|rd|th|s)\b)", " ", t)
     # Leading zeros survive the number parser only as "oh": "07700" -> "oh 7700", "007" -> "oh oh 7".
     t = re.sub(r"\b(0+)(\d+)\b", lambda m: "oh " * len(m.group(1)) + m.group(2), t)
+    # "8 o'clock" is 8:00 (the normaliser would make "o" a zero: "80 clock").
+    t = re.sub(r"\bo'?\s?clock\b", " oclock ", t, flags=re.I)
     # Web and email addresses as they are said: "hilltopmail.com" -> "hilltopmail dot com", "@" -> "at".
     t = re.sub(r"(?<=\w)\.(?=(?:com|org|net|co|uk|ac|edu|gov)\b)", " dot ", t, flags=re.I)
     t = t.replace("@", " at ")
@@ -64,15 +67,27 @@ def tagged(text: str) -> List[Tuple[str, str]]:
     if not text:
         return []
     raw = _whisper()(_pre(text)).split()
-    out: List[str] = []
+    words: List[str] = []
     for tok in raw:
         tok = re.sub(r"[^a-z0-9]", "", tok.lower())
-        if not tok:
+        if not tok or tok in FILLER:
             continue
-        tok = ORDINALS.get(tok, WORD_DIGITS.get(tok, tok))
+        tok = ROMAN.get(tok, tok)
         tok = re.sub(r"^(\d+)(?:st|nd|rd|th|s)$", r"\1", tok)
-        if tok in FILLER:
+        words.append(tok)
+    out: List[str] = []
+    for k, tok in enumerate(words):
+        prev = words[k - 1] if k else ""
+        prev2 = words[k - 2] if k > 1 else ""
+        nxt = words[k + 1] if k + 1 < len(words) else ""
+        nxt2 = words[k + 2] if k + 2 < len(words) else ""
+        if tok in ORDINALS and (nxt in MONTHS or (nxt == "of" and nxt2 in MONTHS) or prev in MONTHS or (prev == "the" and prev2 in MONTHS)):
+            tok = ORDINALS[tok]  # a date: "the ninth of May" is "9 May" ("a second language" stays a word)
+        elif tok == "oclock" and prev.isdigit():
+            out[-1] = prev + "00" if len(prev) <= 2 else prev
             continue
+        elif tok == "one" and (prev.isdigit() or nxt.isdigit()):
+            tok = "1"  # Whisper's normaliser leaves a lone 1 as "one"; inside a number it is a digit
         out.append(tok)
     # "double l" -> "ll", "triple 0" -> "000".
     doubled: List[Tuple[str, bool]] = []  # (token, came from a spelling)
@@ -94,7 +109,10 @@ def tagged(text: str) -> List[Tuple[str, str]]:
                 fixed.append(("o" * len(tok), True))
                 continue
         fixed.append((tok, spelled))
-    return _dates(_join_runs(fixed))
+    joined = _join_runs(fixed)
+    # A lone 0 is the word "oh" ("Oh, you're right"), not a number.
+    joined = [("oh", "word") if (t, k) == ("0", "number") else (t, k) for t, k in joined]
+    return _dates(joined)
 
 
 def _dates(toks: List[Tuple[str, str]]) -> List[Tuple[str, str]]:
