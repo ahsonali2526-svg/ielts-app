@@ -11,7 +11,7 @@ import { dayKey } from '@/lib/dates';
 import { useGame } from '@/store/game';
 import { useProfile } from '@/store/profile';
 import { useReminders, type ReminderData } from '@/store/reminders';
-import { applyReminderPlan, isNative, type ScheduleOutcome } from './notifications';
+import { applyReminderPlan, cancelAllReminders, isNative, type ScheduleOutcome } from './notifications';
 import { planReminders, type ReminderContext } from './reminderPlan';
 
 /** The current reminder settings (data only). */
@@ -56,10 +56,29 @@ export function syncReminders(force = false): Promise<ScheduleOutcome> {
   return run.catch((): ScheduleOutcome => 'failed');
 }
 
-/** Forget the last sync, so the next one always reschedules (used after a reset). */
+/** Forget the last sync, so the next one always reschedules. */
 export function forgetReminderSync(): void {
   lastSignature = null;
   lastOutcome = null;
+}
+
+/**
+ * Cancel every scheduled reminder after "Reset all progress". It waits its turn behind any sync already under way,
+ * so a reschedule that started just before the reset cannot land after this cancel and leave alarms behind. The
+ * reset has already put the settings back to their defaults (every reminder off), so later syncs plan nothing
+ * until the learner turns a reminder on again.
+ */
+export function clearAllReminders(): Promise<void> {
+  const run = queue.then(async () => {
+    try {
+      await cancelAllReminders();
+    } finally {
+      // Whatever the last sync remembered no longer describes the phone.
+      forgetReminderSync();
+    }
+  });
+  queue = run.catch(() => undefined);
+  return run.catch(() => undefined);
 }
 
 let installed = false;

@@ -70,6 +70,9 @@ function SummaryList({ summary }: { summary: BackupSummary }) {
 
 type Pending = { summary: BackupSummary; text: string; source: string };
 
+/** Longest wait for the phone to cancel its reminders after a reset. */
+const RESET_WAIT_MS = 3000;
+
 export function DataSection({ meta, index }: { meta: SectionMeta; index: number }) {
   const navigate = useNavigate();
   const device = useDeviceSummary();
@@ -198,9 +201,13 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
     toast.success(name ? `Welcome back, ${name}` : 'Welcome back', { description: 'Your progress is restored on this device.', icon: <Sparkles /> });
   };
 
-  const reset = () => {
-    if (!matchesResetWord(resetWord)) return;
-    resetAll();
+  const [resetting, setResetting] = useState(false);
+  const reset = async () => {
+    if (!matchesResetWord(resetWord) || resetting) return;
+    setResetting(true);
+    // Wait for the phone to cancel its reminders before moving on (never more than a few seconds).
+    await Promise.race([resetAll(), new Promise<void>((done) => setTimeout(done, RESET_WAIT_MS))]);
+    setResetting(false);
     setResetOpen(false);
     setResetWord('');
     toast.success('Fresh start', { description: 'Everything is cleared. Let us set things up again.' });
@@ -395,7 +402,7 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
             >
               Cancel
             </Button>
-            <Button variant="danger" icon={RotateCcw} disabled={!matchesResetWord(resetWord)} onClick={reset}>
+            <Button variant="danger" icon={RotateCcw} disabled={!matchesResetWord(resetWord)} loading={resetting} onClick={() => void reset()}>
               Reset everything
             </Button>
           </>
@@ -405,7 +412,7 @@ export function DataSection({ meta, index }: { meta: SectionMeta; index: number 
           className="flex flex-col gap-3"
           onSubmit={(event) => {
             event.preventDefault();
-            reset();
+            void reset();
           }}
         >
           {!empty ? (

@@ -72,13 +72,29 @@ async function ensureChannel(): Promise<void> {
   }
 }
 
-/** Cancel every reminder this app may have scheduled. */
+/**
+ * Cancel every reminder this app may have scheduled: the known ids, then everything the plugin still lists as
+ * pending (an id from an older build, or one this build no longer plans), then the plugin's own cancel-all as a
+ * last sweep. Each step is best effort, so one refusal never stops the others.
+ */
 export async function cancelAllReminders(): Promise<void> {
   if (!isNative()) return;
   try {
     await LocalNotifications.cancel({ notifications: ALL_REMINDER_IDS.map((id) => ({ id })) });
   } catch {
     /* nothing scheduled */
+  }
+  try {
+    const { notifications } = await LocalNotifications.getPending();
+    const left = notifications.map((n) => ({ id: n.id })).filter((n) => Number.isInteger(n.id));
+    if (left.length > 0) await LocalNotifications.cancel({ notifications: left });
+  } catch {
+    /* the plugin could not list them: the known ids above are all this build schedules */
+  }
+  try {
+    await LocalNotifications.cancelAll();
+  } catch {
+    /* older plugin without cancelAll */
   }
 }
 

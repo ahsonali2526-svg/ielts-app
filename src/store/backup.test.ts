@@ -26,8 +26,8 @@ function seedExtras() {
   flushStorage();
 }
 
-beforeEach(() => {
-  resetAll();
+beforeEach(async () => {
+  await resetAll();
   window.localStorage.clear();
   window.sessionStorage.clear();
   cancelAllReminders.mockClear();
@@ -118,12 +118,15 @@ describe('backup extras', () => {
 });
 
 describe('resetAll', () => {
-  it('removes every c9 entry, resets reminders and cancels the scheduled ones', () => {
+  it('removes every c9 entry, resets reminders and cancels the scheduled ones', async () => {
     seedExtras();
     window.sessionStorage.setItem('c9.onboarding.draft', '{"step":2}');
     window.sessionStorage.setItem('other.session', 'keep');
     window.localStorage.setItem('c9.future.feature', '1');
-    resetAll();
+    const done = resetAll();
+    // The stores are back to their defaults straight away; the phone's cancel follows.
+    expect(useReminders.getState()).toMatchObject({ daily: false, streakSaver: false, testEve: false });
+    await done;
     const left: string[] = [];
     for (let i = 0; i < window.localStorage.length; i += 1) left.push(window.localStorage.key(i) ?? '');
     expect(left.filter((key) => key.startsWith('c9.'))).toEqual([]);

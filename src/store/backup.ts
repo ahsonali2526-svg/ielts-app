@@ -6,8 +6,7 @@
  *   const result = importAll(text);              // { ok: true } or { ok: false, error: 'friendly message' }
  *   resetAll();                                  // back to a brand-new learner
  */
-import { cancelAllReminders } from '@/lib/native/notifications';
-import { forgetReminderSync } from '@/lib/native/reminders';
+import { clearAllReminders } from '@/lib/native/reminders';
 import { clearMemoryStorage, dataOf, deepMerge, flushStorage, isPlainObject, safeStorage, STORE_VERSION } from '@/lib/storage';
 import { cleanGame, initialGame, useGame, type GameData } from './game';
 import { cleanProfile, initialProfile, useProfile, type ProfileData } from './profile';
@@ -200,8 +199,10 @@ function removeAppKeys(storage: () => Storage | null | undefined): void {
 /**
  * Wipe everything: profile, progress, game, flashcards and reminders go back to their starting state, every other
  * `c9.*` entry (reading sessions, preferences, drafts) is removed, and reminders scheduled on the phone are cancelled.
+ * The stores change at once; the returned promise settles once the phone has cancelled its reminders, so a caller
+ * that moves on (to the welcome screen) can wait for that first.
  */
-export function resetAll(): void {
+export function resetAll(): Promise<void> {
   useProfile.setState(initialProfile());
   useProgress.setState(initialProgress());
   useGame.setState(initialGame());
@@ -217,6 +218,5 @@ export function resetAll(): void {
   removeAppKeys(localStore);
   removeAppKeys(sessionStore);
   clearMemoryStorage();
-  forgetReminderSync();
-  void cancelAllReminders();
+  return clearAllReminders();
 }
