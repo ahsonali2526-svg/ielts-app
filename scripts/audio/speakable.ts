@@ -8,8 +8,7 @@
  *   "1850s"  -> "18 fifties"     (espeak says "eighteen fifty z" for "18 50s"), "1900s" -> "19 hundreds", "70s" -> "seventies"
  *   "9:00"   -> "9 o'clock"      (espeak says "nine zero zero"), "9:00 am" -> "9 am", "13:00" -> "13 hundred"
  *   "sixty-five" -> "sixty five"  (said as one word, recognisers and listeners hear "six to five")
- *   "D, E, V, E, R, E, double L" -> "D. E. V. E. R. E. Double L."   (each letter on its own, with a pause, as an
- *                                    examiner dictates; "A dot T" -> "A. Dot. T." so the A is not read "uh")
+ *   "S, A dot T" -> "S, A, dot, T" (so the A is read as the letter, not "uh")
  * Four-digit numbers in the content are years (quantities are written with a comma, "1,700"), so any 1100 to 1999
  * or 2010 to 2099 not inside a longer number is read as a year.
  */
@@ -61,21 +60,14 @@ const NUMBER_HYPHEN = new RegExp(String.raw`\b(${TENS})-(?=\p{L})`, 'giu');
 const SPELL_ITEM = String.raw`(?:(?:[Dd]ouble|[Tt]riple) )?[A-Z0-9]`;
 const SPELLED_RUN = new RegExp(String.raw`(^|[^\p{L}\p{N}'])(${SPELL_ITEM}(?:(?:, | dot )${SPELL_ITEM})+)(?![\p{L}\p{N}'])`, 'gu');
 
-/** "D, E, V, E, R, E, double L" -> "D. E. V. E. R. E. Double L" (three items or more, or with a double, and a letter). */
+/**
+ * "M, A, R, I, S, A dot T" -> "M, A, R, I, S, A, dot, T": with "dot" set off by commas, the A before it is read as
+ * the letter, not the article "uh". Other spelled runs stay as they are, one sentence with a comma between letters:
+ * read as separate sentences ("D. E. V."), Piper clips the start of each letter and D is heard as E or V.
+ */
 function spellRun(match: string, lead: string, run: string): string {
-  const items = run.split(/(, | dot )/);
-  const out: string[] = [];
-  items.forEach((item, i) => {
-    if (i % 2 === 1) {
-      if (item === ' dot ') out.push('Dot');
-      return;
-    }
-    out.push(item.replace(/^(double|triple) /i, (_m, word: string) => `${word.charAt(0).toUpperCase()}${word.slice(1).toLowerCase()} `));
-  });
-  const letters = out.filter((x) => x !== 'Dot');
-  const doubled = letters.some((x) => x.includes(' '));
-  if (!letters.some((x) => /[A-Z]$/.test(x)) || (letters.length < 3 && !doubled)) return match;
-  return `${lead}${out.join('. ')}`;
+  if (!run.includes(' dot ') || !/[A-Z]/.test(run)) return match;
+  return `${lead}${run.split(' dot ').join(', dot, ')}`;
 }
 
 export function speakable(text: string): string {

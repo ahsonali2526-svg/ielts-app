@@ -61,10 +61,19 @@ def evaluate(target: dict, hyp: Optional[str]) -> dict:
     hyp_c = compact(hyp_toks)
     edits, _ops = edit_ops(ref, hyp_toks)
     issues: List[dict] = []
+    hyp_spelled = Counter(t for t, k in tagged(hyp) if k == "spelled")
+    ref_spelled = Counter(t for t, k in ref_tagged if k == "spelled")
     for a in target.get("answers", []):
         heard = count_in(a["key"], hyp_c)
-        if heard < a["count"]:
-            issues.append({"kind": "answer", "key": a["key"], "detail": f"{a['q']}: answer '{a['answer']}' said {a['count']}x, heard {heard}x"})
+        if heard >= a["count"]:
+            continue
+        spelled = ref_spelled.get(a["key"], 0)
+        if spelled and hyp_spelled.get(a["key"], 0) >= spelled:
+            # The name is spelled out in the clip and every spelling was heard letter for letter: that is what the
+            # learner writes down. Only the name said as a word was missed (rare names defeat the recogniser).
+            issues.append({"kind": "name", "key": a["key"], "detail": f"{a['q']}: answer '{a['answer']}' heard when spelled, not when said as a word"})
+            continue
+        issues.append({"kind": "answer", "key": a["key"], "detail": f"{a['q']}: answer '{a['answer']}' said {a['count']}x, heard {heard}x"})
     hyp_count = Counter(hyp_toks)
     ref_count = Counter((t, k) for t, k in ref_tagged if k in ("number", "spelled"))
     answer_keys = {a["key"] for a in target.get("answers", [])}

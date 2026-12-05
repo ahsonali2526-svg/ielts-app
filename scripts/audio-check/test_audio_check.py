@@ -40,6 +40,8 @@ class Normalise(unittest.TestCase):
         self.same("19 99", "1999")
         self.same("19 oh 3", "1903")
         self.same("twenty per cent", "20%")
+        self.same("after six to twelve months", "after 6-12 months")
+        self.same("It's B, A, 2, 7, R, M.", "It's B-A-2-7-R-M.")
 
     def test_words_that_only_look_like_numbers(self):
         self.assertEqual(tokens("without any one bee"), ["without", "any", "one", "bee"])
@@ -96,6 +98,14 @@ class Evaluate(unittest.TestCase):
         self.assertIn(("answer", "875"), kinds)
         self.assertIn(("answer", "yarrow"), kinds)
         self.assertIn(("number", "18"), kinds)
+
+    def test_a_spelled_answer_heard_letter_for_letter_is_not_an_answer_mistake(self):
+        t = {"id": "y", "voice": "cori", "text": "Ingrid Lindqvist. It's L, I, N, D, Q, V, I, S, T.", "uses": [],
+             "answers": [{"q": "t Q1", "answer": "Lindqvist", "key": "lindqvist", "count": 2}]}
+        issues = evaluate(t, "Ingrid Lindkus. It's L-I-N-D-Q-V-I-S-T.")["issues"]
+        self.assertEqual([i["kind"] for i in issues if i["key"] == "lindqvist"], ["name"])
+        issues = evaluate(t, "Ingrid Lindqvist. It's L-I-N-E-Q-V-I-S-T.")["issues"]
+        self.assertIn("answer", [i["kind"] for i in issues if i["key"] == "lindqvist"])
 
     def test_missing_name_is_flagged(self):
         hyp = "The rent was £895, but it's now £875. It's at 18 Yarrow Close, that's Y, A, double R, O, W. Ask for him."

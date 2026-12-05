@@ -48,6 +48,9 @@ def _pre(text: str) -> str:
     # Web and email addresses as they are said: "hilltopmail.com" -> "hilltopmail dot com", "@" -> "at".
     t = re.sub(r"(?<=\w)\.(?=(?:com|org|net|co|uk|ac|edu|gov)\b)", " dot ", t, flags=re.I)
     t = t.replace("@", " at ")
+    # A range written with a hyphen is said with "to": "6-12 months" is "six to twelve months", not 612.
+    # (Not inside a spelled run such as "B-A-2-7-R-M".)
+    t = re.sub(r"(?<![\w-])(\d+)\s?[-\u2013]\s?(\d+)(?![\w-])", r"\1 to \2", t)
     # Spelled letters written with hyphens ("Y-A-double R-O-W") read as separate letters.
     t = re.sub(r"(?<=\b[A-Za-z])-(?=(?:double |triple )?[A-Za-z]\b)", " ", t)
     return t

@@ -162,15 +162,14 @@ describe('speakable', () => {
     expect(speakable('A well-known, twenty-something pre-war plan.')).toBe('A well-known, twenty something pre-war plan.');
   });
 
-  it('dictates spelled names one letter at a time, with a pause after each', () => {
-    expect(speakable("It's D, E, V, E, R, E, double L.")).toBe("It's D. E. V. E. R. E. Double L.");
-    expect(speakable('Is that R, I, D, G, W, E, L, L?')).toBe('Is that R. I. D. G. W. E. L. L?');
-    expect(speakable('Is that O, R, C, H, A, R, D, as in apple trees?')).toBe('Is that O. R. C. H. A. R. D, as in apple trees?');
-    expect(speakable('E, double L. Sorry.')).toBe('E. Double L. Sorry.');
+  it('keeps a spelled name in one sentence, with "dot" set off so the A before it is the letter', () => {
+    // As separate sentences ("D. E. V."), Piper clipped the start of each letter: the audio check heard D as E or V.
+    expect(speakable("It's D, E, V, E, R, E, double L.")).toBe("It's D, E, V, E, R, E, double L.");
+    expect(speakable('Is that R, I, D, G, W, E, L, L?')).toBe('Is that R, I, D, G, W, E, L, L?');
     expect(speakable("It's marisa dot t, that's M, A, R, I, S, A dot T, at hilltopmail dot com.")).toBe(
-      "It's marisa dot t, that's M. A. R. I. S. A. Dot. T, at hilltopmail dot com.",
+      "It's marisa dot t, that's M, A, R, I, S, A, dot, T, at hilltopmail dot com.",
     );
-    expect(speakable("It's B, A, 2, 7, R, M. It's B, S, 3, oh, hang on.")).toBe("It's B. A. 2. 7. R. M. It's B. S. 3, oh, hang on.");
+    expect(speakable("It's B, A, 2, 7, R, M. Score 3 dot 5.")).toBe("It's B, A, 2, 7, R, M. Score 3 dot 5.");
   });
 
   it('leaves lists and short letter pairs alone', () => {
