@@ -126,7 +126,10 @@ jobs:
           cache: pip
           cache-dependency-path: scripts/audio-check/requirements.txt
 
-      - run: python -m pip install --quiet --disable-pip-version-check -r scripts/audio-check/requirements.txt
+      - name: Install the recogniser and ffmpeg
+        run: |
+          python -m pip install --quiet --disable-pip-version-check -r scripts/audio-check/requirements.txt
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
 
       - name: Keep the recogniser model between runs
         uses: actions/cache@v4
@@ -157,7 +160,6 @@ jobs:
 
   triage:
     needs: [prepare, transcribe]
-    if: ${{ !cancelled() && needs.prepare.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:

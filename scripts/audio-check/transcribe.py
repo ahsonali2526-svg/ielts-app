@@ -13,9 +13,9 @@ Each output line: {"id", "variant": "clip" | "voice:<id>", "model", "text", "sec
 from __future__ import annotations
 
 import argparse
-import io
 import json
 import os
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -52,6 +52,19 @@ def alt_voices(plan_voices: Dict[str, dict], voice: str, count: int = 2) -> List
     return out
 
 
+def load_audio(source) -> "object":
+    """A clip file or WAV bytes as 16 kHz mono float32 samples, decoded by ffmpeg (as Whisper itself does)."""
+    import numpy as np  # noqa: PLC0415
+
+    data = None if isinstance(source, (str, Path)) else source
+    command = ["ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-i", "pipe:0" if data is not None else str(source),
+               "-f", "f32le", "-ac", "1", "-ar", "16000", "-"]
+    result = subprocess.run(command, input=data, capture_output=True, check=False)
+    if result.returncode != 0:
+        raise RuntimeError(f"ffmpeg could not decode {source if data is None else 'audio'}: {result.stderr.decode(errors='replace')[-300:]}")
+    return np.frombuffer(result.stdout, dtype=np.float32).copy()
+
+
 class Recogniser:
     def __init__(self, model: str) -> None:
         from faster_whisper import WhisperModel  # noqa: PLC0415
@@ -62,7 +75,7 @@ class Recogniser:
 
     def __call__(self, audio) -> tuple:
         segments, info = self.model.transcribe(
-            audio,
+            load_audio(audio),
             language="en",
             beam_size=5,
             temperature=0.0,
@@ -106,7 +119,7 @@ def run_first(plan: dict, shard: int, of: int, model: str, clips_dir: Path, out_
             if not path.exists():
                 write_line(out, {"id": clip["id"], "variant": "clip", "model": model, "text": None, "seconds": 0, "error": "clip missing"})
                 continue
-            text, secs = rec(str(path))
+            text, secs = rec(path)
             audio_s += secs
             write_line(out, {"id": clip["id"], "variant": "clip", "model": model, "text": text, "seconds": round(secs, 2)})
             if n % 100 == 0 or n == len(mine):
@@ -118,8 +131,6 @@ def run_first(plan: dict, shard: int, of: int, model: str, clips_dir: Path, out_
 def run_recheck(plan: dict, ids: List[str], shard: int, of: int, model: str, clips_dir: Path, out_path: Path, voices: int) -> None:
     sys.path.insert(0, str(ROOT / "scripts" / "audio"))
     import synth  # noqa: PLC0415 - the generator itself, so the cross-check voices are made exactly like the clips
-    from faster_whisper.audio import decode_audio  # noqa: PLC0415
-
     by_id = {c["id"]: c for c in plan["clips"]}
     wanted = [by_id[i] for i in ids if i in by_id]
     mine = shard_of(wanted, shard, of, weight=lambda c: len(c["text"]) * (1 + voices))
@@ -130,14 +141,13 @@ def run_recheck(plan: dict, ids: List[str], shard: int, of: int, model: str, cli
     with open(out_path, "a", encoding="utf-8") as out:
         for n, clip in enumerate(mine, 1):
             if (clip["id"], "clip") not in seen:
-                text, secs = rec(str(clips_dir / f"{clip['id']}.ogg"))
+                text, secs = rec(clips_dir / f"{clip['id']}.ogg")
                 write_line(out, {"id": clip["id"], "variant": "clip", "model": model, "text": text, "seconds": round(secs, 2)})
             for voice in alt_voices(plan["voices"], clip["voice"], voices):
                 if (clip["id"], f"voice:{voice}") in seen:
                     continue
                 wav, _rate = piper(voice, clip["text"])  # type: ignore[misc]
-                audio = decode_audio(io.BytesIO(wav), sampling_rate=16000)
-                text, secs = rec(audio)
+                text, secs = rec(wav)
                 write_line(out, {"id": clip["id"], "variant": f"voice:{voice}", "model": model, "text": text, "seconds": round(secs, 2)})
             if n % 20 == 0 or n == len(mine):
                 print(f"  {n}/{len(mine)} clips rechecked in {(time.time() - started) / 60:.1f} min", flush=True)
