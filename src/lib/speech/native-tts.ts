@@ -14,6 +14,10 @@ import { TextToSpeech } from '@capacitor-community/text-to-speech';
 
 type Handler = ((event: unknown) => void) | null;
 
+/** How often, and how many times, to ask a starting speech engine for its voices. */
+export const VOICE_RETRY_MS = 1000;
+export const VOICE_RETRIES = 30;
+
 interface NativeVoice {
   default: boolean;
   lang: string;
@@ -66,9 +70,19 @@ class NativeSynthesis {
       if (!u) return;
       u.onboundary?.({ charIndex: info.start, charLength: Math.max(0, info.end - info.start), name: 'word' });
     }).catch(() => undefined);
-    void TextToSpeech.getSupportedVoices()
+    this.loadVoices(0);
+  }
+
+  /**
+   * Asks the phone for its voices. Android starts its speech engine in the background, and until it is ready
+   * the list comes back empty or the call fails, so this keeps asking (about every second for half a minute)
+   * until voices arrive. `refreshVoices` asks again later, for example when the learner comes back to the app
+   * after installing a voice.
+   */
+  private loadVoices(attempt: number): void {
+    TextToSpeech.getSupportedVoices()
       .then(({ voices }) => {
-        this.voices = (voices ?? []).map((v) => ({
+        const list = (voices ?? []).map((v) => ({
           default: Boolean(v.default),
           lang: (v.lang ?? '').replace(/_/g, '-'),
           localService: v.localService !== false,
@@ -78,11 +92,26 @@ class NativeSynthesis {
           name: v.voiceURI || v.name || 'Voice',
           voiceURI: v.voiceURI ?? v.name ?? '',
         }));
+        if (list.length === 0) {
+          this.retryVoices(attempt);
+          return;
+        }
+        this.voices = list;
         const event = { type: 'voiceschanged' };
         this.listeners.forEach((fn) => fn(event));
         this.onvoiceschanged?.(event);
       })
-      .catch(() => undefined);
+      .catch(() => this.retryVoices(attempt));
+  }
+
+  private retryVoices(attempt: number): void {
+    if (attempt >= VOICE_RETRIES) return;
+    setTimeout(() => this.loadVoices(attempt + 1), VOICE_RETRY_MS);
+  }
+
+  /** Lists the phone's voices again (after an install, or when the app returns to the front). */
+  refreshVoices(): void {
+    this.loadVoices(VOICE_RETRIES - 5);
   }
 
   getVoices(): NativeVoice[] {
@@ -163,7 +192,27 @@ export function installNativeSpeech(): void {
     if (window.speechSynthesis && typeof window.SpeechSynthesisUtterance === 'function') return;
     Object.defineProperty(window, 'speechSynthesis', { value: new NativeSynthesis(), configurable: true });
     Object.defineProperty(window, 'SpeechSynthesisUtterance', { value: NativeUtterance, configurable: true });
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') refreshNativeVoices();
+    });
   } catch {
     /* speech stays unavailable; the app already falls back to transcripts */
+  }
+}
+
+/** Asks the phone for its voices again. Does nothing outside the Android app. */
+export function refreshNativeVoices(): void {
+  const synth = (typeof window !== 'undefined' ? window.speechSynthesis : undefined) as unknown;
+  if (synth instanceof NativeSynthesis) synth.refreshVoices();
+}
+
+/** Opens Android's screen for installing text-to-speech voices. Resolves false when that is not possible. */
+export async function openVoiceInstall(): Promise<boolean> {
+  try {
+    if (!Capacitor.isNativePlatform()) return false;
+    await TextToSpeech.openInstall();
+    return true;
+  } catch {
+    return false;
   }
 }
