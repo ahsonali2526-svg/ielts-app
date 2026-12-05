@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  ERROR_BOUNDARY, PKG, adb, appPid, press, dismissCelebrations, answerPickers, bodyText, exerciseLoop, fillVisible, go, has, installSoundSpy, readSoundSpy,
+  ERROR_BOUNDARY, PKG, adb, appPid, press, dismissCelebrations, answerPickers, answerMatchPairs, bodyText, exerciseLoop, fillVisible, go, has, installSoundSpy, readSoundSpy,
   repoPath, screencap, settle, sh, sleep, tap, tapText, uiDump, uiFind, uiTap, visible, waitText,
 } from './lib.mjs';
 
@@ -854,9 +854,11 @@ export const checks = [
       await go(p, '/');
       await tap(p, /^Practise$/);
       await sleep(800);
-      const sheetBefore = Boolean(await visible(p.getByRole('link', { name: /^Listening/ })));
+      // The sheet is a dialog (Home itself also has skill links, so links alone cannot tell).
+      const sheetOpen = async () => Boolean(await visible(p.getByRole('dialog')));
+      const sheetBefore = await sheetOpen();
       const h4 = await back();
-      const sheetAfter = h4.startsWith('#') ? Boolean(await visible(p.getByRole('link', { name: /^Listening/ }))) : false;
+      const sheetAfter = h4.startsWith('#') ? await sheetOpen() : false;
       t.note(`Back with the Practise sheet ${sheetBefore ? 'open' : 'not found'} -> ${h4}, sheet ${sheetAfter ? 'still open' : 'closed'}`);
       await t.shot('after-back-sheet');
       if (!h4.startsWith('#')) {
@@ -871,7 +873,24 @@ export const checks = [
       const id = manifest().grammar[0].id;
       await go(p, `/grammar/${id}`);
       await tap(p, /^Practise/);
-      const steps = await exerciseLoop(p, { max: 2 });
+      // Wait for the first question, answer it and check it, so the practice has an answer to lose.
+      let ready = null;
+      for (let i = 0; i < 20 && !ready; i += 1) {
+        ready = await visible(p.getByRole('button', { name: /^Skip$/ }));
+        if (!ready) await sleep(1000);
+      }
+      await fillVisible(p);
+      await answerPickers(p, 4);
+      await answerMatchPairs(p);
+      const steps = [];
+      const check = await visible(p.getByRole('button', { name: /^Check/ }), { enabled: true });
+      if (check) {
+        await press(check, 1500);
+        steps.push('Check');
+      }
+      const marked = Boolean(await visible(p.getByRole('button', { name: /^(Continue|Next|See results)/ }), { enabled: true }));
+      steps.push(marked ? 'answer marked' : 'no feedback seen');
+      await t.shot('practice-answered');
       const h5 = await back();
       await sleep(500);
       const asked = h5.startsWith('#') && (await has(p, /^Keep going$/));
@@ -964,9 +983,22 @@ export const checks = [
       // Streak saver as well, so two kinds are scheduled.
       const streak = await switchFor(p, 'Streak saver');
       if (streak && (await streak.getAttribute('aria-checked')) !== 'true') await press(streak, 1500);
-      await sleep(2000);
+      // Scheduling runs in the background after the switch: wait up to 20 s for Android to hold the alarms.
+      let count = 0;
+      for (let i = 0; i < 20 && count === 0; i += 1) {
+        await sleep(1000);
+        count = pendingAlarms().length;
+      }
       const alarms = sh(`dumpsys alarm | grep -B1 -A4 ${PKG}`);
-      const count = pendingAlarms().length;
+      const plugin = await p
+        .evaluate(async () => {
+          const ln = window.Capacitor?.Plugins?.LocalNotifications;
+          if (!ln) return 'no LocalNotifications plugin';
+          const pending = await ln.getPending();
+          return `${pending.notifications.length} pending: ${pending.notifications.slice(0, 4).map((n) => `${n.id} ${n.schedule?.at ?? JSON.stringify(n.schedule?.on ?? '')}`).join('; ')}`;
+        }, undefined, { timeout: 15000 })
+        .catch((e) => `getPending failed: ${e.message.split('\n')[0]}`);
+      t.note(`The plugin's own list: ${plugin}`);
       t.d.facts['dumpsys alarm (app)'] = alarms.slice(0, 4000) || '(nothing)';
       const notif = sh(`dumpsys notification --noredact | grep -A3 ${PKG} | head -40`);
       t.d.facts['dumpsys notification (app)'] = notif.slice(0, 2000) || '(nothing)';
@@ -1152,9 +1184,15 @@ export const checks = [
       for (const route of list) {
         const errorsBefore = t.d.current.pageErrors.length;
         await go(p, route, 900);
+        const mainLength = () => p.evaluate(() => (document.querySelector('main')?.innerText ?? document.body.innerText).trim().length).catch(() => 0);
+        // A slow phone can still be showing the loading placeholder: give it up to 15 s before judging.
+        let main = await mainLength();
+        for (let i = 0; i < 15 && main < 20; i += 1) {
+          await sleep(1000);
+          main = await mainLength();
+        }
         await t.shot(`route-${route}`);
         const text = await bodyText(p);
-        const main = await p.evaluate(() => (document.querySelector('main')?.innerText ?? document.body.innerText).trim().length).catch(() => 0);
         if (!text || main < 20) t.fail(`${route}: blank or nearly blank screen`);
         // /kit is the design gallery: it shows error and not-found states as specimens, so only real errors count there.
         else if (route !== '/kit' && ERROR_BOUNDARY.test(text)) t.fail(`${route}: error screen (${text.match(ERROR_BOUNDARY)?.[0]})`);
