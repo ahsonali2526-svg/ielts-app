@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { phoneSpeech } from './env';
 import { createRecognitionClass } from './native-recognition';
 import { FakePhone, setUserAgent } from './testing';
-import { createTranscriber, prefersTranscript, type Transcription } from './transcriber';
+import { canWriteDown, captureMode, createTranscriber, prefersTranscript, setCaptureMode, type Transcription } from './transcriber';
 
 const ANDROID = 'Mozilla/5.0 (Linux; Android 15; Pixel 9; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0 Mobile Safari/537.36';
 
@@ -26,10 +26,28 @@ afterEach(() => {
 });
 
 describe('prefersTranscript', () => {
-  it('is true only inside the app once the phone has a recogniser', () => {
+  it('records audio by default, even where the phone could write the answer down', () => {
+    expect(canWriteDown()).toBe(true);
+    expect(captureMode()).toBe('audio');
+    expect(prefersTranscript()).toBe(false);
+  });
+
+  it('writes the answer down only once the learner chose words, and only inside the app', () => {
+    setCaptureMode('words');
+    expect(captureMode()).toBe('words');
+    expect(window.localStorage.getItem('c9.speaking.capture')).toBe('words');
     expect(prefersTranscript()).toBe(true);
     phoneSpeech.available = false;
+    expect(canWriteDown()).toBe(false);
     expect(prefersTranscript()).toBe(false);
+    setCaptureMode('audio');
+    phoneSpeech.available = true;
+    expect(prefersTranscript()).toBe(false);
+  });
+
+  it('treats anything unexpected in storage as audio', () => {
+    window.localStorage.setItem('c9.speaking.capture', 'video');
+    expect(captureMode()).toBe('audio');
   });
 });
 

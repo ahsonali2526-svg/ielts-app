@@ -11,7 +11,7 @@
  */
 import type { ReactNode } from 'react';
 import { MessageSquareText, Mic, Timer } from 'lucide-react';
-import { Button, Card, cx, formatClock } from '@/ui';
+import { Button, Card, Segmented, cx, formatClock } from '@/ui';
 import { RecordDial, type DialState } from './recorder/RecordDial';
 import { IssuePanel, PracticeView, TakeReview } from './recorder/RecorderStates';
 import { useVoiceRecorder, type VoiceRecorderModel, type VoiceRecording } from './recorder/useVoiceRecorder';
@@ -47,14 +47,14 @@ export interface VoiceRecorderViewProps {
 
 const STATUS: Record<DialState, string> = {
   idle: 'Tap the microphone to start.',
-  requesting: 'Allow the microphone when your browser asks.',
+  requesting: 'Allow the microphone if you are asked.',
   recording: 'Recording. Tap the square to stop.',
   finishing: 'Saving your take.',
 };
 
 /** The recorder's look for a given model (the gallery draws every state with it). */
 export function VoiceRecorderView({ model, minSeconds, prompt, level, className }: VoiceRecorderViewProps) {
-  const { phase, seconds, maxSeconds, practiceSeconds, live, canTranscribe, transcriptNote, meterRef, actions } = model;
+  const { phase, seconds, maxSeconds, practiceSeconds, live, canTranscribe, transcriptNote, capture, meterRef, actions } = model;
   const target = minSeconds ?? Math.round(maxSeconds / 2);
 
   let body: ReactNode;
@@ -113,6 +113,18 @@ export function VoiceRecorderView({ model, minSeconds, prompt, level, className 
         {canTranscribe && (dial === 'recording' || dial === 'finishing') ? <LiveBox final={live.final} interim={live.interim} /> : null}
         {dial === 'idle' ? (
           <div className="flex flex-col items-center gap-2">
+            {capture ? (
+              <Segmented
+                size="sm"
+                label="How to take your answer"
+                value={capture.mode}
+                onChange={capture.choose}
+                options={[
+                  { value: 'audio', label: 'Record to play back' },
+                  { value: 'words', label: 'Write my words' },
+                ]}
+              />
+            ) : null}
             {transcriptNote ? <p className="max-w-sm text-center text-xs text-faint">{transcriptNote}</p> : null}
             <Button size="sm" variant="ghost" icon={Timer} onClick={actions.practise}>
               Practise without recording

@@ -1,18 +1,22 @@
 /**
  * Spoken answers written down by the phone, for the Android app.
  *
- * A phone gives its microphone to either a recording or the speech recogniser, never both. In the installed Android
- * app, where the phone's own recogniser is available (native-recognition.ts), Speaking therefore writes down what
- * the learner says instead of recording audio: the transcript is what the feedback needs. This module wraps the
- * recogniser in the same shape as `createRecorder`, so a screen swaps one for the other with no other change:
- * the take has no audio (`blob` is empty, `url` is ''), plus the `transcript`.
+ * A phone gives its microphone to either a recording or the speech recogniser, never both (Android's recogniser runs
+ * in another app, and a second capture at the same time is silenced or refused). In the installed Android app the
+ * learner therefore chooses how Speaking takes an answer (`captureMode`):
+ *   'audio'  (the default) records the answer, so they can listen back; there is no transcript on the phone.
+ *   'words'  the phone's own recogniser (native-recognition.ts) writes the answer down for feedback on the words;
+ *            no audio is kept.
+ * This module wraps the recogniser in the same shape as `createRecorder`, so a screen swaps one for the other with
+ * no other change: the take has no audio (`blob` is empty, `url` is ''), plus the `transcript`.
  *
- * Everywhere else (browsers, computers, phones without a recogniser) `prefersTranscript()` is false and Speaking
- * records audio as before.
+ * Everywhere else (browsers, computers, phones without a recogniser) there is no choice to make:
+ * `prefersTranscript()` is false and Speaking records audio.
  */
 import { phoneSpeech, onPhoneLevel } from './env';
 import { createRecognizer, isRecognitionSupported } from './recognition';
 import type { Recorder, RecorderError, RecorderOptions, RecorderState, Recording } from './recorder';
+import { safeStorage } from '@/lib/storage';
 
 export interface Transcription extends Recording {
   /** What the phone heard, final words only. */
@@ -35,16 +39,46 @@ export interface TranscriberOptions extends Omit<RecorderOptions, 'onStop'> {
   lang?: string;
 }
 
-/** Notice for the learner, shown where a recording would otherwise be. */
+/** Notice for the learner in 'words' mode, shown where a recording would otherwise be. */
 export const TRANSCRIPT_NOTE =
   'On this phone, Speaking writes down what you say so you get feedback on your words. It does not keep an audio recording.';
+
+/** Notice for the learner in 'audio' mode on a phone that could write the answer down instead. */
+export const AUDIO_NOTE = 'You can play your answer back. To get feedback on your words instead, choose Write my words (no recording is kept).';
+
+/** How Speaking takes an answer in the Android app: a recording to play back, or the words written down. */
+export type CaptureMode = 'audio' | 'words';
+
+const CAPTURE_KEY = 'c9.speaking.capture';
+
+/** The learner's choice on this device ('audio' until they pick 'words'). */
+export function captureMode(): CaptureMode {
+  try {
+    return safeStorage.getItem(CAPTURE_KEY) === 'words' ? 'words' : 'audio';
+  } catch {
+    return 'audio';
+  }
+}
+
+export function setCaptureMode(mode: CaptureMode): void {
+  try {
+    safeStorage.setItem(CAPTURE_KEY, mode);
+  } catch {
+    /* the choice lasts for this visit only */
+  }
+}
+
+/** True inside the Android app once the phone has a recogniser: the learner may choose words instead of audio. */
+export function canWriteDown(): boolean {
+  return phoneSpeech.available && isRecognitionSupported();
+}
 
 const STOP_WAIT_MS = 2500;
 const TICK_MS = 200;
 
-/** True inside the Android app when the phone's recogniser should replace audio recording. */
+/** True inside the Android app when the learner chose to have the phone write the answer down instead of recording. */
 export function prefersTranscript(): boolean {
-  return phoneSpeech.available && isRecognitionSupported();
+  return canWriteDown() && captureMode() === 'words';
 }
 
 const error = (code: RecorderError['code'], message: string): RecorderError => ({ code, message, embedded: false });
@@ -52,7 +86,7 @@ const error = (code: RecorderError['code'], message: string): RecorderError => (
 export async function createTranscriber(options: TranscriberOptions): Promise<TranscriberResult> {
   const aborted = () => options.signal?.aborted === true;
   if (aborted()) return { ok: false, error: error('cancelled', 'Recording was cancelled.') };
-  if (!prefersTranscript()) {
+  if (!canWriteDown()) {
     return { ok: false, error: error('unsupported', 'This phone cannot write down speech. You can still practise out loud.') };
   }
   const allowed = phoneSpeech.requestMic ? await phoneSpeech.requestMic() : true;

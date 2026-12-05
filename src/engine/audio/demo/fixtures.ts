@@ -67,6 +67,7 @@ export function recorderModel(phase: RecorderPhase, patch: Partial<VoiceRecorder
     canTranscribe: true,
     recordable: true,
     transcriptNote: null,
+    capture: null,
     meterRef: createRef<HTMLDivElement>(),
     actions: RECORDER_ACTIONS,
     ...patch,

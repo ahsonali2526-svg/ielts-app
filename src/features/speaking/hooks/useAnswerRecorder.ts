@@ -53,7 +53,8 @@ export function useAnswerRecorder({ mode, transcribe = true }: { mode: AnswerMod
   // Recording failed once: every later answer is timed only, whatever the chosen mode.
   const failed = useRef(false);
   const controller = useRef<AbortController | null>(null);
-  // In the Android app the phone writes the answer down instead of recording it (one microphone, one user).
+  // In the Android app, when the learner chose "Write my words", the phone writes the answer down instead of
+  // recording it (one microphone, one user); by default it records, as everywhere else.
   const recorder = useRef<Recorder | Transcriber | null>(null);
   const recognizer = useRef<Recognizer | null>(null);
   const endWaiter = useRef<((text: string) => void) | null>(null);

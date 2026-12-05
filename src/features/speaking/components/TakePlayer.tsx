@@ -114,7 +114,7 @@ export function TakePlayer({ take, label = 'Your answer', part, className }: Tak
         <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-surface-3" aria-hidden="true">
           <div className="h-full rounded-full bg-skill transition-[width] duration-200" style={{ width: `${pct}%` }} />
         </div>
-        {failed ? <p className="mt-1 text-xs text-muted">This browser cannot play the recording back.</p> : null}
+        {failed ? <p className="mt-1 text-xs text-muted">This device cannot play the recording back.</p> : null}
       </div>
       {chip}
     </div>

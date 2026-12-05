@@ -85,8 +85,8 @@ export type {
 
 /* ---------- speech recognition (optional enhancement) ---------- */
 export { canRecogniseWhileRecording, createRecognizer, isRecognitionSupported } from './recognition';
-export { createTranscriber, prefersTranscript, TRANSCRIPT_NOTE } from './transcriber';
-export type { Transcriber, TranscriberOptions, TranscriberResult, Transcription } from './transcriber';
+export { AUDIO_NOTE, canWriteDown, captureMode, createTranscriber, prefersTranscript, setCaptureMode, TRANSCRIPT_NOTE } from './transcriber';
+export type { CaptureMode, Transcriber, TranscriberOptions, TranscriberResult, Transcription } from './transcriber';
 export type { RecognitionError, RecognitionErrorCode, RecognitionResult, Recognizer, RecognizerOptions } from './recognition';
 
 /* ---------- fluency analysis (pure) ---------- */

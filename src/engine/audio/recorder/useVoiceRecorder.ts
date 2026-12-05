@@ -8,7 +8,10 @@
  */
 import { useCallback, useEffect, useReducer, useRef, useState, type RefObject } from 'react';
 import {
+  AUDIO_NOTE,
   canRecogniseWhileRecording,
+  canWriteDown,
+  captureMode,
   createRecognizer,
   createRecorder,
   createTranscriber,
@@ -16,7 +19,9 @@ import {
   prefersTranscript,
   recorderProblem,
   releaseRecording,
+  setCaptureMode,
   type ActivityStats,
+  type CaptureMode,
   type Recognizer,
   type Recorder,
   type Recording,
@@ -77,6 +82,12 @@ export interface VoiceRecorderModel {
   recordable: boolean;
   /** Why there is no live transcript (unsupported, phone, network ...), when one was asked for. */
   transcriptNote: string | null;
+  /**
+   * In the Android app, where the phone gives its microphone to a recording or to its recogniser but not both: the
+   * learner's choice between a recording to play back ('audio') and the words written down ('words'). Null where
+   * there is no such choice.
+   */
+  capture: { mode: CaptureMode; choose: (mode: CaptureMode) => void } | null;
   /** Attach to the element whose `--level` CSS variable should follow the microphone (0..1). */
   meterRef: RefObject<HTMLDivElement | null>;
   actions: RecorderActions;
@@ -84,6 +95,14 @@ export interface VoiceRecorderModel {
 
 const NO_LIVE_TRANSCRIPT = 'Live transcripts need Chrome or Edge on a computer. Your recording works without one.';
 const PHONE_TRANSCRIPT = 'Phones cannot transcribe and record at the same time, so the report shows your time.';
+
+/** The note under the microphone for a set-up: why there is (or is not) a live transcript. */
+function noteFor(autoTranscribe: boolean, viaTranscript: boolean, choosable: boolean): string | null {
+  if (viaTranscript) return TRANSCRIPT_NOTE;
+  if (!autoTranscribe || canRecogniseWhileRecording()) return null;
+  if (choosable) return AUDIO_NOTE;
+  return isRecognitionSupported() ? PHONE_TRANSCRIPT : NO_LIVE_TRANSCRIPT;
+}
 
 function initialPhase(viaTranscript: boolean): RecorderPhase {
   if (viaTranscript) return INITIAL_PHASE;
@@ -96,19 +115,15 @@ export function useVoiceRecorder({ maxSeconds, autoTranscribe = false, onRecorde
   const [phase, dispatch] = useReducer(recorderReducer, autoTranscribe && prefersTranscript(), initialPhase);
   const [seconds, setSeconds] = useState(0);
   const [live, setLive] = useState<LiveTranscript>({ final: '', interim: '' });
-  // In the Android app the phone writes the answer down instead of recording it (one microphone, one user).
-  const [viaTranscript] = useState(() => autoTranscribe && prefersTranscript());
-  const [canTranscribe] = useState(() => autoTranscribe && (viaTranscript || canRecogniseWhileRecording()));
-  const [recordable] = useState(() => viaTranscript || recorderProblem() === null);
-  const [transcriptNote, setTranscriptNote] = useState<string | null>(() =>
-    viaTranscript
-      ? TRANSCRIPT_NOTE
-      : !autoTranscribe || canRecogniseWhileRecording()
-        ? null
-        : isRecognitionSupported()
-          ? PHONE_TRANSCRIPT
-          : NO_LIVE_TRANSCRIPT,
-  );
+  // In the Android app the learner picks a recording to play back or the words written down (one microphone, one
+  // user: the phone cannot do both at once). Recording is the default.
+  const [choosable] = useState(() => autoTranscribe && canWriteDown());
+  const [mode, setMode] = useState<CaptureMode>(() => (choosable ? captureMode() : 'audio'));
+  const viaTranscript = choosable ? mode === 'words' : autoTranscribe && prefersTranscript();
+  const canTranscribe = autoTranscribe && (viaTranscript || canRecogniseWhileRecording());
+  const [recorderOk] = useState(() => recorderProblem() === null);
+  const recordable = viaTranscript || recorderOk;
+  const [transcriptNote, setTranscriptNote] = useState<string | null>(() => noteFor(autoTranscribe, viaTranscript, choosable));
   const { seconds: watchSeconds, start: startWatch, pause: pauseWatch, reset: resetWatch } = useStopwatch();
   const onRecordedRef = useLatestRef(onRecorded);
 
@@ -287,6 +302,18 @@ export function useVoiceRecorder({ maxSeconds, autoTranscribe = false, onRecorde
     };
   }, [cancelLive]);
 
+  const choose = useCallback(
+    (next: CaptureMode) => {
+      if (!choosable || isLive(phaseRef.current)) return;
+      setCaptureMode(next);
+      setMode(next);
+      setTranscriptNote(noteFor(autoTranscribe, next === 'words', true));
+      // A microphone problem belonged to the old choice: start again from the microphone with the new one.
+      if (phaseRef.current.kind === 'error') dispatch({ type: 'reset' });
+    },
+    [choosable, autoTranscribe],
+  );
+
   const actions: RecorderActions = {
     record,
     stop,
@@ -310,5 +337,6 @@ export function useVoiceRecorder({ maxSeconds, autoTranscribe = false, onRecorde
     },
   };
 
-  return { phase, seconds, maxSeconds: limit, practiceSeconds: watchSeconds, live, canTranscribe, recordable, transcriptNote, meterRef, actions };
+  const capture = choosable ? { mode, choose } : null;
+  return { phase, seconds, maxSeconds: limit, practiceSeconds: watchSeconds, live, canTranscribe, recordable, transcriptNote, capture, meterRef, actions };
 }

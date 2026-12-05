@@ -6,7 +6,7 @@ import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { phoneSpeech } from '@/lib/speech/env';
 import { createRecognitionClass } from '@/lib/speech/native-recognition';
-import { TRANSCRIPT_NOTE } from '@/lib/speech/transcriber';
+import { AUDIO_NOTE, TRANSCRIPT_NOTE } from '@/lib/speech/transcriber';
 import {
   FakePhone,
   FakeRecognition,
@@ -18,6 +18,7 @@ import {
   uninstallRecognition,
   type FakeMedia,
 } from '@/lib/speech/testing';
+import { noAudioNote, takeHint } from '../recorder/RecorderStates';
 import { VoiceRecorder } from '../VoiceRecorder';
 
 vi.mock('@/lib/sound', () => ({ play: vi.fn(), haptic: vi.fn() }));
@@ -232,12 +233,12 @@ describe('VoiceRecorder', () => {
   });
 });
 
-describe('VoiceRecorder in the Android app, where the phone writes the answer down', () => {
+describe('VoiceRecorder in the Android app, where the learner picks a recording or the words written down', () => {
   const ANDROID = 'Mozilla/5.0 (Linux; Android 15; Pixel 9; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/158.0 Mobile Safari/537.36';
   let phone: FakePhone;
 
   beforeEach(() => {
-    uninstallMedia(); // the phone's recogniser takes the microphone: no MediaRecorder is used
+    // The WebView records with MediaRecorder; the phone's recogniser is the other way in (never both at once).
     setUserAgent(ANDROID);
     phone = new FakePhone();
     Object.defineProperty(window, 'SpeechRecognition', { value: createRecognitionClass(phone), configurable: true });
@@ -252,10 +253,39 @@ describe('VoiceRecorder in the Android app, where the phone writes the answer do
     phoneSpeech.requestMic = null;
   });
 
-  it('says it writes the answer down, then hands over the words with no audio', async () => {
+  const radio = (name: string) => screen.getByRole('radio', { name });
+
+  it('records audio by default, so the learner can listen back, and offers the words instead', async () => {
     const onRecorded = vi.fn();
     render(<VoiceRecorder maxSeconds={60} autoTranscribe onRecorded={onRecorded} />);
+    expect(radio('Record to play back').getAttribute('aria-checked')).toBe('true');
+    expect(radio('Write my words').getAttribute('aria-checked')).toBe('false');
+    expect(screen.getByText(AUDIO_NOTE)).toBeTruthy();
+
+    click('Start recording');
+    await flush();
+    expect(phone.starts).toHaveLength(0); // the recogniser leaves the microphone to the recording
+    expect(screen.queryByRole('radiogroup')).toBeNull(); // no switching mid-take
+    await flush(3000);
+    click('Stop recording');
+    await flush(50);
+    expect(screen.getByText('Listen back, then keep it or try again.')).toBeTruthy();
+    expect(document.querySelector('audio')?.getAttribute('src')).toMatch(/^blob:/);
+    expect(screen.queryByText(/This browser/)).toBeNull();
+    expect(screen.queryByText(/nothing to play back|no recording to play back/)).toBeNull();
+
+    click('Keep this take');
+    expect(onRecorded.mock.calls[0]?.[0].url).toMatch(/^blob:/);
+    expect(onRecorded.mock.calls[0]?.[0].transcript).toBeUndefined();
+  });
+
+  it('writes the answer down once the learner picks it, and says plainly there is nothing to play', async () => {
+    const onRecorded = vi.fn();
+    render(<VoiceRecorder maxSeconds={60} autoTranscribe onRecorded={onRecorded} />);
+    fireEvent.click(radio('Write my words'));
+    expect(radio('Write my words').getAttribute('aria-checked')).toBe('true');
     expect(screen.getByText(TRANSCRIPT_NOTE)).toBeTruthy();
+    expect(window.localStorage.getItem('c9.speaking.capture')).toBe('words');
 
     click('Start recording');
     await flush();
@@ -270,6 +300,10 @@ describe('VoiceRecorder in the Android app, where the phone writes the answer do
     await flush(50);
     expect(screen.getByText('Your take')).toBeTruthy();
     expect(document.querySelector('audio')).toBeNull();
+    expect(screen.getByText('Read what was heard, then keep it or try again.')).toBeTruthy();
+    expect(screen.getByText(/written down instead of recorded, so there is nothing to play back/)).toBeTruthy();
+    expect(screen.queryByText(/Listen back/)).toBeNull();
+    expect(screen.queryByText(/This browser/)).toBeNull();
 
     click('Keep this take');
     expect(onRecorded).toHaveBeenCalledTimes(1);
@@ -279,8 +313,29 @@ describe('VoiceRecorder in the Android app, where the phone writes the answer do
     expect(take.seconds).toBeGreaterThanOrEqual(4);
   });
 
-  it('records audio as before when the screen does not want a transcript', async () => {
+  it('remembers the choice on this phone, and switching back records again', () => {
+    window.localStorage.setItem('c9.speaking.capture', 'words');
+    render(<VoiceRecorder maxSeconds={60} autoTranscribe onRecorded={() => {}} />);
+    expect(screen.getByText(TRANSCRIPT_NOTE)).toBeTruthy();
+    fireEvent.click(radio('Record to play back'));
+    expect(screen.getByText(AUDIO_NOTE)).toBeTruthy();
+    expect(window.localStorage.getItem('c9.speaking.capture')).toBe('audio');
+  });
+
+  it('records audio with no choice to make when the screen does not want a transcript', async () => {
+    window.localStorage.setItem('c9.speaking.capture', 'words');
     render(<VoiceRecorder maxSeconds={60} onRecorded={() => {}} />);
     expect(screen.queryByText(TRANSCRIPT_NOTE)).toBeNull();
+    expect(screen.queryByRole('radiogroup')).toBeNull();
+  });
+});
+
+describe('take review copy', () => {
+  it('promises listening back only when there is audio, and never blames a browser', () => {
+    expect(takeHint({ url: 'blob:x', transcript: '' }, false)).toMatch(/^Listen back/);
+    expect(takeHint({ url: '', transcript: 'I like tea' }, false)).not.toMatch(/Listen/);
+    expect(takeHint({ url: '', transcript: '' }, false)).not.toMatch(/Listen/);
+    expect(takeHint({ url: '', transcript: '' }, true)).toMatch(/^Kept/);
+    for (const transcript of ['', 'I like tea']) expect(noAudioNote({ transcript })).not.toMatch(/browser/i);
   });
 });

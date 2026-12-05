@@ -17,6 +17,21 @@ export interface TakeReviewProps {
   onRecordAgain: () => void;
 }
 
+/** The line under "Your take": only promise listening back when there is something to play. */
+export function takeHint(take: Pick<Take, 'url' | 'transcript'>, kept: boolean): string {
+  if (kept) return 'Kept for your report. You can still record again.';
+  if (take.url) return 'Listen back, then keep it or try again.';
+  if (take.transcript) return 'Read what was heard, then keep it or try again.';
+  return 'Keep it for your report, or try again.';
+}
+
+/** Said where a player would be when the take has no audio. */
+export function noAudioNote(take: Pick<Take, 'transcript'>): string {
+  return take.transcript
+    ? 'Your words were written down instead of recorded, so there is nothing to play back. Your speaking time was saved.'
+    : 'There is no recording to play back, but your speaking time was saved.';
+}
+
 export function TakeReview({ take, kept, onKeep, onRecordAgain }: TakeReviewProps) {
   return (
     <div className="flex w-full flex-col gap-4">
@@ -32,14 +47,14 @@ export function TakeReview({ take, kept, onKeep, onRecordAgain }: TakeReviewProp
                 {formatClock(take.seconds)}
               </span>
             </p>
-            <p className="mt-0.5 text-sm text-muted">{kept ? 'Kept for your report. You can still record again.' : 'Listen back, then keep it or try again.'}</p>
+            <p className="mt-0.5 text-sm text-muted">{takeHint(take, kept)}</p>
           </div>
         </div>
         {take.url ? (
           // Chrome's WebM takes report no duration, so the length above comes from the recorder's own clock.
           <audio controls preload="metadata" src={take.url} className="c9-audio mt-4" aria-label="Play your recording" />
         ) : (
-          <p className="mt-3 text-sm text-muted">This browser cannot play the take back, but your speaking time was saved.</p>
+          <p className="mt-3 text-sm text-muted">{noAudioNote(take)}</p>
         )}
         {take.transcript ? (
           <blockquote className="mt-4 rounded-2xl bg-surface px-4 py-3 text-[0.9375rem] leading-relaxed text-ink">

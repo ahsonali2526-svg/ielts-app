@@ -60,7 +60,8 @@ type LevelListener = (level: number) => void;
 
 /**
  * Set inside the Android app once the phone's recogniser is known to work. The phone gives the microphone to either
- * the recogniser or a recording, never both, so there Speaking writes down the answer instead of recording audio.
+ * the recogniser or a recording, never both, so there the learner chooses: a recording to play back (the default) or
+ * the answer written down (see `captureMode` in transcriber.ts).
  */
 export const phoneSpeech: {
   available: boolean;
