@@ -81,6 +81,33 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Download the release APK of this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p release-apk
+          if gh release download android-test --pattern "cloud-nine-ielts-${SHA7}.apk" --dir release-apk; then
+            echo "RELEASE_APK=$PWD/release-apk/cloud-nine-ielts-${SHA7}.apk" >> "$GITHUB_ENV"
+            ls -l release-apk
+          else
+            echo "No release APK for ${SHA7} on android-test; the release smoke check will be skipped."
+          fi
+
+      # The release build carries recorded audio (voiced in the "Android APK" workflow, which takes a while). The debug
+      # build here reuses those exact clips, so the checks hear what the learner hears.
+      - name: Use the release build's recorded audio
+        run: |
+          if [ -n "${RELEASE_APK:-}" ] && unzip -l "$RELEASE_APK" 'assets/public/audio/*' >/dev/null 2>&1; then
+            rm -rf .apk-audio public/audio
+            unzip -q "$RELEASE_APK" 'assets/public/audio/*' -d .apk-audio
+            mkdir -p public
+            mv .apk-audio/assets/public/audio public/audio
+            rm -rf .apk-audio
+            echo "Recorded clips copied: $(find public/audio -name '*.ogg' | wc -l)"
+          else
+            echo "No recorded audio in a release APK for this commit; the debug build uses the phone's voices only."
+          fi
+
       - name: Build the web app
         run: npm run build
 
@@ -97,18 +124,6 @@ jobs:
           build || (echo 'Retrying once after a download error'; sleep 60; build)
           ls -l app/build/outputs/apk/debug/
           echo "DEBUG_APK=$PWD/app/build/outputs/apk/debug/app-debug.apk" >> "$GITHUB_ENV"
-
-      - name: Download the release APK of this commit
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          mkdir -p release-apk
-          if gh release download android-test --pattern "cloud-nine-ielts-${SHA7}.apk" --dir release-apk; then
-            echo "RELEASE_APK=$PWD/release-apk/cloud-nine-ielts-${SHA7}.apk" >> "$GITHUB_ENV"
-            ls -l release-apk
-          else
-            echo "No release APK for ${SHA7} on android-test; the release smoke check will be skipped."
-          fi
 
       - name: Install the check tools
         working-directory: e2e-android
