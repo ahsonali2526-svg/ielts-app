@@ -10,6 +10,7 @@ import type { Exercise } from '@/content';
 import { askConfirm, cx, EmptyState, skillScopeClass, useReducedMotion, type SkillScopeKey } from '@/ui';
 import { Mascot } from '@/graphics/art';
 import { useChrome } from '@/shell';
+import { useBackHandler } from '@/lib/backStack';
 import { haptic, play } from '@/lib/sound';
 import { xpFor, type ActivityKind } from '@/lib/gamification';
 import { shuffle as shuffleList, type Seed } from '@/lib/random';
@@ -164,6 +165,14 @@ function RunnerSession({ ordered, round, onAgain, title, seed, lives, review = t
     }
     onExit();
   }, [onExit, state.answers.length, state.phase]);
+
+  // The phone's Back button asks the same "Leave this practice?" question once there are answers to lose; before
+  // that (or after the summary) it simply goes back like anywhere else.
+  useBackHandler(() => {
+    if (state.answers.length === 0 || state.phase === 'done') return false;
+    void requestExit();
+    return true;
+  }, Boolean(onExit));
 
   // Enter: the primary action of the moment, unless a control handles it natively (buttons, links, fields).
   // Escape: the close button. Keys from outside the runner (a dialog, the page around it) are left alone.

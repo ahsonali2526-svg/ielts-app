@@ -2,6 +2,7 @@ import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type 
 import { createPortal } from 'react-dom';
 import { ChevronDown, Eraser } from 'lucide-react';
 import type { QOption, QuestionItem } from '@/content';
+import { useBackHandler } from '@/lib/backStack';
 import { Button, Sheet, cx, skillScopeClass, useIsMobile, useSkillScope } from '@/ui';
 import { useQuestions } from '../context';
 import { normalizeChoice } from '../kinds';
@@ -167,6 +168,8 @@ function Popover({ anchor, onClose, wide, children }: { anchor: RefObject<HTMLBu
   const panelRef = useRef<HTMLDivElement | null>(null);
   const [style, setStyle] = useState<CSSProperties>({ visibility: 'hidden' });
   const scope = skillScopeClass(useSkillScope());
+  // The phone's Back button closes the list first, like Esc.
+  useBackHandler(() => onClose(), true, 'overlay');
 
   useLayoutEffect(() => {
     const update = () => {

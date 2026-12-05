@@ -8,6 +8,7 @@ import { ArrowRight, Clock, SkipForward } from 'lucide-react';
 import { loadDeck, loadGrammar, manifest, useContent } from '@/content';
 import { EmptyArt } from '@/graphics/art';
 import { ExerciseRunner } from '@/engine/exercises';
+import { useBackHandler } from '@/lib/backStack';
 import { dayKey } from '@/lib/dates';
 import type { Module } from '@/store/profile';
 import { Badge, Button, Card, EmptyState, ErrorState, Page, PageHeader, SKILL_META, Skeleton, useConfirm } from '@/ui';
@@ -178,6 +179,11 @@ export function LevelCheck({ module, onResult, onClose }: LevelCheckProps) {
     if (ok) finish(outcome);
   };
   const onLeave = () => void leave();
+  // The phone's Back button: the intro and the result close the test, a part asks first, as its Leave button does.
+  useBackHandler(() => {
+    if (stage.kind === 'intro' || stage.kind === 'result') onClose();
+    else onLeave();
+  });
 
   if (stage.kind === 'intro') {
     return (

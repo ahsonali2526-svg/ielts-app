@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, type ReactNode, type RefObject } from 'react'
 import { createPortal } from 'react-dom';
 import { AnimatePresence, motion, useDragControls, type PanInfo, type Transition } from 'motion/react';
 import { CircleHelp, TriangleAlert, X } from 'lucide-react';
+import { useBackHandler } from '@/lib/backStack';
 import { cx } from '@/lib/cx';
 import { Button, IconButton } from './Button';
 import { useIsMobile, useReducedMotion } from './hooks';
@@ -51,6 +52,16 @@ function useDialog(open: boolean, onClose: () => void, options: DialogOptions) {
   const panelRef = useRef<HTMLDivElement>(null);
   const closeRef = useLatest(onClose);
   const optionsRef = useLatest(options);
+
+  // The phone's Back button acts like Esc: it closes the top dialog when it may be dismissed, and is swallowed
+  // otherwise, so a busy dialog never lets Back reach the screen behind it.
+  useBackHandler(
+    () => {
+      if (optionsRef.current.dismissable) closeRef.current();
+    },
+    open,
+    'overlay',
+  );
 
   useEffect(() => {
     if (!open) return undefined;

@@ -6,6 +6,7 @@ import { manifest } from '@/content';
 import {
   countAnswered, countQuestions, ExamSplit, firstUnanswered, markSet, PassageView, QuestionNav, questionNumbers, QuestionSetView, useAnswers, type SplitPane,
 } from '@/engine/questions';
+import { useBackHandler } from '@/lib/backStack';
 import { haptic, play } from '@/lib/sound';
 import { useChrome } from '@/shell';
 import { useProgress } from '@/store';
@@ -157,6 +158,8 @@ export function ExamSession({ set, entry, mode, resume, onRetry }: ExamSessionPr
     if (answered > 0) toast.success('Saved for later', { description: 'Pick up where you left off any time.' });
     navigate('/reading');
   };
+  // The phone's Back button leaves the way the Leave button does: answers saved first, then the Reading hub.
+  useBackHandler(() => leave(), !reviewing);
 
   const toggleFlag = () => {
     if (active === undefined) return;

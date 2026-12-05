@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight, Rocket, X } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useRef, useState } from 'react';
 import { useLocation, useNavigate, useSearchParams } from 'react-router';
+import { useBackHandler } from '@/lib/backStack';
 import { dayKey } from '@/lib/dates';
 import { play } from '@/lib/sound';
 import { takenPlacement, useProfile } from '@/store';
@@ -78,6 +79,14 @@ export function WelcomeScreen() {
   useEffect(() => {
     if (!editing) saveFlow({ step, draft });
   }, [editing, step, draft]);
+
+  // The phone's Back button steps back through the flow like the Back arrow; on the first step it goes on to the
+  // app-wide rules (leave the app on a first run). The placement test answers Back itself while it is open.
+  useBackHandler(() => {
+    if (checking || step === 0) return false;
+    go(step - 1);
+    return true;
+  });
 
   const update = (patch: Partial<Draft>) => setState((s) => ({ ...s, draft: { ...s.draft, ...patch } }));
   const go = (to: number) => {
