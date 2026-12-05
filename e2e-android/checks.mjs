@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {
-  ERROR_BOUNDARY, PKG, adb, answerPickers, bodyText, exerciseLoop, fillVisible, go, has, installSoundSpy, readSoundSpy,
+  ERROR_BOUNDARY, PKG, adb, press, answerPickers, bodyText, exerciseLoop, fillVisible, go, has, installSoundSpy, readSoundSpy,
   repoPath, screencap, settle, sh, sleep, tap, tapText, uiDump, uiFind, uiTap, visible, waitText,
 } from './lib.mjs';
 
@@ -138,7 +138,7 @@ export const checks = [
         if (/Step 6 of 8|When is your test/.test(text)) break;
         const b = await visible(p.getByRole('button', { name: /^(Use this|Continue|Back to setup|Done|Save|Keep)/i }), { enabled: true });
         if (!b) break;
-        await b.click();
+        await press(b);
         await sleep(600);
       }
       await settle(p);
@@ -149,7 +149,7 @@ export const checks = [
         const b = await visible(p.getByRole('button', { name: /^(Continue|Start|Let's go|Go to|Start my plan|Finish)/i }), { enabled: true });
         if (!b) break;
         await t.shot(`onboarding-step-${i + 6}`);
-        await b.click();
+        await press(b);
         await sleep(700);
         if (!(await p.evaluate(() => location.hash)).startsWith('#/welcome')) break;
       }
@@ -180,7 +180,7 @@ export const checks = [
       const link = await visible(p.getByRole('link', { name: /Daily challenge/i }));
       if (!link) t.fail('Daily challenge card is not a link');
       else {
-        await link.click();
+        await press(link);
         await settle(p);
         await t.shot('daily-challenge-open');
         if (!/games\/daily-challenge/.test(await p.evaluate(() => location.hash))) t.fail('Daily challenge card did not open the challenge');
@@ -205,7 +205,7 @@ export const checks = [
           await p.keyboard.press('Escape').catch(() => undefined);
           continue;
         }
-        await link.click();
+        await press(link);
         await settle(p);
         await t.shot(`hub-${name}`);
         const text = await assertScreen(t, `${name} hub`);
@@ -274,7 +274,7 @@ export const checks = [
       await installSoundSpy(p);
       const test = await visible(p.getByRole('button', { name: /Test the voice/ }), { enabled: true });
       if (test) {
-        await test.click();
+        await press(test);
         await sleep(6000);
         const spy = await readSoundSpy(p);
         t.note(`Settings "Test the voice": ${JSON.stringify(spy)}`);
@@ -359,7 +359,7 @@ export const checks = [
       await fillVisible(p);
       const next = await visible(p.getByRole('button', { name: /^Next/ }), { enabled: true });
       if (next) {
-        await next.click();
+        await press(next);
         await sleep(600);
         await t.shot('writing-self-mark');
       }
@@ -397,7 +397,7 @@ export const checks = [
         await sleep(6000);
         const stop = await visible(p.getByRole('button', { name: /Stop|I have finished|Finish/i }), { enabled: true });
         if (stop) {
-          await stop.click();
+          await press(stop);
           await sleep(3000);
         } else t.fail('No Stop button while recording');
         const after = await bodyText(p);
@@ -437,7 +437,7 @@ export const checks = [
       await fillVisible(p);
       await tap(p, /Leave the test/);
       const leave = await visible(p.getByRole('button', { name: /^Leave/ }), { enabled: true });
-      if (leave) await leave.click();
+      if (leave) await press(leave);
       await settle(p);
       await t.shot('mock-left');
 
@@ -447,7 +447,7 @@ export const checks = [
       for (let part = 1; part <= 3; part += 1) {
         const tab = await visible(p.getByRole('radio', { name: new RegExp(`^Part ${part}$`) }));
         if (tab) {
-          await tab.click();
+          await press(tab);
           await sleep(600);
         }
         await answerQuestionSet(t, `mock reading part ${part}`);
@@ -460,7 +460,7 @@ export const checks = [
         await fillVisible(p);
         const b = await visible(p.getByRole('button', { name: /^(See (my )?(result|band)s?|Continue|Next|Finish|Done|Save)/i }), { enabled: true });
         if (!b) break;
-        await b.click();
+        await press(b);
         await settle(p, 800);
       }
       const r = await bodyText(p);
@@ -474,7 +474,7 @@ export const checks = [
       for (let task = 1; task <= 2; task += 1) {
         const tab = await visible(p.getByRole('radio', { name: new RegExp(`Task ${task}`) }));
         if (tab) {
-          await tab.click();
+          await press(tab);
           await sleep(500);
         }
         const box = await visible(p.locator('textarea'));
@@ -487,7 +487,7 @@ export const checks = [
         await sleep(300);
         const b = await visible(p.getByRole('button', { name: /^(See (my )?(result|band)s?|Continue|Next|Finish|Done|Save)/i }), { enabled: true });
         if (!b) break;
-        await b.click();
+        await press(b);
         await settle(p, 800);
       }
       await t.shot('mock-writing-result');
@@ -507,7 +507,7 @@ export const checks = [
           t.fail(`Progress has no ${tab} tab`);
           continue;
         }
-        await el.click();
+        await press(el);
         await settle(p, 600);
         await t.shot(`progress-${tab}`);
         await assertScreen(t, `progress ${tab}`);
@@ -518,7 +518,7 @@ export const checks = [
         t.fail(`No mistake drill offered after wrong answers in Listening and Reading (${(await bodyText(p)).slice(0, 200)})`);
         return;
       }
-      await drill.click();
+      await press(drill);
       await settle(p);
       await t.shot('mistake-drill');
       const log = await exerciseLoop(p, { stop: /You scored|Drill complete|All done|Well done|Round complete|right|correct out of|\d+ of \d+ right/i, max: 40 });
@@ -560,13 +560,13 @@ export const checks = [
       for (let i = 0; i < 6; i += 1) {
         const show = await visible(p.getByRole('button', { name: /Show the answer/ }), { enabled: true });
         if (show) {
-          await show.click();
+          await press(show);
           await sleep(500);
           if (i === 0) await t.shot('flashcard-back');
         }
         const rate = await visible(p.getByRole('button', { name: /^(Good|Got it|I knew it|Easy|Know it)/i }), { enabled: true });
         if (!rate) break;
-        await rate.click();
+        await press(rate);
         await sleep(500);
         rated += 1;
       }
@@ -774,7 +774,7 @@ export const checks = [
         return;
       }
       if ((await target.getAttribute('aria-checked')) !== 'true') {
-        await target.click();
+        await press(target);
         await sleep(2500);
       }
       await t.screen('reminders-after-switch-phone');
@@ -784,7 +784,7 @@ export const checks = [
       // Streak saver as well, so two kinds are scheduled.
       const sIdx = rows.findIndex((r) => /Streak saver/.test(r));
       if (sIdx >= 0 && (await sw.nth(sIdx).getAttribute('aria-checked')) !== 'true') {
-        await sw.nth(sIdx).click();
+        await press(sw.nth(sIdx));
         await sleep(1500);
       }
       await sleep(2000);
@@ -1098,7 +1098,7 @@ async function answerQuestionSet(t, label) {
   const p = t.page;
   const qTab = await visible(p.getByRole('radio', { name: /^Questions$/ }));
   if (qTab) {
-    await qTab.click();
+    await press(qTab);
     await sleep(400);
   }
   let n = 0;

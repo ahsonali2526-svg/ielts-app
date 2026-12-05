@@ -29,7 +29,7 @@ permissions:
 
 concurrency:
   group: android-checks
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 env:
   API_LEVEL: 34
@@ -49,6 +49,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ env.CHECK_SHA }}
+
+      # The checks themselves always come from this workflow's own commit, so an older app commit can be checked too.
+      - uses: actions/checkout@v4
+        with:
+          path: .checks
+      - name: Use the newest checks
+        run: |
+          rm -rf e2e-android
+          cp -r .checks/e2e-android e2e-android
+          rm -rf .checks
 
       - name: Resolve the commit
         run: |

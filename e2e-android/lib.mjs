@@ -152,6 +152,17 @@ export async function visible(locator, { enabled = false } = {}) {
   return null;
 }
 
+/** Clicks an element; when something covers it (a toast, an animating sheet), a DOM click still reaches React. */
+export async function press(el, wait = 300) {
+  await el.scrollIntoViewIfNeeded({ timeout: 3000 }).catch(() => undefined);
+  try {
+    await el.click({ timeout: 5000 });
+  } catch {
+    await el.evaluate((node) => node.click());
+  }
+  await sleep(wait);
+}
+
 /** Clicks the first visible, enabled button (or link) whose accessible name matches. */
 export async function tap(page, name, { role = 'button', timeout = 15000, wait = 500, exact } = {}) {
   const deadline = Date.now() + timeout;
@@ -358,12 +369,18 @@ export async function installSoundSpy(page) {
     if (!w.__c9spy) {
       w.__c9spy = { speak: 0, start: 0, end: 0, error: [], media: [], mediaPlaying: 0, mediaTime: 0 };
       const spy = w.__c9spy;
-      document.addEventListener('playing', (e) => { spy.mediaPlaying += 1; spy.media.push(`playing ${e.target?.currentSrc?.slice(-60) ?? ''}`); }, true);
-      document.addEventListener('timeupdate', (e) => { spy.mediaTime = Math.max(spy.mediaTime, e.target?.currentTime ?? 0); }, true);
-      document.addEventListener('error', (e) => { if (e.target instanceof HTMLMediaElement) spy.media.push(`error ${e.target.error?.code ?? ''} ${e.target.currentSrc?.slice(-60) ?? ''}`); }, true);
       const play = HTMLMediaElement.prototype.play;
       HTMLMediaElement.prototype.play = function (...args) {
         spy.media.push(`play() ${this.currentSrc?.slice(-60) || this.src?.slice(-60) || ''}`);
+        spy.media = spy.media.slice(-30);
+        if (!this.__c9) {
+          // `new Audio()` is not in the document, so its events never reach the listeners above.
+          this.__c9 = true;
+          this.addEventListener('playing', () => { spy.mediaPlaying += 1; });
+          this.addEventListener('timeupdate', () => { spy.mediaTime = Math.max(spy.mediaTime, this.currentTime ?? 0); spy.mediaTotal = (spy.mediaTotal ?? 0) + 0; });
+          this.addEventListener('ended', () => { spy.mediaEnded = (spy.mediaEnded ?? 0) + 1; });
+          this.addEventListener('error', () => spy.media.push(`error ${this.error?.code ?? ''} ${this.error?.message ?? ''} ${this.currentSrc?.slice(-60) ?? ''}`));
+        }
         const p = play.apply(this, args);
         p?.catch?.((err) => spy.media.push(`play rejected: ${err?.name} ${err?.message}`));
         return p;
