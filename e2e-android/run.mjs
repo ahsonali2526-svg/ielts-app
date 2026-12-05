@@ -189,7 +189,13 @@ async function seedLearner(d) {
       }),
     );
   });
-  await d.launch();
+  // Reload in the same app process rather than restarting it: the WebView writes localStorage to disk a moment
+  // later, so a force-stop straight after the write can lose it and bring the welcome setup back.
+  await d.page.evaluate(() => { location.hash = '#/'; });
+  await d.page.reload();
+  await d.page.waitForFunction(() => document.readyState === 'complete' && (document.getElementById('root')?.children.length ?? 0) > 0, null, { timeout: 60000 });
+  await settle(d.page, 1500);
+  await sleep(4000); // give the WebView time to commit the seeded storage before any check restarts the app
   const text = await bodyText(d.page);
   if (/welcome/.test(await d.page.evaluate(() => location.hash)) || !/Tester/.test(text)) throw new Error(`Seeding a learner did not reach Home (${text.slice(0, 200)})`);
   d.facts[`Start (${GROUP || 'run'})`] = 'A learner who had finished the welcome setup (Tester, Academic, target 7.0) was written to the app storage before this group.';
