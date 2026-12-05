@@ -94,15 +94,18 @@ function spellRun(match: string, lead: string, run: string): string {
  * at the end change the clip's id but no sound in it. Raise the number to take it once more.
  */
 export const RETAKES: ReadonlyArray<readonly [phrase: string, take: number]> = [
-  ['best known as part of courtship', 1],
+  ['best known as part of courtship', 2],
   ["We're with the Meadowbank Animal Clinic now", 1],
-  ["It's Daniel Pereira. That's P, E, R, E, I, R, A", 1],
-  ['using starlings kept in round cages', 1],
+  ["It's Daniel Pereira. That's P, E, R, E, I, R, A", 2],
+  ['using starlings kept in round cages', 2],
   ["We've put in sixty machines", 1],
   ['they either had a ninety minute nap', 1],
   ["I'm afraid the 10th is fully booked", 1],
   ['one hall out of four', 1],
   ['A, L, L, A, R, D, I, C, E?', 1],
+  ['No, K, I, S. T, R, E, V, A, S, K, I, S', 1],
+  ['What it does have is a red ribbon', 1],
+  ["Everybody gets that wrong. It's D, E, V, E, R, E, double L", 1],
 ];
 
 function retake(text: string): string {
