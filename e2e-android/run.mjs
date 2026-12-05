@@ -239,6 +239,11 @@ async function main() {
       console.log(`\n▶ ${check.id}: not run (${fatal.message})`);
       continue;
     }
+    // A check that left the app closed (the back button, a crash) must not take the next check down with it.
+    if (d.android && (!d.page || d.page.isClosed() || !appPid() || !sh('dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity"').includes(PKG))) {
+      console.log('   (the app was not running: relaunching it before this check)');
+      await d.launch().catch((e) => rec.notes.push(`Relaunch before the check failed: ${e.message.split('\n')[0]}`));
+    }
     d.current = rec;
     const t0 = Date.now();
     console.log(`\n▶ ${check.id}: ${check.title}`);

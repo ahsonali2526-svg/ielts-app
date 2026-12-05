@@ -726,25 +726,41 @@ export const checks = [
     only: 'android',
     timeout: 120000,
     async run(t) {
-      const p = t.page;
+      let p = t.page;
       await go(p, '/');
       await go(p, '/listening');
       await go(p, '/listening/ls-t01-p2');
+      // The WebView can still answer for a moment after the activity has finished, so ask Android what is in front.
       const back = async () => {
         sh('input keyevent KEYCODE_BACK');
-        await sleep(1500);
+        await sleep(2500);
+        const top = sh('dumpsys activity activities | grep -m1 -E "topResumedActivity|mResumedActivity"');
+        if (!top.includes(PKG)) return `(app closed; in front: ${top.replace(/\s+/g, ' ').trim().slice(0, 120)})`;
         return t.page.evaluate(() => location.hash).catch(() => '(app closed)');
       };
       const h1 = await back();
-      await t.shot('after-back-1');
-      const h2 = await back();
-      t.note(`Back from /listening/ls-t01-p2 -> ${h1}; again -> ${h2}`);
-      if (h1 !== '#/listening') t.fail(`Back from a listening item went to ${h1}, expected #/listening`);
-      if (h2 !== '#/' && h2 !== '#') t.fail(`Back from Listening went to ${h2}, expected Home`);
+      await t.screen('after-back-1');
+      if (h1.startsWith('(app closed')) {
+        t.fail(`The first back press on a listening item closed the app instead of going back to Listening ${h1}`);
+        await t.d.restart();
+      } else {
+        const h2 = await back();
+        t.note(`Back from /listening/ls-t01-p2 -> ${h1}; again -> ${h2}`);
+        if (h1 !== '#/listening') t.fail(`Back from a listening item went to ${h1}, expected #/listening`);
+        if (h2 !== '#/' && h2 !== '#') t.fail(`Back from Listening went to ${h2}, expected Home`);
+        if (h2.startsWith('(app closed')) await t.d.restart();
+      }
+      p = t.page;
+      await go(p, '/');
       // Back on an open sheet closes the sheet, not the screen.
       await tap(p, /^Practise$/);
       await sleep(500);
       const h3 = await back();
+      if (h3.startsWith('(app closed')) {
+        t.fail(`Back with the Practise sheet open closed the app ${h3}`);
+        await t.d.restart();
+        return;
+      }
       const sheetOpen = await visible(p.getByRole('link', { name: /^Listening/ }));
       t.note(`Back with the Practise sheet open -> ${h3}, sheet ${sheetOpen ? 'still open' : 'closed'}`);
       if (h3 !== '#/' && h3 !== '#') t.fail(`Back with the Practise sheet open left Home (${h3})`);
@@ -822,7 +838,7 @@ export const checks = [
       if (streak && (await streak.getAttribute('aria-checked')) !== 'true') await press(streak, 1500);
       await sleep(2000);
       const alarms = sh(`dumpsys alarm | grep -B1 -A4 ${PKG}`);
-      const count = (alarms.match(new RegExp(PKG, 'g')) ?? []).length;
+      const count = pendingAlarms().length;
       t.d.facts['dumpsys alarm (app)'] = alarms.slice(0, 4000) || '(nothing)';
       const notif = sh(`dumpsys notification --noredact | grep -A3 ${PKG} | head -40`);
       t.d.facts['dumpsys notification (app)'] = notif.slice(0, 2000) || '(nothing)';
@@ -1047,9 +1063,10 @@ export const checks = [
       const profile = await t.page.evaluate(() => localStorage.getItem('c9.profile'));
       if (profile && /"onboarded":true/.test(profile)) t.fail('The profile is still marked onboarded after reset');
       if (t.d.android) {
-        const alarms = sh(`dumpsys alarm | grep -c ${PKG}`).trim();
-        t.note(`Alarm entries after reset: ${alarms}`);
-        if (Number(alarms) > 0) t.fail(`${alarms} alarm entries are still scheduled after reset`);
+        // Only pending alarms count: dumpsys also keeps past statistics that name the app.
+        const pending = pendingAlarms();
+        t.note(`Pending alarms after reset: ${pending.length}${pending.length ? ` (${pending.slice(0, 3).join(' / ')})` : ''}`);
+        if (pending.length) t.fail(`${pending.length} alarms are still scheduled after reset`);
       }
     },
   },
@@ -1078,14 +1095,17 @@ export const checks = [
       const welcome = uiFind(xml, /Welcome to Cloud Nine|Let's begin/);
       const top = sh('dumpsys activity activities | grep -m1 -E "mResumedActivity|topResumedActivity"');
       const log = adb(['logcat', '-d']);
-      const fatal = log.split('\n').filter((l) => /FATAL EXCEPTION|AndroidRuntime: (Process|java)|ANR in/.test(l));
+      // Only the app's own crash counts: the screen-tree tool (UiAutomation) can fail on its own.
+      const crashBuf = adb(['logcat', '-d', '-b', 'crash']);
+      const fatal = crashBuf.includes(`Process: ${PKG}`) ? crashBuf.split('\n').filter((l) => /FATAL EXCEPTION|Process: |java\.|ANR in/.test(l)) : log.split('\n').filter((l) => new RegExp(`ANR in ${PKG.replace(/\./g, '\\.')}`).test(l));
       const capLines = log.split('\n').filter((l) => /Capacitor|chromium|Console/.test(l)).slice(0, 40);
       t.d.facts['Release launch log (Capacitor and console lines)'] = capLines.join('\n') || '(none)';
       t.note(`Top activity: ${top.replace(/\s+/g, ' ').trim()}`);
       t.note(`Welcome text in the screen tree: ${welcome.length ? 'yes' : 'no'}`);
       if (fatal.length) t.fail(`Crash in the release build: ${fatal.slice(0, 3).join(' / ')}`);
       if (!top.includes(PKG)) t.fail('The release app is not in the foreground after launch');
-      if (!welcome.length) t.fail('The release app does not show the welcome screen (WebView content not found in the screen tree)');
+      if (!xml) t.note('The screen tree could not be read (uiautomator failed); see the release-launch screenshot');
+      else if (!welcome.length) t.fail('The release app does not show the welcome screen (WebView content not found in the screen tree)');
       if (!/Loading app at|capacitor:\/\/|https:\/\/localhost/i.test(log)) t.note('No Capacitor "Loading app" line in logcat');
     },
   },
@@ -1115,6 +1135,11 @@ async function onboardingNext(t, step) {
 }
 
 /** The welcome setup's "Step N of 8" number, or 0 when it is not showing. */
+/** The app's pending alarms in dumpsys alarm (not the past statistics). */
+function pendingAlarms() {
+  return sh(`dumpsys alarm | grep -E "Alarm\\{[^}]*${PKG}"`).split('\n').map((l) => l.trim()).filter(Boolean);
+}
+
 async function welcomeStep(p) {
   const m = (await bodyText(p)).match(/Step (\d+) of \d+/);
   return m ? Number(m[1]) : 0;
