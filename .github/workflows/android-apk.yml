@@ -7,7 +7,7 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# Lets the build put the newest APK on this private repo's Releases page.
+# Lets the build put the newest APK on this repo's Releases page.
 permissions:
   contents: write
 
@@ -65,24 +65,37 @@ jobs:
       - name: Copy the web app into the Android project
         run: npx cap sync android
 
+      # The permanent key is kept in the repo locked with the ANDROID_RELEASE_PASSWORD secret
+      # (made by the "Make a release key" workflow). Without both, the kept build key is used.
       - name: Use the release key if the repo has one
         env:
+          RELEASE_PASSWORD: ${{ secrets.ANDROID_RELEASE_PASSWORD }}
           KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
-          if [ -n "$KEYSTORE_BASE64" ]; then
+          set +x
+          if [ -f android/release-key.jks.enc ] && [ -n "$RELEASE_PASSWORD" ]; then
+            openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in android/release-key.jks.enc -out "$RUNNER_TEMP/release.jks" -pass env:RELEASE_PASSWORD
+            {
+              echo "ANDROID_KEYSTORE_FILE=$RUNNER_TEMP/release.jks"
+              echo "ANDROID_KEYSTORE_PASSWORD=$RELEASE_PASSWORD"
+              echo "ANDROID_KEY_PASSWORD=$RELEASE_PASSWORD"
+              echo "ANDROID_KEY_ALIAS=cloudnine"
+            } >> "$GITHUB_ENV"
+            echo 'Signing with the release key from the repo'
+          elif [ -n "$KEYSTORE_BASE64" ]; then
             echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
             echo "ANDROID_KEYSTORE_FILE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
             echo 'Signing with the release key from the repo secrets'
           else
-            echo 'No release key in the repo secrets; signing with the kept build key'
+            echo 'No release key in the repo; signing with the kept build key'
           fi
 
       - name: Build the APKs
         working-directory: android
         env:
-          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
-          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ env.ANDROID_KEYSTORE_PASSWORD || secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ env.ANDROID_KEY_ALIAS || secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ env.ANDROID_KEY_PASSWORD || secrets.ANDROID_KEY_PASSWORD }}
         run: |
           chmod +x gradlew
           build() { ./gradlew assembleRelease --no-daemon -PbuildNumber="$GITHUB_RUN_NUMBER"; }
@@ -101,14 +114,25 @@ jobs:
           retention-days: 30
 
       # The newest APK also goes on the repo's Releases page, so it can be downloaded straight to a phone
-      # (Actions artifacts only come as a zip). The repo is private, so only people with access can see it.
+      # (Actions artifacts only come as a zip). The repo is public, so anyone can download it.
+      # Every build goes to the "android-test" pre-release, which is for checking only.
+      # A build becomes "android-latest" (the one to install) only when its commit message says [release],
+      # after it has passed the emulator checks.
       - name: Put the APK on the Releases page
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
+          RELEASE: ${{ contains(github.event.head_commit.message, '[release]') }}
         run: |
-          gh release delete android-latest --yes --cleanup-tag || true
-          gh release create android-latest out/*.apk \
-            --title "Android app, latest build" \
-            --notes "Release build of commit ${GITHUB_SHA::7}. On your phone, download the .apk and allow installs from this source when Android asks." \
+          gh release delete android-test --yes --cleanup-tag || true
+          gh release create android-test out/*.apk \
+            --title "Android app, test build (not checked yet)" \
+            --notes "Test build of commit ${GITHUB_SHA::7}, waiting for checks. Please don't install this one; use the latest release instead." \
             --prerelease --target "$GITHUB_SHA"
+          if [ "$RELEASE" = "true" ]; then
+            gh release delete android-latest --yes --cleanup-tag || true
+            gh release create android-latest out/*.apk \
+              --title "Android app, latest build" \
+              --notes "Checked build of commit ${GITHUB_SHA::7}. On your phone, download the .apk and allow installs from this source when Android asks." \
+              --target "$GITHUB_SHA"
+          fi
