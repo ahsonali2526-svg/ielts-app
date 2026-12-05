@@ -76,6 +76,7 @@ export const checks = [
       await onboardingNext(t, 'test type');
       await t.shot('onboarding-target');
       await onboardingNext(t, 'target band');
+      await welcomeTo(t, 5);
       await tap(p, /I don't know yet/, { role: 'radio' });
       await tap(p, /Start the test/);
       await t.shot('placement-intro');
@@ -1094,10 +1095,16 @@ export const checks = [
 async function onboardingNext(t, step) {
   const p = t.page;
   await p.evaluate(() => document.activeElement instanceof HTMLElement && document.activeElement.blur()).catch(() => undefined);
+  const before = await welcomeStep(p);
   for (let i = 0; i < 20; i += 1) {
     const b = await visible(p.getByRole('button', { name: /^Continue$/ }), { enabled: true });
     if (b) {
       await press(b, 600);
+      // One step on, and only one: on a slow phone a tap can land late, so wait for the step to change.
+      if (before) {
+        for (let j = 0; j < 15 && (await welcomeStep(p)) === before; j += 1) await sleep(1000);
+        await welcomeTo(t, before + 1);
+      }
       return;
     }
     if (i === 5) await fillVisible(p);
@@ -1105,6 +1112,25 @@ async function onboardingNext(t, step) {
   }
   await t.shot(`onboarding-stuck-${step}`);
   throw new Error(`Welcome step "${step}": Continue never became available (${(await bodyText(p)).slice(0, 300)})`);
+}
+
+/** The welcome setup's "Step N of 8" number, or 0 when it is not showing. */
+async function welcomeStep(p) {
+  const m = (await bodyText(p)).match(/Step (\d+) of \d+/);
+  return m ? Number(m[1]) : 0;
+}
+
+/** Moves the welcome setup to step n with its Back button, when a tap went one step too far. */
+async function welcomeTo(t, n) {
+  const p = t.page;
+  for (let i = 0; i < 4; i += 1) {
+    const now = await welcomeStep(p);
+    if (!now || now <= n) return;
+    t.note(`Welcome setup was on step ${now}, not ${n}: went back`);
+    const back = await visible(p.getByRole('button', { name: /^Back$/ }), { enabled: true });
+    if (!back) return;
+    await press(back, 1200);
+  }
 }
 
 /** The app's own "not found" screens (route or content item), not ordinary words in an article. */
