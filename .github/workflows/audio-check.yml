@@ -6,6 +6,11 @@ name: Audio check
 # See scripts/audio-check. Runs on GitHub's free build minutes; nothing here costs money or needs a secret.
 on:
   workflow_dispatch:
+    inputs:
+      report_from_run:
+        description: 'Only write and publish the report again, from the transcripts of this earlier run (its id)'
+        required: false
+        default: ''
   push:
     branches: [main]
     paths:
@@ -15,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: audio-check
@@ -27,6 +33,7 @@ env:
 
 jobs:
   prepare:
+    if: ${{ !github.event.inputs.report_from_run }}
     runs-on: ubuntu-latest
     timeout-minutes: 150
     outputs:
@@ -260,7 +267,7 @@ jobs:
 
   report:
     needs: [prepare, triage, recheck]
-    if: ${{ !cancelled() && needs.triage.result == 'success' }}
+    if: ${{ !cancelled() && (needs.triage.result == 'success' || github.event.inputs.report_from_run) }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -273,35 +280,50 @@ jobs:
         with:
           name: audio-check-plan
           path: .audio
+          run-id: ${{ github.event.inputs.report_from_run || github.run_id }}
+          github-token: ${{ github.token }}
       - uses: actions/download-artifact@v4
         with:
           pattern: audio-check-first-*
           path: .audio/check
           merge-multiple: true
+          run-id: ${{ github.event.inputs.report_from_run || github.run_id }}
+          github-token: ${{ github.token }}
       - uses: actions/download-artifact@v4
         continue-on-error: true
         with:
           pattern: audio-check-recheck-*
           path: .audio/check
           merge-multiple: true
+          run-id: ${{ github.event.inputs.report_from_run || github.run_id }}
+          github-token: ${{ github.token }}
 
       - name: Write the report
         env:
           STARTED: ${{ needs.prepare.outputs.started }}
           RECHECK: ${{ needs.recheck.result }}
+          FROM_RUN: ${{ github.event.inputs.report_from_run || github.run_id }}
         run: |
-          minutes=$(( ($(date -u +%s) - STARTED) / 60 ))
-          timing="{\"whole run\": \"${minutes} min\", \"recheck jobs\": \"${RECHECK}\"}"
+          if [ -n "$STARTED" ]; then
+            timing="{\"whole run\": \"$(( ($(date -u +%s) - STARTED) / 60 )) min\", \"recheck jobs\": \"${RECHECK}\", \"run\": \"${FROM_RUN}\"}"
+          else
+            timing="{\"run\": \"${FROM_RUN} (report written again)\"}"
+          fi
           python scripts/audio-check/report.py final --out out --models "$FIRST_MODEL,$RECHECK_MODEL" --timing "$timing"
-          cat out/report.md | head -40 >> "$GITHUB_STEP_SUMMARY"
+          head -40 out/report.md >> "$GITHUB_STEP_SUMMARY"
+          cat out/report.md
 
       - name: Put the report on the Releases page
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
+          FROM_RUN: ${{ github.event.inputs.report_from_run || github.run_id }}
+        # The tag goes on the newest commit of main (the default): a tag on an older commit whose workflow files differ
+        # from main's would need the "workflows" permission, which this token does not have.
         run: |
+          checked=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$FROM_RUN" --jq '.head_sha[0:7]')
           gh release delete audio-check --yes --cleanup-tag || true
           gh release create audio-check out/report.md out/report.csv out/summary.json \
-            --title "Recorded audio check (${GITHUB_SHA::7})" \
-            --notes "Automatic check of the recorded listening and examiner audio of commit ${GITHUB_SHA::7}, run ${GITHUB_RUN_ID}. For checking only; nothing to install here." \
-            --prerelease --target "$GITHUB_SHA"
+            --title "Recorded audio check (${checked})" \
+            --notes "Automatic check of the recorded listening and examiner audio of commit ${checked}, run ${FROM_RUN}. For checking only; nothing to install here." \
+            --prerelease
